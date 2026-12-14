@@ -2,7 +2,7 @@
 
 Initial results from an independent embedding-based comparison of the [WikipediaRerankingMultilingual evaluation set](https://huggingface.co/datasets/mteb/WikipediaRerankingMultilingual) with the [published training data](https://huggingface.co/datasets/wiiiktor/chopper_demo) for [Chopper 0.31B](https://huggingface.co/wiiiktor/chopper-0.31B).
 
-[All 68 candidate pairs with original passages and English translations](matches.md) · [Reproduction instructions](REPRODUCING.md)
+[All 68 candidate pairs with original passages and English translations](matches.md) · [Run history](docs/README.md) · [Reproduction instructions](docs/reproduce.md)
 
 ## Same question across languages
 
