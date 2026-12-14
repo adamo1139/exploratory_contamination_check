@@ -95,7 +95,7 @@ def export(tasks,done):
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument('--dry-run',action='store_true')
-    parser.add_argument('--workers',type=int,default=6)
+    parser.add_argument('--workers',type=int,default=15)
     parser.add_argument('--limit',type=int,help='Maximum new requests, excluding retries')
     args=parser.parse_args()
     rows=[json.loads(line) for line in (OUT/'judge_input.jsonl').read_text().splitlines()]
@@ -118,7 +118,12 @@ def main():
     print(MODEL,'low reasoning, pending this run',len(todo))
     if args.dry_run: return
     if not todo: return export(tasks,done)
-    key=os.environ.get('OPENROUTER_API_KEY') or getpass.getpass('OpenRouter API key (hidden): ')
+    key=os.environ.get('OPENROUTER_API_KEY')
+    if not key and Path('.env').is_file():
+        from dotenv import dotenv_values
+        key=dotenv_values('.env',interpolate=False).get('OPENROUTER_API_KEY')
+    if not key:
+        key=getpass.getpass('OpenRouter API key (hidden): ')
     if not key.strip(): raise SystemExit('Missing key')
     try:
         with path.open('a') as log:
