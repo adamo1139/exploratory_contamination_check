@@ -38,8 +38,8 @@ class LocalJudgeTests(unittest.TestCase):
                 return key, 'SAME' if row['train_id'] == 3 else 'DIFFERENT'
 
             with patch.object(j, 'call', side_effect=answer):
-                j.submit(iter(tasks), db, ['a', 'b', 'c', 'd'], j.MODEL, 2)
-            self.assertCountEqual(servers, list('abcdabcd'))
+                j.submit(iter(tasks), db, ['a', 'b'], j.MODEL, 2)
+            self.assertCountEqual(servers, list('abababab'))
             done = dict(db.execute('select * from verdicts'))
             self.assertEqual(list(j.pending(root, j.MODEL, done)), [])
             result = export(root, root, j.MODEL, done)
@@ -52,14 +52,16 @@ class LocalJudgeTests(unittest.TestCase):
 
     def test_server_layout(self):
         launches = list(commands())
-        self.assertEqual([devices for devices, _, _ in launches], ['0,1', '2,3', '4,5', '6,7'])
+        self.assertEqual([devices for devices, _, _ in launches], ['0,1,2,3', '4,5,6,7'])
+        self.assertEqual(j.JUDGE_CONCURRENCY, 512)
         for port, (_, cmd, _) in enumerate(launches, 8000):
             self.assertIn(j.MODEL, cmd)
             self.assertIn('W8A8', j.MODEL)
             for option, value in [
                 ('--port', str(port)),
                 ('--tensor-parallel-size', '1'),
-                ('--pipeline-parallel-size', '2'),
+                ('--pipeline-parallel-size', '4'),
+                ('--max-num-seqs', '256'),
             ]:
                 self.assertEqual(cmd[cmd.index(option) + 1], value)
 

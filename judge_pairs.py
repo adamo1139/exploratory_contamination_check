@@ -13,7 +13,7 @@ import requests
 
 from decontaminate import load, SYSTEM, PROMPTS, fingerprint
 
-from audit_stages import FIRST_PORT, GPU_PAIRS, JUDGE as MODEL
+from audit_stages import FIRST_PORT, JUDGE_CONCURRENCY, JUDGE_GPU_GROUPS, JUDGE as MODEL
 
 BASE_URL = f"http://127.0.0.1:{FIRST_PORT}/v1"
 LABELS = ['SAME', 'DIFFERENT', 'UNCERTAIN']
@@ -139,9 +139,9 @@ def main():
     parser.add_argument('--root', type=Path, default=Path('results'))
     parser.add_argument('--model', default=MODEL)
     parser.add_argument('--base-url', default=BASE_URL)
-    parser.add_argument('--workers', type=int, default=64)
+    parser.add_argument('--workers', type=int, default=JUDGE_CONCURRENCY)
     parser.add_argument('--limit', type=int)
-    parser.add_argument('--replicas', type=int, default=len(GPU_PAIRS))
+    parser.add_argument('--replicas', type=int, default=len(JUDGE_GPU_GROUPS))
     parser.add_argument('--preview', action='store_true', help='Count pending requests offline')
     args = parser.parse_args()
     if args.replicas < 1 or args.workers < 1 or (args.limit is not None and args.limit < 1):

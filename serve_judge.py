@@ -1,4 +1,4 @@
-"""Serve four W8A8 Qwen3.6 judge replicas on eight GPUs, in pairs."""
+"""Serve two W8A8 Qwen3.6 judge replicas on four GPUs each."""
 
 import argparse
 import os
@@ -8,12 +8,20 @@ import signal
 import subprocess
 import time
 
-from audit_stages import FIRST_PORT, GPU_PAIRS, JUDGE, REVISION, model_cache, require_embeddings
+from audit_stages import (
+    FIRST_PORT,
+    JUDGE_GPU_GROUPS,
+    JUDGE,
+    REVISION,
+    SEQUENCES_PER_REPLICA,
+    model_cache,
+    require_embeddings,
+)
 
 
 def commands():
-    for index, pair in enumerate(GPU_PAIRS):
-        devices = ','.join(map(str, pair))
+    for index, group in enumerate(JUDGE_GPU_GROUPS):
+        devices = ','.join(map(str, group))
         command = [
             os.getenv('VLLM_BIN', 'vllm'),
             'serve',
@@ -24,11 +32,11 @@ def commands():
             '--tensor-parallel-size',
             '1',
             '--pipeline-parallel-size',
-            '2',
+            str(len(group)),
             '--max-model-len',
             '4096',
             '--max-num-seqs',
-            '16',
+            str(SEQUENCES_PER_REPLICA),
             '--gpu-memory-utilization',
             '0.94',
             '--enforce-eager',

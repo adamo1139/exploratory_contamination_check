@@ -69,7 +69,7 @@ Count unique pending requests offline with `python judge_pairs.py --preview`. In
 python serve_judge.py
 ```
 
-[serve_judge.py](../serve_judge.py) checks for both sets of outputs. The [Qwen3.6 35B INT8 W8A8 checkpoint](https://huggingface.co/Avesed/Qwen3.6-35B-A3B-INT8-W8A8) has about 37 GiB of weights. Four replicas each use two GPUs with pipeline parallelism and no tensor parallelism (PP=2, TP=1). GPU pairs 0–1, 2–3, 4–5 and 6–7 serve localhost ports 8000–8003 respectively. This configuration still needs a GPU smoke test. Use `--dry-run` to inspect the commands. Wait for all four servers to report readiness in `results/vllm/logs/`.
+[serve_judge.py](../serve_judge.py) checks for both sets of outputs. The [Qwen3.6 35B INT8 W8A8 checkpoint](https://huggingface.co/Avesed/Qwen3.6-35B-A3B-INT8-W8A8) has about 37 GiB of weights. The client distributes requests across two independent vLLM servers (external DP=2). Each server uses PP=4 and TP=1. GPUs 0–3 serve port 8000 and GPUs 4–7 serve port 8001 on localhost. This configuration still needs a GPU smoke test. Use `--dry-run` to inspect the commands. Wait for both servers to report readiness in `results/vllm/logs/`.
 
 ### 4. Judge candidate pairs
 
@@ -80,7 +80,7 @@ python -u judge_pairs.py --limit 100
 python -u judge_pairs.py
 ```
 
-[judge_pairs.py](../judge_pairs.py) merges the top five training IDs per encoder for each test question and reuses judgments for identical text pairs. Only question text goes to the judge. Thinking is disabled. The judge returns SAME, DIFFERENT or UNCERTAIN. Use `--workers` to change the default of 64 concurrent requests across four servers. Rerunning resumes from `results/vllm/<run>/progress.sqlite`.
+[judge_pairs.py](../judge_pairs.py) merges the top five training IDs per encoder for each test question and reuses judgments for identical text pairs. Only question text goes to the judge. Thinking is disabled. The judge returns SAME, DIFFERENT or UNCERTAIN. Use `--workers` to change the default of 512 concurrent requests across both servers. Each server allows up to 256 active sequences. Rerunning resumes from `results/vllm/<run>/progress.sqlite`.
 
 ### 5. Evaluate offline
 
