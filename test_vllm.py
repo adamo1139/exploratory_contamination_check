@@ -8,7 +8,7 @@ from unittest.mock import patch
 
 import numpy as np
 import judge_pairs as j
-from serve_judge import commands
+from serve_judge import commands, replica_env
 from evaluate_matches import export
 
 
@@ -54,7 +54,11 @@ class LocalJudgeTests(unittest.TestCase):
         launches = list(commands())
         self.assertEqual([devices for devices, _, _ in launches], ['0,1,2,3', '4,5,6,7'])
         self.assertEqual(j.JUDGE_CONCURRENCY, 512)
-        for port, (_, cmd, _) in enumerate(launches, 8000):
+        for port, (devices, cmd, _) in enumerate(launches, 8000):
+            self.assertEqual(
+                replica_env(devices),
+                dict(CUDA_VISIBLE_DEVICES=devices, NCCL_P2P_LEVEL='SYS', VLLM_SKIP_P2P_CHECK='1'),
+            )
             self.assertIn(j.MODEL, cmd)
             self.assertIn('W8A8', j.MODEL)
             for option, value in [

@@ -1,0 +1,81 @@
+source	category	expected	test_question	train_question
+bg:test_query2	translation	SAME	Какво събитие е било домакинствано от Чикаго през 1893 година?	What event did Chicago host in 1893?
+bg:test_query2	paraphrase	SAME	Какво събитие е било домакинствано от Чикаго през 1893 година?	¿De qué evento fue sede Chicago en 1893?
+bg:test_query2	changed_detail	DIFFERENT	Какво събитие е било домакинствано от Чикаго през 1893 година?	Quel événement Chicago a-t-elle accueilli en 1933 ?
+bg:test_query2	missing_context	UNCERTAIN	Какво събитие е било домакинствано от Чикаго през 1893 година?	What event did the city host that year?
+bn:test_query1	translation	SAME	দুষ্মন্ত কীভাবে শকুন্তলাকে খুঁজে পেয়েছিলেন?	How did Dushyanta find Shakuntala?
+bn:test_query1	paraphrase	SAME	দুষ্মন্ত কীভাবে শকুন্তলাকে খুঁজে পেয়েছিলেন?	दुष्यन्त को शकुन्तला किस तरह मिलीं?
+bn:test_query1	changed_detail	DIFFERENT	দুষ্মন্ত কীভাবে শকুন্তলাকে খুঁজে পেয়েছিলেন?	Why did Dushyanta refuse to recognize Shakuntala?
+bn:test_query1	missing_context	UNCERTAIN	দুষ্মন্ত কীভাবে শকুন্তলাকে খুঁজে পেয়েছিলেন?	How did he find her?
+cs:test_query0	translation	SAME	Kdo objevil rentgenové záření a kdy k tomu došlo?	Who discovered X-rays and when?
+cs:test_query0	paraphrase	SAME	Kdo objevil rentgenové záření a kdy k tomu došlo?	Von wem und zu welchem Zeitpunkt wurden Röntgenstrahlen entdeckt?
+cs:test_query0	changed_detail	DIFFERENT	Kdo objevil rentgenové záření a kdy k tomu došlo?	Wer entdeckte die Röntgenstrahlen?
+cs:test_query0	missing_context	UNCERTAIN	Kdo objevil rentgenové záření a kdy k tomu došlo?	Who discovered them and when?
+da:test_query5	translation	SAME	Hvornår fik Kiel lybske byrettigheder?	When did Kiel receive Lübeck city rights?
+da:test_query5	paraphrase	SAME	Hvornår fik Kiel lybske byrettigheder?	Wann wurde Kiel das lübische Stadtrecht verliehen?
+da:test_query5	changed_detail	DIFFERENT	Hvornår fik Kiel lybske byrettigheder?	Who granted Kiel Lübeck city rights?
+da:test_query5	missing_context	UNCERTAIN	Hvornår fik Kiel lybske byrettigheder?	Wann erhielt die Stadt diese Rechte?
+de:test_query4	translation	SAME	Wie brechen Leistenkrokodile die Knochen ihrer Beute?	How do saltwater crocodiles break the bones of their prey?
+de:test_query4	paraphrase	SAME	Wie brechen Leistenkrokodile die Knochen ihrer Beute?	¿De qué manera rompen los cocodrilos marinos los huesos de los animales que cazan?
+de:test_query4	changed_detail	DIFFERENT	Wie brechen Leistenkrokodile die Knochen ihrer Beute?	How do saltwater crocodiles digest the bones of their prey?
+de:test_query4	missing_context	UNCERTAIN	Wie brechen Leistenkrokodile die Knochen ihrer Beute?	How do they break the bones of their prey?
+en:test_query0	translation	SAME	"When did the show ""Bewitched"" start airing on WGN America?"	¿Cuándo empezó a emitirse la serie «Bewitched» en WGN America?
+en:test_query0	paraphrase	SAME	"When did the show ""Bewitched"" start airing on WGN America?"	When was the first WGN America broadcast of Bewitched?
+en:test_query0	changed_detail	DIFFERENT	"When did the show ""Bewitched"" start airing on WGN America?"	When did Bewitched stop airing on WGN America?
+en:test_query0	missing_context	UNCERTAIN	"When did the show ""Bewitched"" start airing on WGN America?"	When did that show first air on that channel?
+fa:test_query6	translation	SAME	آمونیاک در چه صنایعی استفاده می‌شود؟	Which industries use ammonia?
+fa:test_query6	paraphrase	SAME	آمونیاک در چه صنایعی استفاده می‌شود؟	Dans quels secteurs industriels l’ammoniac est-il employé ?
+fa:test_query6	changed_detail	DIFFERENT	آمونیاک در چه صنایعی استفاده می‌شود؟	¿Qué industrias producen amoníaco?
+fa:test_query6	missing_context	UNCERTAIN	آمونیاک در چه صنایعی استفاده می‌شود؟	Which industries use this substance?
+fi:test_query1	translation	SAME	Kuka perusti Krakovaan yliopiston ja milloin?	Who founded the university in Kraków and when?
+fi:test_query1	paraphrase	SAME	Kuka perusti Krakovaan yliopiston ja milloin?	Kto i kiedy założył uniwersytet w Krakowie?
+fi:test_query1	changed_detail	DIFFERENT	Kuka perusti Krakovaan yliopiston ja milloin?	When was the university in Kraków founded?
+fi:test_query1	missing_context	UNCERTAIN	Kuka perusti Krakovaan yliopiston ja milloin?	Kto i kiedy założył ten uniwersytet?
+hi:test_query6	translation	SAME	बिटकॉइन का उपयोग करके कौन-कौन सी चीजें खरीदी जा सकती हैं?	What can be bought using Bitcoin?
+hi:test_query6	paraphrase	SAME	बिटकॉइन का उपयोग करके कौन-कौन सी चीजें खरीदी जा सकती हैं?	¿Qué se puede adquirir pagando con bitcoines?
+hi:test_query6	changed_detail	DIFFERENT	बिटकॉइन का उपयोग करके कौन-कौन सी चीजें खरीदी जा सकती हैं?	Como posso comprar Bitcoin?
+hi:test_query6	missing_context	UNCERTAIN	बिटकॉइन का उपयोग करके कौन-कौन सी चीजें खरीदी जा सकती हैं?	What can I buy with it?
+it:test_query0	translation	SAME	Perché il nome della città di Stalingrado fu cambiato in Volgograd nel 1961?	Why was Stalingrad renamed Volgograd in 1961?
+it:test_query0	paraphrase	SAME	Perché il nome della città di Stalingrado fu cambiato in Volgograd nel 1961?	Quelle raison explique le changement de nom de Stalingrad en Volgograd en 1961 ?
+it:test_query0	changed_detail	DIFFERENT	Perché il nome della città di Stalingrado fu cambiato in Volgograd nel 1961?	Who authorized the renaming of Stalingrad to Volgograd in 1961?
+it:test_query0	missing_context	UNCERTAIN	Perché il nome della città di Stalingrado fu cambiato in Volgograd nel 1961?	Pourquoi la ville a-t-elle changé de nom cette année-là ?
+nl:test_query462	translation	SAME	"Wie was de eerste gymnast die een perfecte ""tien"" behaalde op de Olympische Spelen?"	Who was the first gymnast to score a perfect ten at the Olympic Games?
+nl:test_query462	paraphrase	SAME	"Wie was de eerste gymnast die een perfecte ""tien"" behaalde op de Olympische Spelen?"	¿Qué gimnasta consiguió por primera vez la puntuación de diez sobre diez en los Juegos Olímpicos?
+nl:test_query462	changed_detail	DIFFERENT	"Wie was de eerste gymnast die een perfecte ""tien"" behaalde op de Olympische Spelen?"	Who was the first gymnast to score a perfect ten at the World Championships?
+nl:test_query462	missing_context	UNCERTAIN	"Wie was de eerste gymnast die een perfecte ""tien"" behaalde op de Olympische Spelen?"	Who first achieved that score at those games?
+no:test_query0	translation	SAME	Hva er eksekutivfunksjoner i nevropsykologi?	What are executive functions in neuropsychology?
+no:test_query0	paraphrase	SAME	Hva er eksekutivfunksjoner i nevropsykologi?	Hur definieras exekutiva funktioner inom neuropsykologin?
+no:test_query0	changed_detail	DIFFERENT	Hva er eksekutivfunksjoner i nevropsykologi?	How are executive functions tested in neuropsychology?
+no:test_query0	missing_context	UNCERTAIN	Hva er eksekutivfunksjoner i nevropsykologi?	What are these functions?
+pt:test_query2	translation	SAME	Quem fundou a quiropraxia e em que década isso ocorreu?	Who founded chiropractic and in which decade?
+pt:test_query2	paraphrase	SAME	Quem fundou a quiropraxia e em que década isso ocorreu?	Chi fu il fondatore della chiropratica e in quale decennio la fondò?
+pt:test_query2	changed_detail	DIFFERENT	Quem fundou a quiropraxia e em que década isso ocorreu?	Chi ha fondato la chiropratica?
+pt:test_query2	missing_context	UNCERTAIN	Quem fundou a quiropraxia e em que década isso ocorreu?	Who founded it and in which decade?
+ro:test_query4	translation	SAME	Cum a descoperit Eurycleia identitatea lui Odiseu?	How did Eurycleia discover Odysseus's identity?
+ro:test_query4	paraphrase	SAME	Cum a descoperit Eurycleia identitatea lui Odiseu?	Comment Euryclée a-t-elle reconnu Ulysse ?
+ro:test_query4	changed_detail	DIFFERENT	Cum a descoperit Eurycleia identitatea lui Odiseu?	How did Penelope discover Odysseus's identity?
+ro:test_query4	missing_context	UNCERTAIN	Cum a descoperit Eurycleia identitatea lui Odiseu?	¿Cómo descubrió ella la identidad de él?
+sr:test_query1	translation	SAME	Које државе и региони леже на Хималајима?	Which countries and regions lie in the Himalayas?
+sr:test_query1	paraphrase	SAME	Које државе и региони леже на Хималајима?	Какие страны и регионы расположены в Гималаях?
+sr:test_query1	changed_detail	DIFFERENT	Које државе и региони леже на Хималајима?	Какие страны и регионы расположены в Андах?
+sr:test_query1	missing_context	UNCERTAIN	Које државе и региони леже на Хималајима?	Which countries and regions lie there?
+sv:test_query1	translation	SAME	Hur många bönder fanns i Örkelljunga år 1624?	How many farmers were there in Örkelljunga in 1624?
+sv:test_query1	paraphrase	SAME	Hur många bönder fanns i Örkelljunga år 1624?	Wie viele Bauern lebten 1624 in Örkelljunga?
+sv:test_query1	changed_detail	DIFFERENT	Hur många bönder fanns i Örkelljunga år 1624?	Wie viele Bauern lebten 1642 in Örkelljunga?
+sv:test_query1	missing_context	UNCERTAIN	Hur många bönder fanns i Örkelljunga år 1624?	How many farmers lived there that year?
+nl:test_query462	intermediate	DIFFERENT	"Wie was de eerste gymnast die een perfecte ""tien"" behaalde op de Olympische Spelen?"	Who is the husband of the first gymnast to score a perfect ten at the Olympics?
+authored	intermediate	DIFFERENT	Wo wurde der Autor von Hamlet geboren?	Who wrote Hamlet?
+authored	intermediate	DIFFERENT	Qual é a capital do país onde nasceu Mozart?	In which country was Mozart born?
+authored	intermediate	DIFFERENT	Chi ha diretto il film vincitore della Palma d’oro nel 2019?	Which film won the Palme d’Or in 2019?
+authored	intermediate	DIFFERENT	Vilket år föddes den första människan på månen?	Who was the first human to walk on the Moon?
+authored	intermediate	DIFFERENT	Kdo napsal román 1984?	What was the birth name of the author of the novel 1984?
+authored	reversed	DIFFERENT	Welche Länder liefern Erdgas nach Italien?	A quali paesi fornisce gas naturale l’Italia?
+authored	reversed	DIFFERENT	Who succeeded President Lincoln?	¿A quién sucedió Lincoln como presidente?
+authored	reversed	DIFFERENT	Quem derrotou Napoleão em batalha?	Whom did Napoleon defeat in battle?
+authored	reversed	DIFFERENT	Wie volgde koningin Beatrix op?	Whom did Queen Beatrix succeed?
+authored	reversed	DIFFERENT	Quali paesi importano caffè dal Brasile?	Which countries export coffee to Brazil?
+authored	shared_answer	DIFFERENT	Quelle est la capitale de la France ?	Which city hosted the 2024 Summer Olympics?
+authored	shared_answer	DIFFERENT	Wer schrieb Hamlet?	Who wrote Macbeth?
+authored	shared_answer	DIFFERENT	Qual é a capital da Itália?	Which city is home to the Colosseum?
+authored	shared_answer	DIFFERENT	¿Quién pintó la Mona Lisa?	Who painted The Last Supper in the refectory of Santa Maria delle Grazie?
+authored	shared_answer	DIFFERENT	In welchem Jahr fiel die Berliner Mauer?	In what year did the Velvet Revolution begin in Czechoslovakia?

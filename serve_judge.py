@@ -19,6 +19,10 @@ from audit_stages import (
 )
 
 
+def replica_env(devices):
+    return dict(CUDA_VISIBLE_DEVICES=devices, NCCL_P2P_LEVEL='SYS', VLLM_SKIP_P2P_CHECK='1')
+
+
 def commands():
     for index, group in enumerate(JUDGE_GPU_GROUPS):
         devices = ','.join(map(str, group))
@@ -75,7 +79,8 @@ def main():
     args = parser.parse_args()
     if args.dry_run:
         for devices, command, log in commands():
-            print(f'CUDA_VISIBLE_DEVICES={devices} {shlex.join(command)} > {log} 2>&1')
+            env = ' '.join(f'{k}={v}' for k, v in replica_env(devices).items())
+            print(f'{env} {shlex.join(command)} > {log} 2>&1')
         return
     require_embeddings('qwen8', 'kalm12')
     processes = []
@@ -87,7 +92,7 @@ def main():
                 processes.append(
                     subprocess.Popen(
                         command,
-                        env=dict(os.environ, CUDA_VISIBLE_DEVICES=devices),
+                        env={**os.environ, **replica_env(devices)},
                         stdout=stream,
                         stderr=subprocess.STDOUT,
                         start_new_session=True,

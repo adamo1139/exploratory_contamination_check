@@ -69,9 +69,17 @@ Count unique pending requests offline with `python judge_pairs.py --preview`. In
 python serve_judge.py
 ```
 
-[serve_judge.py](../serve_judge.py) checks for both sets of outputs. The [Qwen3.6 35B INT8 W8A8 checkpoint](https://huggingface.co/Avesed/Qwen3.6-35B-A3B-INT8-W8A8) has about 37 GiB of weights. The client distributes requests across two independent vLLM servers (external DP=2). Each server uses PP=4 and TP=1. GPUs 0–3 serve port 8000 and GPUs 4–7 serve port 8001 on localhost. This configuration still needs a GPU smoke test. Use `--dry-run` to inspect the commands. Wait for both servers to report readiness in `results/vllm/logs/`.
+[serve_judge.py](../serve_judge.py) checks for both sets of outputs. The [Qwen3.6 35B INT8 W8A8 checkpoint](https://huggingface.co/Avesed/Qwen3.6-35B-A3B-INT8-W8A8) has about 37 GiB of weights. The client distributes requests across two independent vLLM servers (external DP=2). Each server uses PP=4 and TP=1. GPUs 0–3 serve port 8000 and GPUs 4–7 serve port 8001 on localhost. Both processes use `NCCL_P2P_LEVEL=SYS` and `VLLM_SKIP_P2P_CHECK=1`. Restart existing servers for these settings to take effect. Use `--dry-run` to inspect the commands. Wait for both servers to report readiness in `results/vllm/logs/`.
 
-### 4. Judge candidate pairs
+### 4. Validate the judge
+
+In the embedding environment with both servers ready, run `python -u validate_judge.py`. Use `--preview` for an offline count. The script sends 80 pairs in both orders (160 requests) using the production prompt and settings, with 16 client workers. Each pair stays on one replica for both orders. Only the two questions are sent as input.
+
+[judge_cases.tsv](../judge_cases.tsv) contains 16 evaluation questions paired with authored variants plus 16 extra negatives. The expected labels are authored checks, without independent human verification. The set tests translations, paraphrases, changed details, missing context, intermediate facts, reversed relations and coincidental shared answers. It deliberately overrepresents difficult examples. Scores here cannot estimate the contamination rate or production precision.
+
+Inspect false SAME decisions and order disagreements in `results/validation/<run>/verdicts.tsv` before proceeding. The separate `summary.json` reports a confusion matrix, SAME precision and recall, and per-category counts for each direction. Validation never updates the production checkpoint.
+
+### 5. Judge candidate pairs
 
 In the audit terminal, run a pilot and then resume the remaining requests.
 
@@ -82,7 +90,7 @@ python -u judge_pairs.py
 
 [judge_pairs.py](../judge_pairs.py) merges the top five training IDs per encoder for each test question and reuses judgments for identical text pairs. Only question text goes to the judge. Thinking is disabled. The judge returns SAME, DIFFERENT or UNCERTAIN. Use `--workers` to change the default of 512 concurrent requests across both servers. Each server allows up to 256 active sequences. Rerunning resumes from `results/vllm/<run>/progress.sqlite`.
 
-### 5. Evaluate offline
+### 6. Evaluate offline
 
 Stop the servers with Ctrl+C after judging finishes.
 
