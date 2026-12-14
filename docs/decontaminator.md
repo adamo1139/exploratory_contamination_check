@@ -36,17 +36,21 @@ A pair can share a result despite different wording, and shared topics can confu
 
 Run the Python scripts from the project root, one stage at a time. This workflow uses local vLLM servers. Skip the OpenRouter commands above.
 
-Use the [base requirements](reproduce.md) plus `python -m pip install accelerate==1.11.0`. Copy `results/questions.json` from the preparation step in `audit.py` if you use another machine. Git ignores this file. Set `CHOPPER_DATA` in both terminals to the same writable directory with roughly 90 GB free. It defaults to `./data`. Model weights go under `$CHOPPER_DATA/models` unless you set `AUDIT_MODEL_CACHE`.
+Use the [base requirements](reproduce.md) plus `uv pip install accelerate==1.11.0`. Copy `results/questions.json` from the preparation step in `audit.py` if you use another machine. Git ignores this file. Set `CHOPPER_DATA` in both terminals to the same writable directory with roughly 90 GB free. It defaults to `./data`. Model weights go under `$CHOPPER_DATA/models` unless you set `AUDIT_MODEL_CACHE`.
 
-### 1. Embed with Qwen3 on GPU 0
+### 1. Embed with eight Qwen3 replicas
 
 ```bash
 python -u embed_questions.py --model Qwen/Qwen3-Embedding-8B
 ```
 
+Both stages use all visible GPUs by default. Remove any earlier `CUDA_VISIBLE_DEVICES=0` override to use all eight. Qwen3 uses one GPU per replica. KaLM splits layers across consecutive pairs of visible GPUs and requires an even GPU count. Append `--dry-run` to print the assignments without downloading weights.
+
+The parent downloads the pinned checkpoint once before launching replicas. Each replica processes a length-balanced share of training, test and control questions. Completed blocks of up to 1,024 FP32 vectors persist under `$CHOPPER_DATA/vectors/checkpoints/<encoder>/`. Rerun the same command with the same batch size and GPU count to resume. After the workers exit, the script restores input order and runs global retrieval on the first visible GPU.
+
 [embed_questions.py](../embed_questions.py) downloads the pinned [Belebele](https://huggingface.co/datasets/facebook/belebele) files if missing. Append `--check-data` to validate existing local files without loading weights. Use `--batch 8` to reduce memory use if needed.
 
-### 2. Embed with KaLM on GPUs 0 and 1
+### 2. Embed with four KaLM replicas
 
 ```bash
 python -u embed_questions.py --model tencent/KaLM-Embedding-Gemma3-12B-2511

@@ -2,6 +2,7 @@
 
 import argparse
 import csv
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -56,12 +57,15 @@ def metrics(indices):
     return [float(positions[:, :k].any(axis=1).mean()) for k in (1, 5, 20)]
 
 
-def encoder(name, cache, batch_size, shard):
+def encoder(name, snapshot, batch_size, shard):
     import torch
     from transformers import AutoModel, AutoTokenizer
 
-    repo, rev = MODELS[name]
-    kwargs = dict(revision=rev, cache_dir=cache)
+    repo = snapshot
+    kwargs = dict(local_files_only=True)
+    if name == 'bge':
+        repo, revision = MODELS[name]
+        kwargs = dict(revision=revision, cache_dir=snapshot)
     bge = name == 'bge'
     tok = AutoTokenizer.from_pretrained(repo, padding_side='right' if bge else 'left', **kwargs)
     dtype = torch.float16 if bge else torch.bfloat16
@@ -90,13 +94,12 @@ def encoder(name, cache, batch_size, shard):
     device = model.get_input_embeddings().weight.device
 
     @torch.inference_mode()
-    def embed(texts, query=False):
-        prefix = INSTRUCTION if query and not bge else ''
+    def embed(texts):
         order = sorted(range(len(texts)), key=lambda i: len(texts[i]))
         output = None
         for start in range(0, len(order), batch_size):
             ids = order[start : start + batch_size]
-            inputs = tok([prefix + texts[i] for i in ids], padding=True, return_tensors='pt')
+            inputs = tok([texts[i] for i in ids], padding=True, return_tensors='pt')
             if inputs.input_ids.shape[1] > (512 if bge else 2048):
                 raise ValueError('Input exceeds batch length guard. Inspect before truncating.')
             inputs = inputs.to(device)
@@ -108,13 +111,115 @@ def encoder(name, cache, batch_size, shard):
             if output is None:
                 output = torch.empty((len(texts), vec.shape[1]), device='cuda:0')
             output[ids] = vec.to(output.device)
-            if start % (batch_size * 100) == 0:
-                print(start, '/', len(order), flush=True)
         if not torch.isfinite(output).all():
             raise ValueError('Non-finite embedding')
         return output
 
     return embed
+
+
+def gpu_groups(model, count, visible):
+    devices = visible.split(',') if visible is not None else list(map(str, range(count)))
+    devices = [d.strip() for d in devices]
+    if not count:
+        raise SystemExit('CUDA is required. No CPU fallback.')
+    if len(devices) != count or len(set(devices)) != count:
+        raise SystemExit('Check CUDA_VISIBLE_DEVICES against the available GPUs.')
+    width = 2 if model == 'kalm12' else 1
+    if count % width:
+        raise SystemExit('KaLM requires an even number of visible GPUs.')
+    return [','.join(devices[i : i + width]) for i in range(0, count, width)]
+
+
+def embedding_inputs(train, queries, controls):
+    texts = [q for q, refs in train]
+    texts.extend(INSTRUCTION + q for lang, qid, q in queries)
+    for lang, questions in controls.items():
+        prefix = '' if lang == 'en' else INSTRUCTION
+        texts.extend(prefix + q for q in questions)
+    return texts
+
+
+def partition(texts, workers, size=1024):
+    # Stripe adjacent lengths across replicas, keeping similar lengths in each batch.
+    order = sorted(range(len(texts)), key=lambda i: len(texts[i]))
+    for rank in range(workers):
+        ids = order[rank::workers]
+        yield [ids[i : i + size] for i in range(0, len(ids), size)]
+
+
+def checkpoint_path(folder, model, batch, block):
+    # Hash ordered inputs including instructions so a changed dataset cannot reuse stale rows.
+    payload = json.dumps(['last-token-v1', MODELS[model], batch, block], ensure_ascii=False)
+    return folder / (hashlib.sha256(payload.encode()).hexdigest() + '.npy')
+
+
+def save_block(path, vectors):
+    tmp = path.with_suffix('.part.npy')
+    np.save(tmp, vectors)
+    tmp.replace(path)
+
+
+def run_worker(rank, jobs, model, snapshot, batch):
+    devices, blocks = jobs[rank]
+    os.environ['CUDA_VISIBLE_DEVICES'] = devices
+    os.environ['HF_HUB_OFFLINE'] = '1'
+    import torch
+
+    torch.set_num_threads(1)
+    if torch.cuda.device_count() != len(devices.split(',')):
+        raise RuntimeError(f'Cannot access GPUs {devices}')
+    embed = encoder(model, snapshot, batch, model == 'kalm12')
+    for number, (path, texts) in enumerate(blocks, 1):
+        save_block(path, embed(texts).cpu().numpy())
+        print(f'GPUs {devices}: saved block {number}/{len(blocks)}', flush=True)
+
+
+def merge_blocks(plan, count):
+    merged = None
+    for path, ids in plan:
+        block = np.load(path, allow_pickle=False)
+        if merged is None:
+            merged = np.empty((count, block.shape[1]), dtype=np.float32)
+        if block.shape != (len(ids), merged.shape[1]) or block.dtype != np.float32:
+            raise ValueError(f'Invalid checkpoint: {path}')
+        merged[ids] = block
+    return merged
+
+
+def distributed_embeddings(model, groups, texts, batch, root, cache):
+    import torch.multiprocessing as mp
+    from huggingface_hub import snapshot_download
+
+    folder = root / 'vectors' / 'checkpoints' / model
+    folder.mkdir(parents=True, exist_ok=True)
+    jobs, plan = [], []
+    scheduled = set()
+    for devices, chunks in zip(groups, partition(texts, len(groups))):
+        blocks = []
+        for ids in chunks:
+            block = [texts[i] for i in ids]
+            path = checkpoint_path(folder, model, batch, block)
+            plan.append((path, ids))
+            if not path.exists() and path not in scheduled:
+                blocks.append((path, block))
+                scheduled.add(path)
+        if blocks:
+            jobs.append((devices, blocks))
+    print(
+        f'{len(scheduled)} new blocks, {len(plan)} total, {len(jobs)} active replicas', flush=True
+    )
+    if jobs:
+        repo, revision = MODELS[model]
+        snapshot = snapshot_download(
+            repo,
+            revision=revision,
+            cache_dir=cache,
+            allow_patterns=['*.json', '*.model', '*.txt', '*.jinja', '*.safetensors'],
+            ignore_patterns=['*/*'],
+        )
+        mp.spawn(run_worker, args=(jobs, model, snapshot, batch), nprocs=len(jobs), join=True)
+    return merge_blocks(plan, len(texts))
 
 
 def search(query, bank):
@@ -132,6 +237,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     aliases = {repo: name for name, (repo, _) in MODELS.items()}
     parser.add_argument('--model', required=True, choices=aliases)
+    parser.add_argument(
+        '--dry-run',
+        action='store_true',
+        help='Show GPU assignments without downloading or loading models',
+    )
     parser.add_argument('--batch', type=int, default=16)
     parser.add_argument(
         '--check-data', action='store_true', help='Only inspect local aligned questions'
@@ -146,17 +256,21 @@ def main():
         print({lang: len(rows) for lang, rows in parallel_questions(folder).items()})
         return
     model = aliases[args.model]
+    os.environ.setdefault('USE_TF', '0')
+    os.environ.setdefault('HF_HOME', str(root / 'hf'))
+    os.environ.setdefault('TOKENIZERS_PARALLELISM', 'false')
+    import torch
+
+    groups = gpu_groups(model, torch.cuda.device_count(), os.getenv('CUDA_VISIBLE_DEVICES'))
+    if model == 'bge':
+        groups = groups[:1]
+    print('GPU assignments:', ' | '.join(groups), flush=True)
+    if args.dry_run:
+        return
     if model == 'kalm12':
         require_embeddings('qwen8')
     if not Path('results/questions.json').is_file():
         parser.error('Missing results/questions.json from audit.py')
-    os.environ.setdefault('USE_TF', '0')
-    os.environ.setdefault('HF_HOME', str(root / 'hf'))
-    os.environ.setdefault('CUDA_VISIBLE_DEVICES', '0,1' if model == 'kalm12' else '0')
-    import torch
-
-    if not torch.cuda.is_available():
-        raise SystemExit('CUDA is required. No CPU fallback.')
     if not all((folder / f'{v}.jsonl').exists() for v in LANGS.values()):
         from huggingface_hub import snapshot_download
 
@@ -170,16 +284,22 @@ def main():
     controls = parallel_questions(folder)
     out = Path('results')
     train, queries = json.loads((out / 'questions.json').read_text())
-    embed = encoder(model, cache, args.batch, model == "kalm12")
     if model == 'bge':
+        embed = encoder(model, cache, args.batch, False)
         # Use the original training vectors. Leave the existing top-20 file untouched.
         original = np.load(out / 'bge.npy', mmap_mode='r')
         if original.shape != (len(train) + len(queries), 1024):
             raise ValueError('BGE cache shape mismatch')
         bank = torch.tensor(original[: len(train)], device='cuda:0')
     else:
-        bank = embed([q for q, refs in train])
-        test = embed([q for lang, qid, q in queries], query=True)
+        inputs = embedding_inputs(train, queries, controls)
+        merged = distributed_embeddings(model, groups, inputs, args.batch, root, cache)
+        # All replicas exit before the global search. Preserve FP32 until ranking is complete.
+        vectors_gpu = torch.from_numpy(merged).to('cuda:0')
+        bank, test, *aligned = vectors_gpu.split(
+            [len(train), len(queries), *(len(rows) for rows in controls.values())]
+        )
+        control_vectors = dict(zip(controls, aligned))
         scores, ids = search(test, bank)
         folder = root / 'vectors'
         folder.mkdir(parents=True, exist_ok=True)
@@ -200,12 +320,14 @@ def main():
         tmp.replace(out / f'{model}_top20.npz')
         del test
     # English references occupy positions 0..899 only in this temporary index.
-    english = embed(controls.pop('en'))
+    if model == 'bge':
+        control_vectors = {lang: embed(rows) for lang, rows in controls.items()}
+    english = control_vectors.pop('en')
     control_bank = torch.cat((english, bank))
     del bank
     rows = []
-    for lang, texts in controls.items():
-        _, indices = search(embed(texts, query=True), control_bank)
+    for lang, vectors in control_vectors.items():
+        _, indices = search(vectors, control_bank)
         values = metrics(indices)
         print(lang, 'recall@1/5/20', values, flush=True)
         rows.append([lang, *values])
