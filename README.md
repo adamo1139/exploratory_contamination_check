@@ -60,3 +60,15 @@ Dense retrieval indexes the joined excerpt for each labelled passage, including 
 Paired summaries compare each positive with the mean across the same query's eight distractors. Approximate 95% intervals use the standard error of 24,000 query-level differences assuming independent queries. The intervals are descriptive, especially for sparse events. A tie for maximum splits credit equally. Equal exposure under exchangeability would yield 1/9. Distractors can differ systematically from positives in content, length or relevance. Neither cosine similarity nor the joint indicator establishes contamination or a causal effect on MAP.
 
 Run `python lengths.py` then `python sensitivity.py` after E5 passage retrieval to check two subsets. The first drops queries where any test candidate or its nearest KEEP text exceeded 512 tokens. The second compares against one closest-length distractor within 10% of the positive on that subset.
+
+## Matched control
+
+Download [SQuAD v1.1 train](https://rajpurkar.github.io/SQuAD-explorer/dataset/train-v1.1.json) to `$CHOPPER_DATA/control/train-v1.1.json`. With BGE question and passage outputs available, run
+
+```sh
+USE_TF=0 python -u control.py
+```
+
+The script verifies the input checksum. Use `--prepare-only` for matching without CUDA. It selects one labelled Wikipedia passage per eligible wiki1hop question, restricting to questions with exactly one such passage. SQuAD uses the sentence containing the first annotated answer, split heuristically at punctuation. The two arms have equal sizes and matched distributions of opening question word category, question length in four-word bins and excerpt length in ten-word bins. Repeated evidence is dropped within each arm. Normalized exact matches to training questions or KEEP excerpts are excluded from SQuAD. Topics, source articles and annotation styles can still differ, and indirect exposure is possible.
+
+The GPU run embeds only the new SQuAD pairs and searches both smaller banks afresh with the same test vectors. Each bank links a question to one excerpt. A hit requires an intersecting pair ID among the top question and evidence neighbors. The primary comparison uses top one on each side, with top 20 by top 5 as a sensitivity check. In results/control_summary.csv, gap_difference is (wiki positive rate minus wiki distractor rate) minus (SQuAD positive rate minus SQuAD distractor rate). CSV values are fractions. The printed values are percentages or percentage points. Normal intervals use paired differences across test queries and condition on the sampled banks. This tests whether the retrieval proxy is unusual for this subset. It does not estimate contamination prevalence or Chopper's performance gain.
