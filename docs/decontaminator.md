@@ -1,0 +1,89 @@
+# Question-only LLM Decontaminator
+
+This adapts [Yang et al.](https://arxiv.org/abs/2311.04850) and the [LMSYS reference code](https://github.com/lm-sys/llm-decontaminator/tree/931834aa0990d9558a06c5d34daf4ad3852a72ae). Their [retriever](https://github.com/lm-sys/llm-decontaminator/blob/931834aa0990d9558a06c5d34daf4ad3852a72ae/vector_db.py) ranks training examples by cosine similarity for each test example. Their [judge](https://github.com/lm-sys/llm-decontaminator/blob/931834aa0990d9558a06c5d34daf4ad3852a72ae/llm_detect.py) evaluates each retrieved pair independently.
+
+Here every test question qualifies, including questions without a matched KEEP passage. This is a separate experiment from the 927-candidate audit. It uses cached multilingual neighbors and OpenRouter Luna with low reasoning in place of the reference defaults. The optional `--mode knowledge` follows the [knowledge prompt](https://github.com/lm-sys/llm-decontaminator/blob/931834aa0990d9558a06c5d34daf4ad3852a72ae/detect_instruct.py) including its instruction to ignore names. The default `factual` mode preserves entities and constraints for Wikipedia questions. Each mode needs its own judgments.
+
+## Run
+
+Use the [setup guide](reproduce.md) through `python audit.py` and `python -u semantic.py --bge`, or reuse matching `results/questions.json` and `results/bge_top20.npz` from the same run. No passage index is needed.
+
+```bash
+python decontaminate.py
+python -m unittest -v test_decontaminate
+```
+
+The default is an offline preview. Set `--top-k` from 1 to 20 and optionally `--encoder e5` if its cache is available. The BGE top-one preview produced 24,000 pairs and 23,997 distinct requests. Retries can increase the actual HTTP request count.
+
+The following commands **send both question texts to OpenRouter and incur charges**. Supply `OPENROUTER_API_KEY` via the environment or local .env file. The first command limits the pilot to 15 new pairs. The second resumes the full run with 15 workers.
+
+```bash
+python -u decontaminate.py --run --limit 15
+python -u decontaminate.py --run
+```
+
+## Outputs
+
+Each preview or run writes under `results/decontaminator/<encoder>-<mode>-k<k>/`. The shared progress file caches successful calls by request hash. Run one process at a time. Identical texts can share a verdict while retaining separate language and query IDs.
+
+- `database.jsonl` holds each test question and its ranked training questions, scores, IDs and aligned verdicts. A missing verdict is null. A single true verdict marks a query matched. A negative requires all k verdicts to be false.
+- `summary.json` counts pairs, queries, flagged groups and original rows. Check judged pairs against total pairs before reporting a completed run.
+- `matches.csv` lists individual positive verdicts. `flagged_rows.csv` maps each flagged normalized group back to every original training file and one-based line for review. Source datasets stay unchanged.
+
+A pair can share a result despite different wording, and shared topics can confuse the judge. Inspect the positive pairs before excluding rows.
+
+## Run the local audit on eight RTX 3090 Ti cards
+
+Run the Python scripts from the project root, one stage at a time. This workflow uses local vLLM servers. Skip the OpenRouter commands above.
+
+Use the [base requirements](reproduce.md) plus `python -m pip install accelerate==1.11.0`. Copy `results/questions.json` from the preparation step in `audit.py` if you use another machine. Git ignores this file. Set `CHOPPER_DATA` in both terminals to the same writable directory with roughly 90 GB free. It defaults to `./data`. Model weights go under `$CHOPPER_DATA/models` unless you set `AUDIT_MODEL_CACHE`.
+
+### 1. Embed with Qwen3 on GPU 0
+
+```bash
+python -u embed_questions.py --model Qwen/Qwen3-Embedding-8B
+```
+
+[embed_questions.py](../embed_questions.py) downloads the pinned [Belebele](https://huggingface.co/datasets/facebook/belebele) files if missing. Append `--check-data` to validate existing local files without loading weights. Use `--batch 8` to reduce memory use if needed.
+
+### 2. Embed with KaLM on GPUs 0 and 1
+
+```bash
+python -u embed_questions.py --model tencent/KaLM-Embedding-Gemma3-12B-2511
+```
+
+KaLM checks for Qwen3 outputs before loading. Both runs use BF16, last-token pooling and an English retrieval instruction on the query side. Each saves FP16 vectors in training then test order under `$CHOPPER_DATA/vectors/`. The files retain the identifiers `qwen8` and `kalm12` for cache compatibility.
+
+- `results/<encoder>_top20.npz` contains the test rankings against Chopper training questions alone.
+- `results/<encoder>_belebele.csv` records recall at 1, 5 and 20 for 900 questions in each of 15 languages. This separate check adds 900 English originals to the 136,977 training groups temporarily and measures recovery of aligned question IDs.
+
+### 3. Start the W8A8 judge
+
+Count unique pending requests offline with `python judge_pairs.py --preview`. In a separate terminal with a recent vLLM installation, run the following command.
+
+```bash
+python serve_judge.py
+```
+
+[serve_judge.py](../serve_judge.py) checks for both sets of outputs. The [Qwen3.6 35B INT8 W8A8 checkpoint](https://huggingface.co/Avesed/Qwen3.6-35B-A3B-INT8-W8A8) has about 37 GiB of weights. Four replicas each use two GPUs with pipeline parallelism and no tensor parallelism (PP=2, TP=1). GPU pairs 0–1, 2–3, 4–5 and 6–7 serve localhost ports 8000–8003 respectively. This configuration still needs a GPU smoke test. Use `--dry-run` to inspect the commands. Wait for all four servers to report readiness in `results/vllm/logs/`.
+
+### 4. Judge candidate pairs
+
+In the audit terminal, run a pilot and then resume the remaining requests.
+
+```bash
+python -u judge_pairs.py --limit 100
+python -u judge_pairs.py
+```
+
+[judge_pairs.py](../judge_pairs.py) merges the top five training IDs per encoder for each test question and reuses judgments for identical text pairs. Only question text goes to the judge. Thinking is disabled. The judge returns SAME, DIFFERENT or UNCERTAIN. Use `--workers` to change the default of 64 concurrent requests across four servers. Rerunning resumes from `results/vllm/<run>/progress.sqlite`.
+
+### 5. Evaluate offline
+
+Stop the servers with Ctrl+C after judging finishes.
+
+```bash
+python evaluate_matches.py
+```
+
+[evaluate_matches.py](../evaluate_matches.py) checks that every pair has a verdict. It writes `review.csv` with SAME and UNCERTAIN pairs and `summary.json` with counts for each encoder and their union beside the checkpoint. A query counts as matched if at least one pair received SAME.

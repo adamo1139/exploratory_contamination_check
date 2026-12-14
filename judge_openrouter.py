@@ -49,10 +49,19 @@ def validate(r,d):
             if not q or q not in ' '.join(r[source].split()): return 'check_quotes'
     return 'ok'
 
-def send(task,key):
-    uid,r=task
+def api_key():
+    key=os.environ.get('OPENROUTER_API_KEY')
+    if not key and Path('.env').is_file():
+        from dotenv import dotenv_values
+        key=dotenv_values('.env',interpolate=False).get('OPENROUTER_API_KEY')
+    if not key:
+        key=getpass.getpass('OpenRouter API key (hidden): ')
+    if not key.strip(): raise SystemExit('Missing key')
+    return key.strip()
+
+def completion(body,key):
     for attempt in range(5):
-        resp=requests.post(URL,json=request_body(r),headers={'Authorization':'Bearer '+key},
+        resp=requests.post(URL,json=body,headers={'Authorization':'Bearer '+key},
                            timeout=(15,150),allow_redirects=False)
         if resp.status_code in (429,502,503) and attempt<4:
             delay=resp.headers.get('Retry-After','')
@@ -66,9 +75,13 @@ def send(task,key):
             raise RuntimeError('Unexpected returned model '+str(result.get('model')))
         choice=result['choices'][0]
         if choice['finish_reason']!='stop': raise RuntimeError(str(choice['finish_reason']))
-        verdict=json.loads(choice['message']['content'])
-        return dict(uid=uid,verdict=verdict,status=validate(r,verdict),model=result['model'],
-                    usage=result.get('usage',{}),request_id=result.get('id'))
+        return json.loads(choice['message']['content']), result
+
+def send(task,key):
+    uid,r=task
+    verdict,result=completion(request_body(r),key)
+    return dict(uid=uid,verdict=verdict,status=validate(r,verdict),model=result['model'],
+                usage=result.get('usage',{}),request_id=result.get('id'))
 
 def export(tasks,done):
     output=[]
@@ -118,13 +131,7 @@ def main():
     print(MODEL,'low reasoning, pending this run',len(todo))
     if args.dry_run: return
     if not todo: return export(tasks,done)
-    key=os.environ.get('OPENROUTER_API_KEY')
-    if not key and Path('.env').is_file():
-        from dotenv import dotenv_values
-        key=dotenv_values('.env',interpolate=False).get('OPENROUTER_API_KEY')
-    if not key:
-        key=getpass.getpass('OpenRouter API key (hidden): ')
-    if not key.strip(): raise SystemExit('Missing key')
+    key=api_key()
     try:
         with path.open('a') as log:
             print(file=log)

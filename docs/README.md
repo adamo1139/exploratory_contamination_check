@@ -1,6 +1,6 @@
 # Chopper audit run history
 
-[How to reproduce the runs](reproduce.md) · [Examples](../README.md) · [Side-by-side report](../matches.md)
+[How to reproduce the runs](reproduce.md) · [Examples](../README.md) · [Side-by-side report](../matches.md) · [Question-only LLM Decontaminator](decontaminator.md)
 
 This records the December 14, 2026 comparison of [Chopper 0.31B](https://huggingface.co/wiiiktor/chopper-0.31B) fine-tuning data with [WikipediaRerankingMultilingual](https://huggingface.co/datasets/mteb/WikipediaRerankingMultilingual). The audit searched the published texts and labels. It did not run Chopper, score a reranker, or examine pretraining data.
 
