@@ -83,6 +83,8 @@ def parse(text):
         d=json.loads(text.strip().removeprefix('```json').removesuffix('```').strip())
         fields=('test_lang','train_lang','test_fact','train_fact','label','reason')
         if not isinstance(d,dict) or not all(isinstance(d.get(k),str) and d[k].strip() for k in fields): return None
+        for field in fields[:2]:
+            d[field] = {'eng':'en','fin':'fi'}.get(d[field],d[field])
         if d['label'] not in LABELS or not all(re.fullmatch('[a-z]{2}|und',d[k]) for k in fields[:2]): return None
         return {k:d[k] for k in fields}
     except ValueError:
