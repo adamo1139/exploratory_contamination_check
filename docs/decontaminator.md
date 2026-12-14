@@ -88,7 +88,7 @@ python -u judge_pairs.py --limit 100
 python -u judge_pairs.py
 ```
 
-[judge_pairs.py](../judge_pairs.py) merges the top five training IDs per encoder for each test question and reuses judgments for identical text pairs. Only question text goes to the judge. Thinking is disabled. The judge returns SAME, DIFFERENT or UNCERTAIN. Use `--workers` to change the default of 512 concurrent requests across both servers. Each server allows up to 256 active sequences. Rerunning resumes from `results/vllm/<run>/progress.sqlite`.
+[judge_pairs.py](../judge_pairs.py) merges the top five training IDs per encoder for each test question and reuses judgments for identical text pairs. Only question text goes to the judge. Thinking is disabled. The judge returns SAME, DIFFERENT or UNCERTAIN. Use `--workers` to change the default of 512 concurrent requests across both servers. Each server allows up to 256 active sequences. The client refills each replica’s queue as requests finish. It retries connection errors, timeouts, interrupted responses and HTTP 408, 429, 502, 503 or 504 up to five times with a fresh connection and increasing delays. On persistent failure it stops adding work and commits successful in-flight verdicts. Check both replicas and rerun the same command to resume from `results/vllm/<run>/progress.sqlite`.
 
 ### 6. Evaluate offline
 

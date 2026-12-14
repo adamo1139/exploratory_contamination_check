@@ -3,10 +3,14 @@
 import argparse
 import json
 import os
+import random
 import sqlite3
 import threading
-from concurrent.futures import ThreadPoolExecutor, as_completed
-from itertools import islice
+import time
+from concurrent.futures import ThreadPoolExecutor
+from contextlib import ExitStack
+from queue import SimpleQueue
+from itertools import cycle, islice
 from pathlib import Path
 
 import requests
@@ -70,7 +74,37 @@ def pairs(root, model):
             )
 
 
+class TemporaryHTTPError(RuntimeError):
+    pass
+
+
 def call(base, model, item):
+    delays = (0.25, 0.5, 1, 2, 4)
+    for attempt in range(len(delays) + 1):
+        try:
+            return request_verdict(base, model, item)
+        except (
+            requests.ConnectionError,
+            requests.Timeout,
+            requests.exceptions.ChunkedEncodingError,
+            TemporaryHTTPError,
+        ) as exc:
+            if hasattr(LOCAL, 'session'):
+                LOCAL.session.close()
+                del LOCAL.session
+            if attempt == len(delays):
+                raise RuntimeError(
+                    f'{base} failed after {attempt+1} attempts for {item[0]}'
+                ) from exc
+            pause = delays[attempt] * random.uniform(0.75, 1.25)
+            print(
+                f'{base} {type(exc).__name__}: retry {attempt+1}/{len(delays)} in {pause:.2f}s',
+                flush=True,
+            )
+            time.sleep(pause)
+
+
+def request_verdict(base, model, item):
     key, row = item
     if not hasattr(LOCAL, 'session'):
         LOCAL.session = requests.Session()
@@ -85,7 +119,10 @@ def call(base, model, item):
         timeout=(10, 180),
     )
     if resp.status_code != 200:
-        raise RuntimeError(f'vLLM HTTP {resp.status_code}: {resp.text[:300]}')
+        error = (
+            TemporaryHTTPError if resp.status_code in (408, 429, 502, 503, 504) else RuntimeError
+        )
+        raise error(f'{base} HTTP {resp.status_code}: {resp.text[:300]}')
     data = resp.json()
     choice = data['choices'][0]
     label = (choice['message']['content'] or '').strip()
@@ -95,31 +132,62 @@ def call(base, model, item):
 
 
 def submit(tasks, db, base, model, workers):
-    from itertools import cycle
-
-    servers = cycle([base] if isinstance(base, str) else base)
+    servers = [base] if isinstance(base, str) else list(base)
+    tasks = iter(tasks)
+    completed = SimpleQueue()
     count = 0
-    with ThreadPoolExecutor(max_workers=workers) as pool:
-        while batch := list(islice(tasks, workers * 4 if count else 1)):
-            failures = []
-            for fut in as_completed(
-                [pool.submit(call, next(servers), model, pair) for pair in batch]
-            ):
-                try:
-                    key, label = fut.result()
-                except Exception as exc:
-                    failures.append(exc)
-                    continue
-                db.execute('INSERT OR REPLACE INTO verdicts VALUES (?,?)', (key, label))
-                count += 1
-                if count % 500 == 0:
-                    print('Saved', count, flush=True)
-                    db.commit()
-            db.commit()
-            if failures:
-                raise RuntimeError('Stopped after a failed batch. Rerun to resume.') from failures[
-                    0
-                ]
+    failed = None
+    with ExitStack() as stack:
+        # Keep each thread's persistent connection on one replica. With fewer workers
+        # than servers, rotate the extra endpoints through the available slots.
+        slots = min(workers, len(servers))
+        pools = []
+        for i in range(slots):
+            capacity = workers // slots + int(i < workers % slots)
+            pool = stack.enter_context(ThreadPoolExecutor(max_workers=capacity))
+            pools.append((pool, cycle(servers[i::slots])))
+
+        active = {}
+
+        def schedule(slot):
+            pair = next(tasks, None)
+            if pair is None:
+                return
+            pool, endpoints = pools[slot]
+            endpoint = next(endpoints)
+            future = pool.submit(call, endpoint, model, pair)
+            active[future] = (slot, endpoint)
+            future.add_done_callback(completed.put)
+
+        # Verify the first request before filling the queue.
+        schedule(0)
+        while active:
+            future = completed.get()
+            slot, endpoint = active.pop(future)
+            try:
+                key, label = future.result()
+            except Exception as exc:
+                if failed is None:
+                    failed = (endpoint, exc)
+                    print(f'{endpoint} failed. Saving remaining in-flight verdicts.', flush=True)
+                continue
+            db.execute('INSERT OR REPLACE INTO verdicts VALUES (?,?)', (key, label))
+            count += 1
+            if count % 500 == 0 or count == 1:
+                db.commit()
+                print('Saved', count, flush=True)
+            if failed is None:
+                if count == 1:
+                    for i in range(workers):
+                        schedule(i % slots)
+                else:
+                    schedule(slot)
+        db.commit()
+        if failed:
+            endpoint, exc = failed
+            raise RuntimeError(
+                f'{endpoint} failed. Saved {count} verdicts this run. Rerun to resume.'
+            ) from exc
 
 
 def pending(root, model, done):

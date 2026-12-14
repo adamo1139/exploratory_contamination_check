@@ -39,7 +39,8 @@ class LocalJudgeTests(unittest.TestCase):
 
             with patch.object(j, 'call', side_effect=answer):
                 j.submit(iter(tasks), db, ['a', 'b'], j.MODEL, 2)
-            self.assertCountEqual(servers, list('abababab'))
+            self.assertEqual(len(servers), 8)
+            self.assertEqual(set(servers), {'a', 'b'})
             done = dict(db.execute('select * from verdicts'))
             self.assertEqual(list(j.pending(root, j.MODEL, done)), [])
             result = export(root, root, j.MODEL, done)
@@ -68,6 +69,53 @@ class LocalJudgeTests(unittest.TestCase):
                 ('--max-num-seqs', '256'),
             ]:
                 self.assertEqual(cmd[cmd.index(option) + 1], value)
+
+    def test_reset_reconnects(self):
+        item = ('k', dict(test_question='a', train_question='b'))
+        from unittest.mock import MagicMock
+        import threading
+
+        first, second = MagicMock(), MagicMock()
+        first.post.side_effect = j.requests.ConnectionError('Connection reset by peer')
+        second.post.return_value.status_code = 200
+        second.post.return_value.json.return_value = dict(
+            model=j.MODEL, choices=[dict(finish_reason='stop', message=dict(content='SAME'))]
+        )
+        with patch.object(j, 'LOCAL', threading.local()), patch.object(
+            j.requests, 'Session', side_effect=[first, second]
+        ), patch.object(j.time, 'sleep'):
+            self.assertEqual(j.call('test', j.MODEL, item), ('k', 'SAME'))
+            first.close.assert_called_once()
+            self.assertEqual(first.post.call_args, second.post.call_args)
+
+    def test_retry_limit(self):
+        import threading
+
+        item = ('k', dict(test_question='a', train_question='b'))
+        for code, tries in [(503, 6), (400, 1)]:
+            with patch.object(j, 'LOCAL', threading.local()), patch.object(
+                j.requests, 'Session'
+            ) as session, patch.object(j.time, 'sleep'):
+                session.return_value.post.return_value.status_code = code
+                with self.assertRaisesRegex(RuntimeError, 'server1'):
+                    j.call('server1', j.MODEL, item)
+                self.assertEqual(session.call_count, tries)
+
+    def test_failed_call_drains_and_commits(self):
+        db = sqlite3.connect(':memory:')
+        self.addCleanup(db.close)
+        db.execute('create table verdicts (key text primary key, label text)')
+
+        def answer(base, model, item):
+            if item == 2:
+                raise RuntimeError('invalid label')
+            return str(item), 'SAME'
+
+        with patch.object(j, 'call', side_effect=answer):
+            with self.assertRaisesRegex(RuntimeError, 'server2'):
+                j.submit(iter([0, 1, 2]), db, ['server1', 'server2'], j.MODEL, 2)
+        db.rollback()
+        self.assertEqual(dict(db.execute('select * from verdicts')), {'0': 'SAME', '1': 'SAME'})
 
     def test_api_contract(self):
         with patch.object(j.LOCAL, 'session', create=True) as session:
