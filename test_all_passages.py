@@ -236,8 +236,8 @@ class AllPassagesTests(unittest.TestCase):
             self.assertEqual(embed.call_args.args[2], ['unjudged'])
         self.assertFalse((self.new / 'qwen8.npz').exists())
 
-        def judge(mode):
-            with patch('sys.argv', ['judge_passages.py', *args, '--qwen-only', mode]):
+        def judge(mode, *options):
+            with patch('sys.argv', ['judge_passages.py', *args, '--qwen-only', mode, *options]):
                 j.main()
 
         def response(base, endpoint, payload):
@@ -252,11 +252,18 @@ class AllPassagesTests(unittest.TestCase):
         with patch.object(j.j, 'post', side_effect=response) as post:
             judge('--preview')
             post.assert_not_called()
+            judge('--run', '--top-k', '3')
+            self.assertEqual(post.call_count, 9)
             judge('--run')
             judge('--run')
             self.assertEqual(post.call_count, 12)
             judge('--export')
+            judge('--run', '--top-k', '1')
+            self.assertEqual(post.call_count, 12)
+            judge('--export', '--top-k', '1')
         out = next((self.new / 'bison').iterdir()) / 'task' / 'qwen8'
+        with (out / 'top1' / 'review.csv').open() as f:
+            self.assertEqual([r['qwen8_rank'] for r in csv.DictReader(f)], ['1'] * 3)
         with (out / 'review.csv').open() as f:
             rows = list(csv.DictReader(f))
             self.assertEqual({r['eval_window'] for r in rows}, {'1', '2', '4'})

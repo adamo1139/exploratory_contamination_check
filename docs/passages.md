@@ -155,3 +155,5 @@ python judge_passages.py --root "$ALL" --only "$TASK" --qwen-only --export
 ```
 
 Bison reviews the five nearest training windows per distinct evaluation window, including reused positive windows and new candidates. There is no cosine cutoff. Rankings come from `boards/qwen8/<task>.complete.npz`. The top-one CSV is only a preview. Verdicts are reusable across tasks and encoder selections within the same inventory and judge configuration. Reports under `bison/<fingerprint>/<task>/qwen8/` cover the selected task alone. Repeat the run command to resume. Verify zero pending pairs at export.
+
+Use `--top-k 3` with `--preview`, `--run` or `--export` to select the first three neighbors per encoder before deduplication. The default is five. All depths share verdicts. Smaller exports go in separate subdirectories such as `top3/`. Exporting a smaller depth from a completed run requires no inference. Check pending counts separately for each depth before comparing results.

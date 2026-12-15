@@ -235,7 +235,11 @@ def main():
     parser.add_argument('--root', type=Path, default=DEFAULT)
     parser.add_argument('--only', help='Use complete rankings for a single task')
     parser.add_argument(
-        '--qwen-only', action='store_true', help='Use only Qwen top-five candidates'
+        '--qwen-only', action='store_true', help='Use only Qwen candidates'
+    )
+    parser.add_argument(
+        '--top-k', type=int, choices=range(1, 6), default=5,
+        help='Keep this many neighbors per encoder before deduplication (default 5)',
     )
     parser.add_argument('--workers', type=int, default=JUDGE_CONCURRENCY)
     parser.add_argument('--limit', type=int)
@@ -266,11 +270,14 @@ def main():
             parser.error('No windows for requested task')
     models = ('qwen8',) if a.qwen_only else MODELS_USED
     ranks = rankings(a.root, n, len(texts) - n, key, models, a.only, rows)
+    ranks = [(scores[:, :a.top_k], ids[:, :a.top_k]) for scores, ids in ranks]
     del texts
     out = a.root / 'bison' / j.fingerprint([REVISION, body('', ''), key])[:16]
     cache = out
     if a.only or a.qwen_only:
         out = cache / (a.only or 'all') / ('qwen8' if a.qwen_only else 'both')
+    if a.top_k != 5:
+        out = out / f'top{a.top_k}'
     out.mkdir(exist_ok=True, parents=True)
     print('Bison output', out)
     with sqlite3.connect(cache / 'progress.sqlite') as db:
