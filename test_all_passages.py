@@ -159,3 +159,49 @@ class AllPassagesTests(unittest.TestCase):
         texts, n, key = e.inputs(self.new)
         with self.assertRaisesRegex(ValueError, 'rankings'):
             e.reuse_plan(self.root, 'qwen8', 8, 2, texts[:-1] + ['wrong'], n, 2)
+
+    def test_by_board_shared_windows_and_resume(self):
+        import passage_boards
+        from types import SimpleNamespace
+
+        self.extend()
+        self.db.execute("UPDATE evaluation SET task='first' WHERE cid='y'")
+        self.db.execute(
+            "INSERT INTO evaluation SELECT doc,'task',lang,'b',cid,0 FROM evaluation WHERE cid='y'"
+        )
+        self.db.commit()
+        args = SimpleNamespace(root=self.new, model='qwen8', first=['first'])
+        seen = []
+
+        def embed(rows):
+            seen.extend(rows)
+            return []
+
+        def search(plan, count, k):
+            self.assertEqual(count, 1)
+            self.assertEqual(plan, [('base', [-1, 1, 2, 3, 4])])
+            return np.array([[0.9]]), np.array([[2 if len(seen) == 1 else 4]])
+
+        def run():
+            return passage_boards.run(
+                args,
+                ['negative', 'unjudged'],
+                4,
+                'key',
+                [('base', [-1, 2, 3, 4, 5])],
+                np.ones((2, 1)),
+                np.array([[5], [6]]),
+                embed,
+                search,
+                'rev',
+            )
+
+        _, ids = run()
+        self.assertEqual(ids.tolist(), [[5], [6], [7], [5]])
+        args.first = ['task']
+        np.testing.assert_array_equal(run()[1], ids)
+        self.assertEqual(seen, ['unjudged', 'negative'])
+        with (self.new / 'boards/qwen8/first.csv').open() as f:
+            row = next(csv.DictReader(f))
+            self.assertEqual(row['role'], 'unjudged')
+            self.assertEqual(row['training_window'], 'a')

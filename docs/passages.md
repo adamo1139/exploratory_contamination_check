@@ -120,3 +120,16 @@ python judge_passages.py --root "$ALL" --preview
 ```
 
 Use `--root "$ALL"` on all subsequent judging and export commands. The Bison prompt change creates a separate verdict cache. In `queries.csv`, each task, language and question ID appears once. The `any_hit` flag is the union of positive, negative and unjudged semantic flags. `pending_global` must be zero for complete coverage. In `boards.csv`, blank relevance denotes unjudged candidates. Deduplicate lexical and semantic matches by task, language and question ID when combining reviews.
+
+### Review one benchmark at a time
+
+After preparing the combined inventory and finishing the symmetric positive run, use this command in place of the single incremental embedding command.
+
+```bash
+python -u embed_passages.py --model qwen8 --root "$ALL" --reuse "$BODY" --batch 8 \
+    --by-board --first HotpotQAHardNegatives RuBQReranking
+```
+
+The named tasks run first, then all remaining tasks in alphabetical order. Each task searches its new windows against the full training bank, so this trades some extra model loads and training vector reads for earlier results. Shared windows are searched once. Rerun the same command after interruption. Completed task rankings are cached in `$ALL/boards/qwen8/`. A completed combined ranking can also supply the reports without another GPU run.
+
+Each task CSV contains the highest scoring window pair per language, question and relevance category. The terminal prints distinct question counts for each threshold. Distractors include negatives and unjudged candidates. Additional counts only questions whose distractor meets the threshold while no positive does. The union counts each question once. These are review candidates, and cosine similarity alone does not establish semantic equivalence. After the last task the usual combined ranking is ready for downstream processing.

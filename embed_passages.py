@@ -140,7 +140,13 @@ def main():
     parser.add_argument('--source-batch', type=int, default=8)
     parser.add_argument('--source-replicas', type=int)
     parser.add_argument('--check', action='store_true')
+    parser.add_argument('--by-board', action='store_true')
+    parser.add_argument('--first', nargs='+', default=[], help='Benchmarks to process first')
     a = parser.parse_args()
+    if a.by_board and not a.reuse:
+        parser.error('--by-board requires --reuse')
+    if a.first and not a.by_board:
+        parser.error('--first requires --by-board')
     if (
         a.batch < 1
         or a.source_batch < 1
@@ -169,16 +175,26 @@ def main():
     )
     if a.check:
         return
-    if pending:
+
+    def embed(rows):
         os.environ.setdefault('USE_TF', '0')
         os.environ.setdefault('TOKENIZERS_PARALLELISM', 'false')
         import torch
 
         groups = gpu_groups(a.model, torch.cuda.device_count(), os.getenv('CUDA_VISIBLE_DEVICES'))
         print('GPU assignments', groups, flush=True)
-        plan = distributed_embeddings(
-            a.model, groups, pending, a.batch, a.root, model_cache(), passage_blocks=True
+        return distributed_embeddings(
+            a.model, groups, rows, a.batch, a.root, model_cache(), passage_blocks=True
         )
+
+    if a.by_board:
+        import passage_boards
+
+        scores, ids = passage_boards.run(
+            a, pending, n, key, base, prior_scores, prior_ids, embed, search, MODELS[a.model][1]
+        )
+    elif pending:
+        plan = embed(pending)
         del pending
         scores, ids = search(plan + base, n - old, k)
         if old:
