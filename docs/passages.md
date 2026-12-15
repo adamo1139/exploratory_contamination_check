@@ -66,9 +66,9 @@ python -u judge_passages.py --run
 python judge_passages.py --export
 ```
 
-The client defaults to 512 concurrent requests across two local servers. SAME requires substantially equivalent content across languages or a substantive passage reproduced inside a longer one. An isolated shared detail in otherwise different passages is insufficient. Treat these labels as candidates for review.
+The client defaults to 512 concurrent requests across two local servers. Bison estimates the fraction of shared distinct factual claims relative to the larger claim count. Translations and paraphrases count equally. SAME requires at least 90%, PARTIAL covers 20% up to but excluding 90%, and DIFFERENT covers less than 20%. UNCERTAIN covers insufficient context or no claims in either excerpt. For example, four shared claims across excerpts of four and ten claims give 40% (PARTIAL). These percentages describe content overlap. The returned probabilities describe confidence in each label. Treat these labels as candidates for review.
 
-The printed Bison directory contains the SQLite checkpoint and exports. `review.csv` contains SAME and UNCERTAIN pairs, both texts, ranks, similarities and Bison scores. Join `eval_window` and `train_window` to the respective `chunk` columns in `evaluation_refs.csv` and `train_refs.csv`. The latter records the training question group, source file, one-based line and zero-based passage index. `boards.csv` counts distinct query and corpus IDs with any SAME window, separately by board, language and relevance. Check `pending_global` before using partial results. The exact and semantic outputs can overlap.
+The printed Bison directory contains the SQLite checkpoint and exports. `review.csv` contains SAME, PARTIAL and UNCERTAIN pairs, both texts, ranks, similarities and Bison scores. Join `eval_window` and `train_window` to the respective `chunk` columns in `evaluation_refs.csv` and `train_refs.csv`. The latter records the training question group, source file, one-based line and zero-based passage index. `boards.csv` counts distinct query and corpus IDs for SAME, PARTIAL and their deduplicated union, separately by board, language and relevance. Check `pending_global` before using partial results. The exact and semantic outputs can overlap.
 
 ## Fresh symmetric Qwen run
 
@@ -89,7 +89,7 @@ For a separate text check, run `python compare_passage_bodies.py` against the or
 
 ## All published candidates
 
-The exclusion criterion is a semantically equivalent training passage for **any** evaluation candidate. Translated or paraphrased content qualifies regardless of the question match, relevance score or KEEP label. A single shared window is a review candidate. Check its surrounding context before excluding a question.
+Review both full and partial matches for **any** evaluation candidate. Translated or paraphrased content qualifies regardless of the question match, relevance score or KEEP label. A single shared window is a review candidate. Check its surrounding context before excluding a question.
 
 Run in the embedding environment with the cached board data. Preparation reads the original symmetric inventory and writes a new inventory. It can run while the original model is embedding. Keep both inventories and the source FP16 checkpoints.
 
@@ -119,7 +119,7 @@ python -u embed_passages.py --model kalm12 --root "$ALL" --batch 8
 python judge_passages.py --root "$ALL" --preview
 ```
 
-Use `--root "$ALL"` on all subsequent judging and export commands. The Bison prompt change creates a separate verdict cache. In `queries.csv`, each task, language and question ID appears once. The `any_hit` flag is the union of positive, negative and unjudged semantic flags. `pending_global` must be zero for complete coverage. In `boards.csv`, blank relevance denotes unjudged candidates. Deduplicate lexical and semantic matches by task, language and question ID when combining reviews.
+Use `--root "$ALL"` on all subsequent judging and export commands. The Bison prompt change creates a separate verdict cache. In `queries.csv`, each task, language and question ID appears once. The `any_hit` flag retains the SAME count across all relevance categories. Use `partial_hit` for PARTIAL and `union_hit` for either. A query can have both labels on different pairs. Count partial-only queries with `partial_hit=1` and `any_hit=0`. `pending_global` must be zero for complete coverage. In `boards.csv`, blank relevance denotes unjudged candidates. Deduplicate lexical and semantic matches by task, language and question ID when combining reviews.
 
 ### Review one benchmark at a time
 

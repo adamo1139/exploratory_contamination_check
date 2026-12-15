@@ -88,12 +88,17 @@ class AllPassagesTests(unittest.TestCase):
         for i in [1, 2, 4]:
             self.db.execute(
                 'INSERT INTO verdicts VALUES(?,?)',
-                (f'{i}/5', json.dumps(dict(choice='SAME', probabilities={'SAME': 1}))),
+                (
+                    f'{i}/5',
+                    json.dumps(dict(choice='SAME', probabilities={'SAME': 1, 'PARTIAL': 0})),
+                ),
             )
         self.db.commit()
         j.export(self.new, self.db, [(np.ones((4, 1)), np.full((4, 1), 5))])
         with (self.new / 'queries.csv').open() as f:
-            self.assertEqual(list(csv.reader(f))[1][3:], ['1', '1', '1', '1', '1'])
+            self.assertEqual(
+                list(csv.reader(f))[1][3:], ['1', '1', '1', '1', '0', '0', '0', '0', '1', '1']
+            )
 
     def test_missing_corpus(self):
         self.files[1] = []
@@ -235,10 +240,16 @@ class AllPassagesTests(unittest.TestCase):
             with patch('sys.argv', ['judge_passages.py', *args, '--qwen-only', mode]):
                 j.main()
 
-        answer = dict(choice='SAME', probabilities=dict(SAME=1, DIFFERENT=0, UNCERTAIN=0))
-        with patch.object(
-            j.j, 'post', return_value=dict(model=j.MODEL, answers=dict(equivalence=answer))
-        ) as post:
+        def response(base, endpoint, payload):
+            labels = payload['questions']['equivalence']['criteria']
+            self.assertEqual(set(labels), {'SAME', 'PARTIAL', 'DIFFERENT', 'UNCERTAIN'})
+            choice = 'SAME' if payload['state']['passage_A'] == 'a' else 'PARTIAL'
+            answer = dict(
+                choice=choice, probabilities={label: float(label == choice) for label in labels}
+            )
+            return dict(model=j.MODEL, answers=dict(equivalence=answer))
+
+        with patch.object(j.j, 'post', side_effect=response) as post:
             judge('--preview')
             post.assert_not_called()
             judge('--run')
@@ -250,6 +261,19 @@ class AllPassagesTests(unittest.TestCase):
             rows = list(csv.DictReader(f))
             self.assertEqual({r['eval_window'] for r in rows}, {'1', '2', '4'})
             self.assertTrue(all(not r['kalm12_rank'] for r in rows))
+            self.assertEqual({r['p_PARTIAL'] for r in rows}, {'0.0', '1.0'})
+        with (out / 'queries.csv').open() as f:
+            hits = {
+                r['qid']: (r['any_hit'], r['partial_hit'], r['union_hit'])
+                for r in csv.DictReader(f)
+            }
+            self.assertEqual(hits, {'a': ('1', '1', '1'), 'b': ('0', '1', '1')})
+        with (out / 'boards.csv').open() as f:
+            positive = next(r for r in csv.DictReader(f) if r['relevant'] == '1')
+            self.assertEqual(
+                [positive[k] for k in ('same_queries', 'partial_queries', 'union_queries')],
+                ['1', '1', '2'],
+            )
         for name in ('evaluation_refs', 'queries', 'boards'):
             with (out / (name + '.csv')).open() as f:
                 self.assertEqual({r['task'] for r in csv.DictReader(f)}, {'task'})

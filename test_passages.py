@@ -145,7 +145,9 @@ class PassageTests(unittest.TestCase):
             with patch('sys.argv', ['judge_passages.py', '--root', str(self.root), *args]):
                 j.main()
 
-        answer = dict(choice='SAME', probabilities=dict(SAME=0.9, DIFFERENT=0.1, UNCERTAIN=0))
+        answer = dict(
+            choice='SAME', probabilities=dict(SAME=0.9, PARTIAL=0, DIFFERENT=0.1, UNCERTAIN=0)
+        )
         with patch.object(
             j.j, 'post', return_value=dict(model=j.MODEL, answers=dict(equivalence=answer))
         ) as post:

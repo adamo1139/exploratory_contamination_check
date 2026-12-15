@@ -46,13 +46,13 @@ def request(base, model, item):
     return validate(result, key, model, base)
 
 
-def validate(result, key, model, base):
+def validate(result, key, model, base, *, labels=j.LABELS):
     answer = result['answers']['equivalence']
     probs = answer['probabilities']
     if (
         result.get('model') != model
-        or answer.get('choice') not in j.LABELS
-        or set(probs) != set(j.LABELS)
+        or answer.get('choice') not in labels
+        or set(probs) != set(labels)
         or not all(0 <= p <= 1 for p in probs.values())
         or not math.isclose(sum(probs.values()), 1, abs_tol=0.001)
     ):
