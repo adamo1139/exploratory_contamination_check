@@ -8,6 +8,15 @@ import numpy as np
 import embed_questions as e
 
 
+def simulate_queue(rank, groups, queue, completed, total, model, snapshot, batch, half):
+    # Exercise the actual interprocess queue without loading a model.
+    for path, block in iter(queue.get, None):
+        values = [[int(t.rstrip('x'))] for t in block]
+        e.save_block(path, np.array(values, dtype=np.float16 if half else np.float32))
+        with completed.get_lock():
+            completed.value += 1
+
+
 class EmbeddingTests(unittest.TestCase):
     def test_device_groups(self):
         self.assertEqual(e.gpu_groups('qwen8', 8, None), list('01234567'))
@@ -38,14 +47,21 @@ class EmbeddingTests(unittest.TestCase):
         texts = [str(i) + 'x' * (i % 7) for i in range(8201)]
 
         def simulate(worker, args, nprocs, join):
-            jobs, model, snapshot, batch = args
+            groups, queue, completed, total, model, snapshot, batch, half = args
             self.assertEqual(snapshot, '/mock')
-            self.assertEqual(len(jobs), nprocs)
-            for device, blocks in jobs:
-                for path, block in blocks:
-                    e.save_block(
-                        path, np.array([[int(t.rstrip('x'))] for t in block], dtype=np.float32)
-                    )
+            self.assertEqual(len(groups), nprocs)
+            # One fast worker can take all the jobs, including other stripes.
+            sizes = []
+            for path, block in iter(queue.get, None):
+                sizes.append(sum(map(len, block)))
+                e.save_block(
+                    path, np.array([[int(t.rstrip('x'))] for t in block], dtype=np.float32)
+                )
+                completed.value += 1
+            self.assertEqual(len(sizes), total)
+            self.assertEqual(sizes, sorted(sizes, reverse=True))
+            for _ in groups[1:]:
+                self.assertIsNone(queue.get(timeout=2))
 
         spawn.side_effect = simulate
         with tempfile.TemporaryDirectory() as tmp:
@@ -70,3 +86,27 @@ class EmbeddingTests(unittest.TestCase):
             texts[0] = '9'
             self.assertEqual(run()[0, 0], 9)
             spawn.assert_called_once()
+
+    @patch('huggingface_hub.snapshot_download', return_value='/mock')
+    @patch.object(e, 'run_worker', simulate_queue)
+    def test_resume_one_stripe_across_replicas(self, download):
+        import torch.multiprocessing as mp
+
+        texts = [str(i) + 'x' * (i % 7) for i in range(6500)]
+        groups = ['0,1', '2,3']
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            folder = root / 'vectors' / 'passage_fp16' / 'kalm12'
+            folder.mkdir(parents=True)
+            # Simulate the old static run finishing only its first stripe.
+            for ids in next(e.partition(texts, 2)):
+                path = e.checkpoint_path(folder, 'kalm12', 8, [texts[i] for i in ids])
+                e.save_block(path, np.array(ids, dtype=np.float16)[:, None])
+            with patch.object(mp, 'spawn', wraps=mp.spawn) as spawn:
+                plan = e.distributed_embeddings(
+                    'kalm12', groups, texts, 8, root, root, passage_blocks=True
+                )
+                self.assertEqual(spawn.call_args.kwargs['nprocs'], 2)
+                self.assertEqual(spawn.call_args.kwargs['args'][3], 4)
+            for path, ids in plan:
+                np.testing.assert_array_equal(np.load(path)[:, 0], np.array(ids, dtype=np.float16))

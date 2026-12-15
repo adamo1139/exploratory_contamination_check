@@ -46,7 +46,7 @@ python -u embed_questions.py --model Qwen/Qwen3-Embedding-8B
 
 Both stages use all visible GPUs by default. Remove any earlier `CUDA_VISIBLE_DEVICES=0` override to use all eight. Qwen3 uses one GPU per replica. KaLM splits layers across consecutive pairs of visible GPUs and requires an even GPU count. Append `--dry-run` to print the assignments without downloading weights.
 
-The parent downloads the pinned checkpoint once before launching replicas. Each replica processes a length-balanced share of training, test and control questions. Completed blocks of up to 1,024 FP32 vectors persist under `$CHOPPER_DATA/vectors/checkpoints/<encoder>/`. Rerun the same command with the same batch size and GPU count to resume. After the workers exit, the script restores input order and runs global retrieval on the first visible GPU.
+The parent downloads the pinned checkpoint once before launching replicas. Replicas draw length-grouped blocks of training, test and control questions from a shared queue, prioritizing blocks with more characters. Completed blocks of up to 1,024 FP32 vectors persist under `$CHOPPER_DATA/vectors/checkpoints/<encoder>/`. Rerun the same command with the same batch size and GPU count to resume. After the workers exit, the script restores input order and runs global retrieval on the first visible GPU.
 
 [embed_questions.py](../embed_questions.py) downloads the pinned [Belebele](https://huggingface.co/datasets/facebook/belebele) files if missing. Append `--check-data` to validate existing local files without loading weights. Use `--batch 8` to reduce memory use if needed.
 

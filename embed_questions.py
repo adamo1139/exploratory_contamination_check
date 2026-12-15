@@ -160,8 +160,10 @@ def save_block(path, vectors):
     tmp.replace(path)
 
 
-def run_worker(rank, jobs, model, snapshot, batch, *, half=False):
-    devices, blocks = jobs[rank]
+def run_worker(rank, groups, queue, completed, total, model, snapshot, batch, half):
+    import time
+
+    devices = groups[rank]
     os.environ['CUDA_VISIBLE_DEVICES'] = devices
     os.environ['HF_HUB_OFFLINE'] = '1'
     import torch
@@ -170,10 +172,20 @@ def run_worker(rank, jobs, model, snapshot, batch, *, half=False):
     if torch.cuda.device_count() != len(devices.split(',')):
         raise RuntimeError(f'Cannot access GPUs {devices}')
     embed = encoder(model, snapshot, batch, model == 'kalm12')
-    for number, (path, texts) in enumerate(blocks, 1):
+    started = time.monotonic()
+    rows = 0
+    for path, texts in iter(queue.get, None):
         vectors = embed(texts)
         save_block(path, (vectors.half() if half else vectors).cpu().numpy())
-        print(f'GPUs {devices}: saved block {number}/{len(blocks)}', flush=True)
+        rows += len(texts)
+        rate = rows / max(time.monotonic() - started, 1e-6)
+        with completed.get_lock():
+            completed.value += 1
+            print(
+                f'GPUs {devices}: saved {completed.value}/{total} pending blocks globally, '
+                f'{rate:.1f} rows/s on this replica',
+                flush=True,
+            )
 
 
 def merge_blocks(plan, count):
@@ -189,7 +201,6 @@ def merge_blocks(plan, count):
 
 
 def distributed_embeddings(model, groups, texts, batch, root, cache, *, passage_blocks=False):
-    from functools import partial
     import torch.multiprocessing as mp
     from huggingface_hub import snapshot_download
 
@@ -197,19 +208,22 @@ def distributed_embeddings(model, groups, texts, batch, root, cache, *, passage_
     folder.mkdir(parents=True, exist_ok=True)
     jobs, plan = [], []
     scheduled = set()
-    for devices, chunks in zip(groups, partition(texts, len(groups))):
-        blocks = []
+    if not groups:
+        raise ValueError('At least one GPU group is required')
+    # Preserve the original stripes and hashes. Only execution order changes.
+    for chunks in partition(texts, len(groups)):
         for ids in chunks:
             block = [texts[i] for i in ids]
             path = checkpoint_path(folder, model, batch, block)
             plan.append((path, ids))
             if not path.exists() and path not in scheduled:
-                blocks.append((path, block))
+                jobs.append((path, block))
                 scheduled.add(path)
-        if blocks:
-            jobs.append((devices, blocks))
+    active = groups[: len(jobs)]
+    # Estimate cost by total characters, so short tail blocks run later.
+    jobs.sort(key=lambda job: sum(map(len, job[1])), reverse=True)
     print(
-        f'{len(scheduled)} new blocks, {len(plan)} total, {len(jobs)} active replicas', flush=True
+        f'{len(scheduled)} new blocks, {len(plan)} total, {len(active)} active replicas', flush=True
     )
     if jobs:
         repo, revision = MODELS[model]
@@ -220,8 +234,24 @@ def distributed_embeddings(model, groups, texts, batch, root, cache, *, passage_
             allow_patterns=['*.json', '*.model', '*.txt', '*.jinja', '*.safetensors'],
             ignore_patterns=['*/*'],
         )
-        worker = partial(run_worker, half=True) if passage_blocks else run_worker
-        mp.spawn(worker, args=(jobs, model, snapshot, batch), nprocs=len(jobs), join=True)
+        # A single producer sends each block once, avoiding a copy of the
+        # whole corpus in every spawned process. One sentinel per replica.
+        ctx = mp.get_context('spawn')
+        queue = ctx.Queue()
+        completed = ctx.Value('q', 0)
+        try:
+            for job in jobs:
+                queue.put(job)
+            for _ in active:
+                queue.put(None)
+            args = (active, queue, completed, len(jobs), model, snapshot, batch, passage_blocks)
+            mp.spawn(run_worker, args=args, nprocs=len(active), join=True)
+            if completed.value != len(jobs):
+                raise RuntimeError('Workers exited before all checkpoints were saved')
+        finally:
+            # On interruption no consumers may remain to drain the pipe.
+            queue.cancel_join_thread()
+            queue.close()
     return plan if passage_blocks else merge_blocks(plan, len(texts))
 
 

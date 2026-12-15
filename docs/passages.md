@@ -33,6 +33,8 @@ python -u embed_passages.py --model kalm12
 python judge_passages.py --preview
 ```
 
+Replicas pull pending blocks from a shared queue, largest total character count first. Each worker reports global progress for this invocation and its own rows per second. Restarting an older static run redistributes unfinished blocks across all available replicas. Wait for old workers to exit before restarting. A partially computed block starts over.
+
 Rerun the same embedding command with the same visible cards and batch size to reuse completed FP16 blocks. The default batch size is eight. Lower it with `--batch 4` if needed. Retrieval streams the training blocks through the first visible GPU, renormalizes in FP32 and saves the five best training windows per evaluation window per model. A long document can contribute multiple windows. Preview counts the unjudged union across both encoders offline.
 
 ## Judge and export
