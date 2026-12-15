@@ -41,6 +41,22 @@ The unit is a question within a task and language. Wikipedia IDs repeat across i
 
 These are observed matches among the candidates reviewed. Retrieval and screening can miss examples, including on tasks with zero matches. Wikipedia had an additional review of supporting passages, so coverage differs across tasks.
 
+## Passage overlap in WikipediaRerankingMultilingual
+
+Each question has one relevant passage and eight distractors. We count prior exposure to either as passage contamination. A reranker can move the relevant passage up by scoring a distractor lower. It can also move the relevant passage down by scoring a distractor higher. The overlap alone tells us neither the direction nor the size of any score change.
+
+We reproduced the [author’s 8-gram check](https://github.com/wiiiktor/chopper_demo/blob/0f7880fd82efdb219fff69ae5fb2d3008be16e71/scripts/rr/mteb_submission/leak_check.py) using training stages 1 and 3. A passage qualifies when at least half of its distinct eight-word sequences occur anywhere in those training passages. Our [lexical scan](docs/README.md) confirms the 43 relevant passages reported in [MTEB results PR #870](https://github.com/embeddings-benchmark/results/pull/870).
+
+| Evaluation role | Passages meeting the threshold | Distinct questions |
+|---|---:|---:|
+| Relevant | 43 of 24,000 | 43 |
+| Distractor | 340 of 192,000 | 137 |
+| Either | 383 of 216,000 | 144 |
+
+Counting each language and question ID once, 36 questions had matches in both roles. Including distractors adds **101 questions** to the 43 identified through relevant passages alone, bringing the total to **144 of 24,000 (0.60%)**.
+
+The PR gives an approximate upper bound of 0.002 NDCG. Counting only the 43 questions with relevant matches gives 43 / 24,000 ≈ 0.0018. If only the 144 questions flagged by this check could change, and each question’s NDCG could change by at most 1, the corresponding upper bound on the change in mean NDCG would be **0.006**. This calculation does not estimate the actual effect or cover overlap missed by the lexical scan.
+
 ## Passage overlap in English HotpotQA
 
 We compared complete passages marked relevant in the [MTEB HotpotQAHardNegatives test set](https://huggingface.co/datasets/mteb/HotpotQA_test_top_250_only_w_correct-v2) with all published Chopper training passages, regardless of the associated training question. Every match below required removing a short first line from the training passage, typically the article title.
