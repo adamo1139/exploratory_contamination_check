@@ -36,10 +36,10 @@ After running the [judge comparison](../decontaminator.md) with the original sam
 
 ```bash
 run=results/bison/4ab9f49efbd28d68
-python review_candidates.py "$run" --annotations docs/wikipedia_screen.csv
-python review_facts.py "$run/review"
+python reviews/review_candidates.py "$run" --annotations docs/wikipedia_screen.csv
+python reviews/review_facts.py "$run/review"
 ```
 
 The scripts join the saved annotations to the original records and write the reports under `$run/review`. The published evidence files cover the 41 equivalent pairs and all 249 second-pass pairs.
 
-With the original `results/luna_review.csv` and `results/questions.json` available, run `python deduplicate_wikipedia.py` to recreate the combined list and follow-up report from the published reports and [follow-up annotations](luna_review.csv).
+With the original `results/luna_review.csv` and `results/questions.json` available, run `python reviews/deduplicate_wikipedia.py` to recreate the combined list and follow-up report from the published reports and [follow-up annotations](luna_review.csv).

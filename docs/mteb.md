@@ -22,9 +22,9 @@ In a separate embedding terminal, use the same environment variables and origina
 
 ```bash
 uv pip install pyarrow==20.0.0
-python -u prepare_mteb.py
-python embed_mteb.py --model Qwen/Qwen3-Embedding-8B --check
-python embed_mteb.py --model tencent/KaLM-Embedding-Gemma3-12B-2511 --check
+python -u scripts/prepare_mteb.py
+python scripts/embed_mteb.py --model Qwen/Qwen3-Embedding-8B --check
+python scripts/embed_mteb.py --model tencent/KaLM-Embedding-Gemma3-12B-2511 --check
 ```
 
 Preparation downloads just the queries and relevance tables to `$CHOPPER_DATA/mteb/`. Eight boards use the query IDs in their split’s relevance judgments. The pinned T2Reranking snapshot provides only queries, so we use all 5,908 unique dev IDs and record `selection=all_split_queries` in the manifest. Their coverage against the leaderboard relevance judgments is unverified. Each ID is prefixed with its task. Repeated text across tasks retains separate query identities. Eight Hub snapshots are pinned in the script. Syntec resolves to a commit on first download. Keep the per-task JSON locks alongside the cache for repeat runs. The revisions are audit snapshots. Equivalence to the exact historical leaderboard files remains unverified.
@@ -36,20 +36,20 @@ Inspect `results/mteb/manifest.json` for source commits, SHA-256 hashes and quer
 Stop the Bison servers after the Wikipedia run finishes. Run each command separately in the embedding environment.
 
 ```bash
-python -u embed_mteb.py --model Qwen/Qwen3-Embedding-8B
-python -u embed_mteb.py --model tencent/KaLM-Embedding-Gemma3-12B-2511
+python -u scripts/embed_mteb.py --model Qwen/Qwen3-Embedding-8B
+python -u scripts/embed_mteb.py --model tencent/KaLM-Embedding-Gemma3-12B-2511
 ```
 
 Only new evaluation queries are embedded. Both stages use the same query instruction and replica layout as [Wikipedia](decontaminator.md). The training bank comes from the original `$CHOPPER_DATA/vectors/` files. The script excludes the trailing Wikipedia evaluation rows, promotes the FP16 training vectors to FP32 and renormalizes them on the GPU. Rounding can affect nearly tied rankings compared with recomputing in FP32. Top-20 IDs and scores go under `results/mteb/`.
 
 ## 3. Judge every candidate and export
 
-Restart `python -u serve_bison.py` from the Bison environment. Once both replicas are ready, in the embedding terminal run
+Restart `python -u scripts/serve_bison.py` from the Bison environment. Once both replicas are ready, in the embedding terminal run
 
 ```bash
-python judge_bison.py --root results/mteb --preview
-python -u judge_bison.py --root results/mteb --workers 512
-python evaluate_mteb.py
+python scripts/judge_bison.py --root results/mteb --preview
+python -u scripts/judge_bison.py --root results/mteb --workers 512
+python scripts/evaluate_mteb.py
 ```
 
 The client judges the union of both encoders' top five per query, using the same Bison prompt as Wikipedia. Identical request texts share one judgment. The SQLite checkpoint is isolated under `results/mteb/bison/<run>/`. Rerunning the judge command resumes pending requests.

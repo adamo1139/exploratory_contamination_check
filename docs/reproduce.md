@@ -9,10 +9,10 @@ Run commands from the repository root in Bash. Sections 1–4 reproduce the stri
 The recorded run used Linux, Python 3.11.8, a GeForce RTX 5080, CUDA-enabled PyTorch 2.9.0 and 32 GB of system RAM. Use a CUDA build of PyTorch compatible with your GPU. These are the package versions observed in the run environment.
 
 ```bash
-python -m venv .venv
+uv venv --python 3.11 .venv
 source .venv/bin/activate
-python -m pip install torch==2.9.0 --index-url https://download.pytorch.org/whl/cu128
-python -m pip install numpy==1.26.4 pyarrow==20.0.0 faiss-cpu==1.12.0 \
+uv pip install torch==2.9.0 --index-url https://download.pytorch.org/whl/cu128
+uv pip install numpy==1.26.4 pyarrow==20.0.0 faiss-cpu==1.12.0 \
   transformers==4.57.3 huggingface-hub==0.36.2 tokenizers==0.22.2 \
   requests==2.33.1 python-dotenv==1.1.1
 python -c 'import torch; assert torch.cuda.is_available(); print(torch.cuda.get_device_name())'
@@ -63,15 +63,15 @@ PY
 ## 3. Build the indexes and search
 
 ```bash
-python audit.py
-python -u lexical.py
-python -u evidence.py
-python exposure.py
-python -u semantic.py --bge
-python review.py bge
-python sample.py
-python -u passage_search.py --bge
-python exposure.py bge
+python experiments/audit.py
+python -u experiments/lexical.py
+python -u experiments/evidence.py
+python experiments/exposure.py
+python -u experiments/semantic.py --bge
+python experiments/review.py bge
+python experiments/sample.py
+python -u experiments/passage_search.py --bge
+python experiments/exposure.py bge
 ```
 
 Both embedding commands need `--bge` to select the CUDA encoder. Omitting it selects the CPU E5 path. BGE-M3 revision `5617a9f61b028005a4858fdac845db406aefb181` downloads under `$CHOPPER_DATA/models`. It uses FP16 inference, no prompt, normalized CLS vectors, batches of 128 and a 512-token cap. Question search uses FAISS on CPU. Passage search uses CUDA dot products on float32 vectors and archives a float16 copy. The lexical scan uses six Linux fork workers and requires no model.
@@ -106,8 +106,8 @@ counts = Counter(x[3] for x in hits)
 print(counts)
 assert counts == {"1": 927, "0": 2885}
 PY
-python judge.py --prepare-only
-python judge_openrouter.py --dry-run
+python experiments/judge.py --prepare-only
+python scripts/judge_openrouter.py --dry-run
 ```
 
 The first command counts unique passage records. The next prepares `results/judge_input.jsonl` without loading a model. The last reports 929 pending requests on a fresh run, or fewer if a matching progress file exists. Neither preparation nor dry run sends data.
@@ -116,11 +116,11 @@ To trace the [Hoover Dam example](../matches.md#pair-4), find `no/test_query1240
 
 ## 5. Repeat the paid Luna review
 
-This step submits the original test question and passage, training question, training answer and KEEP excerpt to OpenRouter. Set `OPENROUTER_API_KEY` in your environment or a local, ignored `.env` file. The script also accepts a hidden terminal prompt. The model, schema and prompt are defined in [judge_openrouter.py](../judge_openrouter.py).
+This step submits the original test question and passage, training question, training answer and KEEP excerpt to OpenRouter. Set `OPENROUTER_API_KEY` in your environment or a local, ignored `.env` file. The script also accepts a hidden terminal prompt. The model, schema and prompt are defined in [scripts/judge_openrouter.py](../scripts/judge_openrouter.py).
 
 ```bash
-python -u judge_openrouter.py --limit 3
-python -u judge_openrouter.py --workers 15
+python -u scripts/judge_openrouter.py --limit 3
+python -u scripts/judge_openrouter.py --workers 15
 ```
 
 On a fresh run, the first command processes the Italian, Dutch and Norwegian checks. The recorded labels were direct, intermediate and direct respectively. The second command resumes from `results/luna_progress.jsonl` and exports `results/luna_review.csv`. The original batch used parallel curl requests with the same request bodies because Python could not resolve the API host in that environment. Use the Python command where OpenRouter is reachable.
@@ -154,8 +154,8 @@ This uses the BGE caches from section 3. It does not use Luna labels. The script
 mkdir -p "$CHOPPER_DATA/control"
 curl -fL https://rajpurkar.github.io/SQuAD-explorer/dataset/train-v1.1.json \
   -o "$CHOPPER_DATA/control/train-v1.1.json"
-python control.py --prepare-only
-python -u control.py
+python experiments/control.py --prepare-only
+python -u experiments/control.py
 ```
 
 Expect 8,088 pairs in `results/control_pairs.json`. The CUDA run saves `control_neighbors.npz` and `control_summary.csv`. Compare the two `all` rows with the [recorded results](README.md#matched-squad-comparison). CSV rates are fractions. Terminal rates are percentages.
@@ -165,7 +165,7 @@ Expect 8,088 pairs in `results/control_pairs.json`. The CUDA run saves `control_
 This optional branch documents the original CPU-only ONNX question run. Skip it for the BGE and Luna workflow. It requires the AVX-512 VNNI model and ONNX Runtime. No completed E5 passage run is required.
 
 ```bash
-python -m pip install onnxruntime==1.23.2
+uv pip install onnxruntime==1.23.2
 python - <<'PY'
 from huggingface_hub import hf_hub_download
 from pathlib import Path
@@ -178,10 +178,10 @@ for name in ["model_qint8_avx512_vnni.onnx", "config.json", "tokenizer.json",
                         revision="614241f622f53c4eeff9890bdc4f31cfecc418b3")
     shutil.copyfile(f, dst / name)
 PY
-OPENBLAS_NUM_THREADS=5 python -u semantic.py
-OPENBLAS_NUM_THREADS=5 python review.py
-python compare.py
-python lengths.py
+OPENBLAS_NUM_THREADS=5 python -u experiments/semantic.py
+OPENBLAS_NUM_THREADS=5 python experiments/review.py
+python experiments/compare.py
+python experiments/lengths.py
 ```
 
 E5 prefixes both sides with `query: ` and uses normalized masked mean pooling. The comparison writes `results/comparison.csv`. The length check writes `results/e5_lengths.npy` and measures inputs before truncation.

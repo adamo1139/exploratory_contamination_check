@@ -22,11 +22,11 @@ The original download used evaluation revision `cb72dd64b82e14992407bd559d23cc17
 
 ## From text to candidates
 
-1. **Lexical scan.** [audit.py](../audit.py) lowercased questions and joined Unicode word tokens with spaces. It found 136,977 unique training questions and zero exact evaluation question matches. [lexical.py](../lexical.py) reproduced the [author’s scope](https://github.com/wiiiktor/chopper_demo/blob/1926ace00d4e20b04994b1ac3acf933948e4ef2c/scripts/rr/mteb_submission/leak_check.py) using stages 1 and 3, then included stage 2. A hit requires a contiguous word 8-gram. For passages of four to seven words the whole passage must match. Three shorter distractors were skipped.
-2. **Question retrieval.** [semantic.py](../semantic.py) independently embedded both sets of questions with multilingual E5-small and BGE-M3. Exact inner-product search over normalized vectors retained 20 neighbors per test question. The encoders agreed on the first neighbor for 2,913 questions. BGE’s first neighbor appeared in E5’s top 20 for 8,939 questions. A separate [sample](../sample.py) of 100 BGE first neighbors yielded zero direct equivalents on review.
-3. **Evidence extraction.** [evidence.py](../evidence.py) joined contexts and labels by split, dataset and row. It merged overlapping or adjoining spans and concatenated selected text in passage order. Two empty QASPER spans were discarded. The 316,819 passage references yielded 205,331 distinct KEEP excerpts after whitespace normalization.
-4. **Evidence retrieval.** [passage_search.py](../passage_search.py) embedded the excerpts and test passages with BGE-M3 and retained the five closest excerpts per passage. Mean nearest cosine was 0.583671 for relevant passages and 0.584921 for distractors.
-5. **Joint matching.** [exposure.py](../exposure.py) linked each excerpt back to all training question groups containing it. A match requires a shared training question group between the question search and the passage search. The strict screen used rank one in both searches, without a cosine threshold. The broader screen used 20 questions and five excerpts.
+1. **Lexical scan.** [experiments/audit.py](../experiments/audit.py) lowercased questions and joined Unicode word tokens with spaces. It found 136,977 unique training questions and zero exact evaluation question matches. [experiments/lexical.py](../experiments/lexical.py) reproduced the [author’s scope](https://github.com/wiiiktor/chopper_demo/blob/1926ace00d4e20b04994b1ac3acf933948e4ef2c/scripts/rr/mteb_submission/leak_check.py) using stages 1 and 3, then included stage 2. A hit requires a contiguous word 8-gram. For passages of four to seven words the whole passage must match. Three shorter distractors were skipped.
+2. **Question retrieval.** [experiments/semantic.py](../experiments/semantic.py) independently embedded both sets of questions with multilingual E5-small and BGE-M3. Exact inner-product search over normalized vectors retained 20 neighbors per test question. The encoders agreed on the first neighbor for 2,913 questions. BGE’s first neighbor appeared in E5’s top 20 for 8,939 questions. A separate [sample](../experiments/sample.py) of 100 BGE first neighbors yielded zero direct equivalents on review.
+3. **Evidence extraction.** [experiments/evidence.py](../experiments/evidence.py) joined contexts and labels by split, dataset and row. It merged overlapping or adjoining spans and concatenated selected text in passage order. Two empty QASPER spans were discarded. The 316,819 passage references yielded 205,331 distinct KEEP excerpts after whitespace normalization.
+4. **Evidence retrieval.** [experiments/passage_search.py](../experiments/passage_search.py) embedded the excerpts and test passages with BGE-M3 and retained the five closest excerpts per passage. Mean nearest cosine was 0.583671 for relevant passages and 0.584921 for distractors.
+5. **Joint matching.** [experiments/exposure.py](../experiments/exposure.py) linked each excerpt back to all training question groups containing it. A match requires a shared training question group between the question search and the passage search. The strict screen used rank one in both searches, without a cosine threshold. The broader screen used 20 questions and five excerpts.
 
 | Check | Relevant passages out of 24,000 | Distractors out of 192,000 |
 |---|---:|---:|
@@ -42,7 +42,7 @@ Counts refer to distinct test passage records. A passage can have several matchi
 
 ## Adjudication and translations
 
-[Source preparation](../judge.py) selected the first linked source row when several rows supplied the same question group and excerpt. This happened for 244 of 929 pairs. The [OpenRouter judge](../judge_openrouter.py) used `openai/gpt-6-luna`, low reasoning, 15 concurrent requests and structured JSON. It received the two questions, the evaluation passage, the training answer and the KEEP excerpt. Scores, ranks and check status were withheld.
+[Source preparation](../experiments/judge.py) selected the first linked source row when several rows supplied the same question group and excerpt. This happened for 244 of 929 pairs. The [OpenRouter judge](../scripts/judge_openrouter.py) used `openai/gpt-6-luna`, low reasoning, 15 concurrent requests and structured JSON. It received the two questions, the evaluation passage, the training answer and the KEEP excerpt. Scores, ranks and check status were withheld.
 
 | Luna label | Strict pairs | Different question languages |
 |---|---:|---:|
@@ -60,7 +60,7 @@ Luna translated the non-English text in 60 pairs. English training questions som
 
 ## Matched SQuAD comparison
 
-[control.py](../control.py) compared 8,088 English Wikipedia single-hop training examples with 8,088 SQuAD v1.1 examples. It matched opening question word category, question length in four-word bins and evidence length in ten-word bins. Each example contributed one question and one excerpt. Exact normalized training questions and excerpts were excluded from the SQuAD pool. Both searches were rerun against the smaller banks.
+[experiments/control.py](../experiments/control.py) compared 8,088 English Wikipedia single-hop training examples with 8,088 SQuAD v1.1 examples. It matched opening question word category, question length in four-word bins and evidence length in ten-word bins. Each example contributed one question and one excerpt. Exact normalized training questions and excerpts were excluded from the SQuAD pool. Both searches were rerun against the smaller banks.
 
 | Search | Chopper relevant / distractor | SQuAD relevant / distractor | Difference of gaps, percentage points (95% interval) |
 |---|---:|---:|---:|
@@ -71,5 +71,5 @@ For each query, subtract the mean hit indicator of its eight distractors from th
 
 ## Runs excluded from the report
 
-- E5-small completed question retrieval and input-length measurement. Its CPU passage encoding was interrupted. There are no E5 passage retrieval or [sensitivity](../sensitivity.py) results in the report.
+- E5-small completed question retrieval and input-length measurement. Its CPU passage encoding was interrupted. There are no E5 passage retrieval or [sensitivity](../experiments/sensitivity.py) results in the report.
 - An earlier Qwen3-4B-Instruct-2507 judging pass ran locally. Its verdicts were removed before Luna adjudication.

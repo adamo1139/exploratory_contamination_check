@@ -1,0 +1,7 @@
+language	query_id	train_id	english	shared_detail
+nl	test_query979	22146	What do silkworm caterpillars eat?	Both passages specify white mulberry leaves.
+sr	test_query1389	23153	Which artificial lake was formed after the Aswan Dam was built?	Both identify Lake Nasser.
+cs	test_query1071	22163	When did the GDR reunify with the Federal Republic of Germany?	The training question asks for the year. Both passages give 3 October 1990.
+no	test_query1240	8947	What was the name of the city built for the Hoover Dam construction workers?	Both passages identify Boulder City.
+it	test_query1380	7566	Which country was the first to introduce universal suffrage for women?	Both passages identify New Zealand in 1893.
+fa	test_query1485	25936	What is the capital of Kuwait?	Both passages identify Kuwait City.

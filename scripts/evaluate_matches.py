@@ -68,11 +68,11 @@ def main():
     directory = output_dir(args.root, args.model)
     path = directory / 'progress.sqlite'
     if not path.is_file():
-        parser.error('Missing judgments. Run judge_pairs.py first.')
+        parser.error('Missing judgments. Run scripts/judge_pairs.py first.')
     with sqlite3.connect(path.resolve().as_uri() + '?mode=ro', uri=True) as db:
         done = dict(db.execute('SELECT key,label FROM verdicts'))
     if next(pending(args.root, args.model, done), None) is not None:
-        parser.error('Incomplete judgments. Resume judge_pairs.py before evaluation.')
+        parser.error('Incomplete judgments. Resume scripts/judge_pairs.py before evaluation.')
     export(args.root, directory, args.model, done)
     print('Reports saved in', directory)
 

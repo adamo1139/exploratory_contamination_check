@@ -6,6 +6,8 @@ Across **41,276 evaluation questions**, the review identified **178 with an equi
 
 A separate [passage scan](#passage-overlap-in-english-hotpotqa) found that **604 of 1,000 English HotpotQA questions (60.4%)** have at least one relevant passage that also appears in training after text normalization. The question and passage counts can overlap.
 
+[Reproduce the audit](REPRODUCING.md) · [Planned retraining experiment](docs/retraining.md)
+
 ## What counts as a question match?
 
 One [RuBQ question](docs/rubq/matches.md) illustrates both kinds of overlap. The Russian question *Столицей какой страны является Баку?* asks *Baku is the capital of which country?* Two English training questions matched it.
@@ -88,7 +90,7 @@ We compared complete passages marked relevant in the [MTEB HotpotQAHardNegatives
 
 Each row includes the stricter matches above it. At the normalized threshold, 388 questions had one matching passage and 216 had two. Excluding every question with at least one such match would leave **396 of 1,000 questions**. Of the 47 questions flagged in the [question review](docs/mteb_review/shortlist.csv), 45 also had a normalized passage match. Combining both checks gives **606 distinct questions (60.6%)**.
 
-These counts cover relevant passages only. The [broader scan](docs/passages.md#all-published-candidates) also checks negative and unjudged candidates, paraphrases and translations. Its results are pending. To reproduce the table, run [compare_passage_bodies.py](compare_passage_bodies.py) on the positive inventory and count distinct `evaluation_text` values per `qid` in `body_matches.csv` for `HotpotQAHardNegatives`.
+These counts cover relevant passages only. The [broader scan](docs/passages.md#all-published-candidates) also checks negative and unjudged candidates, paraphrases and translations. Its results are pending. To reproduce the table, run [scripts/compare_passage_bodies.py](scripts/compare_passage_bodies.py) on the positive inventory and count distinct `evaluation_text` values per `qid` in `body_matches.csv` for `HotpotQAHardNegatives`.
 
 Earlier work examined [memorization on HotpotQA](https://aclanthology.org/2025.findings-emnlp.993/) and [5-gram overlap between training and evaluation contexts](https://aclanthology.org/2026.findings-acl.696.pdf#page=21). A separate comparison with the official HotpotQA training split would show how much of the overlap already exists in the source dataset.
 

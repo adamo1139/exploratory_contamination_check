@@ -242,7 +242,7 @@ def main():
                 else [args.base_url.rstrip('/')]
             )
             submit(islice(tasks, args.limit), db, bases, args.model, args.workers)
-            print('Saved judgments. Run evaluate_matches.py after all requests finish.')
+            print('Saved judgments. Run scripts/evaluate_matches.py after all requests finish.')
 
 
 if __name__ == '__main__':

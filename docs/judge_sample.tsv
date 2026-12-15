@@ -1,0 +1,61 @@
+language	query_id	train_id	assessment	note
+fa	test_query1070	115975	different	Former use of Qeytarieh vs irrigation in an oasis town.
+bn	test_query1015	135639	different	Leadership of a satra vs the head of the Latin Church.
+it	test_query118	120071	different	A jinn in a Michael Ende story vs a character by Jill Thompson.
+de	test_query1341	92521	different	A biography of Joan I vs identifying a mother-in-law.
+it	test_query1152	53003	different	Location of Van Gogh's inn vs the death place of the painter of his portrait. The training excerpt identifies Gauguin.
+nl	test_query153	118435	different	Duties of a church official vs naming a clerical office.
+pt	test_query216	23602	different	Perispirit vs Richet's term for ectoplasm.
+fa	test_query536	37513	different	Jay-Z vs Peter Criss.
+nl	test_query427	24741	different	Consequences of Prohibition vs what was repealed.
+pt	test_query206	135282	different	Priscilla Rich vs a role in Prisoner.
+bn	test_query1229	130267	different	Tikrit vs Afmadow.
+sr	test_query1035	73798	different	Different actors and series.
+da	test_query1230	115598	different	Lupus Guerre vs an Austrian bailiff.
+bn	test_query41	127025	different	Party founding vs registration date.
+nl	test_query1001	3247	different	Tripartite Pact and its signatories vs the Molotov–Ribbentrop Pact.
+de	test_query852	21656	different	Capgras syndrome vs Lima syndrome.
+bn	test_query484	66528	different	Moushumi vs the spouse of Rajesh Khanna.
+nl	test_query554	16942	different	Belgrade Theatre in Coventry vs Russian Army Theatre.
+en	test_query411	37750	different	Samut Prakan vs Three Mile Island.
+bg	test_query1003	134415	different	Atanas Dushkov vs a founder of Sovremenost.
+de	test_query471	90616	same	Both ask for Prince's father. The training excerpt connects When Doves Cry to Prince Rogers Nelson.
+sr	test_query83	4283	different	Highest point vs tallest structure.
+nl	test_query1124	25855	different	Dutch political concept attributed to Crince le Roy vs the English Fourth Estate.
+sr	test_query1281	123457	shared_answer	Both passages identify Tantamani. Ruling Egypt and being buried at El-Kurru are different clues.
+bn	test_query807	131438	different	Badkulla vs Kakowal.
+pt	test_query930	69337	different	Acquisition date of a ship vs original name of a different ship.
+nl	test_query305	116282	different	Why practice a salute vs whose bust was copied.
+no	test_query668	122860	different	Schlägergården vs a house in Gothenburg.
+sv	test_query720	42327	different	Cementa vs the company in the Rheinmetall excerpt.
+sr	test_query890	26055	different	Brahma's associated quality vs his origin in Vishnu's body.
+fi	test_query1108	23539	shared_answer	Horse breed origin vs identifying a Rhône delta region. Both point to Camargue.
+sv	test_query432	21863	different	Klådda vs German rye bread.
+hi	test_query1480	97419	different	Khemchand vs Boro Maa.
+no	test_query223	22625	different	Reunion date of Mods vs naming a group missing Jerry Dammers.
+bn	test_query1443	122330	different	Murshidabad vs Polan Rural District.
+hi	test_query851	7755	related	Define a theodolite vs name the instrument from a description.
+fa	test_query536	1431	different	Jay-Z vs Azealia Banks.
+sr	test_query1013	72046	different	Oyama vs Otello Bignami.
+en	test_query463	133441	different	ABBA's US number one vs a song topping charts in 51 countries in 1974.
+bg	test_query1496	131471	different	A site in Chernolik vs a church in Krohulets.
+nl	test_query161	123759	different	Halle Gate vs a project in Jerusalem.
+bg	test_query1406	135127	different	Location of a Soviet camp vs name of an East German military prison.
+ro	test_query854	22172	different	Lilaea vs the nymph who loved Narcissus.
+no	test_query377	92088	different	Johanne Heyerdahl vs Tancred Ibsen.
+cs	test_query1289	51734	different	Types of Pistacia vs a vegetation formation.
+de	test_query707	26140	different	Start of navigability on the Drava vs naming the Danube.
+sr	test_query11	23207	related	Define omertà according to Cutrera vs name a code from a definition.
+hi	test_query1174	86177	different	A prayer's beneficiary vs a paternal grandfather.
+fi	test_query518	25030	different	Meaning of a Finnish expression vs identifying pleats.
+ro	test_query409	110446	different	First philately magazine and date vs a political humor magazine.
+bn	test_query1425	8900	different	Who led the Derg vs which country the listed leaders governed.
+no	test_query424	7129	different	Official name of a state vs its capital.
+hi	test_query609	70281	different	When a festival occurs in Tigri vs which festival occurs in Bargarh.
+fa	test_query1263	2664	different	A Persian musical form vs the term for lowering pitch.
+bn	test_query357	22394	different	Definition of fraud vs identifying shoplifting from slang.
+sv	test_query557	129946	different	Norrland Dragoon Regiment vs the Coastal Fleet.
+fi	test_query1392	51792	different	Women's doubles luge vs skeleton.
+nl	test_query1258	23701	different	Meaning of the verses in Islamic tradition vs identifying a novel.
+da	test_query1334	36686	different	Sociolinguistics vs modern linguistics.
+nl	test_query554	122006	different	Belgrade Theatre vs a theatre where Edward Beetham worked.

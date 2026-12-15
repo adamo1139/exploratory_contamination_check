@@ -14,7 +14,7 @@ From the audit repository root, use a CUDA environment with PyTorch, datasets an
 git clone https://github.com/wiiiktor/chopper_demo.git data/chopper_demo_repo
 git -C data/chopper_demo_repo checkout 0f7880fd82efdb219fff69ae5fb2d3008be16e71
 export PYTHONPATH="$PWD/data/chopper_demo_repo/integrations/chopper-rag:$PYTHONPATH"
-USE_TF=0 python -u rescore_hotpot.py --gpu
+USE_TF=0 python -u scripts/rescore_hotpot.py --gpu
 ```
 
 The scorer writes rankings, flags and per-query scores under `results/hotpot/`. Use `--flags-only` for the exclusion list alone or `--predictions results/hotpot/chopper.json` to rescore a saved run without model inference.

@@ -19,3 +19,9 @@ data/
 .beads-credential-key
 .beads/proxieddb/
 *.gate.lock*
+
+# Local environments and developer tools
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]

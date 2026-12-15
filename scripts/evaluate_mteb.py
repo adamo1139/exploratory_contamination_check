@@ -49,7 +49,7 @@ def evaluate(root):
         writer.writeheader()
         for key, row in j.pairs(root, b.MODEL, b.body):
             if key not in done:
-                raise SystemExit('Incomplete Bison run. Resume judge_bison.py --root results/mteb')
+                raise SystemExit('Incomplete Bison run. Resume scripts/judge_bison.py --root results/mteb')
             seen.add(key)
             reviewed.add((row['language'], row['query_id']))
             task, qid = row['query_id'].split('/', 1)

@@ -303,7 +303,7 @@ def main():
     if model == 'kalm12':
         require_embeddings('qwen8')
     if not Path('results/questions.json').is_file():
-        parser.error('Missing results/questions.json from audit.py')
+        parser.error('Missing results/questions.json from experiments/audit.py')
     if not all((folder / f'{v}.jsonl').exists() for v in LANGS.values()):
         from huggingface_hub import snapshot_download
 

@@ -54,7 +54,7 @@ def signature(texts, n):
 def reuse_plan(source, model, batch, workers, texts, n, old):
     # Reconstruct the historical stripes, including mixed eval/train blocks.
     if not 0 < old <= n:
-        raise ValueError('Missing base_eval_windows. Run prepare_all_passages.py first.')
+        raise ValueError('Missing base_eval_windows. Run scripts/prepare_all_passages.py first.')
     original = texts[:old] + texts[n:]
     with np.load(source / f'{model}.npz') as prev:
         ids, scores = prev['ids'], prev['scores']

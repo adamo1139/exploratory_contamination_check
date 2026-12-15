@@ -13,8 +13,8 @@ cd ~/projects/chopper/exploratory_contamination_check
 source /media/nvme_2tb/chopper/env.sh
 source /media/nvme_2tb/chopper/envs/embedding/bin/activate
 df -h "$CHOPPER_DATA"
-python -u prepare_passages.py
-python embed_passages.py --model qwen8 --check
+python -u scripts/prepare_passages.py
+python scripts/embed_passages.py --model qwen8 --check
 ```
 
 Preparation fetches missing context files from the pinned Chopper training revision, the Wikipedia test files, and MTEB corpus shards. It records source revisions and coverage in `manifest.json`. The original [T2 dev snapshot](https://huggingface.co/datasets/mteb/T2Reranking/tree/01af479ed1dd2399546dc7bcc913f3088eaa2aef) contains queries alone. The script resolves [T2Reranking](https://huggingface.co/datasets/mteb/T2Reranking) again and saves its new revision after verifying alignment. It stops on changed query text, inconsistent qrel IDs or missing selected corpus IDs. Preserve `t2_revision.txt` to repeat the run.
@@ -30,9 +30,9 @@ By default, the scan includes all ten boards and only documents with positive re
 Free the GPUs before each stage. The first command uses one Qwen3 replica per card. The second uses one KaLM replica per GPU pair. Both reuse the pinned question encoder versions with a passage-specific instruction. Model inference and similarity search require CUDA.
 
 ```bash
-python -u embed_passages.py --model qwen8
-python -u embed_passages.py --model kalm12
-python judge_passages.py --preview
+python -u scripts/embed_passages.py --model qwen8
+python -u scripts/embed_passages.py --model kalm12
+python scripts/judge_passages.py --preview
 ```
 
 Replicas pull pending blocks from a shared queue, largest total character count first. Each worker reports global progress for this invocation and its own rows per second. Restarting an older static run redistributes unfinished blocks across all available replicas. Wait for old workers to exit before restarting. A partially computed block starts over.
@@ -48,22 +48,22 @@ cd ~/projects/chopper/exploratory_contamination_check
 source /media/nvme_2tb/chopper/env.sh
 source /media/nvme_2tb/chopper/envs/bison/bin/activate
 ulimit -n 65536
-python -u serve_bison.py
+python -u scripts/serve_bison.py
 ```
 
 Once both replicas are ready, return to the embedding terminal. Start with a pilot and inspect the output before continuing.
 
 ```bash
 ulimit -n 65536
-python -u judge_passages.py --run --limit 500
-python judge_passages.py --export
+python -u scripts/judge_passages.py --run --limit 500
+python scripts/judge_passages.py --export
 ```
 
 To resume and export the complete run, use
 
 ```bash
-python -u judge_passages.py --run
-python judge_passages.py --export
+python -u scripts/judge_passages.py --run
+python scripts/judge_passages.py --export
 ```
 
 The client defaults to 512 concurrent requests across two local servers. Bison estimates the fraction of shared distinct factual claims relative to the larger claim count. Translations and paraphrases count equally. SAME requires at least 90%, PARTIAL covers 20% up to but excluding 90%, and DIFFERENT covers less than 20%. UNCERTAIN covers insufficient context or no claims in either excerpt. For example, four shared claims across excerpts of four and ten claims give 40% (PARTIAL). These percentages describe content overlap. The returned probabilities describe confidence in each label. Treat these labels as candidates for review.
@@ -76,16 +76,16 @@ Use the original completed inventory as a read-only input. This variant makes a 
 
 ```bash
 BODY="$CHOPPER_DATA/passages_body"
-python -u prepare_body_passages.py --root "$BODY"
-python embed_passages.py --root "$BODY" --model qwen8 --check
-python -u embed_passages.py --root "$BODY" --model qwen8 --batch 8
+python -u scripts/prepare_body_passages.py --root "$BODY"
+python scripts/embed_passages.py --root "$BODY" --model qwen8 --check
+python -u scripts/embed_passages.py --root "$BODY" --model qwen8 --batch 8
 ```
 
 Preparation runs once. Resume with just the final command. Use the same root for any later KaLM and Bison stages. The default judge uses both rankings from the same inventory and encoding mode. Use `--qwen-only` for Qwen candidates alone.
 
-The encoder receives plain text on both sides with whitespace collapsed. Training windows start after standalone `<src>…</src>` metadata or a likely title line up to 200 characters on the sources listed in `prepare_body_passages.py`. If a document appears in multiple sources, one titled source is sufficient. There must be a nonempty body. Untagged TriviaQA and web text retain their first line unless the same text also occurs in a titled source. Heading detection is heuristic. The original documents remain in `docs` and `removed_prefix` records skipped byte lengths. Similarity distributions can shift when instructions change.
+The encoder receives plain text on both sides with whitespace collapsed. Training windows start after standalone `<src>…</src>` metadata or a likely title line up to 200 characters on the sources listed in `scripts/prepare_body_passages.py`. If a document appears in multiple sources, one titled source is sufficient. There must be a nonempty body. Untagged TriviaQA and web text retain their first line unless the same text also occurs in a titled source. Heading detection is heuristic. The original documents remain in `docs` and `removed_prefix` records skipped byte lengths. Similarity distributions can shift when instructions change.
 
-For a separate text check, run `python compare_passage_bodies.py` against the original inventory. It tests full texts and removal of one short first line across all sources. The broader rule can remove real content, so inspect the removed line. In `body_summary.csv` the verbatim, normalized and word-token counts are cumulative distinct queries per board and relevance class. Punctuation differences can change meaning. The final column counts normalized matches with the same reviewed training question group. Inspect `body_matches.csv` for source rows and review categories. A matching group alone does not establish KEEP supervision.
+For a separate text check, run `python scripts/compare_passage_bodies.py` against the original inventory. It tests full texts and removal of one short first line across all sources. The broader rule can remove real content, so inspect the removed line. In `body_summary.csv` the verbatim, normalized and word-token counts are cumulative distinct queries per board and relevance class. Punctuation differences can change meaning. The final column counts normalized matches with the same reviewed training question group. Inspect `body_matches.csv` for source rows and review categories. A matching group alone does not establish KEEP supervision.
 
 ## All published candidates
 
@@ -97,8 +97,8 @@ Run in the embedding environment with the cached board data. Preparation reads t
 export BODY="$CHOPPER_DATA/passages_body"
 export ALL="$CHOPPER_DATA/passages_all"
 df -h "$CHOPPER_DATA"
-python -u prepare_all_passages.py --source "$BODY" --root "$ALL"
-python -u compare_passage_bodies.py --root "$ALL"
+python -u scripts/prepare_all_passages.py --source "$BODY" --root "$ALL"
+python -u scripts/compare_passage_bodies.py --root "$ALL"
 ```
 
 Preparation combines the pinned relevance rows with published top-ranked lists where available. It verifies the original positives, checks references against the corpus and stops if a task has no distractors. Candidates without an explicit judgment get a null score. The manifest records coverage per dataset. This scope includes the published candidate pool, which may differ from the passages a particular retriever actually presented to Chopper. The `any` rows in `body_summary.csv` count distinct evaluation questions across all relevance categories.
@@ -106,8 +106,8 @@ Preparation combines the pinned relevance rows with published top-ranked lists w
 Once the original symmetric Qwen run has saved `qwen8.npz`, validate its fingerprint and checkpoint paths before GPU work.
 
 ```bash
-python embed_passages.py --model qwen8 --root "$ALL" --reuse "$BODY" --check
-python -u embed_passages.py --model qwen8 --root "$ALL" --reuse "$BODY" --batch 8
+python scripts/embed_passages.py --model qwen8 --root "$ALL" --reuse "$BODY" --check
+python -u scripts/embed_passages.py --model qwen8 --root "$ALL" --reuse "$BODY" --batch 8
 ```
 
 The incremental run preserves existing rankings, remaps their training window IDs and searches only new evaluation windows against the original training vectors. The defaults assume an original batch of eight with eight Qwen replicas or four KaLM replicas. Override with `--source-batch` and `--source-replicas` if needed. Window IDs belong to one inventory. Do not copy ranking files between roots.
@@ -115,8 +115,8 @@ The incremental run preserves existing rankings, remaps their training window ID
 If KaLM has no completed symmetric run, embed it once on the combined inventory after Qwen finishes. If it already has a completed symmetric run, use the same reuse flags as Qwen.
 
 ```bash
-python -u embed_passages.py --model kalm12 --root "$ALL" --batch 8
-python judge_passages.py --root "$ALL" --preview
+python -u scripts/embed_passages.py --model kalm12 --root "$ALL" --batch 8
+python scripts/judge_passages.py --root "$ALL" --preview
 ```
 
 Use `--root "$ALL"` on all subsequent judging and export commands. The Bison prompt change creates a separate verdict cache. In `queries.csv`, each task, language and question ID appears once. The `any_hit` flag retains the SAME count across all relevance categories. Use `partial_hit` for PARTIAL and `union_hit` for either. A query can have both labels on different pairs. Count partial-only queries with `partial_hit=1` and `any_hit=0`. `pending_global` must be zero for complete coverage. In `boards.csv`, blank relevance denotes unjudged candidates. Deduplicate lexical and semantic matches by task, language and question ID when combining reviews.
@@ -126,7 +126,7 @@ Use `--root "$ALL"` on all subsequent judging and export commands. The Bison pro
 After preparing the combined inventory and finishing the symmetric positive run, use this command in place of the single incremental embedding command.
 
 ```bash
-python -u embed_passages.py --model qwen8 --root "$ALL" --reuse "$BODY" --batch 8 \
+python -u scripts/embed_passages.py --model qwen8 --root "$ALL" --reuse "$BODY" --batch 8 \
     --by-board --first HotpotQAHardNegatives RuBQReranking
 ```
 
@@ -142,16 +142,16 @@ Use a separate directory for Wikipedia and the completed symmetric Qwen run. Pre
 TASK=WikipediaRerankingMultilingual
 BODY="$CHOPPER_DATA/passages_body"
 ALL="$CHOPPER_DATA/passages_wikipedia"
-python -u prepare_all_passages.py --source "$BODY" --root "$ALL" --only "$TASK" &&
-python -u embed_passages.py --model qwen8 --root "$ALL" --reuse "$BODY" --only "$TASK" &&
-python judge_passages.py --root "$ALL" --only "$TASK" --qwen-only --preview
+python -u scripts/prepare_all_passages.py --source "$BODY" --root "$ALL" --only "$TASK" &&
+python -u scripts/embed_passages.py --model qwen8 --root "$ALL" --reuse "$BODY" --only "$TASK" &&
+python scripts/judge_passages.py --root "$ALL" --only "$TASK" --qwen-only --preview
 ```
 
 Start Bison in the serving environment after embedding exits. Once both replicas are healthy, run in the embedding environment.
 
 ```bash
-python -u judge_passages.py --root "$ALL" --only "$TASK" --qwen-only --run --workers 512
-python judge_passages.py --root "$ALL" --only "$TASK" --qwen-only --export
+python -u scripts/judge_passages.py --root "$ALL" --only "$TASK" --qwen-only --run --workers 512
+python scripts/judge_passages.py --root "$ALL" --only "$TASK" --qwen-only --export
 ```
 
 Bison reviews the five nearest training windows per distinct evaluation window, including reused positive windows and new candidates. There is no cosine cutoff. Rankings come from `boards/qwen8/<task>.complete.npz`. The top-one CSV is only a preview. Verdicts are reusable across tasks and encoder selections within the same inventory and judge configuration. Reports under `bison/<fingerprint>/<task>/qwen8/` cover the selected task alone. Repeat the run command to resume. Verify zero pending pairs at export.
