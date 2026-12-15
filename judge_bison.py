@@ -58,13 +58,19 @@ def request(base, model, item):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        '--root',
+        type=Path,
+        default=ROOT,
+        help='Directory containing questions and both top-20 files',
+    )
     parser.add_argument('--preview', action='store_true', help='Count remaining requests offline')
     parser.add_argument('--workers', type=int, default=JUDGE_CONCURRENCY)
     parser.add_argument('--limit', type=int, help='Only process this many pending requests')
     args = parser.parse_args()
     if args.workers < 1 or (args.limit is not None and args.limit < 1):
         parser.error('Workers and limit must be positive')
-    out = directory()
+    out = directory(args.root)
     print('Bison output', out, flush=True)
     out.mkdir(parents=True, exist_ok=True)
     (out / 'request.json').write_text(
@@ -75,7 +81,7 @@ def main():
             'CREATE TABLE IF NOT EXISTS verdicts (key TEXT PRIMARY KEY, label TEXT NOT NULL)'
         )
         done = {k for k, in db.execute('select key from verdicts')}
-        tasks = j.pending(ROOT, MODEL, done, body)
+        tasks = j.pending(args.root, MODEL, done, body)
         if args.preview:
             print('Unique pending Bison requests:', sum(1 for _ in tasks))
             return
