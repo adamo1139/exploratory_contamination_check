@@ -1,4 +1,10 @@
-# Cross-language and semantic contamination in WikipediaRerankingMultilingual
+# Cross-language and semantic contamination in Chopper evaluation sets
+
+## RuBQReranking
+
+The [preliminary RuBQ review](docs/rubq/README.md) identified **139 of 1,551 evaluation questions (8.96%)** with training overlap. Equivalent questions account for 89 (5.74%). Shared facts add 50 more. [View all 199 matching pairs](docs/rubq/matches.md).
+
+## WikipediaRerankingMultilingual
 
 An independent embedding-based review identified **137 matching pairs across 110 of 24,000 evaluation questions (0.46%)** in [WikipediaRerankingMultilingual](https://huggingface.co/datasets/mteb/WikipediaRerankingMultilingual) and the [published training data](https://huggingface.co/datasets/wiiiktor/chopper_demo) for [Chopper 0.31B](https://huggingface.co/wiiiktor/chopper-0.31B).
 
@@ -14,7 +20,7 @@ Two evaluation questions appear in both categories. The initial review covered 4
 
 The examples below come from the [earlier Luna screening](matches.md), which includes original passages and English translations.
 
-## Same question across languages
+### Same question across languages
 
 | Evaluation question and English translation | Training question | Shared fact |
 |---|---|---|
@@ -24,14 +30,14 @@ The examples below come from the [earlier Luna screening](matches.md), which inc
 | [German · test_query1264](matches.md#pair-1)<br>Wer hält den aktuellen Weltrekord im Dreisprung?<br><br>*Who holds the current world record in the triple jump?* | Who is a former British triple jumper who held the Olympic, Commonwealth, European and World records, and has held the world record in the event since 1995? | Both passages identify **Jonathan Edwards** as the triple jump world record holder. |
 | [Italian · test_query1380](matches.md#pair-67)<br>Quale paese è stato il primo a introdurre il suffragio universale per le donne?<br><br>*Which country was the first to introduce universal suffrage for women?* | Which country was the first to give women the vote? | Both passages identify **New Zealand** and give the year **1893**. |
 
-## The evaluation answer is an intermediate step in training
+### The evaluation answer is an intermediate step in training
 
 | Evaluation question and English translation | Training question | Shared fact |
 |---|---|---|
 | [Dutch · test_query462](matches.md#pair-68)<br>Wie was de eerste gymnast die een perfecte "tien" behaalde op de Olympische Spelen?<br><br>*Who was the first gymnast to score a perfect "ten" at the Olympic Games?* | Who was the husband of the first olympic gymnast to be awarded a perfect score of 10.0? | The training passage identifies **Nadia Comăneci** as the first gymnast to score a perfect ten. The training answer is her husband, Bart Conner. |
 | [Romanian · test_query511](matches.md#pair-14)<br>Cine a publicat lucrarea "Originea speciilor" în 1859?<br><br>*Who published the work "On the Origin of Species" in 1859?* | Where was the author of On the Origin of Species educated? | The training passage identifies **Charles Darwin** as the author. The training answer is the University of Edinburgh. |
 
-## Different questions with shared evidence
+### Different questions with shared evidence
 
 | Evaluation question and English translation | Training question | Shared fact |
 |---|---|---|

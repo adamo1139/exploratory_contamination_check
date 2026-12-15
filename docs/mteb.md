@@ -14,7 +14,9 @@ The [Chopper repository](https://github.com/wiiiktor/chopper_demo) reports seven
 | [HotpotQAHardNegatives](https://huggingface.co/datasets/mteb/HotpotQA_test_top_250_only_w_correct-v2) | English | test |
 | [HotpotQA-PLHardNegatives](https://huggingface.co/datasets/mteb/HotpotQA-PLHardNegatives) | Polish | test |
 
-## 1. Prepare while Wikipedia judging continues
+[RuBQ results and review decisions](rubq/README.md) · [Side-by-side matches](rubq/matches.md)
+
+## 1. Prepare the query sets
 
 In a separate embedding terminal, use the same environment variables and original `results/questions.json` as the Wikipedia run.
 
