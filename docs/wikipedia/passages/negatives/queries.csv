@@ -1,0 +1,2573 @@
+lang,qid,complete,raw,selected,retained,same,partial,uncertain,best_rank,retained_ids
+bg,test_query0,1,2,0,0,0,0,0,,
+bg,test_query1,1,8,5,5,0,5,0,1,negative_test_query1_00001 negative_test_query1_00002 negative_test_query1_00003 negative_test_query1_00004 negative_test_query1_00006
+bg,test_query10,1,0,0,0,0,0,0,,
+bg,test_query100,1,1,1,1,0,1,0,3,negative_test_query100_00007
+bg,test_query1000,1,0,0,0,0,0,0,,
+bg,test_query1001,1,5,2,2,0,2,0,2,negative_test_query1001_00000 negative_test_query1001_00007
+bg,test_query1002,1,0,0,0,0,0,0,,
+bg,test_query1003,1,0,0,0,0,0,0,,
+bg,test_query1004,1,1,1,0,0,0,1,,
+bg,test_query1005,1,1,1,1,0,1,0,1,negative_test_query1005_00005
+bg,test_query1006,1,0,0,0,0,0,0,,
+bg,test_query1007,1,0,0,0,0,0,0,,
+bg,test_query1008,1,2,1,1,0,1,0,1,negative_test_query1008_00004
+bg,test_query1009,1,1,0,0,0,0,0,,
+bg,test_query101,1,7,4,4,0,4,0,1,negative_test_query101_00000 negative_test_query101_00002 negative_test_query101_00004 negative_test_query101_00007
+bg,test_query1010,1,2,1,1,0,1,0,4,negative_test_query1010_00004
+bg,test_query1011,1,0,0,0,0,0,0,,
+bg,test_query1012,1,1,1,0,0,0,0,,
+bg,test_query1013,1,2,2,2,0,2,0,1,negative_test_query1013_00006 negative_test_query1013_00007
+bg,test_query1014,1,3,2,2,0,2,0,1,negative_test_query1014_00002 negative_test_query1014_00006
+bg,test_query1015,1,2,0,0,0,0,0,,
+bg,test_query1016,1,3,1,1,0,1,0,5,negative_test_query1016_00006
+bg,test_query1017,1,3,1,1,0,1,0,2,negative_test_query1017_00003
+bg,test_query1018,1,2,0,0,0,0,0,,
+bg,test_query1019,1,2,0,0,0,0,0,,
+bg,test_query102,1,2,1,0,0,0,1,,
+bg,test_query1020,1,1,1,1,0,1,0,1,negative_test_query1020_00006
+bg,test_query1021,1,6,5,5,0,5,0,1,negative_test_query1021_00000 negative_test_query1021_00002 negative_test_query1021_00003 negative_test_query1021_00004 negative_test_query1021_00007
+bg,test_query1022,1,2,0,0,0,0,0,,
+bg,test_query1023,1,1,1,0,0,0,0,,
+bg,test_query1024,1,0,0,0,0,0,0,,
+bg,test_query1025,1,1,0,0,0,0,0,,
+bg,test_query1026,1,2,0,0,0,0,0,,
+bg,test_query1027,1,3,0,0,0,0,0,,
+bg,test_query1028,1,1,1,1,0,1,0,1,negative_test_query1028_00005
+bg,test_query1029,1,0,0,0,0,0,0,,
+bg,test_query103,1,0,0,0,0,0,0,,
+bg,test_query1030,1,7,4,4,0,4,0,1,negative_test_query1030_00002 negative_test_query1030_00003 negative_test_query1030_00005 negative_test_query1030_00006
+bg,test_query1031,1,1,0,0,0,0,0,,
+bg,test_query1032,1,2,2,2,1,1,0,1,negative_test_query1032_00000 negative_test_query1032_00007
+bg,test_query1033,1,2,0,0,0,0,0,,
+bg,test_query1034,1,8,4,4,1,3,0,1,negative_test_query1034_00002 negative_test_query1034_00005 negative_test_query1034_00006 negative_test_query1034_00007
+bg,test_query1035,1,1,1,1,0,1,0,3,negative_test_query1035_00004
+bg,test_query1036,1,0,0,0,0,0,0,,
+bg,test_query1037,1,5,4,4,0,4,0,1,negative_test_query1037_00000 negative_test_query1037_00002 negative_test_query1037_00003 negative_test_query1037_00004
+bg,test_query1038,1,0,0,0,0,0,0,,
+bg,test_query1039,1,5,2,2,0,2,0,1,negative_test_query1039_00000 negative_test_query1039_00001
+bg,test_query104,1,3,0,0,0,0,0,,
+bg,test_query1040,1,1,0,0,0,0,0,,
+bg,test_query1041,1,2,1,1,0,1,0,1,negative_test_query1041_00004
+bg,test_query1042,1,2,0,0,0,0,0,,
+bg,test_query1043,1,3,1,0,0,0,0,,
+bg,test_query1044,1,5,4,4,0,4,0,1,negative_test_query1044_00001 negative_test_query1044_00002 negative_test_query1044_00003 negative_test_query1044_00005
+bg,test_query1045,1,3,0,0,0,0,0,,
+bg,test_query1046,1,5,5,5,0,5,0,1,negative_test_query1046_00000 negative_test_query1046_00001 negative_test_query1046_00003 negative_test_query1046_00006 negative_test_query1046_00007
+bg,test_query1047,1,3,1,1,0,1,0,1,negative_test_query1047_00001
+bg,test_query1048,1,0,0,0,0,0,0,,
+bg,test_query1049,1,1,0,0,0,0,0,,
+bg,test_query105,1,4,2,2,0,2,0,1,negative_test_query105_00000 negative_test_query105_00001
+bg,test_query1050,1,1,0,0,0,0,0,,
+bg,test_query1051,1,3,1,1,0,1,0,2,negative_test_query1051_00003
+bg,test_query1052,1,2,1,1,0,1,0,1,negative_test_query1052_00002
+bg,test_query1053,1,3,3,3,0,3,0,1,negative_test_query1053_00001 negative_test_query1053_00003 negative_test_query1053_00007
+bg,test_query1054,1,2,0,0,0,0,0,,
+bg,test_query1055,1,1,0,0,0,0,0,,
+bg,test_query1056,1,7,4,4,0,4,0,1,negative_test_query1056_00002 negative_test_query1056_00003 negative_test_query1056_00004 negative_test_query1056_00006
+bg,test_query1057,1,4,0,0,0,0,0,,
+bg,test_query1058,1,0,0,0,0,0,0,,
+bg,test_query1059,1,3,3,3,0,3,0,1,negative_test_query1059_00000 negative_test_query1059_00004 negative_test_query1059_00006
+bg,test_query106,1,7,6,6,0,6,0,1,negative_test_query106_00000 negative_test_query106_00001 negative_test_query106_00002 negative_test_query106_00003 negative_test_query106_00004 negative_test_query106_00005
+bg,test_query1060,1,2,0,0,0,0,0,,
+bg,test_query1061,1,6,4,4,0,4,0,1,negative_test_query1061_00002 negative_test_query1061_00004 negative_test_query1061_00006 negative_test_query1061_00007
+bg,test_query1062,1,5,3,3,0,3,0,1,negative_test_query1062_00002 negative_test_query1062_00003 negative_test_query1062_00004
+bg,test_query1063,1,3,2,2,1,1,0,1,negative_test_query1063_00001 negative_test_query1063_00004
+bg,test_query1064,1,0,0,0,0,0,0,,
+bg,test_query1065,1,5,1,1,0,1,0,4,negative_test_query1065_00001
+bg,test_query1066,1,2,0,0,0,0,0,,
+bg,test_query1067,1,6,1,1,0,1,0,1,negative_test_query1067_00007
+bg,test_query1068,1,7,2,2,0,2,0,1,negative_test_query1068_00004 negative_test_query1068_00005
+bg,test_query1069,1,1,1,1,0,1,0,1,negative_test_query1069_00000
+bg,test_query107,1,2,0,0,0,0,0,,
+bg,test_query1070,1,0,0,0,0,0,0,,
+bg,test_query1071,1,0,0,0,0,0,0,,
+bg,test_query1072,1,4,3,3,0,3,0,1,negative_test_query1072_00000 negative_test_query1072_00003 negative_test_query1072_00004
+bg,test_query1073,1,2,1,1,0,1,0,1,negative_test_query1073_00000
+bg,test_query1074,1,0,0,0,0,0,0,,
+bg,test_query1075,1,4,1,1,0,1,0,1,negative_test_query1075_00006
+bg,test_query1076,1,1,0,0,0,0,0,,
+bg,test_query1077,1,3,2,2,0,2,0,2,negative_test_query1077_00003 negative_test_query1077_00004
+bg,test_query1078,1,4,0,0,0,0,0,,
+bg,test_query1079,1,0,0,0,0,0,0,,
+bg,test_query108,1,5,1,1,0,1,0,1,negative_test_query108_00002
+bg,test_query1080,1,8,8,8,0,8,0,1,negative_test_query1080_00000 negative_test_query1080_00001 negative_test_query1080_00002 negative_test_query1080_00003 negative_test_query1080_00004 negative_test_query1080_00005 negative_test_query1080_00006 negative_test_query1080_00007
+bg,test_query1081,1,2,0,0,0,0,0,,
+bg,test_query1082,1,4,4,4,0,4,0,1,negative_test_query1082_00000 negative_test_query1082_00001 negative_test_query1082_00002 negative_test_query1082_00005
+bg,test_query1083,1,1,0,0,0,0,0,,
+bg,test_query1084,1,1,1,1,0,1,0,1,negative_test_query1084_00007
+bg,test_query1085,1,0,0,0,0,0,0,,
+bg,test_query1086,1,5,4,3,0,3,0,1,negative_test_query1086_00000 negative_test_query1086_00001 negative_test_query1086_00003
+bg,test_query1087,1,2,2,1,0,1,0,1,negative_test_query1087_00007
+bg,test_query1088,1,5,4,4,0,4,0,1,negative_test_query1088_00000 negative_test_query1088_00001 negative_test_query1088_00003 negative_test_query1088_00005
+bg,test_query1089,1,2,0,0,0,0,0,,
+bg,test_query109,1,2,1,0,0,0,1,,
+bg,test_query1090,1,3,0,0,0,0,0,,
+bg,test_query1091,1,6,1,1,0,1,0,1,negative_test_query1091_00005
+bg,test_query1092,1,6,4,4,0,4,0,1,negative_test_query1092_00000 negative_test_query1092_00001 negative_test_query1092_00004 negative_test_query1092_00005
+bg,test_query1093,1,7,5,5,0,5,0,1,negative_test_query1093_00002 negative_test_query1093_00003 negative_test_query1093_00005 negative_test_query1093_00006 negative_test_query1093_00007
+bg,test_query1094,1,0,0,0,0,0,0,,
+bg,test_query1095,1,7,3,3,0,3,0,1,negative_test_query1095_00001 negative_test_query1095_00002 negative_test_query1095_00007
+bg,test_query1096,1,1,0,0,0,0,0,,
+bg,test_query1097,1,5,3,2,0,2,0,1,negative_test_query1097_00002 negative_test_query1097_00003
+bg,test_query1098,1,6,5,5,0,5,0,1,negative_test_query1098_00001 negative_test_query1098_00002 negative_test_query1098_00003 negative_test_query1098_00005 negative_test_query1098_00006
+bg,test_query1099,1,3,1,1,0,1,0,1,negative_test_query1099_00000
+bg,test_query11,1,2,0,0,0,0,0,,
+bg,test_query110,1,4,1,0,0,0,0,,
+bg,test_query1100,1,3,1,1,0,1,0,2,negative_test_query1100_00002
+bg,test_query1101,1,4,0,0,0,0,0,,
+bg,test_query1102,1,1,0,0,0,0,0,,
+bg,test_query1103,1,5,2,2,0,2,0,1,negative_test_query1103_00000 negative_test_query1103_00001
+bg,test_query1104,1,0,0,0,0,0,0,,
+bg,test_query1105,1,1,0,0,0,0,0,,
+bg,test_query1106,1,4,3,3,0,3,0,1,negative_test_query1106_00000 negative_test_query1106_00001 negative_test_query1106_00007
+bg,test_query1107,1,3,1,1,0,1,0,2,negative_test_query1107_00000
+bg,test_query1108,1,3,1,1,0,1,0,1,negative_test_query1108_00003
+bg,test_query1109,1,4,2,1,0,1,1,2,negative_test_query1109_00000
+bg,test_query111,1,4,2,2,0,2,0,1,negative_test_query111_00004 negative_test_query111_00005
+bg,test_query1110,1,2,0,0,0,0,0,,
+bg,test_query1111,1,5,2,2,0,2,0,1,negative_test_query1111_00000 negative_test_query1111_00001
+bg,test_query1112,1,4,2,2,0,2,0,1,negative_test_query1112_00003 negative_test_query1112_00007
+bg,test_query1113,1,4,3,3,0,3,0,1,negative_test_query1113_00001 negative_test_query1113_00002 negative_test_query1113_00006
+bg,test_query1114,1,6,4,4,1,3,0,1,negative_test_query1114_00000 negative_test_query1114_00001 negative_test_query1114_00004 negative_test_query1114_00005
+bg,test_query1115,1,6,2,2,0,2,0,1,negative_test_query1115_00000 negative_test_query1115_00004
+bg,test_query1116,1,3,1,1,0,1,0,1,negative_test_query1116_00001
+bg,test_query1117,1,2,0,0,0,0,0,,
+bg,test_query1118,1,0,0,0,0,0,0,,
+bg,test_query1119,1,1,0,0,0,0,0,,
+bg,test_query112,1,2,0,0,0,0,0,,
+bg,test_query1120,1,0,0,0,0,0,0,,
+bg,test_query1121,1,1,0,0,0,0,0,,
+bg,test_query1122,1,1,1,1,0,1,0,1,negative_test_query1122_00002
+bg,test_query1123,1,2,0,0,0,0,0,,
+bg,test_query1124,1,2,1,0,0,0,1,,
+bg,test_query1125,1,3,2,2,0,2,0,1,negative_test_query1125_00004 negative_test_query1125_00007
+bg,test_query1126,1,1,0,0,0,0,0,,
+bg,test_query1127,1,4,3,3,0,3,0,1,negative_test_query1127_00000 negative_test_query1127_00001 negative_test_query1127_00004
+bg,test_query1128,1,1,1,1,0,1,0,4,negative_test_query1128_00000
+bg,test_query1129,1,6,2,2,0,2,0,1,negative_test_query1129_00001 negative_test_query1129_00004
+bg,test_query113,1,2,1,0,0,0,0,,
+bg,test_query1130,1,0,0,0,0,0,0,,
+bg,test_query1131,1,0,0,0,0,0,0,,
+bg,test_query1132,1,5,1,1,0,1,0,1,negative_test_query1132_00005
+bg,test_query1133,1,1,0,0,0,0,0,,
+bg,test_query1134,1,0,0,0,0,0,0,,
+bg,test_query1135,1,3,1,1,0,1,0,1,negative_test_query1135_00002
+bg,test_query1136,1,0,0,0,0,0,0,,
+bg,test_query1137,1,0,0,0,0,0,0,,
+bg,test_query1138,1,0,0,0,0,0,0,,
+bg,test_query1139,1,3,0,0,0,0,0,,
+bg,test_query114,1,5,4,4,0,4,0,1,negative_test_query114_00000 negative_test_query114_00001 negative_test_query114_00003 negative_test_query114_00007
+bg,test_query1140,1,2,0,0,0,0,0,,
+bg,test_query1141,1,1,1,1,0,1,0,1,negative_test_query1141_00007
+bg,test_query1142,1,0,0,0,0,0,0,,
+bg,test_query1143,1,1,0,0,0,0,0,,
+bg,test_query1144,1,3,0,0,0,0,0,,
+bg,test_query1145,1,1,0,0,0,0,0,,
+bg,test_query1146,1,1,0,0,0,0,0,,
+bg,test_query1147,1,2,0,0,0,0,0,,
+bg,test_query1148,1,5,4,4,0,4,0,1,negative_test_query1148_00000 negative_test_query1148_00001 negative_test_query1148_00004 negative_test_query1148_00006
+bg,test_query1149,1,2,2,2,0,2,0,1,negative_test_query1149_00000 negative_test_query1149_00002
+bg,test_query115,1,4,0,0,0,0,0,,
+bg,test_query1150,1,2,1,1,0,1,0,1,negative_test_query1150_00002
+bg,test_query1151,1,0,0,0,0,0,0,,
+bg,test_query1152,1,7,4,4,0,4,0,1,negative_test_query1152_00000 negative_test_query1152_00002 negative_test_query1152_00005 negative_test_query1152_00006
+bg,test_query1153,1,1,0,0,0,0,0,,
+bg,test_query1154,1,2,0,0,0,0,0,,
+bg,test_query1155,1,0,0,0,0,0,0,,
+bg,test_query1156,1,0,0,0,0,0,0,,
+bg,test_query1157,1,1,1,1,0,1,0,2,negative_test_query1157_00001
+bg,test_query1158,1,2,0,0,0,0,0,,
+bg,test_query1159,1,5,0,0,0,0,0,,
+bg,test_query116,1,3,2,2,0,2,0,1,negative_test_query116_00003 negative_test_query116_00005
+bg,test_query1160,1,0,0,0,0,0,0,,
+bg,test_query1161,1,0,0,0,0,0,0,,
+bg,test_query1162,1,1,0,0,0,0,0,,
+bg,test_query1163,1,6,3,3,0,3,0,1,negative_test_query1163_00000 negative_test_query1163_00003 negative_test_query1163_00006
+bg,test_query1164,1,4,3,3,0,3,0,1,negative_test_query1164_00000 negative_test_query1164_00003 negative_test_query1164_00005
+bg,test_query1165,1,1,0,0,0,0,0,,
+bg,test_query1166,1,3,0,0,0,0,0,,
+bg,test_query1167,1,1,0,0,0,0,0,,
+bg,test_query1168,1,4,3,3,0,3,0,1,negative_test_query1168_00001 negative_test_query1168_00004 negative_test_query1168_00006
+bg,test_query1169,1,0,0,0,0,0,0,,
+bg,test_query117,1,0,0,0,0,0,0,,
+bg,test_query1170,1,2,2,2,0,2,0,1,negative_test_query1170_00001 negative_test_query1170_00002
+bg,test_query1171,1,0,0,0,0,0,0,,
+bg,test_query1172,1,1,1,0,0,0,0,,
+bg,test_query1173,1,3,0,0,0,0,0,,
+bg,test_query1174,1,1,0,0,0,0,0,,
+bg,test_query1175,1,1,0,0,0,0,0,,
+bg,test_query1176,1,2,0,0,0,0,0,,
+bg,test_query1177,1,2,0,0,0,0,0,,
+bg,test_query1178,1,5,2,0,0,0,0,,
+bg,test_query1179,1,2,0,0,0,0,0,,
+bg,test_query118,1,5,2,2,0,2,0,1,negative_test_query118_00000 negative_test_query118_00001
+bg,test_query1180,1,0,0,0,0,0,0,,
+bg,test_query1181,1,1,0,0,0,0,0,,
+bg,test_query1182,1,2,0,0,0,0,0,,
+bg,test_query1183,1,4,3,3,0,3,0,1,negative_test_query1183_00001 negative_test_query1183_00003 negative_test_query1183_00004
+bg,test_query1184,1,1,0,0,0,0,0,,
+bg,test_query1185,1,0,0,0,0,0,0,,
+bg,test_query1186,1,1,0,0,0,0,0,,
+bg,test_query1187,1,0,0,0,0,0,0,,
+bg,test_query1188,1,1,0,0,0,0,0,,
+bg,test_query1189,1,6,1,1,0,1,0,2,negative_test_query1189_00003
+bg,test_query119,1,4,1,1,0,1,0,1,negative_test_query119_00005
+bg,test_query1190,1,0,0,0,0,0,0,,
+bg,test_query1191,1,2,2,2,0,2,0,1,negative_test_query1191_00002 negative_test_query1191_00006
+bg,test_query1192,1,1,0,0,0,0,0,,
+bg,test_query1193,1,0,0,0,0,0,0,,
+bg,test_query1194,1,3,1,1,0,1,0,1,negative_test_query1194_00005
+bg,test_query1195,1,3,1,0,0,0,0,,
+bg,test_query1196,1,0,0,0,0,0,0,,
+bg,test_query1197,1,0,0,0,0,0,0,,
+bg,test_query1198,1,0,0,0,0,0,0,,
+bg,test_query1199,1,1,0,0,0,0,0,,
+bg,test_query12,1,8,4,4,0,4,0,1,negative_test_query12_00001 negative_test_query12_00003 negative_test_query12_00006 negative_test_query12_00007
+bg,test_query120,1,4,0,0,0,0,0,,
+bg,test_query1200,1,0,0,0,0,0,0,,
+bg,test_query1201,1,0,0,0,0,0,0,,
+bg,test_query1202,1,1,0,0,0,0,0,,
+bg,test_query1203,1,0,0,0,0,0,0,,
+bg,test_query1204,1,2,0,0,0,0,0,,
+bg,test_query1205,1,1,1,0,0,0,0,,
+bg,test_query1206,1,2,0,0,0,0,0,,
+bg,test_query1207,1,0,0,0,0,0,0,,
+bg,test_query1208,1,2,0,0,0,0,0,,
+bg,test_query1209,1,2,2,2,0,2,0,1,negative_test_query1209_00001 negative_test_query1209_00007
+bg,test_query121,1,4,1,1,1,0,0,1,negative_test_query121_00007
+bg,test_query1210,1,2,1,0,0,0,0,,
+bg,test_query1211,1,0,0,0,0,0,0,,
+bg,test_query1212,1,1,0,0,0,0,0,,
+bg,test_query1213,1,1,0,0,0,0,0,,
+bg,test_query1214,1,0,0,0,0,0,0,,
+bg,test_query1215,1,0,0,0,0,0,0,,
+bg,test_query1216,1,3,1,1,0,1,0,2,negative_test_query1216_00002
+bg,test_query1217,1,7,4,4,1,4,0,1,negative_test_query1217_00000 negative_test_query1217_00002 negative_test_query1217_00005 negative_test_query1217_00006
+bg,test_query1218,1,5,2,2,0,2,0,1,negative_test_query1218_00004 negative_test_query1218_00006
+bg,test_query1219,1,7,3,3,0,3,0,1,negative_test_query1219_00000 negative_test_query1219_00001 negative_test_query1219_00007
+bg,test_query122,1,4,3,3,0,3,0,1,negative_test_query122_00000 negative_test_query122_00002 negative_test_query122_00004
+bg,test_query1220,1,0,0,0,0,0,0,,
+bg,test_query1221,1,0,0,0,0,0,0,,
+bg,test_query1222,1,0,0,0,0,0,0,,
+bg,test_query1223,1,7,2,2,0,2,0,1,negative_test_query1223_00004 negative_test_query1223_00007
+bg,test_query1224,1,0,0,0,0,0,0,,
+bg,test_query1225,1,3,2,2,0,2,0,1,negative_test_query1225_00000 negative_test_query1225_00002
+bg,test_query1226,1,0,0,0,0,0,0,,
+bg,test_query1227,1,0,0,0,0,0,0,,
+bg,test_query1228,1,3,0,0,0,0,0,,
+bg,test_query1229,1,3,1,1,0,1,0,4,negative_test_query1229_00001
+bg,test_query123,1,2,1,1,0,1,0,1,negative_test_query123_00001
+bg,test_query1230,1,0,0,0,0,0,0,,
+bg,test_query1231,1,0,0,0,0,0,0,,
+bg,test_query1232,1,1,0,0,0,0,0,,
+bg,test_query1233,1,4,2,2,0,2,0,1,negative_test_query1233_00000 negative_test_query1233_00003
+bg,test_query1234,1,1,0,0,0,0,0,,
+bg,test_query1235,1,3,0,0,0,0,0,,
+bg,test_query1236,1,0,0,0,0,0,0,,
+bg,test_query1237,1,2,1,1,0,1,0,3,negative_test_query1237_00002
+bg,test_query1238,1,1,0,0,0,0,0,,
+bg,test_query1239,1,1,1,1,0,1,0,1,negative_test_query1239_00003
+bg,test_query124,1,4,0,0,0,0,0,,
+bg,test_query1240,1,1,1,1,0,1,0,1,negative_test_query1240_00002
+bg,test_query1241,1,2,0,0,0,0,0,,
+bg,test_query1242,1,0,0,0,0,0,0,,
+bg,test_query1243,1,1,0,0,0,0,0,,
+bg,test_query1244,1,1,0,0,0,0,0,,
+bg,test_query1245,1,6,3,2,0,2,0,1,negative_test_query1245_00000 negative_test_query1245_00006
+bg,test_query1246,1,1,0,0,0,0,0,,
+bg,test_query1247,1,0,0,0,0,0,0,,
+bg,test_query1248,1,2,0,0,0,0,0,,
+bg,test_query1249,1,0,0,0,0,0,0,,
+bg,test_query125,1,6,3,3,0,3,0,1,negative_test_query125_00000 negative_test_query125_00003 negative_test_query125_00004
+bg,test_query1250,1,1,0,0,0,0,0,,
+bg,test_query1251,1,1,0,0,0,0,0,,
+bg,test_query1252,1,1,1,1,0,1,0,1,negative_test_query1252_00002
+bg,test_query1253,1,1,1,0,0,0,1,,
+bg,test_query1254,1,0,0,0,0,0,0,,
+bg,test_query1255,1,6,2,2,0,2,0,1,negative_test_query1255_00000 negative_test_query1255_00005
+bg,test_query1256,1,1,1,0,0,0,0,,
+bg,test_query1257,1,1,0,0,0,0,0,,
+bg,test_query1258,1,4,1,1,0,1,0,3,negative_test_query1258_00004
+bg,test_query1259,1,0,0,0,0,0,0,,
+bg,test_query126,1,4,3,3,0,3,0,1,negative_test_query126_00001 negative_test_query126_00004 negative_test_query126_00006
+bg,test_query1260,1,0,0,0,0,0,0,,
+bg,test_query1261,1,3,1,1,0,1,0,2,negative_test_query1261_00005
+bg,test_query1262,1,1,0,0,0,0,0,,
+bg,test_query1263,1,4,3,0,0,0,0,,
+bg,test_query1264,1,0,0,0,0,0,0,,
+bg,test_query1265,1,1,0,0,0,0,0,,
+bg,test_query1266,1,1,0,0,0,0,0,,
+bg,test_query1267,1,1,0,0,0,0,0,,
+bg,test_query1268,1,1,1,1,0,1,0,2,negative_test_query1268_00005
+bg,test_query1269,1,6,6,5,0,5,0,1,negative_test_query1269_00001 negative_test_query1269_00002 negative_test_query1269_00003 negative_test_query1269_00005 negative_test_query1269_00006
+bg,test_query127,1,6,4,4,0,4,0,1,negative_test_query127_00000 negative_test_query127_00001 negative_test_query127_00004 negative_test_query127_00005
+bg,test_query1270,1,1,0,0,0,0,0,,
+bg,test_query1271,1,0,0,0,0,0,0,,
+bg,test_query1272,1,0,0,0,0,0,0,,
+bg,test_query1273,1,0,0,0,0,0,0,,
+bg,test_query1274,1,2,2,2,0,2,0,1,negative_test_query1274_00000 negative_test_query1274_00003
+bg,test_query1275,1,2,2,2,0,2,0,1,negative_test_query1275_00000 negative_test_query1275_00006
+bg,test_query1276,1,0,0,0,0,0,0,,
+bg,test_query1277,1,2,0,0,0,0,0,,
+bg,test_query1278,1,0,0,0,0,0,0,,
+bg,test_query1279,1,4,2,2,0,2,0,1,negative_test_query1279_00003 negative_test_query1279_00006
+bg,test_query128,1,2,2,2,0,2,0,1,negative_test_query128_00003 negative_test_query128_00004
+bg,test_query1280,1,3,2,2,0,2,0,1,negative_test_query1280_00000 negative_test_query1280_00004
+bg,test_query1281,1,4,1,1,0,1,0,1,negative_test_query1281_00006
+bg,test_query1282,1,2,0,0,0,0,0,,
+bg,test_query1283,1,0,0,0,0,0,0,,
+bg,test_query1284,1,0,0,0,0,0,0,,
+bg,test_query1285,1,5,1,1,0,1,0,1,negative_test_query1285_00001
+bg,test_query1286,1,0,0,0,0,0,0,,
+bg,test_query1287,1,0,0,0,0,0,0,,
+bg,test_query1288,1,0,0,0,0,0,0,,
+bg,test_query1289,1,2,1,1,0,1,0,1,negative_test_query1289_00001
+bg,test_query129,1,4,1,1,0,1,0,1,negative_test_query129_00006
+bg,test_query1290,1,3,3,2,0,2,0,1,negative_test_query1290_00002 negative_test_query1290_00003
+bg,test_query1291,1,3,3,3,0,3,0,1,negative_test_query1291_00000 negative_test_query1291_00004 negative_test_query1291_00005
+bg,test_query1292,1,1,0,0,0,0,0,,
+bg,test_query1293,1,5,5,5,0,5,0,1,negative_test_query1293_00000 negative_test_query1293_00004 negative_test_query1293_00005 negative_test_query1293_00006 negative_test_query1293_00007
+bg,test_query1294,1,3,0,0,0,0,0,,
+bg,test_query1295,1,5,3,3,0,3,0,1,negative_test_query1295_00002 negative_test_query1295_00006 negative_test_query1295_00007
+bg,test_query1296,1,2,0,0,0,0,0,,
+bg,test_query1297,1,3,0,0,0,0,0,,
+bg,test_query1298,1,2,1,1,0,1,0,1,negative_test_query1298_00001
+bg,test_query1299,1,3,0,0,0,0,0,,
+bg,test_query13,1,6,1,1,0,1,0,1,negative_test_query13_00007
+bg,test_query130,1,5,4,4,0,4,0,1,negative_test_query130_00001 negative_test_query130_00002 negative_test_query130_00005 negative_test_query130_00006
+bg,test_query1300,1,0,0,0,0,0,0,,
+bg,test_query1301,1,1,1,0,0,0,0,,
+bg,test_query1302,1,3,2,2,0,2,0,1,negative_test_query1302_00002 negative_test_query1302_00006
+bg,test_query1303,1,3,1,1,0,1,0,4,negative_test_query1303_00000
+bg,test_query1304,1,0,0,0,0,0,0,,
+bg,test_query1305,1,1,1,1,0,1,0,1,negative_test_query1305_00001
+bg,test_query1306,1,5,2,2,0,2,0,1,negative_test_query1306_00000 negative_test_query1306_00007
+bg,test_query1307,1,5,3,2,0,2,0,1,negative_test_query1307_00003 negative_test_query1307_00004
+bg,test_query1308,1,3,2,2,0,2,0,1,negative_test_query1308_00004 negative_test_query1308_00005
+bg,test_query1309,1,6,2,2,0,2,0,1,negative_test_query1309_00000 negative_test_query1309_00004
+bg,test_query131,1,0,0,0,0,0,0,,
+bg,test_query1310,1,4,3,3,0,3,0,1,negative_test_query1310_00000 negative_test_query1310_00001 negative_test_query1310_00007
+bg,test_query1311,1,5,1,1,0,1,0,3,negative_test_query1311_00004
+bg,test_query1312,1,3,1,1,0,1,0,1,negative_test_query1312_00002
+bg,test_query1313,1,2,1,1,0,1,0,3,negative_test_query1313_00003
+bg,test_query1314,1,2,0,0,0,0,0,,
+bg,test_query1315,1,8,4,4,0,4,0,1,negative_test_query1315_00000 negative_test_query1315_00001 negative_test_query1315_00002 negative_test_query1315_00003
+bg,test_query1316,1,7,1,1,0,1,0,1,negative_test_query1316_00005
+bg,test_query1317,1,2,0,0,0,0,0,,
+bg,test_query1318,1,2,0,0,0,0,0,,
+bg,test_query1319,1,1,1,1,0,1,0,2,negative_test_query1319_00000
+bg,test_query132,1,5,3,3,0,3,0,1,negative_test_query132_00002 negative_test_query132_00003 negative_test_query132_00007
+bg,test_query1320,1,2,1,1,0,1,0,1,negative_test_query1320_00000
+bg,test_query1321,1,2,0,0,0,0,0,,
+bg,test_query1322,1,0,0,0,0,0,0,,
+bg,test_query1323,1,3,2,2,0,2,0,1,negative_test_query1323_00003 negative_test_query1323_00004
+bg,test_query1324,1,7,6,6,0,6,0,1,negative_test_query1324_00000 negative_test_query1324_00001 negative_test_query1324_00002 negative_test_query1324_00004 negative_test_query1324_00005 negative_test_query1324_00007
+bg,test_query1325,1,1,1,1,0,1,0,4,negative_test_query1325_00002
+bg,test_query1326,1,3,1,1,0,1,0,1,negative_test_query1326_00006
+bg,test_query1327,1,1,1,1,0,1,0,1,negative_test_query1327_00004
+bg,test_query1328,1,2,0,0,0,0,0,,
+bg,test_query1329,1,3,3,3,0,3,0,1,negative_test_query1329_00000 negative_test_query1329_00003 negative_test_query1329_00007
+bg,test_query133,1,5,5,5,0,5,0,1,negative_test_query133_00000 negative_test_query133_00001 negative_test_query133_00003 negative_test_query133_00004 negative_test_query133_00005
+bg,test_query1330,1,1,0,0,0,0,0,,
+bg,test_query1331,1,1,0,0,0,0,0,,
+bg,test_query1332,1,0,0,0,0,0,0,,
+bg,test_query1333,1,7,4,4,0,4,0,1,negative_test_query1333_00001 negative_test_query1333_00004 negative_test_query1333_00005 negative_test_query1333_00006
+bg,test_query1334,1,0,0,0,0,0,0,,
+bg,test_query1335,1,1,0,0,0,0,0,,
+bg,test_query1336,1,5,1,0,0,0,1,,
+bg,test_query1337,1,2,1,1,0,1,0,1,negative_test_query1337_00000
+bg,test_query1338,1,2,1,1,0,1,0,2,negative_test_query1338_00006
+bg,test_query1339,1,5,4,4,0,4,0,1,negative_test_query1339_00000 negative_test_query1339_00002 negative_test_query1339_00003 negative_test_query1339_00004
+bg,test_query134,1,2,1,0,0,0,0,,
+bg,test_query1340,1,0,0,0,0,0,0,,
+bg,test_query1341,1,4,2,0,0,0,1,,
+bg,test_query1342,1,1,0,0,0,0,0,,
+bg,test_query1343,1,0,0,0,0,0,0,,
+bg,test_query1344,1,2,0,0,0,0,0,,
+bg,test_query1345,1,3,0,0,0,0,0,,
+bg,test_query1346,1,4,4,4,0,4,0,1,negative_test_query1346_00002 negative_test_query1346_00003 negative_test_query1346_00004 negative_test_query1346_00007
+bg,test_query1347,1,4,0,0,0,0,0,,
+bg,test_query1348,1,6,3,3,0,3,0,2,negative_test_query1348_00002 negative_test_query1348_00003 negative_test_query1348_00006
+bg,test_query1349,1,1,0,0,0,0,0,,
+bg,test_query135,1,2,1,1,0,1,0,1,negative_test_query135_00000
+bg,test_query1350,1,6,2,2,0,2,0,1,negative_test_query1350_00001 negative_test_query1350_00003
+bg,test_query1351,1,3,1,1,0,1,0,1,negative_test_query1351_00000
+bg,test_query1352,1,6,4,4,0,4,0,1,negative_test_query1352_00000 negative_test_query1352_00001 negative_test_query1352_00005 negative_test_query1352_00007
+bg,test_query1353,1,5,2,2,0,2,0,1,negative_test_query1353_00000 negative_test_query1353_00004
+bg,test_query1354,1,6,3,3,0,3,0,1,negative_test_query1354_00003 negative_test_query1354_00004 negative_test_query1354_00007
+bg,test_query1355,1,2,0,0,0,0,0,,
+bg,test_query1356,1,3,1,1,0,1,0,1,negative_test_query1356_00000
+bg,test_query1357,1,0,0,0,0,0,0,,
+bg,test_query1358,1,7,5,5,1,5,0,1,negative_test_query1358_00000 negative_test_query1358_00001 negative_test_query1358_00003 negative_test_query1358_00004 negative_test_query1358_00005
+bg,test_query1359,1,8,6,6,0,6,0,1,negative_test_query1359_00001 negative_test_query1359_00002 negative_test_query1359_00004 negative_test_query1359_00005 negative_test_query1359_00006 negative_test_query1359_00007
+bg,test_query136,1,5,4,1,0,1,2,2,negative_test_query136_00006
+bg,test_query1360,1,7,6,6,0,6,0,1,negative_test_query1360_00000 negative_test_query1360_00002 negative_test_query1360_00003 negative_test_query1360_00004 negative_test_query1360_00005 negative_test_query1360_00006
+bg,test_query1361,1,4,2,2,0,2,0,1,negative_test_query1361_00004 negative_test_query1361_00007
+bg,test_query1362,1,2,2,2,0,2,0,2,negative_test_query1362_00003 negative_test_query1362_00005
+bg,test_query1363,1,3,1,1,0,1,0,1,negative_test_query1363_00002
+bg,test_query1364,1,2,1,1,0,1,0,2,negative_test_query1364_00007
+bg,test_query1365,1,3,3,3,0,3,0,1,negative_test_query1365_00005 negative_test_query1365_00006 negative_test_query1365_00007
+bg,test_query1366,1,7,3,3,0,3,0,1,negative_test_query1366_00001 negative_test_query1366_00002 negative_test_query1366_00003
+bg,test_query1367,1,1,0,0,0,0,0,,
+bg,test_query1368,1,6,1,1,0,1,0,1,negative_test_query1368_00000
+bg,test_query1369,1,5,0,0,0,0,0,,
+bg,test_query137,1,2,0,0,0,0,0,,
+bg,test_query1370,1,4,0,0,0,0,0,,
+bg,test_query1371,1,6,4,4,0,4,0,1,negative_test_query1371_00000 negative_test_query1371_00002 negative_test_query1371_00006 negative_test_query1371_00007
+bg,test_query1372,1,6,2,2,0,2,0,1,negative_test_query1372_00001 negative_test_query1372_00002
+bg,test_query1373,1,8,7,7,1,7,0,1,negative_test_query1373_00001 negative_test_query1373_00002 negative_test_query1373_00003 negative_test_query1373_00004 negative_test_query1373_00005 negative_test_query1373_00006 negative_test_query1373_00007
+bg,test_query1374,1,3,1,1,0,1,0,1,negative_test_query1374_00001
+bg,test_query1375,1,6,2,2,0,2,0,1,negative_test_query1375_00004 negative_test_query1375_00007
+bg,test_query1376,1,4,1,1,0,1,0,3,negative_test_query1376_00000
+bg,test_query1377,1,1,0,0,0,0,0,,
+bg,test_query1378,1,2,1,1,0,1,0,1,negative_test_query1378_00006
+bg,test_query1379,1,8,5,5,1,5,0,1,negative_test_query1379_00000 negative_test_query1379_00001 negative_test_query1379_00002 negative_test_query1379_00005 negative_test_query1379_00006
+bg,test_query138,1,1,0,0,0,0,0,,
+bg,test_query1380,1,1,1,1,0,1,0,4,negative_test_query1380_00005
+bg,test_query1381,1,3,1,1,0,1,0,1,negative_test_query1381_00003
+bg,test_query1382,1,5,5,5,0,5,0,1,negative_test_query1382_00001 negative_test_query1382_00003 negative_test_query1382_00004 negative_test_query1382_00005 negative_test_query1382_00007
+bg,test_query1383,1,6,4,4,0,4,0,1,negative_test_query1383_00000 negative_test_query1383_00002 negative_test_query1383_00004 negative_test_query1383_00005
+bg,test_query1384,1,3,3,2,0,2,0,1,negative_test_query1384_00000 negative_test_query1384_00001
+bg,test_query1385,1,4,0,0,0,0,0,,
+bg,test_query1386,1,3,0,0,0,0,0,,
+bg,test_query1387,1,3,2,2,0,2,0,1,negative_test_query1387_00000 negative_test_query1387_00002
+bg,test_query1388,1,1,0,0,0,0,0,,
+bg,test_query1389,1,5,3,3,0,3,0,1,negative_test_query1389_00000 negative_test_query1389_00004 negative_test_query1389_00005
+bg,test_query139,1,1,1,1,0,1,0,2,negative_test_query139_00003
+bg,test_query1390,1,6,2,2,0,2,0,1,negative_test_query1390_00001 negative_test_query1390_00002
+bg,test_query1391,1,6,4,4,0,4,0,1,negative_test_query1391_00000 negative_test_query1391_00001 negative_test_query1391_00002 negative_test_query1391_00004
+bg,test_query1392,1,4,2,0,0,0,0,,
+bg,test_query1393,1,2,0,0,0,0,0,,
+bg,test_query1394,1,4,3,3,0,3,0,1,negative_test_query1394_00001 negative_test_query1394_00002 negative_test_query1394_00004
+bg,test_query1395,1,6,5,5,0,5,0,1,negative_test_query1395_00001 negative_test_query1395_00003 negative_test_query1395_00004 negative_test_query1395_00005 negative_test_query1395_00007
+bg,test_query1396,1,4,2,2,0,2,0,1,negative_test_query1396_00005 negative_test_query1396_00007
+bg,test_query1397,1,5,2,2,0,2,0,1,negative_test_query1397_00000 negative_test_query1397_00002
+bg,test_query1398,1,4,4,4,0,4,0,1,negative_test_query1398_00000 negative_test_query1398_00001 negative_test_query1398_00004 negative_test_query1398_00005
+bg,test_query1399,1,8,6,6,0,6,0,1,negative_test_query1399_00000 negative_test_query1399_00001 negative_test_query1399_00002 negative_test_query1399_00003 negative_test_query1399_00004 negative_test_query1399_00006
+bg,test_query14,1,3,2,2,0,2,0,1,negative_test_query14_00000 negative_test_query14_00001
+bg,test_query140,1,2,0,0,0,0,0,,
+bg,test_query1400,1,1,0,0,0,0,0,,
+bg,test_query1401,1,2,1,1,0,1,0,3,negative_test_query1401_00001
+bg,test_query1402,1,6,4,4,0,4,0,1,negative_test_query1402_00000 negative_test_query1402_00002 negative_test_query1402_00006 negative_test_query1402_00007
+bg,test_query1403,1,2,1,1,0,1,0,4,negative_test_query1403_00002
+bg,test_query1404,1,0,0,0,0,0,0,,
+bg,test_query1405,1,8,4,4,0,4,0,1,negative_test_query1405_00000 negative_test_query1405_00003 negative_test_query1405_00005 negative_test_query1405_00007
+bg,test_query1406,1,4,1,1,0,1,0,1,negative_test_query1406_00001
+bg,test_query1407,1,5,4,4,1,3,0,1,negative_test_query1407_00000 negative_test_query1407_00001 negative_test_query1407_00003 negative_test_query1407_00007
+bg,test_query1408,1,6,5,5,0,5,0,1,negative_test_query1408_00000 negative_test_query1408_00001 negative_test_query1408_00003 negative_test_query1408_00005 negative_test_query1408_00006
+bg,test_query1409,1,0,0,0,0,0,0,,
+bg,test_query141,1,3,1,1,0,1,0,1,negative_test_query141_00000
+bg,test_query1410,1,2,0,0,0,0,0,,
+bg,test_query1411,1,3,3,2,0,2,1,1,negative_test_query1411_00000 negative_test_query1411_00002
+bg,test_query1412,1,3,1,1,0,1,0,1,negative_test_query1412_00003
+bg,test_query1413,1,0,0,0,0,0,0,,
+bg,test_query1414,1,5,1,1,0,1,0,1,negative_test_query1414_00006
+bg,test_query1415,1,5,2,2,0,2,0,1,negative_test_query1415_00003 negative_test_query1415_00006
+bg,test_query1416,1,2,1,1,0,1,0,1,negative_test_query1416_00007
+bg,test_query1417,1,6,4,4,0,4,0,1,negative_test_query1417_00001 negative_test_query1417_00003 negative_test_query1417_00006 negative_test_query1417_00007
+bg,test_query1418,1,3,2,2,0,2,0,1,negative_test_query1418_00001 negative_test_query1418_00005
+bg,test_query1419,1,3,1,1,0,1,0,3,negative_test_query1419_00001
+bg,test_query142,1,4,4,3,0,3,0,1,negative_test_query142_00000 negative_test_query142_00003 negative_test_query142_00006
+bg,test_query1420,1,0,0,0,0,0,0,,
+bg,test_query1421,1,6,1,1,0,1,0,1,negative_test_query1421_00004
+bg,test_query1422,1,3,0,0,0,0,0,,
+bg,test_query1423,1,4,0,0,0,0,0,,
+bg,test_query1424,1,8,5,5,0,5,0,1,negative_test_query1424_00000 negative_test_query1424_00001 negative_test_query1424_00002 negative_test_query1424_00003 negative_test_query1424_00005
+bg,test_query1425,1,2,1,1,0,1,0,1,negative_test_query1425_00003
+bg,test_query1426,1,3,1,1,0,1,0,2,negative_test_query1426_00004
+bg,test_query1427,1,3,1,1,0,1,0,1,negative_test_query1427_00000
+bg,test_query1428,1,0,0,0,0,0,0,,
+bg,test_query1429,1,5,1,1,0,1,0,1,negative_test_query1429_00007
+bg,test_query143,1,3,1,1,0,1,0,1,negative_test_query143_00007
+bg,test_query1430,1,1,1,0,0,0,1,,
+bg,test_query1431,1,6,1,1,0,1,0,4,negative_test_query1431_00007
+bg,test_query1432,1,6,6,6,0,6,0,1,negative_test_query1432_00000 negative_test_query1432_00001 negative_test_query1432_00002 negative_test_query1432_00003 negative_test_query1432_00005 negative_test_query1432_00006
+bg,test_query1433,1,2,0,0,0,0,0,,
+bg,test_query1434,1,5,3,3,0,3,0,1,negative_test_query1434_00001 negative_test_query1434_00003 negative_test_query1434_00007
+bg,test_query1435,1,7,5,5,0,5,0,1,negative_test_query1435_00000 negative_test_query1435_00001 negative_test_query1435_00002 negative_test_query1435_00004 negative_test_query1435_00005
+bg,test_query1436,1,8,7,7,0,7,0,1,negative_test_query1436_00000 negative_test_query1436_00001 negative_test_query1436_00002 negative_test_query1436_00003 negative_test_query1436_00005 negative_test_query1436_00006 negative_test_query1436_00007
+bg,test_query1437,1,1,0,0,0,0,0,,
+bg,test_query1438,1,5,3,3,0,3,0,1,negative_test_query1438_00000 negative_test_query1438_00001 negative_test_query1438_00002
+bg,test_query1439,1,5,3,3,0,3,0,1,negative_test_query1439_00000 negative_test_query1439_00001 negative_test_query1439_00004
+bg,test_query144,1,1,0,0,0,0,0,,
+bg,test_query1440,1,2,1,1,0,1,0,1,negative_test_query1440_00000
+bg,test_query1441,1,4,2,2,0,2,0,1,negative_test_query1441_00004 negative_test_query1441_00007
+bg,test_query1442,1,6,3,3,0,3,0,3,negative_test_query1442_00002 negative_test_query1442_00003 negative_test_query1442_00004
+bg,test_query1443,1,6,2,2,0,2,0,1,negative_test_query1443_00001 negative_test_query1443_00002
+bg,test_query1444,1,2,1,0,0,0,1,,
+bg,test_query1445,1,4,1,1,0,1,0,1,negative_test_query1445_00007
+bg,test_query1446,1,4,4,4,0,4,0,1,negative_test_query1446_00000 negative_test_query1446_00001 negative_test_query1446_00002 negative_test_query1446_00004
+bg,test_query1447,1,5,4,2,0,2,0,3,negative_test_query1447_00000 negative_test_query1447_00002
+bg,test_query1448,1,6,4,4,0,4,0,1,negative_test_query1448_00002 negative_test_query1448_00004 negative_test_query1448_00005 negative_test_query1448_00006
+bg,test_query1449,1,2,1,0,0,0,0,,
+bg,test_query145,1,4,3,3,0,3,0,1,negative_test_query145_00000 negative_test_query145_00002 negative_test_query145_00005
+bg,test_query1450,1,3,3,3,0,3,0,1,negative_test_query1450_00001 negative_test_query1450_00002 negative_test_query1450_00004
+bg,test_query1451,1,7,5,2,0,2,2,1,negative_test_query1451_00000 negative_test_query1451_00002
+bg,test_query1452,1,4,4,4,0,4,0,1,negative_test_query1452_00000 negative_test_query1452_00001 negative_test_query1452_00002 negative_test_query1452_00003
+bg,test_query1453,1,4,2,2,0,2,0,1,negative_test_query1453_00003 negative_test_query1453_00006
+bg,test_query1454,1,2,1,1,0,1,0,1,negative_test_query1454_00000
+bg,test_query1455,1,1,0,0,0,0,0,,
+bg,test_query1456,1,5,2,2,0,2,0,1,negative_test_query1456_00000 negative_test_query1456_00006
+bg,test_query1457,1,4,3,3,0,3,0,1,negative_test_query1457_00001 negative_test_query1457_00002 negative_test_query1457_00005
+bg,test_query1458,1,1,0,0,0,0,0,,
+bg,test_query1459,1,3,0,0,0,0,0,,
+bg,test_query146,1,4,1,1,0,1,0,1,negative_test_query146_00005
+bg,test_query1460,1,1,0,0,0,0,0,,
+bg,test_query1461,1,4,3,3,0,3,0,1,negative_test_query1461_00001 negative_test_query1461_00002 negative_test_query1461_00007
+bg,test_query1462,1,0,0,0,0,0,0,,
+bg,test_query1463,1,1,1,1,0,1,0,1,negative_test_query1463_00002
+bg,test_query1464,1,0,0,0,0,0,0,,
+bg,test_query1465,1,1,0,0,0,0,0,,
+bg,test_query1466,1,3,1,1,0,1,0,1,negative_test_query1466_00004
+bg,test_query1467,1,3,3,3,0,3,0,1,negative_test_query1467_00002 negative_test_query1467_00004 negative_test_query1467_00005
+bg,test_query1468,1,3,2,2,0,2,0,1,negative_test_query1468_00004 negative_test_query1468_00007
+bg,test_query1469,1,4,2,2,0,2,0,1,negative_test_query1469_00000 negative_test_query1469_00001
+bg,test_query147,1,0,0,0,0,0,0,,
+bg,test_query1470,1,4,2,2,0,2,0,1,negative_test_query1470_00005 negative_test_query1470_00006
+bg,test_query1471,1,1,0,0,0,0,0,,
+bg,test_query1472,1,4,2,2,0,2,0,1,negative_test_query1472_00003 negative_test_query1472_00007
+bg,test_query1473,1,1,0,0,0,0,0,,
+bg,test_query1474,1,1,0,0,0,0,0,,
+bg,test_query1475,1,4,2,2,0,2,0,1,negative_test_query1475_00005 negative_test_query1475_00007
+bg,test_query1476,1,5,3,3,0,3,0,1,negative_test_query1476_00000 negative_test_query1476_00002 negative_test_query1476_00005
+bg,test_query1477,1,5,1,1,0,1,0,1,negative_test_query1477_00007
+bg,test_query1478,1,4,2,2,0,2,0,2,negative_test_query1478_00002 negative_test_query1478_00004
+bg,test_query1479,1,1,0,0,0,0,0,,
+bg,test_query148,1,4,3,3,0,3,0,1,negative_test_query148_00000 negative_test_query148_00002 negative_test_query148_00006
+bg,test_query1480,1,1,0,0,0,0,0,,
+bg,test_query1481,1,0,0,0,0,0,0,,
+bg,test_query1482,1,4,3,3,0,3,0,1,negative_test_query1482_00000 negative_test_query1482_00005 negative_test_query1482_00006
+bg,test_query1483,1,0,0,0,0,0,0,,
+bg,test_query1484,1,1,1,1,0,1,0,1,negative_test_query1484_00006
+bg,test_query1485,1,0,0,0,0,0,0,,
+bg,test_query1486,1,0,0,0,0,0,0,,
+bg,test_query1487,1,0,0,0,0,0,0,,
+bg,test_query1488,1,2,1,1,0,1,0,5,negative_test_query1488_00001
+bg,test_query1489,1,3,0,0,0,0,0,,
+bg,test_query149,1,0,0,0,0,0,0,,
+bg,test_query1490,1,1,0,0,0,0,0,,
+bg,test_query1491,1,5,2,2,0,2,0,1,negative_test_query1491_00000 negative_test_query1491_00007
+bg,test_query1492,1,1,1,1,0,1,0,1,negative_test_query1492_00006
+bg,test_query1493,1,4,4,4,0,4,0,1,negative_test_query1493_00000 negative_test_query1493_00001 negative_test_query1493_00002 negative_test_query1493_00003
+bg,test_query1494,1,1,0,0,0,0,0,,
+bg,test_query1495,1,2,0,0,0,0,0,,
+bg,test_query1496,1,0,0,0,0,0,0,,
+bg,test_query1497,1,1,0,0,0,0,0,,
+bg,test_query1498,1,8,5,5,0,5,0,1,negative_test_query1498_00000 negative_test_query1498_00003 negative_test_query1498_00004 negative_test_query1498_00005 negative_test_query1498_00006
+bg,test_query1499,1,2,0,0,0,0,0,,
+bg,test_query15,1,7,5,5,0,5,0,1,negative_test_query15_00000 negative_test_query15_00002 negative_test_query15_00003 negative_test_query15_00004 negative_test_query15_00006
+bg,test_query150,1,3,2,2,0,2,0,1,negative_test_query150_00000 negative_test_query150_00002
+bg,test_query151,1,1,0,0,0,0,0,,
+bg,test_query152,1,0,0,0,0,0,0,,
+bg,test_query153,1,2,1,1,0,1,0,5,negative_test_query153_00004
+bg,test_query154,1,7,6,6,1,5,0,1,negative_test_query154_00000 negative_test_query154_00001 negative_test_query154_00003 negative_test_query154_00004 negative_test_query154_00006 negative_test_query154_00007
+bg,test_query155,1,0,0,0,0,0,0,,
+bg,test_query156,1,2,0,0,0,0,0,,
+bg,test_query157,1,0,0,0,0,0,0,,
+bg,test_query158,1,0,0,0,0,0,0,,
+bg,test_query159,1,1,0,0,0,0,0,,
+bg,test_query16,1,7,3,3,0,3,0,1,negative_test_query16_00002 negative_test_query16_00006 negative_test_query16_00007
+bg,test_query160,1,7,3,3,0,3,0,1,negative_test_query160_00000 negative_test_query160_00004 negative_test_query160_00006
+bg,test_query161,1,5,4,3,0,3,0,1,negative_test_query161_00000 negative_test_query161_00001 negative_test_query161_00002
+bg,test_query162,1,2,1,1,0,1,0,2,negative_test_query162_00004
+bg,test_query163,1,2,0,0,0,0,0,,
+bg,test_query164,1,0,0,0,0,0,0,,
+bg,test_query165,1,4,1,1,0,1,0,1,negative_test_query165_00000
+bg,test_query166,1,0,0,0,0,0,0,,
+bg,test_query167,1,0,0,0,0,0,0,,
+bg,test_query168,1,1,0,0,0,0,0,,
+bg,test_query169,1,1,0,0,0,0,0,,
+bg,test_query17,1,5,1,1,0,1,0,2,negative_test_query17_00003
+bg,test_query170,1,3,2,2,0,2,0,1,negative_test_query170_00004 negative_test_query170_00005
+bg,test_query171,1,3,3,3,0,3,0,1,negative_test_query171_00002 negative_test_query171_00006 negative_test_query171_00007
+bg,test_query172,1,3,1,1,0,1,0,1,negative_test_query172_00007
+bg,test_query173,1,2,1,1,0,1,0,1,negative_test_query173_00003
+bg,test_query174,1,0,0,0,0,0,0,,
+bg,test_query175,1,0,0,0,0,0,0,,
+bg,test_query176,1,4,2,2,0,2,0,1,negative_test_query176_00001 negative_test_query176_00003
+bg,test_query177,1,5,2,2,0,2,0,1,negative_test_query177_00001 negative_test_query177_00002
+bg,test_query178,1,0,0,0,0,0,0,,
+bg,test_query179,1,2,2,2,0,2,0,1,negative_test_query179_00002 negative_test_query179_00003
+bg,test_query18,1,3,1,1,0,1,0,1,negative_test_query18_00000
+bg,test_query180,1,4,1,0,0,0,0,,
+bg,test_query181,1,0,0,0,0,0,0,,
+bg,test_query182,1,3,0,0,0,0,0,,
+bg,test_query183,1,0,0,0,0,0,0,,
+bg,test_query184,1,1,0,0,0,0,0,,
+bg,test_query185,1,2,1,1,0,1,0,1,negative_test_query185_00001
+bg,test_query186,1,0,0,0,0,0,0,,
+bg,test_query187,1,1,0,0,0,0,0,,
+bg,test_query188,1,6,4,4,0,4,0,1,negative_test_query188_00000 negative_test_query188_00001 negative_test_query188_00002 negative_test_query188_00006
+bg,test_query189,1,2,0,0,0,0,0,,
+bg,test_query19,1,0,0,0,0,0,0,,
+bg,test_query190,1,0,0,0,0,0,0,,
+bg,test_query191,1,0,0,0,0,0,0,,
+bg,test_query192,1,1,0,0,0,0,0,,
+bg,test_query193,1,2,0,0,0,0,0,,
+bg,test_query194,1,1,1,0,0,0,0,,
+bg,test_query195,1,0,0,0,0,0,0,,
+bg,test_query196,1,0,0,0,0,0,0,,
+bg,test_query197,1,3,2,2,0,2,0,1,negative_test_query197_00006 negative_test_query197_00007
+bg,test_query198,1,2,1,1,0,1,0,1,negative_test_query198_00000
+bg,test_query199,1,4,1,1,0,1,0,1,negative_test_query199_00000
+bg,test_query2,1,6,4,4,0,4,0,1,negative_test_query2_00000 negative_test_query2_00004 negative_test_query2_00005 negative_test_query2_00006
+bg,test_query20,1,4,2,2,0,2,0,1,negative_test_query20_00003 negative_test_query20_00007
+bg,test_query200,1,0,0,0,0,0,0,,
+bg,test_query201,1,0,0,0,0,0,0,,
+bg,test_query202,1,0,0,0,0,0,0,,
+bg,test_query203,1,3,1,1,0,1,0,1,negative_test_query203_00000
+bg,test_query204,1,1,0,0,0,0,0,,
+bg,test_query205,1,1,0,0,0,0,0,,
+bg,test_query206,1,0,0,0,0,0,0,,
+bg,test_query207,1,4,2,2,0,2,0,1,negative_test_query207_00000 negative_test_query207_00006
+bg,test_query208,1,2,1,1,0,1,0,1,negative_test_query208_00001
+bg,test_query209,1,2,1,1,0,1,0,1,negative_test_query209_00005
+bg,test_query21,1,4,2,2,0,2,0,1,negative_test_query21_00001 negative_test_query21_00006
+bg,test_query210,1,3,0,0,0,0,0,,
+bg,test_query211,1,1,0,0,0,0,0,,
+bg,test_query212,1,3,0,0,0,0,0,,
+bg,test_query213,1,1,1,1,0,1,0,4,negative_test_query213_00006
+bg,test_query214,1,4,4,4,0,4,0,1,negative_test_query214_00000 negative_test_query214_00001 negative_test_query214_00002 negative_test_query214_00003
+bg,test_query215,1,5,1,1,0,1,0,1,negative_test_query215_00002
+bg,test_query216,1,0,0,0,0,0,0,,
+bg,test_query217,1,6,3,3,0,3,0,1,negative_test_query217_00000 negative_test_query217_00001 negative_test_query217_00005
+bg,test_query218,1,1,0,0,0,0,0,,
+bg,test_query219,1,2,2,2,0,2,0,1,negative_test_query219_00001 negative_test_query219_00005
+bg,test_query22,1,4,1,1,0,1,0,1,negative_test_query22_00006
+bg,test_query220,1,5,3,3,0,3,0,1,negative_test_query220_00000 negative_test_query220_00001 negative_test_query220_00003
+bg,test_query221,1,0,0,0,0,0,0,,
+bg,test_query222,1,2,1,0,0,0,0,,
+bg,test_query223,1,3,0,0,0,0,0,,
+bg,test_query224,1,0,0,0,0,0,0,,
+bg,test_query225,1,1,0,0,0,0,0,,
+bg,test_query226,1,5,3,2,1,1,0,1,negative_test_query226_00003 negative_test_query226_00004
+bg,test_query227,1,0,0,0,0,0,0,,
+bg,test_query228,1,2,2,2,0,2,0,1,negative_test_query228_00000 negative_test_query228_00001
+bg,test_query229,1,4,2,1,0,1,0,3,negative_test_query229_00003
+bg,test_query23,1,4,2,2,0,2,0,1,negative_test_query23_00001 negative_test_query23_00006
+bg,test_query230,1,5,2,2,0,2,0,1,negative_test_query230_00000 negative_test_query230_00007
+bg,test_query231,1,2,0,0,0,0,0,,
+bg,test_query232,1,0,0,0,0,0,0,,
+bg,test_query233,1,1,1,1,0,1,0,2,negative_test_query233_00007
+bg,test_query234,1,2,0,0,0,0,0,,
+bg,test_query235,1,4,1,1,0,1,0,1,negative_test_query235_00002
+bg,test_query236,1,0,0,0,0,0,0,,
+bg,test_query237,1,0,0,0,0,0,0,,
+bg,test_query238,1,4,3,3,0,3,0,1,negative_test_query238_00005 negative_test_query238_00006 negative_test_query238_00007
+bg,test_query239,1,1,1,1,0,1,0,1,negative_test_query239_00000
+bg,test_query24,1,0,0,0,0,0,0,,
+bg,test_query240,1,0,0,0,0,0,0,,
+bg,test_query241,1,0,0,0,0,0,0,,
+bg,test_query242,1,0,0,0,0,0,0,,
+bg,test_query243,1,2,0,0,0,0,0,,
+bg,test_query244,1,1,0,0,0,0,0,,
+bg,test_query245,1,2,0,0,0,0,0,,
+bg,test_query246,1,1,0,0,0,0,0,,
+bg,test_query247,1,0,0,0,0,0,0,,
+bg,test_query248,1,0,0,0,0,0,0,,
+bg,test_query249,1,1,0,0,0,0,0,,
+bg,test_query25,1,3,1,1,0,1,0,1,negative_test_query25_00001
+bg,test_query250,1,3,0,0,0,0,0,,
+bg,test_query251,1,2,0,0,0,0,0,,
+bg,test_query252,1,8,4,4,0,4,0,1,negative_test_query252_00000 negative_test_query252_00001 negative_test_query252_00003 negative_test_query252_00004
+bg,test_query253,1,0,0,0,0,0,0,,
+bg,test_query254,1,1,0,0,0,0,0,,
+bg,test_query255,1,1,1,1,0,1,0,1,negative_test_query255_00007
+bg,test_query256,1,2,1,1,0,1,0,1,negative_test_query256_00002
+bg,test_query257,1,0,0,0,0,0,0,,
+bg,test_query258,1,1,1,1,0,1,0,2,negative_test_query258_00001
+bg,test_query259,1,2,0,0,0,0,0,,
+bg,test_query26,1,5,3,3,0,3,0,1,negative_test_query26_00001 negative_test_query26_00002 negative_test_query26_00003
+bg,test_query260,1,4,0,0,0,0,0,,
+bg,test_query261,1,4,1,0,0,0,0,,
+bg,test_query262,1,1,0,0,0,0,0,,
+bg,test_query263,1,4,3,3,0,3,0,1,negative_test_query263_00002 negative_test_query263_00003 negative_test_query263_00004
+bg,test_query264,1,7,4,4,0,4,0,1,negative_test_query264_00000 negative_test_query264_00001 negative_test_query264_00002 negative_test_query264_00007
+bg,test_query265,1,0,0,0,0,0,0,,
+bg,test_query266,1,1,0,0,0,0,0,,
+bg,test_query267,1,5,4,4,0,4,0,1,negative_test_query267_00000 negative_test_query267_00002 negative_test_query267_00003 negative_test_query267_00005
+bg,test_query268,1,2,0,0,0,0,0,,
+bg,test_query269,1,3,2,2,0,2,0,1,negative_test_query269_00000 negative_test_query269_00001
+bg,test_query27,1,0,0,0,0,0,0,,
+bg,test_query270,1,1,0,0,0,0,0,,
+bg,test_query271,1,2,0,0,0,0,0,,
+bg,test_query272,1,0,0,0,0,0,0,,
+bg,test_query273,1,0,0,0,0,0,0,,
+bg,test_query274,1,0,0,0,0,0,0,,
+bg,test_query275,1,1,1,1,0,1,0,2,negative_test_query275_00002
+bg,test_query276,1,1,0,0,0,0,0,,
+bg,test_query277,1,2,1,1,0,1,0,1,negative_test_query277_00005
+bg,test_query278,1,1,0,0,0,0,0,,
+bg,test_query279,1,2,1,1,0,1,0,1,negative_test_query279_00004
+bg,test_query28,1,4,3,1,0,1,2,1,negative_test_query28_00000
+bg,test_query280,1,7,5,5,0,5,0,1,negative_test_query280_00000 negative_test_query280_00001 negative_test_query280_00003 negative_test_query280_00006 negative_test_query280_00007
+bg,test_query281,1,1,0,0,0,0,0,,
+bg,test_query282,1,2,0,0,0,0,0,,
+bg,test_query283,1,6,4,4,0,4,0,1,negative_test_query283_00000 negative_test_query283_00001 negative_test_query283_00003 negative_test_query283_00006
+bg,test_query284,1,1,0,0,0,0,0,,
+bg,test_query285,1,1,0,0,0,0,0,,
+bg,test_query286,1,0,0,0,0,0,0,,
+bg,test_query287,1,0,0,0,0,0,0,,
+bg,test_query288,1,0,0,0,0,0,0,,
+bg,test_query289,1,2,0,0,0,0,0,,
+bg,test_query29,1,4,4,4,0,4,0,1,negative_test_query29_00000 negative_test_query29_00002 negative_test_query29_00005 negative_test_query29_00006
+bg,test_query290,1,1,1,1,1,0,0,1,negative_test_query290_00000
+bg,test_query291,1,1,0,0,0,0,0,,
+bg,test_query292,1,1,0,0,0,0,0,,
+bg,test_query293,1,2,1,1,0,1,0,1,negative_test_query293_00004
+bg,test_query294,1,1,1,1,0,1,0,1,negative_test_query294_00007
+bg,test_query295,1,5,1,0,0,0,0,,
+bg,test_query296,1,1,1,0,0,0,0,,
+bg,test_query297,1,0,0,0,0,0,0,,
+bg,test_query298,1,0,0,0,0,0,0,,
+bg,test_query299,1,2,1,1,0,1,0,1,negative_test_query299_00003
+bg,test_query3,1,1,1,0,0,0,0,,
+bg,test_query30,1,3,1,1,0,1,0,1,negative_test_query30_00005
+bg,test_query300,1,3,0,0,0,0,0,,
+bg,test_query301,1,6,1,1,0,1,0,1,negative_test_query301_00004
+bg,test_query302,1,4,2,2,0,2,0,1,negative_test_query302_00002 negative_test_query302_00004
+bg,test_query303,1,3,0,0,0,0,0,,
+bg,test_query304,1,3,1,1,0,1,0,1,negative_test_query304_00002
+bg,test_query305,1,7,4,4,0,4,0,1,negative_test_query305_00000 negative_test_query305_00001 negative_test_query305_00002 negative_test_query305_00004
+bg,test_query306,1,1,0,0,0,0,0,,
+bg,test_query307,1,1,0,0,0,0,0,,
+bg,test_query308,1,6,3,3,0,3,0,1,negative_test_query308_00000 negative_test_query308_00001 negative_test_query308_00004
+bg,test_query309,1,3,0,0,0,0,0,,
+bg,test_query31,1,6,4,4,0,4,0,1,negative_test_query31_00000 negative_test_query31_00001 negative_test_query31_00006 negative_test_query31_00007
+bg,test_query310,1,5,4,4,1,3,0,1,negative_test_query310_00000 negative_test_query310_00004 negative_test_query310_00005 negative_test_query310_00006
+bg,test_query311,1,2,1,1,0,1,0,4,negative_test_query311_00002
+bg,test_query312,1,4,3,3,0,3,0,1,negative_test_query312_00004 negative_test_query312_00005 negative_test_query312_00007
+bg,test_query313,1,6,5,3,0,3,0,1,negative_test_query313_00003 negative_test_query313_00004 negative_test_query313_00006
+bg,test_query314,1,3,1,1,0,1,0,1,negative_test_query314_00007
+bg,test_query315,1,8,4,4,0,4,0,1,negative_test_query315_00000 negative_test_query315_00003 negative_test_query315_00005 negative_test_query315_00006
+bg,test_query316,1,2,0,0,0,0,0,,
+bg,test_query317,1,8,5,5,0,5,0,1,negative_test_query317_00001 negative_test_query317_00002 negative_test_query317_00003 negative_test_query317_00004 negative_test_query317_00007
+bg,test_query318,1,1,0,0,0,0,0,,
+bg,test_query319,1,8,7,7,1,6,0,1,negative_test_query319_00000 negative_test_query319_00001 negative_test_query319_00002 negative_test_query319_00004 negative_test_query319_00005 negative_test_query319_00006 negative_test_query319_00007
+bg,test_query32,1,8,6,6,0,6,0,1,negative_test_query32_00000 negative_test_query32_00001 negative_test_query32_00002 negative_test_query32_00004 negative_test_query32_00005 negative_test_query32_00007
+bg,test_query320,1,4,2,2,0,2,0,1,negative_test_query320_00000 negative_test_query320_00006
+bg,test_query321,1,6,3,3,0,3,0,1,negative_test_query321_00001 negative_test_query321_00002 negative_test_query321_00004
+bg,test_query322,1,8,7,6,0,6,0,1,negative_test_query322_00000 negative_test_query322_00001 negative_test_query322_00003 negative_test_query322_00004 negative_test_query322_00005 negative_test_query322_00007
+bg,test_query323,1,1,0,0,0,0,0,,
+bg,test_query324,1,4,4,4,0,4,0,1,negative_test_query324_00000 negative_test_query324_00001 negative_test_query324_00003 negative_test_query324_00005
+bg,test_query325,1,0,0,0,0,0,0,,
+bg,test_query326,1,2,1,1,0,1,0,1,negative_test_query326_00000
+bg,test_query327,1,1,0,0,0,0,0,,
+bg,test_query328,1,6,5,5,0,5,0,1,negative_test_query328_00000 negative_test_query328_00002 negative_test_query328_00003 negative_test_query328_00006 negative_test_query328_00007
+bg,test_query329,1,4,2,2,0,2,0,1,negative_test_query329_00002 negative_test_query329_00007
+bg,test_query33,1,5,4,4,0,4,0,1,negative_test_query33_00000 negative_test_query33_00001 negative_test_query33_00005 negative_test_query33_00007
+bg,test_query330,1,2,1,1,0,1,0,1,negative_test_query330_00001
+bg,test_query331,1,5,1,1,0,1,0,3,negative_test_query331_00002
+bg,test_query332,1,8,5,5,0,5,0,1,negative_test_query332_00000 negative_test_query332_00001 negative_test_query332_00003 negative_test_query332_00004 negative_test_query332_00005
+bg,test_query333,1,2,0,0,0,0,0,,
+bg,test_query334,1,1,1,0,0,0,0,,
+bg,test_query335,1,5,5,5,0,5,0,1,negative_test_query335_00000 negative_test_query335_00001 negative_test_query335_00002 negative_test_query335_00005 negative_test_query335_00006
+bg,test_query336,1,0,0,0,0,0,0,,
+bg,test_query337,1,5,4,4,0,4,0,1,negative_test_query337_00000 negative_test_query337_00003 negative_test_query337_00004 negative_test_query337_00007
+bg,test_query338,1,6,5,5,0,5,0,1,negative_test_query338_00000 negative_test_query338_00002 negative_test_query338_00003 negative_test_query338_00004 negative_test_query338_00005
+bg,test_query339,1,0,0,0,0,0,0,,
+bg,test_query34,1,2,1,0,0,0,1,,
+bg,test_query340,1,6,4,4,0,4,0,1,negative_test_query340_00000 negative_test_query340_00001 negative_test_query340_00002 negative_test_query340_00006
+bg,test_query341,1,0,0,0,0,0,0,,
+bg,test_query342,1,3,2,2,0,2,0,1,negative_test_query342_00006 negative_test_query342_00007
+bg,test_query343,1,7,3,3,0,3,0,1,negative_test_query343_00001 negative_test_query343_00005 negative_test_query343_00007
+bg,test_query344,1,4,2,2,0,2,0,1,negative_test_query344_00000 negative_test_query344_00005
+bg,test_query345,1,1,0,0,0,0,0,,
+bg,test_query346,1,0,0,0,0,0,0,,
+bg,test_query347,1,6,1,1,0,1,0,1,negative_test_query347_00002
+bg,test_query348,1,3,1,1,0,1,0,1,negative_test_query348_00005
+bg,test_query349,1,1,0,0,0,0,0,,
+bg,test_query35,1,3,0,0,0,0,0,,
+bg,test_query350,1,1,0,0,0,0,0,,
+bg,test_query351,1,2,0,0,0,0,0,,
+bg,test_query352,1,1,0,0,0,0,0,,
+bg,test_query353,1,2,0,0,0,0,0,,
+bg,test_query354,1,4,2,2,0,2,0,1,negative_test_query354_00000 negative_test_query354_00001
+bg,test_query355,1,4,2,2,0,2,0,1,negative_test_query355_00000 negative_test_query355_00005
+bg,test_query356,1,2,2,2,0,2,0,1,negative_test_query356_00003 negative_test_query356_00004
+bg,test_query357,1,0,0,0,0,0,0,,
+bg,test_query358,1,0,0,0,0,0,0,,
+bg,test_query359,1,2,0,0,0,0,0,,
+bg,test_query36,1,2,2,1,0,1,1,1,negative_test_query36_00002
+bg,test_query360,1,3,1,1,0,1,0,1,negative_test_query360_00000
+bg,test_query361,1,1,1,1,0,1,0,2,negative_test_query361_00004
+bg,test_query362,1,4,4,4,0,4,0,1,negative_test_query362_00001 negative_test_query362_00002 negative_test_query362_00003 negative_test_query362_00004
+bg,test_query363,1,3,2,2,0,2,0,1,negative_test_query363_00000 negative_test_query363_00005
+bg,test_query364,1,1,1,1,0,1,0,1,negative_test_query364_00004
+bg,test_query365,1,8,4,4,0,4,0,1,negative_test_query365_00000 negative_test_query365_00001 negative_test_query365_00004 negative_test_query365_00007
+bg,test_query366,1,2,1,1,0,1,0,1,negative_test_query366_00002
+bg,test_query367,1,4,4,4,0,4,0,1,negative_test_query367_00003 negative_test_query367_00004 negative_test_query367_00005 negative_test_query367_00007
+bg,test_query368,1,1,0,0,0,0,0,,
+bg,test_query369,1,2,1,1,0,1,0,3,negative_test_query369_00004
+bg,test_query37,1,3,1,1,0,1,0,3,negative_test_query37_00006
+bg,test_query370,1,2,2,2,0,2,0,1,negative_test_query370_00000 negative_test_query370_00003
+bg,test_query371,1,0,0,0,0,0,0,,
+bg,test_query372,1,0,0,0,0,0,0,,
+bg,test_query373,1,4,0,0,0,0,0,,
+bg,test_query374,1,4,3,3,0,3,0,1,negative_test_query374_00002 negative_test_query374_00003 negative_test_query374_00004
+bg,test_query375,1,2,1,1,0,1,0,2,negative_test_query375_00005
+bg,test_query376,1,5,1,1,0,1,0,1,negative_test_query376_00000
+bg,test_query377,1,3,0,0,0,0,0,,
+bg,test_query378,1,5,4,4,0,4,0,1,negative_test_query378_00004 negative_test_query378_00005 negative_test_query378_00006 negative_test_query378_00007
+bg,test_query379,1,2,1,1,0,1,0,1,negative_test_query379_00003
+bg,test_query38,1,1,1,1,0,1,0,1,negative_test_query38_00006
+bg,test_query380,1,4,4,3,0,3,0,1,negative_test_query380_00002 negative_test_query380_00004 negative_test_query380_00007
+bg,test_query381,1,6,3,2,0,2,1,1,negative_test_query381_00001 negative_test_query381_00004
+bg,test_query382,1,3,1,1,0,1,0,4,negative_test_query382_00002
+bg,test_query383,1,3,0,0,0,0,0,,
+bg,test_query384,1,0,0,0,0,0,0,,
+bg,test_query385,1,0,0,0,0,0,0,,
+bg,test_query386,1,1,1,1,0,1,0,1,negative_test_query386_00002
+bg,test_query387,1,4,1,1,0,1,0,1,negative_test_query387_00002
+bg,test_query388,1,0,0,0,0,0,0,,
+bg,test_query389,1,1,1,1,0,1,0,1,negative_test_query389_00001
+bg,test_query39,1,3,1,1,0,1,0,2,negative_test_query39_00002
+bg,test_query390,1,4,2,2,0,2,0,1,negative_test_query390_00003 negative_test_query390_00007
+bg,test_query391,1,3,2,2,0,2,0,1,negative_test_query391_00000 negative_test_query391_00007
+bg,test_query392,1,7,4,3,0,3,0,1,negative_test_query392_00000 negative_test_query392_00002 negative_test_query392_00007
+bg,test_query393,1,3,0,0,0,0,0,,
+bg,test_query394,1,6,0,0,0,0,0,,
+bg,test_query395,1,2,1,1,0,1,0,1,negative_test_query395_00000
+bg,test_query396,1,6,5,5,0,5,0,1,negative_test_query396_00000 negative_test_query396_00002 negative_test_query396_00003 negative_test_query396_00005 negative_test_query396_00006
+bg,test_query397,1,1,1,0,0,0,0,,
+bg,test_query398,1,3,1,1,0,1,0,1,negative_test_query398_00005
+bg,test_query399,1,0,0,0,0,0,0,,
+bg,test_query4,1,4,2,2,0,2,0,3,negative_test_query4_00005 negative_test_query4_00006
+bg,test_query40,1,5,2,2,0,2,0,2,negative_test_query40_00004 negative_test_query40_00005
+bg,test_query400,1,4,1,1,0,1,0,1,negative_test_query400_00005
+bg,test_query401,1,0,0,0,0,0,0,,
+bg,test_query402,1,2,1,1,0,1,0,1,negative_test_query402_00002
+bg,test_query403,1,5,4,4,0,4,0,1,negative_test_query403_00000 negative_test_query403_00003 negative_test_query403_00004 negative_test_query403_00006
+bg,test_query404,1,4,3,3,0,3,0,1,negative_test_query404_00002 negative_test_query404_00003 negative_test_query404_00005
+bg,test_query405,1,3,1,1,0,1,0,1,negative_test_query405_00000
+bg,test_query406,1,5,3,3,0,3,0,1,negative_test_query406_00001 negative_test_query406_00002 negative_test_query406_00004
+bg,test_query407,1,3,1,1,0,1,0,1,negative_test_query407_00000
+bg,test_query408,1,2,1,1,0,1,0,1,negative_test_query408_00000
+bg,test_query409,1,4,1,1,0,1,0,3,negative_test_query409_00003
+bg,test_query41,1,2,0,0,0,0,0,,
+bg,test_query410,1,3,2,2,0,2,0,1,negative_test_query410_00000 negative_test_query410_00003
+bg,test_query411,1,0,0,0,0,0,0,,
+bg,test_query412,1,0,0,0,0,0,0,,
+bg,test_query413,1,2,1,1,0,1,0,3,negative_test_query413_00005
+bg,test_query414,1,5,0,0,0,0,0,,
+bg,test_query415,1,1,0,0,0,0,0,,
+bg,test_query416,1,2,0,0,0,0,0,,
+bg,test_query417,1,3,0,0,0,0,0,,
+bg,test_query418,1,0,0,0,0,0,0,,
+bg,test_query419,1,3,1,1,0,1,0,1,negative_test_query419_00002
+bg,test_query42,1,6,4,4,0,4,0,1,negative_test_query42_00000 negative_test_query42_00001 negative_test_query42_00004 negative_test_query42_00007
+bg,test_query420,1,1,0,0,0,0,0,,
+bg,test_query421,1,6,4,4,0,4,0,1,negative_test_query421_00001 negative_test_query421_00003 negative_test_query421_00005 negative_test_query421_00007
+bg,test_query422,1,7,5,5,0,5,0,1,negative_test_query422_00000 negative_test_query422_00001 negative_test_query422_00002 negative_test_query422_00003 negative_test_query422_00006
+bg,test_query423,1,2,1,1,0,1,0,1,negative_test_query423_00007
+bg,test_query424,1,7,2,2,0,2,0,1,negative_test_query424_00003 negative_test_query424_00005
+bg,test_query425,1,0,0,0,0,0,0,,
+bg,test_query426,1,2,1,1,0,1,0,5,negative_test_query426_00001
+bg,test_query427,1,3,1,1,0,1,0,1,negative_test_query427_00005
+bg,test_query428,1,4,1,1,0,1,0,2,negative_test_query428_00003
+bg,test_query429,1,0,0,0,0,0,0,,
+bg,test_query43,1,1,0,0,0,0,0,,
+bg,test_query430,1,1,0,0,0,0,0,,
+bg,test_query431,1,0,0,0,0,0,0,,
+bg,test_query432,1,1,0,0,0,0,0,,
+bg,test_query433,1,1,0,0,0,0,0,,
+bg,test_query434,1,4,2,2,0,2,0,1,negative_test_query434_00005 negative_test_query434_00007
+bg,test_query435,1,2,1,1,0,1,0,1,negative_test_query435_00007
+bg,test_query436,1,3,0,0,0,0,0,,
+bg,test_query437,1,0,0,0,0,0,0,,
+bg,test_query438,1,0,0,0,0,0,0,,
+bg,test_query439,1,3,1,1,0,1,0,2,negative_test_query439_00004
+bg,test_query44,1,2,1,1,0,1,0,1,negative_test_query44_00001
+bg,test_query440,1,2,0,0,0,0,0,,
+bg,test_query441,1,1,0,0,0,0,0,,
+bg,test_query442,1,5,1,1,0,1,0,1,negative_test_query442_00000
+bg,test_query443,1,0,0,0,0,0,0,,
+bg,test_query444,1,7,7,7,1,6,0,1,negative_test_query444_00000 negative_test_query444_00001 negative_test_query444_00002 negative_test_query444_00003 negative_test_query444_00004 negative_test_query444_00005 negative_test_query444_00006
+bg,test_query445,1,1,1,1,0,1,0,1,negative_test_query445_00003
+bg,test_query446,1,2,0,0,0,0,0,,
+bg,test_query447,1,0,0,0,0,0,0,,
+bg,test_query448,1,5,1,1,0,1,0,1,negative_test_query448_00000
+bg,test_query449,1,1,1,0,0,0,0,,
+bg,test_query45,1,7,4,3,0,3,0,1,negative_test_query45_00001 negative_test_query45_00002 negative_test_query45_00006
+bg,test_query450,1,4,0,0,0,0,0,,
+bg,test_query451,1,1,0,0,0,0,0,,
+bg,test_query452,1,7,7,7,0,7,0,1,negative_test_query452_00000 negative_test_query452_00002 negative_test_query452_00003 negative_test_query452_00004 negative_test_query452_00005 negative_test_query452_00006 negative_test_query452_00007
+bg,test_query453,1,0,0,0,0,0,0,,
+bg,test_query454,1,2,1,1,0,1,0,1,negative_test_query454_00002
+bg,test_query455,1,8,8,8,0,8,0,1,negative_test_query455_00000 negative_test_query455_00001 negative_test_query455_00002 negative_test_query455_00003 negative_test_query455_00004 negative_test_query455_00005 negative_test_query455_00006 negative_test_query455_00007
+bg,test_query456,1,6,2,2,0,2,0,1,negative_test_query456_00000 negative_test_query456_00003
+bg,test_query457,1,6,5,5,0,5,0,1,negative_test_query457_00000 negative_test_query457_00002 negative_test_query457_00005 negative_test_query457_00006 negative_test_query457_00007
+bg,test_query458,1,6,4,4,0,4,0,1,negative_test_query458_00001 negative_test_query458_00002 negative_test_query458_00003 negative_test_query458_00006
+bg,test_query459,1,7,7,7,0,7,0,1,negative_test_query459_00000 negative_test_query459_00002 negative_test_query459_00003 negative_test_query459_00004 negative_test_query459_00005 negative_test_query459_00006 negative_test_query459_00007
+bg,test_query46,1,6,2,2,0,2,0,1,negative_test_query46_00004 negative_test_query46_00005
+bg,test_query460,1,1,1,1,0,1,0,1,negative_test_query460_00002
+bg,test_query461,1,7,3,3,0,3,0,2,negative_test_query461_00002 negative_test_query461_00005 negative_test_query461_00007
+bg,test_query462,1,3,3,3,0,3,0,1,negative_test_query462_00000 negative_test_query462_00001 negative_test_query462_00002
+bg,test_query463,1,1,0,0,0,0,0,,
+bg,test_query464,1,6,4,4,0,4,0,1,negative_test_query464_00000 negative_test_query464_00002 negative_test_query464_00003 negative_test_query464_00005
+bg,test_query465,1,3,1,1,0,1,0,1,negative_test_query465_00004
+bg,test_query466,1,5,2,2,0,2,0,1,negative_test_query466_00000 negative_test_query466_00001
+bg,test_query467,1,0,0,0,0,0,0,,
+bg,test_query468,1,5,2,2,0,2,0,1,negative_test_query468_00000 negative_test_query468_00004
+bg,test_query469,1,3,1,0,0,0,0,,
+bg,test_query47,1,7,3,3,0,3,0,1,negative_test_query47_00001 negative_test_query47_00004 negative_test_query47_00006
+bg,test_query470,1,3,2,2,0,2,0,1,negative_test_query470_00004 negative_test_query470_00007
+bg,test_query471,1,4,4,4,0,4,0,1,negative_test_query471_00003 negative_test_query471_00004 negative_test_query471_00006 negative_test_query471_00007
+bg,test_query472,1,1,0,0,0,0,0,,
+bg,test_query473,1,5,4,3,0,3,1,1,negative_test_query473_00000 negative_test_query473_00001 negative_test_query473_00007
+bg,test_query474,1,0,0,0,0,0,0,,
+bg,test_query475,1,0,0,0,0,0,0,,
+bg,test_query476,1,2,0,0,0,0,0,,
+bg,test_query477,1,1,0,0,0,0,0,,
+bg,test_query478,1,8,7,7,0,7,0,1,negative_test_query478_00001 negative_test_query478_00002 negative_test_query478_00003 negative_test_query478_00004 negative_test_query478_00005 negative_test_query478_00006 negative_test_query478_00007
+bg,test_query479,1,0,0,0,0,0,0,,
+bg,test_query48,1,1,1,1,0,1,0,1,negative_test_query48_00003
+bg,test_query480,1,2,0,0,0,0,0,,
+bg,test_query481,1,5,2,2,0,2,0,1,negative_test_query481_00001 negative_test_query481_00007
+bg,test_query482,1,4,1,1,0,1,0,1,negative_test_query482_00004
+bg,test_query483,1,3,1,1,0,1,0,1,negative_test_query483_00004
+bg,test_query484,1,2,1,1,0,1,0,2,negative_test_query484_00006
+bg,test_query485,1,0,0,0,0,0,0,,
+bg,test_query486,1,0,0,0,0,0,0,,
+bg,test_query487,1,4,4,4,0,4,0,1,negative_test_query487_00004 negative_test_query487_00005 negative_test_query487_00006 negative_test_query487_00007
+bg,test_query488,1,3,3,3,0,3,0,1,negative_test_query488_00000 negative_test_query488_00001 negative_test_query488_00002
+bg,test_query489,1,1,0,0,0,0,0,,
+bg,test_query49,1,2,1,1,0,1,0,1,negative_test_query49_00005
+bg,test_query490,1,3,2,2,0,2,0,1,negative_test_query490_00000 negative_test_query490_00007
+bg,test_query491,1,5,4,4,1,4,0,1,negative_test_query491_00000 negative_test_query491_00001 negative_test_query491_00003 negative_test_query491_00005
+bg,test_query492,1,1,0,0,0,0,0,,
+bg,test_query493,1,2,0,0,0,0,0,,
+bg,test_query494,1,3,3,3,0,3,0,1,negative_test_query494_00000 negative_test_query494_00001 negative_test_query494_00004
+bg,test_query495,1,3,1,1,0,1,0,1,negative_test_query495_00005
+bg,test_query496,1,6,4,4,0,4,0,1,negative_test_query496_00002 negative_test_query496_00003 negative_test_query496_00004 negative_test_query496_00006
+bg,test_query497,1,8,5,5,0,5,0,1,negative_test_query497_00001 negative_test_query497_00002 negative_test_query497_00003 negative_test_query497_00006 negative_test_query497_00007
+bg,test_query498,1,6,3,3,0,3,0,1,negative_test_query498_00000 negative_test_query498_00002 negative_test_query498_00003
+bg,test_query499,1,2,0,0,0,0,0,,
+bg,test_query5,1,4,2,1,0,1,0,1,negative_test_query5_00002
+bg,test_query50,1,1,1,0,0,0,0,,
+bg,test_query500,1,1,0,0,0,0,0,,
+bg,test_query501,1,1,0,0,0,0,0,,
+bg,test_query502,1,4,0,0,0,0,0,,
+bg,test_query503,1,5,1,1,0,1,0,3,negative_test_query503_00004
+bg,test_query504,1,4,3,3,0,3,0,1,negative_test_query504_00002 negative_test_query504_00005 negative_test_query504_00007
+bg,test_query505,1,0,0,0,0,0,0,,
+bg,test_query506,1,7,4,4,0,4,0,1,negative_test_query506_00001 negative_test_query506_00003 negative_test_query506_00004 negative_test_query506_00006
+bg,test_query507,1,2,0,0,0,0,0,,
+bg,test_query508,1,2,1,1,0,1,0,1,negative_test_query508_00001
+bg,test_query509,1,7,3,3,0,3,0,1,negative_test_query509_00003 negative_test_query509_00005 negative_test_query509_00007
+bg,test_query51,1,2,1,1,0,1,0,2,negative_test_query51_00002
+bg,test_query510,1,4,1,1,0,1,0,1,negative_test_query510_00003
+bg,test_query511,1,2,1,1,0,1,0,1,negative_test_query511_00001
+bg,test_query512,1,2,1,0,0,0,0,,
+bg,test_query513,1,5,2,0,0,0,1,,
+bg,test_query514,1,5,3,3,0,3,0,1,negative_test_query514_00003 negative_test_query514_00004 negative_test_query514_00006
+bg,test_query515,1,5,3,3,0,3,0,1,negative_test_query515_00002 negative_test_query515_00005 negative_test_query515_00007
+bg,test_query516,1,6,1,1,0,1,0,1,negative_test_query516_00003
+bg,test_query517,1,2,0,0,0,0,0,,
+bg,test_query518,1,2,1,1,0,1,0,5,negative_test_query518_00001
+bg,test_query519,1,3,1,1,0,1,0,1,negative_test_query519_00003
+bg,test_query52,1,2,0,0,0,0,0,,
+bg,test_query520,1,5,0,0,0,0,0,,
+bg,test_query521,1,6,3,3,0,3,0,1,negative_test_query521_00001 negative_test_query521_00004 negative_test_query521_00005
+bg,test_query522,1,2,2,2,0,2,0,1,negative_test_query522_00006 negative_test_query522_00007
+bg,test_query523,1,5,1,1,0,1,0,1,negative_test_query523_00003
+bg,test_query524,1,0,0,0,0,0,0,,
+bg,test_query525,1,4,1,1,0,1,0,1,negative_test_query525_00007
+bg,test_query526,1,5,3,3,0,3,0,1,negative_test_query526_00001 negative_test_query526_00003 negative_test_query526_00005
+bg,test_query527,1,3,1,1,0,1,0,1,negative_test_query527_00001
+bg,test_query528,1,0,0,0,0,0,0,,
+bg,test_query529,1,5,0,0,0,0,0,,
+bg,test_query53,1,6,4,4,0,4,0,1,negative_test_query53_00000 negative_test_query53_00003 negative_test_query53_00004 negative_test_query53_00007
+bg,test_query530,1,6,4,2,1,1,0,1,negative_test_query530_00000 negative_test_query530_00002
+bg,test_query531,1,1,0,0,0,0,0,,
+bg,test_query532,1,3,1,1,0,1,0,1,negative_test_query532_00000
+bg,test_query533,1,0,0,0,0,0,0,,
+bg,test_query534,1,4,1,1,0,1,0,1,negative_test_query534_00003
+bg,test_query535,1,0,0,0,0,0,0,,
+bg,test_query536,1,0,0,0,0,0,0,,
+bg,test_query537,1,2,2,2,0,2,0,1,negative_test_query537_00000 negative_test_query537_00001
+bg,test_query538,1,5,2,2,0,2,0,1,negative_test_query538_00004 negative_test_query538_00006
+bg,test_query539,1,6,1,1,0,1,0,1,negative_test_query539_00000
+bg,test_query54,1,1,0,0,0,0,0,,
+bg,test_query540,1,4,2,2,0,2,0,1,negative_test_query540_00000 negative_test_query540_00001
+bg,test_query541,1,1,1,1,0,1,0,1,negative_test_query541_00007
+bg,test_query542,1,3,1,1,0,1,0,1,negative_test_query542_00005
+bg,test_query543,1,5,3,3,0,3,0,1,negative_test_query543_00002 negative_test_query543_00006 negative_test_query543_00007
+bg,test_query544,1,0,0,0,0,0,0,,
+bg,test_query545,1,1,0,0,0,0,0,,
+bg,test_query546,1,2,0,0,0,0,0,,
+bg,test_query547,1,1,0,0,0,0,0,,
+bg,test_query548,1,1,0,0,0,0,0,,
+bg,test_query549,1,0,0,0,0,0,0,,
+bg,test_query55,1,4,3,3,0,3,0,1,negative_test_query55_00000 negative_test_query55_00001 negative_test_query55_00006
+bg,test_query550,1,3,2,2,0,2,0,1,negative_test_query550_00000 negative_test_query550_00003
+bg,test_query551,1,4,3,2,0,2,0,1,negative_test_query551_00005 negative_test_query551_00007
+bg,test_query552,1,3,1,1,0,1,0,1,negative_test_query552_00001
+bg,test_query553,1,3,1,1,0,1,0,1,negative_test_query553_00000
+bg,test_query554,1,1,0,0,0,0,0,,
+bg,test_query555,1,1,0,0,0,0,0,,
+bg,test_query556,1,2,1,1,0,1,0,4,negative_test_query556_00002
+bg,test_query557,1,6,3,3,0,3,0,1,negative_test_query557_00003 negative_test_query557_00005 negative_test_query557_00007
+bg,test_query558,1,3,1,0,0,0,0,,
+bg,test_query559,1,3,0,0,0,0,0,,
+bg,test_query56,1,5,0,0,0,0,0,,
+bg,test_query560,1,1,0,0,0,0,0,,
+bg,test_query561,1,0,0,0,0,0,0,,
+bg,test_query562,1,6,4,4,0,4,0,1,negative_test_query562_00002 negative_test_query562_00003 negative_test_query562_00006 negative_test_query562_00007
+bg,test_query563,1,1,0,0,0,0,0,,
+bg,test_query564,1,1,0,0,0,0,0,,
+bg,test_query565,1,0,0,0,0,0,0,,
+bg,test_query566,1,3,2,2,0,2,0,1,negative_test_query566_00001 negative_test_query566_00003
+bg,test_query567,1,4,1,1,1,1,0,1,negative_test_query567_00000
+bg,test_query568,1,1,0,0,0,0,0,,
+bg,test_query569,1,1,0,0,0,0,0,,
+bg,test_query57,1,3,2,2,0,2,0,1,negative_test_query57_00006 negative_test_query57_00007
+bg,test_query570,1,1,0,0,0,0,0,,
+bg,test_query571,1,1,0,0,0,0,0,,
+bg,test_query572,1,4,0,0,0,0,0,,
+bg,test_query573,1,2,0,0,0,0,0,,
+bg,test_query574,1,5,3,3,0,3,0,1,negative_test_query574_00004 negative_test_query574_00005 negative_test_query574_00006
+bg,test_query575,1,1,0,0,0,0,0,,
+bg,test_query576,1,0,0,0,0,0,0,,
+bg,test_query577,1,2,1,1,0,1,0,1,negative_test_query577_00000
+bg,test_query578,1,5,2,2,0,2,0,1,negative_test_query578_00000 negative_test_query578_00006
+bg,test_query579,1,3,2,2,0,2,0,1,negative_test_query579_00000 negative_test_query579_00002
+bg,test_query58,1,3,0,0,0,0,0,,
+bg,test_query580,1,1,0,0,0,0,0,,
+bg,test_query581,1,1,1,1,0,1,0,1,negative_test_query581_00001
+bg,test_query582,1,5,1,1,0,1,0,1,negative_test_query582_00004
+bg,test_query583,1,3,1,1,0,1,0,1,negative_test_query583_00007
+bg,test_query584,1,1,0,0,0,0,0,,
+bg,test_query585,1,1,0,0,0,0,0,,
+bg,test_query586,1,0,0,0,0,0,0,,
+bg,test_query587,1,5,2,2,0,2,0,1,negative_test_query587_00001 negative_test_query587_00002
+bg,test_query588,1,3,1,1,0,1,0,2,negative_test_query588_00003
+bg,test_query589,1,1,1,1,0,1,0,1,negative_test_query589_00000
+bg,test_query59,1,5,3,3,0,3,0,1,negative_test_query59_00003 negative_test_query59_00005 negative_test_query59_00007
+bg,test_query590,1,0,0,0,0,0,0,,
+bg,test_query591,1,5,3,3,0,3,0,1,negative_test_query591_00003 negative_test_query591_00005 negative_test_query591_00006
+bg,test_query592,1,1,0,0,0,0,0,,
+bg,test_query593,1,4,2,2,0,2,0,1,negative_test_query593_00002 negative_test_query593_00004
+bg,test_query594,1,2,1,1,0,1,0,2,negative_test_query594_00001
+bg,test_query595,1,1,0,0,0,0,0,,
+bg,test_query596,1,0,0,0,0,0,0,,
+bg,test_query597,1,4,1,1,0,1,0,1,negative_test_query597_00000
+bg,test_query598,1,0,0,0,0,0,0,,
+bg,test_query599,1,0,0,0,0,0,0,,
+bg,test_query6,1,2,2,2,0,2,0,2,negative_test_query6_00000 negative_test_query6_00004
+bg,test_query60,1,5,3,3,0,3,0,1,negative_test_query60_00000 negative_test_query60_00001 negative_test_query60_00002
+bg,test_query600,1,3,1,1,0,1,0,1,negative_test_query600_00001
+bg,test_query601,1,3,0,0,0,0,0,,
+bg,test_query602,1,0,0,0,0,0,0,,
+bg,test_query603,1,6,3,3,0,3,0,1,negative_test_query603_00004 negative_test_query603_00005 negative_test_query603_00007
+bg,test_query604,1,6,4,4,0,4,0,1,negative_test_query604_00003 negative_test_query604_00005 negative_test_query604_00006 negative_test_query604_00007
+bg,test_query605,1,7,6,6,0,6,0,1,negative_test_query605_00001 negative_test_query605_00002 negative_test_query605_00004 negative_test_query605_00005 negative_test_query605_00006 negative_test_query605_00007
+bg,test_query606,1,2,1,0,0,0,0,,
+bg,test_query607,1,1,0,0,0,0,0,,
+bg,test_query608,1,1,1,1,0,1,0,2,negative_test_query608_00006
+bg,test_query609,1,6,2,2,0,2,0,1,negative_test_query609_00002 negative_test_query609_00007
+bg,test_query61,1,5,2,2,0,2,0,1,negative_test_query61_00004 negative_test_query61_00005
+bg,test_query610,1,2,1,1,0,1,0,3,negative_test_query610_00006
+bg,test_query611,1,0,0,0,0,0,0,,
+bg,test_query612,1,8,4,4,0,4,0,1,negative_test_query612_00000 negative_test_query612_00001 negative_test_query612_00003 negative_test_query612_00005
+bg,test_query613,1,1,0,0,0,0,0,,
+bg,test_query614,1,4,1,1,0,1,0,1,negative_test_query614_00001
+bg,test_query615,1,7,4,4,0,4,0,1,negative_test_query615_00000 negative_test_query615_00001 negative_test_query615_00003 negative_test_query615_00005
+bg,test_query616,1,0,0,0,0,0,0,,
+bg,test_query617,1,4,3,3,0,3,0,1,negative_test_query617_00000 negative_test_query617_00005 negative_test_query617_00007
+bg,test_query618,1,6,1,1,0,1,0,1,negative_test_query618_00006
+bg,test_query619,1,1,1,1,0,1,0,1,negative_test_query619_00000
+bg,test_query62,1,6,2,2,0,2,0,1,negative_test_query62_00000 negative_test_query62_00007
+bg,test_query620,1,6,4,3,0,3,0,1,negative_test_query620_00002 negative_test_query620_00003 negative_test_query620_00004
+bg,test_query621,1,2,0,0,0,0,0,,
+bg,test_query622,1,4,1,1,0,1,0,1,negative_test_query622_00000
+bg,test_query623,1,6,3,3,0,3,0,1,negative_test_query623_00000 negative_test_query623_00001 negative_test_query623_00002
+bg,test_query624,1,0,0,0,0,0,0,,
+bg,test_query625,1,0,0,0,0,0,0,,
+bg,test_query626,1,4,1,1,0,1,0,2,negative_test_query626_00005
+bg,test_query627,1,3,3,3,0,3,0,1,negative_test_query627_00000 negative_test_query627_00002 negative_test_query627_00005
+bg,test_query628,1,0,0,0,0,0,0,,
+bg,test_query629,1,7,2,2,0,2,0,1,negative_test_query629_00000 negative_test_query629_00006
+bg,test_query63,1,3,2,2,0,2,0,1,negative_test_query63_00002 negative_test_query63_00006
+bg,test_query630,1,0,0,0,0,0,0,,
+bg,test_query631,1,3,1,1,0,1,0,1,negative_test_query631_00000
+bg,test_query632,1,1,0,0,0,0,0,,
+bg,test_query633,1,0,0,0,0,0,0,,
+bg,test_query634,1,5,1,1,0,1,0,1,negative_test_query634_00003
+bg,test_query635,1,2,0,0,0,0,0,,
+bg,test_query636,1,0,0,0,0,0,0,,
+bg,test_query637,1,2,1,0,0,0,1,,
+bg,test_query638,1,7,4,4,0,4,0,1,negative_test_query638_00000 negative_test_query638_00001 negative_test_query638_00003 negative_test_query638_00006
+bg,test_query639,1,4,1,1,0,1,0,4,negative_test_query639_00001
+bg,test_query64,1,5,3,3,0,3,0,1,negative_test_query64_00000 negative_test_query64_00001 negative_test_query64_00004
+bg,test_query640,1,4,1,1,0,1,0,1,negative_test_query640_00000
+bg,test_query641,1,6,3,3,0,3,0,1,negative_test_query641_00000 negative_test_query641_00002 negative_test_query641_00003
+bg,test_query642,1,3,0,0,0,0,0,,
+bg,test_query643,1,0,0,0,0,0,0,,
+bg,test_query644,1,4,3,3,0,3,0,2,negative_test_query644_00003 negative_test_query644_00005 negative_test_query644_00006
+bg,test_query645,1,3,0,0,0,0,0,,
+bg,test_query646,1,3,2,2,0,2,0,1,negative_test_query646_00001 negative_test_query646_00006
+bg,test_query647,1,2,0,0,0,0,0,,
+bg,test_query648,1,1,0,0,0,0,0,,
+bg,test_query649,1,3,1,1,0,1,0,1,negative_test_query649_00000
+bg,test_query65,1,1,0,0,0,0,0,,
+bg,test_query650,1,4,0,0,0,0,0,,
+bg,test_query651,1,3,1,1,0,1,0,1,negative_test_query651_00000
+bg,test_query652,1,5,1,1,0,1,0,1,negative_test_query652_00004
+bg,test_query653,1,0,0,0,0,0,0,,
+bg,test_query654,1,1,0,0,0,0,0,,
+bg,test_query655,1,2,1,1,0,1,0,2,negative_test_query655_00001
+bg,test_query656,1,4,2,2,0,2,0,1,negative_test_query656_00000 negative_test_query656_00001
+bg,test_query657,1,7,4,4,0,4,0,1,negative_test_query657_00000 negative_test_query657_00001 negative_test_query657_00004 negative_test_query657_00007
+bg,test_query658,1,4,0,0,0,0,0,,
+bg,test_query659,1,2,0,0,0,0,0,,
+bg,test_query66,1,4,2,2,0,2,0,2,negative_test_query66_00002 negative_test_query66_00003
+bg,test_query660,1,4,0,0,0,0,0,,
+bg,test_query661,1,1,1,1,0,1,0,1,negative_test_query661_00003
+bg,test_query662,1,7,5,5,0,5,0,1,negative_test_query662_00000 negative_test_query662_00001 negative_test_query662_00004 negative_test_query662_00006 negative_test_query662_00007
+bg,test_query663,1,2,2,2,0,2,0,1,negative_test_query663_00003 negative_test_query663_00004
+bg,test_query664,1,0,0,0,0,0,0,,
+bg,test_query665,1,1,1,1,0,1,0,1,negative_test_query665_00005
+bg,test_query666,1,7,2,2,0,2,0,1,negative_test_query666_00002 negative_test_query666_00005
+bg,test_query667,1,0,0,0,0,0,0,,
+bg,test_query668,1,6,5,5,0,5,0,1,negative_test_query668_00000 negative_test_query668_00001 negative_test_query668_00002 negative_test_query668_00003 negative_test_query668_00004
+bg,test_query669,1,8,5,5,0,5,0,1,negative_test_query669_00000 negative_test_query669_00001 negative_test_query669_00002 negative_test_query669_00005 negative_test_query669_00006
+bg,test_query67,1,5,3,3,0,3,0,1,negative_test_query67_00002 negative_test_query67_00006 negative_test_query67_00007
+bg,test_query670,1,2,1,1,0,1,0,1,negative_test_query670_00005
+bg,test_query671,1,0,0,0,0,0,0,,
+bg,test_query672,1,2,0,0,0,0,0,,
+bg,test_query673,1,2,1,1,0,1,0,1,negative_test_query673_00003
+bg,test_query674,1,5,5,5,0,5,0,1,negative_test_query674_00000 negative_test_query674_00001 negative_test_query674_00002 negative_test_query674_00003 negative_test_query674_00006
+bg,test_query675,1,6,3,3,0,3,0,1,negative_test_query675_00003 negative_test_query675_00004 negative_test_query675_00005
+bg,test_query676,1,0,0,0,0,0,0,,
+bg,test_query677,1,2,0,0,0,0,0,,
+bg,test_query678,1,4,1,1,0,1,0,1,negative_test_query678_00000
+bg,test_query679,1,2,2,2,0,2,0,1,negative_test_query679_00004 negative_test_query679_00005
+bg,test_query68,1,4,2,2,0,2,0,1,negative_test_query68_00000 negative_test_query68_00005
+bg,test_query680,1,0,0,0,0,0,0,,
+bg,test_query681,1,2,2,2,0,2,0,1,negative_test_query681_00001 negative_test_query681_00004
+bg,test_query682,1,4,3,3,0,3,0,1,negative_test_query682_00000 negative_test_query682_00006 negative_test_query682_00007
+bg,test_query683,1,2,1,1,0,1,0,1,negative_test_query683_00000
+bg,test_query684,1,0,0,0,0,0,0,,
+bg,test_query685,1,1,0,0,0,0,0,,
+bg,test_query686,1,3,2,2,0,2,0,2,negative_test_query686_00004 negative_test_query686_00006
+bg,test_query687,1,2,1,0,0,0,0,,
+bg,test_query688,1,0,0,0,0,0,0,,
+bg,test_query689,1,2,2,2,0,2,0,2,negative_test_query689_00003 negative_test_query689_00005
+bg,test_query69,1,1,1,1,0,1,0,3,negative_test_query69_00007
+bg,test_query690,1,5,2,2,0,2,0,1,negative_test_query690_00000 negative_test_query690_00007
+bg,test_query691,1,0,0,0,0,0,0,,
+bg,test_query692,1,2,2,2,0,2,0,1,negative_test_query692_00005 negative_test_query692_00006
+bg,test_query693,1,6,2,1,0,1,1,1,negative_test_query693_00000
+bg,test_query694,1,3,0,0,0,0,0,,
+bg,test_query695,1,6,2,2,0,2,0,2,negative_test_query695_00004 negative_test_query695_00006
+bg,test_query696,1,3,0,0,0,0,0,,
+bg,test_query697,1,4,0,0,0,0,0,,
+bg,test_query698,1,2,1,1,0,1,0,1,negative_test_query698_00002
+bg,test_query699,1,1,0,0,0,0,0,,
+bg,test_query7,1,5,3,3,0,3,0,1,negative_test_query7_00003 negative_test_query7_00004 negative_test_query7_00005
+bg,test_query70,1,1,0,0,0,0,0,,
+bg,test_query700,1,5,5,5,0,5,0,1,negative_test_query700_00000 negative_test_query700_00001 negative_test_query700_00002 negative_test_query700_00004 negative_test_query700_00005
+bg,test_query701,1,1,0,0,0,0,0,,
+bg,test_query702,1,2,1,1,0,1,0,1,negative_test_query702_00004
+bg,test_query703,1,2,1,1,0,1,0,1,negative_test_query703_00007
+bg,test_query704,1,5,2,2,0,2,0,1,negative_test_query704_00001 negative_test_query704_00006
+bg,test_query705,1,4,2,2,0,2,0,1,negative_test_query705_00001 negative_test_query705_00003
+bg,test_query706,1,5,3,3,0,3,0,1,negative_test_query706_00002 negative_test_query706_00003 negative_test_query706_00006
+bg,test_query707,1,6,5,5,0,5,0,1,negative_test_query707_00000 negative_test_query707_00001 negative_test_query707_00002 negative_test_query707_00003 negative_test_query707_00004
+bg,test_query708,1,1,0,0,0,0,0,,
+bg,test_query709,1,7,4,4,0,4,0,1,negative_test_query709_00000 negative_test_query709_00002 negative_test_query709_00003 negative_test_query709_00004
+bg,test_query71,1,1,0,0,0,0,0,,
+bg,test_query710,1,3,3,3,0,3,0,1,negative_test_query710_00004 negative_test_query710_00006 negative_test_query710_00007
+bg,test_query711,1,7,6,6,0,6,0,1,negative_test_query711_00000 negative_test_query711_00001 negative_test_query711_00002 negative_test_query711_00004 negative_test_query711_00005 negative_test_query711_00006
+bg,test_query712,1,2,0,0,0,0,0,,
+bg,test_query713,1,2,2,2,0,2,0,1,negative_test_query713_00005 negative_test_query713_00006
+bg,test_query714,1,1,0,0,0,0,0,,
+bg,test_query715,1,0,0,0,0,0,0,,
+bg,test_query716,1,4,1,1,0,1,0,2,negative_test_query716_00000
+bg,test_query717,1,2,0,0,0,0,0,,
+bg,test_query718,1,1,1,1,0,1,0,1,negative_test_query718_00000
+bg,test_query719,1,0,0,0,0,0,0,,
+bg,test_query72,1,0,0,0,0,0,0,,
+bg,test_query720,1,2,0,0,0,0,0,,
+bg,test_query721,1,3,1,1,0,1,0,1,negative_test_query721_00000
+bg,test_query722,1,3,0,0,0,0,0,,
+bg,test_query723,1,7,5,5,0,5,0,1,negative_test_query723_00003 negative_test_query723_00004 negative_test_query723_00005 negative_test_query723_00006 negative_test_query723_00007
+bg,test_query724,1,2,1,1,0,1,0,3,negative_test_query724_00007
+bg,test_query725,1,3,0,0,0,0,0,,
+bg,test_query726,1,6,5,5,0,5,0,1,negative_test_query726_00002 negative_test_query726_00003 negative_test_query726_00004 negative_test_query726_00005 negative_test_query726_00006
+bg,test_query727,1,7,4,4,0,4,0,1,negative_test_query727_00000 negative_test_query727_00003 negative_test_query727_00004 negative_test_query727_00005
+bg,test_query728,1,5,2,2,0,2,0,1,negative_test_query728_00000 negative_test_query728_00001
+bg,test_query729,1,3,3,3,0,3,0,1,negative_test_query729_00000 negative_test_query729_00005 negative_test_query729_00007
+bg,test_query73,1,4,2,2,0,2,0,1,negative_test_query73_00003 negative_test_query73_00005
+bg,test_query730,1,2,1,1,0,1,0,1,negative_test_query730_00003
+bg,test_query731,1,3,1,1,0,1,0,2,negative_test_query731_00001
+bg,test_query732,1,6,3,3,0,3,0,1,negative_test_query732_00001 negative_test_query732_00003 negative_test_query732_00005
+bg,test_query733,1,2,1,1,0,1,0,1,negative_test_query733_00001
+bg,test_query734,1,5,2,2,0,2,0,1,negative_test_query734_00000 negative_test_query734_00002
+bg,test_query735,1,6,4,4,0,4,0,1,negative_test_query735_00001 negative_test_query735_00004 negative_test_query735_00006 negative_test_query735_00007
+bg,test_query736,1,5,1,1,0,1,0,1,negative_test_query736_00004
+bg,test_query737,1,0,0,0,0,0,0,,
+bg,test_query738,1,5,4,4,0,4,0,1,negative_test_query738_00001 negative_test_query738_00002 negative_test_query738_00004 negative_test_query738_00007
+bg,test_query739,1,4,1,1,0,1,0,1,negative_test_query739_00000
+bg,test_query74,1,8,7,7,0,7,0,1,negative_test_query74_00000 negative_test_query74_00001 negative_test_query74_00002 negative_test_query74_00003 negative_test_query74_00004 negative_test_query74_00005 negative_test_query74_00007
+bg,test_query740,1,8,8,8,0,8,0,1,negative_test_query740_00000 negative_test_query740_00001 negative_test_query740_00002 negative_test_query740_00003 negative_test_query740_00004 negative_test_query740_00005 negative_test_query740_00006 negative_test_query740_00007
+bg,test_query741,1,2,1,1,0,1,0,3,negative_test_query741_00007
+bg,test_query742,1,3,3,3,0,3,0,1,negative_test_query742_00003 negative_test_query742_00004 negative_test_query742_00006
+bg,test_query743,1,6,2,2,0,2,0,1,negative_test_query743_00000 negative_test_query743_00006
+bg,test_query744,1,4,2,2,0,2,0,2,negative_test_query744_00002 negative_test_query744_00007
+bg,test_query745,1,3,1,1,0,1,0,1,negative_test_query745_00006
+bg,test_query746,1,2,1,0,0,0,0,,
+bg,test_query747,1,1,0,0,0,0,0,,
+bg,test_query748,1,2,1,1,0,1,0,1,negative_test_query748_00005
+bg,test_query749,1,6,3,2,0,2,0,1,negative_test_query749_00004 negative_test_query749_00007
+bg,test_query75,1,0,0,0,0,0,0,,
+bg,test_query750,1,2,0,0,0,0,0,,
+bg,test_query751,1,0,0,0,0,0,0,,
+bg,test_query752,1,1,0,0,0,0,0,,
+bg,test_query753,1,2,0,0,0,0,0,,
+bg,test_query754,1,3,2,2,0,2,0,1,negative_test_query754_00000 negative_test_query754_00002
+bg,test_query755,1,5,1,1,0,1,0,1,negative_test_query755_00005
+bg,test_query756,1,3,2,1,0,1,0,1,negative_test_query756_00005
+bg,test_query757,1,1,0,0,0,0,0,,
+bg,test_query758,1,1,1,1,0,1,0,1,negative_test_query758_00003
+bg,test_query759,1,5,1,1,0,1,0,3,negative_test_query759_00003
+bg,test_query76,1,2,0,0,0,0,0,,
+bg,test_query760,1,0,0,0,0,0,0,,
+bg,test_query761,1,1,1,1,0,1,0,2,negative_test_query761_00006
+bg,test_query762,1,1,0,0,0,0,0,,
+bg,test_query763,1,6,3,2,0,2,0,1,negative_test_query763_00000 negative_test_query763_00003
+bg,test_query764,1,1,0,0,0,0,0,,
+bg,test_query765,1,4,3,3,0,3,0,1,negative_test_query765_00000 negative_test_query765_00001 negative_test_query765_00006
+bg,test_query766,1,2,0,0,0,0,0,,
+bg,test_query767,1,0,0,0,0,0,0,,
+bg,test_query768,1,5,3,3,0,3,0,1,negative_test_query768_00000 negative_test_query768_00001 negative_test_query768_00005
+bg,test_query769,1,5,2,1,0,1,0,1,negative_test_query769_00004
+bg,test_query77,1,5,2,2,0,2,0,1,negative_test_query77_00003 negative_test_query77_00005
+bg,test_query770,1,0,0,0,0,0,0,,
+bg,test_query771,1,1,0,0,0,0,0,,
+bg,test_query772,1,4,3,3,0,3,0,1,negative_test_query772_00000 negative_test_query772_00003 negative_test_query772_00006
+bg,test_query773,1,2,0,0,0,0,0,,
+bg,test_query774,1,4,1,1,0,1,0,1,negative_test_query774_00002
+bg,test_query775,1,1,1,1,0,1,0,1,negative_test_query775_00004
+bg,test_query776,1,1,1,1,0,1,0,1,negative_test_query776_00007
+bg,test_query777,1,0,0,0,0,0,0,,
+bg,test_query778,1,5,2,2,0,2,0,1,negative_test_query778_00000 negative_test_query778_00002
+bg,test_query779,1,0,0,0,0,0,0,,
+bg,test_query78,1,4,1,1,0,1,0,1,negative_test_query78_00001
+bg,test_query780,1,1,1,1,0,1,0,1,negative_test_query780_00000
+bg,test_query781,1,0,0,0,0,0,0,,
+bg,test_query782,1,1,0,0,0,0,0,,
+bg,test_query783,1,1,0,0,0,0,0,,
+bg,test_query784,1,2,0,0,0,0,0,,
+bg,test_query785,1,2,1,1,0,1,0,1,negative_test_query785_00004
+bg,test_query786,1,4,0,0,0,0,0,,
+bg,test_query787,1,1,0,0,0,0,0,,
+bg,test_query788,1,0,0,0,0,0,0,,
+bg,test_query789,1,1,0,0,0,0,0,,
+bg,test_query79,1,6,4,4,0,4,0,1,negative_test_query79_00002 negative_test_query79_00003 negative_test_query79_00006 negative_test_query79_00007
+bg,test_query790,1,3,2,2,0,2,0,1,negative_test_query790_00001 negative_test_query790_00006
+bg,test_query791,1,3,1,1,0,1,0,1,negative_test_query791_00006
+bg,test_query792,1,4,3,2,0,2,0,1,negative_test_query792_00001 negative_test_query792_00002
+bg,test_query793,1,0,0,0,0,0,0,,
+bg,test_query794,1,0,0,0,0,0,0,,
+bg,test_query795,1,2,0,0,0,0,0,,
+bg,test_query796,1,3,0,0,0,0,0,,
+bg,test_query797,1,1,0,0,0,0,0,,
+bg,test_query798,1,0,0,0,0,0,0,,
+bg,test_query799,1,7,4,0,0,0,3,,
+bg,test_query8,1,3,1,1,0,1,0,1,negative_test_query8_00003
+bg,test_query80,1,5,4,3,0,3,0,1,negative_test_query80_00000 negative_test_query80_00001 negative_test_query80_00003
+bg,test_query800,1,0,0,0,0,0,0,,
+bg,test_query801,1,2,0,0,0,0,0,,
+bg,test_query802,1,6,6,6,0,6,0,1,negative_test_query802_00001 negative_test_query802_00002 negative_test_query802_00004 negative_test_query802_00005 negative_test_query802_00006 negative_test_query802_00007
+bg,test_query803,1,0,0,0,0,0,0,,
+bg,test_query804,1,5,4,4,0,4,0,1,negative_test_query804_00000 negative_test_query804_00001 negative_test_query804_00003 negative_test_query804_00004
+bg,test_query805,1,0,0,0,0,0,0,,
+bg,test_query806,1,2,1,0,0,0,1,,
+bg,test_query807,1,2,0,0,0,0,0,,
+bg,test_query808,1,5,4,4,0,4,0,1,negative_test_query808_00000 negative_test_query808_00002 negative_test_query808_00003 negative_test_query808_00005
+bg,test_query809,1,6,4,4,1,3,0,1,negative_test_query809_00000 negative_test_query809_00001 negative_test_query809_00002 negative_test_query809_00005
+bg,test_query81,1,3,0,0,0,0,0,,
+bg,test_query810,1,4,0,0,0,0,0,,
+bg,test_query811,1,3,2,2,0,2,0,1,negative_test_query811_00000 negative_test_query811_00001
+bg,test_query812,1,0,0,0,0,0,0,,
+bg,test_query813,1,3,2,2,0,2,0,1,negative_test_query813_00000 negative_test_query813_00006
+bg,test_query814,1,0,0,0,0,0,0,,
+bg,test_query815,1,6,5,5,0,5,0,1,negative_test_query815_00001 negative_test_query815_00004 negative_test_query815_00005 negative_test_query815_00006 negative_test_query815_00007
+bg,test_query816,1,0,0,0,0,0,0,,
+bg,test_query817,1,2,0,0,0,0,0,,
+bg,test_query818,1,2,0,0,0,0,0,,
+bg,test_query819,1,0,0,0,0,0,0,,
+bg,test_query82,1,5,2,2,0,2,0,1,negative_test_query82_00005 negative_test_query82_00006
+bg,test_query820,1,1,0,0,0,0,0,,
+bg,test_query821,1,5,4,3,0,3,1,1,negative_test_query821_00000 negative_test_query821_00001 negative_test_query821_00002
+bg,test_query822,1,4,1,1,0,1,0,1,negative_test_query822_00000
+bg,test_query823,1,1,0,0,0,0,0,,
+bg,test_query824,1,1,0,0,0,0,0,,
+bg,test_query825,1,0,0,0,0,0,0,,
+bg,test_query826,1,2,1,1,0,1,0,1,negative_test_query826_00002
+bg,test_query827,1,2,1,1,0,1,0,4,negative_test_query827_00005
+bg,test_query828,1,1,0,0,0,0,0,,
+bg,test_query829,1,2,1,1,0,1,0,1,negative_test_query829_00000
+bg,test_query83,1,3,1,1,0,1,0,2,negative_test_query83_00001
+bg,test_query830,1,1,0,0,0,0,0,,
+bg,test_query831,1,1,0,0,0,0,0,,
+bg,test_query832,1,5,5,5,0,5,0,1,negative_test_query832_00000 negative_test_query832_00001 negative_test_query832_00003 negative_test_query832_00006 negative_test_query832_00007
+bg,test_query833,1,4,3,3,0,3,0,1,negative_test_query833_00000 negative_test_query833_00001 negative_test_query833_00002
+bg,test_query834,1,4,2,2,0,2,0,1,negative_test_query834_00000 negative_test_query834_00001
+bg,test_query835,1,3,0,0,0,0,0,,
+bg,test_query836,1,4,3,2,0,2,0,1,negative_test_query836_00000 negative_test_query836_00002
+bg,test_query837,1,2,1,1,0,1,0,1,negative_test_query837_00005
+bg,test_query838,1,0,0,0,0,0,0,,
+bg,test_query839,1,3,1,1,0,1,0,1,negative_test_query839_00003
+bg,test_query84,1,7,3,3,0,3,0,1,negative_test_query84_00001 negative_test_query84_00003 negative_test_query84_00005
+bg,test_query840,1,1,0,0,0,0,0,,
+bg,test_query841,1,3,0,0,0,0,0,,
+bg,test_query842,1,0,0,0,0,0,0,,
+bg,test_query843,1,0,0,0,0,0,0,,
+bg,test_query844,1,1,1,1,0,1,0,2,negative_test_query844_00003
+bg,test_query845,1,5,2,2,0,2,0,1,negative_test_query845_00000 negative_test_query845_00001
+bg,test_query846,1,1,0,0,0,0,0,,
+bg,test_query847,1,1,0,0,0,0,0,,
+bg,test_query848,1,0,0,0,0,0,0,,
+bg,test_query849,1,1,0,0,0,0,0,,
+bg,test_query85,1,1,0,0,0,0,0,,
+bg,test_query850,1,3,2,2,0,2,0,1,negative_test_query850_00002 negative_test_query850_00006
+bg,test_query851,1,4,3,3,0,3,0,1,negative_test_query851_00000 negative_test_query851_00002 negative_test_query851_00004
+bg,test_query852,1,3,1,0,0,0,0,,
+bg,test_query853,1,3,2,2,0,2,0,1,negative_test_query853_00000 negative_test_query853_00002
+bg,test_query854,1,4,2,2,0,2,0,1,negative_test_query854_00002 negative_test_query854_00003
+bg,test_query855,1,1,0,0,0,0,0,,
+bg,test_query856,1,5,3,3,0,3,0,1,negative_test_query856_00004 negative_test_query856_00005 negative_test_query856_00007
+bg,test_query857,1,1,1,1,0,1,0,1,negative_test_query857_00000
+bg,test_query858,1,2,1,0,0,0,1,,
+bg,test_query859,1,3,1,1,0,1,0,1,negative_test_query859_00003
+bg,test_query86,1,3,1,1,0,1,0,1,negative_test_query86_00007
+bg,test_query860,1,0,0,0,0,0,0,,
+bg,test_query861,1,8,8,8,0,8,0,1,negative_test_query861_00000 negative_test_query861_00001 negative_test_query861_00002 negative_test_query861_00003 negative_test_query861_00004 negative_test_query861_00005 negative_test_query861_00006 negative_test_query861_00007
+bg,test_query862,1,5,5,5,0,5,0,1,negative_test_query862_00001 negative_test_query862_00002 negative_test_query862_00003 negative_test_query862_00005 negative_test_query862_00006
+bg,test_query863,1,2,2,1,0,1,0,1,negative_test_query863_00001
+bg,test_query864,1,1,0,0,0,0,0,,
+bg,test_query865,1,1,0,0,0,0,0,,
+bg,test_query866,1,7,4,4,0,4,0,1,negative_test_query866_00000 negative_test_query866_00003 negative_test_query866_00004 negative_test_query866_00006
+bg,test_query867,1,6,3,3,0,3,0,1,negative_test_query867_00001 negative_test_query867_00003 negative_test_query867_00006
+bg,test_query868,1,1,0,0,0,0,0,,
+bg,test_query869,1,4,1,1,0,1,0,1,negative_test_query869_00007
+bg,test_query87,1,7,5,5,0,5,0,1,negative_test_query87_00001 negative_test_query87_00003 negative_test_query87_00004 negative_test_query87_00005 negative_test_query87_00007
+bg,test_query870,1,5,3,3,0,3,0,1,negative_test_query870_00000 negative_test_query870_00003 negative_test_query870_00006
+bg,test_query871,1,2,0,0,0,0,0,,
+bg,test_query872,1,3,1,0,0,0,1,,
+bg,test_query873,1,1,1,1,0,1,0,1,negative_test_query873_00004
+bg,test_query874,1,1,0,0,0,0,0,,
+bg,test_query875,1,4,2,2,0,2,0,1,negative_test_query875_00003 negative_test_query875_00004
+bg,test_query876,1,2,0,0,0,0,0,,
+bg,test_query877,1,4,2,1,0,1,0,3,negative_test_query877_00002
+bg,test_query878,1,1,0,0,0,0,0,,
+bg,test_query879,1,4,2,2,0,2,0,1,negative_test_query879_00000 negative_test_query879_00001
+bg,test_query88,1,6,4,4,0,4,0,1,negative_test_query88_00000 negative_test_query88_00001 negative_test_query88_00004 negative_test_query88_00005
+bg,test_query880,1,4,1,1,0,1,0,1,negative_test_query880_00002
+bg,test_query881,1,3,2,1,0,1,0,1,negative_test_query881_00006
+bg,test_query882,1,3,1,1,0,1,0,1,negative_test_query882_00003
+bg,test_query883,1,1,0,0,0,0,0,,
+bg,test_query884,1,0,0,0,0,0,0,,
+bg,test_query885,1,5,2,2,0,2,0,1,negative_test_query885_00001 negative_test_query885_00006
+bg,test_query886,1,2,0,0,0,0,0,,
+bg,test_query887,1,1,0,0,0,0,0,,
+bg,test_query888,1,2,0,0,0,0,0,,
+bg,test_query889,1,2,0,0,0,0,0,,
+bg,test_query89,1,4,2,2,0,2,0,1,negative_test_query89_00004 negative_test_query89_00005
+bg,test_query890,1,4,2,2,0,2,0,1,negative_test_query890_00002 negative_test_query890_00007
+bg,test_query891,1,2,0,0,0,0,0,,
+bg,test_query892,1,0,0,0,0,0,0,,
+bg,test_query893,1,2,1,1,0,1,0,5,negative_test_query893_00000
+bg,test_query894,1,1,0,0,0,0,0,,
+bg,test_query895,1,6,3,2,0,2,0,2,negative_test_query895_00002 negative_test_query895_00007
+bg,test_query896,1,0,0,0,0,0,0,,
+bg,test_query897,1,3,1,1,0,1,0,1,negative_test_query897_00003
+bg,test_query898,1,6,4,4,0,4,0,1,negative_test_query898_00000 negative_test_query898_00002 negative_test_query898_00003 negative_test_query898_00004
+bg,test_query899,1,1,0,0,0,0,0,,
+bg,test_query9,1,0,0,0,0,0,0,,
+bg,test_query90,1,8,4,4,0,4,0,1,negative_test_query90_00000 negative_test_query90_00001 negative_test_query90_00002 negative_test_query90_00005
+bg,test_query900,1,5,1,1,0,1,0,1,negative_test_query900_00007
+bg,test_query901,1,4,1,1,0,1,0,1,negative_test_query901_00000
+bg,test_query902,1,1,0,0,0,0,0,,
+bg,test_query903,1,5,4,4,0,4,0,1,negative_test_query903_00000 negative_test_query903_00001 negative_test_query903_00002 negative_test_query903_00003
+bg,test_query904,1,2,1,1,0,1,0,2,negative_test_query904_00003
+bg,test_query905,1,3,0,0,0,0,0,,
+bg,test_query906,1,4,1,1,0,1,0,1,negative_test_query906_00000
+bg,test_query907,1,0,0,0,0,0,0,,
+bg,test_query908,1,0,0,0,0,0,0,,
+bg,test_query909,1,1,0,0,0,0,0,,
+bg,test_query91,1,0,0,0,0,0,0,,
+bg,test_query910,1,5,2,2,0,2,0,1,negative_test_query910_00000 negative_test_query910_00004
+bg,test_query911,1,5,3,3,0,3,0,1,negative_test_query911_00000 negative_test_query911_00001 negative_test_query911_00003
+bg,test_query912,1,2,1,1,0,1,0,1,negative_test_query912_00001
+bg,test_query913,1,5,2,2,0,2,0,1,negative_test_query913_00001 negative_test_query913_00005
+bg,test_query914,1,3,2,2,0,2,0,2,negative_test_query914_00000 negative_test_query914_00004
+bg,test_query915,1,3,2,2,0,2,0,1,negative_test_query915_00000 negative_test_query915_00003
+bg,test_query916,1,3,1,1,0,1,0,1,negative_test_query916_00002
+bg,test_query917,1,3,0,0,0,0,0,,
+bg,test_query918,1,6,0,0,0,0,0,,
+bg,test_query919,1,8,2,2,0,2,0,1,negative_test_query919_00005 negative_test_query919_00007
+bg,test_query92,1,8,2,2,0,2,0,1,negative_test_query92_00003 negative_test_query92_00004
+bg,test_query920,1,1,1,1,0,1,0,5,negative_test_query920_00000
+bg,test_query921,1,3,0,0,0,0,0,,
+bg,test_query922,1,0,0,0,0,0,0,,
+bg,test_query923,1,3,0,0,0,0,0,,
+bg,test_query924,1,0,0,0,0,0,0,,
+bg,test_query925,1,1,1,1,0,1,0,1,negative_test_query925_00000
+bg,test_query926,1,2,1,0,0,0,0,,
+bg,test_query927,1,1,0,0,0,0,0,,
+bg,test_query928,1,2,0,0,0,0,0,,
+bg,test_query929,1,7,6,6,0,6,0,1,negative_test_query929_00000 negative_test_query929_00003 negative_test_query929_00004 negative_test_query929_00005 negative_test_query929_00006 negative_test_query929_00007
+bg,test_query93,1,1,0,0,0,0,0,,
+bg,test_query930,1,1,1,0,0,0,0,,
+bg,test_query931,1,6,4,4,0,4,0,1,negative_test_query931_00000 negative_test_query931_00002 negative_test_query931_00003 negative_test_query931_00005
+bg,test_query932,1,1,0,0,0,0,0,,
+bg,test_query933,1,3,2,2,0,2,0,1,negative_test_query933_00001 negative_test_query933_00003
+bg,test_query934,1,3,1,1,0,1,0,1,negative_test_query934_00003
+bg,test_query935,1,4,2,2,0,2,0,1,negative_test_query935_00004 negative_test_query935_00005
+bg,test_query936,1,3,0,0,0,0,0,,
+bg,test_query937,1,4,2,2,0,2,0,2,negative_test_query937_00005 negative_test_query937_00006
+bg,test_query938,1,2,1,1,0,1,0,2,negative_test_query938_00000
+bg,test_query939,1,7,4,4,0,4,0,1,negative_test_query939_00002 negative_test_query939_00003 negative_test_query939_00005 negative_test_query939_00006
+bg,test_query94,1,5,2,2,0,2,0,1,negative_test_query94_00005 negative_test_query94_00006
+bg,test_query940,1,1,0,0,0,0,0,,
+bg,test_query941,1,4,2,2,0,2,0,1,negative_test_query941_00000 negative_test_query941_00003
+bg,test_query942,1,3,2,2,0,2,0,1,negative_test_query942_00000 negative_test_query942_00005
+bg,test_query943,1,4,0,0,0,0,0,,
+bg,test_query944,1,1,0,0,0,0,0,,
+bg,test_query945,1,0,0,0,0,0,0,,
+bg,test_query946,1,8,6,6,0,6,0,1,negative_test_query946_00000 negative_test_query946_00001 negative_test_query946_00002 negative_test_query946_00003 negative_test_query946_00005 negative_test_query946_00007
+bg,test_query947,1,6,3,3,0,3,0,1,negative_test_query947_00000 negative_test_query947_00003 negative_test_query947_00007
+bg,test_query948,1,5,1,1,0,1,0,1,negative_test_query948_00006
+bg,test_query949,1,2,1,0,0,0,0,,
+bg,test_query95,1,2,0,0,0,0,0,,
+bg,test_query950,1,6,3,3,0,3,0,1,negative_test_query950_00003 negative_test_query950_00004 negative_test_query950_00006
+bg,test_query951,1,2,0,0,0,0,0,,
+bg,test_query952,1,1,0,0,0,0,0,,
+bg,test_query953,1,1,0,0,0,0,0,,
+bg,test_query954,1,7,3,3,0,3,0,1,negative_test_query954_00002 negative_test_query954_00004 negative_test_query954_00007
+bg,test_query955,1,1,0,0,0,0,0,,
+bg,test_query956,1,3,2,1,0,1,0,1,negative_test_query956_00001
+bg,test_query957,1,1,0,0,0,0,0,,
+bg,test_query958,1,1,1,1,0,1,0,1,negative_test_query958_00005
+bg,test_query959,1,6,2,2,0,2,0,1,negative_test_query959_00001 negative_test_query959_00006
+bg,test_query96,1,2,1,1,0,1,0,1,negative_test_query96_00003
+bg,test_query960,1,2,1,0,0,0,0,,
+bg,test_query961,1,0,0,0,0,0,0,,
+bg,test_query962,1,3,0,0,0,0,0,,
+bg,test_query963,1,3,2,2,0,2,0,1,negative_test_query963_00001 negative_test_query963_00004
+bg,test_query964,1,3,0,0,0,0,0,,
+bg,test_query965,1,0,0,0,0,0,0,,
+bg,test_query966,1,5,5,5,0,5,0,1,negative_test_query966_00000 negative_test_query966_00001 negative_test_query966_00002 negative_test_query966_00003 negative_test_query966_00004
+bg,test_query967,1,3,1,1,0,1,0,1,negative_test_query967_00000
+bg,test_query968,1,2,1,1,0,1,0,1,negative_test_query968_00004
+bg,test_query969,1,4,2,2,0,2,0,1,negative_test_query969_00000 negative_test_query969_00007
+bg,test_query97,1,5,3,3,0,3,0,1,negative_test_query97_00000 negative_test_query97_00005 negative_test_query97_00007
+bg,test_query970,1,8,5,5,0,5,0,1,negative_test_query970_00000 negative_test_query970_00001 negative_test_query970_00002 negative_test_query970_00004 negative_test_query970_00005
+bg,test_query971,1,3,1,1,0,1,0,1,negative_test_query971_00004
+bg,test_query972,1,5,1,1,0,1,0,1,negative_test_query972_00003
+bg,test_query973,1,1,0,0,0,0,0,,
+bg,test_query974,1,7,4,4,0,4,0,1,negative_test_query974_00001 negative_test_query974_00002 negative_test_query974_00006 negative_test_query974_00007
+bg,test_query975,1,0,0,0,0,0,0,,
+bg,test_query976,1,3,3,2,0,2,0,1,negative_test_query976_00006 negative_test_query976_00007
+bg,test_query977,1,3,1,1,0,1,0,1,negative_test_query977_00006
+bg,test_query978,1,6,5,5,0,5,0,1,negative_test_query978_00002 negative_test_query978_00003 negative_test_query978_00004 negative_test_query978_00005 negative_test_query978_00007
+bg,test_query979,1,6,3,3,0,3,0,1,negative_test_query979_00000 negative_test_query979_00002 negative_test_query979_00004
+bg,test_query98,1,6,3,3,0,3,0,1,negative_test_query98_00004 negative_test_query98_00005 negative_test_query98_00007
+bg,test_query980,1,0,0,0,0,0,0,,
+bg,test_query981,1,2,0,0,0,0,0,,
+bg,test_query982,1,8,5,4,0,4,0,1,negative_test_query982_00001 negative_test_query982_00003 negative_test_query982_00004 negative_test_query982_00006
+bg,test_query983,1,4,4,4,0,4,0,1,negative_test_query983_00000 negative_test_query983_00001 negative_test_query983_00002 negative_test_query983_00003
+bg,test_query984,1,1,0,0,0,0,0,,
+bg,test_query985,1,6,4,4,0,4,0,1,negative_test_query985_00000 negative_test_query985_00001 negative_test_query985_00004 negative_test_query985_00006
+bg,test_query986,1,5,2,2,0,2,0,1,negative_test_query986_00001 negative_test_query986_00005
+bg,test_query987,1,0,0,0,0,0,0,,
+bg,test_query988,1,2,2,2,0,2,0,1,negative_test_query988_00001 negative_test_query988_00006
+bg,test_query989,1,4,1,1,0,1,0,3,negative_test_query989_00005
+bg,test_query99,1,0,0,0,0,0,0,,
+bg,test_query990,1,5,1,1,0,1,0,1,negative_test_query990_00005
+bg,test_query991,1,4,3,3,0,3,0,1,negative_test_query991_00000 negative_test_query991_00002 negative_test_query991_00003
+bg,test_query992,1,2,0,0,0,0,0,,
+bg,test_query993,1,1,0,0,0,0,0,,
+bg,test_query994,1,0,0,0,0,0,0,,
+bg,test_query995,1,3,1,0,0,0,1,,
+bg,test_query996,1,1,1,1,0,1,0,2,negative_test_query996_00002
+bg,test_query997,1,0,0,0,0,0,0,,
+bg,test_query998,1,4,1,1,0,1,0,1,negative_test_query998_00002
+bg,test_query999,1,0,0,0,0,0,0,,
+bn,test_query0,1,7,6,6,0,6,0,1,negative_test_query0_00000 negative_test_query0_00001 negative_test_query0_00002 negative_test_query0_00003 negative_test_query0_00004 negative_test_query0_00007
+bn,test_query1,1,2,2,2,0,2,0,1,negative_test_query1_00003 negative_test_query1_00004
+bn,test_query10,1,4,1,1,0,1,0,1,negative_test_query10_00000
+bn,test_query100,1,2,0,0,0,0,0,,
+bn,test_query1000,1,1,1,1,0,1,0,1,negative_test_query1000_00001
+bn,test_query1001,1,1,0,0,0,0,0,,
+bn,test_query1002,1,0,0,0,0,0,0,,
+bn,test_query1003,1,3,2,2,0,2,0,2,negative_test_query1003_00002 negative_test_query1003_00003
+bn,test_query1004,1,4,2,2,0,2,0,1,negative_test_query1004_00000 negative_test_query1004_00002
+bn,test_query1005,1,6,3,3,0,3,0,1,negative_test_query1005_00003 negative_test_query1005_00004 negative_test_query1005_00007
+bn,test_query1006,1,0,0,0,0,0,0,,
+bn,test_query1007,1,2,0,0,0,0,0,,
+bn,test_query1008,1,1,1,1,0,1,0,1,negative_test_query1008_00003
+bn,test_query1009,1,5,4,4,0,4,0,1,negative_test_query1009_00000 negative_test_query1009_00003 negative_test_query1009_00005 negative_test_query1009_00006
+bn,test_query101,1,1,1,1,0,1,0,1,negative_test_query101_00005
+bn,test_query1010,1,2,0,0,0,0,0,,
+bn,test_query1011,1,4,3,3,0,3,0,1,negative_test_query1011_00002 negative_test_query1011_00006 negative_test_query1011_00007
+bn,test_query1012,1,3,0,0,0,0,0,,
+bn,test_query1013,1,4,2,1,0,1,0,1,negative_test_query1013_00003
+bn,test_query1014,1,5,3,3,0,3,0,1,negative_test_query1014_00001 negative_test_query1014_00005 negative_test_query1014_00006
+bn,test_query1015,1,6,1,1,0,1,0,2,negative_test_query1015_00000
+bn,test_query1016,1,1,0,0,0,0,0,,
+bn,test_query1017,1,3,0,0,0,0,0,,
+bn,test_query1018,1,2,1,1,0,1,0,1,negative_test_query1018_00007
+bn,test_query1019,1,5,3,2,0,2,0,1,negative_test_query1019_00003 negative_test_query1019_00007
+bn,test_query102,1,7,5,5,0,5,0,1,negative_test_query102_00000 negative_test_query102_00001 negative_test_query102_00002 negative_test_query102_00004 negative_test_query102_00005
+bn,test_query1020,1,1,0,0,0,0,0,,
+bn,test_query1021,1,4,4,4,0,4,0,1,negative_test_query1021_00000 negative_test_query1021_00003 negative_test_query1021_00006 negative_test_query1021_00007
+bn,test_query1022,1,0,0,0,0,0,0,,
+bn,test_query1023,1,2,1,1,0,1,0,1,negative_test_query1023_00000
+bn,test_query1024,1,4,2,2,0,2,0,1,negative_test_query1024_00005 negative_test_query1024_00006
+bn,test_query1025,1,1,1,1,0,1,0,1,negative_test_query1025_00000
+bn,test_query1026,1,5,4,4,0,4,0,1,negative_test_query1026_00000 negative_test_query1026_00001 negative_test_query1026_00002 negative_test_query1026_00003
+bn,test_query1027,1,1,0,0,0,0,0,,
+bn,test_query1028,1,3,1,1,0,1,0,1,negative_test_query1028_00000
+bn,test_query1029,1,1,0,0,0,0,0,,
+bn,test_query103,1,4,1,1,0,1,0,1,negative_test_query103_00006
+bn,test_query1030,1,5,0,0,0,0,0,,
+bn,test_query1031,1,6,4,4,0,4,0,1,negative_test_query1031_00000 negative_test_query1031_00001 negative_test_query1031_00003 negative_test_query1031_00006
+bn,test_query1032,1,2,0,0,0,0,0,,
+bn,test_query1033,1,4,3,3,0,3,0,1,negative_test_query1033_00000 negative_test_query1033_00002 negative_test_query1033_00005
+bn,test_query1034,1,0,0,0,0,0,0,,
+bn,test_query1035,1,6,4,4,0,4,0,1,negative_test_query1035_00000 negative_test_query1035_00001 negative_test_query1035_00003 negative_test_query1035_00004
+bn,test_query1036,1,3,1,1,0,1,0,1,negative_test_query1036_00002
+bn,test_query1037,1,3,3,3,0,3,0,1,negative_test_query1037_00003 negative_test_query1037_00004 negative_test_query1037_00006
+bn,test_query1038,1,8,7,7,1,7,0,1,negative_test_query1038_00001 negative_test_query1038_00002 negative_test_query1038_00003 negative_test_query1038_00004 negative_test_query1038_00005 negative_test_query1038_00006 negative_test_query1038_00007
+bn,test_query1039,1,2,0,0,0,0,0,,
+bn,test_query104,1,5,5,5,0,5,0,1,negative_test_query104_00000 negative_test_query104_00001 negative_test_query104_00002 negative_test_query104_00003 negative_test_query104_00004
+bn,test_query1040,1,1,0,0,0,0,0,,
+bn,test_query1041,1,2,1,1,1,1,0,1,negative_test_query1041_00003
+bn,test_query1042,1,1,0,0,0,0,0,,
+bn,test_query1043,1,6,2,2,0,2,0,1,negative_test_query1043_00000 negative_test_query1043_00004
+bn,test_query1044,1,6,2,2,0,2,0,1,negative_test_query1044_00000 negative_test_query1044_00005
+bn,test_query1045,1,1,0,0,0,0,0,,
+bn,test_query1046,1,1,0,0,0,0,0,,
+bn,test_query1047,1,6,4,4,0,4,0,1,negative_test_query1047_00002 negative_test_query1047_00003 negative_test_query1047_00005 negative_test_query1047_00006
+bn,test_query1048,1,1,1,1,0,1,0,1,negative_test_query1048_00000
+bn,test_query1049,1,2,0,0,0,0,0,,
+bn,test_query105,1,1,0,0,0,0,0,,
+bn,test_query1050,1,1,0,0,0,0,0,,
+bn,test_query1051,1,4,1,1,0,1,0,1,negative_test_query1051_00000
+bn,test_query1052,1,3,2,2,0,2,0,1,negative_test_query1052_00000 negative_test_query1052_00002
+bn,test_query1053,1,2,0,0,0,0,0,,
+bn,test_query1054,1,2,0,0,0,0,0,,
+bn,test_query1055,1,5,1,1,0,1,0,1,negative_test_query1055_00001
+bn,test_query1056,1,5,2,2,0,2,0,1,negative_test_query1056_00001 negative_test_query1056_00002
+bn,test_query1057,1,6,1,1,0,1,0,1,negative_test_query1057_00007
+bn,test_query1058,1,6,3,3,0,3,0,1,negative_test_query1058_00000 negative_test_query1058_00001 negative_test_query1058_00002
+bn,test_query1059,1,4,2,2,0,2,0,1,negative_test_query1059_00001 negative_test_query1059_00002
+bn,test_query106,1,1,0,0,0,0,0,,
+bn,test_query1060,1,1,0,0,0,0,0,,
+bn,test_query1061,1,0,0,0,0,0,0,,
+bn,test_query1062,1,2,1,1,0,1,0,2,negative_test_query1062_00001
+bn,test_query1063,1,0,0,0,0,0,0,,
+bn,test_query1064,1,0,0,0,0,0,0,,
+bn,test_query1065,1,4,2,2,0,2,0,1,negative_test_query1065_00000 negative_test_query1065_00002
+bn,test_query1066,0,2,1,1,0,1,0,1,negative_test_query1066_00000
+bn,test_query107,1,5,1,1,0,1,0,1,negative_test_query107_00005
+bn,test_query108,1,4,2,2,0,2,0,1,negative_test_query108_00001 negative_test_query108_00002
+bn,test_query109,1,5,2,2,0,2,0,1,negative_test_query109_00004 negative_test_query109_00005
+bn,test_query11,1,6,3,3,0,3,0,2,negative_test_query11_00003 negative_test_query11_00004 negative_test_query11_00006
+bn,test_query110,1,2,0,0,0,0,0,,
+bn,test_query111,1,3,1,0,0,0,0,,
+bn,test_query112,1,0,0,0,0,0,0,,
+bn,test_query113,1,3,1,0,0,0,0,,
+bn,test_query114,1,2,1,1,0,1,0,1,negative_test_query114_00004
+bn,test_query115,1,3,2,2,0,2,0,1,negative_test_query115_00001 negative_test_query115_00005
+bn,test_query116,1,2,0,0,0,0,0,,
+bn,test_query117,1,6,4,4,2,4,0,1,negative_test_query117_00000 negative_test_query117_00001 negative_test_query117_00002 negative_test_query117_00006
+bn,test_query118,1,0,0,0,0,0,0,,
+bn,test_query119,1,7,4,4,0,4,0,1,negative_test_query119_00001 negative_test_query119_00002 negative_test_query119_00003 negative_test_query119_00007
+bn,test_query12,1,2,1,1,0,1,0,1,negative_test_query12_00005
+bn,test_query120,1,1,0,0,0,0,0,,
+bn,test_query121,1,2,1,1,0,1,0,1,negative_test_query121_00002
+bn,test_query122,1,6,0,0,0,0,0,,
+bn,test_query123,1,2,1,1,0,1,0,2,negative_test_query123_00004
+bn,test_query124,1,4,0,0,0,0,0,,
+bn,test_query125,1,8,6,6,0,6,0,1,negative_test_query125_00000 negative_test_query125_00001 negative_test_query125_00003 negative_test_query125_00004 negative_test_query125_00005 negative_test_query125_00006
+bn,test_query126,1,4,1,1,0,1,0,1,negative_test_query126_00006
+bn,test_query127,1,4,2,2,0,2,0,1,negative_test_query127_00000 negative_test_query127_00005
+bn,test_query128,1,2,0,0,0,0,0,,
+bn,test_query129,1,4,2,2,0,2,0,1,negative_test_query129_00000 negative_test_query129_00002
+bn,test_query13,1,7,4,4,0,4,0,1,negative_test_query13_00000 negative_test_query13_00002 negative_test_query13_00003 negative_test_query13_00005
+bn,test_query130,1,0,0,0,0,0,0,,
+bn,test_query131,1,2,0,0,0,0,0,,
+bn,test_query132,1,3,1,1,0,1,0,1,negative_test_query132_00003
+bn,test_query133,1,4,2,1,0,1,0,4,negative_test_query133_00003
+bn,test_query134,1,1,0,0,0,0,0,,
+bn,test_query135,1,5,2,2,0,2,0,1,negative_test_query135_00000 negative_test_query135_00002
+bn,test_query136,1,5,4,4,0,4,0,1,negative_test_query136_00001 negative_test_query136_00002 negative_test_query136_00005 negative_test_query136_00006
+bn,test_query137,1,1,1,1,0,1,0,1,negative_test_query137_00001
+bn,test_query138,1,5,1,1,0,1,0,5,negative_test_query138_00007
+bn,test_query139,1,6,4,4,0,4,0,1,negative_test_query139_00000 negative_test_query139_00002 negative_test_query139_00003 negative_test_query139_00007
+bn,test_query14,1,6,3,3,0,3,0,1,negative_test_query14_00002 negative_test_query14_00004 negative_test_query14_00007
+bn,test_query140,1,2,0,0,0,0,0,,
+bn,test_query141,1,3,3,3,0,3,0,1,negative_test_query141_00002 negative_test_query141_00005 negative_test_query141_00006
+bn,test_query142,1,5,0,0,0,0,0,,
+bn,test_query143,1,1,0,0,0,0,0,,
+bn,test_query144,1,6,5,4,0,4,0,1,negative_test_query144_00000 negative_test_query144_00001 negative_test_query144_00003 negative_test_query144_00004
+bn,test_query145,1,4,1,1,0,1,0,1,negative_test_query145_00001
+bn,test_query146,1,1,0,0,0,0,0,,
+bn,test_query1461,0,2,2,2,0,2,0,1,negative_test_query1461_00005 negative_test_query1461_00006
+bn,test_query147,1,6,5,5,0,5,0,1,negative_test_query147_00000 negative_test_query147_00002 negative_test_query147_00003 negative_test_query147_00004 negative_test_query147_00006
+bn,test_query148,1,6,4,4,0,4,0,1,negative_test_query148_00000 negative_test_query148_00002 negative_test_query148_00003 negative_test_query148_00005
+bn,test_query149,1,4,2,2,0,2,0,1,negative_test_query149_00000 negative_test_query149_00001
+bn,test_query15,1,0,0,0,0,0,0,,
+bn,test_query150,1,1,1,1,0,1,0,5,negative_test_query150_00005
+bn,test_query151,1,6,5,5,0,5,0,1,negative_test_query151_00000 negative_test_query151_00002 negative_test_query151_00003 negative_test_query151_00004 negative_test_query151_00005
+bn,test_query152,1,4,1,0,0,0,1,,
+bn,test_query153,1,4,1,1,1,0,0,1,negative_test_query153_00000
+bn,test_query154,1,3,0,0,0,0,0,,
+bn,test_query155,1,1,0,0,0,0,0,,
+bn,test_query156,1,4,1,1,0,1,0,1,negative_test_query156_00000
+bn,test_query157,1,4,2,2,0,2,0,1,negative_test_query157_00000 negative_test_query157_00002
+bn,test_query158,1,1,0,0,0,0,0,,
+bn,test_query159,1,4,3,3,1,3,0,1,negative_test_query159_00000 negative_test_query159_00002 negative_test_query159_00003
+bn,test_query16,1,7,6,6,0,6,0,1,negative_test_query16_00001 negative_test_query16_00002 negative_test_query16_00003 negative_test_query16_00004 negative_test_query16_00005 negative_test_query16_00007
+bn,test_query160,1,2,0,0,0,0,0,,
+bn,test_query161,1,4,3,3,0,3,0,1,negative_test_query161_00000 negative_test_query161_00001 negative_test_query161_00006
+bn,test_query162,1,1,0,0,0,0,0,,
+bn,test_query163,1,1,0,0,0,0,0,,
+bn,test_query164,1,7,4,4,1,3,0,1,negative_test_query164_00000 negative_test_query164_00003 negative_test_query164_00004 negative_test_query164_00005
+bn,test_query165,1,4,0,0,0,0,0,,
+bn,test_query166,1,3,2,2,0,2,0,1,negative_test_query166_00000 negative_test_query166_00002
+bn,test_query167,1,7,5,5,0,5,0,1,negative_test_query167_00001 negative_test_query167_00002 negative_test_query167_00003 negative_test_query167_00004 negative_test_query167_00007
+bn,test_query168,1,5,4,4,0,4,0,1,negative_test_query168_00000 negative_test_query168_00001 negative_test_query168_00002 negative_test_query168_00003
+bn,test_query169,1,4,2,2,0,2,0,1,negative_test_query169_00005 negative_test_query169_00007
+bn,test_query17,1,1,0,0,0,0,0,,
+bn,test_query170,1,3,2,0,0,0,0,,
+bn,test_query171,1,1,0,0,0,0,0,,
+bn,test_query172,1,3,0,0,0,0,0,,
+bn,test_query173,1,2,0,0,0,0,0,,
+bn,test_query174,1,2,1,1,0,1,0,1,negative_test_query174_00000
+bn,test_query175,1,1,1,0,0,0,1,,
+bn,test_query176,1,2,0,0,0,0,0,,
+bn,test_query177,1,1,0,0,0,0,0,,
+bn,test_query178,1,2,0,0,0,0,0,,
+bn,test_query179,1,2,0,0,0,0,0,,
+bn,test_query18,1,5,2,2,0,2,0,1,negative_test_query18_00001 negative_test_query18_00005
+bn,test_query180,1,2,2,2,1,2,0,1,negative_test_query180_00000 negative_test_query180_00001
+bn,test_query181,1,1,1,1,0,1,0,1,negative_test_query181_00007
+bn,test_query182,1,1,0,0,0,0,0,,
+bn,test_query183,1,5,4,4,1,3,0,1,negative_test_query183_00004 negative_test_query183_00005 negative_test_query183_00006 negative_test_query183_00007
+bn,test_query184,1,1,1,1,0,1,0,1,negative_test_query184_00006
+bn,test_query185,1,2,1,1,0,1,0,2,negative_test_query185_00003
+bn,test_query186,1,2,1,1,0,1,0,1,negative_test_query186_00006
+bn,test_query187,1,1,0,0,0,0,0,,
+bn,test_query188,1,1,0,0,0,0,0,,
+bn,test_query189,1,6,6,6,0,6,0,1,negative_test_query189_00000 negative_test_query189_00001 negative_test_query189_00002 negative_test_query189_00003 negative_test_query189_00004 negative_test_query189_00005
+bn,test_query19,1,4,0,0,0,0,0,,
+bn,test_query190,1,2,1,1,0,1,0,1,negative_test_query190_00003
+bn,test_query191,1,2,1,1,0,1,0,1,negative_test_query191_00004
+bn,test_query192,1,0,0,0,0,0,0,,
+bn,test_query193,1,0,0,0,0,0,0,,
+bn,test_query194,1,1,1,1,0,1,0,1,negative_test_query194_00000
+bn,test_query195,1,2,2,2,0,2,0,1,negative_test_query195_00000 negative_test_query195_00001
+bn,test_query196,1,0,0,0,0,0,0,,
+bn,test_query197,1,6,1,0,0,0,1,,
+bn,test_query198,1,2,0,0,0,0,0,,
+bn,test_query199,1,3,1,1,0,1,0,5,negative_test_query199_00004
+bn,test_query2,1,3,0,0,0,0,0,,
+bn,test_query20,1,4,3,3,0,3,0,1,negative_test_query20_00000 negative_test_query20_00001 negative_test_query20_00003
+bn,test_query200,1,5,4,4,1,4,0,1,negative_test_query200_00000 negative_test_query200_00001 negative_test_query200_00004 negative_test_query200_00007
+bn,test_query201,1,4,1,1,0,1,0,1,negative_test_query201_00004
+bn,test_query202,1,5,2,2,0,2,0,1,negative_test_query202_00000 negative_test_query202_00001
+bn,test_query203,1,1,0,0,0,0,0,,
+bn,test_query204,1,4,2,2,0,2,0,1,negative_test_query204_00000 negative_test_query204_00007
+bn,test_query205,1,3,1,1,0,1,0,5,negative_test_query205_00002
+bn,test_query206,1,4,1,0,0,0,0,,
+bn,test_query207,1,0,0,0,0,0,0,,
+bn,test_query208,1,3,2,1,1,0,0,1,negative_test_query208_00000
+bn,test_query209,1,4,1,1,0,1,0,1,negative_test_query209_00001
+bn,test_query21,1,2,1,1,0,1,0,1,negative_test_query21_00004
+bn,test_query210,1,1,0,0,0,0,0,,
+bn,test_query211,1,1,0,0,0,0,0,,
+bn,test_query212,1,3,2,1,0,1,0,2,negative_test_query212_00007
+bn,test_query213,1,5,3,2,0,2,0,1,negative_test_query213_00004 negative_test_query213_00006
+bn,test_query214,1,2,0,0,0,0,0,,
+bn,test_query215,1,1,0,0,0,0,0,,
+bn,test_query216,1,3,2,2,0,2,0,1,negative_test_query216_00004 negative_test_query216_00007
+bn,test_query217,1,1,0,0,0,0,0,,
+bn,test_query218,1,2,1,0,0,0,0,,
+bn,test_query219,1,5,3,3,0,3,0,1,negative_test_query219_00000 negative_test_query219_00002 negative_test_query219_00005
+bn,test_query22,1,6,5,5,0,5,0,1,negative_test_query22_00001 negative_test_query22_00002 negative_test_query22_00004 negative_test_query22_00005 negative_test_query22_00006
+bn,test_query220,1,1,1,1,0,1,0,1,negative_test_query220_00000
+bn,test_query221,1,0,0,0,0,0,0,,
+bn,test_query222,1,3,0,0,0,0,0,,
+bn,test_query223,1,5,4,3,0,3,0,1,negative_test_query223_00002 negative_test_query223_00004 negative_test_query223_00005
+bn,test_query224,1,2,1,0,0,0,0,,
+bn,test_query225,1,0,0,0,0,0,0,,
+bn,test_query226,1,0,0,0,0,0,0,,
+bn,test_query227,1,4,2,2,1,1,0,1,negative_test_query227_00000 negative_test_query227_00002
+bn,test_query228,1,7,3,2,0,2,0,1,negative_test_query228_00003 negative_test_query228_00007
+bn,test_query229,1,5,1,1,0,1,0,1,negative_test_query229_00001
+bn,test_query23,1,2,0,0,0,0,0,,
+bn,test_query230,1,1,0,0,0,0,0,,
+bn,test_query231,1,0,0,0,0,0,0,,
+bn,test_query232,1,3,0,0,0,0,0,,
+bn,test_query233,1,1,0,0,0,0,0,,
+bn,test_query234,1,4,0,0,0,0,0,,
+bn,test_query235,1,1,0,0,0,0,0,,
+bn,test_query236,1,4,1,1,0,1,0,1,negative_test_query236_00001
+bn,test_query237,1,8,6,6,0,6,0,1,negative_test_query237_00000 negative_test_query237_00002 negative_test_query237_00003 negative_test_query237_00004 negative_test_query237_00005 negative_test_query237_00006
+bn,test_query238,1,3,2,2,0,2,0,1,negative_test_query238_00001 negative_test_query238_00006
+bn,test_query239,1,6,2,2,0,2,0,1,negative_test_query239_00003 negative_test_query239_00006
+bn,test_query24,1,7,2,2,0,2,0,1,negative_test_query24_00004 negative_test_query24_00005
+bn,test_query240,1,0,0,0,0,0,0,,
+bn,test_query241,1,1,1,1,0,1,0,1,negative_test_query241_00001
+bn,test_query242,1,4,2,2,0,2,0,1,negative_test_query242_00000 negative_test_query242_00006
+bn,test_query243,1,2,2,2,0,2,0,2,negative_test_query243_00001 negative_test_query243_00007
+bn,test_query244,1,3,0,0,0,0,0,,
+bn,test_query245,1,3,1,1,0,1,0,1,negative_test_query245_00000
+bn,test_query246,1,5,1,1,0,1,0,1,negative_test_query246_00002
+bn,test_query247,1,4,2,2,0,2,0,1,negative_test_query247_00000 negative_test_query247_00005
+bn,test_query248,1,0,0,0,0,0,0,,
+bn,test_query249,1,0,0,0,0,0,0,,
+bn,test_query25,1,4,2,2,0,2,0,1,negative_test_query25_00000 negative_test_query25_00002
+bn,test_query250,1,6,3,3,1,2,0,1,negative_test_query250_00000 negative_test_query250_00001 negative_test_query250_00002
+bn,test_query251,1,1,0,0,0,0,0,,
+bn,test_query252,1,3,0,0,0,0,0,,
+bn,test_query253,1,3,3,3,0,3,0,1,negative_test_query253_00001 negative_test_query253_00003 negative_test_query253_00004
+bn,test_query254,1,5,1,1,0,1,0,1,negative_test_query254_00005
+bn,test_query255,1,1,0,0,0,0,0,,
+bn,test_query256,1,2,0,0,0,0,0,,
+bn,test_query257,1,0,0,0,0,0,0,,
+bn,test_query258,1,6,4,3,0,3,0,1,negative_test_query258_00000 negative_test_query258_00001 negative_test_query258_00002
+bn,test_query259,1,3,0,0,0,0,0,,
+bn,test_query26,1,3,1,0,0,0,0,,
+bn,test_query260,1,1,0,0,0,0,0,,
+bn,test_query261,1,2,0,0,0,0,0,,
+bn,test_query262,1,7,2,2,0,2,0,1,negative_test_query262_00006 negative_test_query262_00007
+bn,test_query263,1,5,2,2,0,2,0,1,negative_test_query263_00000 negative_test_query263_00004
+bn,test_query264,1,2,0,0,0,0,0,,
+bn,test_query265,1,2,0,0,0,0,0,,
+bn,test_query266,1,1,1,1,0,1,0,1,negative_test_query266_00001
+bn,test_query267,1,1,0,0,0,0,0,,
+bn,test_query268,1,7,4,4,0,4,0,1,negative_test_query268_00002 negative_test_query268_00003 negative_test_query268_00004 negative_test_query268_00007
+bn,test_query269,1,1,1,1,0,1,0,1,negative_test_query269_00000
+bn,test_query27,1,5,3,3,0,3,0,1,negative_test_query27_00000 negative_test_query27_00003 negative_test_query27_00004
+bn,test_query270,1,1,0,0,0,0,0,,
+bn,test_query271,1,3,2,1,0,1,0,1,negative_test_query271_00004
+bn,test_query272,1,2,0,0,0,0,0,,
+bn,test_query273,1,0,0,0,0,0,0,,
+bn,test_query274,1,4,3,3,0,3,0,1,negative_test_query274_00004 negative_test_query274_00005 negative_test_query274_00006
+bn,test_query275,1,5,1,1,0,1,0,1,negative_test_query275_00003
+bn,test_query276,1,1,0,0,0,0,0,,
+bn,test_query277,1,1,1,1,0,1,0,1,negative_test_query277_00003
+bn,test_query278,1,2,1,1,0,1,0,2,negative_test_query278_00007
+bn,test_query279,1,5,3,2,0,2,0,1,negative_test_query279_00000 negative_test_query279_00001
+bn,test_query28,1,4,0,0,0,0,0,,
+bn,test_query280,1,0,0,0,0,0,0,,
+bn,test_query281,1,4,3,3,0,3,0,1,negative_test_query281_00002 negative_test_query281_00004 negative_test_query281_00007
+bn,test_query282,1,0,0,0,0,0,0,,
+bn,test_query283,1,2,0,0,0,0,0,,
+bn,test_query284,1,0,0,0,0,0,0,,
+bn,test_query285,1,0,0,0,0,0,0,,
+bn,test_query286,1,2,0,0,0,0,0,,
+bn,test_query287,1,4,1,1,0,1,0,1,negative_test_query287_00005
+bn,test_query288,1,7,4,4,1,4,0,1,negative_test_query288_00000 negative_test_query288_00004 negative_test_query288_00005 negative_test_query288_00007
+bn,test_query289,1,0,0,0,0,0,0,,
+bn,test_query29,1,3,2,2,0,2,0,1,negative_test_query29_00001 negative_test_query29_00003
+bn,test_query290,1,2,0,0,0,0,0,,
+bn,test_query291,1,2,0,0,0,0,0,,
+bn,test_query292,1,3,1,1,0,1,0,2,negative_test_query292_00004
+bn,test_query293,1,1,0,0,0,0,0,,
+bn,test_query294,1,2,0,0,0,0,0,,
+bn,test_query295,1,4,0,0,0,0,0,,
+bn,test_query296,1,3,1,1,0,1,0,1,negative_test_query296_00004
+bn,test_query297,1,2,1,1,0,1,0,2,negative_test_query297_00002
+bn,test_query298,1,1,0,0,0,0,0,,
+bn,test_query299,1,3,2,2,0,2,0,3,negative_test_query299_00000 negative_test_query299_00001
+bn,test_query3,1,2,2,2,0,2,0,1,negative_test_query3_00000 negative_test_query3_00007
+bn,test_query30,1,6,4,4,0,4,0,1,negative_test_query30_00000 negative_test_query30_00003 negative_test_query30_00004 negative_test_query30_00006
+bn,test_query300,1,4,1,1,0,1,0,1,negative_test_query300_00003
+bn,test_query301,1,5,4,4,0,4,0,1,negative_test_query301_00000 negative_test_query301_00002 negative_test_query301_00003 negative_test_query301_00006
+bn,test_query302,1,3,1,1,0,1,0,1,negative_test_query302_00000
+bn,test_query303,1,2,0,0,0,0,0,,
+bn,test_query304,1,4,1,1,0,1,0,1,negative_test_query304_00002
+bn,test_query305,1,4,2,2,0,2,0,1,negative_test_query305_00002 negative_test_query305_00003
+bn,test_query306,1,5,4,4,0,4,0,1,negative_test_query306_00001 negative_test_query306_00002 negative_test_query306_00003 negative_test_query306_00004
+bn,test_query307,1,3,1,1,0,1,0,4,negative_test_query307_00001
+bn,test_query308,1,2,0,0,0,0,0,,
+bn,test_query309,1,6,0,0,0,0,0,,
+bn,test_query31,1,8,6,6,0,6,0,1,negative_test_query31_00000 negative_test_query31_00002 negative_test_query31_00003 negative_test_query31_00004 negative_test_query31_00005 negative_test_query31_00007
+bn,test_query310,1,4,3,3,0,3,0,1,negative_test_query310_00002 negative_test_query310_00005 negative_test_query310_00006
+bn,test_query311,1,5,2,2,0,2,0,1,negative_test_query311_00000 negative_test_query311_00003
+bn,test_query312,1,1,0,0,0,0,0,,
+bn,test_query313,1,4,2,2,0,2,0,1,negative_test_query313_00000 negative_test_query313_00006
+bn,test_query314,1,1,0,0,0,0,0,,
+bn,test_query315,1,8,6,6,0,6,0,1,negative_test_query315_00000 negative_test_query315_00001 negative_test_query315_00003 negative_test_query315_00004 negative_test_query315_00005 negative_test_query315_00006
+bn,test_query316,1,1,0,0,0,0,0,,
+bn,test_query317,1,7,3,3,0,3,0,1,negative_test_query317_00000 negative_test_query317_00003 negative_test_query317_00005
+bn,test_query318,1,8,3,3,0,3,0,1,negative_test_query318_00000 negative_test_query318_00004 negative_test_query318_00006
+bn,test_query319,1,2,1,1,0,1,0,1,negative_test_query319_00000
+bn,test_query32,1,3,1,1,0,1,0,1,negative_test_query32_00007
+bn,test_query320,1,7,6,6,0,6,0,1,negative_test_query320_00000 negative_test_query320_00001 negative_test_query320_00003 negative_test_query320_00005 negative_test_query320_00006 negative_test_query320_00007
+bn,test_query321,1,2,1,1,0,1,0,1,negative_test_query321_00000
+bn,test_query322,1,8,8,8,1,8,0,1,negative_test_query322_00000 negative_test_query322_00001 negative_test_query322_00002 negative_test_query322_00003 negative_test_query322_00004 negative_test_query322_00005 negative_test_query322_00006 negative_test_query322_00007
+bn,test_query323,1,1,0,0,0,0,0,,
+bn,test_query324,1,6,5,5,0,5,0,1,negative_test_query324_00000 negative_test_query324_00001 negative_test_query324_00002 negative_test_query324_00003 negative_test_query324_00004
+bn,test_query325,1,2,1,1,0,1,0,1,negative_test_query325_00001
+bn,test_query326,1,1,1,1,0,1,0,1,negative_test_query326_00000
+bn,test_query327,1,2,1,1,0,1,0,2,negative_test_query327_00003
+bn,test_query328,1,7,4,3,0,3,0,1,negative_test_query328_00003 negative_test_query328_00004 negative_test_query328_00007
+bn,test_query329,1,6,3,3,0,3,0,1,negative_test_query329_00001 negative_test_query329_00005 negative_test_query329_00006
+bn,test_query33,1,7,7,7,0,7,0,1,negative_test_query33_00000 negative_test_query33_00001 negative_test_query33_00002 negative_test_query33_00003 negative_test_query33_00004 negative_test_query33_00005 negative_test_query33_00006
+bn,test_query330,1,8,3,3,0,3,0,1,negative_test_query330_00000 negative_test_query330_00002 negative_test_query330_00005
+bn,test_query331,1,4,1,1,0,1,0,1,negative_test_query331_00000
+bn,test_query332,1,0,0,0,0,0,0,,
+bn,test_query333,1,2,2,1,0,1,0,1,negative_test_query333_00001
+bn,test_query334,1,1,1,1,0,1,0,1,negative_test_query334_00000
+bn,test_query335,1,1,1,1,0,1,0,1,negative_test_query335_00003
+bn,test_query336,1,7,3,3,0,3,0,2,negative_test_query336_00001 negative_test_query336_00003 negative_test_query336_00005
+bn,test_query337,1,3,1,1,0,1,0,1,negative_test_query337_00000
+bn,test_query338,1,5,3,3,0,3,0,1,negative_test_query338_00002 negative_test_query338_00004 negative_test_query338_00006
+bn,test_query339,1,8,8,8,1,8,0,1,negative_test_query339_00000 negative_test_query339_00001 negative_test_query339_00002 negative_test_query339_00003 negative_test_query339_00004 negative_test_query339_00005 negative_test_query339_00006 negative_test_query339_00007
+bn,test_query34,1,6,1,1,0,1,0,5,negative_test_query34_00001
+bn,test_query340,1,5,3,3,0,3,0,1,negative_test_query340_00000 negative_test_query340_00001 negative_test_query340_00002
+bn,test_query341,1,3,0,0,0,0,0,,
+bn,test_query342,1,5,3,3,1,2,0,1,negative_test_query342_00003 negative_test_query342_00004 negative_test_query342_00007
+bn,test_query343,1,7,3,3,0,3,0,1,negative_test_query343_00002 negative_test_query343_00003 negative_test_query343_00005
+bn,test_query344,1,4,3,3,0,3,0,1,negative_test_query344_00001 negative_test_query344_00006 negative_test_query344_00007
+bn,test_query345,1,1,0,0,0,0,0,,
+bn,test_query346,1,3,0,0,0,0,0,,
+bn,test_query347,1,4,2,2,0,2,0,1,negative_test_query347_00000 negative_test_query347_00003
+bn,test_query348,1,5,3,3,0,3,0,1,negative_test_query348_00003 negative_test_query348_00004 negative_test_query348_00005
+bn,test_query349,1,3,0,0,0,0,0,,
+bn,test_query35,1,8,6,6,1,6,0,1,negative_test_query35_00000 negative_test_query35_00001 negative_test_query35_00002 negative_test_query35_00005 negative_test_query35_00006 negative_test_query35_00007
+bn,test_query350,1,1,0,0,0,0,0,,
+bn,test_query351,1,2,0,0,0,0,0,,
+bn,test_query352,1,6,3,3,1,3,0,1,negative_test_query352_00001 negative_test_query352_00005 negative_test_query352_00006
+bn,test_query353,1,2,1,1,0,1,0,1,negative_test_query353_00006
+bn,test_query354,1,2,0,0,0,0,0,,
+bn,test_query355,1,3,1,1,0,1,0,1,negative_test_query355_00004
+bn,test_query356,1,0,0,0,0,0,0,,
+bn,test_query357,1,4,1,1,0,1,0,1,negative_test_query357_00006
+bn,test_query358,1,8,5,5,1,5,0,1,negative_test_query358_00000 negative_test_query358_00001 negative_test_query358_00004 negative_test_query358_00006 negative_test_query358_00007
+bn,test_query359,1,3,0,0,0,0,0,,
+bn,test_query36,1,6,4,4,0,4,0,1,negative_test_query36_00000 negative_test_query36_00001 negative_test_query36_00002 negative_test_query36_00006
+bn,test_query360,1,4,2,2,0,2,0,1,negative_test_query360_00001 negative_test_query360_00004
+bn,test_query361,1,2,2,2,0,2,0,1,negative_test_query361_00005 negative_test_query361_00007
+bn,test_query362,1,3,0,0,0,0,0,,
+bn,test_query363,1,2,0,0,0,0,0,,
+bn,test_query364,1,0,0,0,0,0,0,,
+bn,test_query365,1,2,0,0,0,0,0,,
+bn,test_query366,1,4,2,1,0,1,0,3,negative_test_query366_00006
+bn,test_query367,1,0,0,0,0,0,0,,
+bn,test_query368,1,4,1,1,0,1,0,1,negative_test_query368_00007
+bn,test_query369,1,3,2,2,0,2,0,1,negative_test_query369_00003 negative_test_query369_00005
+bn,test_query37,1,4,2,2,0,2,0,1,negative_test_query37_00002 negative_test_query37_00005
+bn,test_query370,1,1,0,0,0,0,0,,
+bn,test_query371,1,0,0,0,0,0,0,,
+bn,test_query372,1,3,1,1,0,1,0,1,negative_test_query372_00002
+bn,test_query373,1,2,0,0,0,0,0,,
+bn,test_query374,1,2,1,1,0,1,0,1,negative_test_query374_00004
+bn,test_query375,1,1,1,1,0,1,0,2,negative_test_query375_00001
+bn,test_query376,1,7,1,1,0,1,0,1,negative_test_query376_00000
+bn,test_query377,1,3,1,0,0,0,0,,
+bn,test_query378,1,1,0,0,0,0,0,,
+bn,test_query379,1,5,4,4,0,4,0,1,negative_test_query379_00000 negative_test_query379_00001 negative_test_query379_00002 negative_test_query379_00007
+bn,test_query38,1,2,0,0,0,0,0,,
+bn,test_query380,1,4,2,2,0,2,0,1,negative_test_query380_00004 negative_test_query380_00005
+bn,test_query381,1,1,0,0,0,0,0,,
+bn,test_query382,1,8,7,7,0,7,0,1,negative_test_query382_00000 negative_test_query382_00001 negative_test_query382_00002 negative_test_query382_00003 negative_test_query382_00004 negative_test_query382_00005 negative_test_query382_00007
+bn,test_query383,1,1,0,0,0,0,0,,
+bn,test_query384,1,0,0,0,0,0,0,,
+bn,test_query385,1,0,0,0,0,0,0,,
+bn,test_query386,1,1,0,0,0,0,0,,
+bn,test_query387,1,0,0,0,0,0,0,,
+bn,test_query388,1,7,5,2,0,2,0,1,negative_test_query388_00001 negative_test_query388_00007
+bn,test_query389,1,2,2,2,0,2,0,1,negative_test_query389_00000 negative_test_query389_00002
+bn,test_query39,1,5,2,2,0,2,0,1,negative_test_query39_00001 negative_test_query39_00003
+bn,test_query390,1,4,2,2,0,2,0,2,negative_test_query390_00000 negative_test_query390_00006
+bn,test_query391,1,4,2,2,0,2,0,1,negative_test_query391_00002 negative_test_query391_00004
+bn,test_query392,1,1,0,0,0,0,0,,
+bn,test_query393,1,7,2,2,0,2,0,1,negative_test_query393_00000 negative_test_query393_00002
+bn,test_query394,1,3,1,1,0,1,0,1,negative_test_query394_00003
+bn,test_query395,1,1,0,0,0,0,0,,
+bn,test_query396,1,5,1,1,0,1,0,1,negative_test_query396_00003
+bn,test_query397,1,3,0,0,0,0,0,,
+bn,test_query398,1,2,0,0,0,0,0,,
+bn,test_query399,1,4,1,1,0,1,0,1,negative_test_query399_00001
+bn,test_query4,1,6,5,5,0,5,0,1,negative_test_query4_00000 negative_test_query4_00001 negative_test_query4_00003 negative_test_query4_00004 negative_test_query4_00005
+bn,test_query40,1,6,3,3,0,3,0,1,negative_test_query40_00000 negative_test_query40_00001 negative_test_query40_00003
+bn,test_query400,1,2,0,0,0,0,0,,
+bn,test_query401,1,2,0,0,0,0,0,,
+bn,test_query402,1,0,0,0,0,0,0,,
+bn,test_query403,1,0,0,0,0,0,0,,
+bn,test_query404,1,7,4,4,0,4,0,1,negative_test_query404_00000 negative_test_query404_00001 negative_test_query404_00002 negative_test_query404_00007
+bn,test_query405,1,6,2,1,0,1,0,3,negative_test_query405_00007
+bn,test_query406,1,5,2,2,0,2,0,1,negative_test_query406_00000 negative_test_query406_00007
+bn,test_query407,1,1,0,0,0,0,0,,
+bn,test_query408,1,2,1,1,0,1,0,3,negative_test_query408_00000
+bn,test_query409,1,3,1,1,0,1,0,1,negative_test_query409_00002
+bn,test_query41,1,7,6,6,0,6,0,1,negative_test_query41_00000 negative_test_query41_00002 negative_test_query41_00004 negative_test_query41_00005 negative_test_query41_00006 negative_test_query41_00007
+bn,test_query410,1,3,0,0,0,0,0,,
+bn,test_query411,1,3,2,2,0,2,0,1,negative_test_query411_00000 negative_test_query411_00003
+bn,test_query412,1,5,2,2,0,2,0,1,negative_test_query412_00000 negative_test_query412_00001
+bn,test_query413,1,5,0,0,0,0,0,,
+bn,test_query414,1,5,1,1,0,1,0,1,negative_test_query414_00000
+bn,test_query415,1,5,3,3,0,3,0,1,negative_test_query415_00000 negative_test_query415_00004 negative_test_query415_00006
+bn,test_query416,1,0,0,0,0,0,0,,
+bn,test_query417,1,5,4,4,0,4,0,1,negative_test_query417_00000 negative_test_query417_00001 negative_test_query417_00002 negative_test_query417_00003
+bn,test_query418,1,2,1,1,0,1,0,1,negative_test_query418_00006
+bn,test_query419,1,2,0,0,0,0,0,,
+bn,test_query42,1,6,6,6,0,6,0,1,negative_test_query42_00000 negative_test_query42_00002 negative_test_query42_00003 negative_test_query42_00004 negative_test_query42_00005 negative_test_query42_00007
+bn,test_query420,1,1,0,0,0,0,0,,
+bn,test_query421,1,0,0,0,0,0,0,,
+bn,test_query422,1,3,3,3,0,3,0,1,negative_test_query422_00000 negative_test_query422_00002 negative_test_query422_00003
+bn,test_query423,1,2,1,1,0,1,0,5,negative_test_query423_00003
+bn,test_query424,1,1,0,0,0,0,0,,
+bn,test_query425,1,2,1,1,0,1,0,2,negative_test_query425_00007
+bn,test_query426,1,6,5,5,0,5,0,1,negative_test_query426_00000 negative_test_query426_00002 negative_test_query426_00004 negative_test_query426_00005 negative_test_query426_00007
+bn,test_query427,1,0,0,0,0,0,0,,
+bn,test_query428,1,0,0,0,0,0,0,,
+bn,test_query429,1,8,7,7,1,7,0,1,negative_test_query429_00000 negative_test_query429_00001 negative_test_query429_00002 negative_test_query429_00003 negative_test_query429_00004 negative_test_query429_00005 negative_test_query429_00007
+bn,test_query43,1,3,1,1,0,1,0,1,negative_test_query43_00006
+bn,test_query430,1,3,2,2,0,2,0,1,negative_test_query430_00000 negative_test_query430_00004
+bn,test_query431,1,3,0,0,0,0,0,,
+bn,test_query432,1,3,0,0,0,0,0,,
+bn,test_query433,1,0,0,0,0,0,0,,
+bn,test_query434,1,2,1,0,0,0,0,,
+bn,test_query435,1,4,0,0,0,0,0,,
+bn,test_query436,1,1,0,0,0,0,0,,
+bn,test_query437,1,0,0,0,0,0,0,,
+bn,test_query438,1,3,2,2,0,2,0,2,negative_test_query438_00001 negative_test_query438_00007
+bn,test_query439,1,2,0,0,0,0,0,,
+bn,test_query44,1,6,4,4,0,4,0,1,negative_test_query44_00000 negative_test_query44_00001 negative_test_query44_00004 negative_test_query44_00006
+bn,test_query440,1,0,0,0,0,0,0,,
+bn,test_query441,1,0,0,0,0,0,0,,
+bn,test_query442,1,4,2,2,0,2,0,1,negative_test_query442_00005 negative_test_query442_00007
+bn,test_query443,1,3,0,0,0,0,0,,
+bn,test_query444,1,6,4,4,0,4,0,1,negative_test_query444_00000 negative_test_query444_00003 negative_test_query444_00004 negative_test_query444_00007
+bn,test_query445,1,1,0,0,0,0,0,,
+bn,test_query446,1,6,6,6,0,6,0,1,negative_test_query446_00000 negative_test_query446_00001 negative_test_query446_00002 negative_test_query446_00003 negative_test_query446_00006 negative_test_query446_00007
+bn,test_query447,1,1,0,0,0,0,0,,
+bn,test_query448,1,4,1,1,0,1,0,1,negative_test_query448_00001
+bn,test_query449,1,5,2,2,0,2,0,1,negative_test_query449_00000 negative_test_query449_00001
+bn,test_query45,1,4,2,2,0,2,0,1,negative_test_query45_00001 negative_test_query45_00004
+bn,test_query450,1,8,5,5,0,5,0,1,negative_test_query450_00000 negative_test_query450_00001 negative_test_query450_00003 negative_test_query450_00004 negative_test_query450_00007
+bn,test_query451,1,8,5,5,0,5,0,1,negative_test_query451_00000 negative_test_query451_00001 negative_test_query451_00004 negative_test_query451_00005 negative_test_query451_00006
+bn,test_query452,1,2,0,0,0,0,0,,
+bn,test_query453,1,7,6,6,0,6,0,1,negative_test_query453_00000 negative_test_query453_00001 negative_test_query453_00002 negative_test_query453_00003 negative_test_query453_00004 negative_test_query453_00005
+bn,test_query454,1,5,2,2,0,2,0,1,negative_test_query454_00003 negative_test_query454_00006
+bn,test_query455,1,5,1,1,0,1,0,1,negative_test_query455_00000
+bn,test_query456,1,6,4,4,0,4,0,1,negative_test_query456_00000 negative_test_query456_00005 negative_test_query456_00006 negative_test_query456_00007
+bn,test_query457,1,3,2,2,0,2,0,1,negative_test_query457_00002 negative_test_query457_00004
+bn,test_query458,1,4,2,2,0,2,0,1,negative_test_query458_00000 negative_test_query458_00001
+bn,test_query459,1,2,0,0,0,0,0,,
+bn,test_query46,1,7,6,6,0,6,0,1,negative_test_query46_00001 negative_test_query46_00002 negative_test_query46_00003 negative_test_query46_00004 negative_test_query46_00005 negative_test_query46_00006
+bn,test_query460,1,3,1,1,0,1,0,4,negative_test_query460_00006
+bn,test_query461,1,7,6,6,0,6,0,1,negative_test_query461_00000 negative_test_query461_00002 negative_test_query461_00003 negative_test_query461_00004 negative_test_query461_00005 negative_test_query461_00007
+bn,test_query462,1,3,1,1,0,1,0,2,negative_test_query462_00006
+bn,test_query463,1,5,3,3,0,3,0,1,negative_test_query463_00004 negative_test_query463_00006 negative_test_query463_00007
+bn,test_query464,1,7,3,3,0,3,0,1,negative_test_query464_00000 negative_test_query464_00002 negative_test_query464_00004
+bn,test_query465,1,4,2,2,0,2,0,1,negative_test_query465_00002 negative_test_query465_00007
+bn,test_query466,1,6,3,3,0,3,0,1,negative_test_query466_00001 negative_test_query466_00002 negative_test_query466_00006
+bn,test_query467,1,5,2,2,0,2,0,1,negative_test_query467_00001 negative_test_query467_00003
+bn,test_query468,1,0,0,0,0,0,0,,
+bn,test_query469,1,2,0,0,0,0,0,,
+bn,test_query47,1,3,0,0,0,0,0,,
+bn,test_query470,1,2,0,0,0,0,0,,
+bn,test_query471,1,1,0,0,0,0,0,,
+bn,test_query472,1,6,5,5,0,5,0,1,negative_test_query472_00000 negative_test_query472_00001 negative_test_query472_00002 negative_test_query472_00003 negative_test_query472_00004
+bn,test_query473,1,5,1,1,0,1,0,1,negative_test_query473_00004
+bn,test_query474,1,1,1,1,0,1,0,1,negative_test_query474_00003
+bn,test_query475,1,5,4,4,0,4,0,1,negative_test_query475_00000 negative_test_query475_00001 negative_test_query475_00002 negative_test_query475_00004
+bn,test_query476,1,8,6,6,0,6,0,1,negative_test_query476_00000 negative_test_query476_00002 negative_test_query476_00004 negative_test_query476_00005 negative_test_query476_00006 negative_test_query476_00007
+bn,test_query477,1,7,5,5,0,5,0,1,negative_test_query477_00001 negative_test_query477_00002 negative_test_query477_00005 negative_test_query477_00006 negative_test_query477_00007
+bn,test_query478,1,7,6,6,0,6,0,1,negative_test_query478_00000 negative_test_query478_00001 negative_test_query478_00002 negative_test_query478_00004 negative_test_query478_00005 negative_test_query478_00006
+bn,test_query479,1,3,2,2,0,2,0,1,negative_test_query479_00001 negative_test_query479_00004
+bn,test_query48,1,1,0,0,0,0,0,,
+bn,test_query480,1,7,4,3,0,3,0,1,negative_test_query480_00000 negative_test_query480_00002 negative_test_query480_00004
+bn,test_query481,1,0,0,0,0,0,0,,
+bn,test_query482,1,6,2,2,0,2,0,1,negative_test_query482_00000 negative_test_query482_00001
+bn,test_query483,1,7,6,6,0,6,0,1,negative_test_query483_00000 negative_test_query483_00001 negative_test_query483_00002 negative_test_query483_00004 negative_test_query483_00005 negative_test_query483_00006
+bn,test_query484,1,3,3,3,0,3,0,1,negative_test_query484_00002 negative_test_query484_00003 negative_test_query484_00004
+bn,test_query485,1,7,5,5,0,5,0,1,negative_test_query485_00000 negative_test_query485_00001 negative_test_query485_00002 negative_test_query485_00003 negative_test_query485_00004
+bn,test_query486,1,3,3,2,0,2,0,1,negative_test_query486_00000 negative_test_query486_00003
+bn,test_query487,1,6,2,2,0,2,0,2,negative_test_query487_00000 negative_test_query487_00004
+bn,test_query488,1,1,0,0,0,0,0,,
+bn,test_query489,1,6,4,3,0,3,0,1,negative_test_query489_00005 negative_test_query489_00006 negative_test_query489_00007
+bn,test_query49,1,0,0,0,0,0,0,,
+bn,test_query490,1,4,2,2,0,2,0,1,negative_test_query490_00000 negative_test_query490_00002
+bn,test_query491,1,2,1,1,0,1,0,1,negative_test_query491_00003
+bn,test_query492,1,2,0,0,0,0,0,,
+bn,test_query493,1,2,1,1,0,1,0,2,negative_test_query493_00004
+bn,test_query494,1,4,1,1,0,1,0,1,negative_test_query494_00007
+bn,test_query495,1,0,0,0,0,0,0,,
+bn,test_query496,1,2,1,1,0,1,0,1,negative_test_query496_00004
+bn,test_query497,1,8,4,4,0,4,0,1,negative_test_query497_00001 negative_test_query497_00003 negative_test_query497_00005 negative_test_query497_00006
+bn,test_query498,1,6,5,5,0,5,0,1,negative_test_query498_00001 negative_test_query498_00002 negative_test_query498_00003 negative_test_query498_00004 negative_test_query498_00006
+bn,test_query499,1,4,1,1,0,1,0,2,negative_test_query499_00001
+bn,test_query5,1,4,1,1,0,1,0,2,negative_test_query5_00000
+bn,test_query50,1,4,1,1,0,1,0,2,negative_test_query50_00000
+bn,test_query500,1,6,5,5,0,5,0,1,negative_test_query500_00002 negative_test_query500_00003 negative_test_query500_00004 negative_test_query500_00006 negative_test_query500_00007
+bn,test_query501,1,5,3,3,1,3,0,1,negative_test_query501_00000 negative_test_query501_00002 negative_test_query501_00003
+bn,test_query502,1,4,2,2,0,2,0,1,negative_test_query502_00003 negative_test_query502_00007
+bn,test_query503,1,0,0,0,0,0,0,,
+bn,test_query504,1,2,1,1,0,1,0,2,negative_test_query504_00005
+bn,test_query505,1,4,2,2,0,2,0,1,negative_test_query505_00001 negative_test_query505_00003
+bn,test_query506,1,1,1,1,0,1,0,1,negative_test_query506_00000
+bn,test_query507,1,0,0,0,0,0,0,,
+bn,test_query508,1,6,1,1,0,1,0,2,negative_test_query508_00007
+bn,test_query509,1,3,1,1,0,1,0,1,negative_test_query509_00004
+bn,test_query51,1,6,5,5,0,5,0,1,negative_test_query51_00000 negative_test_query51_00001 negative_test_query51_00002 negative_test_query51_00003 negative_test_query51_00006
+bn,test_query510,1,3,1,1,0,1,0,5,negative_test_query510_00001
+bn,test_query511,1,4,3,3,0,3,0,1,negative_test_query511_00000 negative_test_query511_00004 negative_test_query511_00005
+bn,test_query512,1,2,0,0,0,0,0,,
+bn,test_query513,1,3,2,2,0,2,0,1,negative_test_query513_00002 negative_test_query513_00003
+bn,test_query514,1,4,2,2,0,2,0,1,negative_test_query514_00000 negative_test_query514_00004
+bn,test_query515,1,3,0,0,0,0,0,,
+bn,test_query516,1,0,0,0,0,0,0,,
+bn,test_query517,1,3,1,1,0,1,0,2,negative_test_query517_00003
+bn,test_query518,1,2,0,0,0,0,0,,
+bn,test_query519,1,1,0,0,0,0,0,,
+bn,test_query52,1,6,5,5,0,5,0,1,negative_test_query52_00000 negative_test_query52_00001 negative_test_query52_00002 negative_test_query52_00003 negative_test_query52_00004
+bn,test_query520,1,6,0,0,0,0,0,,
+bn,test_query521,1,0,0,0,0,0,0,,
+bn,test_query522,1,1,0,0,0,0,0,,
+bn,test_query523,1,6,5,5,0,5,0,1,negative_test_query523_00000 negative_test_query523_00003 negative_test_query523_00004 negative_test_query523_00005 negative_test_query523_00007
+bn,test_query524,1,1,0,0,0,0,0,,
+bn,test_query525,1,0,0,0,0,0,0,,
+bn,test_query526,1,7,7,7,0,7,0,1,negative_test_query526_00000 negative_test_query526_00001 negative_test_query526_00002 negative_test_query526_00003 negative_test_query526_00004 negative_test_query526_00005 negative_test_query526_00006
+bn,test_query527,1,6,0,0,0,0,0,,
+bn,test_query528,1,1,1,1,0,1,0,1,negative_test_query528_00000
+bn,test_query529,1,4,2,2,0,2,0,1,negative_test_query529_00003 negative_test_query529_00004
+bn,test_query53,1,6,4,4,0,4,0,1,negative_test_query53_00000 negative_test_query53_00001 negative_test_query53_00002 negative_test_query53_00005
+bn,test_query530,1,2,1,1,0,1,0,1,negative_test_query530_00001
+bn,test_query531,1,1,1,1,0,1,0,1,negative_test_query531_00003
+bn,test_query532,1,0,0,0,0,0,0,,
+bn,test_query533,1,3,2,2,0,2,0,1,negative_test_query533_00000 negative_test_query533_00002
+bn,test_query534,1,1,0,0,0,0,0,,
+bn,test_query535,1,2,1,1,0,1,0,3,negative_test_query535_00004
+bn,test_query536,1,5,3,2,0,2,1,1,negative_test_query536_00000 negative_test_query536_00004
+bn,test_query537,1,3,1,1,0,1,0,2,negative_test_query537_00000
+bn,test_query538,1,2,1,1,0,1,0,1,negative_test_query538_00007
+bn,test_query539,1,3,1,1,0,1,0,1,negative_test_query539_00002
+bn,test_query54,1,2,0,0,0,0,0,,
+bn,test_query540,1,2,1,1,0,1,0,4,negative_test_query540_00004
+bn,test_query541,1,1,1,1,0,1,0,1,negative_test_query541_00004
+bn,test_query542,1,6,3,3,0,3,0,1,negative_test_query542_00000 negative_test_query542_00001 negative_test_query542_00003
+bn,test_query543,1,5,1,1,0,1,0,1,negative_test_query543_00001
+bn,test_query544,1,7,4,4,0,4,0,1,negative_test_query544_00000 negative_test_query544_00004 negative_test_query544_00005 negative_test_query544_00007
+bn,test_query545,1,7,5,5,0,5,0,1,negative_test_query545_00000 negative_test_query545_00001 negative_test_query545_00003 negative_test_query545_00004 negative_test_query545_00005
+bn,test_query546,1,0,0,0,0,0,0,,
+bn,test_query547,1,4,2,2,0,2,0,1,negative_test_query547_00006 negative_test_query547_00007
+bn,test_query548,1,1,0,0,0,0,0,,
+bn,test_query549,1,4,1,1,0,1,0,1,negative_test_query549_00000
+bn,test_query55,1,6,3,3,0,3,0,1,negative_test_query55_00000 negative_test_query55_00005 negative_test_query55_00006
+bn,test_query550,1,3,0,0,0,0,0,,
+bn,test_query551,1,3,0,0,0,0,0,,
+bn,test_query552,1,4,0,0,0,0,0,,
+bn,test_query553,1,5,2,2,0,2,0,1,negative_test_query553_00005 negative_test_query553_00006
+bn,test_query554,1,4,2,2,1,1,0,1,negative_test_query554_00000 negative_test_query554_00003
+bn,test_query555,1,4,2,2,0,2,0,1,negative_test_query555_00000 negative_test_query555_00002
+bn,test_query556,1,3,0,0,0,0,0,,
+bn,test_query557,1,5,2,2,0,2,0,1,negative_test_query557_00000 negative_test_query557_00003
+bn,test_query558,1,1,0,0,0,0,0,,
+bn,test_query559,1,6,4,4,0,4,0,1,negative_test_query559_00000 negative_test_query559_00001 negative_test_query559_00004 negative_test_query559_00007
+bn,test_query56,1,7,3,3,0,3,0,1,negative_test_query56_00000 negative_test_query56_00003 negative_test_query56_00007
+bn,test_query560,1,5,4,4,0,4,0,1,negative_test_query560_00000 negative_test_query560_00001 negative_test_query560_00003 negative_test_query560_00004
+bn,test_query561,1,5,2,2,0,2,0,1,negative_test_query561_00005 negative_test_query561_00007
+bn,test_query562,1,4,1,1,0,1,0,1,negative_test_query562_00002
+bn,test_query563,1,3,1,1,0,1,0,1,negative_test_query563_00002
+bn,test_query564,1,2,0,0,0,0,0,,
+bn,test_query565,1,4,2,2,0,2,0,1,negative_test_query565_00000 negative_test_query565_00002
+bn,test_query566,1,2,1,1,0,1,0,1,negative_test_query566_00000
+bn,test_query567,1,4,1,1,0,1,0,1,negative_test_query567_00003
+bn,test_query568,1,6,2,2,0,2,0,1,negative_test_query568_00000 negative_test_query568_00003
+bn,test_query569,1,1,1,1,0,1,0,1,negative_test_query569_00007
+bn,test_query57,1,6,4,4,0,4,0,1,negative_test_query57_00000 negative_test_query57_00001 negative_test_query57_00002 negative_test_query57_00006
+bn,test_query570,1,4,2,2,0,2,0,1,negative_test_query570_00004 negative_test_query570_00007
+bn,test_query571,1,2,1,1,0,1,0,1,negative_test_query571_00007
+bn,test_query572,1,5,3,3,0,3,0,1,negative_test_query572_00002 negative_test_query572_00004 negative_test_query572_00005
+bn,test_query573,1,1,0,0,0,0,0,,
+bn,test_query574,1,3,2,2,0,2,0,1,negative_test_query574_00000 negative_test_query574_00004
+bn,test_query575,1,3,2,2,0,2,0,1,negative_test_query575_00003 negative_test_query575_00006
+bn,test_query576,1,2,1,1,0,1,0,1,negative_test_query576_00004
+bn,test_query577,1,3,0,0,0,0,0,,
+bn,test_query578,1,5,2,2,0,2,0,1,negative_test_query578_00000 negative_test_query578_00001
+bn,test_query579,1,3,1,1,0,1,0,2,negative_test_query579_00000
+bn,test_query58,1,1,0,0,0,0,0,,
+bn,test_query580,1,0,0,0,0,0,0,,
+bn,test_query581,1,2,1,1,0,1,0,1,negative_test_query581_00005
+bn,test_query582,1,5,2,2,0,2,0,1,negative_test_query582_00002 negative_test_query582_00003
+bn,test_query583,1,1,0,0,0,0,0,,
+bn,test_query584,1,3,0,0,0,0,0,,
+bn,test_query585,1,3,0,0,0,0,0,,
+bn,test_query586,1,1,0,0,0,0,0,,
+bn,test_query587,1,1,0,0,0,0,0,,
+bn,test_query588,1,5,4,4,0,4,0,1,negative_test_query588_00000 negative_test_query588_00001 negative_test_query588_00004 negative_test_query588_00005
+bn,test_query589,1,1,0,0,0,0,0,,
+bn,test_query59,1,7,3,2,0,2,1,1,negative_test_query59_00003 negative_test_query59_00006
+bn,test_query590,1,4,3,3,0,3,0,1,negative_test_query590_00003 negative_test_query590_00006 negative_test_query590_00007
+bn,test_query591,1,2,1,1,0,1,0,1,negative_test_query591_00003
+bn,test_query592,1,3,1,1,0,1,0,2,negative_test_query592_00001
+bn,test_query593,1,4,2,2,0,2,0,1,negative_test_query593_00000 negative_test_query593_00007
+bn,test_query594,1,1,0,0,0,0,0,,
+bn,test_query595,1,3,0,0,0,0,0,,
+bn,test_query596,1,3,1,0,0,0,0,,
+bn,test_query597,1,1,1,1,0,1,0,1,negative_test_query597_00000
+bn,test_query598,1,1,0,0,0,0,0,,
+bn,test_query599,1,0,0,0,0,0,0,,
+bn,test_query6,1,6,4,3,0,3,0,1,negative_test_query6_00000 negative_test_query6_00001 negative_test_query6_00005
+bn,test_query60,1,1,1,1,0,1,0,1,negative_test_query60_00004
+bn,test_query600,1,1,0,0,0,0,0,,
+bn,test_query601,1,6,5,5,0,5,0,1,negative_test_query601_00000 negative_test_query601_00001 negative_test_query601_00002 negative_test_query601_00005 negative_test_query601_00007
+bn,test_query602,1,5,4,4,0,4,0,1,negative_test_query602_00000 negative_test_query602_00001 negative_test_query602_00002 negative_test_query602_00004
+bn,test_query603,1,6,4,3,0,3,0,1,negative_test_query603_00000 negative_test_query603_00002 negative_test_query603_00005
+bn,test_query604,1,0,0,0,0,0,0,,
+bn,test_query605,1,3,0,0,0,0,0,,
+bn,test_query606,1,4,1,1,0,1,0,1,negative_test_query606_00002
+bn,test_query607,1,3,1,1,0,1,0,2,negative_test_query607_00002
+bn,test_query608,1,2,1,1,0,1,0,3,negative_test_query608_00003
+bn,test_query609,1,8,4,4,0,4,0,1,negative_test_query609_00000 negative_test_query609_00001 negative_test_query609_00002 negative_test_query609_00004
+bn,test_query61,1,4,1,1,0,1,0,1,negative_test_query61_00003
+bn,test_query610,1,6,3,3,0,3,0,1,negative_test_query610_00000 negative_test_query610_00002 negative_test_query610_00005
+bn,test_query611,1,6,4,4,0,4,0,1,negative_test_query611_00003 negative_test_query611_00004 negative_test_query611_00005 negative_test_query611_00006
+bn,test_query612,1,2,0,0,0,0,0,,
+bn,test_query613,1,6,2,2,0,2,0,1,negative_test_query613_00004 negative_test_query613_00005
+bn,test_query614,1,0,0,0,0,0,0,,
+bn,test_query615,1,2,2,2,0,2,0,1,negative_test_query615_00000 negative_test_query615_00001
+bn,test_query616,1,7,3,2,0,2,0,1,negative_test_query616_00004 negative_test_query616_00005
+bn,test_query617,1,2,0,0,0,0,0,,
+bn,test_query618,1,7,3,3,0,3,0,1,negative_test_query618_00000 negative_test_query618_00001 negative_test_query618_00006
+bn,test_query619,1,1,0,0,0,0,0,,
+bn,test_query62,1,6,2,2,0,2,0,1,negative_test_query62_00000 negative_test_query62_00001
+bn,test_query620,1,0,0,0,0,0,0,,
+bn,test_query621,1,2,1,1,0,1,0,2,negative_test_query621_00002
+bn,test_query622,1,4,3,3,0,3,0,1,negative_test_query622_00000 negative_test_query622_00001 negative_test_query622_00006
+bn,test_query623,1,2,1,1,0,1,0,2,negative_test_query623_00000
+bn,test_query624,1,3,1,1,0,1,0,1,negative_test_query624_00003
+bn,test_query625,1,2,1,1,0,1,0,5,negative_test_query625_00000
+bn,test_query626,1,2,2,2,0,2,0,1,negative_test_query626_00002 negative_test_query626_00003
+bn,test_query627,1,1,0,0,0,0,0,,
+bn,test_query628,1,6,1,1,0,1,0,1,negative_test_query628_00004
+bn,test_query629,1,3,3,3,0,3,0,1,negative_test_query629_00000 negative_test_query629_00002 negative_test_query629_00003
+bn,test_query63,1,6,4,4,0,4,0,1,negative_test_query63_00000 negative_test_query63_00002 negative_test_query63_00005 negative_test_query63_00007
+bn,test_query630,1,5,2,2,0,2,0,1,negative_test_query630_00004 negative_test_query630_00006
+bn,test_query631,1,4,4,4,0,4,0,1,negative_test_query631_00003 negative_test_query631_00004 negative_test_query631_00005 negative_test_query631_00006
+bn,test_query632,1,4,0,0,0,0,0,,
+bn,test_query633,1,2,0,0,0,0,0,,
+bn,test_query634,1,4,1,1,0,1,0,1,negative_test_query634_00003
+bn,test_query635,1,1,0,0,0,0,0,,
+bn,test_query636,1,3,3,3,0,3,0,1,negative_test_query636_00001 negative_test_query636_00006 negative_test_query636_00007
+bn,test_query637,1,4,1,1,0,1,0,3,negative_test_query637_00000
+bn,test_query638,1,6,3,3,0,3,0,1,negative_test_query638_00000 negative_test_query638_00004 negative_test_query638_00007
+bn,test_query639,1,3,1,1,0,1,0,3,negative_test_query639_00005
+bn,test_query64,1,2,1,1,0,1,0,3,negative_test_query64_00001
+bn,test_query640,1,3,0,0,0,0,0,,
+bn,test_query641,1,3,1,1,0,1,0,1,negative_test_query641_00007
+bn,test_query642,1,2,0,0,0,0,0,,
+bn,test_query643,1,0,0,0,0,0,0,,
+bn,test_query644,1,5,1,1,0,1,0,5,negative_test_query644_00000
+bn,test_query645,1,2,0,0,0,0,0,,
+bn,test_query646,1,2,2,2,0,2,0,1,negative_test_query646_00005 negative_test_query646_00006
+bn,test_query647,1,3,2,2,0,2,0,1,negative_test_query647_00000 negative_test_query647_00002
+bn,test_query648,1,7,6,5,0,5,0,1,negative_test_query648_00000 negative_test_query648_00001 negative_test_query648_00003 negative_test_query648_00006 negative_test_query648_00007
+bn,test_query649,1,6,5,5,1,4,0,1,negative_test_query649_00000 negative_test_query649_00002 negative_test_query649_00003 negative_test_query649_00005 negative_test_query649_00006
+bn,test_query65,1,4,3,3,0,3,0,1,negative_test_query65_00000 negative_test_query65_00002 negative_test_query65_00003
+bn,test_query650,1,1,0,0,0,0,0,,
+bn,test_query651,1,0,0,0,0,0,0,,
+bn,test_query652,1,6,3,3,0,3,0,1,negative_test_query652_00001 negative_test_query652_00003 negative_test_query652_00005
+bn,test_query653,1,2,1,1,0,1,0,3,negative_test_query653_00006
+bn,test_query654,1,3,1,1,0,1,0,1,negative_test_query654_00001
+bn,test_query655,1,4,1,1,0,1,0,1,negative_test_query655_00006
+bn,test_query656,1,3,0,0,0,0,0,,
+bn,test_query657,1,2,1,1,0,1,0,1,negative_test_query657_00000
+bn,test_query658,1,4,2,2,0,2,0,1,negative_test_query658_00000 negative_test_query658_00001
+bn,test_query659,1,3,2,2,0,2,0,2,negative_test_query659_00000 negative_test_query659_00006
+bn,test_query66,1,6,3,3,0,3,0,1,negative_test_query66_00000 negative_test_query66_00003 negative_test_query66_00006
+bn,test_query660,1,1,0,0,0,0,0,,
+bn,test_query661,1,0,0,0,0,0,0,,
+bn,test_query662,1,5,0,0,0,0,0,,
+bn,test_query663,1,3,1,1,0,1,0,1,negative_test_query663_00003
+bn,test_query664,1,2,2,2,0,2,0,1,negative_test_query664_00003 negative_test_query664_00006
+bn,test_query665,1,6,4,4,0,4,0,1,negative_test_query665_00000 negative_test_query665_00004 negative_test_query665_00005 negative_test_query665_00006
+bn,test_query666,1,3,0,0,0,0,0,,
+bn,test_query667,1,6,4,4,0,4,0,1,negative_test_query667_00001 negative_test_query667_00002 negative_test_query667_00003 negative_test_query667_00007
+bn,test_query668,1,4,0,0,0,0,0,,
+bn,test_query669,1,5,1,1,0,1,0,1,negative_test_query669_00003
+bn,test_query67,1,5,1,1,0,1,0,1,negative_test_query67_00006
+bn,test_query670,1,4,0,0,0,0,0,,
+bn,test_query671,1,3,2,2,0,2,0,1,negative_test_query671_00000 negative_test_query671_00002
+bn,test_query672,1,4,0,0,0,0,0,,
+bn,test_query673,1,4,2,2,0,2,0,2,negative_test_query673_00000 negative_test_query673_00005
+bn,test_query674,1,4,4,4,0,4,0,1,negative_test_query674_00001 negative_test_query674_00003 negative_test_query674_00004 negative_test_query674_00005
+bn,test_query675,1,0,0,0,0,0,0,,
+bn,test_query676,1,1,1,1,0,1,0,2,negative_test_query676_00000
+bn,test_query677,1,2,0,0,0,0,0,,
+bn,test_query678,1,1,0,0,0,0,0,,
+bn,test_query679,1,2,1,1,0,1,0,4,negative_test_query679_00006
+bn,test_query68,1,0,0,0,0,0,0,,
+bn,test_query680,1,4,1,1,0,1,0,2,negative_test_query680_00001
+bn,test_query681,1,6,4,4,0,4,0,1,negative_test_query681_00000 negative_test_query681_00004 negative_test_query681_00005 negative_test_query681_00006
+bn,test_query682,1,2,1,1,0,1,0,1,negative_test_query682_00002
+bn,test_query683,1,4,1,1,0,1,0,2,negative_test_query683_00004
+bn,test_query684,1,5,3,3,0,3,0,1,negative_test_query684_00002 negative_test_query684_00006 negative_test_query684_00007
+bn,test_query685,1,5,0,0,0,0,0,,
+bn,test_query686,1,1,0,0,0,0,0,,
+bn,test_query687,1,5,3,2,0,2,0,1,negative_test_query687_00004 negative_test_query687_00006
+bn,test_query688,1,3,2,2,0,2,0,1,negative_test_query688_00000 negative_test_query688_00007
+bn,test_query689,1,2,1,1,0,1,0,3,negative_test_query689_00005
+bn,test_query69,1,6,1,1,0,1,0,1,negative_test_query69_00002
+bn,test_query690,1,1,0,0,0,0,0,,
+bn,test_query691,1,2,0,0,0,0,0,,
+bn,test_query692,1,3,2,1,0,1,0,1,negative_test_query692_00000
+bn,test_query693,1,2,2,2,0,2,0,1,negative_test_query693_00005 negative_test_query693_00007
+bn,test_query694,1,4,2,2,0,2,0,1,negative_test_query694_00000 negative_test_query694_00006
+bn,test_query695,1,2,2,2,0,2,0,1,negative_test_query695_00000 negative_test_query695_00002
+bn,test_query696,1,1,1,0,0,0,0,,
+bn,test_query697,1,1,1,1,0,1,0,1,negative_test_query697_00007
+bn,test_query698,1,0,0,0,0,0,0,,
+bn,test_query699,1,1,0,0,0,0,0,,
+bn,test_query7,1,4,1,1,0,1,0,1,negative_test_query7_00001
+bn,test_query70,1,4,2,2,0,2,0,1,negative_test_query70_00000 negative_test_query70_00001
+bn,test_query700,1,0,0,0,0,0,0,,
+bn,test_query701,1,4,1,1,0,1,0,1,negative_test_query701_00002
+bn,test_query702,1,1,0,0,0,0,0,,
+bn,test_query703,1,8,5,5,0,5,0,1,negative_test_query703_00000 negative_test_query703_00001 negative_test_query703_00002 negative_test_query703_00005 negative_test_query703_00006
+bn,test_query704,1,6,5,5,1,5,0,1,negative_test_query704_00000 negative_test_query704_00001 negative_test_query704_00002 negative_test_query704_00004 negative_test_query704_00006
+bn,test_query705,1,0,0,0,0,0,0,,
+bn,test_query706,1,1,0,0,0,0,0,,
+bn,test_query707,1,2,2,2,0,2,0,1,negative_test_query707_00004 negative_test_query707_00005
+bn,test_query708,1,3,0,0,0,0,0,,
+bn,test_query709,1,1,1,1,0,1,0,4,negative_test_query709_00004
+bn,test_query71,1,4,1,1,0,1,0,1,negative_test_query71_00001
+bn,test_query710,1,3,1,1,0,1,0,1,negative_test_query710_00001
+bn,test_query711,1,1,0,0,0,0,0,,
+bn,test_query712,1,1,0,0,0,0,0,,
+bn,test_query713,1,4,1,1,0,1,0,1,negative_test_query713_00003
+bn,test_query714,1,4,0,0,0,0,0,,
+bn,test_query715,1,3,1,1,0,1,0,1,negative_test_query715_00007
+bn,test_query716,1,2,2,2,1,1,0,1,negative_test_query716_00000 negative_test_query716_00005
+bn,test_query717,1,4,0,0,0,0,0,,
+bn,test_query718,1,8,6,6,0,6,0,1,negative_test_query718_00000 negative_test_query718_00001 negative_test_query718_00002 negative_test_query718_00003 negative_test_query718_00006 negative_test_query718_00007
+bn,test_query719,1,3,1,1,0,1,0,1,negative_test_query719_00002
+bn,test_query72,1,6,5,5,0,5,0,1,negative_test_query72_00000 negative_test_query72_00001 negative_test_query72_00002 negative_test_query72_00004 negative_test_query72_00005
+bn,test_query720,1,6,3,3,0,3,0,1,negative_test_query720_00000 negative_test_query720_00003 negative_test_query720_00006
+bn,test_query721,1,6,4,4,0,4,0,1,negative_test_query721_00001 negative_test_query721_00002 negative_test_query721_00004 negative_test_query721_00006
+bn,test_query722,1,8,8,8,1,8,0,1,negative_test_query722_00000 negative_test_query722_00001 negative_test_query722_00002 negative_test_query722_00003 negative_test_query722_00004 negative_test_query722_00005 negative_test_query722_00006 negative_test_query722_00007
+bn,test_query723,1,5,3,3,0,3,0,1,negative_test_query723_00001 negative_test_query723_00002 negative_test_query723_00003
+bn,test_query724,1,3,3,3,0,3,0,3,negative_test_query724_00000 negative_test_query724_00006 negative_test_query724_00007
+bn,test_query725,1,1,0,0,0,0,0,,
+bn,test_query726,1,2,2,2,0,2,0,1,negative_test_query726_00006 negative_test_query726_00007
+bn,test_query727,1,3,1,1,0,1,0,1,negative_test_query727_00003
+bn,test_query728,1,4,2,2,0,2,0,1,negative_test_query728_00004 negative_test_query728_00007
+bn,test_query729,1,6,0,0,0,0,0,,
+bn,test_query73,1,2,0,0,0,0,0,,
+bn,test_query730,1,1,0,0,0,0,0,,
+bn,test_query731,1,5,4,4,0,4,0,1,negative_test_query731_00001 negative_test_query731_00003 negative_test_query731_00006 negative_test_query731_00007
+bn,test_query732,1,3,1,1,0,1,0,1,negative_test_query732_00002
+bn,test_query733,1,0,0,0,0,0,0,,
+bn,test_query734,1,1,1,1,0,1,0,1,negative_test_query734_00002
+bn,test_query735,1,5,2,2,0,2,0,1,negative_test_query735_00003 negative_test_query735_00006
+bn,test_query736,1,1,0,0,0,0,0,,
+bn,test_query737,1,1,0,0,0,0,0,,
+bn,test_query738,1,3,1,1,0,1,0,1,negative_test_query738_00004
+bn,test_query739,1,2,1,1,0,1,0,4,negative_test_query739_00001
+bn,test_query74,1,2,1,1,0,1,0,1,negative_test_query74_00000
+bn,test_query740,1,4,3,3,0,3,0,1,negative_test_query740_00000 negative_test_query740_00001 negative_test_query740_00004
+bn,test_query741,1,5,3,3,0,3,0,1,negative_test_query741_00000 negative_test_query741_00001 negative_test_query741_00002
+bn,test_query742,1,4,3,3,0,3,0,1,negative_test_query742_00004 negative_test_query742_00005 negative_test_query742_00006
+bn,test_query743,1,3,0,0,0,0,0,,
+bn,test_query744,1,1,0,0,0,0,0,,
+bn,test_query745,1,1,0,0,0,0,0,,
+bn,test_query746,1,4,1,1,0,1,0,3,negative_test_query746_00004
+bn,test_query747,1,3,1,1,0,1,0,1,negative_test_query747_00003
+bn,test_query748,1,3,0,0,0,0,0,,
+bn,test_query749,1,5,3,3,0,3,0,1,negative_test_query749_00001 negative_test_query749_00004 negative_test_query749_00005
+bn,test_query75,1,6,5,5,0,5,0,1,negative_test_query75_00000 negative_test_query75_00001 negative_test_query75_00004 negative_test_query75_00005 negative_test_query75_00007
+bn,test_query750,1,6,2,2,0,2,0,1,negative_test_query750_00002 negative_test_query750_00007
+bn,test_query751,1,3,0,0,0,0,0,,
+bn,test_query752,1,4,2,2,0,2,0,1,negative_test_query752_00003 negative_test_query752_00005
+bn,test_query753,1,1,1,1,0,1,0,1,negative_test_query753_00000
+bn,test_query754,1,0,0,0,0,0,0,,
+bn,test_query755,1,5,3,3,0,3,0,1,negative_test_query755_00000 negative_test_query755_00001 negative_test_query755_00004
+bn,test_query756,1,4,4,4,0,4,0,1,negative_test_query756_00000 negative_test_query756_00001 negative_test_query756_00002 negative_test_query756_00003
+bn,test_query757,1,3,2,2,0,2,0,1,negative_test_query757_00000 negative_test_query757_00001
+bn,test_query758,1,2,0,0,0,0,0,,
+bn,test_query759,1,1,0,0,0,0,0,,
+bn,test_query76,1,4,2,2,0,2,0,1,negative_test_query76_00003 negative_test_query76_00006
+bn,test_query760,1,2,1,1,0,1,0,1,negative_test_query760_00004
+bn,test_query761,1,5,3,3,0,3,0,1,negative_test_query761_00000 negative_test_query761_00002 negative_test_query761_00004
+bn,test_query762,1,6,1,1,0,1,0,1,negative_test_query762_00006
+bn,test_query763,1,2,0,0,0,0,0,,
+bn,test_query764,1,2,1,0,0,0,0,,
+bn,test_query765,1,4,0,0,0,0,0,,
+bn,test_query766,1,1,1,1,0,1,0,1,negative_test_query766_00000
+bn,test_query767,1,3,0,0,0,0,0,,
+bn,test_query768,1,2,1,1,0,1,0,2,negative_test_query768_00004
+bn,test_query769,1,0,0,0,0,0,0,,
+bn,test_query77,1,3,0,0,0,0,0,,
+bn,test_query770,1,1,0,0,0,0,0,,
+bn,test_query771,1,2,0,0,0,0,0,,
+bn,test_query772,1,3,0,0,0,0,0,,
+bn,test_query773,1,4,4,4,0,4,0,1,negative_test_query773_00001 negative_test_query773_00003 negative_test_query773_00004 negative_test_query773_00007
+bn,test_query774,1,1,0,0,0,0,0,,
+bn,test_query775,1,3,0,0,0,0,0,,
+bn,test_query776,1,0,0,0,0,0,0,,
+bn,test_query777,1,8,7,7,2,6,0,1,negative_test_query777_00000 negative_test_query777_00002 negative_test_query777_00003 negative_test_query777_00004 negative_test_query777_00005 negative_test_query777_00006 negative_test_query777_00007
+bn,test_query778,1,1,1,0,0,0,0,,
+bn,test_query779,1,1,0,0,0,0,0,,
+bn,test_query78,1,4,3,3,0,3,0,1,negative_test_query78_00001 negative_test_query78_00005 negative_test_query78_00007
+bn,test_query780,1,2,0,0,0,0,0,,
+bn,test_query781,1,0,0,0,0,0,0,,
+bn,test_query782,1,6,4,4,0,4,0,1,negative_test_query782_00001 negative_test_query782_00003 negative_test_query782_00004 negative_test_query782_00007
+bn,test_query783,1,1,0,0,0,0,0,,
+bn,test_query784,1,6,1,1,0,1,0,2,negative_test_query784_00003
+bn,test_query785,1,3,3,3,0,3,0,1,negative_test_query785_00002 negative_test_query785_00004 negative_test_query785_00006
+bn,test_query786,1,1,0,0,0,0,0,,
+bn,test_query787,1,0,0,0,0,0,0,,
+bn,test_query788,1,0,0,0,0,0,0,,
+bn,test_query789,1,1,0,0,0,0,0,,
+bn,test_query79,1,4,1,1,0,1,0,1,negative_test_query79_00003
+bn,test_query790,1,6,4,4,0,4,0,1,negative_test_query790_00002 negative_test_query790_00003 negative_test_query790_00005 negative_test_query790_00006
+bn,test_query791,1,3,0,0,0,0,0,,
+bn,test_query792,1,3,0,0,0,0,0,,
+bn,test_query793,1,2,0,0,0,0,0,,
+bn,test_query794,1,2,0,0,0,0,0,,
+bn,test_query795,1,4,1,1,0,1,0,1,negative_test_query795_00005
+bn,test_query796,1,1,0,0,0,0,0,,
+bn,test_query797,1,7,2,2,0,2,0,1,negative_test_query797_00001 negative_test_query797_00003
+bn,test_query798,1,1,0,0,0,0,0,,
+bn,test_query799,1,5,3,3,0,3,0,1,negative_test_query799_00000 negative_test_query799_00006 negative_test_query799_00007
+bn,test_query8,1,7,5,5,1,5,0,1,negative_test_query8_00000 negative_test_query8_00001 negative_test_query8_00002 negative_test_query8_00003 negative_test_query8_00004
+bn,test_query80,1,1,0,0,0,0,0,,
+bn,test_query800,1,4,2,2,0,2,0,1,negative_test_query800_00000 negative_test_query800_00006
+bn,test_query801,1,1,1,1,0,1,0,1,negative_test_query801_00005
+bn,test_query802,1,3,0,0,0,0,0,,
+bn,test_query803,1,0,0,0,0,0,0,,
+bn,test_query804,1,0,0,0,0,0,0,,
+bn,test_query805,1,6,4,3,1,2,0,1,negative_test_query805_00000 negative_test_query805_00001 negative_test_query805_00004
+bn,test_query806,1,6,1,1,0,1,0,1,negative_test_query806_00000
+bn,test_query807,1,1,0,0,0,0,0,,
+bn,test_query808,1,4,1,1,0,1,0,2,negative_test_query808_00003
+bn,test_query809,1,0,0,0,0,0,0,,
+bn,test_query81,1,8,8,8,0,8,0,1,negative_test_query81_00000 negative_test_query81_00001 negative_test_query81_00002 negative_test_query81_00003 negative_test_query81_00004 negative_test_query81_00005 negative_test_query81_00006 negative_test_query81_00007
+bn,test_query810,1,2,1,1,0,1,0,5,negative_test_query810_00003
+bn,test_query811,1,0,0,0,0,0,0,,
+bn,test_query812,1,3,1,1,0,1,0,1,negative_test_query812_00001
+bn,test_query813,1,1,0,0,0,0,0,,
+bn,test_query814,1,3,1,1,1,0,0,1,negative_test_query814_00002
+bn,test_query815,1,2,0,0,0,0,0,,
+bn,test_query816,1,1,0,0,0,0,0,,
+bn,test_query817,1,3,1,1,0,1,0,1,negative_test_query817_00006
+bn,test_query818,1,1,0,0,0,0,0,,
+bn,test_query819,1,5,0,0,0,0,0,,
+bn,test_query82,1,3,2,2,0,2,0,1,negative_test_query82_00003 negative_test_query82_00007
+bn,test_query820,1,1,0,0,0,0,0,,
+bn,test_query821,1,4,2,2,0,2,0,1,negative_test_query821_00005 negative_test_query821_00006
+bn,test_query822,1,1,0,0,0,0,0,,
+bn,test_query823,1,1,1,1,0,1,0,1,negative_test_query823_00002
+bn,test_query824,1,0,0,0,0,0,0,,
+bn,test_query825,1,1,0,0,0,0,0,,
+bn,test_query826,1,2,0,0,0,0,0,,
+bn,test_query827,1,2,0,0,0,0,0,,
+bn,test_query828,1,3,1,1,0,1,0,1,negative_test_query828_00005
+bn,test_query829,1,4,3,3,0,3,0,2,negative_test_query829_00000 negative_test_query829_00006 negative_test_query829_00007
+bn,test_query83,1,5,3,3,0,3,0,1,negative_test_query83_00000 negative_test_query83_00003 negative_test_query83_00004
+bn,test_query830,1,0,0,0,0,0,0,,
+bn,test_query831,1,4,2,2,0,2,0,4,negative_test_query831_00000 negative_test_query831_00003
+bn,test_query832,1,2,0,0,0,0,0,,
+bn,test_query833,1,0,0,0,0,0,0,,
+bn,test_query834,1,2,0,0,0,0,0,,
+bn,test_query835,1,4,3,3,0,3,0,1,negative_test_query835_00000 negative_test_query835_00004 negative_test_query835_00005
+bn,test_query836,1,4,2,2,0,2,0,1,negative_test_query836_00000 negative_test_query836_00001
+bn,test_query837,1,2,0,0,0,0,0,,
+bn,test_query838,1,1,1,1,0,1,0,1,negative_test_query838_00007
+bn,test_query839,1,4,4,4,1,4,0,1,negative_test_query839_00000 negative_test_query839_00001 negative_test_query839_00002 negative_test_query839_00003
+bn,test_query84,1,7,4,4,0,4,0,1,negative_test_query84_00000 negative_test_query84_00001 negative_test_query84_00002 negative_test_query84_00003
+bn,test_query840,1,1,1,1,0,1,0,1,negative_test_query840_00002
+bn,test_query841,1,3,1,1,0,1,0,1,negative_test_query841_00001
+bn,test_query842,1,0,0,0,0,0,0,,
+bn,test_query843,1,2,1,1,0,1,0,1,negative_test_query843_00005
+bn,test_query844,1,6,2,2,0,2,0,4,negative_test_query844_00000 negative_test_query844_00001
+bn,test_query845,1,3,1,1,0,1,0,1,negative_test_query845_00002
+bn,test_query846,1,0,0,0,0,0,0,,
+bn,test_query847,1,6,2,2,0,2,0,1,negative_test_query847_00001 negative_test_query847_00003
+bn,test_query848,1,4,1,1,0,1,0,2,negative_test_query848_00005
+bn,test_query849,1,3,1,1,0,1,0,1,negative_test_query849_00005
+bn,test_query85,1,7,5,5,0,5,0,1,negative_test_query85_00000 negative_test_query85_00001 negative_test_query85_00002 negative_test_query85_00004 negative_test_query85_00007
+bn,test_query850,1,0,0,0,0,0,0,,
+bn,test_query851,1,1,0,0,0,0,0,,
+bn,test_query852,1,2,1,1,0,1,0,2,negative_test_query852_00001
+bn,test_query853,1,3,1,0,0,0,0,,
+bn,test_query854,1,6,1,1,0,1,0,1,negative_test_query854_00004
+bn,test_query855,1,2,0,0,0,0,0,,
+bn,test_query856,1,4,1,1,0,1,0,1,negative_test_query856_00004
+bn,test_query857,1,6,1,1,0,1,0,2,negative_test_query857_00003
+bn,test_query858,1,2,0,0,0,0,0,,
+bn,test_query859,1,2,1,1,0,1,0,1,negative_test_query859_00006
+bn,test_query86,1,7,3,2,0,2,0,1,negative_test_query86_00005 negative_test_query86_00007
+bn,test_query860,1,2,0,0,0,0,0,,
+bn,test_query861,1,0,0,0,0,0,0,,
+bn,test_query862,1,2,1,1,0,1,0,2,negative_test_query862_00003
+bn,test_query863,1,5,2,2,0,2,0,1,negative_test_query863_00005 negative_test_query863_00007
+bn,test_query864,1,8,2,2,0,2,0,1,negative_test_query864_00001 negative_test_query864_00007
+bn,test_query865,1,2,1,1,0,1,0,1,negative_test_query865_00006
+bn,test_query866,1,3,0,0,0,0,0,,
+bn,test_query867,1,4,3,3,0,3,0,1,negative_test_query867_00002 negative_test_query867_00004 negative_test_query867_00006
+bn,test_query868,1,3,2,2,0,2,0,1,negative_test_query868_00003 negative_test_query868_00007
+bn,test_query869,1,5,3,3,1,2,0,1,negative_test_query869_00000 negative_test_query869_00001 negative_test_query869_00003
+bn,test_query87,1,1,1,1,0,1,0,1,negative_test_query87_00004
+bn,test_query870,1,2,0,0,0,0,0,,
+bn,test_query871,1,6,2,2,0,2,0,1,negative_test_query871_00000 negative_test_query871_00001
+bn,test_query872,1,3,1,1,0,1,0,1,negative_test_query872_00006
+bn,test_query873,1,4,1,0,0,0,0,,
+bn,test_query874,1,2,0,0,0,0,0,,
+bn,test_query875,1,1,0,0,0,0,0,,
+bn,test_query876,1,0,0,0,0,0,0,,
+bn,test_query877,1,2,0,0,0,0,0,,
+bn,test_query878,1,4,3,2,0,2,0,1,negative_test_query878_00000 negative_test_query878_00004
+bn,test_query879,1,7,6,6,0,6,0,1,negative_test_query879_00000 negative_test_query879_00002 negative_test_query879_00004 negative_test_query879_00005 negative_test_query879_00006 negative_test_query879_00007
+bn,test_query88,1,2,2,2,0,2,0,1,negative_test_query88_00006 negative_test_query88_00007
+bn,test_query880,1,3,1,1,0,1,0,2,negative_test_query880_00003
+bn,test_query881,1,6,4,4,0,4,0,1,negative_test_query881_00000 negative_test_query881_00001 negative_test_query881_00003 negative_test_query881_00006
+bn,test_query882,1,2,0,0,0,0,0,,
+bn,test_query883,1,6,1,1,0,1,0,1,negative_test_query883_00000
+bn,test_query884,1,2,1,1,0,1,0,1,negative_test_query884_00006
+bn,test_query885,1,2,1,1,0,1,0,1,negative_test_query885_00001
+bn,test_query886,1,3,1,1,0,1,0,1,negative_test_query886_00001
+bn,test_query887,1,2,0,0,0,0,0,,
+bn,test_query888,1,2,1,0,0,0,0,,
+bn,test_query889,1,1,0,0,0,0,0,,
+bn,test_query89,1,2,1,1,0,1,0,1,negative_test_query89_00002
+bn,test_query890,1,3,1,1,0,1,0,1,negative_test_query890_00002
+bn,test_query891,1,2,0,0,0,0,0,,
+bn,test_query892,1,2,0,0,0,0,0,,
+bn,test_query893,1,2,1,1,0,1,0,1,negative_test_query893_00004
+bn,test_query894,1,4,0,0,0,0,0,,
+bn,test_query895,1,6,3,3,1,2,0,1,negative_test_query895_00000 negative_test_query895_00003 negative_test_query895_00004
+bn,test_query896,1,3,3,3,0,3,0,1,negative_test_query896_00000 negative_test_query896_00001 negative_test_query896_00006
+bn,test_query897,1,1,1,1,0,1,0,2,negative_test_query897_00003
+bn,test_query898,1,0,0,0,0,0,0,,
+bn,test_query899,1,0,0,0,0,0,0,,
+bn,test_query9,1,8,4,4,0,4,0,1,negative_test_query9_00000 negative_test_query9_00001 negative_test_query9_00005 negative_test_query9_00006
+bn,test_query90,1,2,2,2,0,2,0,1,negative_test_query90_00002 negative_test_query90_00006
+bn,test_query900,1,2,1,0,0,0,0,,
+bn,test_query901,1,4,1,1,0,1,0,1,negative_test_query901_00006
+bn,test_query902,1,2,2,2,0,2,0,1,negative_test_query902_00000 negative_test_query902_00001
+bn,test_query903,1,5,3,3,0,3,0,1,negative_test_query903_00002 negative_test_query903_00005 negative_test_query903_00006
+bn,test_query904,1,3,1,1,1,1,0,1,negative_test_query904_00000
+bn,test_query905,1,7,5,4,0,4,0,1,negative_test_query905_00002 negative_test_query905_00004 negative_test_query905_00005 negative_test_query905_00007
+bn,test_query906,1,4,0,0,0,0,0,,
+bn,test_query907,1,6,2,2,0,2,0,1,negative_test_query907_00000 negative_test_query907_00005
+bn,test_query908,1,3,0,0,0,0,0,,
+bn,test_query909,1,2,1,1,0,1,0,1,negative_test_query909_00005
+bn,test_query91,1,1,0,0,0,0,0,,
+bn,test_query910,1,5,1,1,0,1,0,1,negative_test_query910_00002
+bn,test_query911,1,0,0,0,0,0,0,,
+bn,test_query912,1,5,2,2,0,2,0,1,negative_test_query912_00002 negative_test_query912_00004
+bn,test_query913,1,4,2,2,0,2,0,1,negative_test_query913_00005 negative_test_query913_00006
+bn,test_query914,1,3,1,1,0,1,0,3,negative_test_query914_00000
+bn,test_query915,1,7,4,4,0,4,0,1,negative_test_query915_00001 negative_test_query915_00002 negative_test_query915_00004 negative_test_query915_00007
+bn,test_query916,1,1,0,0,0,0,0,,
+bn,test_query917,1,3,0,0,0,0,0,,
+bn,test_query918,1,4,0,0,0,0,0,,
+bn,test_query919,1,7,3,3,0,3,0,1,negative_test_query919_00005 negative_test_query919_00006 negative_test_query919_00007
+bn,test_query92,1,4,2,2,0,2,0,1,negative_test_query92_00000 negative_test_query92_00002
+bn,test_query920,1,3,3,3,0,3,0,1,negative_test_query920_00001 negative_test_query920_00002 negative_test_query920_00004
+bn,test_query921,1,4,0,0,0,0,0,,
+bn,test_query922,1,0,0,0,0,0,0,,
+bn,test_query923,1,6,4,4,0,4,0,1,negative_test_query923_00001 negative_test_query923_00004 negative_test_query923_00006 negative_test_query923_00007
+bn,test_query924,1,4,2,2,0,2,0,1,negative_test_query924_00001 negative_test_query924_00002
+bn,test_query925,1,5,1,1,0,1,0,2,negative_test_query925_00004
+bn,test_query926,1,1,1,1,0,1,0,1,negative_test_query926_00002
+bn,test_query927,1,5,2,2,0,2,0,1,negative_test_query927_00001 negative_test_query927_00002
+bn,test_query928,1,1,0,0,0,0,0,,
+bn,test_query929,1,2,1,1,0,1,0,4,negative_test_query929_00003
+bn,test_query93,1,1,0,0,0,0,0,,
+bn,test_query930,1,4,2,2,0,2,0,1,negative_test_query930_00002 negative_test_query930_00006
+bn,test_query931,1,4,0,0,0,0,0,,
+bn,test_query932,1,1,1,1,0,1,0,1,negative_test_query932_00007
+bn,test_query933,1,5,2,2,0,2,0,1,negative_test_query933_00000 negative_test_query933_00003
+bn,test_query934,1,4,0,0,0,0,0,,
+bn,test_query935,1,7,3,3,1,3,0,1,negative_test_query935_00004 negative_test_query935_00005 negative_test_query935_00006
+bn,test_query936,1,4,3,3,1,2,0,1,negative_test_query936_00000 negative_test_query936_00001 negative_test_query936_00002
+bn,test_query937,1,7,5,5,0,5,0,1,negative_test_query937_00000 negative_test_query937_00002 negative_test_query937_00004 negative_test_query937_00005 negative_test_query937_00006
+bn,test_query938,1,6,4,4,0,4,0,1,negative_test_query938_00000 negative_test_query938_00001 negative_test_query938_00003 negative_test_query938_00004
+bn,test_query939,1,0,0,0,0,0,0,,
+bn,test_query94,1,5,2,2,0,2,0,1,negative_test_query94_00000 negative_test_query94_00002
+bn,test_query940,1,5,3,3,0,3,0,1,negative_test_query940_00000 negative_test_query940_00001 negative_test_query940_00005
+bn,test_query941,1,1,0,0,0,0,0,,
+bn,test_query942,1,0,0,0,0,0,0,,
+bn,test_query943,1,6,4,4,0,4,0,1,negative_test_query943_00000 negative_test_query943_00002 negative_test_query943_00003 negative_test_query943_00005
+bn,test_query944,1,0,0,0,0,0,0,,
+bn,test_query945,1,4,2,2,0,2,0,1,negative_test_query945_00002 negative_test_query945_00006
+bn,test_query946,1,2,1,1,0,1,0,1,negative_test_query946_00000
+bn,test_query947,1,4,1,1,0,1,0,4,negative_test_query947_00002
+bn,test_query948,1,7,6,6,0,6,0,1,negative_test_query948_00000 negative_test_query948_00001 negative_test_query948_00003 negative_test_query948_00005 negative_test_query948_00006 negative_test_query948_00007
+bn,test_query949,1,2,1,1,0,1,0,1,negative_test_query949_00006
+bn,test_query95,1,2,0,0,0,0,0,,
+bn,test_query950,1,5,0,0,0,0,0,,
+bn,test_query951,1,3,1,1,0,1,0,3,negative_test_query951_00000
+bn,test_query952,1,1,0,0,0,0,0,,
+bn,test_query953,1,5,4,4,0,4,0,1,negative_test_query953_00000 negative_test_query953_00001 negative_test_query953_00002 negative_test_query953_00005
+bn,test_query954,1,0,0,0,0,0,0,,
+bn,test_query955,1,5,2,2,0,2,0,1,negative_test_query955_00000 negative_test_query955_00005
+bn,test_query956,1,7,2,2,0,2,0,1,negative_test_query956_00000 negative_test_query956_00001
+bn,test_query957,1,3,2,2,0,2,0,1,negative_test_query957_00000 negative_test_query957_00007
+bn,test_query958,1,1,0,0,0,0,0,,
+bn,test_query959,1,6,1,1,0,1,0,1,negative_test_query959_00006
+bn,test_query96,1,5,3,3,0,3,0,1,negative_test_query96_00000 negative_test_query96_00001 negative_test_query96_00004
+bn,test_query960,1,1,1,1,0,1,0,1,negative_test_query960_00001
+bn,test_query961,1,2,0,0,0,0,0,,
+bn,test_query962,1,1,0,0,0,0,0,,
+bn,test_query963,1,3,1,1,0,1,0,2,negative_test_query963_00000
+bn,test_query964,1,5,4,4,0,4,0,1,negative_test_query964_00000 negative_test_query964_00003 negative_test_query964_00004 negative_test_query964_00005
+bn,test_query965,1,3,2,2,0,2,0,1,negative_test_query965_00000 negative_test_query965_00004
+bn,test_query966,1,1,1,1,0,1,0,1,negative_test_query966_00005
+bn,test_query967,1,6,3,3,0,3,0,1,negative_test_query967_00000 negative_test_query967_00004 negative_test_query967_00006
+bn,test_query968,1,6,4,4,0,4,0,1,negative_test_query968_00000 negative_test_query968_00001 negative_test_query968_00002 negative_test_query968_00003
+bn,test_query969,1,4,4,4,0,4,0,1,negative_test_query969_00001 negative_test_query969_00003 negative_test_query969_00006 negative_test_query969_00007
+bn,test_query97,1,3,0,0,0,0,0,,
+bn,test_query970,1,7,4,4,0,4,0,1,negative_test_query970_00000 negative_test_query970_00001 negative_test_query970_00002 negative_test_query970_00004
+bn,test_query971,1,5,3,3,0,3,0,1,negative_test_query971_00001 negative_test_query971_00002 negative_test_query971_00003
+bn,test_query972,1,6,1,1,0,1,0,1,negative_test_query972_00000
+bn,test_query973,1,4,2,2,0,2,0,1,negative_test_query973_00001 negative_test_query973_00003
+bn,test_query974,1,0,0,0,0,0,0,,
+bn,test_query975,1,1,0,0,0,0,0,,
+bn,test_query976,1,5,1,1,0,1,0,1,negative_test_query976_00004
+bn,test_query977,1,3,1,1,0,1,0,2,negative_test_query977_00004
+bn,test_query978,1,4,4,4,0,4,0,1,negative_test_query978_00000 negative_test_query978_00001 negative_test_query978_00002 negative_test_query978_00003
+bn,test_query979,1,5,5,5,0,5,0,1,negative_test_query979_00000 negative_test_query979_00001 negative_test_query979_00002 negative_test_query979_00006 negative_test_query979_00007
+bn,test_query98,1,3,1,1,0,1,0,2,negative_test_query98_00005
+bn,test_query980,1,2,1,1,0,1,0,1,negative_test_query980_00006
+bn,test_query981,1,3,1,1,0,1,0,4,negative_test_query981_00000
+bn,test_query982,1,2,1,1,0,1,0,1,negative_test_query982_00000
+bn,test_query983,1,3,1,1,0,1,0,1,negative_test_query983_00000
+bn,test_query984,1,1,0,0,0,0,0,,
+bn,test_query985,1,1,0,0,0,0,0,,
+bn,test_query986,1,3,0,0,0,0,0,,
+bn,test_query987,1,5,4,4,0,4,0,1,negative_test_query987_00000 negative_test_query987_00001 negative_test_query987_00006 negative_test_query987_00007
+bn,test_query988,1,5,0,0,0,0,0,,
+bn,test_query989,1,6,1,1,0,1,0,1,negative_test_query989_00006
+bn,test_query99,1,8,5,5,0,5,0,1,negative_test_query99_00001 negative_test_query99_00002 negative_test_query99_00004 negative_test_query99_00005 negative_test_query99_00006
+bn,test_query990,1,7,5,5,0,5,0,1,negative_test_query990_00000 negative_test_query990_00001 negative_test_query990_00004 negative_test_query990_00005 negative_test_query990_00006
+bn,test_query991,1,3,2,1,0,1,0,1,negative_test_query991_00001
+bn,test_query992,1,6,3,3,0,3,0,1,negative_test_query992_00000 negative_test_query992_00004 negative_test_query992_00005
+bn,test_query993,1,4,1,1,0,1,0,1,negative_test_query993_00000
+bn,test_query994,1,2,0,0,0,0,0,,
+bn,test_query995,1,5,2,1,0,1,0,5,negative_test_query995_00004
+bn,test_query996,1,6,3,3,0,3,0,1,negative_test_query996_00000 negative_test_query996_00004 negative_test_query996_00007
+bn,test_query997,1,1,0,0,0,0,0,,
+bn,test_query998,1,2,0,0,0,0,0,,
+bn,test_query999,1,7,5,5,0,5,0,1,negative_test_query999_00000 negative_test_query999_00001 negative_test_query999_00002 negative_test_query999_00004 negative_test_query999_00005
+sr,test_query1163,0,1,1,1,0,1,0,4,negative_test_query1163_00007
+sr,test_query757,0,1,1,1,0,1,0,4,negative_test_query757_00005
+sr,test_query847,0,1,1,1,0,1,0,4,negative_test_query847_00004
+sr,test_query895,0,1,1,1,0,1,0,4,negative_test_query895_00004

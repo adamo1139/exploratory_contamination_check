@@ -45,13 +45,22 @@ These are observed matches among the candidates reviewed. Retrieval and screenin
 
 Each question has one relevant passage and eight distractors. We count prior exposure to either as passage contamination. A reranker can move the relevant passage up by scoring a distractor lower. It can also move the relevant passage down by scoring a distractor higher. The overlap alone tells us neither the direction nor the size of any score change.
 
-### Semantic overlap in relevant passages
+### Semantic overlap in relevant passages and distractors
 
-In the first 87,000 Bison decisions, **1,853 of 15,015 questions (12.34%)** with fully screened relevant passages had at least one match after AI review of high-confidence `PARTIAL` candidates. [Preview the passages side by side and browse results by language](docs/wikipedia/passages/README.md).
+Across all 16 languages, **3,120 of 24,000 questions (13.00%)** had a relevant passage with reviewed factual overlap. For 24 questions, at least one passage window conveyed nearly all the same information. The other 3,096 had partial matches only.
 
-Qwen3-Embedding-8B retrieved the five closest training windows for each evaluation window. We reviewed all 3,256 pairs that Bison labeled `PARTIAL` with confidence above 0.80. Reviewers retained 3,035 as partial factual matches, rejected 170 and left 51 uncertain. Multiple matches for the same language and question ID count once.
+[Preview the passages side by side](docs/wikipedia/passages/README.md) · [Results by language](docs/wikipedia/passages/positives/README.md) · [Distractor matches](docs/wikipedia/passages/negatives/README.md)
 
-This interim rate covers ten complete languages and 15 Dutch questions. It excludes Bison’s `SAME` candidates and lower-confidence pairs. No question had complete distractor coverage yet. The semantic and lexical checks can flag the same questions, so their counts cannot be added.
+The scan also covered all eight distractors for **2,566 questions** from Bulgarian (1,500) and Bengali (1,066). In this subset, 3,296 of 20,528 individual distractors (16.06%) had a match. Counting each question once gives the following breakdown.
+
+| Where a match appeared | Questions |
+|---|---:|
+| Relevant passage only | 42 |
+| Distractors only | 1,101 |
+| Both | 328 |
+| **Either role** | **1,471 of 2,566 (57.33%)** |
+
+The combined rate applies only to this two-language subset. Qwen3-Embedding-8B retrieved five training windows per evaluation window. AI reviewers checked every Bison `SAME` candidate and every `PARTIAL` candidate with confidence above 0.80 in the 269,500-decision snapshot. They retained pairs estimated to share at least 20% of the factual claims in the window with more claims. The semantic and lexical checks can flag the same questions, so their counts cannot be added.
 
 ### Eight-word sequence overlap in all passages
 

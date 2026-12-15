@@ -1,0 +1,4 @@
+language,questions,distractors,raw_questions,raw_passages,selected_questions,selected_passages,SAME_questions,SAME_passages,PARTIAL_questions,PARTIAL_passages,retained_questions,retained_passages,uncertain_only
+bg,1500,12000,1235,4070,838,1911,20,20,781,1779,783,1793,17
+bn,1066,8528,967,3405,666,1560,36,38,643,1487,646,1503,3
+TOTAL,2566,20528,2202,7475,1504,3471,56,58,1424,3266,1429,3296,20

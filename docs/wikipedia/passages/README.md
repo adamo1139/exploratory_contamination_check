@@ -1,67 +1,25 @@
 # Wikipedia passage review
 
-This [WikipediaRerankingMultilingual scan](../../../README.md#passage-overlap-in-wikipediarerankingmultilingual) covers the first 87,000 of 1,202,605 Bison decisions. We selected pairs labeled `PARTIAL` with `p_PARTIAL > 0.80`. This score measures model confidence. Reviewers estimated factual overlap separately.
+The 269,500-decision snapshot covers all relevant passages in WikipediaRerankingMultilingual. Distractor screening is still in progress.
+
+| Scope | Questions with matches | Individual passages with matches | Evidence |
+|---|---:|---:|---|
+| Relevant passages, all 16 languages | 3,120 / 24,000 (13.00%) | 3,120 / 24,000 (13.00%) | [Browse by language](positives/README.md) |
+| Distractors, Bulgarian and part of Bengali | 1,429 / 2,566 (55.69%) | 3,296 / 20,528 (16.06%) | [Browse by language](negatives/README.md) |
+
+Of the 2,566 questions with all nine passages screened, 42 matched only through their relevant passage, 1,101 only through distractors and 328 through both. Together these account for **1,471 questions (57.33%)**. The remaining 1,095 had no retained match under this screen.
 
 ## Preview
 
-Evaluation window | Training window | Review
----|---|---
-fi · test_query182<br>26. helmikuuta – Philip Parker King, australialainen tutkimusmatkailija, laivastoupseeri ja lintutieteilijä (s. 1791) | Admiral Phillip Parker King, FRS, RN (13 December 1791 – 26 February 1856) was an early explorer of the Australian and Patagonian coasts. | **PARTIAL** · Both give King’s birth year, day and month of death, and work as an explorer.
-cs · test_query942<br>Druhý olympijský závod proběhl na Letních olympijských hrách 1920 v Antverpách, šest let po posledním mistrovství světa 1914. Celkem se zúčastnilo 9 mužů, 6 žen a 8 párů ze šesti zemí. | Norway competed at the 1920 Summer Olympics in Antwerp, Belgium. 194 competitors, 188 men and 6 women, took part in 72 events in 16 sports. | **DIFFERENT** · The competition and the Norwegian delegation refer to different groups at the same Games.
-en · test_query1024<br>The album received generally positive reviews from critics. Behindwoods rated it 3.5/5, stating "A true for the fans, high on energy and drama". | The album was generally well received, with Metal Hammer giving it a four out of five rating. Metal Injection again praised the complexity of the arrangements. | **UNCERTAIN** · Neither window names the album, and the reviews cite different publications.
+* [Norwegian relevant passage about Agamemnon at Aulis](positives/no-complete-2.md#test_query27--apositive_test_query27_00000--same). The accounts share the sequence of events and the explanations attributed to Aeschylus and Sophocles.
+* [Bengali distractor about the composition of Earth’s crust](negatives/bn-complete-6.md#test_query35--negative_test_query35_00005--same). Compare the rock types and percentages.
 
-## Results by language
+## Reading the evidence
 
-3,256 window pairs, 2,108 evaluation windows and 1,981 distinct language and query ID combinations. 1,854 queries have a retained pair.
+Each role has a table of results and links to the original passage windows side by side. The CSVs provide window IDs, confidence scores, decisions, reasons and training source locations. Join the training window ID in `pairs.csv` to `chunk` in `sources.csv`. The two role tables share two window pairs, giving **11,620 distinct reviewed pairs** across 5,454 relevant and 6,168 distractor pairs.
 
-PARTIAL 3,035 · UNCERTAIN 51 · DIFFERENT 170
+The [retrieval and screening pipeline](../../passages.md) used Qwen3-Embedding-8B and Bison. Reviewers checked all Bison `SAME` pairs and `PARTIAL` pairs with confidence above 0.80. They estimated the share of specific claims common to both windows relative to the window with more claims. At least 90% qualified as `SAME`, 20% to under 90% as `PARTIAL`, and below 20% as `DIFFERENT`. Unclear cases were marked `UNCERTAIN`. Only the first two categories count toward overlap.
 
-AI review estimates shared claims relative to the window with more claims. SAME starts at 90%, PARTIAL at 20%, DIFFERENT below 20%. UNCERTAIN marks unclear cases. This screen excludes pairs originally labeled SAME by Bison.
+The review carried forward 3,331 earlier decisions. GPT-6.2 Sol reviewers assessed the 8,289 new pairs, with one AI judgment per pair. These qualitative decisions can vary, especially for short or truncated windows. A match can cover part of a passage and does not establish exposure to the same question or relevance label.
 
-Select a language below to see all its passage pairs side by side. The [decision CSV](pairs.csv) lists window IDs, scores, ranks and reasons. The [query CSV](by_query.csv) groups pairs by language, question and passage role.
-
-The table counts queries by role. Complete means every candidate for that role has a Bison decision. Retained means at least one reviewed SAME or PARTIAL. Rates use only complete queries.
-
-Language | Role | Flagged incl. unfinished | Complete overall | Complete flagged | Complete retained | Rate
----|---|---:|---:|---:|---:|---:
-[bg](bg.md) | positive | 198 | 1,500 | 198 | 183 | 12.20%
-[bn](bn.md) | positive | 256 | 1,500 | 256 | 246 | 16.40%
-[bn](bn.md) | negative | 1 | 0 | 0 | 0 | —
-[cs](cs.md) | positive | 185 | 1,500 | 185 | 171 | 11.40%
-[da](da.md) | positive | 190 | 1,500 | 190 | 185 | 12.33%
-[de](de.md) | positive | 152 | 1,500 | 152 | 134 | 8.93%
-[en](en.md) | positive | 183 | 1,500 | 183 | 172 | 11.47%
-[fa](fa.md) | positive | 234 | 1,500 | 234 | 220 | 14.67%
-[fi](fi.md) | positive | 203 | 1,500 | 203 | 194 | 12.93%
-[hi](hi.md) | positive | 211 | 1,500 | 211 | 199 | 13.27%
-[it](it.md) | positive | 166 | 1,500 | 166 | 147 | 9.80%
-[nl](nl.md) | positive | 3 | 15 | 2 | 2 | 13.33%
-
-## Questions with fully screened relevant passages
-
-1,980 of 15,015 queries passed the Bison cutoff. Review retained at least one pair for 1,853 (12.34%). This percentage applies only to the covered queries and selected Bison class.
-
-Best retained Qwen rank | Additional queries | Cumulative queries
----|---:|---:
-1 | 1344 | 1344
-2 | 266 | 1610
-3 | 127 | 1737
-4 | 72 | 1809
-5 | 44 | 1853
-
-## Distractors
-
-No queries have complete coverage for this role.
-
-
-## Review method
-
-Snapshot `1f7bda6cda98b1ef-87000`. See [passage preparation and retrieval](../../passages.md).
-
-The original 104 judgments were preserved. Three GPT-6.2 Sol reviewers each read 1,000 previously unreviewed pairs. The lead assistant reviewed 152. Each new pair received one judgment with a short explanation. The reviewers saw the passage text grouped by evaluation window, without similarity scores or Bison confidence. All knew the filter used for selection.
-
-The numeric source ranges in pairs.csv refer to the pending pairs sorted by numeric evaluation window ID and training window ID, with the upper bound excluded. Sol covered 0–2999 and the lead assistant covered 3000–3151. The source files partial_review_120 and partial_gt80_notes contain the earlier judgments.
-
-These are qualitative estimates. Reviewers may differ on how to count claims and how to handle missing context. Their batches covered different languages and examples. The review did not independently measure agreement or estimate false negatives below the cutoff.
-
-Of 1,981 distinct questions, 1,854 have a retained pair, 34 have unresolved evidence without a retained pair, and 93 have only rejections. One retained question has incomplete positive coverage. The sole flagged distractor belongs to a question already counted through a positive passage.
+[Earlier 87,000-decision review](87000/README.md) · [Return to the audit](../../../README.md#passage-overlap-in-wikipediarerankingmultilingual)
