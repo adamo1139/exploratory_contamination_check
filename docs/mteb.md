@@ -58,3 +58,7 @@ The client judges the union of both encoders' top five per query, using the same
 - `pairs.csv` keeps every candidate with ranks, scores, probabilities and training sources. `review.csv` selects SAME, UNCERTAIN and normalized matches, ordered by task and descending SAME probability.
 - Training language is inferred from the reranking source suffix or the English QA collection. Mixed sources with conflicting tags are unknown. Treat flags as review candidates. The Wikipedia sample showed that even high-confidence decisions can confuse entities.
 - Chopper discloses HotpotQA training data. The `hotpot_source` field identifies candidates with at least one `hpq` or `hotpot` training reference. Membership in those collections alone never triggers a match. Keep English and Polish HotpotQA counts separate because translated queries can represent the same underlying item.
+
+## Completed question review
+
+[Results and side-by-side matches across all nine boards](mteb_review/README.md) cover 2,984 SAME and 833 UNCERTAIN pairs.
