@@ -160,7 +160,7 @@ def save_block(path, vectors):
     tmp.replace(path)
 
 
-def run_worker(rank, jobs, model, snapshot, batch):
+def run_worker(rank, jobs, model, snapshot, batch, *, half=False):
     devices, blocks = jobs[rank]
     os.environ['CUDA_VISIBLE_DEVICES'] = devices
     os.environ['HF_HUB_OFFLINE'] = '1'
@@ -171,7 +171,8 @@ def run_worker(rank, jobs, model, snapshot, batch):
         raise RuntimeError(f'Cannot access GPUs {devices}')
     embed = encoder(model, snapshot, batch, model == 'kalm12')
     for number, (path, texts) in enumerate(blocks, 1):
-        save_block(path, embed(texts).cpu().numpy())
+        vectors = embed(texts)
+        save_block(path, (vectors.half() if half else vectors).cpu().numpy())
         print(f'GPUs {devices}: saved block {number}/{len(blocks)}', flush=True)
 
 
@@ -187,11 +188,12 @@ def merge_blocks(plan, count):
     return merged
 
 
-def distributed_embeddings(model, groups, texts, batch, root, cache):
+def distributed_embeddings(model, groups, texts, batch, root, cache, *, passage_blocks=False):
+    from functools import partial
     import torch.multiprocessing as mp
     from huggingface_hub import snapshot_download
 
-    folder = root / 'vectors' / 'checkpoints' / model
+    folder = root / 'vectors' / ('passage_fp16' if passage_blocks else 'checkpoints') / model
     folder.mkdir(parents=True, exist_ok=True)
     jobs, plan = [], []
     scheduled = set()
@@ -218,8 +220,9 @@ def distributed_embeddings(model, groups, texts, batch, root, cache):
             allow_patterns=['*.json', '*.model', '*.txt', '*.jinja', '*.safetensors'],
             ignore_patterns=['*/*'],
         )
-        mp.spawn(run_worker, args=(jobs, model, snapshot, batch), nprocs=len(jobs), join=True)
-    return merge_blocks(plan, len(texts))
+        worker = partial(run_worker, half=True) if passage_blocks else run_worker
+        mp.spawn(worker, args=(jobs, model, snapshot, batch), nprocs=len(jobs), join=True)
+    return plan if passage_blocks else merge_blocks(plan, len(texts))
 
 
 def search(query, bank):

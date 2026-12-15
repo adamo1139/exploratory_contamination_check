@@ -1,0 +1,123 @@
+"""Embed passage windows across CUDA replicas and stream exact top-k search on GPU."""
+
+import argparse
+import hashlib
+import json
+import os
+import sqlite3
+
+import numpy as np
+from audit_stages import model_cache
+from embed_questions import MODELS, distributed_embeddings, gpu_groups
+from pathlib import Path
+from prepare_passages import DEFAULT
+
+MODELS_USED = ('qwen8', 'kalm12')
+PREFIX = (
+    'Instruct: Retrieve passages containing the same specific information, '
+    'including translations and paraphrases in any language.\nQuery: '
+)
+
+
+def inputs(root):
+    meta = json.loads((root / 'manifest.json').read_text())
+    n = meta['eval_windows']
+    texts = []
+    digest = hashlib.sha256()
+    with sqlite3.connect((root / 'inventory.db').resolve().as_uri() + '?mode=ro', uri=True) as db:
+        for i, side, text in db.execute('SELECT id,side,text FROM chunks ORDER BY id'):
+            if i != len(texts) + 1 or side != ('eval' if i <= n else 'train'):
+                raise ValueError('Inventory order mismatch')
+            text = PREFIX + text if side == 'eval' else text
+            data = text.encode()
+            digest.update(len(data).to_bytes(8, 'big'))
+            digest.update(data)
+            texts.append(text)
+    if not n or not meta['train_windows'] or len(texts) != n + meta['train_windows']:
+        raise ValueError('Unexpected window counts')
+    digest.update(str(n).encode())
+    return texts, n, digest.hexdigest()
+
+
+def blocks(plan, n):
+    for path, ids in plan:
+        x = np.load(path, allow_pickle=False)
+        if x.ndim != 2 or len(x) != len(ids) or x.dtype != np.float16:
+            raise ValueError(f'Bad checkpoint {path}')
+        ids = np.asarray(ids)
+        yield ids[ids < n], x[ids < n], ids[ids >= n], x[ids >= n]
+
+
+def search(plan, n, k):
+    import torch
+
+    # Keep evaluation rows in host RAM. Stream training blocks twice to avoid
+    # allocating an additional full training matrix during the merge.
+    queries = None
+    for ids, x, _, _ in blocks(plan, n):
+        if queries is None:
+            queries = np.empty((n, x.shape[1]), np.float16)
+        queries[ids] = x
+    best = torch.full((n, k), -torch.inf, device='cuda')
+    indices = torch.zeros((n, k), dtype=torch.long, device='cuda')
+
+    def send(x):
+        return torch.nn.functional.normalize(
+            torch.as_tensor(x, device='cuda', dtype=torch.float32), dim=1
+        )
+
+    pending = []
+    for i, (_, _, ids, x) in enumerate(blocks(plan, n), 1):
+        if len(ids):
+            pending.append((ids, x))
+        if (len(pending) < 64 and i < len(plan)) or not pending:
+            continue
+        labels = torch.as_tensor(np.concatenate([a for a, b in pending]) + 1, device='cuda')
+        bank = send(np.concatenate([b for a, b in pending]))
+        pending.clear()
+        for start in range(0, n, 2048):
+            sl = slice(start, start + 2048)
+            vals, loc = (send(queries[sl]) @ bank.T).topk(min(k, len(bank)))
+            joined = torch.cat([indices[sl], labels[loc]], dim=1)
+            scores, order = torch.cat([best[sl], vals], dim=1).topk(k)
+            indices[sl] = joined.gather(1, order)
+            best[sl] = scores
+        print('Search blocks', i, '/', len(plan), flush=True)
+    if not torch.isfinite(best).all() or (indices <= n).any():
+        raise ValueError('Invalid passage ranking')
+    return best.cpu().numpy(), indices.cpu().numpy()
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--root', type=Path, default=DEFAULT)
+    parser.add_argument('--model', choices=MODELS_USED, required=True)
+    parser.add_argument('--batch', type=int, default=8)
+    parser.add_argument('--check', action='store_true')
+    a = parser.parse_args()
+    if a.batch < 1:
+        parser.error('Positive batch size required')
+    texts, n, key = inputs(a.root)
+    print(n, 'evaluation windows and', len(texts) - n, 'training windows')
+    print('FP16 GiB per 4096 dimensions:', round(len(texts) * 8192 / 2**30, 2))
+    if a.check:
+        return
+    os.environ.setdefault('USE_TF', '0')
+    os.environ.setdefault('TOKENIZERS_PARALLELISM', 'false')
+    import torch
+
+    groups = gpu_groups(a.model, torch.cuda.device_count(), os.getenv('CUDA_VISIBLE_DEVICES'))
+    print('GPU assignments', groups, flush=True)
+    plan = distributed_embeddings(
+        a.model, groups, texts, a.batch, a.root, model_cache(), passage_blocks=True
+    )
+    k = min(5, len(texts) - n)
+    del texts
+    scores, ids = search(plan, n, k)
+    tmp = a.root / f'{a.model}.part.npz'
+    np.savez(tmp, scores=scores, ids=ids, key=key, revision=MODELS[a.model][1])
+    tmp.replace(a.root / f'{a.model}.npz')
+
+
+if __name__ == '__main__':
+    main()

@@ -1,8 +1,26 @@
 # Cross-language and semantic contamination in Chopper evaluation sets
 
-## RuBQReranking
+## Nine additional MTEB boards
 
-The [preliminary RuBQ review](docs/rubq/README.md) identified **139 of 1,551 evaluation questions (8.96%)** with training overlap. Equivalent questions account for 89 (5.74%). Shared facts add 50 more. [View all 199 matching pairs](docs/rubq/matches.md).
+Across 17,276 evaluation questions, **153 (0.89%)** had an equivalent training question. Another **129** shared a fact with a training example, bringing the combined count to **282 (1.63%)**. The combined column includes equivalent questions, reversed questions and facts found in training questions, answers or selected training excerpts.
+
+| Evaluation set | Questions | Equivalent | Combined |
+|---|---:|---:|---:|
+| [RuBQReranking](docs/rubq/README.md) | 1,551 | 89 (5.74%) | 139 (8.96%) |
+| HotpotQAHardNegatives | 1,000 | 24 (2.40%) | 47 (4.70%) |
+| HotpotQA-PLHardNegatives | 1,000 | 23 (2.30%) | 40 (4.00%) |
+| VoyageMMarcoReranking | 2,048 | 13 (0.63%) | 36 (1.76%) |
+| SyntecReranking | 100 | 1 (1.00%) | 1 (1.00%) |
+| AlloprofReranking | 2,316 | 2 (0.09%) | 17 (0.73%) |
+| T2Reranking | 5,908 | 1 (0.02%) | 2 (0.03%) |
+| StackOverflowDupQuestions | 2,992 | 0 | 0 |
+| AskUbuntuDupQuestions | 361 | 0 | 0 |
+
+Each column counts distinct evaluation questions within a board. English and Polish HotpotQA share 35 matched IDs, giving 52 distinct underlying IDs across their combined matches. Wikipedia is reported separately below.
+
+Qwen3-Embedding-8B and KaLM-Embedding-Gemma3-12B each retrieved five training questions per evaluation question. Bison scored the union of 144,900 pairs. The follow-up review covered all 2,984 SAME and 833 UNCERTAIN pairs. Equivalent questions count regardless of recorded answer agreement. These counts cover observed matches from question retrieval. A zero means the review identified no matches among the screened candidates.
+
+[350 matches side by side](docs/mteb_review/README.md) · [Equivalent questions](docs/mteb_review/questions_only.md) · [All review decisions](docs/mteb_screen_144877.csv) · [Reproduction steps](docs/mteb.md) · [Independent passage scan instructions](docs/passages.md)
 
 ## WikipediaRerankingMultilingual
 

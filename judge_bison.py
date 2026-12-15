@@ -43,6 +43,10 @@ def directory(root=ROOT):
 def request(base, model, item):
     key, row = item
     result = j.post(base, '/systemone', body(model, row['test_question'], row['train_question']))
+    return validate(result, key, model, base)
+
+
+def validate(result, key, model, base):
     answer = result['answers']['equivalence']
     probs = answer['probabilities']
     if (
