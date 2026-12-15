@@ -209,7 +209,7 @@ def mteb_files(task, spec, out):
             if digest(folder / n) != h:
                 raise ValueError(f'Changed cached parquet {n}')
     return files, dict(
-        repo=repo, revision=info.sha, corpus=selected, queries=queries, labels=labels
+        repo=repo, revision=info.sha, corpus=selected, query_files=queries, labels=labels
     )
 
 

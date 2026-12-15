@@ -1,3 +1,4 @@
+from contextlib import chdir
 import csv
 import json
 from pathlib import Path
@@ -39,6 +40,42 @@ class PassageTests(unittest.TestCase):
 
     def add(self, negatives=False):
         return p.add_board(self.bank, 'Example', 'en', self.expected, self.files, negatives)
+
+    def test_manifest_keeps_query_files_and_count(self):
+        task = 'StackOverflowDupQuestions'
+        out = self.root / 'scan'
+        with chdir(self.root):
+            p.ROOT.mkdir(parents=True)
+            wiki = Path('results/questions.json')
+            wiki.write_text('[[], []]')
+            other = p.ROOT / 'questions.json'
+            other.write_text(
+                json.dumps([[], [['en', task + '/' + q, t] for q, t in self.expected.items()]])
+            )
+            source = dict(
+                repo='mteb/' + task,
+                split='test',
+                revision='rev',
+                queries=['queries/test.parquet'],
+                labels=['data/test.parquet'],
+                sha256={},
+            )
+            manifest = dict(original=p.digest(wiki), sha256=p.digest(other), boards={task: source})
+            (p.ROOT / 'manifest.json').write_text(json.dumps(manifest))
+            with (
+                patch.object(p, 'TRAIN_INPUT', manifest['original']),
+                patch('huggingface_hub.HfApi') as api,
+                patch.object(p, 'fetch', side_effect=self.files + [[]]),
+                patch('sys.argv', ['prepare_passages.py', '--root', str(out), '--boards', task]),
+            ):
+                info = api.return_value.dataset_info.return_value
+                info.sha = 'rev'
+                info.siblings = [unittest.mock.Mock(rfilename='corpus/test.parquet')]
+                p.main()
+        board = json.loads((out / 'manifest.json').read_text())['boards'][task]
+        self.assertEqual(board['queries'], 2)
+        self.assertEqual(board['query_files'], source['queries'])
+        self.assertEqual(board['references'], 2)
 
     def test_alignment(self):
         self.expected['1'] = 'changed'
