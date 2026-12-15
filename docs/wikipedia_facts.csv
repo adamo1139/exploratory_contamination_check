@@ -1,0 +1,250 @@
+language,query_id,train_id,fact_review,eval_english,reason
+bg,test_query8,23206,Partial,,One action in a wider campaign.
+bg,test_query21,22246,Unsupported,Where is Mount Kilimanjaro located?,Country absent from evaluation and mountain unnamed in training.
+bg,test_query49,22939,Partial,,Funerary role only.
+bg,test_query49,25613,QA,What was Anubis’s role in Egyptian mythology?,Anubis oversees embalming and the dead.
+bg,test_query77,73257,Unsupported,,Guidelines history versus browser testing.
+bg,test_query229,26838,Partial,,Giant otter is one animal in a long list.
+bg,test_query304,132018,Unsupported,,Rainfall versus cold and permafrost.
+bg,test_query394,102188,QA,What are styles in word processing?,Both describe saved formatting for headings and paragraphs.
+bg,test_query403,24042,Unsupported,,Induction versus field lines and Maxwell.
+bg,test_query603,130782,Unsupported,How many members does the Church of Jesus Christ of Latter-day Saints have?,Movement and individual church have different totals.
+bg,test_query722,104038,Partial,,"Overlapping loss of control, different diagnostic scope."
+bg,test_query900,25763,Partial,,Loudness is less specific than sound pressure level.
+bg,test_query912,42945,Unresolved,What does the Akkadian word līlû mean?,Evaluation excerpt lacks the definition.
+bg,test_query934,32617,QA,What is cosplay in anime and manga?,Costume play means dressing as a character.
+bg,test_query971,23791,Partial,,"Sesame composition only, halva use missing."
+bg,test_query1063,24403,Unsupported,,Search engine in 1996 versus company in 1998.
+bg,test_query1078,2664,Unsupported,,Pitch change versus duration of accidentals.
+bg,test_query1461,22953,Passage,Who was Georges Escoffier and how did he contribute to French cuisine?,Escoffier modernized traditional French cooking techniques.
+bn,test_query30,23103,Passage,How is the Kelvin scale defined?,Both describe an absolute temperature scale anchored at absolute zero.
+bn,test_query35,22539,Partial,What type of rock forms as a result of volcanic eruptions?,Broader rock class and a shared basalt example.
+bn,test_query63,11025,Unsupported,,Training context points to New Delhi.
+bn,test_query99,125967,Partial,,Original passage title identifies Brahma but the retained text omits his name.
+bn,test_query139,40935,Unsupported,,Different generations of McMahons.
+bn,test_query204,26033,Unresolved,,Evaluation passage is a citation only.
+bn,test_query393,24453,QA,What did Alfred Nobel develop after nitroglycerin was banned?,"Same inventor, invention and year in reverse."
+bn,test_query555,26882,Passage,How is the quagga classified today?,Both classify the quagga as a plains zebra subspecies.
+bn,test_query651,127146,Unresolved,,Evaluation citation alone cannot establish the role.
+bn,test_query869,115808,Unsupported,,Different years and population totals.
+bn,test_query875,108339,Unsupported,,Coupon mentioned without its payment mechanism.
+bn,test_query924,7468,Unsupported,,Clotting versus platelet dimensions.
+bn,test_query943,24988,Partial,,Only the end year is given.
+bn,test_query1038,2486,Partial,,Decade and gang leader coincide but prominence unspecified.
+bn,test_query1352,22427,Partial,,"Chemical name only, formula implicit."
+bn,test_query1361,108983,Unsupported,,No distribution of trial outcomes.
+bn,test_query1398,2481,QA,How many cantons does Switzerland have?,Both state Switzerland has 26 cantons.
+bn,test_query1398,42887,QA,How many cantons does Switzerland have?,Both state Switzerland has 26 cantons.
+cs,test_query88,112187,Partial,,Only the positive law side of the distinction.
+cs,test_query208,26776,Unsupported,,"Same author, no first-story claim."
+cs,test_query217,3389,Partial,,Same serialized novel but different date precision and event wording.
+cs,test_query217,53277,Partial,,Same serialized novel but different date precision and event wording.
+cs,test_query258,25130,Unsupported,,Restates the premise without explaining it.
+cs,test_query359,36605,Partial,,Same emperor and army but commissioning is implicit.
+cs,test_query731,5464,Partial,,"Democritus and atomism coincide, succession absent."
+cs,test_query748,23586,Partial,What is the origin of meteoroids that fall to Earth as meteorites?,"Asteroids named, collision mechanism absent."
+cs,test_query932,26802,Partial,,Name supplied without interpretation.
+cs,test_query1025,135082,Partial,,Herreria is one example.
+cs,test_query1145,26534,Partial,,Kenyatta identified as first president without ethnicity.
+cs,test_query1287,44436,Unsupported,,Former club versus current Wolf Pack.
+cs,test_query1405,16429,Unresolved,,Evaluation lists names and dates without titles.
+da,test_query1,25633,Partial,,Different milestones and years for Newcomen.
+da,test_query95,106133,Unsupported,,Different measurement criteria and numbers.
+da,test_query128,25511,QA,Who won the 1984 US presidential election?,Reagan defeated Mondale in 1984.
+da,test_query186,16364,QA,Who plays Professor Charlie Eppes in Numb3rs?,The actor clue links David Krumholtz to Charlie Eppes.
+da,test_query449,78593,Unsupported,,Neither plasma nor serum given.
+da,test_query476,8542,Passage,What happened in Pompeii in 79 CE?,"KEEP connects Pompeii, Vesuvius and the eruption in 79 CE."
+da,test_query476,25518,Passage,What happened in Pompeii in 79 CE?,"KEEP connects Pompeii, Vesuvius and the eruption in 79 CE."
+da,test_query665,21937,Partial,,Formula present but scale-specific gravitational conversion absent.
+da,test_query671,23207,QA,What does omertà mean in Italian family feuds?,Omertà means a code of silence.
+da,test_query719,25294,QA,When did Charles M. Schulz’s comic strip Peanuts first appear?,Training gives the Peanuts debut on October 2 and adds the year.
+da,test_query749,7857,QA,What does taboo mean according to Captain James Cook?,Both define the Tongan term taboo as unmentionable.
+da,test_query1369,22628,QA,What happened to Ajax after he lost the contest for Achilles’ armor to Odysseus?,Training supplies Ajax’s fate after losing the armor.
+de,test_query143,2707,Partial,,Connects two anthems but omits the Kernstock anthem.
+de,test_query143,7960,Partial,,Connects two anthems but omits the Kernstock anthem.
+de,test_query333,24158,Partial,Who is the only scientist to have won both an Ig Nobel and a Nobel Prize?,"Geim won both awards. Training says first, without establishing uniqueness."
+de,test_query423,22034,Unsupported,,Different sense of the German expression.
+de,test_query498,8486,Unresolved,,Evaluation gives only a bibliographic citation.
+de,test_query498,47958,Unresolved,,Evaluation gives only a bibliographic citation.
+de,test_query498,48922,Unresolved,,Evaluation gives only a bibliographic citation.
+de,test_query708,24980,Partial,,Both describe an interment space with different scope.
+de,test_query809,16083,Unsupported,,General purpose without Kant’s rule.
+en,test_query121,2681,Partial,,Statins identified without the mold link.
+en,test_query314,7232,Partial,What is the origin of halloumi cheese?,Evaluation explicitly disputes certainty of Cypriot origin.
+en,test_query314,26977,Partial,What is the origin of halloumi cheese?,Evaluation explicitly disputes certainty of Cypriot origin.
+en,test_query538,21151,Passage,,KEEP gives both the scream and its fatal effect.
+en,test_query560,2054,Partial,,Shared examples but Brassica and Brassicaceae differ in rank.
+en,test_query665,2724,Unsupported,,No preparation or serving method.
+en,test_query788,25059,Passage,,KEEP gives the same insult and punishment in the New Model Army.
+en,test_query899,7468,Partial,,Activation and clotting overlap without the cascade.
+en,test_query950,134965,Unsupported,What is the origin of the name Wednesday?,Latin versus English etymology.
+en,test_query1269,40763,Partial,,Westerners are a narrower group.
+en,test_query1323,22581,Partial,,Union of crowns without the Granada campaign.
+en,test_query1323,25588,Partial,,Union of crowns without the Granada campaign.
+fa,test_query16,26571,QA,How did Cyrus the Great help the Jews return to their homeland?,Cyrus freed the Jewish captives in Babylon.
+fa,test_query100,26438,Unsupported,,General rainbow versus a special case.
+fa,test_query363,107118,Unresolved,,Missing training answer about selenium.
+fa,test_query428,81029,Partial,,Five types versus seven.
+fa,test_query737,130555,Partial,,Same relocation with different chronology.
+fa,test_query770,35008,QA,In what year did AC/DC release Highway to Hell?,Album title and 1979 are given together.
+fa,test_query815,7395,Partial,,Broader color range across garnet species.
+fa,test_query862,25906,Partial,,Four-wife limit without the fairness condition.
+fa,test_query889,26259,QA,What is the capital of Tonga?,Tonga and Nuku’alofa are reversed.
+fa,test_query932,24688,Passage,How did Hera interfere in the twelve labors of Hercules?,KEEP describes Hera sending a crab during the Hydra fight.
+fa,test_query957,2167,QA,What does hyperbole mean in literature?,Hyperbole is rhetorical exaggeration.
+fa,test_query970,7658,QA,Who discovered the first antibiotic substance and in what year?,Both link Fleming and the 1928 fungal antibiotic discovery.
+fa,test_query1038,21222,Passage,When was Saturnalia celebrated?,KEEP supplies December 17 and the later extension.
+fa,test_query1343,21590,Partial,,Purple only covers part of the range.
+fa,test_query1363,113038,Partial,,Diabetes treatment without the insulin sensitivity explanation.
+fa,test_query1382,22690,Partial,,Looking back appears in a parallel myth in evaluation.
+fi,test_query181,25869,Passage,What does the African civet look like?,KEEP describes the highly variable markings and coarse coat.
+fi,test_query429,30878,Partial,,Python is one of several languages.
+fi,test_query445,104048,QA,How can natural remedies affect the liver?,Both link herbal remedies with liver damage.
+fi,test_query611,67406,Partial,,Compounding mechanism without the exponential growth conclusion.
+fi,test_query849,22034,QA,What is a mnemonic?,Both define a mnemonic as a memory aid and illustrate a phrase.
+fi,test_query1010,21150,Partial,,Author and folklore connection without the full biography.
+fi,test_query1010,41248,QA,Who was Joel Chandler Harris?,The clue gives all three occupations.
+fi,test_query1108,23539,Partial,,Grey horses in Camargue without the origin claim.
+fi,test_query1430,76511,Unsupported,,Symptoms without the autoimmune definition.
+hi,test_query48,105027,QA,What measure effectively reduces the risk of sexual transmission of HIV?,Both identify condom use as the preventive measure.
+hi,test_query67,26055,Passage,How was Brahma born?,KEEP supplies the lotus rooted in Vishnu’s navel.
+hi,test_query95,17904,Partial,,Everest given without elevation.
+hi,test_query130,104783,Unresolved,,Evaluation lists first aid without defining it.
+hi,test_query200,7214,QA,What did the Greeks believe about amethyst?,Greek belief about amethyst preventing drunkenness is in the clue.
+hi,test_query326,22857,Partial,,Same metals but percentages differ.
+hi,test_query415,25714,Unresolved,,Evaluation mentions a polygraph without defining it.
+hi,test_query488,27230,Unsupported,,Direction of influence reversed.
+hi,test_query799,113845,Unsupported,,Number of diseases versus categories.
+hi,test_query851,7755,Unresolved,,Evaluation describes a different instrument.
+hi,test_query1071,22038,Unresolved,,Garbled evaluation figure cannot confirm the concentration.
+hi,test_query1129,71633,Unsupported,,Fallback strategy versus Ajax definition.
+hi,test_query1420,2084,Partial,,Perennial and flower clues cover selected features.
+it,test_query6,23645,Partial,,Two of four neighboring states.
+it,test_query80,6468,Passage,Who originally created the Linux kernel?,KEEP explicitly names Torvalds and the original kernel project.
+it,test_query80,105204,Partial,,Father of Linux without distinguishing the kernel.
+it,test_query132,22364,Partial,,Newton identified without the Oakland circumstances.
+it,test_query264,8455,Unsupported,,Goddess of fortune versus mythical family.
+it,test_query297,67529,Partial,,Similarity without infinitesimal doses.
+it,test_query613,7550,Passage,What was the link between thalidomide and phocomelia?,KEEP gives a case of thalidomide-induced phocomelia.
+it,test_query703,26961,Partial,,Sweeping named without its effect.
+it,test_query798,8319,Unresolved,,Evaluation contains a citation only.
+it,test_query861,24976,Partial,,Odin only and one parent.
+it,test_query1222,2854,Unresolved,,Evaluation contains a citation only.
+it,test_query1276,116749,QA,Who is Maitreya according to Theravāda?,Future Buddha restoring the dharma after Gautama.
+nl,test_query139,5858,Unsupported,,No specific design features.
+nl,test_query334,15567,Partial,,Effective date versus early morning signing.
+nl,test_query455,697,Passage,What was the Molotov–Ribbentrop Pact and which countries were involved?,KEEP identifies the German–Soviet nonaggression pact and both parties.
+nl,test_query455,3247,Passage,What was the Molotov–Ribbentrop Pact and which countries were involved?,KEEP identifies the German–Soviet nonaggression pact and both parties.
+nl,test_query455,11682,Partial,,Parties mentioned without defining the pact.
+nl,test_query455,58478,Passage,What was the Molotov–Ribbentrop Pact and which countries were involved?,KEEP identifies the German–Soviet nonaggression pact and both parties.
+nl,test_query677,18421,Partial,,Hauntings are only one subject.
+nl,test_query833,84585,Partial,What was King Offa’s ancestry according to the Anglian collection?,Father and ancestor given without the intervening lineage.
+nl,test_query1357,8747,Partial,,Jumping without the movement pattern.
+nl,test_query1394,108983,Unsupported,,Trial methodology without Lancet result.
+nl,test_query1411,2558,Partial,,Sign versus charge unit with no explicit electron in the passage.
+nl,test_query1418,8707,Partial,,Gin is one of multiple uses.
+nl,test_query1418,25411,Partial,,Gin is one of multiple uses.
+no,test_query83,25107,Partial,,Inertness in selected examples only.
+no,test_query242,126017,Passage,Who was known as the Apostle of the North?,KEEP explicitly pairs Ansgar with the title.
+no,test_query285,81236,Unsupported,,Mechanism versus particular uses.
+no,test_query303,22332,Partial,,Cobalt and blue coloring without the term’s scope.
+no,test_query357,33865,Unsupported,,Different administrative units.
+no,test_query439,40895,Passage,Which airport serves Bangalore?,Both passages identify Bangalore’s airport by BLR.
+no,test_query498,7748,Partial,,Sleepiness is one symptom.
+no,test_query557,23656,QA,What is cosmology?,Cosmology studies the universe and its structure.
+no,test_query720,7908,Partial,,Actor and character relation largely restates the premise.
+no,test_query720,21307,Partial,,Actor and character relation largely restates the premise.
+no,test_query734,8536,Partial,,Identifies the battle without the outcome.
+no,test_query737,24265,Partial,,Sun example without general hydrogen exhaustion mechanism.
+no,test_query785,18774,QA,What is GCHQ known for in Cheltenham?,The Doughnut nickname and Cheltenham are in the clue.
+no,test_query847,32558,Partial,,Border location only.
+no,test_query910,46842,Unsupported,,Attribution without reason.
+no,test_query910,47788,Partial,,Book and year without explicit reason for credit.
+no,test_query925,128714,Unsupported,,Different state descriptions.
+no,test_query934,8642,Partial,How many vertebrae are in the human spine?,33 is only one endpoint.
+no,test_query941,32797,QA,What was Doggerland in the North Sea?,Training preamble identifies the submerged North Sea land.
+no,test_query968,24691,QA,What role does Prometheus play in Greek mythology regarding fire?,Prometheus gave fire to humans.
+no,test_query983,116664,Partial,,Restaurant stars versus focus of guides.
+no,test_query1015,14348,Partial,,Swiss dialects without Alemannic classification.
+no,test_query1015,56903,Partial,,Swiss dialects without Alemannic classification.
+no,test_query1115,22820,Partial,,Matzo only covers one custom.
+no,test_query1115,25395,Passage,What is Passover and how is it celebrated in Judaism?,KEEP gives Exodus and removal of leavened foods.
+no,test_query1204,14326,Partial,,Shared stereotype without interpreting the specific expression.
+no,test_query1204,56660,Partial,,Shared stereotype without interpreting the specific expression.
+no,test_query1204,57021,Partial,,Shared stereotype without interpreting the specific expression.
+no,test_query1204,57400,Partial,,Shared stereotype without interpreting the specific expression.
+no,test_query1204,57419,Partial,,Shared stereotype without interpreting the specific expression.
+no,test_query1204,58161,Partial,,Shared stereotype without interpreting the specific expression.
+no,test_query1210,8929,Partial,,Trojan War without Achilles’ anger.
+no,test_query1224,26936,QA,"What happened to John F. Kennedy on November 22, 1963?",Kennedy’s assassination is explicit and KEEP gives the exact day.
+no,test_query1224,38519,Passage,"What happened to John F. Kennedy on November 22, 1963?",KEEP names Kennedy and confirms the Dallas assassination.
+no,test_query1252,8216,Unsupported,,Marriage without military role.
+no,test_query1317,22583,Partial,,Country without commander.
+no,test_query1357,2260,QA,What is the story of Theseus and the Minotaur in Greek mythology about?,The clue and answer link Theseus and the Minotaur in the labyrinth.
+no,test_query1495,7669,Passage,Who was the first person to fly faster than sound?,KEEP explicitly confirms Yeager’s priority.
+no,test_query1495,31873,Partial,Who was the first person to fly faster than sound?,Yeager identified without priority in the clue.
+pt,test_query15,8964,QA,Who were Noah’s sons in the Bible?,All three sons appear in the question.
+pt,test_query20,22882,Passage,Why did the Opium War occur between Britain and China in the 19th century?,KEEP connects Indian opium sales to China and the silver trade.
+pt,test_query99,15176,Passage,Where does Ferrari’s black horse symbol come from?,KEEP connects Ferrari’s emblem to Baracca’s aircraft.
+pt,test_query492,21577,Partial,,Pawn count only.
+pt,test_query665,118228,Passage,What is the Tyrol–South Tyrol–Trentino Euroregion?,KEEP identifies the region as a territorial cooperation grouping.
+pt,test_query700,25602,Partial,,Balcony is one arrangement.
+pt,test_query743,37104,QA,What was INXS originally called before 1980?,The clue identifies the original band name.
+pt,test_query993,21830,Partial,,Trojan prophetess without the specific literary portrayal.
+pt,test_query993,23183,Partial,,Trojan prophetess without the specific literary portrayal.
+pt,test_query1096,133976,Partial,,Shutdown date agrees but corporate status conflicts.
+pt,test_query1326,7658,Passage,Who discovered penicillin and in what year?,KEEP names penicillin and the question gives 1928.
+pt,test_query1362,127352,Partial,,Same architect but a different commission without the reign.
+ro,test_query57,24444,Partial,,Headquarters clue leaves the rationale implicit.
+ro,test_query120,65497,Unsupported,,Population values conflict.
+ro,test_query124,21476,Partial,,Country without fjord location.
+ro,test_query457,57547,Passage,How many federal states and federal territories does India have?,"KEEP gives both counts as in the evaluation passage, 29 and seven."
+ro,test_query570,64409,Partial,,Sumerian writing only.
+ro,test_query576,19351,Passage,Who was Boudica and what role did she play in the revolt against Rome in 61?,KEEP identifies the Iceni queen and the revolt against Rome in 60 or 61.
+ro,test_query787,23533,QA,Who was John Davidson Rockefeller?,Founding Standard Oil identifies Rockefeller.
+ro,test_query792,10709,Partial,,Finland’s accession without the Tampere connection.
+ro,test_query792,11367,Partial,,Finland’s accession without the Tampere connection.
+ro,test_query792,14312,Partial,,Finland’s accession without the Tampere connection.
+ro,test_query792,49296,Partial,,Finland’s accession without the Tampere connection.
+ro,test_query792,51079,Partial,,Finland’s accession without the Tampere connection.
+ro,test_query792,53309,Partial,,Finland’s accession without the Tampere connection.
+ro,test_query792,54820,Partial,,Finland’s accession without the Tampere connection.
+ro,test_query805,37281,QA,Who was Joseph II and what role did he have from 1780 to 1790?,The question states Joseph II’s role and dates.
+ro,test_query912,107610,Unsupported,,Trigger conditions versus supplemental benefit.
+ro,test_query936,21952,Unresolved,,Citation only.
+ro,test_query937,72059,Partial,,Experimentation without defining empirical falsifiability.
+ro,test_query952,26415,QA,What is Calabrese broccoli?,Calabrese identified as an Italian broccoli variety.
+ro,test_query1356,23035,Partial,,High carbon without an amount.
+ro,test_query1434,55357,Partial,,Legislature only.
+ro,test_query1473,21095,Partial,,Peru missing.
+sr,test_query11,23207,QA,What is omertà according to Antonio Cutrera?,Both define omertà as a code of silence.
+sr,test_query39,21128,Passage,What are pulmonary arteries?,KEEP supplies the route as well as oxygen status.
+sr,test_query39,23288,QA,What are pulmonary arteries?,Heart to lung route identifies the artery.
+sr,test_query56,35869,Partial,,Philosophy named without the specific beliefs.
+sr,test_query86,25207,Partial,What are Jupiter’s largest natural satellites?,Correct four names without identifying them as the largest.
+sr,test_query86,26196,Partial,,Group label without names or size.
+sr,test_query90,105027,Partial,,Effectiveness asserted without further explanation.
+sr,test_query329,74061,QA,What are the characteristics of a comedy of manners?,Both define comedy of manners by its critique of social failings.
+sr,test_query360,26504,Partial,,League identified without navigation advances.
+sr,test_query539,8905,Partial,,Quark composition explains the omission by inference only.
+sr,test_query584,25982,Partial,,Basic ingredients without the commercial formulation.
+sr,test_query586,26559,Partial,,Mountains without elevation or vegetation.
+sr,test_query605,4712,Unsupported,,Availability in the 11th century versus widespread use in the 15th.
+sr,test_query605,9648,Unsupported,,Availability in the 11th century versus widespread use in the 15th.
+sr,test_query605,12131,Unsupported,,Availability in the 11th century versus widespread use in the 15th.
+sr,test_query669,22371,QA,Who invented the battery for storing electricity?,Both pair Volta with invention of the battery.
+sr,test_query669,25669,QA,Who invented the battery for storing electricity?,Both pair Volta with invention of the battery.
+sr,test_query679,44450,QA,What was the Gallipoli campaign in World War I?,"The clue gives the location, war and campaign start date."
+sr,test_query729,44335,Unsupported,,Census years differ.
+sr,test_query899,21828,Partial,,Types without corresponding uses.
+sr,test_query922,100199,Partial,,Transaction data as management input versus recordkeeping.
+sr,test_query957,77578,Partial,,Planck identified without the discovery process.
+sr,test_query1281,123457,Partial,,Last dynastic ruler without Egypt or Assyrian context.
+sr,test_query1298,8795,Partial,,Collection identified without its contents.
+sv,test_query6,24934,Unsupported,,Religious controversy versus literary criticism.
+sv,test_query186,8790,Partial,,Measurement units without a definition.
+sv,test_query570,23090,Partial,,Gore without Lieberman.
+sv,test_query570,47646,Partial,,Gore without Lieberman.
+sv,test_query570,47652,Partial,,Gore without Lieberman.
+sv,test_query904,7584,Partial,,Vitamin deficiency versus historical observation about vegetables.
+sv,test_query922,108983,Unsupported,,Trial methodology without results.
