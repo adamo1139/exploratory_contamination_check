@@ -1,16 +1,16 @@
 # Cross-language and semantic contamination in WikipediaRerankingMultilingual
 
-An independent embedding-based review identified **109 matching pairs across 85 of 24,000 evaluation questions (0.35%)** in [WikipediaRerankingMultilingual](https://huggingface.co/datasets/mteb/WikipediaRerankingMultilingual) and the [published training data](https://huggingface.co/datasets/wiiiktor/chopper_demo) for [Chopper 0.31B](https://huggingface.co/wiiiktor/chopper-0.31B).
+An independent embedding-based review identified **137 matching pairs across 110 of 24,000 evaluation questions (0.46%)** in [WikipediaRerankingMultilingual](https://huggingface.co/datasets/mteb/WikipediaRerankingMultilingual) and the [published training data](https://huggingface.co/datasets/wiiiktor/chopper_demo) for [Chopper 0.31B](https://huggingface.co/wiiiktor/chopper-0.31B).
 
 | Type of overlap | Matching pairs | Distinct evaluation questions |
 |---|---:|---:|
 | [Equivalent questions](docs/wikipedia/Equivalent.md) | 41 | 25 |
-| [Shared answer facts](docs/wikipedia/facts.md) | 68 | 61 |
-| **Combined** | **109** | **85** |
+| [Shared answer facts](docs/wikipedia/facts.md) and [Luna follow-up](docs/wikipedia/luna_review.md) | 96 | 87 |
+| **Combined** | **137** | **110** |
 
-One evaluation question appears in both categories. The review covered 4,462 candidate pairs selected from the top five results per question from each of Qwen3-Embedding-8B and KaLM-Embedding-Gemma3-12B.
+Two evaluation questions appear in both categories. The initial review covered 4,462 candidate pairs from the top five results per question from each of Qwen3-Embedding-8B and KaLM-Embedding-Gemma3-12B. A follow-up review of 41 additional Luna candidates added 28 matching pairs across 25 previously uncounted questions and three questions already represented.
 
-[Review and reproduction instructions](docs/wikipedia/README.md) · [Run history](docs/README.md)
+[Combined CSV](docs/wikipedia/combined.csv) · [Review and reproduction instructions](docs/wikipedia/README.md) · [Run history](docs/README.md)
 
 The examples below come from the [earlier Luna screening](matches.md), which includes original passages and English translations.
 

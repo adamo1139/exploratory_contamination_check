@@ -1,0 +1,42 @@
+language,query_id,train_id,luna_pair,decision,reason
+bg,test_query880,110350,6,Partial,Both mention weight gain. The passages differ in how they describe the effect and the strength of the evidence in humans.
+cs,test_query217,51898,7,Partial,Both mention serialization of The Pickwick Papers. Training gives 1836 and evaluation gives March 31. The training question asks when writing began.
+fa,test_query1325,17090,11,Passage,"Both passages identify Disney’s animated Pinocchio as a 1940 film. The questions distinguish production and release, so only the shared film year counts."
+fi,test_query325,22777,12,Passage,The passage explains how scratch comparisons order minerals by relative hardness. The training answer alone gives only the property measured.
+no,test_query933,23723,13,Passage,The passage states the conversion of one hour per 15 degrees of longitude.
+ro,test_query511,13998,14,Passage,"The passage names Charles Darwin and dates publication of On the Origin of Species to November 24, 1859."
+bn,test_query1154,84361,15,Passage,Both identify Nefertari as a wife of Ramesses II. The training question asks for her father-in-law.
+bn,test_query1243,74703,16,Partial,Both discuss extraterrestrial molecular precursors. The meteorite study leaves the definition of astrochemistry and the interstellar evidence unspecified.
+cs,test_query336,20444,17,Passage,The passage names both Bob Hope and Shirley Ross as the performers in The Big Broadcast of 1938.
+de,test_query840,69429,18,Unsupported,The training text describes Wine’s purpose. It gives no method for running a Windows program with it.
+bg,test_query324,105580,20,QA,The training answer defines iCloud as Apple’s cloud storage service. Evaluation also mentions synchronization.
+bn,test_query446,21755,21,Passage,"Both give the two parts of the reform, the Julian calendar and the church’s lunar cycle."
+cs,test_query1399,7833,25,Passage,"Both connect retirement to the crash, the aviation downturn and the loss of Airbus maintenance support."
+da,test_query0,67879,26,Partial,"The symptom lists share fever, cough and breathing difficulty. Each list also contains distinct symptoms."
+da,test_query1242,23601,28,Passage,"The passage dates the end of Atlantis’s final flight to July 21, 2011. The question alone gives only the month."
+da,test_query1392,21091,29,Passage,The passage specifies twelve sessions a year in Strasbourg. The training answer names Brussels.
+de,test_query856,26140,31,Passage,"The full training excerpt explicitly dates the union of Buda, Óbuda and Pest to November 17, 1873."
+de,test_query896,51061,32,Unsupported,Training identifies participants in Telephone but never mentions the Alestorm parody or Magnetic North.
+fa,test_query472,127751,33,Partial,The problem of evil is one of four arguments listed in evaluation. Training discusses a response to that argument.
+fa,test_query970,21016,35,Passage,The passage supplies both Fleming and 1928 for the discovery of penicillin.
+fi,test_query52,6023,37,Passage,The passage identifies both July 2011 attacks in Oslo and on Utøya. Its two counts sum to 77. The recorded answer of eight covers only Oslo.
+fi,test_query962,23554,38,Passage,"Both report a sharp fall in US polio incidence after Salk vaccination. Training gives case counts and evaluation gives rates, so only the trend counts."
+hi,test_query954,2734,39,Partial,Training gives a related definition using hydrogen ion activity but omits the pH of pure water.
+it,test_query587,2066,41,Passage,The passage lists all four groups in the same order. The training answer names only the first.
+it,test_query689,112082,42,Partial,The answer describes pain and seizure relief specifically for cannabidiol. Evaluation asks about cannabinoids as a class.
+nl,test_query407,38005,43,Passage,"The passage identifies Merton as an American Trappist monk, writer, theologian, poet and activist."
+no,test_query4,21940,44,Passage,Both passages identify Polyphemus as a Cyclops and son of Poseidon.
+no,test_query67,2343,45,Partial,Training estimates shared DNA. It leaves the 2006 study and its stated conclusion about hybridization implicit.
+no,test_query511,35934,48,Passage,The passage identifies Mellor as the actor who played Gaz in Two Pints of Lager and a Packet of Crisps.
+no,test_query836,18692,49,Passage,"Rumi’s biographical dates supply the requested death date of December 17, 1273."
+pt,test_query743,38093,51,Passage,The passage explicitly gives The Farriss Brothers as the original name of INXS.
+pt,test_query1461,17106,53,QA,The training question names Rob Thomas and Diane Ruggiero-Wright as developers. The evaluation passage describes Thomas taking on the job.
+ro,test_query378,16356,54,Passage,"The passage identifies Kristallnacht as a pogrom against Jews in Nazi Germany on November 9–10, 1938."
+sr,test_query464,41898,56,Unsupported,The passage names the church and its denomination but gives no membership percentage.
+sv,test_query215,16356,58,Passage,Both describe the November 1938 anti-Jewish pogroms and identify the SA and civilians as perpetrators.
+en,test_query40,16172,59,Passage,Both describe Vance’s memoir as an account of his upbringing and Appalachian culture.
+en,test_query597,26392,62,Passage,Both define the hardy hole as the square opening that holds specialized forming and cutting tools.
+en,test_query903,135964,64,Partial,Whitehead is linked to process philosophy. The training text omits the link to process theology and Hartshorne’s role.
+en,test_query1178,42674,65,Partial,"Congee overlaps, but training lacks the Lao context and omits the usual coffee pairing."
+en,test_query1303,43639,66,QA,The question explicitly places Akvavit alongside pinnekjøtt at Norwegian Christmas meals. Evaluation adds a digestive role.
+nl,test_query462,40974,68,Passage,Both identify Nadia Comăneci as the first gymnast awarded an Olympic perfect ten in Montreal in 1976. The ages differ.

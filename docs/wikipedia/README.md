@@ -1,15 +1,34 @@
 # WikipediaRerankingMultilingual review
 
-The two passes identified **109 training and evaluation pairs across 85 of 24,000 evaluation questions**. One evaluation question appears in both passes. Questions are counted by language and query ID.
+The review identified **137 matching pairs across 110 of 24,000 evaluation questions (0.46%)**. The first two passes covered 85 distinct questions. The Luna follow-up added 25 more. Questions are counted by language and query ID.
 
 | Review | Pairs retained | Distinct questions | Evidence |
 |---|---:|---:|---|
 | [Equivalent questions](Equivalent.md) | 41 | 25 | [CSV](equivalent.csv) |
 | [Additional factual overlap](facts.md) | 68 | 61 | [CSV](facts.csv) |
+| [Luna follow-up](luna_review.md) | 28 | 28 | [Decisions](luna_review.csv) |
 
 The [first pass](../wikipedia_screen.csv) covered 4,462 pairs across 3,062 questions. It included all 4,324 pairs marked SAME by Qwen or Bison and 138 sampled pairs with at least one UNCERTAIN and no SAME. Pairs marked DIFFERENT by both judges were outside this review.
 
 I screened questions and answers in batches, using shortened training text for most rows. I checked retained matches and selected difficult cases against their original questions and source material. I had seen some previous verdicts. The [second pass](../wikipedia_facts.csv) examined all 148 partial and 101 reversed pairs for answer facts.
+
+## Overlap with the earlier Luna screening
+
+The [combined list](combined.csv) contains 160 distinct pairs across 133 evaluation questions. Each pair is keyed by evaluation language, query ID and training ID. The `luna_pair` column points to the numbered examples in the [Luna report](../../matches.md).
+
+This comparison uses the 109 matches from the first two passes and the 68 original Luna candidates, before the follow-up.
+
+| Where the item appears | Pairs | Distinct evaluation questions |
+|---|---:|---:|
+| Both lists | 17 | 20 |
+| Retained matches only | 92 | 65 |
+| Luna candidates only | 51 | 48 |
+
+The columns compare pairs and questions independently. Luna examples [35](../../matches.md#pair-35), [51](../../matches.md#pair-51) and [53](../../matches.md#pair-53) share an evaluation question with a retained match but use a different training item.
+
+Of the 51 additional Luna candidates, the later review classified five as partial, four as mismatches and one as unsupported. I reviewed the [remaining 41 pairs](luna_review.md) against the original questions, answers and passages. Three training questions or answers supplied a core answer fact and 25 retained passages supplied one. Ten pairs were partial and three unsupported. Of the 28 retained pairs, 25 had questions in different languages. The three pairs linked above account for the difference between 28 retained pairs and 25 new evaluation questions.
+
+Filter `combined.csv` on `retained_pair=True` for all 137 matches. The `retained_query` flag means at least one pair for that evaluation question was retained. The `luna_followup` and `luna_reason` columns preserve the additional decisions.
 
 ## Reproduce the reports
 
@@ -22,3 +41,5 @@ python review_facts.py "$run/review"
 ```
 
 The scripts join the saved annotations to the original records and write the reports under `$run/review`. The published evidence files cover the 41 equivalent pairs and all 249 second-pass pairs.
+
+With the original `results/luna_review.csv` and `results/questions.json` available, run `python deduplicate_wikipedia.py` to recreate the combined list and follow-up report from the published reports and [follow-up annotations](luna_review.csv).
