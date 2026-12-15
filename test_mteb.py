@@ -18,6 +18,29 @@ import judge_pairs as j
 
 
 class MTEBTests(unittest.TestCase):
+    def test_t2_query_only_snapshot(self):
+        shard = 'queries/dev-00000-of-00001.parquet'
+        names = ['.gitattributes', 'README.md', shard]
+        configs = [
+            dict(config_name='queries', data_files=[dict(split='dev', path='queries/dev-*')])
+        ]
+        task = 'T2Reranking'
+        self.assertEqual(p.select_files(names, 'dev', configs, task=task), ([shard], []))
+        with self.assertRaises(ValueError):
+            p.select_files(names, 'dev', configs, task='Other')
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / 'dev.parquet'
+            ids = [f'dev_query{i}' for i in range(5908)]
+            pq.write_table(pa.table({'_id': ids, 'text': ['问题'] * len(ids)}), path)
+            rows = p.read_queries(task, [path], [])
+            self.assertEqual(len(rows), 5908)
+            self.assertEqual(rows[0], ['zh', 'T2Reranking/dev_query0', '问题'])
+            with self.assertRaises(ValueError):
+                p.read_queries('HotpotQAHardNegatives', [path], [])
+            pq.write_table(pa.table({'_id': ids[:1], 'text': ['问题']}), path)
+            with self.assertRaisesRegex(ValueError, 'expected 5908'):
+                p.read_queries(task, [path], [])
+
     def test_dev_qrels_from_card(self):
         query = 'queries/dev-00000-of-00001.parquet'
         label = 'judgments/dev-00000-of-00001.parquet'

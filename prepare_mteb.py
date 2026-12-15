@@ -43,7 +43,7 @@ def write_json(path, data):
     tmp.replace(path)
 
 
-def select_files(names, split, configs=()):
+def select_files(names, split, configs=(), *, task=None):
     def declared(config):
         for item in configs:
             if item.get('config_name') != config:
@@ -80,6 +80,14 @@ def select_files(names, split, configs=()):
         or shards('relevant_docs', split)
         or shards('relevant-docs', split)
     )
+    # The pinned T2 snapshot contains only the dev query shard.
+    if (
+        task == 'T2Reranking'
+        and split == 'dev'
+        and not labels
+        and queries == ['queries/dev-00000-of-00001.parquet']
+    ):
+        return queries, []
     if not queries or not labels or set(queries).intersection(labels):
         raise ValueError(
             f'Cannot select query/qrel shards for {split}: {names[:30]}, configs={configs}'
@@ -101,7 +109,9 @@ def fetch(task, cache):
     else:
         info = HfApi().dataset_info(repo, revision=pin or 'main')
         configs = (info.card_data or {}).get('configs') or []
-        queries, labels = select_files([s.rfilename for s in info.siblings], split, configs)
+        queries, labels = select_files(
+            [s.rfilename for s in info.siblings], split, configs, task=task
+        )
         spec = dict(repo=repo, revision=info.sha, split=split, queries=queries, labels=labels)
     paths = {}
     for name in spec['queries'] + spec['labels']:
@@ -127,6 +137,8 @@ def read_queries(task, query_files, label_files):
     import pyarrow.parquet as pq
 
     lang, split, _, expected = BOARDS[task]
+    if not label_files and task != 'T2Reranking':
+        raise ValueError(f'Missing relevance judgments for {task}')
     wanted = set()
     for f in label_files:
         cols = pq.ParquetFile(f).schema_arrow.names
@@ -138,12 +150,12 @@ def read_queries(task, query_files, label_files):
         col = next(c for c in ('_id', 'id', 'query-id', 'query_id') if c in cols)
         for row in pq.read_table(f, columns=[col, 'text']).to_pylist():
             qid = str(row[col])
-            if qid not in wanted:
+            if label_files and qid not in wanted:
                 continue
             if row[col] is None or qid in rows or not (row['text'] or '').strip():
                 raise ValueError(f'Invalid or repeated query {task}/{qid}')
             rows[qid] = row['text']
-    if not rows or rows.keys() != wanted or (expected and len(rows) != expected):
+    if not rows or (label_files and rows.keys() != wanted) or (expected and len(rows) != expected):
         raise ValueError(
             f'{task}/{split}: {len(rows)} queries, {len(wanted)} qrel IDs, expected {expected}'
         )
@@ -177,7 +189,11 @@ def prepare():
                 )
                 count += 1
         manifest[task] = dict(
-            **spec, language=BOARDS[task][0], count=len(rows), normalized_matches=count
+            **spec,
+            language=BOARDS[task][0],
+            count=len(rows),
+            normalized_matches=count,
+            selection='qrel_ids' if lfiles else 'all_split_queries',
         )
         print(task, spec['split'], len(rows), 'normalized matches', count, flush=True)
     ROOT.mkdir(parents=True, exist_ok=True)
