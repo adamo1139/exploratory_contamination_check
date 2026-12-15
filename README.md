@@ -57,6 +57,19 @@ These counts cover relevant passages only. The [broader scan](docs/passages.md#a
 
 Earlier work examined [memorization on HotpotQA](https://aclanthology.org/2025.findings-emnlp.993/) and [5-gram overlap between training and evaluation contexts](https://aclanthology.org/2026.findings-acl.696.pdf#page=21). A separate comparison with the official HotpotQA training split would show how much of the overlap already exists in the source dataset.
 
+### HotpotQA scores after excluding flagged questions
+
+The [published pipeline](https://github.com/wiiiktor/chopper_demo/tree/0f7880fd82efdb219fff69ae5fb2d3008be16e71/examples/hotpotqa_hn) reports 0.876 NDCG@10. Our rerun scored **0.8718** on all 1,000 questions and **0.8565** on the 394 remaining after both exclusions. Each row averages over the questions in that subset.
+
+| Subset | Questions | UIBK retriever | UIBK + Chopper | Reranking gain |
+|---|---:|---:|---:|---:|
+| Full benchmark | 1,000 | 0.8099 | 0.8718 | +0.0619 |
+| Exclude normalized passage matches | 396 | 0.7813 | 0.8572 | +0.0760 |
+| Exclude passage or question matches | 394 | 0.7806 | 0.8565 | +0.0759 |
+| Flagged by either check | 606 | 0.8290 | 0.8817 | +0.0528 |
+
+The retriever already scored higher on flagged questions. Chopper added more on the remaining questions. The difference in gains (flagged minus remaining) was −0.0231, with a 95% bootstrap interval of [−0.0470, +0.0011]. The score change after filtering does not establish a causal effect of training overlap. [Per-query scores and reproduction steps](docs/hotpotqa/README.md)
+
 ## Examples from the question review
 
 English translations or aligned English questions appear below the originals. The links lead to the paired examples and supporting evidence.
