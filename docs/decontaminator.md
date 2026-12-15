@@ -99,3 +99,21 @@ python evaluate_matches.py
 ```
 
 [evaluate_matches.py](../evaluate_matches.py) checks that every pair has a verdict. It writes `review.csv` with SAME and UNCERTAIN pairs and `summary.json` with counts for each encoder and their union beside the checkpoint. A query counts as matched if at least one pair received SAME.
+
+## Independent Bison-1 run
+
+[Base Labs Bison-1](https://huggingface.co/baselabs/bison-1) is a 31B BF16 Gemma 4 decision model. Use a vLLM build with [native slot decision support](https://docs.vllm.ai/en/latest/models/structured_decisions_models/). The server checks for the decision class and its PP capability before downloading weights. Live PP=4 operation on Ampere still needs verification. A plain Gemma chat server cannot substitute for the decision endpoint.
+
+On the GPU host, stop the old judge and activate the serving environment. Run `python serve_bison.py --check` and `python serve_bison.py --dry-run`. If the check succeeds, `python -u serve_bison.py --replace-qwen` deletes the dedicated Qwen3.6 judge cache under `AUDIT_MODEL_CACHE` after checking the Bison revision and local ports. It keeps both embedding caches and all audit results. Omit the replacement flag to keep both checkpoints. The Bison download is about 65.4 GB. Two independent servers each use four GPUs with TP=1 and write logs under `results/bison/logs/`.
+
+Once both servers are ready, in the embedding environment run
+
+```bash
+python judge_bison.py --preview
+python -u judge_bison.py --workers 512
+python compare_judges.py
+```
+
+The client builds the full union of the two top-five rankings, including every prior negative and uncertain case. It deduplicates identical request bodies and checkpoints the three probabilities per request under `results/bison/<run>/`. Rerunning skips saved decisions. The decision rubric explicitly addresses independent interpretation of incomplete references. Only the comparison script reads Qwen's verdicts.
+
+The comparison requires complete runs. It writes all candidate pairs and probabilities to `pairs.csv`, the 3×3 cross-tabulation to `summary.json` and a shuffled sample of up to 50 pairs per cell to `blind.csv`. Review the questions before opening `answer_key.csv`. Include agreements, especially pairs both models rejected. The sample is stratified, so each reviewed pair has weight population divided by sample size within its cell. To estimate the pair-level false-negative rate among retrieved candidates, divide the weighted independently confirmed equivalents Qwen missed by all weighted confirmed equivalents. Define whether UNCERTAIN counts as a miss before scoring. A small sample from a large double-negative cell can leave considerable uncertainty. This analysis cannot measure missed retrievals outside both encoders’ top five.

@@ -77,16 +77,23 @@ def main():
         '--dry-run', action='store_true', help='Print commands without starting servers'
     )
     args = parser.parse_args()
-    if args.dry_run:
-        for devices, command, log in commands():
+    if not args.dry_run:
+        require_embeddings('qwen8', 'kalm12')
+    launch(commands(), args.dry_run)
+
+
+def launch(servers, dry_run):
+    if dry_run:
+        for devices, command, log in servers:
             env = ' '.join(f'{k}={v}' for k, v in replica_env(devices).items())
             print(f'{env} {shlex.join(command)} > {log} 2>&1')
         return
-    require_embeddings('qwen8', 'kalm12')
     processes = []
+    logs = []
     signal.signal(signal.SIGTERM, signal.default_int_handler)
     try:
-        for devices, command, log in commands():
+        for devices, command, log in servers:
+            logs.append(log)
             log.parent.mkdir(parents=True, exist_ok=True)
             with log.open('w') as stream:
                 processes.append(
@@ -102,9 +109,7 @@ def main():
         while True:
             for index, process in enumerate(processes):
                 if process.poll() is not None:
-                    raise SystemExit(
-                        f'Replica {index} exited. Check results/vllm/logs/replica-{index}.log'
-                    )
+                    raise SystemExit(f'Replica {index} exited. Check {logs[index]}')
             time.sleep(1)
     except KeyboardInterrupt:
         print('Stopping judge servers')

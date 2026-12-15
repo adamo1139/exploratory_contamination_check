@@ -49,7 +49,7 @@ def body(model, test, train):
     )
 
 
-def pairs(root, model):
+def pairs(root, model, make_body=body):
     train, queries, qids, qscores = load(root, 'qwen8', 5)
     _, _, kids, kscores = load(root, 'kalm12', 5)
     for i, (lang, qid, test) in enumerate(queries):
@@ -63,7 +63,7 @@ def pairs(root, model):
                 hit[name + '_score'] = float(scores[i, rank - 1])
         for j, ranks in neighbors.items():
             text = train[j][0]
-            key = fingerprint(body(model, test, text))
+            key = fingerprint(make_body(model, test, text))
             yield key, dict(
                 language=lang,
                 query_id=qid,
@@ -78,11 +78,11 @@ class TemporaryHTTPError(RuntimeError):
     pass
 
 
-def call(base, model, item):
+def call(base, model, item, request=None):
     delays = (0.25, 0.5, 1, 2, 4)
     for attempt in range(len(delays) + 1):
         try:
-            return request_verdict(base, model, item)
+            return (request or request_verdict)(base, model, item)
         except (
             requests.ConnectionError,
             requests.Timeout,
@@ -104,18 +104,17 @@ def call(base, model, item):
             time.sleep(pause)
 
 
-def request_verdict(base, model, item):
-    key, row = item
+def post(base, route, payload):
     if not hasattr(LOCAL, 'session'):
         LOCAL.session = requests.Session()
         LOCAL.session.trust_env = False
     token = os.getenv('VLLM_API_KEY')
     headers = {'Authorization': 'Bearer ' + token} if token else {}
     resp = LOCAL.session.post(
-        base + '/chat/completions',
+        base + route,
         headers=headers,
         allow_redirects=False,
-        json=body(model, row['test_question'], row['train_question']),
+        json=payload,
         timeout=(10, 180),
     )
     if resp.status_code != 200:
@@ -123,7 +122,12 @@ def request_verdict(base, model, item):
             TemporaryHTTPError if resp.status_code in (408, 429, 502, 503, 504) else RuntimeError
         )
         raise error(f'{base} HTTP {resp.status_code}: {resp.text[:300]}')
-    data = resp.json()
+    return resp.json()
+
+
+def request_verdict(base, model, item):
+    key, row = item
+    data = post(base, '/chat/completions', body(model, row['test_question'], row['train_question']))
     choice = data['choices'][0]
     label = (choice['message']['content'] or '').strip()
     if data['model'] != model or choice['finish_reason'] != 'stop' or label not in LABELS:
@@ -131,7 +135,7 @@ def request_verdict(base, model, item):
     return key, label
 
 
-def submit(tasks, db, base, model, workers):
+def submit(tasks, db, base, model, workers, request=None):
     servers = [base] if isinstance(base, str) else list(base)
     tasks = iter(tasks)
     completed = SimpleQueue()
@@ -155,7 +159,11 @@ def submit(tasks, db, base, model, workers):
                 return
             pool, endpoints = pools[slot]
             endpoint = next(endpoints)
-            future = pool.submit(call, endpoint, model, pair)
+            future = (
+                pool.submit(call, endpoint, model, pair, request)
+                if request
+                else pool.submit(call, endpoint, model, pair)
+            )
             active[future] = (slot, endpoint)
             future.add_done_callback(completed.put)
 
@@ -190,9 +198,9 @@ def submit(tasks, db, base, model, workers):
             ) from exc
 
 
-def pending(root, model, done):
+def pending(root, model, done, make_body=body):
     seen = set(done)
-    for key, row in pairs(root, model):
+    for key, row in pairs(root, model, make_body):
         if key not in seen:
             seen.add(key)
             yield key, row
