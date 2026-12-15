@@ -1,10 +1,12 @@
 # Cross-language and semantic contamination in Chopper’s MTEB evaluations
 
-This independent audit compares the [published fine-tuning data](https://huggingface.co/datasets/wiiiktor/chopper_demo) for [Chopper 0.31B](https://huggingface.co/wiiiktor/chopper-0.31B) with evaluation questions from ten MTEB tasks. It looks for questions that recur across languages or paraphrases, and for training examples that supply the answer to a different question.
+This independent audit compares the [published fine-tuning data](https://huggingface.co/datasets/wiiiktor/chopper_demo) for [Chopper 0.31B](https://huggingface.co/wiiiktor/chopper-0.31B) with evaluation questions and passages from ten MTEB tasks. It looks for questions that recur across languages or paraphrases, and for training examples that supply the answer to a different question.
 
 Across **41,276 evaluation questions**, the review identified **178 with an equivalent training question**. Another **214** shared an answer fact with a training example. Together, these account for **392 questions (0.95%)**.
 
-## What counts as a match?
+A separate [passage scan](#passage-overlap-in-english-hotpotqa) found that **604 of 1,000 English HotpotQA questions (60.4%)** have at least one relevant passage that also appears in training after text normalization. The question and passage counts can overlap.
+
+## What counts as a question match?
 
 One [RuBQ question](docs/rubq/matches.md) illustrates both kinds of overlap. The Russian question *Столицей какой страны является Баку?* asks *Baku is the capital of which country?* Two English training questions matched it.
 
@@ -17,7 +19,7 @@ This example contributes two matching pairs but only one evaluation question. It
 
 An **equivalent question** asks for the same information about the same subject. Translations, paraphrases and indirect clues can qualify. **Any overlap** also includes reversed questions and cases where a training question, answer or supporting passage supplies the requested fact. A shared topic or name alone is insufficient.
 
-## Results by evaluation set
+## Question results by evaluation set
 
 Percentages use all evaluation questions in each task as the denominator. The rightmost column includes every question in the equivalent column.
 
@@ -39,7 +41,23 @@ The unit is a question within a task and language. Wikipedia IDs repeat across i
 
 These are observed matches among the candidates reviewed. Retrieval and screening can miss examples, including on tasks with zero matches. Wikipedia had an additional review of supporting passages, so coverage differs across tasks.
 
-## Examples from the review
+## Passage overlap in English HotpotQA
+
+We compared complete passages marked relevant in the [MTEB HotpotQAHardNegatives test set](https://huggingface.co/datasets/mteb/HotpotQA_test_top_250_only_w_correct-v2) with all published Chopper training passages, regardless of the associated training question. Every match below required removing a short first line from the training passage, typically the article title.
+
+| Comparison of passage bodies | Questions with at least one match | Questions with two distinct matching texts |
+|---|---:|---:|
+| Verbatim | 581 (58.1%) | 197 (19.7%) |
+| After Unicode normalization, case folding and whitespace cleanup | 604 (60.4%) | 216 (21.6%) |
+| Matching word sequences, ignoring punctuation | 620 (62.0%) | 225 (22.5%) |
+
+Each row includes the stricter matches above it. At the normalized threshold, 388 questions had one matching passage and 216 had two. Excluding every question with at least one such match would leave **396 of 1,000 questions**. Of the 47 questions flagged in the [question review](docs/mteb_review/shortlist.csv), 45 also had a normalized passage match. Combining both checks gives **606 distinct questions (60.6%)**.
+
+These counts cover relevant passages only. The [broader scan](docs/passages.md#all-published-candidates) also checks negative and unjudged candidates, paraphrases and translations. Its results are pending. To reproduce the table, run [compare_passage_bodies.py](compare_passage_bodies.py) on the positive inventory and count distinct `evaluation_text` values per `qid` in `body_matches.csv` for `HotpotQAHardNegatives`.
+
+Earlier work examined [memorization on HotpotQA](https://aclanthology.org/2025.findings-emnlp.993/) and [5-gram overlap between training and evaluation contexts](https://aclanthology.org/2026.findings-acl.696.pdf#page=21). A separate comparison with the official HotpotQA training split would show how much of the overlap already exists in the source dataset.
+
+## Examples from the question review
 
 English translations or aligned English questions appear below the originals. The links lead to the paired examples and supporting evidence.
 
@@ -50,13 +68,11 @@ English translations or aligned English questions appear below the originals. Th
 | [Wikipedia · Bengali](matches.md#pair-24)<br>সুইজারল্যান্ডে কতটি ক্যান্টন রয়েছে?<br>*How many cantons are there in Switzerland?* | What country is composed of 26 cantons? | The training question supplies the number, **26**, and asks for the country. |
 | [Wikipedia · Dutch](matches.md#pair-68)<br>Wie was de eerste gymnast die een perfecte 'tien' behaalde op de Olympische Spelen?<br>*Who was the first gymnast to score a perfect ten at the Olympic Games?* | Who was the husband of the first olympic gymnast to be awarded a perfect score of 10.0? | The training passage identifies **Nadia Comăneci** as an intermediate step toward naming her husband. |
 
-## How the review worked
+## How the question review worked
 
 1. **Retrieve candidates.** We grouped the published training examples into 136,977 distinct questions after text normalization. For each evaluation question, Qwen3-Embedding-8B and KaLM-Embedding-Gemma3-12B each retrieved five training questions. We combined their lists and removed duplicate pairs.
 2. **Screen pairs.** On nine tasks, Bison scored 144,900 pairs. The review covered all 2,984 pairs labeled `SAME` and 833 labeled `UNCERTAIN`. On Wikipedia, the review covered all 4,324 pairs that either Qwen or Bison labeled `SAME`, plus 138 sampled uncertain pairs.
 3. **Check the relationship.** We compared what each question asks, then checked training answers and selected passages for shared facts. The Wikipedia review also examined candidates from an earlier [Luna screening](matches.md). The final lists contain 487 matching pairs across 392 evaluation questions.
-
-The [independent passage scan](docs/passages.md) searches full training passages without requiring a question match. Its results are outside the counts above.
 
 ## Review the evidence and reproduce the audit
 
