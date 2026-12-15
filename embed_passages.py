@@ -22,13 +22,19 @@ PREFIX = (
 def inputs(root):
     meta = json.loads((root / 'manifest.json').read_text())
     n = meta['eval_windows']
+    mode = meta.get('encoding', 'asymmetric-v1')
+    if mode not in ('asymmetric-v1', 'symmetric-body-v1'):
+        raise ValueError(f'Unsupported passage encoding: {mode}')
     texts = []
     digest = hashlib.sha256()
     with sqlite3.connect((root / 'inventory.db').resolve().as_uri() + '?mode=ro', uri=True) as db:
         for i, side, text in db.execute('SELECT id,side,text FROM chunks ORDER BY id'):
             if i != len(texts) + 1 or side != ('eval' if i <= n else 'train'):
                 raise ValueError('Inventory order mismatch')
-            text = PREFIX + text if side == 'eval' else text
+            if mode == 'symmetric-body-v1':
+                text = ' '.join(text.split())
+            elif side == 'eval':
+                text = PREFIX + text
             data = text.encode()
             digest.update(len(data).to_bytes(8, 'big'))
             digest.update(data)

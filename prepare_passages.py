@@ -66,14 +66,19 @@ class Inventory:
             'INSERT INTO docs VALUES(NULL,?,?,?)', (self.side, text, norm)
         ).lastrowid
         self.docs[key] = doc
+        self.add_windows(doc, text)
+        return doc
+
+    def add_windows(self, doc, text, base=0):
         for offset, chunk in windows(text):
             key = hashlib.sha256(chunk.encode()).digest()
             if key not in self.chunks:
                 self.chunks[key] = self.db.execute(
                     'INSERT INTO chunks VALUES(NULL,?,?)', (self.side, chunk)
                 ).lastrowid
-            self.db.execute('INSERT INTO locations VALUES(?,?,?)', (self.chunks[key], doc, offset))
-        return doc
+            self.db.execute(
+                'INSERT INTO locations VALUES(?,?,?)', (self.chunks[key], doc, base + offset)
+            )
 
 
 def fetch(repo, rev, names, folder):

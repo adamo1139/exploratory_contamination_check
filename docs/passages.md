@@ -67,3 +67,20 @@ python judge_passages.py --export
 The client defaults to 512 concurrent requests across two local servers. Each pair is judged for a shared specific claim or substantially duplicated content across languages. SAME can mean a single common fact within otherwise different passages. Treat these labels as candidates for review.
 
 The printed Bison directory contains the SQLite checkpoint and exports. `review.csv` contains SAME and UNCERTAIN pairs, both texts, ranks, similarities and Bison scores. Join `eval_window` and `train_window` to the respective `chunk` columns in `evaluation_refs.csv` and `train_refs.csv`. The latter records the training question group, source file, one-based line and zero-based passage index. `boards.csv` counts distinct query and corpus IDs with any SAME window, separately by board, language and relevance. Check `pending_global` before using partial results. The exact and semantic outputs can overlap.
+
+## Fresh symmetric Qwen run
+
+Use the original completed inventory as a read-only input. This variant makes a separate copy under `$CHOPPER_DATA/passages_body` and creates fresh vector checkpoints. It reuses evaluation windows and rebuilds training windows from the original documents. The original Qwen and KaLM outputs remain available for comparison.
+
+```bash
+BODY="$CHOPPER_DATA/passages_body"
+python -u prepare_body_passages.py --root "$BODY"
+python embed_passages.py --root "$BODY" --model qwen8 --check
+python -u embed_passages.py --root "$BODY" --model qwen8 --batch 8
+```
+
+Preparation runs once. Resume with just the final command. Use the same root for any later KaLM and Bison stages. The judge requires both rankings from the same inventory and encoding mode.
+
+The encoder receives plain text on both sides with whitespace collapsed. Training windows start after standalone `<src>…</src>` metadata or a likely title line up to 200 characters on the sources listed in `prepare_body_passages.py`. If a document appears in multiple sources, one titled source is sufficient. There must be a nonempty body. Untagged TriviaQA and web text retain their first line unless the same text also occurs in a titled source. Heading detection is heuristic. The original documents remain in `docs` and `removed_prefix` records skipped byte lengths. Similarity distributions can shift when instructions change.
+
+For a separate text check, run `python compare_passage_bodies.py` against the original inventory. It tests full texts and removal of one short first line across all sources. The broader rule can remove real content, so inspect the removed line. In `body_summary.csv` the verbatim, normalized and word-token counts are cumulative distinct queries per board and relevance class. Punctuation differences can change meaning. The final column counts normalized matches with the same reviewed training question group. Inspect `body_matches.csv` for source rows and review categories. A matching group alone does not establish KEEP supervision.

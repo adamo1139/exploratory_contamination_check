@@ -179,3 +179,76 @@ class PassageTests(unittest.TestCase):
         np.testing.assert_array_equal(b, [3, 2])
         np.testing.assert_array_equal(a, x[:, 0])
         np.testing.assert_array_equal(b, y[:, 0])
+
+
+class BodyTests(unittest.TestCase):
+    def test_title_and_query_group(self):
+        import compare_passage_bodies as b
+
+        with tempfile.TemporaryDirectory() as tmp, sqlite3.connect(':memory:') as db:
+            p.schema(db)
+            ev = p.Inventory(db, 'eval')
+            tr = p.Inventory(db, 'train')
+            for lang, text in [('en', 'This is a body.'), ('sr', 'This is another body.')]:
+                db.execute(
+                    "INSERT INTO evaluation VALUES(?, 'example', ?, 'q', 'c', 1)",
+                    (ev.add(text), lang),
+                )
+            for tid, text in enumerate(
+                [
+                    'Title\nThis is a body.',
+                    'Title\nTHIS IS A BODY. ',
+                    'Other\nThis is another body!',
+                    'Unrelated\nThis is a body. More.',
+                ]
+            ):
+                db.execute("INSERT INTO train VALUES(?,?, 'file', 1, 0)", (tr.add(text), tid))
+            b.report(
+                db,
+                Path(tmp),
+                {('example', 'en', 'q', 0): 'Equivalent', ('example', 'sr', 'q', 2): 'Retained'},
+            )
+            with open(Path(tmp) / 'body_summary.csv') as f:
+                self.assertEqual(list(csv.reader(f))[1][2:], ['2', '1', '1', '2', '1'])
+            with open(Path(tmp) / 'body_matches.csv') as f:
+                self.assertCountEqual(
+                    [r['match'] for r in csv.DictReader(f)],
+                    ['verbatim', 'normalized', 'word_tokens'],
+                )
+
+    def test_symmetric_rebuild(self):
+        import prepare_body_passages as b
+
+        self.assertEqual(b.body_start('An opening sentence.\nMore text', False), 0)
+        self.assertEqual(b.body_start('Title\n  ', True), 0)
+        self.assertEqual(b.body_start('<src>en</src>\nText', False), 14)
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            db = sqlite3.connect(root / 'inventory.db')
+            p.schema(db)
+            p.Inventory(db, 'eval').add('Same text')
+            bank = p.Inventory(db, 'train')
+            for i, text in enumerate(
+                ['Žlutý\nSame text', 'Other\nSame text', 'An opening sentence.\nMore text']
+            ):
+                db.execute(
+                    "INSERT INTO train VALUES(?,?, 'file', ?, 0)", (bank.add(text), i, i + 1)
+                )
+            groups = [
+                ['q', [['file', i + 1, source, i]]]
+                for i, source in enumerate(['hpq', 'hotpot', 'triviaqa'])
+            ]
+            meta = b.rebuild(db, dict(eval_windows=1), groups)
+            self.assertEqual(meta['train_windows'], 2)
+            self.assertEqual(
+                db.execute('SELECT byte_start FROM locations WHERE doc=2').fetchone()[0],
+                len('Žlutý\n'.encode()),
+            )
+            self.assertEqual(
+                db.execute('SELECT count(*) FROM locations WHERE chunk=2').fetchone()[0], 2
+            )
+            db.commit()
+            db.close()
+            (root / 'manifest.json').write_text(json.dumps(meta))
+            texts, n, key = e.inputs(root)
+            self.assertEqual(texts, ['Same text', 'Same text', 'An opening sentence. More text'])
