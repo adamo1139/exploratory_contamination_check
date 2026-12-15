@@ -205,3 +205,51 @@ class AllPassagesTests(unittest.TestCase):
             row = next(csv.DictReader(f))
             self.assertEqual(row['role'], 'unjudged')
             self.assertEqual(row['training_window'], 'a')
+
+    def test_only_one_board_qwen_then_bison(self):
+        self.extend()
+        self.db.execute("UPDATE evaluation SET task='other' WHERE cid='x'")
+        self.db.execute(
+            "INSERT INTO evaluation SELECT doc,'other',lang,qid,cid,score FROM evaluation WHERE cid='a'"
+        )
+        self.db.commit()
+        prior = np.array([[3, 4, 5, 6], [4, 3, 5, 6]])
+        args = ['--root', str(self.new), '--only', 'task']
+        with (
+            patch(
+                'sys.argv',
+                ['embed_passages.py', *args, '--model', 'qwen8', '--reuse', str(self.root)],
+            ),
+            patch.object(
+                e, 'reuse_plan', return_value=([], np.ones_like(prior, dtype=float), prior + 2)
+            ),
+            patch.object(e, 'gpu_groups', return_value=['0']),
+            patch.object(e, 'distributed_embeddings', return_value=[]) as embed,
+            patch.object(e, 'search', return_value=(np.ones((1, 4)), np.array([[2, 3, 4, 5]]))),
+        ):
+            e.main()
+            self.assertEqual(embed.call_args.args[2], ['unjudged'])
+        self.assertFalse((self.new / 'qwen8.npz').exists())
+
+        def judge(mode):
+            with patch('sys.argv', ['judge_passages.py', *args, '--qwen-only', mode]):
+                j.main()
+
+        answer = dict(choice='SAME', probabilities=dict(SAME=1, DIFFERENT=0, UNCERTAIN=0))
+        with patch.object(
+            j.j, 'post', return_value=dict(model=j.MODEL, answers=dict(equivalence=answer))
+        ) as post:
+            judge('--preview')
+            post.assert_not_called()
+            judge('--run')
+            judge('--run')
+            self.assertEqual(post.call_count, 12)
+            judge('--export')
+        out = next((self.new / 'bison').iterdir()) / 'task' / 'qwen8'
+        with (out / 'review.csv').open() as f:
+            rows = list(csv.DictReader(f))
+            self.assertEqual({r['eval_window'] for r in rows}, {'1', '2', '4'})
+            self.assertTrue(all(not r['kalm12_rank'] for r in rows))
+        for name in ('evaluation_refs', 'queries', 'boards'):
+            with (out / (name + '.csv')).open() as f:
+                self.assertEqual({r['task'] for r in csv.DictReader(f)}, {'task'})

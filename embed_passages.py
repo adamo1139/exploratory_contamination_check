@@ -142,7 +142,12 @@ def main():
     parser.add_argument('--check', action='store_true')
     parser.add_argument('--by-board', action='store_true')
     parser.add_argument('--first', nargs='+', default=[], help='Benchmarks to process first')
+    parser.add_argument('--only', help='Search one task and stop, saving its complete top-k')
     a = parser.parse_args()
+    if a.only:
+        if a.first:
+            parser.error('--only and --first are mutually exclusive')
+        a.by_board = True
     if a.by_board and not a.reuse:
         parser.error('--by-board requires --reuse')
     if a.first and not a.by_board:
@@ -168,7 +173,7 @@ def main():
     k = min(5, len(texts) - n)
     del texts
     print(
-        'Embedding rows:',
+        'Inventory rows before task selection:' if a.only else 'Embedding rows:',
         len(pending),
         'FP16 GiB per 4096 dimensions:',
         round(len(pending) * 8192 / 2**30, 2),
@@ -193,6 +198,8 @@ def main():
         scores, ids = passage_boards.run(
             a, pending, n, key, base, prior_scores, prior_ids, embed, search, MODELS[a.model][1]
         )
+        if a.only:
+            return
     elif pending:
         plan = embed(pending)
         del pending

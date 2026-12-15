@@ -81,7 +81,7 @@ python embed_passages.py --root "$BODY" --model qwen8 --check
 python -u embed_passages.py --root "$BODY" --model qwen8 --batch 8
 ```
 
-Preparation runs once. Resume with just the final command. Use the same root for any later KaLM and Bison stages. The judge requires both rankings from the same inventory and encoding mode.
+Preparation runs once. Resume with just the final command. Use the same root for any later KaLM and Bison stages. The default judge uses both rankings from the same inventory and encoding mode. Use `--qwen-only` for Qwen candidates alone.
 
 The encoder receives plain text on both sides with whitespace collapsed. Training windows start after standalone `<src>…</src>` metadata or a likely title line up to 200 characters on the sources listed in `prepare_body_passages.py`. If a document appears in multiple sources, one titled source is sufficient. There must be a nonempty body. Untagged TriviaQA and web text retain their first line unless the same text also occurs in a titled source. Heading detection is heuristic. The original documents remain in `docs` and `removed_prefix` records skipped byte lengths. Similarity distributions can shift when instructions change.
 
@@ -133,3 +133,22 @@ python -u embed_passages.py --model qwen8 --root "$ALL" --reuse "$BODY" --batch 
 The named tasks run first, then all remaining tasks in alphabetical order. Each task searches its new windows against the full training bank, so this trades some extra model loads and training vector reads for earlier results. Shared windows are searched once. Rerun the same command after interruption. Completed task rankings are cached in `$ALL/boards/qwen8/`. A completed combined ranking can also supply the reports without another GPU run.
 
 Each task CSV contains the highest scoring window pair per language, question and relevance category. The terminal prints distinct question counts for each threshold. Distractors include negatives and unjudged candidates. Additional counts only questions whose distractor meets the threshold while no positive does. The union counts each question once. These are review candidates, and cosine similarity alone does not establish semantic equivalence. After the last task the usual combined ranking is ready for downstream processing.
+
+### Finish one benchmark with Qwen and Bison
+
+Use the prepared combined inventory and the completed symmetric Qwen run. The following commands select Wikipedia across all languages. The embedding process stops after this task and leaves any combined ranking untouched.
+
+```bash
+TASK=WikipediaRerankingMultilingual
+python -u embed_passages.py --model qwen8 --root "$ALL" --reuse "$BODY" --only "$TASK"
+python judge_passages.py --root "$ALL" --only "$TASK" --qwen-only --preview
+```
+
+Start Bison in the serving environment after embedding exits. Once both replicas are healthy, run in the embedding environment.
+
+```bash
+python -u judge_passages.py --root "$ALL" --only "$TASK" --qwen-only --run --workers 512
+python judge_passages.py --root "$ALL" --only "$TASK" --qwen-only --export
+```
+
+Bison reviews the five nearest training windows per distinct evaluation window, including reused positive windows and new candidates. There is no cosine cutoff. Rankings come from `boards/qwen8/<task>.complete.npz`. The top-one CSV is only a preview. Verdicts are reusable across tasks and encoder selections within the same inventory and judge configuration. Reports under `bison/<fingerprint>/<task>/qwen8/` cover the selected task alone. Repeat the run command to resume. Verify zero pending pairs at export.

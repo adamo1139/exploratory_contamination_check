@@ -76,27 +76,29 @@ def run(a, pending, n, key, base, prior_scores, prior_ids, embed, search, revisi
             raise ValueError('Invalid combined ranking')
     with sqlite3.connect((a.root / 'inventory.db').resolve().as_uri() + '?mode=ro', uri=True) as db:
         tasks = [r[0] for r in db.execute('SELECT DISTINCT task FROM evaluation ORDER BY task')]
-        if set(a.first) - set(tasks):
+        only = getattr(a, 'only', None)
+        if (only and only not in tasks) or set(a.first) - set(tasks):
             raise ValueError(f'Unknown task. Available: {tasks}')
         db.execute('PRAGMA temp_store=MEMORY')
         db.execute(
             'CREATE TEMP TABLE windows AS SELECT doc,chunk FROM locations WHERE chunk<=?', (n,)
         )
         db.execute('CREATE INDEX temp.windows_doc ON windows(doc)')
-        for task in dict.fromkeys(a.first + tasks):
+        for task in ([only] if only else dict.fromkeys(a.first + tasks)):
             rows = np.array(
                 [
                     i - 1
                     for i, in db.execute(
                         """
                 SELECT DISTINCT w.chunk FROM evaluation e JOIN windows w ON w.doc=e.doc
-                WHERE e.task=? AND w.chunk>? ORDER BY w.chunk""",
-                        (task, old),
+                WHERE e.task=? ORDER BY w.chunk""",
+                        (task,),
                     )
                 ],
                 dtype=np.int64,
             )
-            all_rows = rows
+            task_rows = rows
+            all_rows = rows = rows[rows >= old]
             rows = rows[ids[rows, 0] == 0]
             print(task, len(rows), 'additional windows', flush=True)
             if len(rows):
@@ -134,7 +136,28 @@ def run(a, pending, n, key, base, prior_scores, prior_ids, embed, search, revisi
                         ids=ids[all_rows],
                     )
                     tmp.replace(path)
+            if only:
+                if (
+                    not task_rows.size
+                    or not np.isfinite(scores[task_rows]).all()
+                    or (ids[task_rows].min() <= n or ids[task_rows].max() > limit)
+                ):
+                    raise ValueError('Missing or invalid task rankings')
+                path = folder / f'{task}.complete.npz'
+                tmp = path.with_suffix('.part.npz')
+                np.savez(
+                    tmp,
+                    key=key,
+                    revision=revision,
+                    rows=task_rows,
+                    scores=scores[task_rows],
+                    ids=ids[task_rows],
+                )
+                tmp.replace(path)
+                print(task, 'ranked windows including reused positives:', len(task_rows))
             report(db, folder, task, scores, ids)
+            if only:
+                return scores, ids
     if not np.isfinite(scores).all() or ids.min() <= n or ids.max() > limit:
         raise ValueError('Missing or invalid window rankings')
     return scores, ids
