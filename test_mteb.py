@@ -18,6 +18,25 @@ import judge_pairs as j
 
 
 class MTEBTests(unittest.TestCase):
+    def test_dev_qrels_from_card(self):
+        query = 'queries/dev-00000-of-00001.parquet'
+        label = 'judgments/dev-00000-of-00001.parquet'
+        names = [query, label, 'judgments/test.parquet', 'corpus/dev.parquet']
+        configs = [
+            dict(
+                config_name='default',
+                data_files=[
+                    dict(split='dev', path='judgments/dev-*'),
+                    dict(split='test', path='judgments/test.parquet'),
+                ],
+            )
+        ]
+        self.assertEqual(p.select_files(names, 'dev', configs), ([query], [label]))
+        with self.assertRaises(ValueError):
+            p.select_files(names, 'test', configs)
+        with self.assertRaises(ValueError):
+            p.select_files(names, 'dev', [dict(config_name='default', data_files={'dev': query})])
+
     def test_splits(self):
         names = [
             'queries/test-00000-of-00001.parquet',
@@ -37,16 +56,16 @@ class MTEBTests(unittest.TestCase):
     def test_qrels_filter(self):
         with tempfile.TemporaryDirectory() as d:
             root = Path(d)
-            q, l = root / 'queries.parquet', root / 'qrels.parquet'
+            q, qrels = root / 'queries.parquet', root / 'qrels.parquet'
             pq.write_table(pa.table({'id': [12, 15], 'text': ['Question?', 'unused']}), q)
-            pq.write_table(pa.table({'query_id': ['12', '12']}), l)
+            pq.write_table(pa.table({'query_id': ['12', '12']}), qrels)
             self.assertEqual(
-                p.read_queries('HotpotQA-PLHardNegatives', [q], [l]),
+                p.read_queries('HotpotQA-PLHardNegatives', [q], [qrels]),
                 [['pl', 'HotpotQA-PLHardNegatives/12', 'Question?']],
             )
-            pq.write_table(pa.table({'query_id': ['12', '16']}), l)
+            pq.write_table(pa.table({'query_id': ['12', '16']}), qrels)
             with self.assertRaises(ValueError):
-                p.read_queries('HotpotQA-PLHardNegatives', [q], [l])
+                p.read_queries('HotpotQA-PLHardNegatives', [q], [qrels])
 
     def test_nine_boards(self):
         with tempfile.TemporaryDirectory() as d:
@@ -55,15 +74,15 @@ class MTEBTests(unittest.TestCase):
             root = folder / 'suite'
             train = [[str(i), [['file', 1, 'hpq' if i == 1 else 'rr_fr', i]]] for i in range(10)]
             p.write_json(original, [train, [['en', 'a', 'Wikipedia question']]])
-            q, l = folder / 'queries.parquet', folder / 'qrels.parquet'
+            q, qrels = folder / 'queries.parquet', folder / 'qrels.parquet'
             pq.write_table(pa.table({'_id': ['test_query1'], 'text': ['1?']}), q)
-            pq.write_table(pa.table({'query-id': ['test_query1']}), l)
+            pq.write_table(pa.table({'query-id': ['test_query1']}), qrels)
             boards = {
                 name: (lang, split, rev, 1) for name, (lang, split, rev, _) in p.BOARDS.items()
             }
 
             def fixture(name, cache):
-                return dict(split=boards[name][1]), [q], [l]
+                return dict(split=boards[name][1]), [q], [qrels]
 
             with patch.multiple(
                 p,
@@ -78,8 +97,9 @@ class MTEBTests(unittest.TestCase):
             self.assertEqual(len(set(x[1] for x in queries)), 9)
             (folder / 'vectors').mkdir()
             np.save(folder / 'vectors/qwen8.npy', np.ones((11, 3), dtype=np.float16))
-            with patch.object(e, 'data_dir', return_value=folder), patch.object(
-                e, 'TRAIN_INPUT', p.digest(original)
+            with (
+                patch.object(e, 'data_dir', return_value=folder),
+                patch.object(e, 'TRAIN_INPUT', p.digest(original)),
             ):
                 texts, bank = e.inputs(root, 'qwen8')
                 self.assertEqual(bank.shape, (10, 3))
@@ -105,7 +125,9 @@ class MTEBTests(unittest.TestCase):
                             json.dumps(
                                 dict(
                                     choice=label,
-                                    probabilities={l: int(l == label) for l in j.LABELS},
+                                    probabilities={
+                                        choice: int(choice == label) for choice in j.LABELS
+                                    },
                                 )
                             ),
                         ),

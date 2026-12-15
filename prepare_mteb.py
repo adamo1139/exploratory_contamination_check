@@ -3,6 +3,7 @@
 import argparse
 import csv
 import hashlib
+from fnmatch import fnmatchcase
 import json
 from pathlib import Path
 import re
@@ -42,17 +43,46 @@ def write_json(path, data):
     tmp.replace(path)
 
 
-def select_files(names, split):
+def select_files(names, split, configs=()):
+    def declared(config):
+        for item in configs:
+            if item.get('config_name') != config:
+                continue
+            files = item.get('data_files', [])
+            if isinstance(files, dict):
+                files = [dict(split=k, path=v) for k, v in files.items()]
+            matches = set()
+            for entry in files:
+                if entry['split'] != split:
+                    continue
+                paths = entry['path']
+                for pattern in [paths] if isinstance(paths, str) else paths:
+                    matches.update(
+                        n
+                        for n in names
+                        if n.endswith('.parquet') and fnmatchcase(n, pattern.removeprefix('./'))
+                    )
+            return sorted(matches)
+        return []
+
     def shards(folder, stem):
         return sorted(
             n for n in names if re.fullmatch(rf'{folder}/{stem}(?:-\d+-of-\d+)?\.parquet', n)
         )
 
-    queries = shards('queries', split) or shards('queries', 'queries')
-    labels = shards('data', split) or shards('qrels', split) or shards('default', split)
-    if not queries or not labels:
+    queries = declared('queries') or shards('queries', split) or shards('queries', 'queries')
+    labels = (
+        shards('data', split)
+        or shards('qrels', split)
+        or shards('default', split)
+        or declared('default')
+        or declared('qrels')
+        or shards('relevant_docs', split)
+        or shards('relevant-docs', split)
+    )
+    if not queries or not labels or set(queries).intersection(labels):
         raise ValueError(
-            f'No query/qrel shards for {split}: {[p for p in names if p.startswith(("queries/","qrels/","data/"))][:12]}'
+            f'Cannot select query/qrel shards for {split}: {names[:30]}, configs={configs}'
         )
     return queries, labels
 
@@ -70,7 +100,8 @@ def fetch(task, cache):
             raise ValueError(f'Inconsistent cached manifest: {lock}')
     else:
         info = HfApi().dataset_info(repo, revision=pin or 'main')
-        queries, labels = select_files([s.rfilename for s in info.siblings], split)
+        configs = (info.card_data or {}).get('configs') or []
+        queries, labels = select_files([s.rfilename for s in info.siblings], split, configs)
         spec = dict(repo=repo, revision=info.sha, split=split, queries=queries, labels=labels)
     paths = {}
     for name in spec['queries'] + spec['labels']:
