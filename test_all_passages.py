@@ -253,3 +253,39 @@ class AllPassagesTests(unittest.TestCase):
         for name in ('evaluation_refs', 'queries', 'boards'):
             with (out / (name + '.csv')).open() as f:
                 self.assertEqual({r['task'] for r in csv.DictReader(f)}, {'task'})
+
+    def test_prepare_only_skips_unrelated_boards(self):
+        spec = self.meta['boards']['task']
+        self.meta['boards'] = {
+            'HotpotQAHardNegatives': {},
+            a.WIKI + '/en': spec,
+            a.WIKI + '/nl': spec,
+        }
+        self.db.execute('UPDATE base.evaluation SET task=?', (a.WIKI,))
+        self.db.execute(
+            "INSERT INTO base.evaluation SELECT doc,task,'nl',qid,cid,score FROM base.evaluation"
+        )
+        self.db.execute(
+            "INSERT INTO base.evaluation VALUES(1,'HotpotQAHardNegatives','en','z','z',1)"
+        )
+        self.db.commit()
+        calls = []
+
+        def loader(name, spec):
+            task, lang = name.split('/')
+            calls.append(name)
+            return task, lang, self.files
+
+        meta = a.extend(self.db, self.meta, loader, only=a.WIKI)
+        self.assertEqual(calls, [a.WIKI + '/en', a.WIKI + '/nl'])
+        self.assertEqual(list(meta['boards']), calls)
+        self.assertEqual(
+            self.db.execute('SELECT DISTINCT task FROM evaluation').fetchall(), [(a.WIKI,)]
+        )
+        self.assertEqual(self.db.execute('SELECT COUNT(*) FROM evaluation').fetchone()[0], 10)
+        self.assertEqual(meta['base_eval_windows'], 2)
+        self.assertEqual(meta['eval_windows'], 4)
+
+    def test_prepare_unknown_task(self):
+        with self.assertRaisesRegex(ValueError, 'No source boards'):
+            a.extend(self.db, self.meta, only='typo')

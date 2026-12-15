@@ -128,19 +128,33 @@ def extend_board(bank, task, lang, spec, files):
     )
 
 
-def extend(db, meta, loader=board_files):
+def extend(db, meta, loader=board_files, *, only=None):
     if meta.get('encoding') != 'symmetric-body-v1' or meta['include_negatives']:
         raise ValueError('Expected the symmetric positive-only inventory')
+    selected = {
+        name: spec
+        for name, spec in meta['boards'].items()
+        if only is None or name.split('/', 1)[0] == only
+    }
+    if not selected:
+        raise ValueError(f'No source boards for {only!r}')
     n = meta['eval_windows']
     schema(db)
-    db.executescript("""
+    db.executescript(
+        """
         INSERT INTO docs SELECT * FROM base.docs;
         INSERT INTO chunks SELECT * FROM base.chunks WHERE side='eval';
         INSERT INTO locations SELECT * FROM base.locations WHERE chunk IN (SELECT id FROM chunks);
-        INSERT INTO evaluation SELECT * FROM base.evaluation;
         CREATE TABLE removed_prefix(doc INTEGER PRIMARY KEY,byte_length INTEGER);
         INSERT INTO removed_prefix SELECT * FROM base.removed_prefix;
-    """)
+    """
+    )
+    # Keep every base window in its original position for checkpoint reuse.
+    # Only the selected task gets query references and new candidate windows.
+    if only is None:
+        db.execute('INSERT INTO evaluation SELECT * FROM base.evaluation')
+    else:
+        db.execute('INSERT INTO evaluation SELECT * FROM base.evaluation WHERE task=?', (only,))
     bank = Inventory(db, 'eval')
     for table, lookup in [('docs', bank.docs), ('chunks', bank.chunks)]:
         for i, text in db.execute(f"SELECT id,text FROM {table} WHERE side='eval'"):
@@ -148,7 +162,7 @@ def extend(db, meta, loader=board_files):
     if len(bank.chunks) != n or db.execute('SELECT max(id) FROM chunks').fetchone()[0] != n:
         raise ValueError('Invalid source window order')
     boards = {}
-    for name, spec in meta['boards'].items():
+    for name, spec in selected.items():
         task, lang, files = loader(name, spec)
         boards[name] = extend_board(bank, task, lang, spec, files)
     m = len(bank.chunks)
@@ -161,10 +175,12 @@ def extend(db, meta, loader=board_files):
         (m - n, n),
     )
     db.execute('INSERT INTO train SELECT * FROM base.train')
-    db.executescript("""CREATE INDEX loc ON locations(chunk);
+    db.executescript(
+        """CREATE INDEX loc ON locations(chunk);
         CREATE INDEX ev ON evaluation(doc);
         CREATE INDEX tr ON train(doc);
-        CREATE INDEX norms ON docs(side,norm);""")
+        CREATE INDEX norms ON docs(side,norm);"""
+    )
     return dict(meta, boards=boards, include_negatives=True, base_eval_windows=n, eval_windows=m)
 
 
@@ -172,6 +188,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source', type=Path, default=SOURCE)
     parser.add_argument('--root', type=Path, default=ALL)
+    parser.add_argument('--only', help='Prepare one task across all its languages')
     a = parser.parse_args()
     a.root.mkdir(exist_ok=True, parents=True)
     if (a.root / 'inventory.db').exists():
@@ -185,7 +202,7 @@ def main():
             'ATTACH DATABASE ? AS base',
             ((a.source / 'inventory.db').resolve().as_uri() + '?mode=ro',),
         )
-        meta = extend(db, meta)
+        meta = extend(db, meta, only=a.only)
         db.commit()
     finally:
         db.close()

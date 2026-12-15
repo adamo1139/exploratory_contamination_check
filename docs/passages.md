@@ -136,11 +136,14 @@ Each task CSV contains the highest scoring window pair per language, question an
 
 ### Finish one benchmark with Qwen and Bison
 
-Use the prepared combined inventory and the completed symmetric Qwen run. The following commands select Wikipedia across all languages. The embedding process stops after this task and leaves any combined ranking untouched.
+Use a separate directory for Wikipedia and the completed symmetric Qwen run. Preparation keeps the original window order for checkpoint reuse and loads candidate lists only for Wikipedia. All languages are included. Skip preparation when resuming an existing task inventory.
 
 ```bash
 TASK=WikipediaRerankingMultilingual
-python -u embed_passages.py --model qwen8 --root "$ALL" --reuse "$BODY" --only "$TASK"
+BODY="$CHOPPER_DATA/passages_body"
+ALL="$CHOPPER_DATA/passages_wikipedia"
+python -u prepare_all_passages.py --source "$BODY" --root "$ALL" --only "$TASK" &&
+python -u embed_passages.py --model qwen8 --root "$ALL" --reuse "$BODY" --only "$TASK" &&
 python judge_passages.py --root "$ALL" --only "$TASK" --qwen-only --preview
 ```
 
