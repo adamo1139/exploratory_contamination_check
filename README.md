@@ -45,6 +45,16 @@ These are observed matches among the candidates reviewed. Retrieval and screenin
 
 Each question has one relevant passage and eight distractors. We count prior exposure to either as passage contamination. A reranker can move the relevant passage up by scoring a distractor lower. It can also move the relevant passage down by scoring a distractor higher. The overlap alone tells us neither the direction nor the size of any score change.
 
+### Semantic overlap in relevant passages
+
+In the first 87,000 Bison decisions, **1,853 of 15,015 questions (12.34%)** with fully screened relevant passages had at least one match after AI review of high-confidence `PARTIAL` candidates. [Preview the passages side by side and browse results by language](docs/wikipedia/passages/README.md).
+
+Qwen3-Embedding-8B retrieved the five closest training windows for each evaluation window. We reviewed all 3,256 pairs that Bison labeled `PARTIAL` with confidence above 0.80. Reviewers retained 3,035 as partial factual matches, rejected 170 and left 51 uncertain. Multiple matches for the same language and question ID count once.
+
+This interim rate covers ten complete languages and 15 Dutch questions. It excludes Bison’s `SAME` candidates and lower-confidence pairs. No question had complete distractor coverage yet. The semantic and lexical checks can flag the same questions, so their counts cannot be added.
+
+### Eight-word sequence overlap in all passages
+
 We reproduced the [author’s 8-gram check](https://github.com/wiiiktor/chopper_demo/blob/0f7880fd82efdb219fff69ae5fb2d3008be16e71/scripts/rr/mteb_submission/leak_check.py) using training stages 1 and 3. A passage qualifies when at least half of its distinct eight-word sequences occur anywhere in those training passages. Our [lexical scan](docs/README.md) confirms the 43 relevant passages reported in [MTEB results PR #870](https://github.com/embeddings-benchmark/results/pull/870).
 
 | Evaluation role | Passages meeting the threshold | Distinct questions |
