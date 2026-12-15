@@ -2,6 +2,8 @@
 
 This scan compares evaluation document text with all nonblank Chopper training passage text, including context outside KEEP spans. It uses no question rankings, question verdicts or recorded answers. The earlier Wikipedia [evidence experiment](README.md) searched KEEP excerpts. The [nine-board question review](mteb_review/README.md) reports a different measurement.
 
+For the combined positive and negative audit, start with the positive inventory, prepare the symmetric body inventory and follow [the incremental workflow](#all-published-candidates).
+
 ## Prepare once
 
 On the rig, use the [embedding environment](decontaminator.md) with PyArrow, the original Wikipedia `results/questions.json`, and the [MTEB question inventory and manifest](mteb.md). Check available space on the volume holding `CHOPPER_DATA`. All stages default to `$CHOPPER_DATA/passages` and accept the same `--root PATH` override.
@@ -64,7 +66,7 @@ python -u judge_passages.py --run
 python judge_passages.py --export
 ```
 
-The client defaults to 512 concurrent requests across two local servers. Each pair is judged for a shared specific claim or substantially duplicated content across languages. SAME can mean a single common fact within otherwise different passages. Treat these labels as candidates for review.
+The client defaults to 512 concurrent requests across two local servers. SAME requires substantially equivalent content across languages or a substantive passage reproduced inside a longer one. An isolated shared detail in otherwise different passages is insufficient. Treat these labels as candidates for review.
 
 The printed Bison directory contains the SQLite checkpoint and exports. `review.csv` contains SAME and UNCERTAIN pairs, both texts, ranks, similarities and Bison scores. Join `eval_window` and `train_window` to the respective `chunk` columns in `evaluation_refs.csv` and `train_refs.csv`. The latter records the training question group, source file, one-based line and zero-based passage index. `boards.csv` counts distinct query and corpus IDs with any SAME window, separately by board, language and relevance. Check `pending_global` before using partial results. The exact and semantic outputs can overlap.
 
@@ -84,3 +86,37 @@ Preparation runs once. Resume with just the final command. Use the same root for
 The encoder receives plain text on both sides with whitespace collapsed. Training windows start after standalone `<src>…</src>` metadata or a likely title line up to 200 characters on the sources listed in `prepare_body_passages.py`. If a document appears in multiple sources, one titled source is sufficient. There must be a nonempty body. Untagged TriviaQA and web text retain their first line unless the same text also occurs in a titled source. Heading detection is heuristic. The original documents remain in `docs` and `removed_prefix` records skipped byte lengths. Similarity distributions can shift when instructions change.
 
 For a separate text check, run `python compare_passage_bodies.py` against the original inventory. It tests full texts and removal of one short first line across all sources. The broader rule can remove real content, so inspect the removed line. In `body_summary.csv` the verbatim, normalized and word-token counts are cumulative distinct queries per board and relevance class. Punctuation differences can change meaning. The final column counts normalized matches with the same reviewed training question group. Inspect `body_matches.csv` for source rows and review categories. A matching group alone does not establish KEEP supervision.
+
+## All published candidates
+
+The exclusion criterion is a semantically equivalent training passage for **any** evaluation candidate. Translated or paraphrased content qualifies regardless of the question match, relevance score or KEEP label. A single shared window is a review candidate. Check its surrounding context before excluding a question.
+
+Run in the embedding environment with the cached board data. Preparation reads the original symmetric inventory and writes a new inventory. It can run while the original model is embedding. Keep both inventories and the source FP16 checkpoints.
+
+```bash
+export BODY="$CHOPPER_DATA/passages_body"
+export ALL="$CHOPPER_DATA/passages_all"
+df -h "$CHOPPER_DATA"
+python -u prepare_all_passages.py --source "$BODY" --root "$ALL"
+python -u compare_passage_bodies.py --root "$ALL"
+```
+
+Preparation combines the pinned relevance rows with published top-ranked lists where available. It verifies the original positives, checks references against the corpus and stops if a task has no distractors. Candidates without an explicit judgment get a null score. The manifest records coverage per dataset. This scope includes the published candidate pool, which may differ from the passages a particular retriever actually presented to Chopper. The `any` rows in `body_summary.csv` count distinct evaluation questions across all relevance categories.
+
+Once the original symmetric Qwen run has saved `qwen8.npz`, validate its fingerprint and checkpoint paths before GPU work.
+
+```bash
+python embed_passages.py --model qwen8 --root "$ALL" --reuse "$BODY" --check
+python -u embed_passages.py --model qwen8 --root "$ALL" --reuse "$BODY" --batch 8
+```
+
+The incremental run preserves existing rankings, remaps their training window IDs and searches only new evaluation windows against the original training vectors. The defaults assume an original batch of eight with eight Qwen replicas or four KaLM replicas. Override with `--source-batch` and `--source-replicas` if needed. Window IDs belong to one inventory. Do not copy ranking files between roots.
+
+If KaLM has no completed symmetric run, embed it once on the combined inventory after Qwen finishes. If it already has a completed symmetric run, use the same reuse flags as Qwen.
+
+```bash
+python -u embed_passages.py --model kalm12 --root "$ALL" --batch 8
+python judge_passages.py --root "$ALL" --preview
+```
+
+Use `--root "$ALL"` on all subsequent judging and export commands. The Bison prompt change creates a separate verdict cache. In `queries.csv`, each task, language and question ID appears once. The `any_hit` flag is the union of positive, negative and unjudged semantic flags. `pending_global` must be zero for complete coverage. In `boards.csv`, blank relevance denotes unjudged candidates. Deduplicate lexical and semantic matches by task, language and question ID when combining reviews.

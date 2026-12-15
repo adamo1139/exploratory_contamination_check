@@ -67,7 +67,8 @@ def report(db, root, pairs):
     for task, lang, qid, positive in db.execute(
         'SELECT DISTINCT task,lang,qid,score>0 FROM evaluation'
     ):
-        totals[task, positive].add((lang, qid))
+        totals[task, 'unjudged' if positive is None else str(positive)].add((lang, qid))
+        totals[task, 'any'].add((lang, qid))
     with (root / 'body_matches.csv').open('w', newline='') as f:
         writer = csv.writer(f)
         writer.writerow(
@@ -120,7 +121,7 @@ def report(db, root, pairs):
                         original,
                     ]
                 )
-                sets = hits[task, score > 0]
+                sets = hits[task, 'unjudged' if score is None else str(int(score > 0))]
                 for i, yes in enumerate(
                     (
                         mode == 'verbatim',
@@ -131,6 +132,7 @@ def report(db, root, pairs):
                 ):
                     if yes:
                         sets[i].add((lang, qid))
+                        hits[task, 'any'][i].add((lang, qid))
     with (root / 'body_summary.csv').open('w', newline='') as f:
         writer = csv.writer(f)
         header = [

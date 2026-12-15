@@ -1,0 +1,161 @@
+import csv
+import json
+from pathlib import Path
+import sqlite3
+import tempfile
+import unittest
+from unittest.mock import patch
+import numpy as np
+import pyarrow as pa
+import pyarrow.parquet as pq
+
+import embed_passages as e
+import prepare_all_passages as a
+import prepare_passages as p
+import judge_passages as j
+import compare_passage_bodies as b
+
+
+class AllPassagesTests(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        self.new = self.root / 'all'
+        self.new.mkdir()
+        db = sqlite3.connect(self.root / 'inventory.db')
+        p.schema(db)
+        db.execute('CREATE TABLE removed_prefix(doc INTEGER PRIMARY KEY,byte_length INTEGER)')
+        evals = p.Inventory(db, 'eval')
+        train = p.Inventory(db, 'train')
+        for q in ['a', 'b']:
+            db.execute("INSERT INTO evaluation VALUES(?, 'task','en',?,?,1)", (evals.add(q), q, q))
+        for i, t in enumerate(['a', 'negative', 'another', 'example']):
+            db.execute("INSERT INTO train VALUES(?,?, 'file',1,0)", (train.add(t), i))
+        db.commit()
+        db.close()
+        self.meta = dict(
+            encoding='symmetric-body-v1',
+            include_negatives=False,
+            eval_windows=2,
+            train_windows=4,
+            boards={'task': dict(queries=2, references=2)},
+        )
+        (self.root / 'manifest.json').write_text(json.dumps(self.meta))
+        self.files = []
+        for i, table in enumerate(
+            [
+                {
+                    'query-id': ['a', 'b', 'a', 'b'],
+                    'corpus-id': ['a', 'b', 'b', 'x'],
+                    'score': [1, 1, 0, 0],
+                },
+                {'_id': ['a', 'b', 'x', 'y'], 'text': ['a', 'b', 'negative', 'unjudged']},
+                {'query-id': ['a', 'b'], 'corpus-ids': [['a', 'b', 'y'], ['b', 'x']]},
+            ]
+        ):
+            path = self.root / f'{i}.parquet'
+            pq.write_table(pa.table(table), path)
+            self.files.append([path])
+        self.db = sqlite3.connect(self.new / 'inventory.db')
+        self.addCleanup(self.db.close)
+        self.db.execute('ATTACH DATABASE ? AS base', (str(self.root / 'inventory.db'),))
+
+    def extend(self):
+        meta = a.extend(self.db, self.meta, lambda name, spec: ('task', 'en', self.files))
+        self.db.commit()
+        (self.new / 'manifest.json').write_text(json.dumps(meta))
+        return meta
+
+    def test_inventory(self):
+        meta = self.extend()
+        self.assertEqual(meta['eval_windows'], 4)
+        self.assertEqual(meta['boards']['task']['unjudged_refs'], 1)
+        self.assertEqual(meta['boards']['task']['negative_refs'], 2)
+        self.assertEqual(self.db.execute('SELECT COUNT(*) FROM base.evaluation').fetchone()[0], 2)
+        self.assertEqual(self.db.execute('SELECT COUNT(*) FROM evaluation').fetchone()[0], 5)
+        self.assertEqual(
+            self.db.execute('SELECT min(chunk) FROM locations JOIN train USING(doc)').fetchone()[0],
+            5,
+        )
+        b.report(self.db, self.new, {})
+        with (self.new / 'body_summary.csv').open() as f:
+            rows = {r['positive']: r for r in csv.DictReader(f)}
+        self.assertEqual(rows['any']['normalized'], '2')
+        self.assertEqual(rows['0']['normalized'], '1')
+        self.db.execute('CREATE TABLE verdicts(key TEXT PRIMARY KEY,label TEXT)')
+        self.db.execute('ATTACH DATABASE ? AS inv', (str(self.new / 'inventory.db'),))
+        for i in [1, 2, 4]:
+            self.db.execute(
+                'INSERT INTO verdicts VALUES(?,?)',
+                (f'{i}/5', json.dumps(dict(choice='SAME', probabilities={'SAME': 1}))),
+            )
+        self.db.commit()
+        j.export(self.new, self.db, [(np.ones((4, 1)), np.full((4, 1), 5))])
+        with (self.new / 'queries.csv').open() as f:
+            self.assertEqual(list(csv.reader(f))[1][3:], ['1', '1', '1', '1', '1'])
+
+    def test_missing_corpus(self):
+        self.files[1] = []
+        with self.assertRaisesRegex(ValueError, 'missing candidate'):
+            self.extend()
+
+    def test_only_new_windows(self):
+        self.extend()
+        old, n, key = e.inputs(self.root)
+        folder = self.root / 'vectors' / 'passage_fp16' / 'qwen8'
+        folder.mkdir(parents=True)
+        for blocks in e.partition(old, 2):
+            for ids in blocks:
+                path = e.checkpoint_path(folder, 'qwen8', 8, [old[i] for i in ids])
+                np.save(path, np.array(ids, dtype=np.float16)[:, None])
+        ids = np.array([[3, 4, 5, 6], [6, 5, 4, 3]])
+        np.savez(
+            self.root / 'qwen8.npz',
+            ids=ids,
+            scores=np.ones_like(ids),
+            key=key,
+            revision=e.MODELS['qwen8'][1],
+        )
+
+        def embed(model, groups, texts, *args, **kwargs):
+            self.assertEqual(texts, ['negative', 'unjudged'])
+            path = self.new / 'new.npy'
+            np.save(path, np.array([[10], [11]], dtype=np.float16))
+            return [(path, [0, 1])]
+
+        def search(plan, count, k):
+            self.assertEqual(count, 2)
+            query, train = {}, {}
+            for x, v, y, w in e.blocks(plan, count):
+                query.update(zip(x, v[:, 0]))
+                train.update(zip(y, w[:, 0]))
+            self.assertEqual(query, {0: 10, 1: 11})
+            self.assertEqual(train, {2: 2, 3: 3, 4: 4, 5: 5})
+            return np.zeros_like(ids), ids[::-1]
+
+        with (
+            patch(
+                'sys.argv',
+                [
+                    'embed_passages.py',
+                    '--model',
+                    'qwen8',
+                    '--root',
+                    str(self.new),
+                    '--reuse',
+                    str(self.root),
+                    '--source-replicas',
+                    '2',
+                ],
+            ),
+            patch.object(e, 'gpu_groups', return_value=['0']),
+            patch.object(e, 'distributed_embeddings', side_effect=embed),
+            patch.object(e, 'search', side_effect=search),
+        ):
+            e.main()
+        with np.load(self.new / 'qwen8.npz') as data:
+            np.testing.assert_array_equal(data['ids'], np.vstack([ids, ids[::-1]]) + 2)
+        texts, n, key = e.inputs(self.new)
+        with self.assertRaisesRegex(ValueError, 'rankings'):
+            e.reuse_plan(self.root, 'qwen8', 8, 2, texts[:-1] + ['wrong'], n, 2)
