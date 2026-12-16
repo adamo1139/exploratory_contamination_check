@@ -37,3 +37,17 @@ class ReviewQueueTests(unittest.TestCase):
             self.assertEqual(queue.read_bytes(), initial)
             self.assertEqual(list(records(delta / 'review.csv')), decisions)
             self.assertEqual(list(records(delta / 'remaining.csv')), decisions[2:])
+
+
+class ConfidenceTierTests(unittest.TestCase):
+    def test_tiers_do_not_overlap(self):
+        from next_wikipedia import eligible
+        from wikipedia_medium import medium
+        for confidence, expected in [('0.49', (False, False)), ('0.50', (False, True)),
+                                     ('0.799', (False, True)), ('0.80', (True, False))]:
+            pair = dict(choice='PARTIAL', p_PARTIAL=confidence)
+            self.assertEqual((eligible(pair), medium(pair)), expected)
+        for choice, expected in [('SAME', (True, False)), ('UNCERTAIN', (False, False)),
+                                 ('DIFFERENT', (False, False))]:
+            pair = dict(choice=choice, p_PARTIAL='0.60')
+            self.assertEqual((eligible(pair), medium(pair)), expected)

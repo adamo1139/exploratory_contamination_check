@@ -99,7 +99,7 @@ def report(root):
              f"Snapshot `{root.name}` includes all {len(full):,} relevant passages. "
              "Questions are counted once per language and ID, even if several training windows match.", '',
              'Qwen3-Embedding-8B retrieved five training windows per evaluation window. Raw flags include all Bison SAME and PARTIAL pairs. '
-             'Review covered all SAME pairs and PARTIAL pairs with confidence above 0.80. '
+             'Review covered all SAME pairs and PARTIAL pairs with confidence of at least 0.80. '
              'AI reviewers estimated the fraction of shared claims relative to the window with more claims. '
              'SAME starts at 90% and PARTIAL at 20%. The counts exclude uncertain and rejected pairs. '
              'Each new pair received one review. A window may cover only part of the passage.', '',

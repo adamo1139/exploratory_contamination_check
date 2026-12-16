@@ -14,7 +14,7 @@ def key(row):
 
 def eligible(row):
     return row['choice'] == 'SAME' or (
-        row['choice'] == 'PARTIAL' and float(row['p_PARTIAL']) > .80
+        row['choice'] == 'PARTIAL' and float(row['p_PARTIAL']) >= .80
     )
 
 

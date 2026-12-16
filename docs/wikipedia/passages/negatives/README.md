@@ -1,8 +1,10 @@
-# Wikipedia distractor passage review
+# Wikipedia distractor passage review · high-confidence selection
 
-Snapshot `1f7bda6cda98b1ef-697500` covers 697,500 of 1,202,605 Bison decisions. Rates cover 12,419 questions with all eight distractors screened. Each passage is counted once per question, even when multiple training windows match it.
+[Combined results for both confidence tiers](../README.md)
 
-Qwen3-Embedding-8B retrieved five training windows per evaluation window. The raw screen includes Bison SAME and PARTIAL. The selected set includes all SAME and only PARTIAL above 0.80 confidence. AI reviewers estimated the fraction of specific facts shared relative to the window with more claims. SAME starts at 90% and PARTIAL at 20%. Both count toward retained matches. DIFFERENT and UNCERTAIN are excluded. The estimates are qualitative and each new pair received one review.
+Snapshot `1f7bda6cda98b1ef-1202605` covers 1,202,605 of 1,202,605 Bison decisions. Rates cover 24,000 questions with all eight distractors screened. Each passage is counted once per question, even when multiple training windows match it.
+
+Qwen3-Embedding-8B retrieved five training windows per evaluation window. The raw screen includes Bison SAME and PARTIAL. The selected set includes all SAME and only PARTIAL with confidence of at least 0.80. AI reviewers estimated the fraction of specific facts shared relative to the window with more claims. SAME starts at 90% and PARTIAL at 20%. Both count toward retained matches. DIFFERENT and UNCERTAIN are excluded. The estimates are qualitative and each new pair received one review.
 
 Language | Complete questions | Raw flags | Selected | Retained | Question rate | Matched distractors | Passage rate
 ---|---:|---:|---:|---:|---:|---:|---:
@@ -14,17 +16,24 @@ de | 1,500 | 1,156 | 683 | 662 | 44.13% | 1,147 / 12,000 | 9.56%
 en | 1,500 | 1,217 | 779 | 754 | 50.27% | 1,466 / 12,000 | 12.22%
 fa | 1,500 | 1,257 | 818 | 791 | 52.73% | 1,875 / 12,000 | 15.62%
 fi | 1,500 | 1,185 | 813 | 777 | 51.80% | 1,682 / 12,000 | 14.02%
-hi | 419 | 360 | 227 | 218 | 52.03% | 437 / 3,352 | 13.04%
-TOTAL | 12,419 | 10,093 | 6,650 | 6,410 | 51.61% | 13,745 / 99,352 | 13.83%
+hi | 1,500 | 1,275 | 812 | 780 | 52.00% | 1,650 / 12,000 | 13.75%
+it | 1,500 | 1,224 | 806 | 773 | 51.53% | 1,555 / 12,000 | 12.96%
+nl | 1,500 | 1,176 | 776 | 757 | 50.47% | 1,585 / 12,000 | 13.21%
+no | 1,500 | 1,189 | 797 | 771 | 51.40% | 1,716 / 12,000 | 14.30%
+pt | 1,500 | 1,213 | 832 | 805 | 53.67% | 1,782 / 12,000 | 14.85%
+ro | 1,500 | 1,241 | 862 | 838 | 55.87% | 1,842 / 12,000 | 15.35%
+sr | 1,500 | 1,259 | 888 | 855 | 57.00% | 1,895 / 12,000 | 15.79%
+sv | 1,500 | 1,176 | 836 | 799 | 53.27% | 1,821 / 12,000 | 15.17%
+TOTAL | 24,000 | 19,486 | 13,032 | 12,570 | 52.38% | 27,154 / 192,000 | 14.14%
 
-Among the 12,419 complete questions, 145 have a SAME window and 6,265 have PARTIAL matches only. Another 32 have uncertain evidence without a retained pair. A window can cover only part of a passage. The figures describe overlap with published training text, regardless of the training label.
+Among the 24,000 complete questions, 278 have a SAME window and 12,292 have PARTIAL matches only. Another 51 have uncertain evidence without a retained pair. A window can cover only part of a passage. The figures describe overlap with published training text, regardless of the training label.
 
 ## Window pairs including incomplete questions
 
 Bison | SAME | PARTIAL | DIFFERENT | UNCERTAIN
 ---|---:|---:|---:|---:
-SAME | 191 | 418 | 1 | 2
-PARTIAL | 2 | 22272 | 835 | 62
+SAME | 340 | 785 | 1 | 4
+PARTIAL | 13 | 43906 | 1701 | 88
 
 ## Effect of counting multiple distractors
 
@@ -32,14 +41,14 @@ The table averages uniformly over every subset of the indicated size within each
 
 Distractors per question | Expected share with a match
 ---:|---:
-1 | 13.83%
-2 | 23.60%
-3 | 30.95%
-4 | 36.74%
-5 | 41.45%
-6 | 45.38%
-7 | 48.72%
-8 | 51.61%
+1 | 14.14%
+2 | 24.11%
+3 | 31.59%
+4 | 37.45%
+5 | 42.20%
+6 | 46.15%
+7 | 49.50%
+8 | 52.38%
 
 [Window pairs and evidence](pairs.csv) · [Query counts](queries.csv) · [Summary](summary.csv) · [Sensitivity](sensitivity.csv)
 
@@ -55,6 +64,11 @@ Each page lists the evaluation and training window IDs and the first matching tr
 - en · complete · [1](en-complete-1.md) [2](en-complete-2.md) [3](en-complete-3.md) [4](en-complete-4.md) [5](en-complete-5.md) [6](en-complete-6.md) [7](en-complete-7.md) [8](en-complete-8.md) [9](en-complete-9.md) [10](en-complete-10.md) [11](en-complete-11.md) [12](en-complete-12.md) [13](en-complete-13.md) [14](en-complete-14.md) [15](en-complete-15.md) [16](en-complete-16.md)
 - fa · complete · [1](fa-complete-1.md) [2](fa-complete-2.md) [3](fa-complete-3.md) [4](fa-complete-4.md) [5](fa-complete-5.md) [6](fa-complete-6.md) [7](fa-complete-7.md) [8](fa-complete-8.md) [9](fa-complete-9.md) [10](fa-complete-10.md) [11](fa-complete-11.md) [12](fa-complete-12.md) [13](fa-complete-13.md) [14](fa-complete-14.md) [15](fa-complete-15.md) [16](fa-complete-16.md) [17](fa-complete-17.md) [18](fa-complete-18.md) [19](fa-complete-19.md) [20](fa-complete-20.md) [21](fa-complete-21.md) [22](fa-complete-22.md) [23](fa-complete-23.md)
 - fi · complete · [1](fi-complete-1.md) [2](fi-complete-2.md) [3](fi-complete-3.md) [4](fi-complete-4.md) [5](fi-complete-5.md) [6](fi-complete-6.md) [7](fi-complete-7.md) [8](fi-complete-8.md) [9](fi-complete-9.md) [10](fi-complete-10.md) [11](fi-complete-11.md) [12](fi-complete-12.md) [13](fi-complete-13.md) [14](fi-complete-14.md) [15](fi-complete-15.md) [16](fi-complete-16.md) [17](fi-complete-17.md) [18](fi-complete-18.md) [19](fi-complete-19.md)
-- hi · incomplete · [1](hi-incomplete-1.md)
-- hi · complete · [1](hi-complete-1.md) [2](hi-complete-2.md) [3](hi-complete-3.md) [4](hi-complete-4.md) [5](hi-complete-5.md) [6](hi-complete-6.md)
-- sr · incomplete · [1](sr-incomplete-1.md)
+- hi · complete · [1](hi-complete-1.md) [2](hi-complete-2.md) [3](hi-complete-3.md) [4](hi-complete-4.md) [5](hi-complete-5.md) [6](hi-complete-6.md) [7](hi-complete-7.md) [8](hi-complete-8.md) [9](hi-complete-9.md) [10](hi-complete-10.md) [11](hi-complete-11.md) [12](hi-complete-12.md) [13](hi-complete-13.md) [14](hi-complete-14.md) [15](hi-complete-15.md) [16](hi-complete-16.md) [17](hi-complete-17.md) [18](hi-complete-18.md) [19](hi-complete-19.md) [20](hi-complete-20.md) [21](hi-complete-21.md)
+- it · complete · [1](it-complete-1.md) [2](it-complete-2.md) [3](it-complete-3.md) [4](it-complete-4.md) [5](it-complete-5.md) [6](it-complete-6.md) [7](it-complete-7.md) [8](it-complete-8.md) [9](it-complete-9.md) [10](it-complete-10.md) [11](it-complete-11.md) [12](it-complete-12.md) [13](it-complete-13.md) [14](it-complete-14.md) [15](it-complete-15.md) [16](it-complete-16.md) [17](it-complete-17.md) [18](it-complete-18.md)
+- nl · complete · [1](nl-complete-1.md) [2](nl-complete-2.md) [3](nl-complete-3.md) [4](nl-complete-4.md) [5](nl-complete-5.md) [6](nl-complete-6.md) [7](nl-complete-7.md) [8](nl-complete-8.md) [9](nl-complete-9.md) [10](nl-complete-10.md) [11](nl-complete-11.md) [12](nl-complete-12.md) [13](nl-complete-13.md) [14](nl-complete-14.md) [15](nl-complete-15.md) [16](nl-complete-16.md) [17](nl-complete-17.md) [18](nl-complete-18.md)
+- no · complete · [1](no-complete-1.md) [2](no-complete-2.md) [3](no-complete-3.md) [4](no-complete-4.md) [5](no-complete-5.md) [6](no-complete-6.md) [7](no-complete-7.md) [8](no-complete-8.md) [9](no-complete-9.md) [10](no-complete-10.md) [11](no-complete-11.md) [12](no-complete-12.md) [13](no-complete-13.md) [14](no-complete-14.md) [15](no-complete-15.md) [16](no-complete-16.md) [17](no-complete-17.md) [18](no-complete-18.md) [19](no-complete-19.md) [20](no-complete-20.md)
+- pt · complete · [1](pt-complete-1.md) [2](pt-complete-2.md) [3](pt-complete-3.md) [4](pt-complete-4.md) [5](pt-complete-5.md) [6](pt-complete-6.md) [7](pt-complete-7.md) [8](pt-complete-8.md) [9](pt-complete-9.md) [10](pt-complete-10.md) [11](pt-complete-11.md) [12](pt-complete-12.md) [13](pt-complete-13.md) [14](pt-complete-14.md) [15](pt-complete-15.md) [16](pt-complete-16.md) [17](pt-complete-17.md) [18](pt-complete-18.md) [19](pt-complete-19.md) [20](pt-complete-20.md)
+- ro · complete · [1](ro-complete-1.md) [2](ro-complete-2.md) [3](ro-complete-3.md) [4](ro-complete-4.md) [5](ro-complete-5.md) [6](ro-complete-6.md) [7](ro-complete-7.md) [8](ro-complete-8.md) [9](ro-complete-9.md) [10](ro-complete-10.md) [11](ro-complete-11.md) [12](ro-complete-12.md) [13](ro-complete-13.md) [14](ro-complete-14.md) [15](ro-complete-15.md) [16](ro-complete-16.md) [17](ro-complete-17.md) [18](ro-complete-18.md) [19](ro-complete-19.md) [20](ro-complete-20.md) [21](ro-complete-21.md)
+- sr · complete · [1](sr-complete-1.md) [2](sr-complete-2.md) [3](sr-complete-3.md) [4](sr-complete-4.md) [5](sr-complete-5.md) [6](sr-complete-6.md) [7](sr-complete-7.md) [8](sr-complete-8.md) [9](sr-complete-9.md) [10](sr-complete-10.md) [11](sr-complete-11.md) [12](sr-complete-12.md) [13](sr-complete-13.md) [14](sr-complete-14.md) [15](sr-complete-15.md) [16](sr-complete-16.md) [17](sr-complete-17.md) [18](sr-complete-18.md) [19](sr-complete-19.md) [20](sr-complete-20.md) [21](sr-complete-21.md) [22](sr-complete-22.md) [23](sr-complete-23.md) [24](sr-complete-24.md)
+- sv · complete · [1](sv-complete-1.md) [2](sv-complete-2.md) [3](sv-complete-3.md) [4](sv-complete-4.md) [5](sv-complete-5.md) [6](sv-complete-6.md) [7](sv-complete-7.md) [8](sv-complete-8.md) [9](sv-complete-9.md) [10](sv-complete-10.md) [11](sv-complete-11.md) [12](sv-complete-12.md) [13](sv-complete-13.md) [14](sv-complete-14.md) [15](sv-complete-15.md) [16](sv-complete-16.md) [17](sv-complete-17.md) [18](sv-complete-18.md) [19](sv-complete-19.md) [20](sv-complete-20.md) [21](sv-complete-21.md)

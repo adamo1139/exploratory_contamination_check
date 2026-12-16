@@ -2,1502 +2,1502 @@
 
 [Review summary](README.md)
 
-### test_query25 · negative_test_query25_00006 · PARTIAL
+### test_query1154 · negative_test_query1154_00003 · PARTIAL
 
-Windows 278988 / 390960 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 834 passage 7
+Windows 292586 / 555628 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13855 passage 11
 
-Coldest continent, Vostok record and frozen desert shared, with distinct extra temperature and climate detail.
+Shared Köppen classification, mean temperature, regional temperature differences, and growing season.
 
 Evaluation | Training
 ---|---
-अंटार्कटिका पृथ्वी का सबसे ठंडा स्थान है। पृथ्वी पर सबसे ठंडा प्राकृतिक तापमान कभी २१ जुलाई १९८३ में अंटार्कटिका में रूसी वोस्तोक स्टेशन में -८९.२ डिग्री सेल्सियस (-१२८.६ °F) दर्ज था। अन्टार्कटिका विशाल वीरान बर्फीले रेगिस्तान है। जाड़ो में इसके आतंरिक भागों का कम से कम तापमान −८० °C (−११२ °F) और −९० °C (−१३० °F) के बीच तथा गर्मियों में इनके तटों का अधिकतम तापमान ५ °C (४१ °F) और १५ °C (५९ °F) के बीच होता है। बर्फीली सतह पर गिरने वाली | Antarctica is the coldest of Earth&#x27;s continents. It used to be ice-free until about 34 million years ago, when it became covered with ice. The coldest natural air temperature ever recorded on Earth was −89.2 °C (−128.6 °F) at the Russian Vostok Station in Antarctica on 21 July 1983. For comparison, this is 10.7 °C (20 °F) colder than subliming dry ice at one atmosphere of partial pressure, but since CO2 only makes up 0.039% of air, temperatures of less than −140 °C (−220 °F) would be needed to produce dry ice snow in Antarctica. A lower air temperature of −94.7 °C (−138.5 °F) was recorded in 2010 by satellite—however, it may be influenced by ground temperatures and was not recorded at a height of 7 feet (2 m) above the surface as required for the official air temperature records. Antarctica is a frozen desert with little precipitation; the South Pole receives less than 10 cm (4 in) per year, on average. Temperatures reach a minimum of between −80 °C (−112 °F) and −
+राज्य के जलवायु को कोप्पेन जलवायु वर्गीकरण के अंतर्गत नम सबट्रॉपिकल के रूप में वर्गीकृत किया गया है। औसत वार्षिक तापमान है 18°C। तापमान मेक्सिको की खाड़ी के पास के दक्षिण क्षेत्र में पर्वतों के पास के उत्तरी क्षेत्र से ज़्यादा गर्म होता है। आम तौर पर अलाबामा में ग्रीष्मकाल काफी गर्म होता है, और वर्षण प्रचुर होती है। अलाबामा में वार्षिक वर्षण है , और राज्य के दक्षिणी हिस्से में 300 दिनों तक बढ़ता हुआ मौसम हो सकता है। | just east of downtown Wetumpka showcase the eroded remains of the impact crater that was blasted into the bedrock, with the area labeled the Wetumpka crater or astrobleme (&quot;star-wound&quot;) because of the concentric rings of fractures and zones of shattered rock that can be found beneath the surface. In 2002, Christian Koeberl with the Institute of Geochemistry University of Vienna published evidence and established the site as the 157th recognized impact crater on Earth. Climate The state is classified as humid subtropical (Cfa) under the Koppen Climate Classification. The average annual temperature is 64 °F (18 °C). Temperatures tend to be warmer in the southern part of the state with its proximity to the Gulf of Mexico, while the northern parts of the state, especially in the Appalachian Mountains in the northeast, tend to be slightly cooler. Generally, Alabama has very hot summers and mild winters with copious precipitation throughout the year. Alabama receives an average of 56 in of rainfall annually and enjoys a lengthy growing season of up to 300 days in the southern
 
-### test_query25 · negative_test_query25_00006 · PARTIAL
+### test_query1154 · negative_test_query1154_00004 · PARTIAL
 
-Windows 278989 / 390962 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 834 passage 15
+Windows 292587 / 555618 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13855 passage 6
 
-Coastal summer range and sunburn from reflected UV shared, with wider climate in English.
+Shared high biodiversity and the Appalachian, Piedmont, Canebrake and Gulf habitats.
 
 Evaluation | Training
 ---|---
-तापमान ५ °C (४१ °F) और १५ °C (५९ °F) के बीच होता है। बर्फीली सतह पर गिरने वाली पराबैंगनी प्रकाश की किरणें साधारणतया पूरी तरह से परावर्तित हो जाती है इस कारण अन्टार्कटिका में सनबर्न अक्सर एक स्वास्थ्य मुद्दे के रूप में है। | air temperature records. Antarctica is a frozen desert with little precipitation; the South Pole receives less than 10 cm (4 in) per year, on average. Temperatures reach a minimum of between −80 °C (−112 °F) and −89.2 °C (−128.6 °F) in the interior in winter and reach a maximum of between 5 °C (41 °F) and 15 °C (59 °F) near the coast in summer. Sunburn is often a health issue as the snow surface reflects almost all of the ultraviolet light falling on it. Given the latitude, long periods of constant darkness or constant sunlight create climates unfamiliar to human beings in much of the rest of the world.
+अलाबामा में कई प्रजातियों के वनस्पति और जीव पाए जाते हैं जो उत्तर के एपलाचियन पठार और रिज-एंड-वैली एपलाचियन पर्वतमाला से लेकर मध्य के पीडमोंट और केनब्रेक, तथा दक्षिण के खाड़ी तटीय मैदानों और मेक्सिको की खाड़ी के तट तक फैले हैं। इस राज्य को संयुक्त राज्य में जैव विविधता के मामले में सबसे अधिक विविधता वाले राज्यों में से एक का पद दिया जाता है। | snowfall for the Birmingham area is 2 in per year. In the southern Gulf coast, snowfall is less frequent, sometimes going several years without any snowfall. Alabama&#x27;s highest temperature of 112 °F was recorded on September 5, 1925 in the unincorporated community of Centerville. The record low of occurred on January 30, 1966 in New Market. Flora and fauna Alabama is home to a diverse array of flora and fauna, due largely to a variety of habitats that range from the Tennessee Valley, Appalachian Plateau, and Ridge-and-Valley Appalachians of the north to the Piedmont, Canebrake and Black Belt of the central region to the Gulf Coastal Plain and beaches along the Gulf of Mexico in the south. The state is usually ranked among the top in nation for its range of overall biodiversity. Alabama is in the subtropical coniferous forest biome and once boasted huge expanses of pine forest, which still form the largest proportion of forests in the state. It currently ranks fifth in the nation for the diversity of its flora. It is home to nearly 4,000 pteridophyte and spermatophyte plant
 
-### test_query250 · negative_test_query250_00001 · PARTIAL
+### test_query1154 · negative_test_query1154_00006 · PARTIAL
 
-Windows 281643 / 784962 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 12207 passage 2
+Windows 292589 / 604606 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17259 passage 4
 
-Bausch and Lomb founded Ray-Ban in 1937, with different origin and later brand history.
+Shared 2000 English-only statistic, South Midland speech, and weak or absent postvocalic r.
 
 Evaluation | Training
 ---|---
-रे-बैन का निर्माण 1937 में किया गया था। कुछ वर्ष पूर्व, लेफ़्टिनेंट जॉन मॅकक्रेडी एक गुब्बारा उड़ान खेल से वापस लौटे और शिकायत की कि सूर्य ने उनकी आंखों को स्थायी तौर पर क्षतिग्रस्त कर दिया था। उन्होंने बॉश तथा लॉम्ब से संपर्क करके उनसे ऐसे धूप के चश्में बनाने की मांग की जो सुरक्षा प्रदान करने के साथ साथ देखने में भी आकर्षक लगें. 7 मई 1937 में बॉश तथा लॉम्ब ने इसका पेटेंट करवाया. ‘एंटी-ग्लेयर’ नाम के प्रोटोटाइप में 150 ग्राम वजन | Ray-Ban is a brand of sunglasses and eyeglasses founded in 1937 by the American company Bausch &amp; Lomb. The brand is best known for their Wayfarer and Aviator lines of sunglasses. In 1999, Bausch &amp; Lomb sold the brand to the Italian eyewear conglomerate Luxottica Group, for a reported US$640 million.
+अलाबामा के ज़्यादातर निवासी (पाँच वर्ष के ऊपर के 95.1% लोग) 2010 में घर पर सिर्फ अंग्रेज़ी बोलते थे, जो 2000 के 96.1% से थोड़ा-सा घटाव था। अलाबामा अंग्रेज़ी मुख्य रूप से दक्षिणी अंग्रेज़ी का हिस्सा है, और यह दक्षिण मिडलैंड बोली से मेल खाता है जो टेनेसी की सीमा के पास बोली जाती है। दक्षिणी बोली क्षेत्र में आखिरी &#x27;r&#x27; (&#x27;र&#x27;) स्वर का उपयोग घट जाता है, जैसे &#x27;bird&#x27; (&#x27;बर्ड&#x27;) की जगह &#x27;boyd&#x27; (&#x27;बॉइड&#x27;)। राज्य के उत्तरी भाग में दक्षिण मिडलैंड बोली का उपयोग होता है | tween five and 10 percent African American. Language In 2000, 96.1% of all residents five years old and older spoke only English at home, a decrease from 97.5% in 1990. Speech patterns in the state generally reflect the first settlers&#x27; Virginia and Kentucky backgrounds. South Midland features are best preserved in the mountains, but some common to Midland and Southern are widespread. After a vowel, the /r/ may be weak or missing. For instance, Coop has the vowel of put, but the root rhymes with boot. In
 
-### test_query250 · negative_test_query250_00001 · PARTIAL
+### test_query1155 · negative_test_query1155_00002 · PARTIAL
 
-Windows 281644 / 562348 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14307 passage 8
+Windows 292594 / 1402811 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 36718 passage 13
 
-Thin metal aviators adopted by military pilots and popularized by MacArthur shared, with different lens and fashion details.
+Shared four thrash metal groups performing together as the Big Four.
 
 Evaluation | Training
 ---|---
-े इसका पेटेंट करवाया. ‘एंटी-ग्लेयर’ नाम के प्रोटोटाइप में 150 ग्राम वजन का अत्यंत हल्का फ़्रेम लगा था। उन्हें सोने की परत वाली धातु के साथ हरे लेंसों से बनाया गया था जो अवरक्त तथा पराबैंगनी किरणों को छानने वाले खनिज कांच से निर्मित थे। युनाइटेड स्टेट्स आर्मी कॉर्प्स के पायलटों ने इन धूप के चश्मों को तुरंत अपनाया. द्वितीय विश्व युद्ध में जब जेनरल डगलस मॅकआर्थर फिलिपींस के तट पर उतरे और इसे पहने हुए उनकी कई तस्वीरें | ses feature oversize teardrop-shaped lenses and a thin metal frame. The design was introduced in 1936 by Bausch &amp; Lomb for issue to U.S. military aviators. As a fashion statement, aviator sunglasses are often made in mirrored, colored, and wrap-around styles. The model first gained popularity in the 1940s when Douglas MacArthur was seen sporting a pair at the Pacific Theatre. However, it was in the late 1960s when the frames became widely used with the rise of the hippie counterculture
+मेगाडेथ ने (मेटालिका, स्लेयर और एंथ्रेक्स के साथ) एक &quot;बिग फ़ोर टूर&quot; की भी पुष्टि की है। पहली बार सभी चार थ्रैश मेटल दिग्गज़ एक साथ प्रदर्शन करेंगे. | The Big Four: Live from Sofia, Bulgaria is a live video with performances by Metallica, Slayer, Megadeth, and Anthrax, the &quot;big four&quot; of American thrash metal. The concert took place on June 22, 2010, at the Sonisphere Festival at Vasil Levski National Stadium, Sofia, Bulgaria. It was shown at 450 movie theaters in the United States and over 350 movie theaters across Europe, Canada, and Latin America on June 22, 2010.
 
-### test_query250 · negative_test_query250_00001 · PARTIAL
+### test_query1157 · negative_test_query1157_00005 · DIFFERENT
 
-Windows 281645 / 562348 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14307 passage 8
+Windows 292625 / 469670 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5495 passage 2
 
-MacArthur wearing aviators during the Pacific campaign popularized them, with additional production and fashion history.
+Vocal variation and mimicry overlap generically, with different calls, seasons, and timing.
 
 Evaluation | Training
 ---|---
-डगलस मॅकआर्थर फिलिपींस के तट पर उतरे और इसे पहने हुए उनकी कई तस्वीरें फ़ोटोग्राफ़रों ने खींची तो धुप के चश्मों में रे-बैन एविएटर एक जाना माना अंदाज़ बन गया। | ses feature oversize teardrop-shaped lenses and a thin metal frame. The design was introduced in 1936 by Bausch &amp; Lomb for issue to U.S. military aviators. As a fashion statement, aviator sunglasses are often made in mirrored, colored, and wrap-around styles. The model first gained popularity in the 1940s when Douglas MacArthur was seen sporting a pair at the Pacific Theatre. However, it was in the late 1960s when the frames became widely used with the rise of the hippie counterculture
+उनका स्वर काफी विविध होता है तथा इसमें नीरस बारम्बार की जाने वाली सीटियां, धात्विक तथा नासिका स्वर के साथ ही जटिल स्वर तथा दूसरे पक्षियों की नक़ल शामिल होते हैं। वे प्रातः 4 बजे से आवाजें निकालना प्रारंभ कर देते हैं जिनमें अक्सर धात्विक टुंक-टुंक-टुंक की श्रृंखला होती है। उनके पास अन्य पक्षियों की चेतावनी की ध्वनि की नक़ल करने की क्षमता होती है जिसे उन्होंने मिश्रित-प्रजाति के झुण्ड में सीखा होता है। यह काफी असामान्य | The male&#x27;s song is a varied and melodious low-pitched fluted warble, given from trees, rooftops or other elevated perches mainly in the period from March to June, sometimes into the beginning of July. It has a number of other calls, including an aggressive seee, a pook-pook-pook alarm for terrestrial predators like cats, and various chink and chook, chook vocalisations. The territorial male invariably gives chink-chink calls in the evening in an (usually unsuccessful) attempt to deter other blackbirds from roosting in its territory overnight. During the northern winter, blackbirds can be heard quietly singing to themselves, so much so that September and October are the only months which the song cannot be heard. Like other passerine birds, it has a thin high seee alarm call for threats from birds of prey since the sound is rapidly attenuated in vegetation, making the source difficult to locate. At least two subspecies, T. m. merula and T. m. nigropileus, will mimic other species of birds, cats, humans or alarms, but this is usually quiet and hard to detect. Feeding The common
 
-### test_query252 · negative_test_query252_00001 · PARTIAL
+### test_query1157 · negative_test_query1157_00007 · PARTIAL
 
-Windows 281669 / 1470330 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2327 passage 1
+Windows 292633 / 1505480 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 6854 passage 3
 
-Jacobi associated nihilism with Enlightenment rationalism and Kant, with differing philosophical argument and term history.
+Shared a highly adaptable omnivore able to live on varied foods.
 
 Evaluation | Training
 ---|---
-फ्रेडरिक हैनरिच जैकोबी (1743-1819), ने तर्कवाद और विशिष्ट रूप से इमैन्युएल कान्ट के &quot;निर्णायक&quot; दर्शनशास्र, की विशेषता बताते हुए एक रिडक्शियो ऐड ऐब्सर्डम (reductio ad absurdum) दिया, जिसके अनुसार समस्त तर्कवाद (आलोचना के रूप में दार्शनशास्र) शून्यवाद बनकर रह जाता है और इसलिए इससे बचना चाहिये व इसके स्थान पर विश्वास और ईश्वरोक्ति के किसी प्रकार पर लौट आना चाहिये। | He is notable for popularizing nihilism, a term coined by Obereit in 1787, and promoting it as the prime fault of Enlightenment thought particularly in the philosophical systems of Baruch Spinoza, Immanuel Kant, Johann Fichte and Friedrich Schelling.
+ा था। इसे बहुत दृढ़ माना जाता है तथा किसी कौवे की तरह किसी भी प्रकार के आहार पर रह लेता है। | The omnivorous diet, the ability to survive without water provided that the food has a minimum water content of 15%, and its extreme plasticity in habitat preference are likely reasons for its wide (if discontinuous; Brooks, 1982) distribution throughout Southern Africa.
 
-### test_query257 · negative_test_query257_00004 · PARTIAL
+### test_query1158 · negative_test_query1158_00000 · PARTIAL
 
-Windows 281737 / 864248 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 4287 passage 12
+Windows 292635 / 1330233 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 15011 passage 5
 
-Frankenstein and Fritz assemble a body and use electricity and an accidentally collected criminal brain, with differing framing.
+Shared use of a blog to interact with its audience, with different specifics.
 
 Evaluation | Training
 ---|---
-तत्व जोड़े जिन्हें आज के आधुनिक दर्शक बखूबी जानते हैं: &quot;डॉ॰&quot; की तस्वीर. फ्रैंकनस्टाइन, जो कि शुरूआत में एक निष्कपट, युवा छात्र था; ईगोर की तरह दिखने वाला चरित्र (फिल्म में नाम: फ्रिट्ज़), जो शरीर के अंगों को इकट्ठा करते वक्त गलती से अपने मालिक के लिए एक अपराधी का दिमाग लाता है; और एक सृजन का एक सनसनीखेज़ दृश्य जो रसायनिक प्रक्रिया की बजाय विद्युतीय शक्ति पर केंद्रित होता है। (शेली के असली उपन्यास में कथावाचक के तौर पर | In a European village, a young scientist, named Henry Frankenstein, and his assistant Fritz, a hunchback, piece together a human body, the parts of which have been collected from various sources, including stealing freshly buried bodies in a cemetery, and recently hanged criminals. Frankenstein desires to create human life through electrical devices which he has perfected. He sends Fritz to a school where Dr. Waldman, Henry&#x27;s old medical professor, teaches, to steal a brain; Fritz drops the normal brain and has to take the brain of a criminal.
+यो ब्लॉगिंग का उपयोग श्रोताओं और दर्शकों के साथ अधिक बातचीत करने में मदद करने के लिए कर सकते हैं। | Er dient auch dazu, mit (potentiellen) Kunden ins Gespräch zu kommen. Dafür benötigt es eine Kommentarfunktion, sodass Leser Ihre Artikel bewerten und darauf antworten können. Wichtig ist hierbei:
 
-### test_query258 · negative_test_query258_00000 · PARTIAL
+### test_query1159 · negative_test_query1159_00003 · PARTIAL
 
-Windows 281743 / 1421190 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 43338 passage 13
+Windows 292656 / 810894 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 1058 passage 12
 
-Spanish founding, conquest and galleons, Philip II honor and fortifications shared, with different title and year.
+Shared East India Company Permanent Settlement establishing a land tax system involving zamindars.
 
 Evaluation | Training
 ---|---
-16वीं शताब्दी में स्पेनिश द्वारा हवाना शहर की स्थापना की गई थी और इसकी रणनीतिक स्थिती होने के कारण यह अमेरिका की स्पेनिश विजय के लिए एक फ़ौजों की चौकी के रूप में कार्य करता था, जो खजाने को स्पेन भेजने वाले स्पेनिश जहानों के लिए एक महत्वपूर्ण बिंदु बन गया। स्पेन के राजा फिलिप द्वितीय ने 1592 में हवाना को शहर का खिताब दिया। पुराने शहर की रक्षा के लिए दीवारों और किलों का निर्माण किया गया था। 1898 में हवाना के बंदरगाह में अमेरिकी | The city of Havana was founded by the Spanish in the 16th century. It served as a springboard for the Spanish conquest of the Americas, becoming a stopping point for Spanish galleons returning to Spain. Philip II of Spain granted Havana the title of capital in 1607. Walls as well as forts were built to protect the city.
+गाल प्रेसीडेंसी के अंतर्गत था, में संयुक्त बंगाल के नवाब-मुग़ल व् अवध नवाब के साथ हुए बक्सर के युद्ध में ईस्ट इंडिया कंपनी की निर्णायक जीत के बाद 1973 इसवी में ईस्ट इंडिया कंपनी और बंगाली जमींदारों के बीच परमानेंट सेटलमेंट एक्ट नामक, भूमि से आने वाले राजश्व को सुनिश्चित करने हेतु एक समझौता हुआ। इस समझौते से पूर्व बंगाल, बिहार व् ओडिशा के जमींदारों के पदाधिकारी मुग़लों की ओर से आधिकारिक तौर पर राजश्व वसूली किया करते थे। | ing of its formal rule, which within the next century engulfed most of India. The East India Company monopolized the trade of Bengal. They introduced a land taxation system called the Permanent Settlement which introduced a feudal-like structure in Bengal, often with zamindars set in place.
 
-### test_query258 · negative_test_query258_00000 · PARTIAL
+### test_query116 · negative_test_query116_00002 · PARTIAL
 
-Windows 281744 / 852173 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 278 passage 18
+Windows 280068 / 1458201 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 900 passage 2
 
-Maine was lost in Havana Harbor in 1898 and contributed to Spanish-American War, with different ancillary events.
+Constituency voters elect a representative to a state assembly, with additional possible jurisdictions.
 
 Evaluation | Training
 ---|---
-ं और किलों का निर्माण किया गया था। 1898 में हवाना के बंदरगाह में अमेरिकी युद्धपोत मेन का डूबना स्पेनिश-अमेरिकी युद्ध का तत्कालिन कारण बना था। | The Spanish -- American War (Spanish: Guerra hispano - americana or Guerra hispano - estadounidense; Filipino: Digmaang Espanyol - Amerikano) was fought between the United States and Spain in 1898. Hostilities began in the aftermath of the internal explosion of the USS Maine in Havana Harbor in Cuba leading to United States intervention in the Cuban War of Independence. American acquisition of Spain&#x27;s Pacific possessions led to its involvement in the Philippine Revolution and ultimately in the Philippine -- American War.
+विधान सभा का सदस्य (एमएलए) वह प्रतिनिधि है जिसे भारतीय सरकारी प्रणाली के तहत एक निर्वाचन जिले के मतदाताओं द्वारा किसी राज्य के विधानमंडल के लिए चुना जाता है। | A member of the Legislative Assembly (MLA) is a representative elected by the voters of a constituency to a legislative assembly. Most often, the term refers to a subnational assembly such as that of a state, province, or territory of a country. Still, in a few instances, it refers to a national legislature.
 
-### test_query258 · negative_test_query258_00000 · PARTIAL
+### test_query1163 · negative_test_query1163_00007 · PARTIAL
 
-Windows 281743 / 416767 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2690 passage 12
+Windows 292710 / 735961 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 5615 passage 6
 
-Sixteenth-century Spanish founding and treasure galleon stopping point shared, with varying political and architectural history.
+Shared Arab Spring origins in Tunisia and rebellion against regional governments.
 
 Evaluation | Training
 ---|---
-16वीं शताब्दी में स्पेनिश द्वारा हवाना शहर की स्थापना की गई थी और इसकी रणनीतिक स्थिती होने के कारण यह अमेरिका की स्पेनिश विजय के लिए एक फ़ौजों की चौकी के रूप में कार्य करता था, जो खजाने को स्पेन भेजने वाले स्पेनिश जहानों के लिए एक महत्वपूर्ण बिंदु बन गया। स्पेन के राजा फिलिप द्वितीय ने 1592 में हवाना को शहर का खिताब दिया। पुराने शहर की रक्षा के लिए दीवारों और किलों का निर्माण किया गया था। 1898 में हवाना के बंदरगाह में अमेरिकी | hectares it exhibits almost all the Western architectural styles seen in the New World. La Habana Vieja was founded by the Spanish in 1519 in the natural harbor of the Bay of Havana. It became a stopping point for the treasure laden Spanish Galleons on the crossing between the New World and the Old World. In the 17th century it was one of the main shipbuilding centers. The city was built in baroque and neoclassic style. Many buildings have fallen in ruin but a number are being restored. The narrow streets of Old Havana contain many buildings, accounting for perhaps as many as one-third of the approximately 3,000 buildings found in Old Havana. Old Havana is the ancient city formed from the port, the official center and the Plaza de Armas. Alejo Carpentier called Old Havana the place &quot;de las columnas&quot; (of the columns). The Cuban government is taking many steps to preserve and to restore Old Havana, through the Office of the city historian, directed by Eusebio Leal. Old Havana and its fortifications were added to the UNESCO World Heritage List in 1982. The beauty of Old Havana City
+वसंत’ की लहर ने रखी है। 2011 में अरब राष्ट्रो के तानाशाही शासन के खिलाफ ट्यूनीशिया से शुरू हुआ विद्रोह, मिस्र और लीबिया होते हुए सीरिया तक आ पहुंचा था। रोजावा के बारे में कहा जा सकता है कि यह पहले से बारूद के ढेर पर बैठा था। सीरिया में विपक्षी गुटों के विरोध प्रदर्शन शुरू होने पर रोजावा में भी कुर्द अपने अधिकारों के लिए सड़कों पर उतर आए। अंतर्राष्ट्रीय मीडिया में आई खबरों के मुताबिक असद सरकार ने तब इनका बुरी तरह दमन किया | The Arab Spring, (Arabic: الربيع العربي‎ ‎ &quot;ar-Rabīʻ al-ʻArabī&quot;) also referred to as Arab revolutions (Arabic: الثورات العربية‎ ‎ &quot;aṯ-&#x27;awrāt al-ʻarabiyyah&quot;), was a revolutionary wave of both violent and non-violent demonstrations, protests, riots, coups and civil wars in North Africa and the Middle East that began on 17 December 2010 in Tunisia with the Tunisian Revolution.
 
-### test_query258 · negative_test_query258_00000 · PARTIAL
+### test_query1163 · negative_test_query1163_00007 · PARTIAL
 
-Windows 281744 / 1507112 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 7084 passage 13
+Windows 292710 / 1416821 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 41667 passage 8
 
-US cruiser Maine destroyed in Havana Harbor in 1898, inflaming American war sentiment, with differing detail.
+Shared origins in Tunisia and spread to Libya, Egypt, and Syria.
 
 Evaluation | Training
 ---|---
-ं और किलों का निर्माण किया गया था। 1898 में हवाना के बंदरगाह में अमेरिकी युद्धपोत मेन का डूबना स्पेनिश-अमेरिकी युद्ध का तत्कालिन कारण बना था। | Tensions between Spain and the United States worsened over the Spanish conduct during their efforts to quell the Cuban War of Independence, with many Americans being agitated by largely falsified reports of Spanish atrocities against the Cuban population. In January 1898, fearing the fate of American interests in Cuba due to the war, the cruiser USS Maine was dispatched to protect them. Less than a month later, the cruiser exploded while lying at anchor in Havana harbor, killing 261 sailors onboard and inflaming American opinion.
+वसंत’ की लहर ने रखी है। 2011 में अरब राष्ट्रो के तानाशाही शासन के खिलाफ ट्यूनीशिया से शुरू हुआ विद्रोह, मिस्र और लीबिया होते हुए सीरिया तक आ पहुंचा था। रोजावा के बारे में कहा जा सकता है कि यह पहले से बारूद के ढेर पर बैठा था। सीरिया में विपक्षी गुटों के विरोध प्रदर्शन शुरू होने पर रोजावा में भी कुर्द अपने अधिकारों के लिए सड़कों पर उतर आए। अंतर्राष्ट्रीय मीडिया में आई खबरों के मुताबिक असद सरकार ने तब इनका बुरी तरह दमन किया | The Arab Spring () or the First Arab Spring (to distinguish from the Second Arab Spring) was a series of anti-government protests, uprisings and armed rebellions that spread across much of the Arab world in the early 2010s. It began in Tunisia in response to corruption and economic stagnation. From Tunisia, the protests then spread to five other countries: Libya, Egypt, Yemen, Syria and Bahrain. Rulers were deposed (Zine El Abidine Ben Ali of Tunisia in 2011, Muammar Gaddafi of Libya in 2011, Hosni Mubarak of Egypt in 2011, and Ali Abdullah Saleh of Yemen in 2012) or major uprisings and social violence occurred including riots, civil wars, or insurgencies. Sustained street demonstrations took place in Morocco, Iraq, Algeria, Lebanon, Jordan, Kuwait, Oman and Sudan. Minor protests took place in Djibouti, Mauritania, Palestine, Saudi Arabia and the Moroccan-occupied Western Sahara. A major slogan of the demonstrators in the Arab world is ash-shaʻb yurīd isqāṭ an-niẓām! ().
 
-### test_query258 · negative_test_query258_00000 · PARTIAL
+### test_query1163 · negative_test_query1163_00007 · PARTIAL
 
-Windows 281744 / 746474 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6969 passage 0
+Windows 292710 / 1545855 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 12735 passage 0
 
-US warship Maine sank in Havana Harbor and triggered political consequences, with different stated war detail.
+Shared the Syrian Arab Spring opposition protests and repression by Assad&#x27;s government.
 
 Evaluation | Training
 ---|---
-ं और किलों का निर्माण किया गया था। 1898 में हवाना के बंदरगाह में अमेरिकी युद्धपोत मेन का डूबना स्पेनिश-अमेरिकी युद्ध का तत्कालिन कारण बना था। | USS &quot;Maine&quot; (ACR-1) is an American naval ship that sank in Havana Harbor during the Cuban revolt against Spain, an event that became a major political issue in the United States.
+वसंत’ की लहर ने रखी है। 2011 में अरब राष्ट्रो के तानाशाही शासन के खिलाफ ट्यूनीशिया से शुरू हुआ विद्रोह, मिस्र और लीबिया होते हुए सीरिया तक आ पहुंचा था। रोजावा के बारे में कहा जा सकता है कि यह पहले से बारूद के ढेर पर बैठा था। सीरिया में विपक्षी गुटों के विरोध प्रदर्शन शुरू होने पर रोजावा में भी कुर्द अपने अधिकारों के लिए सड़कों पर उतर आए। अंतर्राष्ट्रीय मीडिया में आई खबरों के मुताबिक असद सरकार ने तब इनका बुरी तरह दमन किया | The Syrian revolution, also known as the Syrian Revolution of Dignity, was the series of mass protests and uprisings– with subsequent violent reaction by the Syrian Arab Republic – lasting from March 2011 to June 2012, as part of the wider Arab Spring in the Arab world. The revolution, which demanded the end of the decades-long rule of Assad family, began as minor demonstrations during January 2011 and transformed into nation-wide mass protests in March. The uprising was marked by large-scale protests against the Ba&#x27;athist dictatorship of president Bashar al-Assad, meeting with police and military violence, massive arrests and a brutal crackdown, resulting in thousands of deaths and tens of thousands wounded.
 
-### test_query258 · negative_test_query258_00002 · PARTIAL
+### test_query1164 · negative_test_query1164_00007 · PARTIAL
 
-Windows 281746 / 416768 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2690 passage 12
+Windows 292726 / 503939 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 8276 passage 1
 
-Old Havana UNESCO listing in 1982, tourist draw and cultural appeal shared, with distinct visitor and exhibition details.
+Shared Simone Simons as lead singer of the Dutch symphonic metal band Epica.
 
 Evaluation | Training
 ---|---
-शहर सालाना दस लाख से अधिक पर्यटकों को आकर्षित करता है; हवाना के लिए आधिकारिक जनगणना रिपोर्ट के अनुसार 2010 में शहर में 1,176,627 अंतर्राष्ट्रीय पर्यटक आए थे, जोकि 2005 से 20% में वृद्धि हुई थी। 1982 में, ओल्ड हवाना को यूनेस्को की विश्व विरासत स्थल घोषित किया गया था। शहर अपने इतिहास, संस्कृति, वास्तुकला और स्मारकों के लिए भी जाना जाता है। क्यूबा के विशिष्ट होने के नाते, हवाना एक उष्णकटिबंधीय जलवायु का अनुभव करते हैं। | the Office of the city historian, directed by Eusebio Leal. Old Havana and its fortifications were added to the UNESCO World Heritage List in 1982. The beauty of Old Havana City attracts millions of tourists each year who enjoy its rich old culture and folk music. In spring 2015, the largest open-air art exhibition ever in Cuba took in front of the basilica on the Plaza San Francisco de Asis: Over 8 weeks the United Buddy Bears visited Havana
+दूसरी ओर, नाइटविश भी अन्य बैंड के लिए प्रेरणा का एक स्रोत के रूप में उल्लेख किया गया है। सिमोन सिमेन्स, डच सिंफनिक/गॉथिक मेटल बैंड एपिका के प्रमुख गायक ने कहा कि उन्होंने नाइटविश का 1998 का एलबम ओशनबॉर्न के कारण गायन शुरू किया। पूर्व निकोल बोंगर, बैंड की दृष्टि अटलांटिस धातु गायक की सिंफ़नी, यह भी स्वीकार किया कि उनके नाइटविश था एल्बम के लिए पहले उन्हें बहुत प्रेरित किया। Sander के Gommans के बाद हमेशा के लिए कहा कि नाइटविश होगा &quot;&quot; | Simone Johanna Maria Simons (born 17 January 1985) is a Dutch singer-songwriter. She is the lead vocalist of Dutch symphonic metal band Epica.
 
-### test_query258 · negative_test_query258_00003 · PARTIAL
+### test_query1167 · negative_test_query1167_00004 · PARTIAL
 
-Windows 281747 / 775122 · Qwen rank 1 · Bison SAME · `final_mix/train/ctx_hpq.jsonl` line 10789 passage 4
+Windows 292751 / 482816 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 2408 passage 3
 
-Same May 2015 cities list, with added Durban millionaire statistic.
+Shared Laldenga&#x27;s association with the Mizo National Front and chief ministership.
 
 Evaluation | Training
 ---|---
-मई 2015 में, हवाना को बेरूत, दोहा, डरबन, कुआलालंपुर, ला पास और विगान के साथ तथाकथित न्यू 7 वंडर्स शहरों में से एक के रूप में चुना गया था। | number of dollar millionaires added per year of any South African city with the number rising 200 per cent between 2000 and 2014. In May 2015, Durban was officially recognised as one of the New7Wonders Cities together with Vigan, Doha, La Paz, Havana, Beirut, and Kuala Lumpur.
+सरकार की लापरवाही के कारण दूर-दराज के क्षेत्रों को राहत देने के लिए स्थापित मिजो नेशनल फेमिन फ्रंट की नींव पड़ी । यह निकाय बाद में मिज़ो नेशनल फ्रंट (MNF) बन गया, जिसने 1966 में अलगाववादी विद्रोह किया। लाल्डेंगा (बाद में मिजोरम के मुख्यमंत्री ) के नेतृत्व में, MNF ने 20 साल तक भारतीय सेना के साथ अलगाववादी संघर्ष किया। अंत में 1986 में MNF और भारत सरकार ने एक समझौते किया, जिसके तहत मिजोरम को स्वायत्तता की गारंटी के रूप में एक अलग राज्य | Laldenga was a Mizo politician and the first Chief Minister of Mizoram state in northeast India from 1986 till 1988. He is the founder of the Mizo National Front.
 
-### test_query258 · negative_test_query258_00003 · PARTIAL
+### test_query1169 · negative_test_query1169_00003 · PARTIAL
 
-Windows 281747 / 492693 · Qwen rank 2 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 6578 passage 6
+Windows 292769 / 934998 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 893 passage 10
 
-Same May 2015 cities list, with added Durban millionaire statistic.
+Shared cross-protection against mpox from smallpox vaccination and discontinuation of routine vaccination.
 
 Evaluation | Training
 ---|---
-मई 2015 में, हवाना को बेरूत, दोहा, डरबन, कुआलालंपुर, ला पास और विगान के साथ तथाकथित न्यू 7 वंडर्स शहरों में से एक के रूप में चुना गया था। | of dollar millionaires added per year of any South African city with the number rising 200 per cent between 2000 and 2014. In May 2015, Durban was officially recognised as one of the New7Wonders Cities together with Vigan, Doha, La Paz, Havana, Beirut, and Kuala Lumpur.
+चेचक के खिलाफ टीकाकरण को मानव मंकीपॉक्स संक्रमण से बचाने के लिए माना जाता है क्योंकि वे निकट से संबंधित वायरस हैं, और टीका जानवरों को प्रायोगिक घातक मंकीपॉक्स चुनौतियों से बचाता है।यह मनुष्यों में निर्णायक रूप से प्रदर्शित नहीं हुआ है क्योंकि चेचक के उन्मूलन के बाद नियमित चेचक टीकाकरण बंद कर दिया गया था। | ser aplicadas rotineiramente. Segundo informações divulgadas pelo Instituto Butantan, &quot;a vacina contra a varíola é recomendada somente para pessoas que tenham um alto risco de exposição, tais como funcionários de laboratórios e de assistência à saúde que trabalham com o vírus da varíola ou materiais relacionados&quot;. Vacina contra a varíola comum protege contra a varíola dos macacos? De acordo com estudos científicos, a vacinação contra a varíola humana se mostrou eficaz contra a varíola dos macacos. Porém, pessoas ao redor do mundo com idade inferior a 40 ou 50 anos já não tomam mais a vacina, uma vez que as campanhas foram descontinuadas. Diante dos casos recentes, no Reino Unido, por exemplo, a vacina contra a varíola tem sido ofertada à população de maior risco. Entenda a diferença entre a varíola humana e a do macaco
 
-### test_query258 · negative_test_query258_00003 · PARTIAL
+### test_query1171 · negative_test_query1171_00005 · PARTIAL
 
-Windows 281747 / 492687 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 6578 passage 0
+Windows 292791 / 1604626 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22344 passage 9
 
-May 2015 New7Wonders designation and common Durban and Vigan names, with distinct city focus.
+Shared farming, other livelihoods, and substantial employment abroad.
 
 Evaluation | Training
 ---|---
-मई 2015 में, हवाना को बेरूत, दोहा, डरबन, कुआलालंपुर, ला पास और विगान के साथ तथाकथित न्यू 7 वंडर्स शहरों में से एक के रूप में चुना गया था। | number of dollar millionaires added per year of any South African city with the number rising 200 per cent between 2000 and 2014. In May 2015, Durban was officially recognised as one of the New7Wonders Cities together with Vigan
+गांव की आबादी का ७० प्रतिशत भाग खेती में लगा हुआ है। ७ पुरुष सरकार शिक्षकों, ४ महिला सरकार शिक्षकों, लगभग ८० लोग देश से बाहर काम कर रहे हैं। दूसरे शब्दों में, अधिकत्तर ग्रामीण लाभप्रद कृषि के अलावा अन्य व्यवसाय में कार्यरत हैं। | The people of this village are engaged in agriculture, business and other income generating activities. A large number of people of this village are working abroad. There are also some high educated persons in the village. There is electricity, but poor road communication.
 
-### test_query258 · negative_test_query258_00006 · PARTIAL
+### test_query1172 · negative_test_query1172_00000 · PARTIAL
 
-Windows 281753 / 1421183 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 43338 passage 2
+Windows 292794 / 599479 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16904 passage 0
 
-Havana is Cuba&#x27;s principal port, with distinct trade shares versus capital, population and size details.
+Shared Sarah bearing Isaac after Abraham had already fathered Ishmael.
 
 Evaluation | Training
 ---|---
-नफ्युगोस और मटांजास के बंदरगाहों को क्रांतिकारी सरकार के तहत विकसित किया गया था। हवाना बंदरगाह, आज भी क्यूबा का प्रमुख बंदरगाह बना हुआ है; 50% क्यूबा का आयात और निर्यात हवाना के माध्यम से ही होता हैं। बंदरगाह से, मछली पकड़ने के उद्योग का भी संचालन होता है। | Havana (; ; ) is the capital and largest city of Cuba. The heart of the La Habana Province, Havana is the country&#x27;s main port and commercial center. The city has a population of 2.3million inhabitants, and it spans a total of for the Capital City side and 8,475.57 km² for the Metropolitan zone – making it the largest city by area, the most populous city, and the Second largest metropolitan area in the Caribbean region.
+इसहाक का जन्म होते ही समय बीत जाता है। हालाँकि यह इब्राहीम का दूसरा पुत्र था (अब्राहम का पहला पुत्र हाजिरा के साथ इश्माएल था) यह सारा की पहली और एकमात्र सन्तान थी। | ba and called upon &quot;the name of the , the everlasting God.&quot; () Birth of Isaac As had been prophesied in Mamre the previous year (), Sarah became pregnant and bore a son to Abraham, on the first anniversary of the covenant of circumcision. Abraham was &quot;an hundred years old&quot;, when his son whom he named Isaac was born; and he circumcised him when he was eight days old. () For Sarah, the thought of giving birth and nursing a child, at such an old age, also brought her much laughter, as she declared, &quot;God hath made me to laugh, so that all that hear will laugh with me.&quot; () Isaac continued to grow and on the day he was weaned, Abraham held a great feast to honor the occasion. During the celebration, however, Sarah found Ishmael mocking; an observation that would begin to clarify the birthright of Isaac. () Abraham and Ishmael Ishmael was fourteen years old when Abraham&#x27;s son Isaac was born to a different mother, Sarah. Sarah had finally borne her own child, even though she had passed her child bearing period. When she found Ishmael teasing Isaac, Sarah told Abraham to send both
 
-### test_query26 · negative_test_query26_00001 · UNCERTAIN
+### test_query1172 · negative_test_query1172_00000 · PARTIAL
 
-Windows 278993 / 1463840 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1558 passage 5
+Windows 292794 / 732892 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 5225 passage 8
 
-Service economy overlap, but English excerpt does not identify its location.
+Shared parentage of Isaac by Sarah and Abraham, and Ishmael by Hagar and Abraham.
 
 Evaluation | Training
 ---|---
-गोरखपुर महानगर की अर्थव्यवस्था सेवा-उद्योग पर आधारित है। यहाँ का उत्पादन उद्योग पूर्वांचल के लोगों को बेहतर शिक्षा, चिकित्सा और अन्य सुविधायें, जो गांवों की तुलना में उपलब्ध कराता है जिससे गांवों से शहर की ओर पलायन रुकता है। एक बेहतर भौगोलिक स्थिति और उप शहरी पृष्ठभूमि के लिये शहर की अर्थव्यवस्था सेवा में वृद्धि पर निश्चित रूप से टिकी हुई है। | It is very clear the economic system of the area is basically focused on service sector. Accordingly, main professions of major population in the area base on service sector. In addition, clear development can be seen in the industrial sector. People who engage in the agriculture, are in minor population and part-time farmers are more than full-time farmers of that population.
+इसहाक का जन्म होते ही समय बीत जाता है। हालाँकि यह इब्राहीम का दूसरा पुत्र था (अब्राहम का पहला पुत्र हाजिरा के साथ इश्माएल था) यह सारा की पहली और एकमात्र सन्तान थी। | Abraham is known as the patriarch of the Jewish people through Isaac, the son born to him and Sarah in their old age and the patriarch of Islam through his son Ishmael, born to Abraham and his wife’s servant Hagar.
 
-### test_query260 · negative_test_query260_00001 · DIFFERENT
+### test_query1172 · negative_test_query1172_00000 · PARTIAL
 
-Windows 281767 / 1415052 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 40970 passage 1
+Windows 292794 / 1211153 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 3060 passage 0
 
-Different insect subjects despite a shared wing-coupling mechanism.
+Shared Isaac&#x27;s parentage and Ishmael being his older half-brother.
 
 Evaluation | Training
 ---|---
-इन कीटों के लक्षण ये हैं – पक्ष (पंख) झिल्लीमय, प्राय: छोटे और पारदर्शक होते हैं तथा पक्षों का नाड़ीविन्यास (Venation) क्षीण होता है। आगे वाले पंख की तुलना में पीछे वाला पंख बड़ा होता है। पश्चपक्ष अग्रपक्ष के पिछलेवाले किनारे में ठीक-ठीक समा जाता है। अग्रपक्ष का पिछला किनारा मुड़ा रहता है जिसमें पश्चपक्ष के अगले किनारेवालें काँटे (Hamuli) फँस जाते हैं। ये काँटे बहुत ही छोटे तथा एक पंक्ति में होते हैं। कुछ जातियों की नारियाँ | When wings are present they occur only on particular morphs called &quot;alates&quot;, and wingless morphs are said to be &quot;apterous&quot;. The forewing (mesothoracic wing) of the alate in the Aphididae has four to six veins attached to a major vein-like structure that has been interpreted as the combined stems of all the other major wing veins. That structure ends in a stigma, a solid spot on the anterior margin of the forewing. The rear (metathoracic) wings have a similar scheme, but simpler in structure, with no stigma The rear wing however, does bear a hamulus, a small hook that, when in flight, engages the claval fold of the forewing, keeping the wing beats in synchrony.
+इसहाक का जन्म होते ही समय बीत जाता है। हालाँकि यह इब्राहीम का दूसरा पुत्र था (अब्राहम का पहला पुत्र हाजिरा के साथ इश्माएल था) यह सारा की पहली और एकमात्र सन्तान थी। | The biblical patriarch Isaac (or) is recognized as a patriarch, prophet and messenger of God by Muslims. In Islam, he is known as Isḥāq. As in Judaism and Christianity, Islam maintains that Isaac was the son of the patriarch and prophet Abraham from his wife Sarah. Muslims hold Isaac in deep veneration because they believe that both Isaac and his older half-brother Ishmael continued their father&#x27;s spiritual legacy through their subsequent preaching of the message of God after the death of Abraham. Isaac is mentioned in fifteen passages of the Qur&#x27;an. Along with being mentioned several times in the Qur&#x27;an Isaac is held up as one of Islam&#x27;s prophets.
 
-### test_query260 · negative_test_query260_00001 · PARTIAL
+### test_query1172 · negative_test_query1172_00001 · PARTIAL
 
-Windows 281769 / 563634 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14386 passage 3
+Windows 292795 / 425719 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 655 passage 7
 
-Thorax fused to first abdominal segment, narrow waist and ovipositor shared, with distinct life cycle and wing detail.
+Shared the eighth-day circumcision requirement under Abraham&#x27;s covenant with God.
 
 Evaluation | Training
 ---|---
-भोजन चाटता है। वक्ष के अग्र और मध्य खंड का समेकन हो जाता है। उदर प्राय: पतला होकर कमर सा बन जाता है और इसके प्रथम खंड का वक्ष से सदा ही समेकन रहता है। नारियों में अंडरोपक (ovipositor) सदा पाया जाता है, जो काटने तथा छेदने और रक्षक तथा आक्रामक शस्त्र के रूप में डंक मारने का कार्य करता है। इनमें पूर्ण रूतांपरण होता है। डिंभ या तो इल्लियों के आकार के या बिना टाँगोंवाले होते हैं। उदर की टाँगें, जो पूर्वपाद (Proleg) कहलाती हैं, पाँच जोड़ी से | e main body parts, the head, the mesosoma (including the thorax and the first segment of the abdomen) and the metasoma. There is a narrow waist, the petiole, joining the first and second segments of the abdomen. The two pairs of membranous wings are held together by small hooks and the forewings are larger than the hind ones; in some species, the females have no wings. In females there is usually a rigid ovipo
+अपने जन्म के आठवें दिन, इसहाक का खतना किया गया था जैसा कि इब्राहीम के घर के सभी पुरुषों के लिए यहोवा की वाचा के अनुपालन के लिए आवश्यक था। | having circumcised himself.Though secular scholars consider the story to be literary and not historical, circumcision features prominently in the Hebrew Bible. The narrative in Genesis chapter 17 describes the circumcision of Abraham and his relatives and slaves. In the same chapter, Abraham&#x27;s descendants are commanded to circumcise their sons on the eighth day of life as part of a covenant with God.
 
-### test_query267 · negative_test_query267_00000 · PARTIAL
+### test_query1172 · negative_test_query1172_00002 · PARTIAL
 
-Windows 281867 / 1406946 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 38070 passage 2
+Windows 292796 / 599485 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16904 passage 3
 
-Two main islands, southern Caribbean and offshore Venezuela location shared, with different jurisdictions and dimensions.
+Shared Isaac&#x27;s sole inheritance, Abraham&#x27;s distress, and God directing him to fulfill Sarah&#x27;s request.
 
 Evaluation | Training
 ---|---
-त्रिनिदाद (अंग्रेजी: ट्रिनिडाड, स्पैनिश:ट्रिनिटी) कैरेबियाई या केरिबियन सागर में एक द्वीप है। त्रिनिदाद और टोबैगो द्वीप मिलकर एक द्वीप देश का निर्माण करते हैं। इनमे से त्रिनिदाद ज्यादा बडा़ और सघन जनसंख्या वाला द्वीप है। त्रिनिदाद कैरिबियन के सबसे दक्षिणी छोर पर स्थित द्वीप है और वेनेजुएला के पूर्वी तट से सिर्फ 11 किमी (7 मील) दूर है। त्रिनिदाद, पूरे वेस्ट इंडीज का सबसे बड़ा छठे स्थान का द्वीप है। इसका क्षेत्रफल 4769 किमी | Trinidad and Tobago (, , , ), officially the Republic of Trinidad and Tobago, is the southernmost island country in the Caribbean. Consisting of the main islands Trinidad and Tobago and numerous much smaller islands, it is situated off the coast of northeastern Venezuela and south of Grenada. It shares maritime boundaries with Barbados to the east, Grenada to the northwest, Saint Vincent and the Grenadines to the north and Venezuela to the south and west. Trinidad and Tobago is generally considered to be part of the West Indies. The island country&#x27;s capital is Port of Spain, while its largest and most populous city is San Fernando.
+इसहाक के दूध छुड़ाने के बाद सारा ने इश्माएल को उनके साथ खेलते हुए देखा, और अपने पति से आग्रह किया कि वे दासी हाजिरा और उनके बेटे को निकाल दे, ताकि इसहाक इब्राहीम का एकमात्र वारिस हो। इब्राहीम हिचकिचा रहा था, लेकिन भगवान के आदेश पर उन्होंने अपनी पत्नी के अनुरोध को सुना। | She declared that Ishmael would not share in Isaac&#x27;s inheritance. Abraham was greatly distressed by his wife&#x27;s words and sought the advice of his God. God told Abraham not to be distressed but to do as his wife commanded. God reassured Abraham that &quot;in Isaac shall seed be called to thee.&quot; () He also said that Ishmael would make a nation, &quot;because he is thy seed&quot;. () Early the next morning, Abraham brought Hagar and Ishmael out together. He gave her bread and water and sent them away. The two wandered in the wilderness of Beersheba until her bottle of water was completely consumed. In a moment of despair, she burst into tears. After God heard the boy&#x27;s voice, an angel of the Lord confirmed to Hagar that he would become a great nation. A well of water then appeared so that it saved their lives. As the boy grew, he became a skilled archer living in the wilderness of Paran. Eventually his mother found a wife for Ishmael from her home country, the land of Egypt. () Abraham and Isaac At some point in Isaac&#x27;s youth, Abraham was commanded by God to offer his son up as a sacrifice in the
 
-### test_query267 · negative_test_query267_00000 · PARTIAL
+### test_query1172 · negative_test_query1172_00002 · PARTIAL
 
-Windows 281867 / 477341 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5974 passage 13
+Windows 292796 / 599479 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16904 passage 0
 
-Trinidad and Tobago are constituent islands and Trinidad is 11 km from Venezuela, with distinct coordinate and size details.
+Shared the weaning occasion, Ishmael&#x27;s interaction with Isaac, and Sarah&#x27;s demand for expulsion.
 
 Evaluation | Training
 ---|---
-त्रिनिदाद (अंग्रेजी: ट्रिनिडाड, स्पैनिश:ट्रिनिटी) कैरेबियाई या केरिबियन सागर में एक द्वीप है। त्रिनिदाद और टोबैगो द्वीप मिलकर एक द्वीप देश का निर्माण करते हैं। इनमे से त्रिनिदाद ज्यादा बडा़ और सघन जनसंख्या वाला द्वीप है। त्रिनिदाद कैरिबियन के सबसे दक्षिणी छोर पर स्थित द्वीप है और वेनेजुएला के पूर्वी तट से सिर्फ 11 किमी (7 मील) दूर है। त्रिनिदाद, पूरे वेस्ट इंडीज का सबसे बड़ा छठे स्थान का द्वीप है। इसका क्षेत्रफल 4769 किमी | 2&#x27; and 11° 12&#x27; N latitude and 60° 30&#x27; and 61° 56&#x27; W longitude. At the closest point, Trinidad is just 11 km from Venezuelan territory. Covering an area of 5128 km2, the country consists of the two main islands, Trinidad and Tob
+इसहाक के दूध छुड़ाने के बाद सारा ने इश्माएल को उनके साथ खेलते हुए देखा, और अपने पति से आग्रह किया कि वे दासी हाजिरा और उनके बेटे को निकाल दे, ताकि इसहाक इब्राहीम का एकमात्र वारिस हो। इब्राहीम हिचकिचा रहा था, लेकिन भगवान के आदेश पर उन्होंने अपनी पत्नी के अनुरोध को सुना। | ba and called upon &quot;the name of the , the everlasting God.&quot; () Birth of Isaac As had been prophesied in Mamre the previous year (), Sarah became pregnant and bore a son to Abraham, on the first anniversary of the covenant of circumcision. Abraham was &quot;an hundred years old&quot;, when his son whom he named Isaac was born; and he circumcised him when he was eight days old. () For Sarah, the thought of giving birth and nursing a child, at such an old age, also brought her much laughter, as she declared, &quot;God hath made me to laugh, so that all that hear will laugh with me.&quot; () Isaac continued to grow and on the day he was weaned, Abraham held a great feast to honor the occasion. During the celebration, however, Sarah found Ishmael mocking; an observation that would begin to clarify the birthright of Isaac. () Abraham and Ishmael Ishmael was fourteen years old when Abraham&#x27;s son Isaac was born to a different mother, Sarah. Sarah had finally borne her own child, even though she had passed her child bearing period. When she found Ishmael teasing Isaac, Sarah told Abraham to send both
 
-### test_query267 · negative_test_query267_00000 · PARTIAL
+### test_query1172 · negative_test_query1172_00002 · PARTIAL
 
-Windows 281867 / 477330 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5974 passage 8
+Windows 292796 / 599494 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16904 passage 7
 
-Trinidad&#x27;s proximity to Venezuela, membership with Tobago, larger size and population shared, with differing geography.
+Shared Abraham&#x27;s dilemma when Sarah demanded Hagar and Ishmael&#x27;s expulsion.
 
 Evaluation | Training
 ---|---
-त्रिनिदाद (अंग्रेजी: ट्रिनिडाड, स्पैनिश:ट्रिनिटी) कैरेबियाई या केरिबियन सागर में एक द्वीप है। त्रिनिदाद और टोबैगो द्वीप मिलकर एक द्वीप देश का निर्माण करते हैं। इनमे से त्रिनिदाद ज्यादा बडा़ और सघन जनसंख्या वाला द्वीप है। त्रिनिदाद कैरिबियन के सबसे दक्षिणी छोर पर स्थित द्वीप है और वेनेजुएला के पूर्वी तट से सिर्फ 11 किमी (7 मील) दूर है। त्रिनिदाद, पूरे वेस्ट इंडीज का सबसे बड़ा छठे स्थान का द्वीप है। इसका क्षेत्रफल 4769 किमी | and 60° 30&#x27; and 61° 56&#x27; W longitude. At the closest point, Trinidad is just 11 km from Venezuelan territory. Covering an area of 5128 km2, the country consists of the two main islands, Trinidad and Tobago, and numerous smaller landforms – including Chacachacare, Monos, Huevos, Gaspar Grande (or Gasparee), Little Tobago, and St. Giles Island. Trinidad is 4768 km2 in area (comprising 93.0% of the country&#x27;s total area) with an average length of 80 km and an average width of 59 km. Tobago has an area of about 300 km2, or 5.8% of the country&#x27;s area, is 41 km long and 12 km at its greatest width. Trinidad and Tobago lie on the continental shelf of South America, and is thus geologically considered to lie entirely in South America. The terrain of the islands is a mixture of mountains and plains. The highest point in the country is found on the Northern Range at El Cerro del Aripo, which is 940 m above sea level. As the majority of the population live in the island of Trinidad, this is the location of most major towns and cities. There are four major municipalities in Trinidad:
+इसहाक के दूध छुड़ाने के बाद सारा ने इश्माएल को उनके साथ खेलते हुए देखा, और अपने पति से आग्रह किया कि वे दासी हाजिरा और उनके बेटे को निकाल दे, ताकि इसहाक इब्राहीम का एकमात्र वारिस हो। इब्राहीम हिचकिचा रहा था, लेकिन भगवान के आदेश पर उन्होंने अपनी पत्नी के अनुरोध को सुना। | ft is Abraham about to sacrifice Isaac. George Segal created figural sculptures by molding plastered gauze strips over live models in his 1987 work Abraham&#x27;s Farewell to Ishmael. The human condition was central to his concerns, and Segal used the Old Testament as a source for his imagery. This sculpture depicts the dilemma faced by Abraham when Sarah demanded that he expel Hagar and Ishmael. In the sculpture, the
 
-### test_query267 · negative_test_query267_00000 · PARTIAL
+### test_query1172 · negative_test_query1172_00003 · PARTIAL
 
-Windows 281867 / 477340 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5974 passage 13
+Windows 292797 / 480955 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 1451 passage 14
 
-Trinidad means Trinity and lies 11 km from Venezuela, with different island history and measurements.
+Shared sacrifice narrative, with extra Genesis identification and binding details
 
 Evaluation | Training
 ---|---
-त्रिनिदाद (अंग्रेजी: ट्रिनिडाड, स्पैनिश:ट्रिनिटी) कैरेबियाई या केरिबियन सागर में एक द्वीप है। त्रिनिदाद और टोबैगो द्वीप मिलकर एक द्वीप देश का निर्माण करते हैं। इनमे से त्रिनिदाद ज्यादा बडा़ और सघन जनसंख्या वाला द्वीप है। त्रिनिदाद कैरिबियन के सबसे दक्षिणी छोर पर स्थित द्वीप है और वेनेजुएला के पूर्वी तट से सिर्फ 11 किमी (7 मील) दूर है। त्रिनिदाद, पूरे वेस्ट इंडीज का सबसे बड़ा छठे स्थान का द्वीप है। इसका क्षेत्रफल 4769 किमी | Iere or &quot;Land of the Humming Bird&quot;, derived from the Arawak name for hummingbird, ierèttê or yerettê. However, Boomert claims that neither cairi nor caeri means hummingbird and tukusi or tucuchi does. Others have reported that kairi and iere simply mean island. Christopher Columbus renamed it &quot;La Isla de la Trinidad&quot; (&quot;The Island of the Trinity&quot;), fulfilling a vow made before setting out on his third voyage of exploration. Tobago&#x27;s cigar-like shape may have given it its Spanish name (cabaco, tavaco, tobacco) and possibly its Amerindian names of Aloubaéra (black conch) and Urupaina (big snail),Boomert, Arie. Trinidad, Tobago and the Lower Orinoco Interaction Sphere: An archaeological/ethnohistorical study. Universiteit Leiden, 2000, ISBN 90-90-13632-0 although the English pronunciation is, rhyming with lumbago, sago, and &quot;may go&quot;. Geography Trinidad and Tobago are islands situated between 10° 2&#x27; and 11° 12&#x27; N latitude and 60° 30&#x27; and 61° 56&#x27; W longitude. At the closest point, Trinidad is just 11 km from Venezuelan territory. Covering an area of 5128 km2, the country
+इसहाक की युवावस्था में किसी समय, उनके पिता अब्राहम उन्हें मोरिय्याह पर्वत पर ले गए। परमेश्वर की आज्ञा पर इब्राहीम को एक बलि वेदी बनानी थी और उसपर अपने पुत्र इसहाक की बलि देनी थी। जब उन्होंने अपने बेटे को वेदी से बाँध दिया और उसे मारने के लिए चाकू निकाल लिया, तो आखिरी समय में परमेश्वर के एक दूत ने इब्राहीम को आगे बढ़ने से रोक दिया। इसके बजाय, उसे पास के एक बकरे की बलि देने का निर्देश दिया गया जो झाड़ियों में फंसा हुआ था। | The Binding of Isaac (Hebrew: ע��קֵידַת יִצְחַק ‎ Aqedat Yitzhaq, in Hebrew also simply ``The Binding &#x27;&#x27;, הָע��קֵידָה Ha - Aqedah), is a story from the Hebrew Bible found in Genesis 22. In the biblical narrative, God asks Abraham to sacrifice his son, Isaac, on Moriah. Abraham begins to comply, when a messenger from God interrupts him. Abraham then sees a ram and sacrifices it instead.
 
-### test_query267 · negative_test_query267_00003 · PARTIAL
+### test_query1172 · negative_test_query1172_00003 · PARTIAL
 
-Windows 281872 / 815582 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 2028 passage 11
+Windows 292797 / 804216 · Qwen rank 2 · Bison SAME · `final_mix/train/ctx_mhret.jsonl` line 18 passage 12
 
-Amerindian settlements and Columbus exploring both islands on his third voyage in 1498 shared, with differing colonial history.
+Shared sacrifice narrative, with extra Hebrew title and altar details
 
 Evaluation | Training
 ---|---
-त्रिनिदाद और टोबैगो द्वीपों का इतिहास अमरीकी मूल निवासियों की बस्तियों के साथ शुरू होता है। दोनों द्वीपों से क्रिस्टोफर कोलंबस का साक्षातकार अपनी तीसरी यात्रा पर, 1498 की जुलाई में हुआ था। यह नाम भी उसी का दिया हुआ है। 1552 तक यह द्वीप उपेक्षित रहा और स्पेनवालों ने इसपर अधिकार करने की रुचि नहीं दिखाई। | The history of Trinidad and Tobago begins with the settlements of the islands by Amerindians, specifically the Island Carib and Arawak peoples. Both islands were explored by Christopher Columbus on his third voyage in 1498. Trinidad remained in Spanish hands until 1797, but it was largely settled by French colonists. Tobago changed hands between the British, French, Dutch, and Courlanders, but eventually ended up in British hands following the second Treaty of Paris (1814). In 1889 the two islands were incorporated into a single crown colony. Trinidad and Tobago obtained its independence from the British Empire in 1962 and became a republic in 1976.
+इसहाक की युवावस्था में किसी समय, उनके पिता अब्राहम उन्हें मोरिय्याह पर्वत पर ले गए। परमेश्वर की आज्ञा पर इब्राहीम को एक बलि वेदी बनानी थी और उसपर अपने पुत्र इसहाक की बलि देनी थी। जब उन्होंने अपने बेटे को वेदी से बाँध दिया और उसे मारने के लिए चाकू निकाल लिया, तो आखिरी समय में परमेश्वर के एक दूत ने इब्राहीम को आगे बढ़ने से रोक दिया। इसके बजाय, उसे पास के एक बकरे की बलि देने का निर्देश दिया गया जो झाड़ियों में फंसा हुआ था। | The Binding of Isaac (Hebrew: עֲקֵידַת יִצְחַק ‎ Aqedat Yitzhaq, in Hebrew also simply ``The Binding &#x27;&#x27;, הָעֲקֵידָה Ha - Aqedah), is a story from the Hebrew Bible found in Genesis 22. In the biblical narrative, God asks Abraham to sacrifice his son, Isaac, on Moriah. Abraham begins to comply, when a messenger from God interrupts him. Abraham then sees a ram and sacrifices it instead.
 
-### test_query267 · negative_test_query267_00003 · PARTIAL
+### test_query1172 · negative_test_query1172_00003 · PARTIAL
 
-Windows 281872 / 1540472 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 11947 passage 6
+Windows 292797 / 599486 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16904 passage 3
 
-Indigenous inhabitants and Columbus third voyage July 1498 shared, with differing later colonial details.
+Shared the command to sacrifice Isaac in Moriah and Abraham taking him there.
 
 Evaluation | Training
 ---|---
-त्रिनिदाद और टोबैगो द्वीपों का इतिहास अमरीकी मूल निवासियों की बस्तियों के साथ शुरू होता है। दोनों द्वीपों से क्रिस्टोफर कोलंबस का साक्षातकार अपनी तीसरी यात्रा पर, 1498 की जुलाई में हुआ था। यह नाम भी उसी का दिया हुआ है। 1552 तक यह द्वीप उपेक्षित रहा और स्पेनवालों ने इसपर अधिकार करने की रुचि नहीं दिखाई। | Caribs and Arawaks lived in Trinidad long before Christopher Columbus encountered the islands on his third voyage on 31 July 1498. The island remained Spanish until 1797, but it was settled mostly by French colonists from the French Caribbean, especially Martinique. In 1889 the two islands became a single British crown colony. Trinidad and Tobago was granted self-governance in 1958 and independence from the United Kingdom in August 1962, and it became a republic in August 1976.
+इसहाक की युवावस्था में किसी समय, उनके पिता अब्राहम उन्हें मोरिय्याह पर्वत पर ले गए। परमेश्वर की आज्ञा पर इब्राहीम को एक बलि वेदी बनानी थी और उसपर अपने पुत्र इसहाक की बलि देनी थी। जब उन्होंने अपने बेटे को वेदी से बाँध दिया और उसे मारने के लिए चाकू निकाल लिया, तो आखिरी समय में परमेश्वर के एक दूत ने इब्राहीम को आगे बढ़ने से रोक दिया। इसके बजाय, उसे पास के एक बकरे की बलि देने का निर्देश दिया गया जो झाड़ियों में फंसा हुआ था। | for Ishmael from her home country, the land of Egypt. () Abraham and Isaac At some point in Isaac&#x27;s youth, Abraham was commanded by God to offer his son up as a sacrifice in the land of Moriah. The patriarch traveled three days until he came to the mount that God told him of. He commanded the servants to remain while he and Isaac proceeded alone into the mount. Isaac carried the wood upon which he would be sacrificed. Along the way, Isaac asked his father where
 
-### test_query267 · negative_test_query267_00003 · PARTIAL
+### test_query1172 · negative_test_query1172_00003 · PARTIAL
 
-Windows 281872 / 1406947 · Qwen rank 5 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 38070 passage 4
+Windows 292797 / 599495 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16904 passage 8
 
-Indigenous Trinidad before Columbus arrived in 1498 and subsequent Spanish control shared, with wider later history.
+Shared the angel stopping Abraham and the animal in the thicket sacrificed instead.
 
 Evaluation | Training
 ---|---
-त्रिनिदाद और टोबैगो द्वीपों का इतिहास अमरीकी मूल निवासियों की बस्तियों के साथ शुरू होता है। दोनों द्वीपों से क्रिस्टोफर कोलंबस का साक्षातकार अपनी तीसरी यात्रा पर, 1498 की जुलाई में हुआ था। यह नाम भी उसी का दिया हुआ है। 1552 तक यह द्वीप उपेक्षित रहा और स्पेनवालों ने इसपर अधिकार करने की रुचि नहीं दिखाई। | The island of Trinidad was inhabited for centuries by Indigenous peoples before becoming a colony in the Spanish Empire, following the arrival of Christopher Columbus, in 1498. Spanish governor José María Chacón surrendered the island to a British fleet under the command of Sir Ralph Abercromby in 1797. Trinidad and Tobago were ceded to Britain in 1802 under the Treaty of Amiens as separate states and unified in 1889. Trinidad and Tobago obtained independence in 1962, becoming a republic in 1976.
+इसहाक की युवावस्था में किसी समय, उनके पिता अब्राहम उन्हें मोरिय्याह पर्वत पर ले गए। परमेश्वर की आज्ञा पर इब्राहीम को एक बलि वेदी बनानी थी और उसपर अपने पुत्र इसहाक की बलि देनी थी। जब उन्होंने अपने बेटे को वेदी से बाँध दिया और उसे मारने के लिए चाकू निकाल लिया, तो आखिरी समय में परमेश्वर के एक दूत ने इब्राहीम को आगे बढ़ने से रोक दिया। इसके बजाय, उसे पास के एक बकरे की बलि देने का निर्देश दिया गया जो झाड़ियों में फंसा हुआ था। | three days until he came to the mount that God told him of. He commanded the servants to remain while he and Isaac proceeded alone into the mount. Isaac carried the wood upon which he would be sacrificed. Along the way, Isaac asked his father where the animal for the burnt offering was, to which Abraham replied &quot;God will provide himself a lamb for a burnt offering&quot;. Just as Abraham was about to sacrifice his son, he was interrupted by the angel of the , and he saw behind him a &quot;ram caught in a thicket by his horns&quot;, which he sacrificed instead of his son. For his obedience he received another promise of numerous descendants and abundant prosperity. After this event, Abraham went to Beersheba. () Later years Sarah died, and Abraham buried her in the Cave of the Patriarchs (the &quot;cave of Machpelah&quot;), near Hebron which he had purchased along with the adjoining field from Ephron the Hittite. () After the death of Sarah, Abraham took another wife, a concubine named Keturah, by whom he had six sons: Zimran, Jokshan, Medan, Midian, Ishbak, and Shuah. () According to the Bible, reflecting
 
-### test_query267 · negative_test_query267_00004 · PARTIAL
+### test_query1172 · negative_test_query1172_00003 · PARTIAL
 
-Windows 281874 / 424635 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 365 passage 7
+Windows 292797 / 623270 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 944 passage 12
 
-Spanish Trinidad was ceded to Britain in 1802 and independent in 1962, with different colonization and Tobago details.
+Shared command, mountain, altar, knife, angel, and substituted ram.
 
 Evaluation | Training
 ---|---
-रिणाम यह हुआ कि बहुत से लोग, विशेषतया फ्रांसीसी, वहाँ पहुँचे और द्वीप नाममात्र को स्पेन का रह गया। 1802 में ट्रिनिडैड अंग्रेजों के अधिकार में आ गया और स्वतंत्र होने तक (31 अगस्त 1962 तक) वे ही उसके अधिकारी बने रहे। | The island of Trinidad was a Spanish colony from the arrival of Christopher Columbus in 1498 until the capitulation of the Spanish Governor, Don José María Chacón, with the arrival of a British fleet of 18 warships on 18 February 1797. During the same period, the island of Tobago changed hands among Spanish, British, French, Dutch and Courlander colonizers, more times than any other island in the Caribbean. Trinidad and Tobago (remaining separate until 1889) were ceded to Britain in 1802 under the Treaty of Amiens. The country Trinidad and Tobago obtained independence in 1962, becoming a republic in 1976.
+इसहाक की युवावस्था में किसी समय, उनके पिता अब्राहम उन्हें मोरिय्याह पर्वत पर ले गए। परमेश्वर की आज्ञा पर इब्राहीम को एक बलि वेदी बनानी थी और उसपर अपने पुत्र इसहाक की बलि देनी थी। जब उन्होंने अपने बेटे को वेदी से बाँध दिया और उसे मारने के लिए चाकू निकाल लिया, तो आखिरी समय में परमेश्वर के एक दूत ने इब्राहीम को आगे बढ़ने से रोक दिया। इसके बजाय, उसे पास के एक बकरे की बलि देने का निर्देश दिया गया जो झाड़ियों में फंसा हुआ था। | Assistant: a. God put Abraham to a test. He asked him to sacrifice his (1) &#42;&#42;son Isaac&#42;&#42; in a mountain. b. When Abraham and Isaac reached the mountain, they left their servants and walked up the mountain. Isaac carried the (2) &#42;&#42;wood&#42;&#42; and Abraham carried the fire and the (3) &#42;&#42;knife&#42;&#42;. c. Isaac wondered where the (4) &#42;&#42;lamb&#42;&#42; for the sacrifice was. d. Abraham built an (5) &#42;&#42;altar&#42;&#42; and he asked Isaac to lay on it. e. When Abraham was about to sacrifice Isaac, an (6) &#42;&#42;angel&#42;&#42; appeared and asked him not to hurt Isaac. At last, a (7) &#42;&#42;ram&#42;&#42; was sacrificed. f. Abraham was very loyal and obedient to God. He was willing to sacrifice (8) &#42;&#42;his only son&#42;&#42; for God. g. Abraham chose Rebecca to be Isaac&#x27;s wife as she was beautiful and (9) &#42;&#42;kindhearted&#42;&#42;. h. Rebecca&#x27;s father and brother were more than happy about the marriage as they …
 
-### test_query267 · negative_test_query267_00004 · PARTIAL
+### test_query1172 · negative_test_query1172_00005 · PARTIAL
 
-Windows 281874 / 1406947 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 38070 passage 4
+Windows 292801 / 409515 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2376 passage 1
 
-British cession in 1802 and independence in 1962 shared, with distinct French settlement and unification context.
+Shared Jacob&#x27;s acquisition of Esau&#x27;s birthright for lentil stew and their twin relationship.
 
 Evaluation | Training
 ---|---
-रिणाम यह हुआ कि बहुत से लोग, विशेषतया फ्रांसीसी, वहाँ पहुँचे और द्वीप नाममात्र को स्पेन का रह गया। 1802 में ट्रिनिडैड अंग्रेजों के अधिकार में आ गया और स्वतंत्र होने तक (31 अगस्त 1962 तक) वे ही उसके अधिकारी बने रहे। | The island of Trinidad was inhabited for centuries by Indigenous peoples before becoming a colony in the Spanish Empire, following the arrival of Christopher Columbus, in 1498. Spanish governor José María Chacón surrendered the island to a British fleet under the command of Sir Ralph Abercromby in 1797. Trinidad and Tobago were ceded to Britain in 1802 under the Treaty of Amiens as separate states and unified in 1889. Trinidad and Tobago obtained independence in 1962, becoming a republic in 1976.
+ूब इसहाक का प्राथमिक उत्तराधिकारी बन गया और एसाव एक हीन स्थिति में रह गया। उत्पत्ति २५:२९-३४ के अनुसार एसाव ने पहले अपना पहिलौठे का अधिकार याकूब को &quot;रोटी और दाल की दाल&quot; के लिए बेच दिया था। इसके बाद इसहाक ने याकूब को मेसोपोटामिया में अपने मामा के घर की एक पत्नी लेने के लिए भेजा। २० साल तक अपने चाचा लाबान के लिए काम करने के बाद याकूब घर लौट आया। उन्होंने अपने जुड़वां भाई एसाव के साथ मेल मिलाप किया, फिर उन्होंने और एसाव ने अपने | &quot; that he sold his birthright for. Esau became the progenitor of the Edomites in Seir. Birthright In Genesis, Esau returned to his twin brother Jacob, famished from the fields. He begs Jacob to give him some &quot;red pottage&quot; (a play on his nickname, `Edom, meaning &quot;red&quot;.) This, of course, refers to his unique red hair. Jacob offers Esau a bowl of lentil stew ( nəzîḏ ‘ăḏāšîm) in exchange for Esau&#x27;s birthright ( bə��ōrāh, the right to be recognized as firstborn son with authority over the family), and Esau agrees. Thus Jacob bought/exchanged Esau&#x27;s birthright. This is believed to be the origin of the English phrase &quot;for a mess of pottage&quot;. In , Jacob uses deception, motivated by his mother Rebecca, to lay claim to his blind father Isaac&#x27;s blessing that was inherently due to the firstborn, Esau. In , Rebecca is listening while Isaac speaks to his son Esau. So when Esau goes to the field to hunt for venison to bring home, Rebekah says to her son Jacob, &quot;Behold, I heard thy father speak to thy brother Esau, saying: &#x27;Bring me venison and prepare a savoury food, that
 
-### test_query267 · negative_test_query267_00004 · PARTIAL
+### test_query1172 · negative_test_query1172_00005 · PARTIAL
 
-Windows 281874 / 810893 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 1058 passage 6
+Windows 292800 / 637607 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 2481 passage 0
 
-Trinidad passed from Spain to Britain in 1802 and gained independence in 1962, with different extra chronology.
+Shared Esau as hunter and the original heir, and Jacob&#x27;s disguise and acquisition of the birthright.
 
 Evaluation | Training
 ---|---
-रिणाम यह हुआ कि बहुत से लोग, विशेषतया फ्रांसीसी, वहाँ पहुँचे और द्वीप नाममात्र को स्पेन का रह गया। 1802 में ट्रिनिडैड अंग्रेजों के अधिकार में आ गया और स्वतंत्र होने तक (31 अगस्त 1962 तक) वे ही उसके अधिकारी बने रहे। | The island of Trinidad was a Spanish colony from the arrival of Christopher Columbus in 1498 until Spanish governor Don José María Chacón surrendered the island to a British fleet under the command of Sir Ralph Abercromby in 1797. During the same period, the island of Tobago changed hands among Spanish, British, French, Dutch and Courlander colonizers more times than any other island in the Caribbean. Trinidad and Tobago were ceded to Britain in 1802 under the Treaty of Amiens as separate states and unified in 1889. Trinidad and Tobago obtained independence in 1962 and became a republic in 1976.
+इसहाक बूढ़ा हो गया और अन्धा हो गया। उन्होंने अपने पुत्र एसाव को बुलाया और उसे निर्देश दिया कि इसहाक का आशीर्वाद प्राप्त करने के लिए वे उनके लिए अहेर का मांस ले आए। जब एसाव शिकार कर रहा था, तब याकूब ने अपनी माँ की सलाह को सुनने के बाद अपने अंधे पिता को एसाव के रूप में गलत तरीके से पेश करके धोखा दिया और इस तरह अपने पिता का आशीर्वाद प्राप्त किया जैसे कि याकूब इसहाक का प्राथमिक उत्तराधिकारी बन गया और एसाव एक हीन स्थिति में रह | User: The following are descriptions about Esau and Jacob. Put the ones about Esau under no.1 to 5; and the ones about Jacob under no. 6 to 10. Put only the letter in the space provided. a. was Rebecca&#x27;s favourite. b. was furious and wanted to kill his brother. c. was the older twin. d. got the birthright at last. e. was a shepherd. f. was in disguise and tricked his father. g. was a skilful hunter. h. was Isaac&#x27;s favourite. i. should be the one inheriting Isaac&#x27;s property originally. j. was the younger twin.
 
-### test_query267 · negative_test_query267_00004 · PARTIAL
+### test_query1174 · negative_test_query1174_00002 · PARTIAL
 
-Windows 281874 / 815582 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 2028 passage 11
+Windows 292817 / 1256167 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 13308 passage 2
 
-French settlement under Spanish rule and 1962 independence shared, with different dates and treatment of British rule.
+Shared Alamgir II&#x27;s murder arranged by his vizier.
 
 Evaluation | Training
 ---|---
-रिणाम यह हुआ कि बहुत से लोग, विशेषतया फ्रांसीसी, वहाँ पहुँचे और द्वीप नाममात्र को स्पेन का रह गया। 1802 में ट्रिनिडैड अंग्रेजों के अधिकार में आ गया और स्वतंत्र होने तक (31 अगस्त 1962 तक) वे ही उसके अधिकारी बने रहे। | The history of Trinidad and Tobago begins with the settlements of the islands by Amerindians, specifically the Island Carib and Arawak peoples. Both islands were explored by Christopher Columbus on his third voyage in 1498. Trinidad remained in Spanish hands until 1797, but it was largely settled by French colonists. Tobago changed hands between the British, French, Dutch, and Courlanders, but eventually ended up in British hands following the second Treaty of Paris (1814). In 1889 the two islands were incorporated into a single crown colony. Trinidad and Tobago obtained its independence from the British Empire in 1962 and became a republic in 1976.
+1759 में हद हो गई जब वजीर ने अपने बादशाह आलमगीर को एक फ़क़ीर के हाथों मरवा दिया। बदनसीब आलमगीर की लाश लालकिले की खिड़की से यमुना नदी के किनारे फेंक दी। जहां हिंदुस्तान के शहंशाह की लाश बिल्कुल नंगी पड़ी रही, बाद में उसे अपने बाप-दादा हुमायूं के मकबरे में दफना दिया गया। | sion, which caused great trouble for the Mughal Empire, already weak with no strong ruler. Relations between Alamgir II and his usurping vizier, Imad-ul-Mulk had now deteriorated. He was murdered by Imad-ul-Mulk. Alamgir II&#x27;s son Ali Gauhar escaped persecution from Delhi, while Shah Jahan III was placed on the throne.
 
-### test_query267 · negative_test_query267_00004 · PARTIAL
+### test_query1174 · negative_test_query1174_00005 · PARTIAL
 
-Windows 281874 / 1540472 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 11947 passage 6
+Windows 292820 / 798579 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 14181 passage 0
 
-French settlement in Spanish Trinidad and British independence in 1962 shared, with different colonial history.
+Shared Shah Alam granting the Company Bengal, Bihar and Orissa revenue rights after Buxar.
 
 Evaluation | Training
 ---|---
-रिणाम यह हुआ कि बहुत से लोग, विशेषतया फ्रांसीसी, वहाँ पहुँचे और द्वीप नाममात्र को स्पेन का रह गया। 1802 में ट्रिनिडैड अंग्रेजों के अधिकार में आ गया और स्वतंत्र होने तक (31 अगस्त 1962 तक) वे ही उसके अधिकारी बने रहे। | Caribs and Arawaks lived in Trinidad long before Christopher Columbus encountered the islands on his third voyage on 31 July 1498. The island remained Spanish until 1797, but it was settled mostly by French colonists from the French Caribbean, especially Martinique. In 1889 the two islands became a single British crown colony. Trinidad and Tobago was granted self-governance in 1958 and independence from the United Kingdom in August 1962, and it became a republic in August 1976.
+1764 में बक्सर की जंग में हारने के बाद मजबूर होकर बंगाल,बिहार और उड़ीसा की दीवानी अंग्रेजों को दे दी ,अंग्रेज शाह आलम की बहुत बेइज्जती करते थे फिर भी उसे बादशाह मानते । | The Treaty of Allahabad was signed on 12 August 1765, between the Mughal Emperor Shah Alam II, son of the late Emperor Alamgir II, and Robert, Lord Clive, of the East India Company, as a result of the Battle of Buxar of 22 October 1764. The Treaty marks the political and constitutional involvement and the beginning of British rule in India. Based on the terms of the agreement, Alam granted the East India Company &quot;Diwani rights&quot;, or the right to collect taxes on behalf of the Emperor from the eastern province of Bengal-Bihar-Orissa. Thus East India Company got appointed as the imperial tax collector for the Eastern province (Bengal-Bihar-Orissa). These rights allowed the Company to collect revenue directly from the people of Bengal, Bihar and Orissa. In return, the Company paid an annual tribute of twenty-six lakhs of rupees (equal to 260,000 pounds sterling) while securing for Shah Alam II the districts of Kora and Allahabad. The tribute money paid to the emperor was for the maintenance of the Emperor&#x27;s court in Allahabad. The accord also dictated that Shah Alam be restored to the
 
-### test_query267 · negative_test_query267_00007 · PARTIAL
+### test_query1174 · negative_test_query1174_00005 · PARTIAL
 
-Windows 281878 / 815582 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 2028 passage 11
+Windows 292820 / 424431 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 308 passage 4
 
-Tobago came under Britain in 1814 and united with Trinidad before joint independence, with differing merger year.
+Shared defeat at Buxar in 1764 and the ensuing grant of diwani to the British.
 
 Evaluation | Training
 ---|---
-समीपस्थ द्वीप टोबैगो में सबसे पहले अंग्रेज 1616 में बसने के लिए पहुँचे, किंतु वहाँ के &quot;इंडियनों&quot; ने उन्हें वहाँ नहीं रहने दिया। अगले 200 वर्षों तक वहाँ अनेक जगहों से लोग आते जाते रहे। अंततोगत्वा 1814 में वहाँ अंग्रेजों का अधिकार हो गया, जो लगभग 150 वर्ष तक बना रहा। इस समय तक टोबैगो पृथक् उपनिवेश के रूप में शासित था, 1888 में ट्रिनिडैड के साथ इसे मिला दिया गया। दोनों साथ ही साथ एक राष्ट्र के रूप में स्वतंत्र हुए। | The history of Trinidad and Tobago begins with the settlements of the islands by Amerindians, specifically the Island Carib and Arawak peoples. Both islands were explored by Christopher Columbus on his third voyage in 1498. Trinidad remained in Spanish hands until 1797, but it was largely settled by French colonists. Tobago changed hands between the British, French, Dutch, and Courlanders, but eventually ended up in British hands following the second Treaty of Paris (1814). In 1889 the two islands were incorporated into a single crown colony. Trinidad and Tobago obtained its independence from the British Empire in 1962 and became a republic in 1976.
+1764 में बक्सर की जंग में हारने के बाद मजबूर होकर बंगाल,बिहार और उड़ीसा की दीवानी अंग्रेजों को दे दी ,अंग्रेज शाह आलम की बहुत बेइज्जती करते थे फिर भी उसे बादशाह मानते । | In the 17th century, the English East India Company had been given a grant of the town of Calcutta by the Mughal Prince Shah Shuja. At this time the Company was effectively another tributary power of the Mughal. During the following century, the company obtained sole trading rights for the province and went on to become the dominant power in Bengal. In 1757, at the Battle of Plassey, the British defeated the nawab Siraj Ud Daulah and plundered the Bengali treasury. In 1764 their military control was reaffirmed at Buxar. The subsequent treaty gained them the diwani, that is, taxation rights; the Company thereby became the de facto ruler of Bengal.
 
-### test_query269 · negative_test_query269_00002 · PARTIAL
+### test_query1175 · negative_test_query1175_00000 · PARTIAL
 
-Windows 281891 / 629645 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 1644 passage 10
+Windows 292823 / 802181 · Qwen rank 1 · Bison SAME · `final_mix/train/ctx_hpq.jsonl` line 14717 passage 1
 
-Personal autonomy and broad liberties apply until harm to others, with distinct examples and rights framework.
+Shared film credits and origins, with different genre wording and English percentage
 
 Evaluation | Training
 ---|---
- आज़ादी:- शारीरिक, मानसिक, धार्मिक रूहानी, राजनीतिक व आर्थिक आज़ादी, उस समय तक जब तक कि यह दूसरों को नुकसान ना पहुंचाने लगे। | Assistant: The right to individual autonomy and liberty refers to the fundamental freedom and independence of an individual to make choices and decisions about their own life, free from interference, coercion, or control by others or the government. It recognizes the inherent dignity and worth of each person and their right to determine their own beliefs, values, lifestyle, and personal choices, as long as they do not harm others or infringe upon their rights. This right encompasses various aspects of one&#x27;s life, including personal relationships, privacy, body autonomy, freedom of thought and expression, and the pursuit of happiness and personal fulfillment. It is often considered a cornerstone of human rights and democratic societies, promoting self-governance and respecting the diverse and unique identities and preferences of individuals.
+स्नोपीयर्सर (कोरियाई: 설국열차)एक 2013 की साइंस फिक्शन एक्शन फिल्म है, जो जैक्स लोब, बेंजामिन लेग्रैंड और जीन-मार्क रोशेट द्वारा फ्रेंच ग्राफिक उपन्यास ले ट्रांसपेरेसिनेज पर आधारित है। यह फिल्म बोंग जून-हो द्वारा निर्देशित की गई थी और बोंग और केली मास्टर्सन द्वारा लिखित थी। एक दक्षिण कोरियाई-चेक सह-उत्पादन, फिल्म बोंग की अंग्रेजी भाषा की पहली फिल्म है; फिल्म का लगभग 85% संवाद अंग्रेजी में है। | Snowpiercer (Hangul: 설국열차 ; Hanja: 雪國列車 ; RR: &quot;Seolgungnyeolcha &quot; ) is a 2013 English-language South Korean-Czech science fiction thriller film based on the French graphic novel &quot;Le Transperceneige&quot; by Jacques Lob, Benjamin Legrand and Jean-Marc Rochette. The film is directed by Bong Joon-ho, and written by Bong and Kelly Masterson. The film marks Bong&#x27;s English-language debut; approximately 80% of the film was shot in English.
 
-### test_query270 · negative_test_query270_00000 · PARTIAL
+### test_query1175 · negative_test_query1175_00000 · PARTIAL
 
-Windows 281898 / 866257 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 5195 passage 15
+Windows 292823 / 502357 · Qwen rank 2 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 8037 passage 2
 
-Blackjack victory conditional on dealer lacking blackjack shared, with different gameplay and side bet details.
+Shared film credits and origins, with different genre wording and English percentage
 
 Evaluation | Training
 ---|---
-आम तौर पर, अधिकतम संभावित हैण्ड एक &quot;ब्लैकजैक&quot; या &quot;नैच्यूरल&quot; है, जिसका मतलब कुल 21 मानों वाला एक आरंभिक दो कार्ड (एक इक्का और एक 10 मान वाला कार्ड) है। जिस खिलाड़ी को ब्लैकजैक बांटा जाता है वह अपने आप जीत जाता है, अगर डीलर के पास भी ब्लैकजैक न हो, इस मामले में हैण्ड एक &quot;पुश&quot; (टाई) होता है। जब डीलर का अपकार्ड एक इक्का होता है, तो खिलाड़ी को अलग से दांव लगाने की अनुमति दी जाती है जिसे &quot;इंश्योरेंस&quot; कहते हैं, जो कथित तौर पर जोखिम की रक्षा | Once all the players have completed their hands, it is the dealer&#x27;s turn. The dealer hand will not be completed if all players have either busted or received Blackjacks. The dealer must hit until the cards total 17 or more points. (At most tables the dealer also hits on a ``soft &#x27;&#x27;17, i.e. a hand containing an ace and one or more other cards totaling six.) Players win by not busting and having a total higher than the dealer, or getting a blackjack without the dealer getting a blackjack. If the player and dealer have the same total (not counting blackjacks), this is called a`` push&#x27;&#x27;, and the player typically does not win or lose money on that hand. Otherwise, the dealer wins.
+स्नोपीयर्सर (कोरियाई: 설국열차)एक 2013 की साइंस फिक्शन एक्शन फिल्म है, जो जैक्स लोब, बेंजामिन लेग्रैंड और जीन-मार्क रोशेट द्वारा फ्रेंच ग्राफिक उपन्यास ले ट्रांसपेरेसिनेज पर आधारित है। यह फिल्म बोंग जून-हो द्वारा निर्देशित की गई थी और बोंग और केली मास्टर्सन द्वारा लिखित थी। एक दक्षिण कोरियाई-चेक सह-उत्पादन, फिल्म बोंग की अंग्रेजी भाषा की पहली फिल्म है; फिल्म का लगभग 85% संवाद अंग्रेजी में है। | Snowpiercer (Hangul: 설국열차 ; Hanja: 雪國列車 ; RR: &quot;Seolgungnyeolcha &quot; ) is a 2013 English-language South Korean-Czech science fiction thriller film based on the French graphic novel &quot;Le Transperceneige&quot; by Jacques Lob, Benjamin Legrand and Jean-Marc Rochette. The film is directed by Bong Joon-ho, and written by Bong and Kelly Masterson. The film marks Bong&#x27;s English-language debut; approximately 80% of the film was shot in English.
 
-### test_query270 · negative_test_query270_00000 · PARTIAL
+### test_query1175 · negative_test_query1175_00000 · PARTIAL
 
-Windows 281898 / 841775 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 3031 passage 7
+Windows 292823 / 502356 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 8037 passage 1
 
-Blackjack wins unless dealer also has one, with distinct card, push and insurance details versus dealer rules.
+Shared Snowpiercer as Bong Joon Ho&#x27;s 2013 English-language science fiction debut.
 
 Evaluation | Training
 ---|---
-आम तौर पर, अधिकतम संभावित हैण्ड एक &quot;ब्लैकजैक&quot; या &quot;नैच्यूरल&quot; है, जिसका मतलब कुल 21 मानों वाला एक आरंभिक दो कार्ड (एक इक्का और एक 10 मान वाला कार्ड) है। जिस खिलाड़ी को ब्लैकजैक बांटा जाता है वह अपने आप जीत जाता है, अगर डीलर के पास भी ब्लैकजैक न हो, इस मामले में हैण्ड एक &quot;पुश&quot; (टाई) होता है। जब डीलर का अपकार्ड एक इक्का होता है, तो खिलाड़ी को अलग से दांव लगाने की अनुमति दी जाती है जिसे &quot;इंश्योरेंस&quot; कहते हैं, जो कथित तौर पर जोखिम की रक्षा | Once all the players have completed their hands, it is the dealer&#x27;s turn. The dealer hand will not be completed if all players have either busted or received Blackjacks. The dealer then reveals the hidden card and must hit until the cards total 17 or more points. (At most tables the dealer also hits on a ``soft &#x27;&#x27;17, i.e. a hand containing an ace and one or more other cards totaling six.) Players win by not busting and having a total higher than the dealer, or not busting and having the dealer bust, or getting a blackjack without the dealer getting a blackjack. If the player and dealer have the same total (not counting blackjacks), this is called a`` push&#x27;&#x27;, and the player typically does not win or lose money on that hand. Otherwise, the dealer wins.
+स्नोपीयर्सर (कोरियाई: 설국열차)एक 2013 की साइंस फिक्शन एक्शन फिल्म है, जो जैक्स लोब, बेंजामिन लेग्रैंड और जीन-मार्क रोशेट द्वारा फ्रेंच ग्राफिक उपन्यास ले ट्रांसपेरेसिनेज पर आधारित है। यह फिल्म बोंग जून-हो द्वारा निर्देशित की गई थी और बोंग और केली मास्टर्सन द्वारा लिखित थी। एक दक्षिण कोरियाई-चेक सह-उत्पादन, फिल्म बोंग की अंग्रेजी भाषा की पहली फिल्म है; फिल्म का लगभग 85% संवाद अंग्रेजी में है। | Bong Joon Ho (, ] ; born September 14, 1969) is a South Korean film director and screenwriter. His films include South Korean hits &quot;Memories of Murder&quot; (2003), based on a true-life serial murder case, monster movie &quot;The Host&quot; (2006), and his first English-language film, science fiction adventure &quot;Snowpiercer&quot; (2013). His latest film is &quot;Okja&quot; (2017), a South Korean-American film, which competed for the &quot;Palme d&#x27;Or&quot; in the main competition section at the 2017 Cannes Film Festival. &quot;Okja&quot; was subsequently released by Netflix on June 28, 2017.
 
-### test_query272 · negative_test_query272_00000 · PARTIAL
+### test_query1176 · negative_test_query1176_00000 · PARTIAL
 
-Windows 281917 / 1178545 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 9219 passage 9
+Windows 292835 / 1595748 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 20849 passage 14
 
-Unpredictable panic and fear of dying and heart-like symptoms shared, with different intensity and experience descriptions.
+Shared Pantnagar Airport as the nearest facility and its location between Haldwani and Rudrapur.
 
 Evaluation | Training
 ---|---
-संत्रास कभी भी उभर सकता है। बिना किसी पूर्व कारण अथवा तालमेल के व्यक्ति का अंतःकरण अचानक भय से भर जाता है। व्यक्ति की चेतना पर अनजाने ही आतंक और गहरी आशंका का दौरा छा जाता है। जी मिचलाने लगता है, खुद पर बस नहीं रहता, कुछ लोगों को तो ऐसा भी लगता है जैसे वे पगला गए हों या फिर बस मौत सिर पर खड़ी है। प्रतिवर्ष दुनिया भर में लाखों लोग इस तरह के अनुभवों से गुजरते हैं। बहुतों को तो ऐसा लगता है कि उन्हें दिल का दौरा पड़ गया है और वे | En mi caso había tenido ansiedad anteriormente, lo típico que todos hemos sentido en algún momento de nuestras vidas. Un ataque de ansiedad es peor que la ansiedad y se podría resumir en un pico de ansiedad concentrado: opresión en el pecho, dificultad por respirar, sensación de mareo y desvanecimiento, taquicardias, sudores,… Un ataque de pánico es, literalmente, la sensación que vas a morir. Es un ataque de ansiedad multiplicado por veinte y, al ser impredecible, te genera un estado de tensión y miedo interior continuo. Pero tranquil/a nadie muere por un ataque de pánico, simplemente tu cuerpo te está diciendo que se encuentra desbordado por todo lo que te ha pasado en los últimos tiempos. Mareos
+निकटतम हवाई अड्डा रुद्रपुर व हल्द्वानी के मध्य में स्थित पंतनगर विमानक्षेत्र है। यह सड़क द्वारा लगभग 175 से 200 किलोमीटर की दूरी पर पंतनगर में ही है। जहॉ से सुविधानुसार टैक्सी अथवा कार से पहुंचा जाता है। | Pantnagar Airport is a domestic airport serving Pantnagar and its adjoining regions, located in the Udham Singh Nagar district in of Uttarakhand, India. It is operated by the Airports Authority of India. It is the nearest airport to the Kumaon division and is located in the middle of Haldwani and Rudrapur, the two largest cities of Kumaon. It is 26 km from Haldwani and from the Kumaon hill stations of Nainital (65 km), Bhimtal (50 km), Ranikhet (110 km) and Almora (120 km), Bareilly (65 km) and the Jim Corbett National Park (120 km).
 
-### test_query272 · negative_test_query272_00000 · PARTIAL
+### test_query118 · negative_test_query118_00000 · PARTIAL
 
-Windows 281917 / 1382426 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 29840 passage 14
+Windows 280084 / 612387 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17872 passage 1
 
-Panic brings fear of dying or insanity and nausea and cardiac symptoms, with different theoretical and symptom detail.
+Marathon distance, 42 m tolerance and allowance per kilometre shared, with different standards history.
 
 Evaluation | Training
 ---|---
-संत्रास कभी भी उभर सकता है। बिना किसी पूर्व कारण अथवा तालमेल के व्यक्ति का अंतःकरण अचानक भय से भर जाता है। व्यक्ति की चेतना पर अनजाने ही आतंक और गहरी आशंका का दौरा छा जाता है। जी मिचलाने लगता है, खुद पर बस नहीं रहता, कुछ लोगों को तो ऐसा भी लगता है जैसे वे पगला गए हों या फिर बस मौत सिर पर खड़ी है। प्रतिवर्ष दुनिया भर में लाखों लोग इस तरह के अनुभवों से गुजरते हैं। बहुतों को तो ऐसा लगता है कि उन्हें दिल का दौरा पड़ गया है और वे | ento en el cuerpo. Es un estado que según Freud se caracteriza por: Excitabilidad general: sensación de sobresalto, el cuerpo late, demasiado sensible a estímulos auditivos, el cuerpo tenso Espera angustiosa: sensación “pesimista” de que algo malo va a ocurrir por ej. Miedo intenso a volverse loco ó a morirse Irrupción del Ataque de angustia Este presenta una serie de manifestaciones corporales, las más frecuentes son: - Perturbaciones de la actividad cardíaca: Palpitaciones, arritmias leves, taquicardia - Perturbaciones en la respiración: Disneas (dificultad para respirar), ataques análogos a asma - Ataques de sudor - Ataques de temblores y convulsiones - Vértigo y mareos, sensación de que se mueve el piso, no mantiene la estabilidad, siente que se cae - Diarreas en forma de ataques - Parestesias: Siente que partes del cuerpo están dormidas, hormigueo - Pavor nocturno - Sensación de náuseas, vómitos, no poder tragar.
+42.195 किमी और 26 मील 385 गज़ की दूरी में सिर्फ़ आधे इंच का फ़र्क है। मानक दूरी और ज़्यादातर इस्तेमाल में ली जानी वाली दूरी (तालिका देखें), 26.22 मील में दो मीटर या 6.6 फ़ुट से ज़्यादा है। आईएएफ़ द्वारा किसी मैराथन दौड़ की पुष्टि तभी होती है जब उसकी दूरी 42.195 किमी से कम न हो और लंबाई की अनिश्चितता 42 मीटर (अर्थात् 0.1%) से कम होनी चाहिए। आईएएफ़-प्रमाणित दौड़ के रास्तों को अक्सर एक मीटर प्रति किलोमीटर लंबा किया जाता है ताकि यह सुनिश्चित हो कि वे | miles or 40 kilometres. The organisers decided on a course of 26 miles from the start at Windsor Castle to the royal entrance to the White City Stadium, followed by a lap (586 yards 2 feet; 536 m) of the track, finishing in front of the Royal Box. The course was later altered to use a different entrance to the stadium, followed by a partial lap of 385 yards to the same finish. The modern 42.195 km standard distance for the marathon was set by the International Amateur Athletic Federation (IAAF) in May 1921 directly from the length used at the 1908 Summer Olympics in London. IAAF and world records An official IAAF marathon course is 42.195 km (42 m tolerance only in excess).[http://www.iaaf.org/download/download?filename 7c4c7e46-8979-453d-a355-a736fdac2281.pdf&amp;urlslug=Competition%20Rules%202012-13 IAAF Competition Rules 2012–2013 – Rule 240]. None. Retrieved on 18 April 2013. Course officials add a short course prevention factor of up to one metre per kilometre to their measurements to reduce the risk of a measuring error producing a length below the minimum
 
-### test_query272 · negative_test_query272_00000 · PARTIAL
+### test_query118 · negative_test_query118_00000 · PARTIAL
 
-Windows 281917 / 1132563 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 4280 passage 14
+Windows 280085 / 612388 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17872 passage 1
 
-Panic can occur suddenly with no apparent cause, with distinct symptoms, classification and treatment details.
+Same measurement allowance and rationale, with distinct distance conversion and route marking claims.
 
 Evaluation | Training
 ---|---
-संत्रास कभी भी उभर सकता है। बिना किसी पूर्व कारण अथवा तालमेल के व्यक्ति का अंतःकरण अचानक भय से भर जाता है। व्यक्ति की चेतना पर अनजाने ही आतंक और गहरी आशंका का दौरा छा जाता है। जी मिचलाने लगता है, खुद पर बस नहीं रहता, कुछ लोगों को तो ऐसा भी लगता है जैसे वे पगला गए हों या फिर बस मौत सिर पर खड़ी है। प्रतिवर्ष दुनिया भर में लाखों लोग इस तरह के अनुभवों से गुजरते हैं। बहुतों को तो ऐसा लगता है कि उन्हें दिल का दौरा पड़ गया है और वे | Todo esto aparece de manera súbita, sin motivo aparente y es de breve duración (minutos, excepcionalmente horas). Esta crisis genera una ruptura, una discontinuidad, una angustia sin velo, sin palabras, sin explicaciones que pasa directo al plano corporal. El pánico no es concordante con la magnitud del peligro y puede aparecer de la nada, ó ante circunstancias que no justifican semejante actitud. Todo este cuadro es totalmente compatible con la actual descripción del “Trastorno de pánico” ó “Panic Attack” del DSM IV, manual psiquiátrico de enfermedades mentales. Tratamiento Trabajo en equipo con profesionales psiquiatras. En algunos pacientes la medicación ayuda a parar algo de esta invasión corporal pero en muchos casos no es suficiente: el monto de angustia insiste en reaparecer. Es ahí donde puede entrar en escena un psicoanalista para hacer algo con ese malestar que adviene. El problema es que, por las características del cuadro, es muy poco frecuente escuchar un pedido de tratamiento “psi” simplemente los mandan al psicólogo y estos pacientes, no
+र एक मीटर प्रति किलोमीटर लंबा किया जाता है ताकि यह सुनिश्चित हो कि वे छोटे न रह जाएँ। मैराथन के मामले में इसकी बदौलत लंबाई 46 गज़ बढ़ जाती है। | officials add a short course prevention factor of up to one metre per kilometre to their measurements to reduce the risk of a measuring error producing a length below the minimum distance. For events governed by IAAF rules, it is mandatory that the route be marked so that all competitors can see the distance
 
-### test_query272 · negative_test_query272_00000 · PARTIAL
+### test_query118 · negative_test_query118_00000 · PARTIAL
 
-Windows 281917 / 542404 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12960 passage 6
+Windows 280084 / 612388 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17872 passage 1
 
-Sudden panic, nausea and fear of dying or losing control shared, with different symptoms and timing details.
+One metre per kilometre prevents undersized courses, with different rules and tolerances.
 
 Evaluation | Training
 ---|---
-संत्रास कभी भी उभर सकता है। बिना किसी पूर्व कारण अथवा तालमेल के व्यक्ति का अंतःकरण अचानक भय से भर जाता है। व्यक्ति की चेतना पर अनजाने ही आतंक और गहरी आशंका का दौरा छा जाता है। जी मिचलाने लगता है, खुद पर बस नहीं रहता, कुछ लोगों को तो ऐसा भी लगता है जैसे वे पगला गए हों या फिर बस मौत सिर पर खड़ी है। प्रतिवर्ष दुनिया भर में लाखों लोग इस तरह के अनुभवों से गुजरते हैं। बहुतों को तो ऐसा लगता है कि उन्हें दिल का दौरा पड़ गया है और वे | may otherwise believe in some form of afterlife. Panic attacks Agoraphobia patients can experience sudden panic attacks when traveling to places where they fear they are out of control, help would be difficult to obtain, or they could be embarrassed. During a panic attack, epinephrine is released in large amounts, triggering the body&#x27;s natural fight-or-flight response. A panic attack typically has an abrupt onset, building to maximum intensity within 10 to 15 minutes, and rarely lasts longer than 30 minutes. Symptoms of a panic attack include palpitations, rapid heartbeat, sweating, trembling, nausea, vomiting, dizziness, tightness in the throat, and shortness of breath. Many patients report a fear of dying or of losing control of emotions and/or behaviors. Causes Although the exact causes of agoraphobia are unknown, some clinicians who have treated or attempted to treat agoraphobia offer plausible hypotheses. The condition has been linked to the presence of other anxiety disorders, a stressful environment, or substance abuse. Research has uncovered a link between
+42.195 किमी और 26 मील 385 गज़ की दूरी में सिर्फ़ आधे इंच का फ़र्क है। मानक दूरी और ज़्यादातर इस्तेमाल में ली जानी वाली दूरी (तालिका देखें), 26.22 मील में दो मीटर या 6.6 फ़ुट से ज़्यादा है। आईएएफ़ द्वारा किसी मैराथन दौड़ की पुष्टि तभी होती है जब उसकी दूरी 42.195 किमी से कम न हो और लंबाई की अनिश्चितता 42 मीटर (अर्थात् 0.1%) से कम होनी चाहिए। आईएएफ़-प्रमाणित दौड़ के रास्तों को अक्सर एक मीटर प्रति किलोमीटर लंबा किया जाता है ताकि यह सुनिश्चित हो कि वे | officials add a short course prevention factor of up to one metre per kilometre to their measurements to reduce the risk of a measuring error producing a length below the minimum distance. For events governed by IAAF rules, it is mandatory that the route be marked so that all competitors can see the distance
 
-### test_query272 · negative_test_query272_00001 · PARTIAL
+### test_query118 · negative_test_query118_00001 · PARTIAL
 
-Windows 281920 / 542398 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12960 passage 3
+Windows 280086 / 612391 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17872 passage 3
 
-Fear of another panic attack can lead people to avoid places or stay home, with more agoraphobia detail.
+Over 500 annual races and AIMS founding, membership and countries align, with different additional race and rule details.
 
 Evaluation | Training
 ---|---
-मरीज को अजीब सी थकान से पस्त कर देते हैं। ये दौरे दुबारा कभी भी हो सकते हैं और यह अनिश्चिय व्यक्ति को लगातार व्यग्र बनाए रखता है। मन में भय घर कर जाता है और आदमी को समाज ही नहीं आता कि आखिर क्या किया जाए? कुछ लोग तो इतने आतंकित हो जाते हैं कि डर के मारे घर से बाहर कदम भी नहीं रखते। | become anxious in unfamiliar environments or where they perceive that they have little control. Triggers for this anxiety may include wide-open spaces, crowds (social anxiety), or traveling (even short distances). Agoraphobia is often, but not always, compounded by a fear of social embarrassment, as the agoraphobic fears the onset of a panic attack and appearing distraught in public. Most of the time they avoid these areas and stay in the comfort of their safe haven. This is also sometimes called &quot;social agoraphobia&quot;, which may be a subtype of social anxiety disorder. Agoraphobia is also defined as &quot;a fear, sometimes terrifying, by those who have experienced one or more panic attacks&quot;. In these cases, the sufferer is fearful of a particular place because they have experienced a panic attack at the same location at a previous time. Fearing the onset of another panic attack, the sufferer is fearful or even avoids location. Some refuse to leave their homes even in medical emergencies because the fear of being outside of their comfort areas is too great. Researchers have found
+हर साल पूरी दुनिया में 500 से ज़्यादा मैराथन आयोजित होती हैं। इनमें से कई अंतर्राष्ट्रीय मैराथन और लंबी दौड़ संगठन (एआईएमएस) की हैं जो कि 1982 में अपनी स्थापना के बाद से 83 देशों और क्षेत्रों के 300 से अधिक आयोजन करता है। सबसे बड़ी और प्रतिष्ठित दौड़ों में से पाँच, बोस्टन, न्यू यार्क शहर, शिकागो, लंदन और बर्लिन, मिल के द्विवार्षिक विश्व मैराथन प्रमुख शृंखला बनती है, जो कि शृंखला के सबसे अच्छे महिला व पुरुष धावकों को $500,000 से सालाना | to one metre per kilometre to their measurements to reduce the risk of a measuring error producing a length below the minimum distance. For events governed by IAAF rules, it is mandatory that the route be marked so that all competitors can see the distance covered in kilometres. The rules make no mention of the use of miles. The IAAF will only recognise world records that are established at events that are run under IAAF rules. For major events, it is customary to publish competitors&#x27; timings at the midway mark and also at 5 km splits; marathon runners can be credited with world records for lesser distances recognised by the IAAF (such as 20 km, 30 km and so on) if such records are established while the runner is running a marathon, and completes the marathon course. Marathon races Annually, more than 500 marathons are organized worldwide. Some of these belong to the Association of International Marathons and Distance Races (AIMS) which has grown since its foundation in 1982 to embrace over 300 member events in 83 countries and territories. The marathons of Berlin, Boston,
 
-### test_query272 · negative_test_query272_00001 · PARTIAL
+### test_query118 · negative_test_query118_00002 · PARTIAL
 
-Windows 281919 / 1326721 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 14199 passage 8
+Windows 280088 / 520543 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 10917 passage 3
 
-Panic attack duration and recurrence and available treatment shared, with differing onset and clinical detail.
+Boston oldest annual marathon since 1897 inspired by 1896 Olympics, with differing other races and timing details.
 
 Evaluation | Training
 ---|---
-संत्रास के दौरों को कभी ‘उत्तेजना’ या तनाव कह कर हाशिये पर डाल दिया जाता था, लेकिन आज इसे एक ऐसी स्थिति माना जाता है जो व्यक्ति को हर तरह से पंगु बना देती है। किंतु इसका इलाज भी संभव है। इसका दौरा अमूमन कुछ सैकंड से लेकर कई घंटों तक बना रहता है। हां, अधिकांश दौरे शुरूआती दस मिनटों में चरम अवस्था तक पहुंच जाते है और 20-30 मिनट में शांत भी हो जाते हैं। साथ ही मरीज को अजीब सी थकान से पस्त कर देते हैं। ये दौरे दुबारा कभी भी हो सकते | Crise d’angoisse (crise de panique) Résumé La crise d’angoisse ou crise de panique peut apparaître une fois dans la vie d’une personne. Bien que très intense et pouvant être douloureuse (oppression thoracique), elle ne dure que de quelques minutes à 30 minutes, en moyenne souvent 10 minutes. Il arrive cependant que chez certaines personnes, la crise de panique se répète à plusieurs reprises, engendrant un trouble panique. La crise d’angoisse surgit par surprise et n’est pas explicable. Une anxiété face à une situation délicate est normale en soi. La personne anxieuse arrive en général à rassembler ses esprits et à surmonter son angoisse en s’organisant et en se reprenant. Une crise d’angoisse, au contraire, fait perdre tout contrôle au malade. Une peur intense de mourir l’envahit. Traitements Une crise d’angoisse peut se soigner grâce à des médicaments anxiolytiques (qui enlèvent l’anxiété) dans un premier temps. Si ces derniers ne suffisent pas, le médecin peut recourir à des antidépresseurs. En effet, les crises d’angoisse font
+2006 में, रनर्स वर्ल्ड के संपादकों ने &quot;दूनिया के 10 सबसे बड़े मैराथन&quot; चुने, इनमें उपरोक्त पाँच आयोजनों के अलावा एम्स्टर्डम, होनोलुलु, पेरिस, रोटर्डम और स्टॉकहोम मैराथन शामिल थे। अन्य उल्लेखनीय मैराथनों में शामिल हैं संयुक्त राज्य मरीन कोर मैराथन, लॉस एंजेलेस और रोम. बोस्टन मैराथन दुनिया का सबसे पुराना वार्षिक मैराथन है, यह 1896 के ओलंपिक मैराथन से प्रेरित हुआ और 1897 से चल रहा है। यूरोप का सबसे पुराना मैराथन, कोसीच शांति मैराथन | The Boston Marathon is an annual marathon hosted by several cities in greater Boston in eastern Massachusetts, United States. It is always held on Patriots&#x27; Day, the third Monday of April. Begun in 1897, inspired by the success of the first marathon competition in the 1896 Summer Olympics, the Boston Marathon is the world&#x27;s oldest annual marathon and ranks as one of the world&#x27;s best-known road racing events. It is one of six World Marathon Majors, and is one of five major events held in the United States through the years of both World Wars (the Kentucky Derby, Penn Relays, Rose Parade, and Westminster Kennel Club Dog Show are the others).
 
-### test_query272 · negative_test_query272_00003 · UNCERTAIN
+### test_query118 · negative_test_query118_00002 · PARTIAL
 
-Windows 281922 / 600186 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16949 passage 15
+Windows 280088 / 1548060 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 13079 passage 10
 
-Family and twin concordance discussed in both, but Hindi does not identify the disorder as bipolar.
+Boston&#x27;s oldest annual status, 1897 start and 1896 Olympic inspiration shared, with differing course and lists.
 
 Evaluation | Training
 ---|---
-यह विकार परिवारों में पीढ़ी-दर-पीढ़ी चलता है। संभवतः इसका कोई आनुवंशिक कारण हो। यदि किसी व्यक्ति में इस विकार की पहचान हो जाती है तो बहुत संभव है, उसके रक्त संबंधियों में से लगभग 18 प्रतिशत भी इससे पीड़ित हों। समरूप जुड़वां भाई-बहनों पर किए गए अध्ययनों से भी इस तथ्य की पुष्टि होती है। उनमें से किसी एक में ऐसा विकार रहने पर दूसरे को भी होने की आशंका बनी रहती है। दूसरी ओर जो जुड़वां समरूप नहीं होते उनमें यह खतरा कम देखा गया | members, is crucial to establishing a treatment plan where these comorbidities exist. Causes The causes of bipolar disorder likely vary between individuals and the exact mechanism underlying the disorder remains unclear. Genetic influences are believed to account for 60–80 percent of the risk of developing the disorder indicating a strong hereditary component. The overall heritability of the bipolar spectrum has been estimated at 0.71. Twin studies have been limited by relatively small sample sizes but have indicated a substantial genetic contribution, as well as environmental influence. For bipolar disorder type I, the (probandwise) concordance rates in modern studies have been consistently estimated at around 40 percent in identical twins (same genes), compared to about 5 percent in fraternal twins. A combination of bipolar I, II and cyclothymia produced concordance rates of 42 percent vs. 11 percent, with a relatively lower ratio for bipolar II that likely reflects heterogeneity. There is overlap with unipolar depression and if this is also counted in the co-twin the
+2006 में, रनर्स वर्ल्ड के संपादकों ने &quot;दूनिया के 10 सबसे बड़े मैराथन&quot; चुने, इनमें उपरोक्त पाँच आयोजनों के अलावा एम्स्टर्डम, होनोलुलु, पेरिस, रोटर्डम और स्टॉकहोम मैराथन शामिल थे। अन्य उल्लेखनीय मैराथनों में शामिल हैं संयुक्त राज्य मरीन कोर मैराथन, लॉस एंजेलेस और रोम. बोस्टन मैराथन दुनिया का सबसे पुराना वार्षिक मैराथन है, यह 1896 के ओलंपिक मैराथन से प्रेरित हुआ और 1897 से चल रहा है। यूरोप का सबसे पुराना मैराथन, कोसीच शांति मैराथन | The Boston Marathon is an annual marathon race hosted by several cities and towns in greater Boston in eastern Massachusetts, United States. It is traditionally held on Patriots&#x27; Day, the third Monday of April. Begun in 1897, the event was inspired by the success of the first marathon competition in the 1896 Summer Olympics. The Boston Marathon is the world&#x27;s oldest annual marathon and ranks as one of the world&#x27;s best-known road racing events. It is one of six World Marathon Majors. Its course runs from Hopkinton in southern Middlesex County to Copley Square in Boston.
 
-### test_query272 · negative_test_query272_00003 · UNCERTAIN
+### test_query118 · negative_test_query118_00002 · PARTIAL
 
-Windows 281922 / 600187 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16949 passage 15
+Windows 280088 / 520547 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 10917 passage 9
 
-Same twin study pattern but insufficient evidence that the unspecified Hindi disorder is bipolar.
+Boston is oldest annual marathon since 1897, with Patriots&#x27; Day versus broader leading races.
 
 Evaluation | Training
 ---|---
-यह विकार परिवारों में पीढ़ी-दर-पीढ़ी चलता है। संभवतः इसका कोई आनुवंशिक कारण हो। यदि किसी व्यक्ति में इस विकार की पहचान हो जाती है तो बहुत संभव है, उसके रक्त संबंधियों में से लगभग 18 प्रतिशत भी इससे पीड़ित हों। समरूप जुड़वां भाई-बहनों पर किए गए अध्ययनों से भी इस तथ्य की पुष्टि होती है। उनमें से किसी एक में ऐसा विकार रहने पर दूसरे को भी होने की आशंका बनी रहती है। दूसरी ओर जो जुड़वां समरूप नहीं होते उनमें यह खतरा कम देखा गया | percent, with a relatively lower ratio for bipolar II that likely reflects heterogeneity. There is overlap with unipolar depression and if this is also counted in the co-twin the concordance with bipolar disorder rises to 67 percent in monozygotic twins and 19 percent in dizygotic. The relatively low concordance between dizygotic twins brought up together suggests that shared family environmental effects are limited, although the ability to detect them has been limited by small sample sizes. Genetic Genetic studies have suggested that many chromosomal regions and candidate genes are related to bipolar disorder susceptibility with
+2006 में, रनर्स वर्ल्ड के संपादकों ने &quot;दूनिया के 10 सबसे बड़े मैराथन&quot; चुने, इनमें उपरोक्त पाँच आयोजनों के अलावा एम्स्टर्डम, होनोलुलु, पेरिस, रोटर्डम और स्टॉकहोम मैराथन शामिल थे। अन्य उल्लेखनीय मैराथनों में शामिल हैं संयुक्त राज्य मरीन कोर मैराथन, लॉस एंजेलेस और रोम. बोस्टन मैराथन दुनिया का सबसे पुराना वार्षिक मैराथन है, यह 1896 के ओलंपिक मैराथन से प्रेरित हुआ और 1897 से चल रहा है। यूरोप का सबसे पुराना मैराथन, कोसीच शांति मैराथन | The Boston Marathon is an annual marathon held in the Greater Boston area in Massachusetts. The event is held on Patriots Day, the third Monday of April. The Boston Marathon has been held annually since 1897 and is the oldest annual marathon in the world.
 
-### test_query272 · negative_test_query272_00004 · DIFFERENT
+### test_query118 · negative_test_query118_00006 · PARTIAL
 
-Windows 281924 / 1529434 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 10315 passage 5
+Windows 280094 / 598093 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16800 passage 3
 
-Different sources of distress with a generic shared alcohol and drug coping behavior.
+World best label, IAAF requirements, route differences and favorable fast conditions match, with records only in English.
 
 Evaluation | Training
 ---|---
-संत्रासग्रस्त लोग दूसरी परेशानियों में भी उलझ सकते हैं। वे शराब के आदी हो जाते हैं और नशीली दवाएं लेने लगते हैं। इनके अध्ययनों से स्पष्ट हुआ है कि ऐसे लोगो में अवसाद (डिप्रेशन) और आत्महत्या की प्रवृत्ति भी अधिक दिखाई देती है। | Those affected may experience an increase in negative coping behaviors such as alcohol and drug usage. Professionals who work in trauma-exposed roles may begin requesting more time off and consider leaving their profession.
+World records were not officially recognized by the आइएएएफ until January 1, 2004; previously, the best times for the marathon were referred to as the &#x27;world best&#x27;. Courses must conform to आइएएएफ standards for a record to be recognized. However, marathon routes still vary greatly in elevation, course, and surface, making exact comparisons impossible. Typically, the fastest times are set over relatively flat courses near sea level, during good weather conditions and with the assistance of pacesetters. | times for the marathon were referred to as the &#x27;world best&#x27;. Courses must conform to IAAF standards for a record to be recognized. However, marathon routes still vary greatly in elevation, course, and surface, making exact comparisons impossible. Typically, the fastest times are set over relatively flat courses near sea level, during good weather conditions and with the assistance of pacesetters. The current world record time for men over the distance is 2 hours 2 minutes and 57 seconds, set in the Berlin Marathon by Dennis Kimetto of Kenya on 28 September 2014, an improvement of 26 seconds over the previous record also set in the Berlin Marathon by Wilson Kipsang, also of Kenya on 29 September 2013. The world record for women was set by Paula Radcliffe of Great Britain in the London Marathon on 13 April 2003, in 2 hours 15 minutes and 25 seconds. All-time top ten athletes According to the IAAF, the following men and women are among the top ten fastest at the marathon distance (updated April 2016). Note: The following athletes have had their performances annulled due to
 
-### test_query272 · negative_test_query272_00004 · DIFFERENT
+### test_query1182 · negative_test_query1182_00002 · PARTIAL
 
-Windows 281924 / 1359091 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 22661 passage 13
+Windows 292907 / 755786 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 8181 passage 3
 
-General distress, substance use and depression overlap, but Polish lacks the panic-specific relationship and suicidality.
+Shared Zenobia&#x27;s regency for Vaballathus and her effective control of the kingdom.
 
 Evaluation | Training
 ---|---
-संत्रासग्रस्त लोग दूसरी परेशानियों में भी उलझ सकते हैं। वे शराब के आदी हो जाते हैं और नशीली दवाएं लेने लगते हैं। इनके अध्ययनों से स्पष्ट हुआ है कि ऐसे लोगो में अवसाद (डिप्रेशन) और आत्महत्या की प्रवृत्ति भी अधिक दिखाई देती है। | dzi stres, strach o przyszłość oraz depresję. Wielu młodych ludzi sięgało po alkohol i używki jako formę odreagowania napięcia emocjonalnego. U pewnej grupy osób skutki dopiero ujawnią się w postaci trudności emocjonalnych, trudności w nawiązywaniu kontaktów, przeżywaniu żałoby, depresji, budowaniu swojego obrazu siebie, a somatycznie w zmaganiu się z otyłością.
+लड़े थी और ओडेनैथस और ज़ेनोबिया के बेटे, दस वर्षीय वबलथुस के सिंहासन के हस्तांतरण में देरी का कोई सबूत नहीं है। यद्यपि उसने कभी अपने अधिकार में शासन करने का दावा नहीं किया और अपने बेटे के लिए एक रीजेंट के रूप में काम किया, ज़ेनोबिया ने राज्य में सत्ता की बागडोर संभाली, और वबलथुस को उसकी माँ की छाया में रखा गया, कभी वास्तविक शक्ति का प्रयोग नहीं किया। | Septimia Zenobia (Palmyrene: (Btzby), pronounced Bat-Zabbai; AD 240–c.274) was a third-century queen of the Syria-based Palmyrene Empire. Many legends surround her ancestry; she was certainly born to a noble Palmyrene family and married the ruler of the city, Odaenathus. Her husband became king in 260, elevating Palmyra to supreme power in the Near East by defeating the Sassanians and stabilizing the Roman East. After Odaenathus&#x27; assassination, Zenobia became the regent of her son Vaballathus and held &quot;de facto&quot; power throughout his reign.
 
-### test_query272 · negative_test_query272_00006 · PARTIAL
+### test_query1182 · negative_test_query1182_00002 · PARTIAL
 
-Windows 281926 / 542404 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12960 passage 6
+Windows 292906 / 755786 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 8181 passage 3
 
-Abrupt panic onset and peak around ten minutes shared, with wider physiological and symptom discussion.
+Shared assassination of Odaenathus and succession involving Zenobia and their son Vaballathus.
 
 Evaluation | Training
 ---|---
-माना जाता है कि संत्रास का दौरा अचानक, अनपेक्षित रूप में उभरने वाले भय और गहरी आशंकाओं से युक्त होता है जिसके कुछ विचित्रा लक्षण होते हैं। ये लक्षण अकस्मात उभरते हैं और 10 मिनट में ही चरम स्थिति तक पहुंच जाते हैं। नीचे दिए गए लक्षणों में से उन पर निशान लगाइए जिन्हें कभी आपने महसूस किया हो : | may otherwise believe in some form of afterlife. Panic attacks Agoraphobia patients can experience sudden panic attacks when traveling to places where they fear they are out of control, help would be difficult to obtain, or they could be embarrassed. During a panic attack, epinephrine is released in large amounts, triggering the body&#x27;s natural fight-or-flight response. A panic attack typically has an abrupt onset, building to maximum intensity within 10 to 15 minutes, and rarely lasts longer than 30 minutes. Symptoms of a panic attack include palpitations, rapid heartbeat, sweating, trembling, nausea, vomiting, dizziness, tightness in the throat, and shortness of breath. Many patients report a fear of dying or of losing control of emotions and/or behaviors. Causes Although the exact causes of agoraphobia are unknown, some clinicians who have treated or attempted to treat agoraphobia offer plausible hypotheses. The condition has been linked to the presence of other anxiety disorders, a stressful environment, or substance abuse. Research has uncovered a link between
+ी कि हत्या के बाद सेना को ज़ेनोबिया को सौंपने का समय एक दिन सुचारू था। ज़ेनोबिया शायद पलमायरा में रहा होगा, लेकिन इससे एक चिकनी संक्रमण की संभावना कम हो गई होगी; सैनिकों ने अपने अधिकारियों में से एक को चुना हो सकता है, इसलिए उसके पति के साथ होने का पहला परिदृश्य अधिक होने की संभावना है। ऐतिहासिक रिकॉर्ड इस बात पर एकमत हैं कि ज़ेनोबिया वर्चस्व के लिए नहीं लड़े थी और ओडेनैथस और ज़ेनोबिया के बेटे, दस वर्षीय वबलथुस के सिंहासन | Septimia Zenobia (Palmyrene: (Btzby), pronounced Bat-Zabbai; AD 240–c.274) was a third-century queen of the Syria-based Palmyrene Empire. Many legends surround her ancestry; she was certainly born to a noble Palmyrene family and married the ruler of the city, Odaenathus. Her husband became king in 260, elevating Palmyra to supreme power in the Near East by defeating the Sassanians and stabilizing the Roman East. After Odaenathus&#x27; assassination, Zenobia became the regent of her son Vaballathus and held &quot;de facto&quot; power throughout his reign.
 
-### test_query272 · negative_test_query272_00006 · PARTIAL
+### test_query1182 · negative_test_query1182_00002 · PARTIAL
 
-Windows 281926 / 1132563 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 4280 passage 14
+Windows 292907 / 1572187 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 16871 passage 0
 
-Panic can be sudden without apparent cause and accompanied by physical symptoms, with different diagnostic and treatment details.
+Shared Vaballathus inheriting under Zenobia&#x27;s regency while she held actual power.
 
 Evaluation | Training
 ---|---
-माना जाता है कि संत्रास का दौरा अचानक, अनपेक्षित रूप में उभरने वाले भय और गहरी आशंकाओं से युक्त होता है जिसके कुछ विचित्रा लक्षण होते हैं। ये लक्षण अकस्मात उभरते हैं और 10 मिनट में ही चरम स्थिति तक पहुंच जाते हैं। नीचे दिए गए लक्षणों में से उन पर निशान लगाइए जिन्हें कभी आपने महसूस किया हो : | Todo esto aparece de manera súbita, sin motivo aparente y es de breve duración (minutos, excepcionalmente horas). Esta crisis genera una ruptura, una discontinuidad, una angustia sin velo, sin palabras, sin explicaciones que pasa directo al plano corporal. El pánico no es concordante con la magnitud del peligro y puede aparecer de la nada, ó ante circunstancias que no justifican semejante actitud. Todo este cuadro es totalmente compatible con la actual descripción del “Trastorno de pánico” ó “Panic Attack” del DSM IV, manual psiquiátrico de enfermedades mentales. Tratamiento Trabajo en equipo con profesionales psiquiatras. En algunos pacientes la medicación ayuda a parar algo de esta invasión corporal pero en muchos casos no es suficiente: el monto de angustia insiste en reaparecer. Es ahí donde puede entrar en escena un psicoanalista para hacer algo con ese malestar que adviene. El problema es que, por las características del cuadro, es muy poco frecuente escuchar un pedido de tratamiento “psi” simplemente los mandan al psicólogo y estos pacientes, no
+लड़े थी और ओडेनैथस और ज़ेनोबिया के बेटे, दस वर्षीय वबलथुस के सिंहासन के हस्तांतरण में देरी का कोई सबूत नहीं है। यद्यपि उसने कभी अपने अधिकार में शासन करने का दावा नहीं किया और अपने बेटे के लिए एक रीजेंट के रूप में काम किया, ज़ेनोबिया ने राज्य में सत्ता की बागडोर संभाली, और वबलथुस को उसकी माँ की छाया में रखा गया, कभी वास्तविक शक्ति का प्रयोग नहीं किया। | Septimia Zenobia (Palmyrene Aramaic: , , vocalized as ; 240 – c. 274) was a third-century queen of the Palmyrene Empire in Syria. Many legends surround her ancestry; she was probably not a commoner and she married the ruler of the city, Odaenathus. Her husband became king in 260, elevating Palmyra to supreme power in the Near East by defeating the Sasanian Empire of Persia and stabilizing the Roman East. After Odaenathus&#x27; assassination, Zenobia became the regent of her son Vaballathus and held de facto power throughout his reign.
 
-### test_query272 · negative_test_query272_00006 · PARTIAL
+### test_query1182 · negative_test_query1182_00002 · PARTIAL
 
-Windows 281926 / 1326721 · Qwen rank 5 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 14199 passage 8
+Windows 292907 / 755791 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 8181 passage 8
 
-Intense unexpected panic attacks and approximate ten-minute timing shared, with distinct symptom and treatment details.
+Shared a childhood accession for Vaballathus and regency of his mother Zenobia.
 
 Evaluation | Training
 ---|---
-माना जाता है कि संत्रास का दौरा अचानक, अनपेक्षित रूप में उभरने वाले भय और गहरी आशंकाओं से युक्त होता है जिसके कुछ विचित्रा लक्षण होते हैं। ये लक्षण अकस्मात उभरते हैं और 10 मिनट में ही चरम स्थिति तक पहुंच जाते हैं। नीचे दिए गए लक्षणों में से उन पर निशान लगाइए जिन्हें कभी आपने महसूस किया हो : | Crise d’angoisse (crise de panique) Résumé La crise d’angoisse ou crise de panique peut apparaître une fois dans la vie d’une personne. Bien que très intense et pouvant être douloureuse (oppression thoracique), elle ne dure que de quelques minutes à 30 minutes, en moyenne souvent 10 minutes. Il arrive cependant que chez certaines personnes, la crise de panique se répète à plusieurs reprises, engendrant un trouble panique. La crise d’angoisse surgit par surprise et n’est pas explicable. Une anxiété face à une situation délicate est normale en soi. La personne anxieuse arrive en général à rassembler ses esprits et à surmonter son angoisse en s’organisant et en se reprenant. Une crise d’angoisse, au contraire, fait perdre tout contrôle au malade. Une peur intense de mourir l’envahit. Traitements Une crise d’angoisse peut se soigner grâce à des médicaments anxiolytiques (qui enlèvent l’anxiété) dans un premier temps. Si ces derniers ne suffisent pas, le médecin peut recourir à des antidépresseurs. En effet, les crises d’angoisse font
+लड़े थी और ओडेनैथस और ज़ेनोबिया के बेटे, दस वर्षीय वबलथुस के सिंहासन के हस्तांतरण में देरी का कोई सबूत नहीं है। यद्यपि उसने कभी अपने अधिकार में शासन करने का दावा नहीं किया और अपने बेटे के लिए एक रीजेंट के रूप में काम किया, ज़ेनोबिया ने राज्य में सत्ता की बागडोर संभाली, और वबलथुस को उसकी माँ की छाया में रखा गया, कभी वास्तविक शक्ति का प्रयोग नहीं किया। | Lucius Julius Aurelius Septimius Vaballathus Athenodorus (Palmyrene: ; Arabic: ْوَهْبُ اللَّات Wahb Allāt ) 259 – 274 AD) was a king of the Palmyrene Empire centered at Palmyra, Syria, who came to power as a child, ruling with his regent, his mother Queen Zenobia, who led a revolt against Rome and formed the independent Palmyrene Empire.
 
-### test_query273 · negative_test_query273_00002 · PARTIAL
+### test_query1182 · negative_test_query1182_00003 · DIFFERENT
 
-Windows 281930 / 1624776 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 25863 passage 14
+Windows 292909 / 755791 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 8181 passage 8
 
-Albanians expelled from Nis and fled to Kosovo, with different historical and locality details.
+Shared Vaballathus as ruler with Zenobia&#x27;s involvement, but different claims about royal titles and rebellion.
 
 Evaluation | Training
 ---|---
-मुहाजिर (अल्बेनिया), अल्बेनियाई जो सर्बिया के निस और प्रोकुपल्ये क्षेत्रों से छोड़कर कोसोवो और मेटोहिया में मजबूरन शरण लेना पड़ा। | During and after the Serbian–Ottoman War of 1876–78, between 30,000 and 70,000 Muslims, mostly Albanians, were expelled by the Serb army from the Sanjak of Niș and fled to the Kosovo Vilayet.
+षित करने और अपने विषयों की वफादारी को बनाए रखने के लिए छोड़ दिया, अपने दिवंगत पति और उसके उत्तराधिकारी (उसके बेटे) के बीच निरंतरता पर जोर दिया। वबलथुस (ज़ेनोबिया प्रक्रिया को ऑर्केस्ट्रेट करने के साथ) ने तुरंत अपने पिता के शाही खिताब को ग्रहण किया, और उनके शुरुआती ज्ञात शिलालेख ने उन्हें किंग्स के राजा के रूप में दर्ज किया। | Lucius Julius Aurelius Septimius Vaballathus Athenodorus (Palmyrene: ; Arabic: ْوَهْبُ اللَّات Wahb Allāt ) 259 – 274 AD) was a king of the Palmyrene Empire centered at Palmyra, Syria, who came to power as a child, ruling with his regent, his mother Queen Zenobia, who led a revolt against Rome and formed the independent Palmyrene Empire.
 
-### test_query273 · negative_test_query273_00006 · PARTIAL
+### test_query1184 · negative_test_query1184_00000 · PARTIAL
 
-Windows 281934 / 1497198 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5771 passage 6
+Windows 292932 / 1627939 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 26446 passage 1
 
-Western Saharan refugees living in Algerian camps shared, with different conflict, demographic and location details.
+Shared Ljubljana becoming the capital of independent Slovenia in 1991.
 
 Evaluation | Training
 ---|---
-सहरावी शरणार्थी, पश्चिमी सहारा के मुसलमान जो अलजीरिया के सहरावी शरणार्थी शिविरों रहते हैं (कुछ मुक्त क्षेत्र में रहते हैं। | The Sahrawi refugee camps in Tindouf, Algeria, are a collection of refugee camps set up in the Tindouf Province, Algeria in 1975–76 for Sahrawi refugees fleeing from Moroccan forces, who advanced through Western Sahara during the Western Sahara War. With most of the original refugees still living in the camps, the situation is among the most protracted in the world.
+लुब्लियाना (स्लोवेनिया:, ), स्लोवेनिया की राजधानी और सबसे बड़ा शहर है। यह 1991 के बाद से स्वतंत्र स्लोवेनिया का सांस्कृतिक, शैक्षिक, आर्थिक, राजनीतिक और प्रशासनिक केंद्र रहा है। | During antiquity, a Roman city called Emona stood in the area. The city was first mentioned in the first half of the 12th century. It was the historical capital of Carniola, one of the Slovene-inhabited parts of the Habsburg monarchy. It was under Habsburg rule from the Middle Ages until the dissolution of the Austro-Hungarian Empire in 1918. After World War II, Ljubljana became the capital of the Socialist Republic of Slovenia, part of the Socialist Federal Republic of Yugoslavia. The city retained this status until Slovenia became independent in 1991 and Ljubljana became the capital of the newly formed state.
 
-### test_query274 · negative_test_query274_00000 · PARTIAL
+### test_query1184 · negative_test_query1184_00001 · PARTIAL
 
-Windows 281936 / 573974 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15101 passage 11
+Windows 292933 / 1326256 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 14096 passage 9
 
-Early sausage method, Homer, Epicharmus and ancient popularity shared, with different China and Roman history.
+Shared Ljubljana&#x27;s location on the route between the northern Adriatic and Danube.
 
 Evaluation | Training
 ---|---
-पहली बार सॉसेज को प्रारंभिक मनुष्यों द्वारा बनाया गया था, जिसके तहत उन्होंने पेट में भुनी हुई आंतों को भरा. प्राचीन काल में लगभग 589 ई.पू. में यह उल्लेख मिलता है कि làcháng नामक एक चीनी सॉसेज में बकरी और भेड़के मांस का प्रयोग किया गया। यूनानी कवि होमर, ने ओडिसी में एक तरह के रक्त सॉसेज का उल्लेख किया और एपीचारमस ने कॉमेडी लिखी जिसका शीर्षक था द सॉसेज . सबूत बताते हैं कि सॉसेज प्राचीन यूनानियों और रोमनों दोनों के बीच में पहले से | s, organ meats, blood, and fat to help preserve them. They would then stuff them into tubular casings made from the cleaned intestines of the animal, producing the characteristic cylindrical shape. Hence, sausages, puddings, and salami are among the oldest of prepared foods, whether cooked and eaten immediately or dried to varying degrees. Early humans made the first sausages by stuffing roasted intestines into stomachs. The Greek poet Homer mentioned a kind of blood sausage in the Odyssey, Epicharmus wrote a comedy titled The Sausage, and Aristophanes&#x27; play The Knights is about a sausage vendor who is elected leader. Evidence suggests that sausages were already popular both among the ancient Greeks and Romans, and most likely with the various tribes occupying the larger part of Europe. The most famous sausage in ancient Italy was from Lucania (modern Basilicata) and was called lucanica, a name which lives on in a variety of modern sausages in the Mediterranean. During the reign of the Roman emperor Nero, sausages were associated with the Lupercalia festival. Early in the 10th
+प्राचीन काल के दौरान, एक रोमन शहर, जिसे इमोना कहा जाता था, क्षेत्र में स्थित था। लुब्लियाना का उल्लेख पहली बार 12वीं शताब्दी की शुरुआत में किया गया था। उत्तरी एड्रियाटिक सागर और डेन्यूब क्षेत्र के बीच एक व्यापार मार्ग के मध्य में स्थित, यह कार्निओला की ऐतिहासिक राजधानी थी, जोकि हैब्सबर्ग राजशाही के स्लोवेनिया- बसाहट वाले भागों में से एक था। यह 1918 में ऑस्ट्रो-हंगेरियन साम्राज्य के विघटन तक मध्य युग से हैब्सबर्ग शासन के | Ljubljana (also known by other historical names) is the capital and largest city of Slovenia, located along a trade route between the northern Adriatic Sea and the Danube region, north of the country&#x27;s largest marsh, inhabited since prehistoric times. It is the country&#x27;s cultural, educational, economic, political and administrative center.
 
-### test_query274 · negative_test_query274_00001 · PARTIAL
+### test_query1186 · negative_test_query1186_00002 · DIFFERENT
 
-Windows 281938 / 573975 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15101 passage 11
+Windows 292963 / 1587282 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 19432 passage 3
 
-Nero&#x27;s Lupercalia association and Leo VI&#x27;s response to blood sausage poisoning align, with different origins and etymology.
+Similar agricultural reliance and poultry raising in otherwise unlinked village descriptions.
 
 Evaluation | Training
 ---|---
-सिसेरौ और मार्शल जैसे दार्शनिकों ने, ल्युकेनिका नामक एक प्रकार के सॉसेज का ज़िक्र किया है जो इटली में व्यापक रूप से फैला हुआ था और जिसका रोमन साम्राज्य के दौरान ल्युकेनिया के दासों द्वारा परिचय करवाया गया। रोमन सम्राट नीरो के शासन काल में, सॉसेज ल्युपरकेलिया त्योहार के साथ जुड़ा हुआ था। दसवीं सदी के पूर्वार्ध में बीजान्टिन साम्राज्य में, लियो VI दी वाइज़ ने खाद्य विषाक्तता के मामलों के मद्देनज़र रक्त सॉसेज के | lives on in a variety of modern sausages in the Mediterranean. During the reign of the Roman emperor Nero, sausages were associated with the Lupercalia festival. Early in the 10th century during the Byzantine Empire, Leo VI the Wise outlawed the production of blood sausages following cases of food poisoning. The word sausage is derived from Old French saussiche, from the Latin word salsus meaning &quot;salted&quot;. Casings Traditionally, sausage casings were made of the cleaned intestines, or stomachs in the
+ट की ऊंचाई पर होते है और इनमें केवल एक ही कमरा होता है जिसमें दो चूल्हे होते हैं। यहां के लोगों का मुख्य काम-धंघा कृषि है और इसी से इनकी आजीविका चलती है। स्थानीय निवासी सुअर, बकरी और मुर्गे भी पालते हैं। | The main activity in which the locals are involved is agriculture, with fields on northern side of the village and some agricultural land also to the south. Farmers are involved in cattle breeding and poultry farming. Recently vegetable growing and horse breeding have also become popular. Locals also work in nearby towns such as Ormož, Ptuj, and Maribor.
 
-### test_query274 · negative_test_query274_00001 · PARTIAL
+### test_query1187 · negative_test_query1187_00001 · PARTIAL
 
-Windows 281938 / 573974 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15101 passage 11
+Windows 292972 / 1516775 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 8424 passage 5
 
-Lucanica and association with Lupercalia under Nero shared, with distinct classical authors and earlier history.
+Shared early third-century stone walls, large size, small suburbs, and fourth-century decline.
 
 Evaluation | Training
 ---|---
-सिसेरौ और मार्शल जैसे दार्शनिकों ने, ल्युकेनिका नामक एक प्रकार के सॉसेज का ज़िक्र किया है जो इटली में व्यापक रूप से फैला हुआ था और जिसका रोमन साम्राज्य के दौरान ल्युकेनिया के दासों द्वारा परिचय करवाया गया। रोमन सम्राट नीरो के शासन काल में, सॉसेज ल्युपरकेलिया त्योहार के साथ जुड़ा हुआ था। दसवीं सदी के पूर्वार्ध में बीजान्टिन साम्राज्य में, लियो VI दी वाइज़ ने खाद्य विषाक्तता के मामलों के मद्देनज़र रक्त सॉसेज के | s, organ meats, blood, and fat to help preserve them. They would then stuff them into tubular casings made from the cleaned intestines of the animal, producing the characteristic cylindrical shape. Hence, sausages, puddings, and salami are among the oldest of prepared foods, whether cooked and eaten immediately or dried to varying degrees. Early humans made the first sausages by stuffing roasted intestines into stomachs. The Greek poet Homer mentioned a kind of blood sausage in the Odyssey, Epicharmus wrote a comedy titled The Sausage, and Aristophanes&#x27; play The Knights is about a sausage vendor who is elected leader. Evidence suggests that sausages were already popular both among the ancient Greeks and Romans, and most likely with the various tribes occupying the larger part of Europe. The most famous sausage in ancient Italy was from Lucania (modern Basilicata) and was called lucanica, a name which lives on in a variety of modern sausages in the Mediterranean. During the reign of the Roman emperor Nero, sausages were associated with the Lupercalia festival. Early in the 10th
+तीसरी सदी के प्रारंभ में विनचेस्टर की सुरक्षा के लिए पत्थर की दीवारों का निर्माण किया गया। उस समय इस शहर का विस्तार क्षेत्र में फैला हुआ था, जिसके कारण यह रोमन ब्रिटेन का पाचवां सबसे बड़ा शहर था। दीवार के बाहर भी कुछ नगर बसे हुए थे। हालांकि, अन्य रोमन शहरों की तरह विनचेस्टर का पतन भी चौथी सदी में हो गया। | After the Roman conquest of Britain, the settlement served as the capital () of the Belgae and was distinguished as Venta Belgarum, &quot;Venta of the Belgae&quot;. Although in the early years of the Roman province it was of subsidiary importance to Silchester and Chichester, Venta eclipsed them both by the latter half of the second century. At the beginning of the third century, Winchester was given protective stone walls. At around this time the city covered an area of , making it among the largest towns in Roman Britain by surface area. There was a limited suburban area outside the walls. Like many other Roman towns however, Winchester began to decline in the later fourth century.
 
-### test_query275 · negative_test_query275_00001 · PARTIAL
+### test_query1187 · negative_test_query1187_00001 · DIFFERENT
 
-Windows 281950 / 541289 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12889 passage 15
+Windows 292972 / 1464387 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1621 passage 3
 
-German forces pierced weak lines and disrupted communication with coordinated ground and air support, with differing tactics and context.
+Late Roman walls and urban decline recur, but the English passage does not identify Winchester and gives different features.
 
 Evaluation | Training
 ---|---
-ान जर्मन सेना द्वारा विकसित की गयी घुसपैठ की रणनीति बाद की रणनीतियों के लिए आधार बन गयी। जर्मन पैदल सेना छोटे, विकेन्द्रीकृत समूहों के रूप में विकसित हुई थी जो कमजोर बिंदुओं पर आगे बढ़ने और पिछड़े-क्षेत्रों के संवादों पर हमला करने के पक्ष में प्रतिरोध को नजरअंदाज करने में सफल रही थी। इसके साथ-साथ समन्वित तोपची सैनिक और हवाई बमबारी शामिल थी, जिसके पीछे भारी बंदूकों के साथ विशाल पैदल सेना थी, जिसने प्रतिरोध के केन्द्रों | page, Poland managed to mobilize only 70% of its planned forces, and many units were still forming or moving to their designated frontline positions. Opposing forces Germany Germany had a substantial numeric advantage over Poland and had developed a significant military before the conflict. The Heer (army) had some 2,400 tanks organized into six panzer divisions, utilizing a new operational doctrine. It held that these divisions should act in coordination with other elements of the military, punching holes in the enemy line and isolating selected units, which would be encircled and destroyed. This would be followed up by less-mobile mechanized infantry and foot soldiers. The Luftwaffe (air force) provided both tactical and strategic air power, particularly dive bombers that disrupted lines of supply and communications. Together, the new methods were nicknamed &quot;Blitzkrieg&quot; (lightning war). Historian Basil Liddell Hart claimed &quot;Poland was a full demonstration of the Blitzkrieg theory.&quot; Some other historians, however, disagree. Aircraft played a major role in the campaign. Bombers
+तीसरी सदी के प्रारंभ में विनचेस्टर की सुरक्षा के लिए पत्थर की दीवारों का निर्माण किया गया। उस समय इस शहर का विस्तार क्षेत्र में फैला हुआ था, जिसके कारण यह रोमन ब्रिटेन का पाचवां सबसे बड़ा शहर था। दीवार के बाहर भी कुछ नगर बसे हुए थे। हालांकि, अन्य रोमन शहरों की तरह विनचेस्टर का पतन भी चौथी सदी में हो गया। | The late Roman city (3rd and 4th centuries) is better known. It shows signs of decay and the construction of a wall that encloses an eleven hectare area. The town survived into the 5th century after Roman power had disappeared from the region, but by the end of the century only burial plots in abandoned buildings are found.
 
-### test_query275 · negative_test_query275_00006 · PARTIAL
+### test_query1187 · negative_test_query1187_00002 · PARTIAL
 
-Windows 281961 / 389489 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 578 passage 3
+Windows 292976 / 1578273 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 17880 passage 15
 
-Tukhachevsky derived Soviet deep operations from the Polish–Soviet war, with different preceding and doctrinal details.
+Shared Wessex, Winchester as English capital, and London supplanting it, with differing chronology.
 
 Evaluation | Training
 ---|---
-सन् 1916 में, जनरल अलेक्सी ब्रुसिलोव ने ब्रुसिलोव हमलों के दौरान घुसपैठ की रणनीति का इस्तेमाल कर सबको आश्चर्यचकित किया था। बाद में, युद्ध काल के वर्षों के दौरान सोवियत संघ की लाल सेना के सबसे प्रमुख अधिकारियों में से एक, मार्शल मिखाइल टखाचेवेस्की ने पोलिश-सोवियत युद्ध के अपने अनुभवों से गहराई तक ऑपरेशन की अवधारणा विकसित की. इन अवधारणाओं ने द्वितीय विश्व युद्ध के दौरान लाल सेना के सिद्धांत मार्गदर्शन किया। पैदल सेना और | In the late 1920s and throughout the 1930s, Soviet military theoreticians led by Marshal Mikhail Tukhachevsky developed the deep operations doctrine, a direct consequence of their Polish - Soviet War and Russian Civil War experiences. To achieve victory, deep operations envisage simultaneous corps - and army - size unit maneuvers of simultaneous parallel attacks throughout the depth of the enemy&#x27;s ground forces, inducing catastrophic defensive failure. The deep battle doctrine relies upon aviation and armor advances in the hope that maneuver warfare offers quick, efficient, and decisive victory. Marshal Tukhachevsky said that aerial warfare must be ``employed against targets beyond the range of infantry, artillery, and other arms. For maximum tactical effect aircraft should be employed en masse, concentrated in time and space, against targets of the highest tactical importance. &#x27;&#x27;
+ल एक हिस्सा ही बचा हुआ है। उत्तर, दक्षिण, पूर्व और पश्चिम में चार मुख्य द्वार स्थित हैं तथा इसके अलावा डर्नगेट और राजा का द्वार भी हैं। विनचेस्टर, पहले वेसेक्स की राजधानी थी और फिर इंग्लैंड की, लेकिन नार्मन विजय के कुछ समय बाद इसे लंदन को राजधानी बना दिया गया। विजेता विलियम के शासनकाल के प्रारंभ में डोम्सडे बुक का संग्रह इसी शहर में किया गया था। | In medieval times, South East England included much of the Kingdom of Wessex, which was the precursor to the modern state of England. Winchester was the capital of England after unification of the various states, including the kingdoms of Kent, Sussex and Mercia. Winchester stopped being the administrative capital of England some time in the 13th century as its influence waned while the City of London dominated commerce. The last monarch to be crowned at Winchester was Richard II in 1377, although the last monarch to be crowned by the Bishop of Winchester was Queen Mary I in 1553.
 
-### test_query275 · negative_test_query275_00007 · PARTIAL
+### test_query1187 · negative_test_query1187_00002 · PARTIAL
 
-Windows 281964 / 715630 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 3129 passage 1
+Windows 292976 / 481332 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 1641 passage 1
 
-Secret Reichswehr Lipetsk school in USSR tied to Versailles restrictions, with different facilities and operation details.
+Shared former capital Winchester and London&#x27;s rise during the eleventh century.
 
 Evaluation | Training
 ---|---
-रैशवर और लाल सेना ने 1926 में शुरू हुए कज़ान और लिपेत्स्क परीक्षणों और युद्धक अभ्यासों में सहयोग किया था। सोवियत संघ के अंदर स्थापित, इन दो केन्द्रों को बटालियन स्तर तक विमानों और बख्तरबंद वाहनों के फील्ड परीक्षण के साथ-साथ हवाई और बख्तरबंद युद्ध कौशल के स्कूलों की हाउसिंग के लिए इस्तेमाल किया गया था, जिनके जरिये अधिकारियों का क्रमानुसार उपयोग किया जाता था। ऐसा सोवियत संघ में, गुप्त रूप से, वर्साय की संधि के व्यावसायिक | The Lipetsk fighter-pilot school (German: &quot;Kampffliegerschule Lipezk&quot; , also known as &quot;Wivupal&quot; from its full German name) was a secret training school for fighter pilots operated by the German &quot;Reichswehr&quot; at Lipetsk, Soviet Union, because Germany was prohibited by the Treaty of Versailles from operating an air force, and had to find alternative means to continue training and development for the future &quot;Luftwaffe&quot;. The full German name for the facility, abbreviated with the &quot;Wivupal&quot; contraction, was the &quot;Wissenschaftliche Versuchs-und Prüfanstalt für Luftfahrzeuge&quot; (Scientific Research and Test
+ल एक हिस्सा ही बचा हुआ है। उत्तर, दक्षिण, पूर्व और पश्चिम में चार मुख्य द्वार स्थित हैं तथा इसके अलावा डर्नगेट और राजा का द्वार भी हैं। विनचेस्टर, पहले वेसेक्स की राजधानी थी और फिर इंग्लैंड की, लेकिन नार्मन विजय के कुछ समय बाद इसे लंदन को राजधानी बना दिया गया। विजेता विलियम के शासनकाल के प्रारंभ में डोम्सडे बुक का संग्रह इसी शहर में किया गया था। | By the 11th century, London was beyond all comparison the largest town in England. Westminster Abbey, rebuilt in the Romanesque style by King Edward the Confessor, was one of the grandest churches in Europe. Winchester had previously been the capital of Anglo-Saxon England, but from this time on, London became the main forum for foreign traders and the base for defence in time of war. In the view of Frank Stenton: &quot;It had the resources, and it was rapidly developing the dignity and the political self-consciousness appropriate to a national capital.&quot;
 
-### test_query279 · negative_test_query279_00001 · PARTIAL
+### test_query1187 · negative_test_query1187_00002 · PARTIAL
 
-Windows 281999 / 1613928 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 23949 passage 11
+Windows 292976 / 422928 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2990 passage 12
 
-Marxist Samir Amin popularized Eurocentrism in the 1980s, with distinct critiques and biography.
+Shared Winchester as former English capital and London&#x27;s subsequent preeminence.
 
 Evaluation | Training
 ---|---
-डिक्शनरी में यह शब्द नहीं मिलता था। पर अस्सी के दशक में समीर अमीन के मार्क्सवादी लेखन ने इसे बौद्धिक जगत में अक्सर इस्तेमाल की जाने वाली अवधारणा में बदल दिया। विडम्बना यह है कि मार्क्सवादी विद्वानों द्वारा गढ़ा गया यह पद मार्क्स के लेखन की आलोचना करने के लिए भी इस्तेमाल किया जाता है। मार्क्स को युरोसेंट्रिक करार देने वालों की कमी नहीं है। हालाँकि मार्क्स के लेखन में युरोपीय श्रेष्ठता का सहजात आग्रह तलाश करना | Samir Amin () (3 September 1931 – 12 August 2018) was an Egyptian-French Marxian economist, political scientist and world-systems analyst. He is noted for his introduction of the term Eurocentrism in 1988 and considered a pioneer of Dependency Theory.
+ल एक हिस्सा ही बचा हुआ है। उत्तर, दक्षिण, पूर्व और पश्चिम में चार मुख्य द्वार स्थित हैं तथा इसके अलावा डर्नगेट और राजा का द्वार भी हैं। विनचेस्टर, पहले वेसेक्स की राजधानी थी और फिर इंग्लैंड की, लेकिन नार्मन विजय के कुछ समय बाद इसे लंदन को राजधानी बना दिया गया। विजेता विलियम के शासनकाल के प्रारंभ में डोम्सडे बुक का संग्रह इसी शहर में किया गया था। | increased dramatically. By the 11th century, London was beyond all comparison the largest town in England. Westminster Abbey, rebuilt in the Romanesque style by King Edward the Confessor, was one of the grandest churches in Europe. Winchester had previously been the capital of Anglo-Saxon England, but from this time on, London became the main forum for foreign traders and the base for defence in time of war. In the view of Frank Stenton: &quot;It had the resources, and it was rapidly developing the dignity and the political
 
-### test_query279 · negative_test_query279_00004 · PARTIAL
+### test_query1187 · negative_test_query1187_00003 · PARTIAL
 
-Windows 282005 / 984593 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3484 passage 14
+Windows 292977 / 479495 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 741 passage 10
 
-European miracle elevated Europe above previously comparable Ottoman, Mughal and Chinese states, with different timelines and dynasties.
+Shared Winchester fire, reconstruction and wool trade, with separate biographical and bell details
 
 Evaluation | Training
 ---|---
-ऐतिहासिक दृष्टि से देखें तो यूरोपीय श्रेष्ठता का विचार पंद्रहवीं सदी में यूरोपीय साम्राज्यवाद के साथ-साथ सुदृढ़ हुआ। वैज्ञानिक क्रांति, वाणिज्यिक क्रांति और औपनिवेशिक साम्राज्यों के विस्तार ने आधुनिक युग के उदय के रूप में स्वयं को अभिव्यक्ति किया। इसे &#x27;यूरोपीयन चमत्कार&#x27; का दौर माना जाता है जिससे पहले यूरोप आर्थिक और प्रौद्योगिक दृष्टि से तुर्की की ऑटोमन ख़िलाफ़त, भारत के मुग़ल साम्राज्य और चीन के मिंग साम्राज्य | The Great Divergence or European miracle is the socioeconomic shift in which the Western world (i.e. Western Europe and the parts of the New World where its people became the dominant populations) overcame pre-modern growth constraints and emerged during the 19th century as the most powerful and wealthy world civilizations, eclipsing previously dominant or comparable civilizations from the Middle East and Asia such as the Ottoman Empire, Mughal India, Safavid Iran, Qing China and Tokugawa Japan, among others.
+1141 ई. में लगी एक भीषण आग से इस शहर का पतन काफी तीव्र गति से हुआ। हालांकि, विकहैम के विलियम (1320-1404) ने इस शहर के पुनर्स्थापन में महत्वपूर्ण भूमिका निभाई. विनचेस्टर के बिशप के रूप में, वे गिरिजाघर की अधिकांश मौजूदा संरचना के प्रति जिम्मेवार थे तथा उन्होंने विनचेस्टर कॉलेज की स्थापना की, जो आज भी पब्लिक स्कूल के रूप में प्रसिद्ध है। मध्य युग के दौरान, धीमी गति से पतन होने से पूर्व यह शहर ऊन के व्यापार का एक महत्वपूर्ण केंद्र था। | There was a fire in the city in 1141 during the Rout of Winchester. William of Wykeham played a role in the city&#x27;s restoration. As Bishop of Winchester he was responsible for much of the current structure of the cathedral, and he founded the still extant public school Winchester College. During the Middle Ages, the city was an important centre of the wool trade, before going into a slow decline. The curfew bell in the bell tower (near the clock in the picture), still sounds at 8:00 pm each evening.
 
-### test_query279 · negative_test_query279_00004 · PARTIAL
+### test_query1187 · negative_test_query1187_00003 · PARTIAL
 
-Windows 282006 / 570293 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14839 passage 5
+Windows 292978 / 479495 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 741 passage 10
 
-European global dominance and Industrial Revolution shared, with differing earlier comparisons and later decline.
+Shared medieval wool trade, decline, and the 8 p.m. curfew bell in the tower.
 
 Evaluation | Training
 ---|---
-ी की ऑटोमन ख़िलाफ़त, भारत के मुग़ल साम्राज्य और चीन के मिंग साम्राज्य के मुकाबले नहीं ठहर सकता था। अट्ठारहवीं और उन्नीसवीं सदी की औद्योगिक क्रांति और यूरोपीय उपनिवेशीकरण की दूसरी लहर के साथ ही यह अवधारणा अपने चरम पर पहुँच गयी। यूरोपीय ताकतें दुनिया में व्यापार और राजनीति पर छा गयीं। प्रगतिवाद और उद्योगवाद के आधार पर तेज़ी से विकसित हुई युरोपीय सभ्यता को विश्व का सार्वभौम केंद्र मानने वालों ने आखेट, खेती और पशुपालन | of the world, to the modern era. From this period onwards, Europe played a predominant role in global affairs. Between the 16th and 20th centuries, European nations controlled at various times the Americas, most of Africa, Oceania, and the majority of Asia. The Industrial Revolution, which began in the United Kingdom at the end of the 18th century, gave rise to radical economic, cultural, and social change in Western Europe, and eventually the wider world. Both world wars were largely focused upon Europe, contributing to a decline in Western European dominance in world affairs by the mid-20th
+से पतन होने से पूर्व यह शहर ऊन के व्यापार का एक महत्वपूर्ण केंद्र था। बेल टावर पर स्थित कर्फ्यू की घंटी (दिखाए गए तस्वीर में घड़ी के नजदीक) अभी भी प्रत्येक संध्या को 8.00 बजे बजती है। यह कर्फ्यू इस बात का संकेत था कि सुबह तक के लिए सभी घरों में आग बुझा दी जाए. | There was a fire in the city in 1141 during the Rout of Winchester. William of Wykeham played a role in the city&#x27;s restoration. As Bishop of Winchester he was responsible for much of the current structure of the cathedral, and he founded the still extant public school Winchester College. During the Middle Ages, the city was an important centre of the wool trade, before going into a slow decline. The curfew bell in the bell tower (near the clock in the picture), still sounds at 8:00 pm each evening.
 
-### test_query279 · negative_test_query279_00004 · PARTIAL
+### test_query1187 · negative_test_query1187_00003 · PARTIAL
 
-Windows 282006 / 984593 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3484 passage 14
+Windows 292977 / 1291549 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 5556 passage 9
 
-European ascendancy over Ottoman and Mughal societies shared, with different Chinese dynasties and chronology.
+Shared William of Wykeham&#x27;s dates, bishopric, and founding of Winchester College.
 
 Evaluation | Training
 ---|---
-ी की ऑटोमन ख़िलाफ़त, भारत के मुग़ल साम्राज्य और चीन के मिंग साम्राज्य के मुकाबले नहीं ठहर सकता था। अट्ठारहवीं और उन्नीसवीं सदी की औद्योगिक क्रांति और यूरोपीय उपनिवेशीकरण की दूसरी लहर के साथ ही यह अवधारणा अपने चरम पर पहुँच गयी। यूरोपीय ताकतें दुनिया में व्यापार और राजनीति पर छा गयीं। प्रगतिवाद और उद्योगवाद के आधार पर तेज़ी से विकसित हुई युरोपीय सभ्यता को विश्व का सार्वभौम केंद्र मानने वालों ने आखेट, खेती और पशुपालन | The Great Divergence or European miracle is the socioeconomic shift in which the Western world (i.e. Western Europe and the parts of the New World where its people became the dominant populations) overcame pre-modern growth constraints and emerged during the 19th century as the most powerful and wealthy world civilizations, eclipsing previously dominant or comparable civilizations from the Middle East and Asia such as the Ottoman Empire, Mughal India, Safavid Iran, Qing China and Tokugawa Japan, among others.
+1141 ई. में लगी एक भीषण आग से इस शहर का पतन काफी तीव्र गति से हुआ। हालांकि, विकहैम के विलियम (1320-1404) ने इस शहर के पुनर्स्थापन में महत्वपूर्ण भूमिका निभाई. विनचेस्टर के बिशप के रूप में, वे गिरिजाघर की अधिकांश मौजूदा संरचना के प्रति जिम्मेवार थे तथा उन्होंने विनचेस्टर कॉलेज की स्थापना की, जो आज भी पब्लिक स्कूल के रूप में प्रसिद्ध है। मध्य युग के दौरान, धीमी गति से पतन होने से पूर्व यह शहर ऊन के व्यापार का एक महत्वपूर्ण केंद्र था। | William of Wykeham (; 1320 or 1324 – 27 September 1404) was Bishop of Winchester and Chancellor of England. He founded New College, Oxford, and New College School in 1379, and founded Winchester College in 1382. He was also the clerk of works when much of Windsor Castle was built.
 
-### test_query281 · negative_test_query281_00002 · UNCERTAIN
+### test_query1187 · negative_test_query1187_00004 · PARTIAL
 
-Windows 282026 / 1411140 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 39595 passage 14
+Windows 292979 / 542290 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12954 passage 14
 
-Both describe a Shiva temple from Chola times, but Hindi does not identify it as Manikandeswarar.
+Shared Austen&#x27;s death date in Winchester and burial in its cathedral.
 
 Evaluation | Training
 ---|---
-यह भगवान शिव का मंदिर है, जो तमिल साम्राज्य के चोल वंशी राजाओं ने 9वीं और 10वीं सदी के बीच में बनवाया था। यह मंदिर अपने विशाल गोपुरम के लिए प्रसिद्ध है। | Thirumarperu Manikandeswarar Temple is a Hindu temple dedicated to Shiva in Tirumalpur in Ocheri-Tirumalpur road, Tamil Nadu, India. Constructed in the Dravidian style of architecture, the temple is believed to have been built during the Cholas period in the 9th century. Shiva is worshipped as Manikandeswarar and his consort Parvathi as Karunai Nayagi.
+प्रसिद्ध उपन्यासकार जेन ऑस्टेन का निधन विनचेस्टर में 18 जुलाई 1817 को हुआ तथा उन्हें गिरिजाघर में ही दफनाया गया था। रोमांटिक कवि जॉन कीट्स विनचेस्टर में मध्य अगस्त से अक्टूबर 1819 तक रहे. कीट्स ने &#x27;इसाबेला&#x27;, &#x27;सेंट एग्नीज इव&#x27;, &#x27;टू ऑटम&#x27; और &#x27;लामिया&#x27; का लेखन विनचेस्टर में ही किया था। &#x27;हाईपेरियन&#x27; तथा पांच भागों वाले त्रासदी भरे काव्य &#x27;ओथो द ग्रेट&#x27; के कुछ हिस्से भी विनचेस्टर में ही लिखे गए थे। | ivities. By mid-April, Austen was bedridden. The following month Cassandra and Henry brought her to Winchester for medical treatment, but she died there on 18 July 1817 at age 41. Through his clerical connections, Henry arranged for his sister to be buried in the north aisle of the nave of Winchester Cathedral. The epitaph composed by her brother James praises Austen&#x27;s personal qualities – including the &quot;extraordinary endowments of her mind&quot; – and expresses hope for
 
-### test_query281 · negative_test_query281_00002 · DIFFERENT
+### test_query1189 · negative_test_query1189_00001 · DIFFERENT
 
-Windows 282026 / 397929 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 1777 passage 3
+Windows 293003 / 1586573 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 19303 passage 1
 
-Unnamed ninth-century Chola temple versus later Nagaresvaradeva temple despite Shiva dedication.
+Similar desert heat and loo winds, but uncertain correspondence and differing winters and rainfall.
 
 Evaluation | Training
 ---|---
-यह भगवान शिव का मंदिर है, जो तमिल साम्राज्य के चोल वंशी राजाओं ने 9वीं और 10वीं सदी के बीच में बनवाया था। यह मंदिर अपने विशाल गोपुरम के लिए प्रसिद्ध है। | &quot;. However, despite much pillage, the large temple with its majestic &quot;great&quot; hall (&quot;mantapa&quot;) still retains some of its original beauty. That the temple was built in honor of the Hindu god Shiva comes from two short inscriptions in the temple which begin with a salutation to &quot;Shambu&quot; (another name for the Hindu god Shiva). There are other inscriptions in the temple, two of which are dated 1138 CE and one dated 1091 that record grants to the god &quot;Nagaresvaradeva&quot;. The temple is protected as a monument of national importance by the Archaeological Survey of India.
+यहां की भूमि मुख्य रूप से टिबेनुमा एवं समतल दोनों प्रकार की है। यहां की जलवायु मुख्यत: शुष्क है। गर्मीयो में बहुत ज्यादा गर्मी पङती है एवं धुलभरी आंधियाँ व लू चलती है। इसके कारण पारा 45 °C से उपर चला जाता है। इस गांव में वर्षा की मात्रा औसत ही रहती है। सर्दियों में साधारण सर्दी पङती है। | The natural climatic conditions in the village are very harsh. The temperature ranges from sub-zero in winters to more than 50°C in summers. The summers bring hot waves of air called &quot;loo&quot;. The village lies in the Thar Desert region, and annual rainfall is very low, on the scale of 450 mm. The people in the region depend on rainwater for agriculture.
 
-### test_query281 · negative_test_query281_00003 · UNCERTAIN
+### test_query1189 · negative_test_query1189_00001 · DIFFERENT
 
-Windows 282027 / 1560129 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 14945 passage 0
+Windows 293003 / 1576171 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 17550 passage 13
 
-Ninth-century Chola construction and inscriptions align but the temple is unnamed in both windows.
+Generic overlap in hot summers, dryness and milder winters without a shared place.
 
 Evaluation | Training
 ---|---
-नौवीं सदी में चोल साम्राज्य के राजाओं ने इसकी स्थापना की थी, जिसका उल्लेख यहां मौजूद शिलालेखों में मिलता है। | There are many inscriptions associated with the temple indicating contributions from Cholas, Thanjavur Nayaks and Thanjavur Marathas. The oldest parts of the present masonry structure were built during the Chola dynasty in the 9th century, while later expansions, are attributed to later periods, up to the Thanjavur Nayaks during the 16th century.
+यहां की भूमि मुख्य रूप से टिबेनुमा एवं समतल दोनों प्रकार की है। यहां की जलवायु मुख्यत: शुष्क है। गर्मीयो में बहुत ज्यादा गर्मी पङती है एवं धुलभरी आंधियाँ व लू चलती है। इसके कारण पारा 45 °C से उपर चला जाता है। इस गांव में वर्षा की मात्रा औसत ही रहती है। सर्दियों में साधारण सर्दी पङती है। | Wertago has extremely hot summers and mild winters. The annual average rainfall is which would make it a semi-arid climate except that its high evapotranspiration, or its aridity, makes it a desert climate. The parish has a Köppen climate classification of BWh (Hot desert),. is almost unpopulated, with less than two inhabitants per square kilometer.
 
-### test_query281 · negative_test_query281_00003 · DIFFERENT
+### test_query1189 · negative_test_query1189_00001 · DIFFERENT
 
-Windows 282027 / 1460001 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1094 passage 13
+Windows 293003 / 1535024 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 11138 passage 11
 
-Establishment of a structure is different from the emergence of the Chola Empire.
+Similar high heat and dry climate in differently identified settlements.
 
 Evaluation | Training
 ---|---
-नौवीं सदी में चोल साम्राज्य के राजाओं ने इसकी स्थापना की थी, जिसका उल्लेख यहां मौजूद शिलालेखों में मिलता है। | The Chola Empire, often referred to as the Imperial Cholas, was a medieval Indian thalassocratic empire established by Pottapi branch of the Chola dynasty that rose to prominence during the middle of the 9th century CE and successfully united southern India under their rule.
+यहां की भूमि मुख्य रूप से टिबेनुमा एवं समतल दोनों प्रकार की है। यहां की जलवायु मुख्यत: शुष्क है। गर्मीयो में बहुत ज्यादा गर्मी पङती है एवं धुलभरी आंधियाँ व लू चलती है। इसके कारण पारा 45 °C से उपर चला जाता है। इस गांव में वर्षा की मात्रा औसत ही रहती है। सर्दियों में साधारण सर्दी पङती है। | Tindouf has a hot desert climate (Köppen climate classification BWh), with extremely hot summers and very warm winters. There is very little rain for most of the year, generally concentrated in February and —associated with the West African Monsoon— by September–October. The region can be hit by rare events of heavy rain, such as in February 2006 or October 2015. Summer daytime temperatures commonly approach 45 °C (113 °F) with blazing sunshine, while winter nighttime temperatures can sometimes drop to 5 °C (41 °F) or less. On 31 July 2023, a maximum temperature of was registered in Tindouf.
 
-### test_query285 · negative_test_query285_00003 · PARTIAL
+### test_query1189 · negative_test_query1189_00005 · DIFFERENT
 
-Windows 282073 / 715375 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 3099 passage 8
+Windows 293007 / 1587282 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 19432 passage 3
 
-Gum bleeding can indicate inflamed tissue, with flossing versus dental probing and ulceration.
+Both mention farming and animal husbandry but emphasize different animals and lack a matching place.
 
 Evaluation | Training
 ---|---
-कभी-कभार लोमक करने और/या गलत तरीके से लोमक करने से मसूड़ों से रक्तस्राव हो सकता है। रक्तस्राव का मुख्य कारण मसूड़े के प्रदाह के कारण मसूड़ों के ऊतकों का शोथ हो सकता है। | Bleeding on probing which is also known as bleeding gums or gingival bleeding is a term used by dentists and dental hygienists when referring to bleeding that is induced by gentle manipulation of the tissue at the depth of the gingival sulcus, or interface between the gingiva and a tooth. Bleeding on probing, often abbreviated BOP, is a sign of inflammation and indicates some sort of destruction and erosion to the lining of the sulcus or the ulceration of sulcular epithelium. The blood comes from lamina propria after the ulceration of the lining.
+ग्रामीण जन पशुपालन एवं कृषि कार्य भी करते है। पशुओं में मुख्यतः गाय, भैंस, ऊंट, भेङ तथा बकरियों को पाला जाता है। | The main activity in which the locals are involved is agriculture, with fields on northern side of the village and some agricultural land also to the south. Farmers are involved in cattle breeding and poultry farming. Recently vegetable growing and horse breeding have also become popular. Locals also work in nearby towns such as Ormož, Ptuj, and Maribor.
 
-### test_query286 · negative_test_query286_00005 · PARTIAL
+### test_query1189 · negative_test_query1189_00005 · DIFFERENT
 
-Windows 282085 / 820347 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 3286 passage 12
+Windows 293007 / 1356896 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 21968 passage 13
 
-Wilkinson&#x27;s deciding drop goal won the 2003 Rugby World Cup, with different foot and match details.
+Similar livestock mixes in unlinked descriptions of rural populations.
 
 Evaluation | Training
 ---|---
-रग्बी यूनियन में जॉनी विल्किनसन ऐसे खिलाड़ी के प्रमुख उदाहरण है, जो दोनों ही पैरों से एक समान रूप से उम्दा किक करते हैं, मिसाल के तौर पर वे आमतौर बाएं पैर से किक करते हैं, लेकिन जिस ड्रॉप्ड गोल के कारण उन्हें 2003 में रग्बी विश्व कप प्राप्त हुआ, उसमें उन्होंने दाएं पैर का उपयोग किया था। | The 2003 Rugby World Cup Final was won by England who defeated Australia 20 points to 17. The match went into extra time, in which Jonny Wilkinson kicked a dropped goal in the final minute to seal England&#x27;s first Rugby World Cup title.
+ग्रामीण जन पशुपालन एवं कृषि कार्य भी करते है। पशुओं में मुख्यतः गाय, भैंस, ऊंट, भेङ तथा बकरियों को पाला जाता है। | , the population was estimated at 43,853 (21,543 female and 22,310 male) with 97% rural and 3% urban. The dominant climate condition is arid and the population relies on hand-dug shallow wells and ponds for water sources. The residents engage in livestock production, predominantly cattle, sheep and goats, but also equines, camel and poultry.
 
-### test_query288 · negative_test_query288_00006 · PARTIAL
+### test_query1189 · negative_test_query1189_00005 · DIFFERENT
 
-Windows 282114 / 1363761 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 24088 passage 6
+Windows 293007 / 1568453 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 16253 passage 6
 
-Original GLONASS in 1982, index 11F654 and successor GLONASS-M shared, with differing satellite generation and launch history.
+Generic farming and livestock overlap, with only the English passage identifying Manari.
 
 Evaluation | Training
 ---|---
-विकास के तीन दशकों में उपग्रह की डिजाइन में कई बार सुधार किए गए हैं और इन्हें तीन पीढ़ियों: मूल ग्लोनास (1982 से), ग्लोनास-एम (2003 से) और ग्लोनास-के (2011 से) में बांटा जा सकता है। प्रत्येक ग्लोनास उपग्रह को एक जीआरएयू पदनाम 11एफ654 मिला है और उनमें से प्रत्येक को सैन्य &quot;कॉसमॉस-एनएनएनएन&quot; पदनाम भी मिला है। | GLONASS (), also known as Uragan () (GRAU Index 11F654) are the first generation of Uragan satellite used as part of the Russian GLONASS radio-based satellite navigation system. Developed by Reshetnev Information Satellite Systems, it had its debut launch on 12 October 1982, with the last launched unit on 25 December 2005 and the retirement of the last unit Kosmos 2403 on 30 April 2009. It has been superseded by the GLONASS-M (GRAU Index 11F654M), the second-generation satellites.
+ग्रामीण जन पशुपालन एवं कृषि कार्य भी करते है। पशुओं में मुख्यतः गाय, भैंस, ऊंट, भेङ तथा बकरियों को पाला जाता है। | The main economic activities in Manari are based in agribusiness, especially the raising of sheep, goats, cattle, and plantations of corn, beans and manioc.
 
-### test_query289 · negative_test_query289_00007 · PARTIAL
+### test_query1192 · negative_test_query1192_00001 · PARTIAL
 
-Windows 282136 / 827850 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 6910 passage 12
+Windows 293044 / 1412043 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 39940 passage 6
 
-Price Is Right began in 1972 with Barker for 35 years and Carey followed in 2007.
+Shared Google Gadgets API for interactive personalized homepage gadgets and open authoring.
 
 Evaluation | Training
 ---|---
-सीबीस के दिन के कार्यक्रमों की सूची प्रसिद्ध खेल धारावाहिक द प्राईस इज़ राईट का होम है। द प्राईस इज़ राईट ने अपने निर्माण का काम 1972 में शुरू किया, यह नेटवर्क टेलीविजन पर दिन के समय चलने वाले खेल के धारावाहिक के रूप में उल्लिखित है। बोब बार्कर द्वारा 35 साल तक मेजबानी करने के बाद, इस कार्यक्रम की मेजबान अब अभिनेता/हास्य अभिनेता ड्रयू कैरी द्वारा 2007 से की जा रही है। नेटवर्क शास्त्रीय खेल कार्यक्रम लेट्स मेक ए डील के नवीन | Bob Barker began hosting The Price Is Right on September 4, 1972, and completed a 35 - year tenure on June 15, 2007. Barker was hired as host while still hosting the stunt comedy show Truth or Consequences. His retirement coincided with his 50th year as a television host. His final show aired on June 15, 2007, and was repeated in primetime, leading into the network&#x27;s coverage of the 34th Daytime Emmy Awards. In addition to hosting, Barker became Executive Producer of the show in March 1988 when Frank Wayne died and continued as such until his retirement, gaining significant creative control over the series between 2000 and his 2007 retirement. He also was responsible for creating several of the show&#x27;s pricing games, as well as launching The Price Is Right $1,000,000 Spectacular primetime spin - off. Reruns of Barker&#x27;s final season were aired throughout the summer from the Monday after his final show (June 18, 2007) until the Friday before Drew Carey&#x27;s debut as host (October 12, 2007), when the season 35 finale was re-aired. During his time as host, Barker missed only one taping of
+आईगूगल गैजेट्स प्रयोक्ता के साथ बातचीत करते हैं और गूगल गैजेट्स एपीआई का उपयोग करते हैं। गूगल डेस्कटॉप के लिए कुछ गूगल गैजेट को विकसित किया जाता है जो कि आईगूगल के भीतर भी प्रयोग किया जा सकता है। गूगल गैजेट API सार्वजनिक है और किसी भी जरूरत के लिए किसी को भी इसे विकसित करने का भी अनुमति देता है। | From their site: The Google Gadgets API provides a way to put third-party content onto the Google homepage. The main use of the Google Gadgets API is to create gadgets (mini-applications) that users can add to their Google personalized homepages and other Google properties. For example, you could create a photo album gadget, or a gadget that displays an interactive game. The API is designed to be simple enough so that anyone can turn his or her web page or application into a gadget. The following is a list of how-to and tutorial content that matched your search term. ProgrammableWeb&#x27;s how-to content comes from two sources; full-blown tutorials that we publish ourselves and other highly relevant tutorials that we find elsewhere on the Web. This list represents on combination of both tutorial types and if you go to ProgrammableWeb&#x27;s API University, you&#x27;ll not only be able to find more, they are organized based on your role (API providers or developers who consumes APIs). If you know of a tutorial that would be of interest to the ProgrammableWeb community, we&#x27;d like to know about it.
 
-### test_query289 · negative_test_query289_00007 · PARTIAL
+### test_query1193 · negative_test_query1193_00000 · PARTIAL
 
-Windows 282136 / 829142 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 7705 passage 9
+Windows 293056 / 983455 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3420 passage 6
 
-Same Barker 1972–2007 tenure and transition to Carey, with expanded Barker production and broadcast details.
+Shared non-fungible tokens authenticating digital items and involving blockchain-recorded transactions.
 
 Evaluation | Training
 ---|---
-सीबीस के दिन के कार्यक्रमों की सूची प्रसिद्ध खेल धारावाहिक द प्राईस इज़ राईट का होम है। द प्राईस इज़ राईट ने अपने निर्माण का काम 1972 में शुरू किया, यह नेटवर्क टेलीविजन पर दिन के समय चलने वाले खेल के धारावाहिक के रूप में उल्लिखित है। बोब बार्कर द्वारा 35 साल तक मेजबानी करने के बाद, इस कार्यक्रम की मेजबान अब अभिनेता/हास्य अभिनेता ड्रयू कैरी द्वारा 2007 से की जा रही है। नेटवर्क शास्त्रीय खेल कार्यक्रम लेट्स मेक ए डील के नवीन | Bob Barker began hosting The Price Is Right on September 4, 1972 and completed a 35 - year tenure on June 15, 2007. Barker was hired as host while still hosting the stunt comedy show Truth or Consequences. His retirement coincided with his 50th year as a television host. His final show aired on June 15, 2007 and was repeated in primetime, leading into the network&#x27;s coverage of the 34th Daytime Emmy Awards. In addition to hosting, Barker became Executive Producer of the show in March 1988 when Frank Wayne died and continued as such until his retirement, gaining significant creative control over the series between 2000 and his 2007 retirement. He also was responsible for creating several of the show&#x27;s pricing games, as well as launching The Price Is Right $1,000,000 Spectacular primetime spin - off. Reruns of Barker&#x27;s final season were aired throughout the summer from the Monday after his final show (June 18, 2007) until the Friday before Drew Carey&#x27;s debut as host (October 12, 2007), when the season 35 finale was re-aired. During his time as host, Barker missed only one taping of
+नॉन-फन्जिबल टोकन (एनएफटी) एक खास डिजिटल पहचान है जो एक ब्लॉकचेन पर रिकॉर्ड किया जाता है। इसका इस्तेमाल मालिकानाहक और प्रामाण सत्यापित करने के लिए किया जाता है। इसे कॉपी, बदला, या तोड़ा नहीं जा सकता है। एनएफटी का मालिकानाहक ब्लॉकचेन में दर्ज किया जाता है। उसे मालिक द्वारा ट्रांस्फर किया जा सकता है, जिससे एनएफटी का कारोबार किया जा सकता है। एनएफटी कोई भी बना सकता है, और बनाने के लिए थोड़ी या ना के बराबर कोडिंग की ज़रूरत | Encore un acronyme que certains d’entre vous ne connaissent peut-être pas. Nous vous éclairons à ce sujet. NFT signifie Non-Fungible Token que l’on traduit par « jeton non fongible ». Derrière votre écran, vous êtes toujours perdu ? Normal. Ce sont en fait des jetons numériques qui permettent d’acheter, sur Internet des choses quelque peu intangibles comme un tweet, ou encore une musique, entendue dans un jeu vidéo et que l’on veut utiliser ou écouter chez soi. Le NFT certifie alors leur authenticité avec un code. C’est l’achat de ce code qui fait de vous le propriétaire de l’objet dématérialisé, acheté sur le web. Tous ces objets font l’objet de ventes sur la blockchain. Ce mot doit vous dire quelque chose parce qu’il est associé à une autre chose entièrement digitale : la cryptomonnaie. Pourtant, même si vous avez acheté l’objet et en possédez une version certifiée, d’autres personnes peuvent continuer à le regarder sur le web. C’est un produit toujours duplicable. Pour autant, les NFT sont des instruments financiers qui peuvent
 
-### test_query289 · negative_test_query289_00007 · PARTIAL
+### test_query1193 · negative_test_query1193_00000 · PARTIAL
 
-Windows 282136 / 432039 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 2591 passage 3
+Windows 293057 / 980271 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3255 passage 8
 
-Price Is Right&#x27;s 1972 version was hosted by Barker and Carey from 2007, with different franchise details.
+Shared link to digital assets and contrast with interchangeable cryptocurrency units.
 
 Evaluation | Training
 ---|---
-सीबीस के दिन के कार्यक्रमों की सूची प्रसिद्ध खेल धारावाहिक द प्राईस इज़ राईट का होम है। द प्राईस इज़ राईट ने अपने निर्माण का काम 1972 में शुरू किया, यह नेटवर्क टेलीविजन पर दिन के समय चलने वाले खेल के धारावाहिक के रूप में उल्लिखित है। बोब बार्कर द्वारा 35 साल तक मेजबानी करने के बाद, इस कार्यक्रम की मेजबान अब अभिनेता/हास्य अभिनेता ड्रयू कैरी द्वारा 2007 से की जा रही है। नेटवर्क शास्त्रीय खेल कार्यक्रम लेट्स मेक ए डील के नवीन | The Price Is Right is a television game show franchise originally produced by Mark Goodson and Bill Todman, and created by Bob Stewart, and is currently produced and owned by FremantleMedia (Endemol in Netherlands). The franchise centers on television game shows, but also includes merchandise such as video games, printed media and board games. The franchise began in 1956 as a television game show hosted by Bill Cullen and was revamped in 1972. This version was originally hosted by Bob Barker. Since 2007, Drew Carey has hosted the program.
+ई भी बना सकता है, और बनाने के लिए थोड़ी या ना के बराबर कोडिंग की ज़रूरत होती है। एनएफटी अक्सर कला, तस्वीर, वीडियो, और ऑडियो जैसे डिजिटल फाइल से जुड़े होते हैं। क्योंकि एनएफटी की खास पहचान है, वो क्रिप्टोकरेंसी से अलग होते हैं, जो फन्जिबल होते हैं। | ctionnement des NFT. La différence majeure se trouve dans le fait que les monnaies digitales sont fongibles. Vous pouvez discuter un bitcoin contre un autre bitcoin, par exemple. En revanche, vous ne pouvez pas le prendre pour un NFT. Un jeton non fongible est relié à un actif numérique profession libérale et ne peut être remplacé.
 
-### test_query289 · negative_test_query289_00007 · PARTIAL
+### test_query1193 · negative_test_query1193_00000 · PARTIAL
 
-Windows 282136 / 813436 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 1551 passage 2
+Windows 293056 / 680001 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 6894 passage 15
 
-The 1972 version starred Barker and Carey took over in 2007, with additional past and franchise detail.
+Shared unique, indivisible digital tokens used to demonstrate ownership and authenticity.
 
 Evaluation | Training
 ---|---
-सीबीस के दिन के कार्यक्रमों की सूची प्रसिद्ध खेल धारावाहिक द प्राईस इज़ राईट का होम है। द प्राईस इज़ राईट ने अपने निर्माण का काम 1972 में शुरू किया, यह नेटवर्क टेलीविजन पर दिन के समय चलने वाले खेल के धारावाहिक के रूप में उल्लिखित है। बोब बार्कर द्वारा 35 साल तक मेजबानी करने के बाद, इस कार्यक्रम की मेजबान अब अभिनेता/हास्य अभिनेता ड्रयू कैरी द्वारा 2007 से की जा रही है। नेटवर्क शास्त्रीय खेल कार्यक्रम लेट्स मेक ए डील के नवीन | The Price Is Right is a television game show franchise originally produced by Mark Goodson and Bill Todman, and created by Bob Stewart, and is currently produced and owned by FremantleMedia now Fremantle (Endemol in Netherlands). The franchise centers on television game shows, but also includes merchandise such as video games, printed media and board games. The franchise began in 1956 as a television game show hosted by Bill Cullen and was revamped in 1972. This version was originally hosted by Bob Barker. Since 2007, Drew Carey has hosted the program.
+नॉन-फन्जिबल टोकन (एनएफटी) एक खास डिजिटल पहचान है जो एक ब्लॉकचेन पर रिकॉर्ड किया जाता है। इसका इस्तेमाल मालिकानाहक और प्रामाण सत्यापित करने के लिए किया जाता है। इसे कॉपी, बदला, या तोड़ा नहीं जा सकता है। एनएफटी का मालिकानाहक ब्लॉकचेन में दर्ज किया जाता है। उसे मालिक द्वारा ट्रांस्फर किया जा सकता है, जिससे एनएफटी का कारोबार किया जा सकता है। एनएफटी कोई भी बना सकता है, और बनाने के लिए थोड़ी या ना के बराबर कोडिंग की ज़रूरत | Assistant: Title: NFTs: Igniting a Digital Revolution Introduction: In recent years, the digital world has witnessed a groundbreaking phenomenon called Non-Fungible Tokens, more commonly known as NFTs. These unique digital assets have captured attention and sparked a digital revolution like no other. In this blog post, we will delve into the fascinating world of NFTs, exploring their significance, impact, and potential future. Understanding NFTs: At its core, an NFT represents a digital ownership certificate or proof of authenticity for a specific digital asset. Unlike cryptocurrencies such as Bitcoin or Ethereum, which are fungible and interchangeable, NFTs are indivisible, unique, and can represent a wide range of digital items like art, music, videos, digital collectibles, and even virtual real estate. Value and Ownership: NFTs have unlocked immense value for digital creators. Artists, musicians, and content creators now have the ability to directly sell their work, bypassing traditional intermediaries and earning royalties with …
 
-### test_query289 · negative_test_query289_00007 · PARTIAL
+### test_query1193 · negative_test_query1193_00002 · PARTIAL
 
-Windows 282136 / 518879 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 10645 passage 8
+Windows 293059 / 983467 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3420 passage 13
 
-CBS Price Is Right and Barker&#x27;s 1972–2007 tenure shared, with different successor and career detail.
+Shared 2014 origins, Kevin McCoy and Anil Dash, blockchain art linkage, and Monetized Graphics name.
 
 Evaluation | Training
 ---|---
-सीबीस के दिन के कार्यक्रमों की सूची प्रसिद्ध खेल धारावाहिक द प्राईस इज़ राईट का होम है। द प्राईस इज़ राईट ने अपने निर्माण का काम 1972 में शुरू किया, यह नेटवर्क टेलीविजन पर दिन के समय चलने वाले खेल के धारावाहिक के रूप में उल्लिखित है। बोब बार्कर द्वारा 35 साल तक मेजबानी करने के बाद, इस कार्यक्रम की मेजबान अब अभिनेता/हास्य अभिनेता ड्रयू कैरी द्वारा 2007 से की जा रही है। नेटवर्क शास्त्रीय खेल कार्यक्रम लेट्स मेक ए डील के नवीन | Robert William Barker (born December 12, 1923) is an American former television game show host. He is known for hosting CBS&#x27;s &quot;The Price Is Right&quot; from 1972 to 2007, making it the longest-running daytime game show in North American television history, and for hosting &quot;Truth or Consequences&quot; from 1956 to 1974.
+पहला एनएफटी, क्वांटम, मई 2014 में कैविन मैककॉय और अनिल डैश ने बनाया था। इसमें मैककॉय की पत्नी जेनिफर का बनाया गया एक वीडियो क्लिप है। न्यू यॉर्क में सेवन ऑन सेवन सम्मेलनों के लिए एक लाइव प्रस्तूति के दौरान, मैककॉय ने नेमकॉइन ब्लॉकचैन पर वीडियो रजिस्टर किया और डैश को $4 के लिए बेच दिया। मैककॉय और डैश ने तकनीक को &quot;मॉनेटाइज़्ड ग्राफिक&quot; बोला। इसने साफ-साफ एक एनएफटी को एक कला के काम से जोड़ा। | Un article du New York Times vendu à 560 000$, le premier tweet de Jack Dorsey qui atteint 2,9 millions, une œuvre de Beeple qui s’envole à 69 millions… Avant de devenir une manne financière, les NFT avaient un tout autre objectif. Et c’est son créateur qui le dit. Les NFT sont sur toutes les lèvres. Celles des artistes numériques comme des plus grands spéculateurs. Mais avant que les non-fongible tokens fassent parler d’eux, ils ont eu une existence plutôt confidentielle. Et celle-ci a commencé en 2014. Tout ça à cause de Tumblr À l’époque, l’entrepreneur Anil Dash et l’artiste numérique Kevin McCoy sont éblouis par le foisonnement de la communauté créative de Tumblr. Des images, des vidéos, des photos…, le tout était partagé sans aucun moyen de créditer une œuvre ou de récompenser la personne qui en était à l’origine. « Nous avons mis au point la première version d’une solution basée sur la blockchain pour certifier l&#x27;originalité d&#x27;un ouvrage numérique. » Son petit nom, à l’époque ? Monetized Graphics. Rien ne s’est passé
 
-### test_query29 · negative_test_query29_00001 · PARTIAL
+### test_query1199 · negative_test_query1199_00005 · PARTIAL
 
-Windows 279028 / 1584897 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 19020 passage 2
+Windows 293124 / 693228 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 523 passage 4
 
-Haridas taught Tansen, a celebrated Mughal court musician, with different childhood and genre history.
+Shared 2009 Barcelona win over Manchester United by 2–0 and Messi&#x27;s second goal.
 
 Evaluation | Training
 ---|---
-संगीत सम्राट तानसेन अकबर के अनमोल नवरत्नों में से एक थे। अपनी संगीत कला के रत्न थे। इस कारण उनका बड़ा सम्मान था। संगीत गायन के बिना ‍अकबर का दरबार सूना रहता था। तानसेन के ताऊ बाबा रामदास उच्च कोटि के संगीतकार थे। वह वृंदावन के स्वामी हरिदास के शिष्य थे। उन्हीं की प्रेरणा से बालक तानसेन ने बचपन से ही संगीत की शिक्षा पाई। स्वामी हरिदास के पास तानसेन ने बारह वर्ष की आयु तक संगीत की शिक्षा पाई। वहीं उन्होंने साहित्य एवं | The earliest source that mentions a musical genre called Dhrupad is Ain-i-Akbari of Abu Fazl (1593). Later works attribute much of the material to musicians in the court of Man Singh Tomar (fl. 1486–1516) of Gwalior. In these accounts from the Mughal court Dhrupad is portrayed as a musical form which is relatively new; and according to Sanyal, most sources agree that Drupad owes its origin to the court of Man Singh Tomar. Ravi Shankar states that the form appeared in the fifteenth century as a development from the prabandha, which it replaced. The 16th century Bhakti saint and poet-musician Swami Haridas (also in the Nimbarka Sampradaya), was a well known dhrupad singer with songs dedicated to Krishna. It became the court music in the Mughal court with Swami Haridas&#x27; pupil Tansen famous, among other things, for his Dhrupad compositions.
+अंत में, ज़ावी ने मेनचेस्टर युनाईटेड के खिलाफ 2009 की चैम्पियन्स लीग फाइनल को जीतने में बार्सेलोना की मदद की, जो 2–0 के साथ ख़त्म हुई, इसमें ज़ावी ने 69 मिनट के बाद लायोनल मेस्सी के हेडर को गेंद पास कर के दूसरे गोल में मदद की. उन्होंने लगभग स्कोर बना ही लिया था, क्योंकि उनका शोट पेनल्टी बॉक्स के ठीक बाहर से आया और उसने पोस्ट को हिट किया। | The 2009 UEFA Champions League Final was played on 27 May 2009 at the Stadio Olimpico in Rome, Italy. The match determined the winners of the 2008–09 season of the UEFA Champions League, a tournament for the top football clubs in Europe. The match was won by Barcelona of Spain, who beat England&#x27;s Manchester United 2–0. Samuel Eto&#x27;o opened the scoring in the 10th minute, and Lionel Messi added another goal 20 minutes from the end to earn Barcelona a historic treble of La Liga, the Copa del Rey and the Champions League, a feat never before achieved by a Spanish club. The match was refereed by Swiss referee Massimo Busacca.
 
-### test_query29 · negative_test_query29_00003 · PARTIAL
+### test_query1204 · negative_test_query1204_00000 · PARTIAL
 
-Windows 279031 / 820000 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 3174 passage 8
+Windows 293180 / 554151 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13751 passage 12
 
-Tansen&#x27;s career with Raja Ramchandra of Rewa and musical development shared, with differing later career and ages.
+Shared 1870 founding of Rockefeller&#x27;s Standard Oil in Cleveland and its postwar industrial setting.
 
 Evaluation | Training
 ---|---
-एक बार वह रीवा (मध्यप्रदेश) के राजा रामचंद्र के दरबार में गाने आए। उन्होंने तानसेन का नाम तो सुना था पर गायन नहीं सुना था। उस दिन तानसेन का गायन सुनकर राजा रामचंद्र मुग्ध हो गए। उसी दिन से तानसेन रीवा में ही रहने लगे और उन्हें राज गायक के रूप में हर तरह की आर्थिक सुविधा के साथ सामाजिक और राजनीतिक सम्मान दिया गया। तानसेन पचास वर्ष की आयु तक रीवा में रहे। इस अवधि में उन्होंने अपनी संगीत-साधना को मोहक और लालित्यपूर्ण बना | Tansen (c. 1500 -- 1586), also referred to as Tan Sen or Ramtanu, was a prominent figure of North Indian (Hindustani) classical music. Born in a Hindu family, he learned and perfected his art in the northwest region of modern Madhya Pradesh. He began his career and spent most of his adult life in the court and patronage of the Hindu king of Rewa (princely state), Raja Ramchandra Singh (r. 1555 -- 1592), where Tansen&#x27;s musical abilities and studies gained widespread fame. This reputation brought him to the attention of the Mughal Emperor Akbar, who sent messengers to Raja Ramchandra Singh, requesting Tansen to join the musicians at the Mughal court. Tansen did not want to go, encouraged him to gain wider audience, and sent him along with gifts to Akbar. In 1562, about the age of 60, the Vaishnava musician Tansen joined the Akbar court, and his performances became a subject of many court historians.
+क्लीवलैंड ने अमेरिकी गृहयुद्ध के बाद तेजी से विकास किया। पूर्वी तट और मध्य-पश्चिमी के बीच परिवहन केन्द्र के रूप में शहर की प्रमुख भौगोलिक स्थिति ने एक वाणिज्यिक केंद्र के रूप में इसके विकास में महत्वपूर्ण भूमिका निभाई। क्लीवलैंड मिनेसोटा से भेजे गए लौह अयस्क के लिए एक गंतव्य के रूप में सेवारत था, साथ ही रेल द्वारा कोयले का परिवहन भी किया जाता था। 1870 में, जॉन डी. रॉकफेलर ने क्लीवलैंड में स्टैंडर्ड ऑइल की स्थापना की। 1885 | of the American Civil War, Cleveland was one of the five main refining centers in the U.S. (besides Pittsburgh, Pennsylvania, New York, and the region in northwestern Pennsylvania where most of the oil originated). By 1869 there was three times more kerosene refining capacity than needed to supply the market, and the capacity remained in excess for many years. On 10 January, 1870, Rockefeller abolished the partnership of Rockefeller, Andrews &amp; Flagler, forming Standard Oil of Ohio
 
-### test_query29 · negative_test_query29_00004 · PARTIAL
+### test_query1204 · negative_test_query1204_00006 · SAME
 
-Windows 279035 / 820000 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 3174 passage 8
+Windows 293188 / 741441 · Qwen rank 1 · Bison SAME · `final_mix/train/ctx_hpq.jsonl` line 6311 passage 6
 
-Akbar requests and Ramchandra sends reluctant Tansen, with different political and career details.
+Same core Cleveland teams and venues, with extra Gladiators and an older venue name
 
 Evaluation | Training
 ---|---
-तानसेन को भेज दूंगा&#x27;&#x27; अकबर भी छोटी-छोटी सी बात पर राजपूतो से युद्ध नहीं करना चाहते थे ! तब अकबर ने याचना पात्र भेज दिया तब राजा रामचंद्र जूदेव ने सहर्ष, ससम्मान तानसेन को दिल्ली भेज दिया और एक बड़ा युद्ध टल गया ! अकबर के दरबार में आकर तानसेन पहले तो खुश न थे लेकिन धीरे-धीरे अकबर के प्रेम ने तानसेन को अपने निकट ला दिया। | Tansen (c. 1500 -- 1586), also referred to as Tan Sen or Ramtanu, was a prominent figure of North Indian (Hindustani) classical music. Born in a Hindu family, he learned and perfected his art in the northwest region of modern Madhya Pradesh. He began his career and spent most of his adult life in the court and patronage of the Hindu king of Rewa (princely state), Raja Ramchandra Singh (r. 1555 -- 1592), where Tansen&#x27;s musical abilities and studies gained widespread fame. This reputation brought him to the attention of the Mughal Emperor Akbar, who sent messengers to Raja Ramchandra Singh, requesting Tansen to join the musicians at the Mughal court. Tansen did not want to go, encouraged him to gain wider audience, and sent him along with gifts to Akbar. In 1562, about the age of 60, the Vaishnava musician Tansen joined the Akbar court, and his performances became a subject of many court historians.
+क्लीवलैंड की मौजूदा प्रमुख पेशेवर खेल टीमों में क्लीवलैंड इंडियंस (मेजर लीग बेसबॉल), क्लीवलैंड ब्राउन (नेशनल फुटबॉल लीग), और क्लीवलैंड कैवेलियर्स (नेशनल बास्केटबॉल एसोसिएशन) शामिल हैं। स्थानीय खेल सुविधाओं में प्रोग्रेसिव फील्ड, फर्स्टएनेर्जी स्टेडियम, रॉकेट बंधक फील्डहाउस, और वोल्स्टीन केंद्र शामिल हैं । यह शहर अमेरिकी हॉकी लीग के क्लीवलैंड मॉन्स्टर्स के लिए भी मेजबान है। | Cleveland&#x27;s professional sports teams include the Cleveland Indians (Major League Baseball), Cleveland Browns (National Football League), Cleveland Cavaliers (National Basketball Association), Cleveland Monsters (American Hockey League), and the Cleveland Gladiators (Arena Football League). Local sporting facilities include Progressive Field, FirstEnergy Stadium, Quicken Loans Arena and the Wolstein Center.
 
-### test_query290 · negative_test_query290_00001 · PARTIAL
+### test_query1212 · negative_test_query1212_00003 · PARTIAL
 
-Windows 282142 / 1485335 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4214 passage 1
+Windows 293264 / 1530250 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 10432 passage 10
 
-St Pancras International, Eurostar France and Belgium and East Midlands service shared, with expanded routes.
+Shared Hindu festival floor patterns, particularly Diwali, and use of rice and red ochre.
 
 Evaluation | Training
 ---|---
-पैनक्रास रेलवे स्टेशन (अब सेंट पैनक्रास इंटरनैशनल) के पुनर्विकास के पूर्ण होने के साथ शेफ़ील्ड का महाद्वीपीय यूरोप से सीधा संपर्क हो गया। ईस्ट मिडलैंड्स ट्रेन्स, सेंट पैनक्रास इंटरनैशनल तक चलती हैं और यूरोस्टार यहां से फ़्रांस और बेल्जियम के लिए ट्रेन सुविधा देता है। | St Pancras railway station (), also known as London St Pancras or St Pancras International and officially since 2007 as London St Pancras International, is a central London railway terminus on Euston Road in the London Borough of Camden. It is the terminus for Eurostar services from Belgium, France and the Netherlands to London. It provides East Midlands Railway services to , , , and on the Midland Main Line, Southeastern high-speed trains to Kent via and , and Thameslink cross-London services to Bedford, Cambridge, Peterborough, Brighton, Horsham and Gatwick Airport. It stands between the British Library, the Regent&#x27;s Canal and London King&#x27;s Cross railway station, with which it shares a London Underground station, .
+कनौंणी की सभ्यता एवं संस्कृति पूर्ण रूप से कुमांऊॅंनी और हिन्दू है। घरों की बनावट व सजावट में ही सर्वप्रथम पर्वतीय लोक कला व संस्कृति दृष्टिगोचर होती है। दशहरा, दीपावली, नामकरण, जनेऊ आदि शुभ अवसरों पर महिलाएँ घर में ऐंपण (अर्पण) बनाती हैं। इसके लिए घर, ऑंगन तथा सीढ़ियों को गेरू से लीपा जाता है। चावलों को भिगोकर पीसा जाता है तथा उसके लेप से आकर्षक चित्र बनाए जाते हैं। विभिन्न अवसरों पर नामकरण-चौकी, सूर्य-चौकी, स्नान-चौकी, | Rangoli is an art form that originates from in the Indian subcontinent, in which patterns are created on the floor or a tabletop using materials such as powdered lime stone, red ochre, dry rice flour, coloured sand, quartz powder, flower petals, and coloured rocks. It is an everyday practice in many Hindu households, however making it is mostly reserved for festivals and other important celebrations as it is time consuming. Rangolis are usually made during Diwali or Tihar, Onam, Pongal, and other Hindu festivals in the Indian subcontinent, and are most often made during Diwali. Designs are passed from one generation to the next, keeping both the art form and the tradition alive.
 
-### test_query290 · negative_test_query290_00001 · PARTIAL
+### test_query1212 · negative_test_query1212_00003 · DIFFERENT
 
-Windows 282142 / 407252 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2281 passage 15
+Windows 293264 / 1497496 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5810 passage 15
 
-St Pancras serves East Midlands to Sheffield and Eurostar to France and Belgium, with different station details.
+Related rice-paste festival arts from distinct Kumaoni and Bengali traditions.
 
 Evaluation | Training
 ---|---
-पैनक्रास रेलवे स्टेशन (अब सेंट पैनक्रास इंटरनैशनल) के पुनर्विकास के पूर्ण होने के साथ शेफ़ील्ड का महाद्वीपीय यूरोप से सीधा संपर्क हो गया। ईस्ट मिडलैंड्स ट्रेन्स, सेंट पैनक्रास इंटरनैशनल तक चलती हैं और यूरोस्टार यहां से फ़्रांस और बेल्जियम के लिए ट्रेन सुविधा देता है। | erved by London Underground&#x27;s King&#x27;s Cross St. Pancras station. St Pancras is owned by HS1 and is managed by Network Rail (High Speed), a subsidiary of Network Rail. Background Overview The station is the terminus for East Midlands Trains services from London to Derby, Leicester, Nottingham, Sheffield, and smaller towns en route, and for Eurostar&#x27;s high-speed trains to Paris, Brussels and Lille. Thameslink trains on the cross-London Thameslink route call at platforms beneath the main station, south to Gat
+कनौंणी की सभ्यता एवं संस्कृति पूर्ण रूप से कुमांऊॅंनी और हिन्दू है। घरों की बनावट व सजावट में ही सर्वप्रथम पर्वतीय लोक कला व संस्कृति दृष्टिगोचर होती है। दशहरा, दीपावली, नामकरण, जनेऊ आदि शुभ अवसरों पर महिलाएँ घर में ऐंपण (अर्पण) बनाती हैं। इसके लिए घर, ऑंगन तथा सीढ़ियों को गेरू से लीपा जाता है। चावलों को भिगोकर पीसा जाता है तथा उसके लेप से आकर्षक चित्र बनाए जाते हैं। विभिन्न अवसरों पर नामकरण-चौकी, सूर्य-चौकी, स्नान-चौकी, | Alpana or alpona () is a South Asian folk art style, traditionally practiced by women, and consisting of colored motifs, patterns, and symbols that are painted on floors and walls with paints made from rice flour, on religious occasions. It is common to the Bengal region in India, and in Bangladesh. Amongst Hindu families, alpanas may contain religious motifs with symbolic designs that relate to religious austerity, festivals, and specific deities. Amongst Santal tribal communities, alpanas often contain geometric or symbolic patterns drawn from nature. Although traditionally the domain of rural women, Alpana motifs have been very influential in modern Indian art, and are incorporated into the works of artists such as Jamini Roy, Abanindranath Tagore, Devi Prasad, and in the early illustrations of film-maker Satyajit Ray. In contemporary Bengal, alpanas are created as part of religious festivals such as the Durga puja, in public and private spaces.
 
-### test_query290 · negative_test_query290_00006 · PARTIAL
+### test_query1217 · negative_test_query1217_00005 · PARTIAL
 
-Windows 282149 / 493804 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 6742 passage 1
+Windows 293324 / 1590205 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 19926 passage 8
 
-Canal navigation connects Don and Trent at Keadby, with wider network versus specific canal history.
+Shared Mayuranathar temple identity and dedication to Shiva.
 
 Evaluation | Training
 ---|---
-द शेफ़ील्ड एंड साउथ यॉर्कशायर नेविगेशन (S&amp;SY), यॉर्कशायर और लिंकनशायर में एक अंतर्देशीय जहाज खेने योग्य जलमार्ग (नहरें और नहरों का रूप दी गयी नदियां) है। यह प्रमुख रूप से डॉन नदी पर आधारित है और तक लंबा है, इसमें 29 बांध हैं। यह शेफ़ील्ड, रौथरहैम और डॉनकॉस्टर को किड्बाई और (न्यू जंक्शन कैनल द्वारा) द एयर एंड कैलडर नेविगेशन पर ट्रेंट नदी से जोड़ता है। | The Stainforth and Keadby Canal is a navigable canal in South Yorkshire and Lincolnshire, England. It connects the River Don Navigation at Bramwith to the River Trent at Keadby, by way of Stainforth, Thorne and Ealand, near Crowle. It opened in 1802, passed into the control of the River Don Navigation in 1849, and within a year was controlled by the first of several railway companies. It became part of the Sheffield and South Yorkshire Navigation, an attempt to remove several canals from railway control, in 1895. There were plans to upgrade it to take larger barges and to improve the port facilities at Keadby, but the completion of the New Junction Canal in 1905 made this unnecessary, as Goole could easily be reached and was already a thriving port.
+मयूरनाथर मंदिर - मयूरनाथर मंदिर जिसे &#x27;बड़ा मंदिर&#x27; मंदिर भी कहा जाता है, शिव को समर्पित एक मंदिर है जहाँ तेवरम का पाठ किया जाता है। | Mayuranathaswamy Temple, Mayiladuthurai or Mayuranathar Temple is a Hindu temple in the town of Mayiladuthurai (formerly known as Mayavaram or Mayuram) in Tamil Nadu, India. The temple is dedicated to Lord Mayuranathaswamy, a form of Shiva, and has given its name to the town itself. The main icon is a lingam and the presiding deity is called Mayuranathar because the Hindu goddess Parvathi worshipped Shiva here in the form of a mayura.
 
-### test_query291 · negative_test_query291_00000 · PARTIAL
+### test_query1217 · negative_test_query1217_00005 · DIFFERENT
 
-Windows 282152 / 1448019 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 53964 passage 3
+Windows 293324 / 973132 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 2837 passage 14
 
-Malacca Malaysian state and strait, sultanate and Portuguese conquest shared, with distinct city history and government.
+Different Shiva temples with related Tamil devotional traditions.
 
 Evaluation | Training
 ---|---
-मलाका या मलक्का मलेशिया का एक राज्य है। यह मलय प्रायद्वीप के दक्षिणी छोर पर मलक्का जलसन्धि के तट पर स्थित है, जिसके पार इण्डोनेशिया का सुमात्रा द्वीप है। मेलाका मलय इतिहास का सबसे पुराना सल्तनत था, लेकिन सन् १५११ में इसपर पुर्तगालियों ने कब्ज़ा कर लिया और सल्तनत को समाप्त कर दिया। आधुनिक काल में यहाँ अब &quot;यांग दि-पेरतुआ नेगेरी&quot; (अर्थ: नगराध्यक्ष) नामक अधिकारी राज्यपाल का पद धारण करता है। | Malacca City ( or ) is the capital city of the Malaysian state of Malacca, in Melaka Tengah District. It is the oldest Malaysian city on the Straits of Malacca, having become a successful entrepôt in the era of the Malacca Sultanate. The present-day city was founded by Parameswara, a Sumatran prince who escaped to the Malay Peninsula when Srivijaya fell to the Majapahit. Following the establishment of the Malacca Sultanate, the city drew the attention of traders from the Middle East, South Asia, and East Asia, as well as the Portuguese, who intended to dominate the trade route in Asia. After Malacca was conquered by Portugal, the city became an area of conflict when the sultanates of Aceh and Johor attempted to take control from the Portuguese.
+मयूरनाथर मंदिर - मयूरनाथर मंदिर जिसे &#x27;बड़ा मंदिर&#x27; मंदिर भी कहा जाता है, शिव को समर्पित एक मंदिर है जहाँ तेवरम का पाठ किया जाता है। | Vaimoornathar Temple is a Hindu temple dedicated to Lord Shiva located in Tiruvaimur in Tiruvarur district of Tamil Nadu, India. The temple is revered in the hymns of 7th century Tamil saivite poets, Appar and Campantar and is classified as Paadal Petra Sthalam (No:124).
 
-### test_query291 · negative_test_query291_00000 · PARTIAL
+### test_query1217 · negative_test_query1217_00006 · DIFFERENT
 
-Windows 282152 / 538422 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12716 passage 12
+Windows 293325 / 835829 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 12072 passage 9
 
-Malacca Sultanate as an early polity and Portuguese takeover in 1511 shared, with different geography and later rule.
+Different named Shiva temples, with distinct locations and associations.
 
 Evaluation | Training
 ---|---
-मलाका या मलक्का मलेशिया का एक राज्य है। यह मलय प्रायद्वीप के दक्षिणी छोर पर मलक्का जलसन्धि के तट पर स्थित है, जिसके पार इण्डोनेशिया का सुमात्रा द्वीप है। मेलाका मलय इतिहास का सबसे पुराना सल्तनत था, लेकिन सन् १५११ में इसपर पुर्तगालियों ने कब्ज़ा कर लिया और सल्तनत को समाप्त कर दिया। आधुनिक काल में यहाँ अब &quot;यांग दि-पेरतुआ नेगेरी&quot; (अर्थ: नगराध्यक्ष) नामक अधिकारी राज्यपाल का पद धारण करता है। | h century, Sultan Iskandar Shah, a runaway king of the former Kingdom of Singapura, founded the Malacca Sultanate, commonly considered the first independent state in the peninsula area. Malacca was an important commercial centre during this time, attracting trade from around the region. In 1511, Malacca was conquered by Portugal, after which it was taken by the Dutch in 1641. In 1786, the British Empire established a presence in Malaya, when the Sultan of Kedah leased Penang Island to the British East India Company.
+वलालर मंदिर - गुरु स्थल के लिए प्रसिद्ध, नदी कावेरी के उत्तरी तट में वलालर मंदिर एक विख्यात शिव मंदिर है। | The Valampurinathar Temple is a Hindu temple dedicated to Lord Siva located in Melaperumpallam, Nagapattinam District, Tamil Nadu, India. It situated close to Puhar and Thiruvenkadu. The temple dates back to the Medieval Cholas period.
 
-### test_query291 · negative_test_query291_00000 · PARTIAL
+### test_query1218 · negative_test_query1218_00001 · PARTIAL
 
-Windows 282152 / 1564268 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 15597 passage 4
+Windows 293330 / 1467803 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2024 passage 9
 
-Strait between Malay Peninsula and Sumatra and Malacca Sultanate ending in 1511 shared, with different geography and shipping detail.
+Shared the Seekers, failed prophecy, observational study, and resulting publication.
 
 Evaluation | Training
 ---|---
-मलाका या मलक्का मलेशिया का एक राज्य है। यह मलय प्रायद्वीप के दक्षिणी छोर पर मलक्का जलसन्धि के तट पर स्थित है, जिसके पार इण्डोनेशिया का सुमात्रा द्वीप है। मेलाका मलय इतिहास का सबसे पुराना सल्तनत था, लेकिन सन् १५११ में इसपर पुर्तगालियों ने कब्ज़ा कर लिया और सल्तनत को समाप्त कर दिया। आधुनिक काल में यहाँ अब &quot;यांग दि-पेरतुआ नेगेरी&quot; (अर्थ: नगराध्यक्ष) नामक अधिकारी राज्यपाल का पद धारण करता है। | The Strait of Malacca is a narrow stretch of water, 500 mi (800 km) long and from 40 to 155 mi (65–250 km) wide, between the Malay Peninsula (Peninsular Malaysia) to the northeast and the Indonesian island of Sumatra to the southwest, connecting the Andaman Sea (Indian Ocean) and the South China Sea (Pacific Ocean). As the main shipping channel between the Indian and Pacific oceans, it is one of the most important shipping lanes in the world. It is named after the Malacca Sultanate that ruled over the strait between 1400 and 1511, the center of administration of which was located in the modern-day state of Malacca, Malaysia.
+और उनके सहयोगियों ने कई महीनों तक एक छोटे से यूएफओ धर्म के सदस्यों का अवलोकन किया, जिन्हें साधक कहा जाता है, और उनके करिश्माई नेता की असफल भविष्यवाणी से पहले और बाद में उनकी बातचीत को रिकॉर्ड किया। उनका काम बाद में व्हेन प्रोफेसी फेल्स: ए सोशल एंड साइकोलॉजिकल स्टडी ऑफ ए मॉडर्न ग्रुप दैट प्रेडिक्टेड द डिस्ट्रक्शन ऑफ द वर्ल्ड (अंग्रेज़ी: When Prophecy Fails: A Social and Psychological Study of a Modern Group that Predicted the Destruction of the World, अर्थात जब भविश्वानी विफल हो जाए: एक | When Prophecy Fails: A Social and Psychological Study of a Modern Group That Predicted the Destruction of the World is a classic work of social psychology by Leon Festinger, Henry Riecken, and Stanley Schachter, published in 1956, detailing a study of a small UFO religion in Chicago called the Seekers that believed in an imminent apocalypse. The authors took a particular interest in the members&#x27; coping mechanisms after the event did not occur, focusing on the cognitive dissonance between the members&#x27; beliefs and actual events, and the psychological consequences of these disconfirmed expectations.
 
-### test_query291 · negative_test_query291_00002 · PARTIAL
+### test_query1218 · negative_test_query1218_00001 · PARTIAL
 
-Windows 282157 / 1448019 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 53964 passage 3
+Windows 293329 / 1467803 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2024 passage 9
 
-Old port capital Malacca on Malay Peninsula and its founding shared, with different founding and political detail.
+Shared Festinger and colleagues studying a small UFO religion predicting apocalypse in the 1950s.
 
 Evaluation | Training
 ---|---
-यह मलाया प्रायद्वीप के पश्चिमी तट पर १६६४ वर्ग किमी में फैले मलक्का क्षेत्र की राजधानी और बंदरगाह है । यह बहुत प्राचीन बस्ती है । कहा जाता है कि मलाया के राजा ने 15वीं शताब्दी में इस शहर की स्थापना की थी । द्वितीय विश्व युद्ध के दौरान, यह जापानी के अधीन रहे और १९५७ में स्वतंत्र हो गया और मलाया गणराज्य का हिस्सा बन गया । | Malacca City ( or ) is the capital city of the Malaysian state of Malacca, in Melaka Tengah District. It is the oldest Malaysian city on the Straits of Malacca, having become a successful entrepôt in the era of the Malacca Sultanate. The present-day city was founded by Parameswara, a Sumatran prince who escaped to the Malay Peninsula when Srivijaya fell to the Majapahit. Following the establishment of the Malacca Sultanate, the city drew the attention of traders from the Middle East, South Asia, and East Asia, as well as the Portuguese, who intended to dominate the trade route in Asia. After Malacca was conquered by Portugal, the city became an area of conflict when the sultanates of Aceh and Johor attempted to take control from the Portuguese.
+कयामत कल्ट एक अभिव्यक्ति है जिसका उपयोग उन समूहों का वर्णन करने के लिए किया जाता है जो सर्वनाशवाद और सहस्राब्दीवाद में विश्वास करते हैं, और इसका उपयोग उन दोनों समूहों को संदर्भित करने के लिए भी किया जा सकता है जो आपदा की भविष्यवाणी करते हैं, और ऐसे समूह जो इसे लाने का प्रयास करते हैं। १९५० के दशक में अमेरिकी सामाजिक मनोवैज्ञानिक लियोन फेस्टिंगर और उनके सहयोगियों ने कई महीनों तक एक छोटे से यूएफओ धर्म के सदस्यों का | When Prophecy Fails: A Social and Psychological Study of a Modern Group That Predicted the Destruction of the World is a classic work of social psychology by Leon Festinger, Henry Riecken, and Stanley Schachter, published in 1956, detailing a study of a small UFO religion in Chicago called the Seekers that believed in an imminent apocalypse. The authors took a particular interest in the members&#x27; coping mechanisms after the event did not occur, focusing on the cognitive dissonance between the members&#x27; beliefs and actual events, and the psychological consequences of these disconfirmed expectations.
 
-### test_query291 · negative_test_query291_00002 · PARTIAL
+### test_query1218 · negative_test_query1218_00001 · PARTIAL
 
-Windows 282157 / 1068083 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 9383 passage 12
+Windows 293333 / 733967 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 5362 passage 9
 
-Malacca and broader Malaya both under Japanese occupation in WWII and independent in 1957, with different focus and chronology.
+Shared doomsday predictions in 2012 associated with the end of a Maya calendar cycle.
 
 Evaluation | Training
 ---|---
-यह मलाया प्रायद्वीप के पश्चिमी तट पर १६६४ वर्ग किमी में फैले मलक्का क्षेत्र की राजधानी और बंदरगाह है । यह बहुत प्राचीन बस्ती है । कहा जाता है कि मलाया के राजा ने 15वीं शताब्दी में इस शहर की स्थापना की थी । द्वितीय विश्व युद्ध के दौरान, यह जापानी के अधीन रहे और १९५७ में स्वतंत्र हो गया और मलाया गणराज्य का हिस्सा बन गया । | The country has its origins in the Malay kingdoms, which, from the 18th century on, became subject to the British Empire, along with the British Straits Settlements protectorate. During World War Two, British Malaya, along with other nearby British and American colonies, was occupied by the Empire of Japan. Following three years of occupation, Peninsular Malaysia was unified as the Malayan Union in 1946 and then restructured as the Federation of Malaya in 1948. The country achieved independence on 31 August 1957. On 16 September 1963, independent Malaya united with the then British crown colonies of North Borneo, Sarawak, and Singapore to become Malaysia. In August 1965, Singapore was expelled from the federation and became a separate, independent country.
+ित करता है। एक प्राचीन माया कैलेंडर वर्ष २०१२ में समाप्त हो गया और कई प्रत्याशित विनाशकारी आपदाएँ पृथ्वी को हिला देंगी। | The 2012 phenomenon was a range of eschatological beliefs that cataclysmic or otherwise transformative events would occur on or around 21 December 2012. This date was regarded as the end-date of a 5,126-year-long cycle in the Mesoamerican Long Count calendar, and as such, festivities to commemorate the date took place on 21 December 2012 in the countries that were part of the Maya civilization (Mexico, Guatemala, Honduras, and El Salvador), with main events at Chichén Itzá in Mexico, and Tikal in Guatemala.
 
-### test_query291 · negative_test_query291_00002 · DIFFERENT
+### test_query1218 · negative_test_query1218_00007 · PARTIAL
 
-Windows 282157 / 1391498 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 32775 passage 11
+Windows 293342 / 590133 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16224 passage 7
 
-Malacca and Penang are different places despite shared Japanese occupation and Malaysian independence.
+Shared Moon&#x27;s North Korean birth, anti-communism, and Unification Church association.
 
 Evaluation | Training
 ---|---
-यह मलाया प्रायद्वीप के पश्चिमी तट पर १६६४ वर्ग किमी में फैले मलक्का क्षेत्र की राजधानी और बंदरगाह है । यह बहुत प्राचीन बस्ती है । कहा जाता है कि मलाया के राजा ने 15वीं शताब्दी में इस शहर की स्थापना की थी । द्वितीय विश्व युद्ध के दौरान, यह जापानी के अधीन रहे और १९५७ में स्वतंत्र हो गया और मलाया गणराज्य का हिस्सा बन गया । | Penang&#x27;s modern history began in 1786, upon the establishment of George Town by Francis Light. Penang formed part of the Straits Settlements in 1826, which became a British crown colony in 1867. Direct British rule was only briefly interrupted during World War II, when Japan occupied Penang; the British retook Penang in 1945. Penang was later merged with the Federation of Malaya (now Malaysia), which gained independence from the British in 1957.
+उत्तर कोरिया में जन्मे सुन म्युंग मून द्वारा स्थापित एकीकरण गिरजाघर (जिसे एकीकरण आंदोलन के रूप में भी जाना जाता है) एक मजबूत साम्यवादी विरोधी स्थिति रखता है। १९४० के दशक में जापानी साम्राज्य के खिलाफ कोरियाई स्वतंत्रता आंदोलन में मून ने कोरिया की साम्यवादी पार्टी के सदस्यों के साथ सहयोग किया। हालाँकि कोरियाई युद्ध (१९५०-१९५३) के बाद वह एक मुखर साम्यवादी विरोधी बन गए। चंद्रमा ने लोकतंत्र और साम्यवाद के बीच शीत युद्ध | he should also be remembered as creating what was arguably one of the most comprehensive and innovative theologies embraced by a new religion of the period. He was an ardent anti-communist and advocate for Korean reunification, for which he was recognized by the governments of both South and North Korea. His business interests included News World Communications, an international news media corporation known for its American subsidiary The Washington Times,News World Communications is the media arm of Reverend Sun Myung Moon’s Unification Church. Holdings Newspapers and Magazines GolfStyles Magazine Middle Eastern Times The Segye Ilbo (South Korea) The Sekai Nippo (Tokyo) Tiempos del Mundo (Online Only) The World and I Wire Service United Press International (UPI) and Tongil Group, a South Korean business group (chaebol), as well as various affiliated organizations. Moon was born in what is now North Korea. When he was a child, his family converted to Christianity. In 1947 he was convicted by the North Korean government of spying for South Korea and given a
 
-### test_query297 · negative_test_query297_00002 · PARTIAL
+### test_query1218 · negative_test_query1218_00007 · PARTIAL
 
-Windows 282231 / 601737 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17067 passage 12
+Windows 293342 / 590120 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16224 passage 0
 
-Everything depends on and manifests one foundational reality, with distinct epistemology and cosmology.
+Shared Moon founding the Unification Church and his anti-communism.
 
 Evaluation | Training
 ---|---
-क्ष आधार है जिसके आधार पर सापेक्ष संसार की सृष्टि होती है। उस आधार के बिना संसार का अस्तित्व असंभव है। ज्ञाता और ज्ञेय उस एक तत्व के ही रूप हैं। | that, states Doniger, is uncreated, eternal, infinite, transcendent, the cause, the foundation, the source and the goal of all existence. It is envisioned as either the cause or that which transforms itself into everything that exists in the universe as well as all beings, that which existed before the present universe and time, which exists as current universe and time
+उत्तर कोरिया में जन्मे सुन म्युंग मून द्वारा स्थापित एकीकरण गिरजाघर (जिसे एकीकरण आंदोलन के रूप में भी जाना जाता है) एक मजबूत साम्यवादी विरोधी स्थिति रखता है। १९४० के दशक में जापानी साम्राज्य के खिलाफ कोरियाई स्वतंत्रता आंदोलन में मून ने कोरिया की साम्यवादी पार्टी के सदस्यों के साथ सहयोग किया। हालाँकि कोरियाई युद्ध (१९५०-१९५३) के बाद वह एक मुखर साम्यवादी विरोधी बन गए। चंद्रमा ने लोकतंत्र और साम्यवाद के बीच शीत युद्ध | Sun Myung Moon (Korean 문선명 Mun Seon-myeong; born Mun Yong-myeong; 25 February 1920 – 3 September 2012) was a Korean religious leader, businessman, political activist, and media mogul. A messiah claimant, he was the founder of the Unification Church (members of which called him their True Father, and have themselves sometimes been called &quot;Moonies&quot;), and of its widely noted &quot;Blessing&quot; or mass wedding ceremony, and the author of its unique theology the Divine Principle.[http://religion.blogs.cnn.com/2012/09/03/my-take-moons-death-marks-end-of-an-era/ Moon’s death marks end of an era], Eileen Barker, CNN, 2012-9-3, Although Moon is likely to be remembered for all these things – mass weddings, accusations of brainwashing, political intrigue and enormous wealth – he should also be remembered as creating what was arguably one of the most comprehensive and innovative theologies embraced by a new religion of the period. He was an ardent anti-communist and advocate for Korean reunification, for which he was recognized
 
-### test_query298 · negative_test_query298_00002 · PARTIAL
+### test_query1223 · negative_test_query1223_00004 · DIFFERENT
 
-Windows 282240 / 430869 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 2442 passage 8
+Windows 293389 / 1433321 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 48034 passage 15
 
-Paul Newman co-founded food company in 1982 and all after-tax profits go to charity, with different specifics.
+Distinct Shiva temples and locations associated with the Ramayana.
 
 Evaluation | Training
 ---|---
-1982 में, पॉल न्यूमैन ने न्यूमैन की अपनी आहार कंपनी की सह-स्थापना की और कर-पश्चात सभी लाभ विभिन्न परोपकारी संस्थाओं को दान कर दिया। 2008 में उनकी मृत्यु होने पर, कंपनी ने हज़ारों धर्मार्थ संस्थाओं को US$250 मिलियन से अधिक दान दिया। साथ ही, कोलम्बियाई गायिका शकीरा ने अपने न्यास पीस डेसकैल्सॉस के ज़रिए तीसरी दुनिया के कई देशों की मदद की। | Newman&#x27;s Own is a food company founded by actor Paul Newman and author A.E. Hotchner in 1982. The company gives 100% of the after-tax profits from the sale of its products to Newman&#x27;s Own Foundation (a private non-profit foundation) which in turn, gives the money to various educational and charitable organizations. In 1982 Newman summarized his initial intentions regarding distribution of his company&#x27;s profits:
+मुक्ति रामेश्वरम - शिवालयम मुख्य भक्ति शिवलिंगम मूर्ति के चारों ओर बनाया गया। पौराणिक कथाओं के अनुसार मुख्य देवता की प्राण प्रतिष्ठान लंका से वापसी की यात्रा के दौरान पिनाकिनी (पेन्ना) के बाएं किनारे पर भगवान राम और देवी सीता द्वारा की गई थी। | Munneswaram temple (, ) is an important regional Hindu temple complex in Sri Lanka. It has been in existence at least since 1000 CE although myths surrounding the temple associate it with the popular Indian epic Ramayana, and its legendary hero-king Rama. The temple is one of the ancient Pancha Ishwarams dedicated to Shiva in the region.
 
-### test_query298 · negative_test_query298_00002 · PARTIAL
+### test_query1229 · negative_test_query1229_00005 · PARTIAL
 
-Windows 282240 / 1254940 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 13009 passage 6
+Windows 293449 / 630230 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 1709 passage 2
 
-Newman co-founded food company and donated all after-tax profits, with different date, totals and other charitable activities.
+Shared appending at the first free heap index and restoring heap order.
 
 Evaluation | Training
 ---|---
-1982 में, पॉल न्यूमैन ने न्यूमैन की अपनी आहार कंपनी की सह-स्थापना की और कर-पश्चात सभी लाभ विभिन्न परोपकारी संस्थाओं को दान कर दिया। 2008 में उनकी मृत्यु होने पर, कंपनी ने हज़ारों धर्मार्थ संस्थाओं को US$250 मिलियन से अधिक दान दिया। साथ ही, कोलम्बियाई गायिका शकीरा ने अपने न्यास पीस डेसकैल्सॉस के ज़रिए तीसरी दुनिया के कई देशों की मदद की। | Club of America road racing, and his race teams won several championships in open- wheel IndyCar racing. He was a co-founder of Newman&#x27;s Own, a food company from which he donated all post -tax profits and royalties to charity. As of November 2018, these donations have totaled over US$ 535 million. He was a co-founder of Safe Water Network, a nonprofit that develops sustainable drinking water solutions for those in need. In 1988, Newman founded the Serious Fun Children&#x27;s Network, a global family of summer camps and programs for children with serious illness which has served 290,076 children since its inception.
+विभिन्न प्रकार के हीप विभिन्न तरीकों से संचालन को लागू करते हैं, लेकिन विशेष रूप से, पहले उपलब्ध खाली स्थान में हीप के अंत में नए तत्व को जोड़कर अक्सर सम्मिलन किया जाता है। यह आमतौर पर हीप संपत्ति का उल्लंघन करेगा, और इसलिए तत्वों को तब तक स्थानांतरित कर दिया जाता है जब तक कि हीप संपत्ति को फिर से स्थापित नहीं किया गया हो। इसी प्रकार, रूट को हटाने से रूट को हटा दिया जाता है और फिर आखिरी तत्व को रूट में डाल दिया जाता है और | ate&lt;typename T&gt; void Heap&lt;T&gt;::insert(T value) { int index = size; // индекс нового узла равен текущему размеру кучи heap[index] = value; // добавляем новый узел в массив size++; // увеличиваем размер кучи // выполняем восстановление свойства кучи (например, с помощью просеивания вверх) while (index &gt; 0 &amp;&amp; heap[(index - …
 
-### test_query3 · negative_test_query3_00000 · PARTIAL
+### test_query1230 · negative_test_query1230_00005 · PARTIAL
 
-Windows 278701 / 1219004 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 4640 passage 9
+Windows 293460 / 1503245 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 6551 passage 8
 
-Bharata is the son of Dushyanta and Shakuntala in the Mahabharata, with different family and literary details.
+Shared a high chart debut and exact first-week sales of 165,000.
 
 Evaluation | Training
 ---|---
-शकुंतला राजा दुष्यन्त की पत्नी थी जो भारत के सुप्रसिद्ध राजा भरत की माता और मेनका अप्सरा की कन्या थी। महाभारत में लिखा है कि शंकुतला का जन्म मेनका अप्सरा के गर्भ से हुआ था जो इसे वन में छोड़कर चली गई थी। वन में शंकुतों (पक्षियों) आदि ने हिंसक पशुओं से इसकी रक्षा की थी, इसी से इसका नाम शकुंतला पड़ा। वन में से इसे कण्व ऋषि उठा लाए थे और अपने आश्रम में रखकर कन्या के समान पालते थे। | In Hindu scriptures, Bharata is an ancestor of the Pandavas and the Kauravas in the Sanskrit epic Mahabharata. Though the Bhāratas are a prominent community in the Rigveda, the story of Bharata is first told in the Adi Parva of the Mahabharata, wherein he is the son of Dushyanta and Shakuntala. The story of his parents and his birth is also related in Kalidasa&#x27;s famous play Abhijñānashākuntala.
+े किसी एल्बम ने चार्टों पर सबसे ऊंचा स्थान प्राप्त किया था, जबकि इसके रिलीज़ होने के पहले सप्ताह में इसकी केवल 165,000 प्रतियों की ही बिक्री हुई थी (जो मेक योरसेल्फ के बाद से सबसे कम बिक्री वाला एल्बम था). | The album debuted at number two on the US Billboard 200, selling 165,000 copies in its first week and was certified gold by the Recording Industry Association of America (RIAA) in the United States. It received positive reviews from music critics.
 
-### test_query30 · negative_test_query30_00004 · PARTIAL
+### test_query1237 · negative_test_query1237_00007 · PARTIAL
 
-Windows 279045 / 427870 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 1359 passage 2
+Windows 293544 / 703285 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 1670 passage 9
 
-Athenian women, foreigners and slaves lacked political participation, with wider institutional details in English.
+Shared Chatrapati Singh&#x27;s acclaim as a pakhavaj musician in India.
 
 Evaluation | Training
 ---|---
-ऐतिहासिक दृष्टि से अधिकांश राज्य नागरिकता को अपनी आबादी तक ही सीमित रकहते हैं, इसके द्वारा वे नागरिक वर्ग को राजनैतिक अधिकार देते हैं, जिन्हें आबादी के अन्य वर्गों से बेहतर माना जाता है, लेकिन वे एक दूसरे के सामान होते हैं। सीमित नागरिकता का एक उदाहरण एथेंस है जहां गुलाम, महिलाएं और आवासी विदेशियों (जो मेटिक कहलाते हैं) को राजनैतिक अधिकारों से वंचित रखा जाता है। | The earliest known direct democracy is said to be the Athenian democracy in the 5th century BC, although it was not an inclusive democracy: women, foreigners, and slaves were excluded from it. The main bodies in the Athenian democracy were the assembly, composed of male citizens; the boulê, composed of 500 citizens; and the law courts, composed of a massive number of jurors chosen by lot, with no judges. There were only about 30,000 male citizens, but several thousand of them were politically active in each year, and many of them quite regularly for years on end. The Athenian democracy was direct not only in the sense that decisions were made by the assembled people, but also in the sense that the people through the assembly, boulê, and law courts controlled the entire political process, and a large proportion of citizens were involved constantly in the public business. Modern democracies, being representative, not direct, do not resemble the Athenian system.
+राजा महेंद्र छत्रपति सिंह जू देव बहादुर, बिजना के तत्कालीन स्वतंत्र राज्य के राजा, महाराजा हिम्मत सिंह जू देव बहादुर के सबसे बड़े पुत्र थे। उन्होंने भारत के एक अद्वितीय संगीत वाद्ययंत्र पखावज गायन की प्राचीन कला को पुनर्जीवित और पुनर्स्थापित करके अंतरराष्ट्रीय स्तर पर ख्याति अर्जित की। उन्होंने औपचारिक प्रशिक्षण अपने गुरु स्वामी रामदास जी से लिया। अपने प्रयासों से वे ऑल इंडिया रेडियो, लखनऊ में ए ग्रेड कलाकार | Raja Chatrapati Singh (1919–1998) was an Indian percussionist. He was famous for his virtuosity on Pakhavaj drums used in Hindustani Classical Music.
 
-### test_query30 · negative_test_query30_00004 · PARTIAL
+### test_query1238 · negative_test_query1238_00004 · PARTIAL
 
-Windows 279045 / 485499 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 3966 passage 11
+Windows 293555 / 568427 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14710 passage 14
 
-Adult male citizen voting excluded women, foreigners and slaves, with different broader claims.
+Shared largely arid, desert Australia with low rainfall and infertile soils.
 
 Evaluation | Training
 ---|---
-ऐतिहासिक दृष्टि से अधिकांश राज्य नागरिकता को अपनी आबादी तक ही सीमित रकहते हैं, इसके द्वारा वे नागरिक वर्ग को राजनैतिक अधिकार देते हैं, जिन्हें आबादी के अन्य वर्गों से बेहतर माना जाता है, लेकिन वे एक दूसरे के सामान होते हैं। सीमित नागरिकता का एक उदाहरण एथेंस है जहां गुलाम, महिलाएं और आवासी विदेशियों (जो मेटिक कहलाते हैं) को राजनैतिक अधिकारों से वंचित रखा जाता है। | It was a system of direct democracy, in which participating citizens voted directly on legislation and executive bills. Participation was not open to all residents: to vote one had to be an adult, male citizen, i.e., not a foreign resident, a slave or a woman, and the number of these was ``probably no more than 30 percent of the total adult population. &#x27;&#x27;
+विशेषता - इस क्षेत्र के मुख्य भाग (आस्ट्रेलिया) की जमीन कंकरीली है। यहाँ पानी की कमी है और शुष्क तीव्र वायु अधिक बहती है। यहाँ की भूमि सारी अनुपजाऊ है। वनस्पतियाँ कम होती हैं और जो होती हैं, वे भी गर्मी से झुलस जाती हैं, जिससे उनके द्वारा जंतुओं का विकास नहीं हो पाता। इस क्षेत्र का अधिकतर भाग रेगिस्तानी है, जिसमें जानवर रह नहीं पाते। इस महाद्वीप का आधे से कुछ कम भाग उष्ण प्रदेश में पड़ता है। न्यूज़ीलैंड के अधिकतर भाग में | and dry desert in the centre. It is the flattest continent, with the oldest and least fertile soils; desert or semi-arid land commonly known as the outback makes up by far the largest portion of land. The driest inhabited continent, its annual rainfall averaged over continental area is less than 500 mm. The population density, 2.8 inhabitants per square kilometre,
 
-### test_query302 · negative_test_query302_00001 · PARTIAL
+### test_query1238 · negative_test_query1238_00005 · PARTIAL
 
-Windows 282288 / 545218 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13152 passage 3
+Windows 293558 / 410729 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2425 passage 1
 
-Capacitance depends on plate area, spacing and dielectric, with additional electrical relations and units.
+Shared Australasian marsupials, pouch rearing, and several species, with differing geographic coverage.
 
 Evaluation | Training
 ---|---
-C संधारित्र की धारिता है जो संधारित्र के प्लेटों की दूरी, उनके बीच प्रयुक्त डाइएलेक्ट्रिक पदार्थ, प्लेटों का क्षेत्रफल एवं अन्य ज्यामितीय बातों पर निर्भर करता है। संधारित्र की धारिता निम्नलिखित समीकरण से परिभाषित है- | q and −q, and V gives the voltage between the plates, then the capacitance C is given by C = \frac{q}{V}. which gives the voltage/current relationship I(t) = C \frac{\mathrm{d}V(t)}{\mathrm{d}t}. The capacitance is a function only of the geometry of the design (area of the plates and the distance between them) and the permittivity of the dielectric material between the plates of the capacitor. For many dielectric materials, the permittivity and thus the capacitance, is independent of the potential difference between the conductors and the total charge on them. Historically, a farad was regarded as an inconveniently large unit, both electrically and physically. Its subdivisions were invariably used, namely the microfarad, nanofarad and picofarad. More recently, technology has advanced such that capacitors of 1 farad and greater (so-called &#x27;supercapacitors&#x27;) can be constructed in a structure little larger than a coin battery. Such capacitors are principally used for energy storage replacing more traditional batteries. The energy stored in a capacitor is found by integrating
+इस प्रदेश के महत्वपूर्ण जानवर हैं मारसूपियल (marsupial) और मॉनोट्रीम (monotreme)। मारसूपियल शरीर के बाहर स्थित थैली (मारसूपियन) में बच्चे पालनेवाले जंतु हैं। इनमें कंगारू, कंगा डिग्री चूहा, डैस्यूरस (dasyurus), चींटी खानेवाले मारसूपियल, बैंडीकूट, बिना पूँछवाला कोआला और शहद चूसनेवाले मारसूपियल उल्लेखनीय हैं। इस क्षेत्र के आलावा ये कहीं और नहीं पाए जाते। मॉनोट्रीम अविकसित स्तनधारी हैं, जिनमें बत्तख जैसी चोंचवाला ऑरनिथोरिंगकस (ornithorhynchus) | Marsupials are an infraclass of mammals living primarily in Australasia and the Americas. A distinctive characteristic, common to many species, is that most of the young are carried in a pouch. Well-known marsupials include kangaroos, wallabies, the koala, possums, opossums, wombats, and the Tasmanian devil. Other marsupials include the numbat, bandicoots, bettongs, the bilby, quolls, and the quokka. Marsupials represent the clade originating with the last common ancestor of extant metatherians. Like other mammals in the Metatheria, they are characterized by giving birth to relatively undeveloped young, often residing in a pouch with the mother for a certain time after birth. Close to 70% of the 334 extant species occur in the Australian continent (the mainland, Tasmania, New Guinea and nearby islands) with the remaining 100 found in the Americas, primarily in South America, but with thirteen in Central America, and one in North America north of Mexico. Taxonomy Taxonomically, the two primary divisions of Marsupialia traditionally are: American marsupials and the Australian
 
-### test_query302 · negative_test_query302_00001 · PARTIAL
+### test_query1239 · negative_test_query1239_00001 · PARTIAL
 
-Windows 282288 / 545228 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13152 passage 8
+Windows 293566 / 1461971 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1341 passage 9
 
-Plate area, spacing and dielectric determine capacitance, with precise geometry and formula details only in English.
+Shared Norman Conquest in 1066, the Harrying of the North, and redistribution of land.
 
 Evaluation | Training
 ---|---
-C संधारित्र की धारिता है जो संधारित्र के प्लेटों की दूरी, उनके बीच प्रयुक्त डाइएलेक्ट्रिक पदार्थ, प्लेटों का क्षेत्रफल एवं अन्य ज्यामितीय बातों पर निर्भर करता है। संधारित्र की धारिता निम्नलिखित समीकरण से परिभाषित है- | the negative charge). So due to the second conductor with a negative charge, it becomes easier to put a positive charge on the already positive charged first conductor, and vice versa; i.e., the necessary voltage is lowered. As a quantitative example consider the capacitance of a capacitor constructed of two parallel plates both of area A separated by a distance d: \ C=\varepsilon_r\varepsilon_0\frac{A}{d} where C is the capacitance, in farads; A is the area of overlap of the two plates, in square meters; εr is the relative static permittivity (sometimes called the dielectric constant) of the material between the plates (for a vacuum, ); ε0 is the electric constant (ε0 ≈ ); and d is the separation between the plates, in meters; Capacitance is proportional to the area of overlap and inversely proportional to the separation between conducting sheets. The closer the sheets are to each other, the greater the capacitance. The equation is a good approximation if d is small compared to the other dimensions of the plates so that the electric field in the capacitor area is
+विलियम I द्वारा 1066 की नॉर्मन विजय के बाद, आक्रमण के बाद कई वर्षों तक असंतोष और प्रतिरोध जारी रहा। 1069 में चेशायर में स्थानीय प्रतिरोध को अंततः उत्तर के हैरिंग के हिस्से के रूप में कठोर उपायों का उपयोग करके नीचे रखा गया था। अंग्रेजी जनता के खिलाफ अभियान की क्रूरता भविष्य के सभी प्रतिरोधों को समाप्त करने के लिए पर्याप्त थी। उदाहरण प्रमुख जमींदारों जैसे मर्सिया के अर्ल एडविन के बने थे, उनकी संपत्तियों को जब्त कर लिया गया और | After the Norman Conquest of England by William the Conqueror in AD 1066, land across England was granted to followers of the new Norman king and ecclesiastical institutions. When some of the northern earls rebelled, William retaliated with the Harrying of the North which laid waste to many northern villages. The land was then distributed among powerful barons, such as the Count of Aumale in Holderness and the Percy family in the Wolds and the Vale of York. These lay lords and ecclesiastical institutions, including the monasteries, continued to improve and drain their holdings throughout the Middle Ages to maximise the rents they could charge for them. The governance structure in the Domesday survey of 1086 was Yorkshire, its ridings and Wapentakes—the latter two remnants of the Norse structure.
 
-### test_query302 · negative_test_query302_00002 · PARTIAL
+### test_query1239 · negative_test_query1239_00007 · PARTIAL
 
-Windows 282289 / 545216 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13152 passage 2
+Windows 293576 / 572228 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14983 passage 14
 
-Stored capacitor energy equals charging work, with distinct electric-field and integration details.
+Shared creation of Greater Manchester as a metropolitan county on April 1, 1974 under the 1972 Act.
 
 Evaluation | Training
 ---|---
-संधारित्र को आवेशित करने में जो कार्य करना पड़ता है वह संधारित्र में संग्रहित हो जाती है। संधारित्र में संग्रहित यह ऊर्जा विद्युत क्षेत्र के रूप में होती है। संग्रहित ऊर्जा U का मान निम्नलिखित सूत्र द्वारा अभिव्यक्त होती है- | -to-ground impedance is essentially equal to the original (input-to-output) impedance. Capacitance of simple systems Calculating the capacitance of a system amounts to solving the Laplace equation ∇2φ = 0 with a constant potential φ on the surface of the conductors. This is trivial in cases with high symmetry. There is no solution in terms of elementary functions in more complicated cases. For quasi-two-dimensional situations analytic functions may be used to map different geometries to each other. See also Schwarz–Christoffel mapping. Energy storage The energy (measured in joules) stored in a capacitor is equal to the work required to push the charges into the capacitor, i.e. to charge it. Consider a capacitor of capacitance C, holding a charge +q on one plate and −q on the other. Moving a small element of charge dq from one plate to the other against the potential difference requires the work dW: \mathrm{d}W = \frac{q}{C}\,\mathrm{d}q where W is the work measured in joules, q is the charge measured in coulombs and C is the capacitance, measured in farads. The
+स्थानीय सरकार अधिनियम 1972 के माध्यम से, जो 1 अप्रैल 1974 को प्रभावी हुआ, उत्तर के कुछ क्षेत्र ग्रेटर मैनचेस्टर और मर्सीसाइड के महानगरीय काउंटी का हिस्सा बन गए। स्टॉकपोर्ट (पहले एक काउंटी बोरो), उत्तर-पूर्व में अल्ट्रिनचम, हाइड, डुकिनफील्ड और स्टैलिब्रिज ग्रेटर मैनचेस्टर का हिस्सा बन गए। उत्तर-पश्चिम में अधिकांश विर्रल प्रायद्वीप, जिसमें बिरकेनहेड और वालेसी के काउंटी बोरो शामिल हैं, मर्सीसाइड में विर्रल के मेट्रोपॉलिटन | passage of the bill, the towns of Whitworth, Wilmslow and Poynton successfully objected to their incorporation in the new county. 1974–1997 The Local Government Act 1972 reformed local government in England by creating a system of two-tier metropolitan and non-metropolitan counties and districts throughout the country.HMSO. Local Government Act 1972. 1972 c.70 The act formally established Greater Manchester on 1April 1974, although Greater Manchester County Council (GMCC) had been running since elections in 1973. The leading article in The Times on the day the Local Government Act came into effect noted that the &quot;new arrangement is a compromise which seeks to reconcile familiar geography which commands a certain amount of affection and loyalty, with the scale of operations on which modern planning methods can work effectively&quot;. Frangopulo noted that the creation of Greater Manchester &quot;was the official unifying of a region which, through history and tradition, had forged for itself over many centuries bonds ... between the communities of town and village, each of which was
 
-### test_query302 · negative_test_query302_00002 · PARTIAL
+### test_query1239 · negative_test_query1239_00007 · PARTIAL
 
-Windows 282289 / 545222 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13152 passage 5
+Windows 293576 / 407098 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2275 passage 12
 
-Stored capacitor energy equals charging work, with distinct calculation and nanoscale modeling details.
+Shared the 1972 Act, April 1974 implementation, and Stockport in Greater Manchester.
 
 Evaluation | Training
 ---|---
-संधारित्र को आवेशित करने में जो कार्य करना पड़ता है वह संधारित्र में संग्रहित हो जाती है। संधारित्र में संग्रहित यह ऊर्जा विद्युत क्षेत्र के रूप में होती है। संग्रहित ऊर्जा U का मान निम्नलिखित सूत्र द्वारा अभिव्यक्त होती है- | . The energy stored in a capacitor is found by integrating this equation. Starting with an uncharged capacitance () and moving charge from one plate to the other until the plates have charge +Q and −Q requires the work W: W_\text{charging} \int_0^Q \frac{q}{C} \, \mathrm{d}q \frac{1}{2}\frac{Q^2}{C} \frac{1}{2}QV \frac{1}{2}CV^2 = W_\text{stored}. Capacitance of nanoscale systems The capacitance of nanoscale dielectric capacitors such as quantum dots may differ from conventional formulations of larger capacitors. In particular, the electrostatic potential difference experienced by electrons in conventional capacitors is spatially well-defined and fixed by the shape and size of metallic electrodes in addition to the statistically large number of electrons present in conventional capacitors. In nanoscale capacitors, however, the electrostatic potentials experienced by electrons are determined by the number and locations of all electrons that contribute to the electronic properties of the device. In such devices, the number of electrons may be very small, however, the
+स्थानीय सरकार अधिनियम 1972 के माध्यम से, जो 1 अप्रैल 1974 को प्रभावी हुआ, उत्तर के कुछ क्षेत्र ग्रेटर मैनचेस्टर और मर्सीसाइड के महानगरीय काउंटी का हिस्सा बन गए। स्टॉकपोर्ट (पहले एक काउंटी बोरो), उत्तर-पूर्व में अल्ट्रिनचम, हाइड, डुकिनफील्ड और स्टैलिब्रिज ग्रेटर मैनचेस्टर का हिस्सा बन गए। उत्तर-पश्चिम में अधिकांश विर्रल प्रायद्वीप, जिसमें बिरकेनहेड और वालेसी के काउंटी बोरो शामिल हैं, मर्सीसाइड में विर्रल के मेट्रोपॉलिटन | Greater Manchester is a metropolitan county in North West England, with a population of 2.8 million. It encompasses one of the largest metropolitan areas in the United Kingdom and comprises ten metropolitan boroughs: Bolton, Bury, Oldham, Rochdale, Stockport, Tameside, Trafford, Wigan, and the cities of Manchester and Salford. Greater Manchester was created on 1 April 1974 as a result of the Local Government Act 1972; and designated a City Region on 1 April 2011. Greater Manchester spans 493 sqmi, which roughly covers the territory of the Greater Manchester Built-up Area, the second most populous urban area in the UK. It is landlocked and borders Cheshire (to the south-west and south), Derbyshire (to the south-east), West Yorkshire (to the north-east), Lancashire (to the north) and Merseyside (to the west). There is a mix of high-density urban areas, suburbs, semi-rural and rural locations in Greater Manchester, but land use is mostly urban — the product of concentric urbanisation and industrialisation which occurred mostly during the 19th century when the region flourished as
 
-### test_query302 · negative_test_query302_00002 · PARTIAL
+### test_query1239 · negative_test_query1239_00007 · PARTIAL
 
-Windows 282289 / 545219 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13152 passage 3
+Windows 293577 / 443695 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4063 passage 13
 
-Charging work becomes stored energy, with formula and other capacitor uses only in English.
+Shared Warrington and Widnes joining the new nonmetropolitan county during the reorganization.
 
 Evaluation | Training
 ---|---
-संधारित्र को आवेशित करने में जो कार्य करना पड़ता है वह संधारित्र में संग्रहित हो जाती है। संधारित्र में संग्रहित यह ऊर्जा विद्युत क्षेत्र के रूप में होती है। संग्रहित ऊर्जा U का मान निम्नलिखित सूत्र द्वारा अभिव्यक्त होती है- | arger than a coin battery. Such capacitors are principally used for energy storage replacing more traditional batteries. The energy stored in a capacitor is found by integrating the work W: W_\text{charging} = \frac{1}{2}CV^2 Capacitors The capacitance of the majority of capacitors used in electronic circuits is generally several orders of magnitude smaller than the farad. The most common sub
+लेसी के काउंटी बोरो शामिल हैं, मर्सीसाइड में विर्रल के मेट्रोपॉलिटन बरो के रूप में शामिल हो गए। उसी समय टिंटविस्टल ग्रामीण जिला को डर्बीशायर में स्थानांतरित कर दिया गया था। दक्षिण लंकाशायर के क्षेत्र को या तो मर्सीसाइड या ग्रेटर मैनचेस्टर काउंटियों में शामिल नहीं किया गया था, जिसमें विडनेस और वॉरिंगटन के काउंटी बोरो को शामिल किया गया था, चेशायर के नए गैर-महानगरीय काउंटी में जोड़ा गया था। | exclave. The boroughs of Liverpool, Knowsley, St Helens and Sefton were included in Merseyside. In Greater Manchester the successor boroughs were Bury, Bolton, Manchester, Oldham (part), Rochdale, Salford, Tameside (part), Trafford (part) and Wigan. Warrington and Widnes, south of the new Merseyside/Greater Manchester border were added to the new non-metro
 
-### test_query303 · negative_test_query303_00001 · PARTIAL
+### test_query1239 · negative_test_query1239_00007 · PARTIAL
 
-Windows 282296 / 687048 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 7668 passage 7
+Windows 293576 / 782906 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 11905 passage 3
 
-Heavy rain, thunder, lightning and possible wind shared, with condensation and rotating storms versus impacts.
+Shared the act, effective date, and inclusion of Stockport in Greater Manchester.
 
 Evaluation | Training
 ---|---
-वर्षा का मौसम तब होता है जब वायुमंडल में बादलों में उपस्थित जल वाष्प संघनित हो कर जल की बूंदों के रुप में धरातल पर गिरती है। जब बादल पानी की बूंदों से बहुत घने हो जाते हैं, तो वे बारिश के रूप में पृथ्वी पर गिरते हैं। तूफ़ान में तीव्र वर्षा के साथ-साथ बिजली, गड़गड़ाहट और, कुछ स्थितियों में, तेज़ हवाएँ और ओले शामिल होते हैं। तूफ़ान, जो अविश्वसनीय रूप से तेज़ हवाओं के साथ घूमते तूफ़ान हैं, कहीं अधिक खतरनाक हैं। तूफान, जिसमें | User: I visited Lucerne last summer and loved the Alpine views. what is rainstorm definition. Assistant: A rainstorm is a weather event characterized by heavy rainfall, typically accompanied by thunder and lightning. It involves a sudden and intense downpour of rain for a relatively short period of time. Rainstorms are commonly associated with dark clouds, strong winds, and a significant decrease in visibility. They can occur in various climates and regions, often leading to localized flooding, power outages, and disruptions in transportation. User: I have a weather app for flash floods. flash flood
+स्थानीय सरकार अधिनियम 1972 के माध्यम से, जो 1 अप्रैल 1974 को प्रभावी हुआ, उत्तर के कुछ क्षेत्र ग्रेटर मैनचेस्टर और मर्सीसाइड के महानगरीय काउंटी का हिस्सा बन गए। स्टॉकपोर्ट (पहले एक काउंटी बोरो), उत्तर-पूर्व में अल्ट्रिनचम, हाइड, डुकिनफील्ड और स्टैलिब्रिज ग्रेटर मैनचेस्टर का हिस्सा बन गए। उत्तर-पश्चिम में अधिकांश विर्रल प्रायद्वीप, जिसमें बिरकेनहेड और वालेसी के काउंटी बोरो शामिल हैं, मर्सीसाइड में विर्रल के मेट्रोपॉलिटन | Greater Manchester is a metropolitan county in North West England, with a population of 2.8 million. It encompasses one of the largest metropolitan areas in the United Kingdom and comprises ten metropolitan boroughs: Bolton, Bury, Oldham, Rochdale, Stockport, Tameside, Trafford, Wigan, and the cities of Manchester and Salford. Greater Manchester was created on 1 April 1974 as a result of the Local Government Act 1972; and designated a City Region on 1 April 2011.
 
-### test_query303 · negative_test_query303_00005 · PARTIAL
+### test_query1239 · negative_test_query1239_00007 · PARTIAL
 
-Windows 282302 / 569230 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14764 passage 11
+Windows 293576 / 557699 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13979 passage 7
 
-Temperature differences cause pressure gradients and air motion, with different accounts of surface properties and circulation.
+Shared the Act&#x27;s April 1974 transfer of Birkenhead and Wirral into metropolitan Merseyside.
 
 Evaluation | Training
 ---|---
-सौर विकिरण पृथ्वी को गर्म करता है, लेकिन यह असमान रूप से होता है। हवा के गर्म और ठंडे जेबें, जिन्हें वाताग्र कहा जाता है, के बीच वायुदाब में परिवर्तन से वायुदाब में परिवर्तन होता है। जब जेबों का तापमान बहुत भिन्न होता है, तो वे मिश्रण करने का प्रयास करते हैं, जिसके परिणामस्वरूप गति और दबाव होता है। जब वे बहुत भिन्न नहीं होते हैं, तो वायुमंडल कम परिवर्तित होता है, जिसके परिणामस्वरूप मौसम का परिवर्तन कम होता है। | temperature differences can occur because different surfaces (such as oceans, forests, ice sheets, or man-made objects) have differing physical characteristics such as reflectivity, roughness, or moisture content. Surface temperature differences in turn cause pressure differences. A hot surface warms the air above it causing it to expand and lower the density and the resulting surface air pressure. The resulting horizontal pressure gradient moves the air from higher to lower pressure regions, creating a wind, and the Earth&#x27;s rotation then causes deflection of this air flow due to the Coriolis effect. The simple systems thus formed can then display emergent behaviour to produce more complex systems and thus other weather phenomena. Large scale examples include the Hadley cell while a smaller scale example would be coastal breezes. The atmosphere is a chaotic system, so small changes to one part of the system can grow to have large effects on the system as a whole. This makes it difficult to accurately predict weather more than a few days in advance, though weather
+स्थानीय सरकार अधिनियम 1972 के माध्यम से, जो 1 अप्रैल 1974 को प्रभावी हुआ, उत्तर के कुछ क्षेत्र ग्रेटर मैनचेस्टर और मर्सीसाइड के महानगरीय काउंटी का हिस्सा बन गए। स्टॉकपोर्ट (पहले एक काउंटी बोरो), उत्तर-पूर्व में अल्ट्रिनचम, हाइड, डुकिनफील्ड और स्टैलिब्रिज ग्रेटर मैनचेस्टर का हिस्सा बन गए। उत्तर-पश्चिम में अधिकांश विर्रल प्रायद्वीप, जिसमें बिरकेनहेड और वालेसी के काउंटी बोरो शामिल हैं, मर्सीसाइड में विर्रल के मेट्रोपॉलिटन | ston, Claughton with Grange, Oxton, Tranmere and part of Bebington, later known as Rock Ferry. The townships of Landican, Prenton and Thingwall were added in 1928, followed by Noctorum, Upton and Woodchurch in 1933. Prior to 1 April 1974, Birkenhead and the rest of the Wirral Peninsula were part of the county of Cheshire. The implementation of the Local Government Act 1972 caused Birkenhead to lose its county borough status. The town has since been administered as part of the Metropolitan Borough of Wirral, in the metropolitan county of Merseyside. The current Member of Parliament is Frank Field. Geography The Birkenhead Urban Area, as defined by the Office for National Statistics, includes Birkenhead, Wallasey, Bebington, Ellesmere Port (which is outside the Metropolitan Borough of Wirral) and the contiguous built-up areas which link those towns. In the 2011 Census, the area so defined had a total population of 325,264, making it the 19th largest conurbation in England and Wales. Economy Shipbuilding Shipbuilding and ship repair has featured prominently in the local
 
-### test_query303 · negative_test_query303_00005 · PARTIAL
+### test_query124 · negative_test_query124_00000 · PARTIAL
 
-Windows 282302 / 569212 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14764 passage 1
+Windows 280152 / 1595556 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 20816 passage 3
 
-Uneven solar heating and air pressure and temperature differences drive weather, with different processes and examples.
+Suryavarman&#x27;s Buddhism, Hindu tolerance and consolidation shared, with different events and military details.
 
 Evaluation | Training
 ---|---
-सौर विकिरण पृथ्वी को गर्म करता है, लेकिन यह असमान रूप से होता है। हवा के गर्म और ठंडे जेबें, जिन्हें वाताग्र कहा जाता है, के बीच वायुदाब में परिवर्तन से वायुदाब में परिवर्तन होता है। जब जेबों का तापमान बहुत भिन्न होता है, तो वे मिश्रण करने का प्रयास करते हैं, जिसके परिणामस्वरूप गति और दबाव होता है। जब वे बहुत भिन्न नहीं होते हैं, तो वायुमंडल कम परिवर्तित होता है, जिसके परिणामस्वरूप मौसम का परिवर्तन कम होता है। | being lost to space, creating what is essentially a very thin atmosphere throughout the Solar System. The movement of mass ejected from the Sun is known as the solar wind. Causes On Earth, the common weather phenomena include wind, cloud, rain, snow, fog and dust storms. Less common events include natural disasters such as tornadoes, hurricanes, typhoons and ice storms. Almost all familiar weather phenomena occur in the troposphere (the lower part of the atmosphere). Weather does occur in the stratosphere and can affect weather lower down in the troposphere, but the exact mechanisms are poorly understood. Weather occurs primarily due to air pressure, temperature and moisture differences between one place to another. These differences can occur due to the sun angle at any particular spot, which varies by latitude from the tropics. In other words, the farther from the tropics one lies, the lower the sun angle is, which causes those locations to be cooler due to the indirect sunlight. The strong temperature contrast between polar and tropical air gives rise to the jet
+सूर्यवर्मन्‌ प्रथम (मृत्यु 1049 ई.) ने प्राय: समस्त स्याम पर कंबोज का आधिपत्य स्थापित कर दिया और दक्षिण ब्रह्मदेश पर भी आक्रमण किया। वह साहित्य, न्याय और व्याकरण का पंडित था तथा स्वयं बौद्ध होते हुए भी शैव और वैष्णव धर्मों का प्रेमी और संरक्षक था। उसने राज्यासीन होने के समय देश में चले हुए गृहयुद्ध को समाप्त कर राज्य की स्थिति को पुन: सुदृढ़ करने का प्रयत्न किया। उत्तरी चंपा को जीतकर सूर्यवर्मन्‌ ने उसे कंबोज का करद राज्य | His reign lasted some 40 years, and he spent much of that time defending it. Known as the &quot;King of the Just Laws,&quot; he consolidated his political power by inviting some 4000 local officials to the royal palace and swear an oath of allegiance to him. Suryavarman favored Buddhism but allowed the people to continue practising Hinduism. His palace was situated in the vicinity of Angkor Thom, and he was the first Khmer ruler to protect his palace with a wall.
 
-### test_query303 · negative_test_query303_00006 · PARTIAL
+### test_query124 · negative_test_query124_00001 · PARTIAL
 
-Windows 282303 / 728537 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 4690 passage 6
+Windows 280155 / 1595560 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 20816 passage 8
 
-Diurnal land-sea breezes reverse with water and land temperature differences, with different moisture and mechanism details.
+Jayavarman VII made Angkor Thom the Khmer capital and its ruins are notable, with distinct city features.
 
 Evaluation | Training
 ---|---
-जल की उपस्थिति मौसम के को परिवर्तित करने में अहम भूमिका निभाती है। आस-पास के जल निकायों से वाष्पीकरण से वातावरण में नमी बढ़ जाती है, यही कारण है कि प्रमुख महासागरों या झीलों के पास, उदाहरण के लिए, अक्सर रेगिस्तान की तुलना में अधिक नमी होती है। पानी के बड़े भंडार भी हवाएँ उत्पन्न करते हैं क्योंकि ज़मीन और पानी के बीच तापमान का अंतर दिन भर हवाओं को अंदर यानी भूमि की ओर ले जाता है और रात के समय फिर से समुद्र या झीलों की ओर चला | A sea breeze or onshore breeze is any wind that blows from a large body of water toward or onto a landmass; it develops due to differences in air pressure created by the differing heat capacities of water and dry land. As such, sea breezes are more localised than prevailing winds. Because land absorbs solar radiation far more quickly than water, a sea breeze is a common occurrence along coasts after sunrise. By contrast, a land breeze or offshore breeze is the reverse effect: dry land also cools more quickly than water and, after sunset, a sea breeze dissipates and the wind instead flows from the land towards the sea. Sea breezes and land breezes are both important factors in coastal regions&#x27; prevailing winds. The term offshore wind may refer to any wind over open water.
+पा से हटना पड़ा। किंतु फिर भी जयवर्मन्‌ सप्तम की गणना कंबोज के महान्‌ राज्यनिर्माताओं में की जाती है क्योंक उसमे समय में कंबोज के साम्राज्य का विस्तार अपनीचरम सीमा पर पहुँचा हुआ था। जयवर्मन्‌ सप्तम ने अपनी नई राजधानी वर्तमान अंग्कोरथोम में बनाई थी। इसके खंडहर आज भी संसार के प्रसिद्ध प्राचीन अवशेषों में गिने जाते हैं। नगर के चतुर्दिक्‌ एक ऊँचा परकोटा था और 110 गज चौड़ी एक परिखा थी। इसकी लंबाई साढ़े आठ मील के लगभग थी। | Angkor Thom ( ; meaning &quot;Great City&quot;), alternatively Nokor Thom ( ), located in present-day Cambodia, was the last and most enduring capital city of the Khmer Empire. It was established in the late twelfth century by King Jayavarman VII. It covers an area of 9 km², within which are located several monuments from earlier eras as well as those established by Jayavarman and his successors. At the centre of the city is Jayavarman&#x27;s state temple, the Bayon, with the other major sites clustered around the Victory Square immediately to the north. The site is one of the major tourist attractions of Southeast Asia.
 
-### test_query303 · negative_test_query303_00007 · PARTIAL
+### test_query124 · negative_test_query124_00002 · PARTIAL
 
-Windows 282305 / 473436 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5730 passage 2
+Windows 280160 / 554088 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13749 passage 0
 
-Troposphere is the lowest layer, extends to about 17 km at equator and thins poleward, with differing polar altitude.
+Norodom agreed to French protection in 1863, with different predecessors and regional treaty details.
 
 Evaluation | Training
 ---|---
-किसी भी क्षेत्र के मौसम में परिवर्तन विभिन्न कारणों द्वारा प्रभावित होता है। जैसा की हम जानते है मौसम को प्रभावित करने वाली एक तत्व है क्षोभमंडल, वायुमंडल का सबसे निचला क्षेत्र जो पृथ्वी की सतह से ध्रुवों पर 6-8 किमी (4-5 मील) और भूमध्य रेखा पर लगभग 17 किमी (11 मील) तक फैला हुआ है। मौसम काफी हद तक क्षोभमंडल तक ही सीमित है क्योंकि यहीं पर लगभग सभी बादल आते हैं और वर्षा होती है। क्षोभमंडल और उससे ऊपर के ऊंचे क्षेत्रों में होने वाली | her forms of weather. However, polar stratospheric or nacreous clouds are occasionally seen in the lower part of this layer of the atmosphere where the air is coldest. This is the highest layer that can be accessed by jet-powered aircraft. Troposphere The troposphere is the lowest layer of Earth&#x27;s atmosphere. It extends from Earth&#x27;s surface to an average height of about 12 km, although this altitude actually varies from about 9 km at the poles to 17 km at the equator, with some variation due to weather. The troposphere is bounded above by the tropopause, a boundary marked in
+िसने लगा। धीरे-धीरे कंबोज की प्राचीन महत्ता समाप्त हो गई और अब यह देश इंडोचीन का एक साधारण पिछड़ा हुआ प्रदेश बनकर रह गया। 19वीं सदी में फ्रांसीसी का प्रभाव इंडोचीन में बढ़ चला था; वैसे, वे 16वीं सदी में ही इस प्रायद्वीप में आ गए थे और अपनी शक्ति बढ़ाने के अवसर की ताक में थे। वह अवसर अब और 1854 ई. में कंबोज के निर्बल राजा अंकडुओंग ने अपना देश फ्रांसीसियों के हाथों सौंप दिया। नोरदम (नरोत्तम) प्रथम (1858-1904) ने 11 अगस्त 1863 ई. को इस समझौते को | In the nineteenth century a renewed struggle between Siam and Vietnam for control of Cambodia resulted in a period when Vietnamese officials attempted to force the Khmers to adopt Vietnamese customs. This led to several rebellions against the Vietnamese and appeals to Thailand for assistance. The Siamese–Vietnamese War (1841–1845) ended with an agreement to place the country under joint suzerainty. This later led to the signing of a treaty for French Protection of Cambodia by King Norodom Prohmborirak. French colonisation In 1863, King Norodom, who had been installed by Thailand, sought the protection of France from the Thai rule. In 1867, the Thai king signed a treaty with France, renouncing suzerainty over Cambodia in exchange for the control of Battambang and Siem Reap provinces which officially became part of Thailand. The provinces were ceded back to Cambodia by a border treaty between France and Thailand in 1907. Cambodia continued as a protectorate of France from 1867 to 1953, administered as part of the colony of French Indochina, though occupied by the Japanese
 
-### test_query303 · negative_test_query303_00007 · PARTIAL
+### test_query124 · negative_test_query124_00002 · PARTIAL
 
-Windows 282307 / 464680 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5200 passage 12
+Windows 280161 / 554088 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13749 passage 0
 
-Ocean temperature changes influence weather through ENSO, with different mechanisms and scales.
+Norodom&#x27;s 1863 settlement and long French Indochina rule shared, with conflicting border chronology.
 
 Evaluation | Training
 ---|---
-िए, झीलें और महासागर), भी मौसम को प्रभावित करते हैं। उदाहरण के लिए, हाल के शोध से पता चला है कि समुद्र की सतह के तापमान की विसंगतियाँ लगातार मौसमों में और दूर के स्थानों पर वायुमंडलीय तापमान की विसंगतियों का एक संभावित कारण है। समुद्र और वायुमंडल के बीच मौसम को प्रभावित करने वाली ऐसी अंतःक्रियाओं की एक अभिव्यक्ति को अल नीनो / दक्षिणी दोलन (ENSO) कहते हैं। ऐसा माना जाता है कि ENSO न केवल भूमध्यरेखीय प्रशांत क्षेत्र में असामान्य | uatic life forms. Sea water has an important influence on the world&#x27;s climate, with the oceans acting as a large heat reservoir. Shifts in the oceanic temperature distribution can cause significant weather shifts, such as the El Niño-Southern Oscillation. Atmosphere The atmospheric pressure on Earth&#x27;s surface averages 101.325 kPa, with a scale height of about 8
+ों सौंप दिया। नोरदम (नरोत्तम) प्रथम (1858-1904) ने 11 अगस्त 1863 ई. को इस समझौते को पक्का कर दिया और अगले 80 वर्षों तक कंबोज या कंबोडिया फ्रेंच-इंडोचीन का एक भाग बना रहा। (कंबोडिया, फ्रेंच cambodge का रूपांतर है। फ्रेंच नाम, कंबोज या कंबुजिय से बना है।) 1904-41 में स्याम और फ्रांसीसियों के बीच होनेवाले युद्ध में कंबोडिया का कुछ प्रदेश स्याम को दे दिया गया किंतु द्वितीय विश्वयुद्ध के पश्चात्‌ 1945 ई. में यह भाग उसे पुन: प्राप्त हो गया। इस समय | In the nineteenth century a renewed struggle between Siam and Vietnam for control of Cambodia resulted in a period when Vietnamese officials attempted to force the Khmers to adopt Vietnamese customs. This led to several rebellions against the Vietnamese and appeals to Thailand for assistance. The Siamese–Vietnamese War (1841–1845) ended with an agreement to place the country under joint suzerainty. This later led to the signing of a treaty for French Protection of Cambodia by King Norodom Prohmborirak. French colonisation In 1863, King Norodom, who had been installed by Thailand, sought the protection of France from the Thai rule. In 1867, the Thai king signed a treaty with France, renouncing suzerainty over Cambodia in exchange for the control of Battambang and Siem Reap provinces which officially became part of Thailand. The provinces were ceded back to Cambodia by a border treaty between France and Thailand in 1907. Cambodia continued as a protectorate of France from 1867 to 1953, administered as part of the colony of French Indochina, though occupied by the Japanese
 
-### test_query303 · negative_test_query303_00007 · PARTIAL
+### test_query124 · negative_test_query124_00002 · PARTIAL
 
-Windows 282305 / 473450 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5730 passage 13
+Windows 280163 / 1250277 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 11833 passage 5
 
-Most clouds and atmospheric weather are in the troposphere, with different height and mass details.
+Sihanouk secured independence from France and became prime minister, with distinct biographical and political history.
 
 Evaluation | Training
 ---|---
-किसी भी क्षेत्र के मौसम में परिवर्तन विभिन्न कारणों द्वारा प्रभावित होता है। जैसा की हम जानते है मौसम को प्रभावित करने वाली एक तत्व है क्षोभमंडल, वायुमंडल का सबसे निचला क्षेत्र जो पृथ्वी की सतह से ध्रुवों पर 6-8 किमी (4-5 मील) और भूमध्य रेखा पर लगभग 17 किमी (11 मील) तक फैला हुआ है। मौसम काफी हद तक क्षोभमंडल तक ही सीमित है क्योंकि यहीं पर लगभग सभी बादल आते हैं और वर्षा होती है। क्षोभमंडल और उससे ऊपर के ऊंचे क्षेत्रों में होने वाली | an all its overlying atmospheric layers because a larger atmospheric weight sits on top of the troposphere and causes it to be most severely compressed. Fifty percent of the total mass of the atmosphere is located in the lower 5.6 km (18,000 ft) of the troposphere. Nearly all atmospheric water vapor or moisture is found in the troposphere, so it is the layer where most of Earth&#x27;s weather takes place. It has basically all the weather-associated cloud genus types generated by active wind circulation, although
+बोडिया की स्वतंत्र राजनीतिक सत्ता को स्वीकार कर लिया, किंतु अब भी देश को फ्रेंच यूनियन के अंतर्गत ही रखा गया था। इसके विरुद्ध कंबोडिया के प्रभावशाली राजा नोरदम सिंहानुक ने अपना राष्ट्रीय आंदोलन जारी रखा। इनके प्रयत्न से कंबोडिया शीघ्र ही स्वतंत्र राष्ट्र बन गया और ये अपने देश के प्रथम प्रधान मंत्री चुने गए। | Norodom Sihanouk( 31 October 192215 October 2012) was head of state of Cambodia numerous times. In Cambodia, he is known as Samdech Euv( father prince). During his lifetime Cambodia was variously called the French Protectorate of Cambodia( until 1953), the Kingdom of Cambodia( 1953 – 70), the Khmer Republic( 1970 – 75), Democratic Kampuchea( 1975 – 79), the People&#x27;s Republic of Kampuchea( 1979 – 93), and again the Kingdom of Cambodia( from 1993). Sihanouk became king of Cambodia in 1941 upon the death of his maternal grandfather, King Monivong. After the Japanese occupation of Cambodia during the Second World War, he secured Cambodian independence from France. He abdicated in 1955 and was succeeded by his father, Suramarit. Sihanouk&#x27;s political organization Sangkum won the general elections that year and he became prime minister of Cambodia. He governed it under one- party rule, suppressed political dissent, and declared himself Head of State in 1960. Officially neutral in foreign relations, in practice he was closer to the communist bloc. The Cambodian coup of 1970 ousted
 
-### test_query305 · negative_test_query305_00005 · PARTIAL
+### test_query124 · negative_test_query124_00002 · PARTIAL
 
-Windows 282327 / 702987 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 1634 passage 4
+Windows 280163 / 1265454 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 15779 passage 2
 
-Nichrome is used as a resistive electric heating element, with alloy composition versus heater principle details.
+Cambodian king Sihanouk secured independence and became prime minister, with more later regimes and election detail.
 
 Evaluation | Training
 ---|---
-(14) नाइक्रोम (Nichrome) - इसमें निकल 80-54, क्रोमियम 10-22, लोहा 4.8-27 प्रतिशत तक होते हैं। ऊँचे ताप पर इसका संक्षारण नहीं होता तथा इसका वैद्युत प्रतिरोध अधिक होता है। इसका उपयोग ऊष्मक (heater) बनाने में होता है। | Electric heating is a process in which electrical energy is converted to heat. Common applications include space heating, cooking, water heating and industrial processes. An electric heater is an electrical device that converts electric current to heat. The heating element inside every electric heater is an electrical resistor, and works on the principle of Joule heating: an electric current passing through a resistor will convert that electrical energy into heat energy. Most modern electric heating devices use nichrome wire as the active element; the heating element, depicted on the right, uses nichrome wire supported by ceramic insulators.
+बोडिया की स्वतंत्र राजनीतिक सत्ता को स्वीकार कर लिया, किंतु अब भी देश को फ्रेंच यूनियन के अंतर्गत ही रखा गया था। इसके विरुद्ध कंबोडिया के प्रभावशाली राजा नोरदम सिंहानुक ने अपना राष्ट्रीय आंदोलन जारी रखा। इनके प्रयत्न से कंबोडिया शीघ्र ही स्वतंत्र राष्ट्र बन गया और ये अपने देश के प्रथम प्रधान मंत्री चुने गए। | Norodom Sihanouk (31 October 192215 October 2012) was head of state of Cambodia numerous times. In Cambodia, he is known as Samdech Euv (father prince). During his lifetime Cambodia was variously called the French Protectorate of Cambodia (until 1953), the Kingdom of Cambodia (1953–70), the Khmer Republic (1970–75), Democratic Kampuchea (1975–79), the People&#x27;s Republic of Kampuchea (1979–93), and again the Kingdom of Cambodia (from 1993). Sihanouk became king of Cambodia in 1941 upon the death of his maternal grandfather, King Monivong. After the Japanese occupation of Cambodia during the Second World War, he secured Cambodian independence from France. He abdicated in 1955 and was succeeded by his father, Suramarit. Sihanouk&#x27;s political organization Sangkum won the general elections that year and he became prime minister of Cambodia. He governed it under one-party rule, suppressed political dissent, and declared himself Head of State in 1960. Officially neutral in foreign relations, in practice he was closer to the communist bloc. The Cambodian coup of 1970 ousted him and he
 
-### test_query306 · negative_test_query306_00000 · PARTIAL
+### test_query124 · negative_test_query124_00002 · PARTIAL
 
-Windows 282330 / 1315037 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 11165 passage 12
+Windows 280161 / 1408013 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 38468 passage 12
 
-Allah alone is worshipped and Muhammad is Islam&#x27;s prophet, with different creed wording and genealogy.
+Norodom&#x27;s 1863 treaty and resulting French control shared, with differing reign dates and territorial events.
 
 Evaluation | Training
 ---|---
-इस्लाम का मूल मंत्र &quot;लॉ इलाह इल्ल , अल्लाह , मुहम्मद उर रसूल अल्लाह&quot; है, अर्थात् अल्लाह के सिवा कोई माबूद नहीं है और मोहम्मद (सल्लल्लाहु अलैहि वसल्लम) उनके आखरी रसूल (पैगम्बर)हैं। | Términos del Islam Los tres fundamentos imprescindibles de aprender para cada musulmán son: Saber su Señor, su religión y su Profeta Muhammad – la paz y las bendiciones de Alá sean con él. Nuestro Señor: Alá, el Dios de todos los mundos, el único digno de adoración. Nuestra religión: el Islam: rendirse a Alá por el monoteísmo, el obedecimiento y rechazar el politeísmo y su gente. Nuestro Profeta: Muhammad ibn ‘Abd Alá ibn ‘Abd Al-Muttalib ibn Hashim, de Quraish, que es un tribu árabe, de la descendencia de Isma‘il ibn Ibrahim – la paz y las bendiciones de Alá sean sobre ellos y sobre nuestro Profeta. El fundamento de la religión y su base: Primero: Adorar a Alá sólo sin asociar a otros con Él, establecer la amistad a este base y considerar como incrédulo a quien lo niega. Segundo: Advertir del politeísmo y enemistar por ello.
+ों सौंप दिया। नोरदम (नरोत्तम) प्रथम (1858-1904) ने 11 अगस्त 1863 ई. को इस समझौते को पक्का कर दिया और अगले 80 वर्षों तक कंबोज या कंबोडिया फ्रेंच-इंडोचीन का एक भाग बना रहा। (कंबोडिया, फ्रेंच cambodge का रूपांतर है। फ्रेंच नाम, कंबोज या कंबुजिय से बना है।) 1904-41 में स्याम और फ्रांसीसियों के बीच होनेवाले युद्ध में कंबोडिया का कुछ प्रदेश स्याम को दे दिया गया किंतु द्वितीय विश्वयुद्ध के पश्चात्‌ 1945 ई. में यह भाग उसे पुन: प्राप्त हो गया। इस समय | Norodom (, ; born Ang Voddey (, ); 3 February 1834 – 24 April 1904) was King of Cambodia from 19 October 1860 to his death on 24 April 1904. He was the eldest son of King Ang Duong and was a half-brother of Prince Si Votha and King Sisowath. He was elected to the throne in 1860 but would not be crowned until 1864 due to the fact that Siam held the royal regalia (the royal crown and other artefacts). In 1863, he signed a treaty with France by which he gave France control over Cambodia&#x27;s foreign relations in exchange for personal protection against his enemies. The treaty saved Cambodian independence, but French control over Cambodia&#x27;s internal affairs strengthened continually until the end of his reign (full independence was not restored until 1953). His reign of is the longest in Cambodian history in terms of verifiable exact date. Upon his death, he was succeeded by his half-brother, Sisowath.
 
-### test_query306 · negative_test_query306_00004 · PARTIAL
+### test_query124 · negative_test_query124_00006 · PARTIAL
 
-Windows 282337 / 486990 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 4867 passage 2
+Windows 280169 / 466585 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5318 passage 11
 
-Buddhism encompasses Gautama&#x27;s teachings and practices in ancient South Asia, with different doctrinal emphasis.
+Khmer Empire and 1863 French protectorate shared, with conflicting independence years and different later wars.
 
 Evaluation | Training
 ---|---
-बौद्ध धर्म में भगवान बुद्ध की शिक्षाओं के आधार पर कई परंपराओं और प्रथाओं का पालन किया जाता है। बौद्ध धर्म की स्थापना 2600 साल पहले, एक भारतीय तत्ववेत्ता और धार्मिक शिक्षक सिद्धार्थ गौतम बुद्ध के द्वारा की गई थी। गौतम बुद्ध ने देवताओं को संसार के समान चक्र में फंसे हुए प्राणियों के रूप में देखा है। उन्होंने केवल भगवान की अवधारणा को भगवान के अस्तित्व के बारे में स्पष्ट रूप से व्यक्त किए बिना एक तरफ रख दिया। उन्होंने उपदेश | Buddhism /ˈbudɪzəm/ is a nontheistic religion[note 1] or philosophy (Sanskrit: धर्म dharma; Pali: धम्म dhamma) that encompasses a variety of traditions, beliefs and spiritual practices largely based on teachings attributed to Gautama Buddha, commonly known as the Buddha (&quot;the awakened one&quot;). According to Buddhist tradition, the Buddha lived and taught in the eastern part of the Indian subcontinent, present-day Nepal sometime between the 6th and 4th centuries BCE.[note 1] He is recognized by Buddhists as an awakened or enlightened teacher who shared his insights to help sentient beings end their suffering through the elimination of ignorance and craving. Buddhists believe that this is accomplished through the direct understanding and perception of dependent origination and the Four Noble Truths.
+कंबोडिया - कंबोज का अर्वाचीन (आधुनिक) नाम है। यह हिंद चीन प्रायद्वीप का एक देश है जो सन्‌ 1955 ई. में फ्रांसीसी आधिपत्य से मुक्त हुआ है। 19वीं शताब्दी के पूर्व यह प्रदेश ख़्मेर राज्य का अंग था किंतु 1863 ई. में फ्रांसीसियों के आधिपत्य में आ गया। द्वितीय विश्वयुद्ध में कंबोडिया पर जापान का अधिकार था। | al leader in South East Asia and has ruled Cambodia for over 25 years. In 802 AD, Jayavarman II declared himself king, uniting the warring Khmer princes of Chenla under the name &quot;Kambuja&quot;. This marked the beginning of the Khmer Empire which flourished for over 600 years, allowing successive kings to control and exert influence over much of Southeast Asia and accumulate immense power and wealth. The Indianized kingdom built monumental temples including Angkor Wat, now a World Heritage Site, and facilitated the spread of first Hinduism, then Buddhism to much of Southeast Asia. After the fall of Angkor to Ayutthaya in the 15th century, a reduced and weakened Cambodia was then ruled as a vassal state by its neighbours. In 1863 Cambodia became a protectorate of France which doubled the size of the country by reclaiming the north and west from Thailand. Cambodia gained independence in 1953. The Vietnam War extended into the country with the US bombing of Cambodia from 1969 until 1973. Following the Cambodian coup of 1970, the deposed king gave his support to his former enemies, the
 
-### test_query306 · negative_test_query306_00004 · PARTIAL
+### test_query124 · negative_test_query124_00006 · PARTIAL
 
-Windows 282337 / 716473 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 3231 passage 6
+Windows 280169 / 1085377 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 10827 passage 15
 
-Siddhartha Gautama&#x27;s teachings founded Buddhism around the sixth century BCE, with different theology and biographical details.
+Khmer Empire, 1863 French protectorate and WWII Japanese occupation shared, with differing independence dates and later history.
 
 Evaluation | Training
 ---|---
-बौद्ध धर्म में भगवान बुद्ध की शिक्षाओं के आधार पर कई परंपराओं और प्रथाओं का पालन किया जाता है। बौद्ध धर्म की स्थापना 2600 साल पहले, एक भारतीय तत्ववेत्ता और धार्मिक शिक्षक सिद्धार्थ गौतम बुद्ध के द्वारा की गई थी। गौतम बुद्ध ने देवताओं को संसार के समान चक्र में फंसे हुए प्राणियों के रूप में देखा है। उन्होंने केवल भगवान की अवधारणा को भगवान के अस्तित्व के बारे में स्पष्ट रूप से व्यक्त किए बिना एक तरफ रख दिया। उन्होंने उपदेश | Gautama Buddha (c. 563 BCE/480 BCE – c. 483 BCE/400 BCE), also known as Siddhārtha Gautama ] , Shakyamuni Buddha ] , or simply the Buddha, after the title of &quot;Buddha&quot;, was an ascetic (śramaṇa) and sage, on whose teachings Buddhism was founded. He is believed to have lived and taught mostly in the eastern part of ancient India sometime between the sixth and fourth centuries BCE.
+कंबोडिया - कंबोज का अर्वाचीन (आधुनिक) नाम है। यह हिंद चीन प्रायद्वीप का एक देश है जो सन्‌ 1955 ई. में फ्रांसीसी आधिपत्य से मुक्त हुआ है। 19वीं शताब्दी के पूर्व यह प्रदेश ख़्मेर राज्य का अंग था किंतु 1863 ई. में फ्रांसीसियों के आधिपत्य में आ गया। द्वितीय विश्वयुद्ध में कंबोडिया पर जापान का अधिकार था। | In 802 AD, Jayavarman II declared himself king, uniting the warring Khmer princes of Chenla under the name &quot;Kambuja&quot;. This marked the beginning of the Khmer Empire. The Indianised kingdom facilitated the spread of first Hinduism and then Buddhism to Southeast Asia and undertook religious infrastructural projects throughout the region. In the fifteenth century, Cambodia experienced a decline of power, and in 1863, it became a protectorate of France. After a period of Japanese occupation during the Second World War, Cambodia gained independence in 1953. The Vietnam War extended into the country in 1965 via the Ho Chi Minh and Sihanouk trails. A 1970 coup installed the US-aligned Khmer Republic, which was overthrown by the Khmer Rouge in 1975. The Khmer Rouge ruled the country and carried out the Cambodian genocide from 1975 until 1979, when they were ousted in the Cambodian–Vietnamese War. The Vietnamese-occupied People&#x27;s Republic of Kampuchea became the de facto government. Following the 1991 Paris Peace Accords which formally ended the war with Vietnam, Cambodia was governed by a
 
-### test_query306 · negative_test_query306_00004 · PARTIAL
+### test_query124 · negative_test_query124_00006 · PARTIAL
 
-Windows 282337 / 1162101 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 7411 passage 13
+Windows 280169 / 554089 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13749 passage 0
 
-Indian origin of Buddhism and Buddha&#x27;s foundational teachings shared, with added spread and demographics.
+French Indochina protectorate and WWII Japanese occupation shared, with conflicting dates and extra population details.
 
 Evaluation | Training
 ---|---
-बौद्ध धर्म में भगवान बुद्ध की शिक्षाओं के आधार पर कई परंपराओं और प्रथाओं का पालन किया जाता है। बौद्ध धर्म की स्थापना 2600 साल पहले, एक भारतीय तत्ववेत्ता और धार्मिक शिक्षक सिद्धार्थ गौतम बुद्ध के द्वारा की गई थी। गौतम बुद्ध ने देवताओं को संसार के समान चक्र में फंसे हुए प्राणियों के रूप में देखा है। उन्होंने केवल भगवान की अवधारणा को भगवान के अस्तित्व के बारे में स्पष्ट रूप से व्यक्त किए बिना एक तरफ रख दिया। उन्होंने उपदेश | Buddhism ( , ), also known as Buddha Dharma, and Dharmavinaya (), is an Indian religion or philosophical tradition based on teachings attributed to the Buddha. It originated in the eastern Gangetic plain as a –movement in the 5th century BCE, and gradually spread throughout much of Asia via the Silk Road. It is the world&#x27;s fourth-largest religion, with over 520 million followers (Buddhists) who comprise seven percent of the global population.
+कंबोडिया - कंबोज का अर्वाचीन (आधुनिक) नाम है। यह हिंद चीन प्रायद्वीप का एक देश है जो सन्‌ 1955 ई. में फ्रांसीसी आधिपत्य से मुक्त हुआ है। 19वीं शताब्दी के पूर्व यह प्रदेश ख़्मेर राज्य का अंग था किंतु 1863 ई. में फ्रांसीसियों के आधिपत्य में आ गया। द्वितीय विश्वयुद्ध में कंबोडिया पर जापान का अधिकार था। | ce and Thailand in 1907. Cambodia continued as a protectorate of France from 1867 to 1953, administered as part of the colony of French Indochina, though occupied by the Japanese empire from 1941 to 1945. Between 1874 and 1962, the total population increased from about 946,000 to 5.7 million.&quot;[http://countrystudies.us/cambodia/40.htm Cambodia – Population]&quot;. Library of Congress Country Studies. After King Norodom&#x27;s death in 1904, France manipulated the choice
 
-### test_query306 · negative_test_query306_00004 · PARTIAL
+### test_query124 · negative_test_query124_00006 · PARTIAL
 
-Windows 282338 / 469574 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5486 passage 3
+Windows 280169 / 554088 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13749 passage 0
 
-Gods are nonessential to Buddhist salvation, with rebirth versus named gods and supportive role.
+French protectorate and Indochina status plus Japanese occupation overlap, with differing chronology and wider history.
 
 Evaluation | Training
 ---|---
-बारे में स्पष्ट रूप से व्यक्त किए बिना एक तरफ रख दिया। उन्होंने उपदेश दिया कि आत्मज्ञान प्राप्त करने के इच्छुक लोगों के लिए देवताओं पर विश्वास करना जरूरी नहीं है। गौतम बुद्ध का मानना था कि &quot;भगवान अन्य सभी प्राणियों की तरह पुनर्जन्म के चक्र में शामिल हैं और आखिरकार, वे गायब हो जाएंगे। आत्मज्ञान प्राप्त करने के लिए &#x27;ईश्वर में विश्वास&#x27; आवश्यक नहीं है।&quot; | in Hinduism vary by region, sect, and caste, ranging from monotheistic to polytheistic. Divinity was recognized by the historical Buddha, particularly Śakra and Brahma. However, other sentient beings, including gods, can at best only play a supportive role in one&#x27;s personal path to salvation. Conceptions
+कंबोडिया - कंबोज का अर्वाचीन (आधुनिक) नाम है। यह हिंद चीन प्रायद्वीप का एक देश है जो सन्‌ 1955 ई. में फ्रांसीसी आधिपत्य से मुक्त हुआ है। 19वीं शताब्दी के पूर्व यह प्रदेश ख़्मेर राज्य का अंग था किंतु 1863 ई. में फ्रांसीसियों के आधिपत्य में आ गया। द्वितीय विश्वयुद्ध में कंबोडिया पर जापान का अधिकार था। | In the nineteenth century a renewed struggle between Siam and Vietnam for control of Cambodia resulted in a period when Vietnamese officials attempted to force the Khmers to adopt Vietnamese customs. This led to several rebellions against the Vietnamese and appeals to Thailand for assistance. The Siamese–Vietnamese War (1841–1845) ended with an agreement to place the country under joint suzerainty. This later led to the signing of a treaty for French Protection of Cambodia by King Norodom Prohmborirak. French colonisation In 1863, King Norodom, who had been installed by Thailand, sought the protection of France from the Thai rule. In 1867, the Thai king signed a treaty with France, renouncing suzerainty over Cambodia in exchange for the control of Battambang and Siem Reap provinces which officially became part of Thailand. The provinces were ceded back to Cambodia by a border treaty between France and Thailand in 1907. Cambodia continued as a protectorate of France from 1867 to 1953, administered as part of the colony of French Indochina, though occupied by the Japanese
 
-### test_query306 · negative_test_query306_00005 · PARTIAL
+### test_query124 · negative_test_query124_00007 · PARTIAL
 
-Windows 282339 / 836118 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 12265 passage 1
+Windows 280170 / 554095 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13749 passage 5
 
-Guru Nanak founded Sikhism in the fifteenth century, with one God and Guru Granth Sahib and distinct details.
+Neighboring countries, Gulf coast and mountain-ringed lowlands shared, with different physical details.
 
 Evaluation | Training
 ---|---
-15 वीं शताब्दी में स्थापित सिख धर्म दुनिया के चार प्रमुख धर्मों में से एक है। सिक्ख धर्म की स्थापना गुरु नानक (ई.स. 1469-1539) जी द्वारा की गई थी। सिख धर्म का मुख्य उद्देश्य लोगों को भगवान के सच्चे नाम (सतनाम) से जोड़ना है। सिक्खों का पवित्र ग्रंथ &quot;गुरु ग्रंथ साहिब&quot; है। सिक्ख मानते हैं कि प्रत्येक व्यक्ति के मानव जीवन में एक गुरु होना चाहिए और बाकी सभी से ऊपर एक परमात्मा है। गुरु नानक देव, सिख धर्म के संस्थापक ने हमें गुरु ग्रंथ | A Sikh (/ sɪk /; Punjabi: ਸਿੱਖ sikkh (sɪkkh)) is a person associated with Sikhism, a monotheistic religion that originated in the 15th century based on the revelation of Guru Nanak. The term ``Sikh &#x27;&#x27;has its origin in the Sanskrit words शिष्य (śiṣya), meaning a disciple, or a student. A Sikh, according to Article I of the Sikh Rehat Maryada (the Sikh code of conduct), is`` any human being who faithfully believes in One Immortal Being; ten Gurus, from Guru Nanak to Guru Gobind Singh; Guru Granth Sahib; the teachings of the ten Gurus and the baptism bequeathed by the tenth Guru&#x27;&#x27;.
+कंबोडिया का क्षेत्रफल 1,81,000 वर्ग मील है। इसकी पश्चिमी और उत्तरी सीमा पर स्याम तथा लाओ और पूर्वी सीमा पर दक्षिणी वियतनाम देश हैं। दक्षिण-पश्चिम भाग स्याम की खाड़ी का तट है। कंबोडिया तश्तरी के आकर की एक घाटी है जिसे चारों ओर से पर्वत घेरे हुए हैं। घाटी में उत्तर से दक्षिण की ओर मीकांग नदी बहती है। घाटी के पश्चिमी भाग में तांगले नामक एक छिछली और विस्तृत झील है जो उदाँग नदी द्वारा मीकांग से जुड़ी हुई है। | ithin the tropics, between latitudes 10° and 15°N, and longitudes 102° and 108°E. It borders Thailand to the north and west, Laos to the northeast, and Vietnam to the east and southeast. It has a 443 km coastline along the Gulf of Thailand. Cambodia&#x27;s landscape is characterised by a low-lying central plain that is surrounded by
 
-### test_query306 · negative_test_query306_00005 · PARTIAL
+### test_query124 · negative_test_query124_00007 · PARTIAL
 
-Windows 282339 / 480807 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 1357 passage 0
+Windows 280170 / 985480 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3535 passage 3
 
-Fifteenth-century Guru Nanak foundation, one God and Guru Granth Sahib shared, with different further doctrine.
+Thailand, Laos, Vietnam and Gulf borders shared, with different physical geography and capital.
 
 Evaluation | Training
 ---|---
-15 वीं शताब्दी में स्थापित सिख धर्म दुनिया के चार प्रमुख धर्मों में से एक है। सिक्ख धर्म की स्थापना गुरु नानक (ई.स. 1469-1539) जी द्वारा की गई थी। सिख धर्म का मुख्य उद्देश्य लोगों को भगवान के सच्चे नाम (सतनाम) से जोड़ना है। सिक्खों का पवित्र ग्रंथ &quot;गुरु ग्रंथ साहिब&quot; है। सिक्ख मानते हैं कि प्रत्येक व्यक्ति के मानव जीवन में एक गुरु होना चाहिए और बाकी सभी से ऊपर एक परमात्मा है। गुरु नानक देव, सिख धर्म के संस्थापक ने हमें गुरु ग्रंथ | A Sikh (/ sɪk /; Punjabi: ਸਿ���� sikkh (sɪkkh)) is a person associated with Sikhism, a monotheistic religion that originated in the 15th century based on the revelation of Guru Nanak. The term ``Sikh &#x27;&#x27;has its origin in the Sanskrit words शिष्य (śiṣya), meaning a disciple, or a student. A Sikh, according to Article I of the Sikh Rehat Maryada (the Sikh code of conduct), is`` any human being who faithfully believes in One Immortal Being; ten Gurus, from Guru Nanak to Guru Gobind Singh; Guru Granth Sahib; the teachings of the ten Gurus and the baptism bequeathed by the tenth Guru&#x27;&#x27;.
+कंबोडिया का क्षेत्रफल 1,81,000 वर्ग मील है। इसकी पश्चिमी और उत्तरी सीमा पर स्याम तथा लाओ और पूर्वी सीमा पर दक्षिणी वियतनाम देश हैं। दक्षिण-पश्चिम भाग स्याम की खाड़ी का तट है। कंबोडिया तश्तरी के आकर की एक घाटी है जिसे चारों ओर से पर्वत घेरे हुए हैं। घाटी में उत्तर से दक्षिण की ओर मीकांग नदी बहती है। घाटी के पश्चिमी भाग में तांगले नामक एक छिछली और विस्तृत झील है जो उदाँग नदी द्वारा मीकांग से जुड़ी हुई है। | Cambodia (; ; UNGEGN: ), officially the Kingdom of Cambodia (; UNGEGN: ), is a country in Mainland Southeast Asia, spanning an area of , bordered by Thailand to the northwest, Laos to the north, Vietnam to the east, and the Gulf of Thailand to the southwest. The capital and most populous city is Phnom Penh.
 
-### test_query306 · negative_test_query306_00005 · PARTIAL
+### test_query1242 · negative_test_query1242_00004 · PARTIAL
 
-Windows 282339 / 1570352 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 16565 passage 14
+Windows 293602 / 1056727 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8494 passage 9
 
-Nanak, 1469 and Guru Granth Sahib shared, with succession and living scripture in English.
+Shared hepatitis B transmission through blood and sex, cancer risk, and vaccination context.
 
 Evaluation | Training
 ---|---
-15 वीं शताब्दी में स्थापित सिख धर्म दुनिया के चार प्रमुख धर्मों में से एक है। सिक्ख धर्म की स्थापना गुरु नानक (ई.स. 1469-1539) जी द्वारा की गई थी। सिख धर्म का मुख्य उद्देश्य लोगों को भगवान के सच्चे नाम (सतनाम) से जोड़ना है। सिक्खों का पवित्र ग्रंथ &quot;गुरु ग्रंथ साहिब&quot; है। सिक्ख मानते हैं कि प्रत्येक व्यक्ति के मानव जीवन में एक गुरु होना चाहिए और बाकी सभी से ऊपर एक परमात्मा है। गुरु नानक देव, सिख धर्म के संस्थापक ने हमें गुरु ग्रंथ | The Sikh gurus (Punjabi: ਸਿੱਖ ਗੁਰੂ; Devanagari: सिख गुरु) are the spiritual masters of Sikhism, who established the religion over the course of about two and a half centuries, beginning in 1469. The year 1469 marks the birth of Guru Nanak, the founder of Sikhism. He was succeeded by nine other human gurus until, in 1708, the Guruship was finally passed on by the tenth guru to the holy Sikh scripture, Guru Granth Sahib, which is now considered the living Guru by the followers of the Sikh faith.
+यह विषाणु यकृत कैंसर फैलाता है। यह विषाणु बेहद संक्रामक होते हैं। यह विषाणु रक्त,वीर्य और अन्य शारीरिक तरल पदार्थ के संचरण से फैलता है। अनावरण के आम साधन है, असुरक्षित यौन संबंध, मां से बच्चे को जन्म के दोरान और नस्सो की सुइ बांटना। इस विषाणु को रोकने के लिए टीको की खोज की गइ है। | A hepatite corresponde a uma inflamação do fígado decorrente de infecções virais, uso de certos medicamentos, abuso de álcool ou provocada por algumas doenças. Em geral, a hepatite é uma doença silenciosa, que se desenvolve sem apresentar sintomas. Ela pode ocorrer em forma aguda ou crônica e alguns dos tipos de hepatite podem ser prevenidos por meio de vacina. O diagnóstico precoce é essencial para o sucesso do tratamento. O vírus da hepatite A normalmente é transmitido por contato pessoal e alimentos. Ele é altamente contagioso, mas a infecção é leve e costuma se curar espontaneamente em cerca de um mês. A hepatite A só existe na forma aguda, não podendo evoluir para quadros crônicos. A segunda mais grave forma de hepatite, a infecção pelo vírus da hepatite B é transmitida por contato sexual ou sanguíneo. Silenciosa, a doença pode se desenvolver por 25, 30 anos sem sintomas e provocar quadros de cirrose, câncer de fígado e levar à morte. O tratamento não garante a cura da doença, mas permite ao paciente levar uma vida dentro da normalidade. Existe
 
-### test_query306 · negative_test_query306_00005 · PARTIAL
+### test_query1242 · negative_test_query1242_00005 · PARTIAL
 
-Windows 282339 / 536305 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12579 passage 4
+Windows 293603 / 1174615 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 8748 passage 1
 
-Sikhism founded by Guru Nanak in fifteenth century, one God and Guru Granth Sahib shared, with differing scale and practice.
+Shared asymptomatic initial infection, persistent inflammation, fibrosis, and progression to cirrhosis.
 
 Evaluation | Training
 ---|---
-15 वीं शताब्दी में स्थापित सिख धर्म दुनिया के चार प्रमुख धर्मों में से एक है। सिक्ख धर्म की स्थापना गुरु नानक (ई.स. 1469-1539) जी द्वारा की गई थी। सिख धर्म का मुख्य उद्देश्य लोगों को भगवान के सच्चे नाम (सतनाम) से जोड़ना है। सिक्खों का पवित्र ग्रंथ &quot;गुरु ग्रंथ साहिब&quot; है। सिक्ख मानते हैं कि प्रत्येक व्यक्ति के मानव जीवन में एक गुरु होना चाहिए और बाकी सभी से ऊपर एक परमात्मा है। गुरु नानक देव, सिख धर्म के संस्थापक ने हमें गुरु ग्रंथ | Pure Land, and Soka Gakkai. &#42; Vajrayana Buddhism first appeared in India in the 3rd century CE. It is currently most prominent in the Himalaya regions and extends across all of Asia (cf. Mikkyō). &#42; Two notable new Buddhist sects are Hòa Hảo and the Dalit Buddhist movement, which were developed separately in the 20th century. Sikhism is a monotheistic religion founded on the teachings of Guru Nanak and ten successive Sikh gurus in 15th century Punjab. It is the fifth-largest organized religion in the world, with approximately 30 million Sikhs. Sikhs are expected to embody the qualities of a Sant-Sipāhī—a saint-soldier, have control over one&#x27;s internal vices and be able to be constantly immersed in virtues clarified in the Guru Granth Sahib. The principal beliefs of Sikhi are faith in Waheguru—represented by the phrase ik ōaṅkār, meaning one God, who prevails in everything, along with a praxis in which the Sikh is enjoined to engage in social reform through the pursuit of justice for all human beings. Local religions Indigenous and folk Indigenous religions
+यह ऑंकोवाय़रस यकृत कैंसर फैलाता है। सन १९८० में यह नोन-अ-नोन बी हेपेटाइटिस के नाम से जाना जाता था। शुरु में इस संक्रमण के लक्षन नज़र नहीं आते। इस विषाणु से जीर्ण संक्रमण होता है। प्रतिरक्षा प्रणाली इस विषाणु से लगातार लडती है, जिस वजह से फाइब्रोसिस विकासित होता है जो अंततः सिरोसिस में बदल जाता है। यह जीर्ण सूजन फलस्वरुप यकृत कैंसर पैदा करता है। | Wirus namnaża się (replikuje) w komórkach wątroby. Gdy jest go już dużo, dochodzi do zapalenia wątroby. Najpierw jest to faza ostra, najczęściej bezobjawowa, bez zażółcenia skóry czy białek oczu. Jeśli po mniej więcej sześciu miesiącach od wtargnięcia wirusa do wątroby organizm się z nim sam nie upora albo nie rozpocznie się leczenia przeciwwirusowego, ostre zapalenie przejdzie w przewlekłe. Proces zapalny powoduje, że giną komórki wątroby, konsekwencją czego jest włóknienie tego narządu (powstają blizny). Gdy włóknienie jest bardzo zaawansowane, dochodzi do marskości wątroby. Można spowolnić tempo włóknienia wątroby, a nawet zatrzymać je dzięki odpowiedniemu leczeniu. Aktualnie stosowane leki prowadzą do wyleczenia nawet u 60?70 proc. chorych. Warto pamiętać, że wątroba jest narządem, który ma zdolność regeneracji. Człowiek może całkiem dobrze funkcjonować nawet wtedy, gdy mała część wątroby (ok. 25 proc.) jest sprawna. Jeśli jednak nie zacznie się w porę leczyć przewlekłego zapalenia wątroby lub marskości
 
-### test_query306 · negative_test_query306_00006 · PARTIAL
+### test_query1242 · negative_test_query1242_00005 · PARTIAL
 
-Windows 282343 / 1315023 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 11165 passage 4
+Windows 293603 / 565996 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14548 passage 0
 
-Both describe an eternal creator without fear, with different theological attributes and sources.
+Shared silent chronic hepatitis progressing through fibrosis and cirrhosis to liver cancer risk.
 
 Evaluation | Training
 ---|---
-अर्थात् यहां केवल एक ही परम पुरुष है, शास्वत सच, हमारा रचनहार, भय और दोष से रहित, अविनाशी, अजन्मा, स्वयंभू परमात्मा। जिसकी जानकारी कृपापात्र भगत को पूर्ण गुरु से प्राप्त होती है। | oncebir, Ni la comprensión lo puede percibirY las criaturas no tienen ninguna semejanza con ÉlViviente, nunca muere, Sustentador de todo, nunca duermeÉl es Creador sin tener la necesidad de hacerlo Y Proveedor sin (depender de) fuente de suministroEl causa la muerte sin temor, y resucita sin esfuerzo algunoAsí como Él Siempre ha poseído Sus Atributos antes de Su Creación, Él Permanece con Sus Atributos sin incrementar en ellos como resultado de la existencia de la creaciónAsí como Ha Sido Descrito con atributos específicos antes de la creación, Así permanecerá Descrito con ellos a lo largo de la eternidad
+यह ऑंकोवाय़रस यकृत कैंसर फैलाता है। सन १९८० में यह नोन-अ-नोन बी हेपेटाइटिस के नाम से जाना जाता था। शुरु में इस संक्रमण के लक्षन नज़र नहीं आते। इस विषाणु से जीर्ण संक्रमण होता है। प्रतिरक्षा प्रणाली इस विषाणु से लगातार लडती है, जिस वजह से फाइब्रोसिस विकासित होता है जो अंततः सिरोसिस में बदल जाता है। यह जीर्ण सूजन फलस्वरुप यकृत कैंसर पैदा करता है। | Hepatitis is a disease of the liver characterized by the presence of inflammatory cells in the tissue of the organ. Hepatitis may occur without symptoms, but can lead to jaundice (a yellow discoloration of the skin, mucous membranes, and conjunctiva of the eyes), poor appetite, and fatigue. Depending on the cause, hepatitis can manifest either as an acute or as a chronic disease. Acute hepatitis can be self-limiting (resolving on its own), can progress to chronic hepatitis, or can cause acute liver failure in rare instances. Chronic hepatitis may have no symptoms, or may progress over time to fibrosis (scarring of the liver) and cirrhosis (chronic liver failure). Cirrhosis of the liver increases the risk of developing hepatocellular carcinoma (a form of liver cancer). Worldwide, viral hepatitis is the most common cause, followed closely by alcoholic liver disease and non-alcoholic liver disease (NAFLD). Other less common causes of hepatitis include autoimmune diseases, ingestion of toxic substances, certain medications (such as paracetamol), some industrial organic solvents,
 
-### test_query306 · negative_test_query306_00006 · DIFFERENT
+### test_query1242 · negative_test_query1242_00005 · PARTIAL
 
-Windows 282343 / 469578 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5486 passage 7
+Windows 293603 / 1146554 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 5687 passage 8
 
-General divine eternality and virtue overlap, with distinct conceptions, attributes and means of knowing God.
+Shared hepatitis C&#x27;s often-silent course and potential progression to cirrhosis and liver cancer.
 
 Evaluation | Training
 ---|---
-अर्थात् यहां केवल एक ही परम पुरुष है, शास्वत सच, हमारा रचनहार, भय और दोष से रहित, अविनाशी, अजन्मा, स्वयंभू परमात्मा। जिसकी जानकारी कृपापात्र भगत को पूर्ण गुरु से प्राप्त होती है। | and regard him as a point of living light like human souls, but without a physical body, as he does not enter the cycle of birth, death and rebirth. God is seen as the perfect and constant embodiment of all virtues, powers and values and that He is the unconditionally loving Father of all souls, irrespective of their religion, gender, or culture. Vaishnavism, a tradition in Hindu
+यह ऑंकोवाय़रस यकृत कैंसर फैलाता है। सन १९८० में यह नोन-अ-नोन बी हेपेटाइटिस के नाम से जाना जाता था। शुरु में इस संक्रमण के लक्षन नज़र नहीं आते। इस विषाणु से जीर्ण संक्रमण होता है। प्रतिरक्षा प्रणाली इस विषाणु से लगातार लडती है, जिस वजह से फाइब्रोसिस विकासित होता है जो अंततः सिरोसिस में बदल जाता है। यह जीर्ण सूजन फलस्वरुप यकृत कैंसर पैदा करता है। | Za rozwój choroby wirusowego zapalenia wątroby typu C jest odpowiedzialny wirus HCV. O chorobie tej (WZW typu C) mówi się często: cicha choroba. Przez bardzo długi okres czasu może ona przebiegać bezobjawowo, nawet 30 – 40 lat bez objawów żółtaczki. Pacjent przez wszystkie te lata może czuć się dobrze i nie mieć dolegliwości, co by wskazywało właśnie na zarażenie wirusem HCV lub chorobą wątroby. Choroba po wielu latach może prowadzić do marskości i raka wątroby. Objawami, jakie by mogły wskazywać na posiadanie tej dolegliwości może być uczucie zmęczenia, bóle stawów i mięśni lub nawet zaburzenia sfery psychicznej (np. depresja). Dlatego jeżeli nie potrafimy znaleźć przyczyny pojawienia się właśnie takich objawów, warto poddać się badaniu krwi w kierunku zakażenia wirusem HCV. Wirus HCV rozprzestrzenia się on poprzez kontakt z krwią osób zakażonych. Do 1991 roku w Polsce nie badano krwi krwiodawców na obecność wirusa HCV, dlatego przed tym okresem najczęściej dochodziło do zakażeń po przetoczeniu krwi i preparatów
 
-### test_query307 · negative_test_query307_00003 · PARTIAL
+### test_query1242 · negative_test_query1242_00006 · PARTIAL
 
-Windows 282360 / 1530250 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 10432 passage 10
+Windows 293604 / 1149547 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 6003 passage 6
 
-Indian festive folk art passed between generations, with differing symbols, materials and celebrations.
+Shared sexually transmitted HPV, oncogenic types including 16 and 18, and cervical cancer.
 
 Evaluation | Training
 ---|---
-रंगोली भारत के किसी भी प्रांत की हो, वह लोक कला है, अतः इसके तत्व भी लोक से लिए गए हैं और सामान्य हैं। रंगोली का सबसे महत्त्वपूर्ण तत्त्व उत्सवधर्मिता है। इसके लिए शुभ प्रतीकों का चयन किया जाता है। इस प्रकार के प्रतीक पीढ़ियों से उसी रूप में बनाए जाते रहे हैं - और इन प्रतीकों का बनाना आवश्यक होता है। नई पीढी पारंपरिक रूप से इस कला को सीखती है और इस प्रकार अपने-अपने परिवार की परंपरा को कायम रखती है। रंगोली के प्रमुख | Rangoli is an art form that originates from in the Indian subcontinent, in which patterns are created on the floor or a tabletop using materials such as powdered lime stone, red ochre, dry rice flour, coloured sand, quartz powder, flower petals, and coloured rocks. It is an everyday practice in many Hindu households, however making it is mostly reserved for festivals and other important celebrations as it is time consuming. Rangolis are usually made during Diwali or Tihar, Onam, Pongal, and other Hindu festivals in the Indian subcontinent, and are most often made during Diwali. Designs are passed from one generation to the next, keeping both the art form and the tradition alive.
+यह ऑंकोवाय़रस ग्रीवा,गुदा और जनन का कैंसर फैलाता है। यह विषाणु यौन संचारण से होता है। इस विषाणु के खिलाफ टिके है जो ९ साल के उमर के बच्चो से २६ साल के लोगो को दिये जा सकते हैं। एचपीवी के १०० से भी ज़्यादा उपभेद है जिनमे से सिर्फ ३० उपभेद कैंसर फैलाते हैं। एचपीवी के दो उपभेद एचपीवी १६ और एचपीवी १८ है जो कैंसर सबसे ज़्यादा फैलाते हैं॥ | Aqui hay más QUÉ ES EL VIRUS DEL PAPILOMA HUMANO Se trata de la enfermedad de transmisión sexual más frecuente en nuestro medio. Existen más de 200 tipos de VPH, y cada uno puede infectar diferentes tejidos, como la piel y mucosa del área ano-genital. Los tipos de VPH se clasifican en función de su riesgo de producir cáncer (riesgo oncogénico). Así, se encuentran: Tipos con bajo riesgo oncogénico No se asocian generalmente con potencial maligno. Los tipos 6 y 11 son responsables aproximadamente del 90% de las verrugas ano-genitales. Tipos con alto riesgo oncogénico La infección persistente puede asociarse con displasia que eventualmente podría progresar a un cáncer invasivo. Los tipos del virus del papiloma humano que más casos de cánceres cervicales invasivos podrían generar son los tipos 16, 18, 31, 33, 45, 52 y 58. La infección persistente por un tipo oncogénico de VPH puede ser un factor de riesgo fundamental para el desarrollo de displasia cervical y cáncer asociado al VPH. El cáncer cervical es el cuarto cáncer femenino más común en mujeres de entre 15
 
-### test_query308 · negative_test_query308_00000 · PARTIAL
+### test_query1242 · negative_test_query1242_00006 · PARTIAL
 
-Windows 282380 / 820769 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 3408 passage 1
+Windows 293604 / 1149554 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 6003 passage 15
 
-Swaraj means self-rule and was used by Dayanand in Indian independence context, with different political developments.
+Shared sexual transmission, multiple HPV types, and 16 and 18 causing most cancers.
 
 Evaluation | Training
 ---|---
-स्वराज का शाब्दिक अर्थ है - ‘स्वशासन’ या &quot;अपना राज्य&quot;। भारत के राष्ट्रीय आन्दोलन के समय प्रचलित यह शब्द आत्म-निर्णय तथा स्वाधीनता की मांग पर बल देता था। स्वराज शब्द का पहला प्रयोग स्वामी दयानन्द सरस्वती ने किया था। प्रारंभिक राष्ट्रवादियों (उदारवादियों) ने स्वाधीनता को दूरगामी लक्ष्य मानते हुए ‘स्वशासन’ के स्थान पर ‘अच्छी सरकार’ (ब्रिटिश सरकार) के लक्ष्य को वरीयता दी। तत्पश्चात् उग्रवादी काल में यह शब्द लोकप्रिय | Swarāj (Hindi: स्वराज swa - ``self &#x27;&#x27;, raj`` rule&#x27;&#x27;) can mean generally self - governance or ``self - rule &#x27;&#x27;, and was used synonymously with`` home - rule&#x27;&#x27; by Maharishi Dayanand Saraswati and later on by Mahatma Gandhi, but the word usually refers to Gandhi&#x27;s concept for Indian independence from foreign domination. Swaraj lays stress on governance, not by a hierarchical government, but by self governance through individuals and community building. The focus is on political decentralisation. Since this is against the political and social systems followed by Britain, Gandhi&#x27;s concept of Swaraj advocated India&#x27;s discarding British political, economic, bureaucratic, legal, military, and educational institutions. S. Satyamurti, Chittaranjan Das and Motilal Nehru were among a contrasting group of Swarajists who laid the foundation for parliamentary democracy in India.
+यह ऑंकोवाय़रस ग्रीवा,गुदा और जनन का कैंसर फैलाता है। यह विषाणु यौन संचारण से होता है। इस विषाणु के खिलाफ टिके है जो ९ साल के उमर के बच्चो से २६ साल के लोगो को दिये जा सकते हैं। एचपीवी के १०० से भी ज़्यादा उपभेद है जिनमे से सिर्फ ३० उपभेद कैंसर फैलाते हैं। एचपीवी के दो उपभेद एचपीवी १६ और एचपीवी १८ है जो कैंसर सबसे ज़्यादा फैलाते हैं॥ | Ginecología Infección por Virus del Papiloma Humano &#124; Vulvo-vaginitis recurrente &#124; Craurosis Vulvar Infección por Virus del Papiloma Humano Es la infección sexualmente transmitida más común que existe. Por lo general, el VPH es inofensivo y desaparece espontáneamente, pero algunos tipos pueden provocar verrugas genitales o cáncer. Existen más de 200 tipos de virus del papiloma humano (VPH). Alrededor de 40 tipos pueden infectar tu área genital (tu vulva, vagina, cuello uterino, recto, ano, pene y escroto) así como tu boca y garganta. Estos tipos de VPH se propagan durante el contacto sexual. Dos tipos de VPH (los tipos 6 y 11) causan la mayoría de los casos de verrugas genitales. Las verrugas no son nada agradables, pero son causadas por un tipo del VPH de bajo riesgo, ya que no provocan cáncer ni otros problemas graves de salud. Al menos una docena de tipos de VPH pueden provocar cáncer, si bien dos en particular (los tipos 16 y 18) son los causantes de la mayoría de los casos. A estos se los denomina VPH de alto riesgo. El cáncer cervical es comúnmente asociado al
 
-### test_query308 · negative_test_query308_00000 · PARTIAL
+### test_query1242 · negative_test_query1242_00006 · PARTIAL
 
-Windows 282381 / 805572 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 202 passage 1
+Windows 293604 / 1301178 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 7849 passage 9
 
-Tilak&#x27;s birthright slogan and nationalist setting shared, with different roles and dates for other Congress figures.
+Shared HPV-associated cervical and anogenital disease and high-risk types 16 and 18.
 
 Evaluation | Training
 ---|---
-े लक्ष्य को वरीयता दी। तत्पश्चात् उग्रवादी काल में यह शब्द लोकप्रिय हुआ, इसके बाद इस शब्द का प्रयोग गोपाल कृष्ण गोखले द्वारा 1905 ईस्वी में किया गया फिर यह पहली बार आधिकारिक तौर से इसे दादा भाई नौरोजी द्वारा 1906 में कांग्रेस के कोलकाता अधिवेशन में मांग रखा गया यह तब और ज्यादा सुर्खियों में आया जब बाल गंगाधर तिलक ने 1916 में होमरुल लिंग की स्थापना के समय यह उद्घोषणा की कि ‘‘स्वराज मेरा जन्म सिद्ध अधिकार है और मैं इसे लेकर | Bal Gangadhar Tilak, an Indian nationalist leader, declared Swaraj as the destiny of the nation. His popular sentence &quot;Swaraj is my birthright, and I shall have it&quot; became the source of inspiration for Indians. Tilak was backed by rising public leaders like Bipin Chandra Pal and Lala Lajpat Rai, who held the same point of view. Under them, India&#x27;s three big provinces – Maharashtra, Bengal and Punjab, India shaped the demand of the people and India&#x27;s nationalism. In 1907, the Congress was split into two factions: The radicals, led by Tilak, advocated civil agitation and direct revolution to overthrow the British Empire and the abandonment of all things British. The moderates, led by leaders like Dadabhai Naoroji and Gopal Krishna Gokhale, on the other hand wanted reform within the framework of British rule.
+यह ऑंकोवाय़रस ग्रीवा,गुदा और जनन का कैंसर फैलाता है। यह विषाणु यौन संचारण से होता है। इस विषाणु के खिलाफ टिके है जो ९ साल के उमर के बच्चो से २६ साल के लोगो को दिये जा सकते हैं। एचपीवी के १०० से भी ज़्यादा उपभेद है जिनमे से सिर्फ ३० उपभेद कैंसर फैलाते हैं। एचपीवी के दो उपभेद एचपीवी १६ और एचपीवी १८ है जो कैंसर सबसे ज़्यादा फैलाते हैं॥ | - Lurmag Orta, MD, FCAP, FASCP - Patóloga Anatómica y Clínica Patología Oncológica Quirúrgica San Pablo Pathology Group Secretaria, Academia de Patología y Medicina de Laboratorio Los avances científicos de la década de 1980 demostraron el rol que tienen los virus como agentes oncogénicos. Uno de los descubrimientos de mayor trascendencia es la asociación del virus de papiloma humano (VPH) como causante del cáncer de cérvix y las lesiones anogenitales. Veinte años más tarde, quedó establecida la importancia del VPH en la carcinogénesis del carcinoma de cabeza y cuello. Epidemiología del VPH Existen cerca de 200 serotipos de VPH, clasificados en alto (ej. 16, 18) y bajo riesgo (ej. 6, 11) en base a los 2 patrones de interacción del virus con las células infectadas. El VPH de bajo riesgo interactúa con las células de manera transitoria, causando lesiones de bajo grado o siendo eliminado sin ser detectado clínicamente. En cambio, el VPH de alto riesgo causa una proliferación celular que persiste y aumenta el riesgo de una transformación maligna. El 99% de casos
 
-### test_query308 · negative_test_query308_00000 · PARTIAL
+### test_query1242 · negative_test_query1242_00006 · PARTIAL
 
-Windows 282383 / 860402 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 2671 passage 7
+Windows 293604 / 1149555 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 6003 passage 15
 
-Congress&#x27;s 1929 declaration for full independence shared, with Gandhi and Nehru versus definition and precise date.
+Shared types 16 and 18 as leading oncogenic HPV types and cervical, genital and anal cancers.
 
 Evaluation | Training
 ---|---
-जी का स्वराज का विचार ब्रिटेन के राजनैतिक, सामाजिक, आर्थिक, नौकरशाही, कानूनी, सैनिक एवं शैक्षणिक संस्थाओं का बहिष्कार करने का आन्दोलन था। पूर्ण स्वराज की मांग पहली बार कांग्रेस के लाहौर अधिवेशन 1929 में पंडित जवाहरलाल नेहरू द्वारा किया गया। | The Purna Swaraj declaration, or Declaration of the Independence of India, was promulgated by the Indian National Congress on 19 December 1929, resolving the Congress and Indian nationalists to fight for Purna Swaraj, or complete self - rule independent of the British Empire (literally in Sanskrit, purna, ``complete,`` self, &#x27;&#x27;raj, ``rule,&#x27;&#x27; thus`` complete self - rule &#x27;&#x27;).
+यह ऑंकोवाय़रस ग्रीवा,गुदा और जनन का कैंसर फैलाता है। यह विषाणु यौन संचारण से होता है। इस विषाणु के खिलाफ टिके है जो ९ साल के उमर के बच्चो से २६ साल के लोगो को दिये जा सकते हैं। एचपीवी के १०० से भी ज़्यादा उपभेद है जिनमे से सिर्फ ३० उपभेद कैंसर फैलाते हैं। एचपीवी के दो उपभेद एचपीवी १६ और एचपीवी १८ है जो कैंसर सबसे ज़्यादा फैलाते हैं॥ | ien dos en particular (los tipos 16 y 18) son los causantes de la mayoría de los casos. A estos se los denomina VPH de alto riesgo. El cáncer cervical es comúnmente asociado al VPH, pero el VPH también puede causar cáncer en tu vulva, vagina, pene, ano, boca y garganta. La infección por VPH no tiene cura, pero hay muchas cosas que puedes hacer para evitar que el VPH tenga efectos negativos en tu salud. Los casos de alto riesgo del VPH pueden ser tratados fácilmente antes de que se conviertan en cáncer, por lo que es muy importante hacerse exámenes del VPH y citologías vaginales regularmente. Si bien los preservativos y las barreras de látex bucales no ofrecen una protección perfecta, pueden ayudar a disminuir las probabilidades de contagio del VPH. ¿Cómo se contagia el VPH?
 
-### test_query308 · negative_test_query308_00000 · PARTIAL
+### test_query1243 · negative_test_query1243_00005 · PARTIAL
 
-Windows 282383 / 860405 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 2671 passage 18
+Windows 293611 / 1515623 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 8250 passage 9
 
-Congress called for Purna Swaraj in 1929, with different attributions and campaign details.
+Shared a deadline for fulfilling an ultimatum and consequences for refusal.
 
 Evaluation | Training
 ---|---
-जी का स्वराज का विचार ब्रिटेन के राजनैतिक, सामाजिक, आर्थिक, नौकरशाही, कानूनी, सैनिक एवं शैक्षणिक संस्थाओं का बहिष्कार करने का आन्दोलन था। पूर्ण स्वराज की मांग पहली बार कांग्रेस के लाहौर अधिवेशन 1929 में पंडित जवाहरलाल नेहरू द्वारा किया गया। | The Purna Swaraj declaration, or Declaration of the Independence of India, was promulgated by the Indian National Congress under the influence of Bhagat Singh and other revolutionaries on 19 December 1929, resolving the Congress and Indian nationalists to fight for Purna Swaraj, or complete self - rule independent of the British Empire (literally in Sanskrit, purna, ``complete, &#x27;&#x27;swa,`` self,&#x27;&#x27; raj, ``rule, &#x27;&#x27;thus`` complete self - rule&#x27;&#x27;).
+(6) जब कभी कोई देश नम्रतापूर्व निवेदन करके यह स्पष्ट करता है कि अमुक परिपत्र का उत्तर एक निश्चित दिन तथा समय तक मिल जाना चाहिये तो इस कथन का अर्थ दूसरा देश अल्टीमेटम के रूप में लेता है। इसके ठुकराये जाने का परिणाम बहुधा युद्ध की घोषणा होती है। | An ; ; : ultimata or ultimatums) is a demand whose fulfillment is requested in a specified period of time and which is backed up by a threat to be followed through in case of noncompliance (open loop). An ultimatum is generally the final demand in a series of requests. As such, the time allotted is usually short, and the request is understood not to be open to further negotiation. The threat which backs up the ultimatum can vary depending on the demand in question and on the other circumstances.
 
-### test_query308 · negative_test_query308_00002 · PARTIAL
+### test_query1245 · negative_test_query1245_00005 · DIFFERENT
 
-Windows 282385 / 820769 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 3408 passage 1
+Windows 293633 / 1587282 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 19432 passage 3
 
-Gandhi&#x27;s wider self-government through communities shared, with different cultural, ethical and institutional emphases.
+Generic agricultural predominance in unlinked local economies.
 
 Evaluation | Training
 ---|---
-गाँधी के &#x27;स्वराज&#x27; की अवधारणा अत्यन्त व्यापक है। स्वराज का अर्थ केवल राजनीतिक स्तर पर विदेशी शासन से स्वाधीनता प्राप्त करना नहीं है, बल्कि इसमें सांस्कृतिक व नैतिक स्वाधीनता का विचार भी निहित है। यह राष्ट्र निर्माण में परस्पर सहयोग व मेल-मिलाप पर बल देता है। शासन के स्तर पर यह ‘सच्चे लोकतंत्र का पर्याय’ है। गाँधी का स्वराज ‘निर्धन का स्वराज’ है, जो दीन-दुखियों के उद्धार के लिए प्रेरित करता है। यह आत्म-सयंम, ग्राम-राज्य | Swarāj (Hindi: स्वराज swa - ``self &#x27;&#x27;, raj`` rule&#x27;&#x27;) can mean generally self - governance or ``self - rule &#x27;&#x27;, and was used synonymously with`` home - rule&#x27;&#x27; by Maharishi Dayanand Saraswati and later on by Mahatma Gandhi, but the word usually refers to Gandhi&#x27;s concept for Indian independence from foreign domination. Swaraj lays stress on governance, not by a hierarchical government, but by self governance through individuals and community building. The focus is on political decentralisation. Since this is against the political and social systems followed by Britain, Gandhi&#x27;s concept of Swaraj advocated India&#x27;s discarding British political, economic, bureaucratic, legal, military, and educational institutions. S. Satyamurti, Chittaranjan Das and Motilal Nehru were among a contrasting group of Swarajists who laid the foundation for parliamentary democracy in India.
+मुख्य रूप से कृषि, शिक्षण, खुद के व्यवसाय पर निर्भर है। लोग सरकारी, अर्ध सरकारी और गैर सरकारी क्षेत्र में भी बहुतायत में है। मुख्य व्यवसाय कृषि है। | The main activity in which the locals are involved is agriculture, with fields on northern side of the village and some agricultural land also to the south. Farmers are involved in cattle breeding and poultry farming. Recently vegetable growing and horse breeding have also become popular. Locals also work in nearby towns such as Ormož, Ptuj, and Maribor.
 
-### test_query309 · negative_test_query309_00000 · PARTIAL
+### test_query1245 · negative_test_query1245_00005 · DIFFERENT
 
-Windows 282397 / 602140 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17095 passage 11
+Windows 293633 / 1604626 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22344 passage 9
 
-Reactor steam drives turbines and generates electricity and sodium is a coolant, with different system designs.
+Generic agriculture and business in village economies, with different specifics and no common location.
 
 Evaluation | Training
 ---|---
-परमाणु ऊर्जा द्वारा विद्युत उत्पादन में सोडियम धातु का बृहद् उपयोग होने लगा है। परमाणु रिऐक्टर (Atomic reactor) द्वारा उत्पन्न ऊष्मा को तरल सोडियम के चक्रण (Circulation) द्वारा जल वाष्प बनाने के काम में आते हैं और उत्पन्न वाष्प द्वारा टरबाइन चलने पर विद्युत का उत्पादन होता है। | are characterized by boiling water around the fuel rods in the lower portion of a primary reactor pressure vessel. A boiling water reactor uses 235U, enriched as uranium dioxide, as its fuel. The fuel is assembled into rods housed in a steel vessel that is submerged in water. The nuclear fission causes the water to boil, generating steam. This steam flows through pipes into turbines. The turbines are driven by the steam, and this process generates electricity. During normal operation, pressure is controlled by the amount of steam flowing from the reactor pressure vessel to the turbine. &#42;&#42; Pool-type reactor &#42; Liquid metal cooled reactor. Since water is a moderator, it cannot be used as a coolant in a fast reactor. Liquid metal coolants have included sodium, NaK, lead, lead-bismuth eutectic, and in early reactors, mercury. &#42;&#42; Sodium-cooled fast reactor &#42;&#42; Lead-cooled fast reactor &#42; Gas cooled reactors are cooled by a circulating inert gas, often helium in high-temperature designs, while carbon dioxide has been used in past British and French nuclear power plants. Nitrogen has
+मुख्य रूप से कृषि, शिक्षण, खुद के व्यवसाय पर निर्भर है। लोग सरकारी, अर्ध सरकारी और गैर सरकारी क्षेत्र में भी बहुतायत में है। मुख्य व्यवसाय कृषि है। | The people of this village are engaged in agriculture, business and other income generating activities. A large number of people of this village are working abroad. There are also some high educated persons in the village. There is electricity, but poor road communication.
 
-### test_query309 · negative_test_query309_00000 · PARTIAL
+### test_query1245 · negative_test_query1245_00005 · DIFFERENT
 
-Windows 282396 / 456113 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4709 passage 10
+Windows 293633 / 1577658 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 17787 passage 6
 
-Sodium uses include reduction, alloys, organic reactions and reactors, with different detailed applications.
+Generic overlap in agriculture, commerce and public jobs, with no identifiable common place.
 
 Evaluation | Training
 ---|---
-सोडियम धातु का उपयोग अपचायक के रूप में होता है। सोडियम परऑक्साइड (Na2O2), सोडियम सायनाइड (NaCN) और सोडेमाइड (NaNH2) के निर्माण में इसका उपयोग होता है। कार्बनिक क्रियाओं में भी यह उपयोगी है। लेड टेट्राएथिल [Pb(C2H5)4] के उत्पादन से सोडियम-सीस मिश्रधातु उपयोगी है। सोडियम में प्रकाशवैद्युत (Photo-electric) गुण है। इसलिए इसको प्रकाश वैद्युत सेल बनाने के काम में लाते हैं। कुछ समय से परमाणु ऊर्जा द्वारा विद्युत उत्पादन में सोडियम धातु का बृहद् उपयोग | Gabriele Hartmann, Ludwig Lange, &quot;Sodium and Sodium Alloys&quot; in Ullmann&#x27;s Encyclopedia of Industrial Chemistry 2005, Wiley-VCH, Weinheim. Sodium is also used as an alloying metal, an anti-scaling agent, and as a reducing agent for metals when other materials are ineffective. Note the free element is not used as a scaling agent, ions in the water are exchanged for sodium ions. Sodium plasma (&quot;vapor&quot;) lamps are often used for street lighting in cities, shedding light that ranges from yellow-orange to peach as the pressure increases. By itself or with potassium, sodium is a desiccant; it gives an intense blue coloration with benzophenone when the desiccate is dry. In organic synthesis, sodium is used in various reactions such as the Birch reduction, and the sodium fusion test is conducted to qualitatively analyse compounds. Sodium lasers emitting light at the D line are used to create artificial laser guide stars that assist in the adaptive optics for land-based visible light telescopes. Heat transfer Liquid sodium is used as a heat transfer fluid in some fast reactors because
+मुख्य रूप से कृषि, शिक्षण, खुद के व्यवसाय पर निर्भर है। लोग सरकारी, अर्ध सरकारी और गैर सरकारी क्षेत्र में भी बहुतायत में है। मुख्य व्यवसाय कृषि है। | The main economic activities were agriculture (including lumber extraction and processing), commerce, hotels and restaurants, and public administration. There is a large informal economy. There is financial Institution: Banco Itaú S.A.
 
-### test_query309 · negative_test_query309_00000 · PARTIAL
+### test_query1251 · negative_test_query1251_00000 · PARTIAL
 
-Windows 282397 / 530797 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12239 passage 12
+Windows 293682 / 607263 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17465 passage 1
 
-Reactor heat drives turbines for electrical generation, with sodium versus broad uses and reactor mechanisms.
+Shared hard tile materials and covering of roofs, floors, and walls.
 
 Evaluation | Training
 ---|---
-परमाणु ऊर्जा द्वारा विद्युत उत्पादन में सोडियम धातु का बृहद् उपयोग होने लगा है। परमाणु रिऐक्टर (Atomic reactor) द्वारा उत्पन्न ऊष्मा को तरल सोडियम के चक्रण (Circulation) द्वारा जल वाष्प बनाने के काम में आते हैं और उत्पन्न वाष्प द्वारा टरबाइन चलने पर विद्युत का उत्पादन होता है। | This article is a subarticle of Nuclear power. A nuclear reactor, formerly known as an atomic pile, is a device used to initiate and control a sustained nuclear chain reaction. Nuclear reactors are used at nuclear power plants for electricity generation and in propulsion of ships. Heat from nuclear fission is passed to a working fluid (water or gas), which runs through steam turbines. These either drive a ship&#x27;s propellers or turn electrical generators. Nuclear generated steam in principle can be used for industrial process heat or for district heating. Some reactors are used to produce isotopes for medical and industrial use, or for production of weapons-grade plutonium. Some are run only for research. Today there are about 450 nuclear power reactors that are used to generate electricity in about 30 countries around the world. Mechanism Just as conventional power-stations generate electricity by harnessing the thermal energy released from burning fossil fuels, nuclear reactors convert the energy released by controlled nuclear fission into thermal energy for further conversion
+किसी मिट्टी, पत्थर, धातु, काच आदि कठोर पदार्थ से बने टुकड़े को खपरे या खपरैल (टाइल) कहते हैं। ग्रामीण भारत में घरों पर छाया का मुख्य साधन है, उपयोग प्रायः छत, फर्श, दीवार आदि ढकने में होता है। | A tile is a manufactured piece of hard-wearing material such as ceramic, stone, metal, or even glass, generally used for covering roofs, floors, walls, showers, or other objects such as tabletops. Alternatively, tile can sometimes refer to similar units made from lightweight materials such as perlite, wood, and mineral wool, typically used for wall and ceiling applications. In another sense, a tile is a construction tile or similar object, such as rectangular counters used in playing games (see tile-based game). The word is derived from the French word tuile, which is, in turn, from the Latin word tegula, meaning a roof tile composed of fired clay. Tiles are often used to form wall and floor coverings, and can range from simple square tiles to complex mosaics. Tiles are most often made of ceramic, typically glazed for internal uses and unglazed for roofing, but other materials are also commonly used, such as glass, cork, concrete and other composite materials, and stone. Tiling stone is typically marble, onyx, granite or slate. Thinner tiles can be used on walls than on floors,
 
-### test_query309 · negative_test_query309_00000 · PARTIAL
+### test_query1251 · negative_test_query1251_00007 · PARTIAL
 
-Windows 282397 / 602132 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17095 passage 5
+Windows 293689 / 607268 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17465 passage 3
 
-Liquid sodium circulates to transfer reactor heat for steam, with differing generation and fission physics.
+Shared glazed ceramic, mosaic floor tiles, and cement-based installation, with additional distinctions.
 
 Evaluation | Training
 ---|---
-परमाणु ऊर्जा द्वारा विद्युत उत्पादन में सोडियम धातु का बृहद् उपयोग होने लगा है। परमाणु रिऐक्टर (Atomic reactor) द्वारा उत्पन्न ऊष्मा को तरल सोडियम के चक्रण (Circulation) द्वारा जल वाष्प बनाने के काम में आते हैं और उत्पन्न वाष्प द्वारा टरबाइन चलने पर विद्युत का उत्पादन होता है। | converted to thermal energy when these nuclei collide with nearby atoms. &#42; The reactor absorbs some of the gamma rays produced during fission and converts their energy into heat. &#42; Heat is produced by the radioactive decay of fission products and materials that have been activated by neutron absorption. This decay heat-source will remain for some time even after the reactor is shut down. A kilogram of uranium-235 (U-235) converted via nuclear processes releases approximately three million times more energy than a kilogram of coal burned conventionally (7.2 × 1013 joules per kilogram of uranium-235 versus 2.4 × 107 joules per kilogram of coal). Cooling A nuclear reactor coolant — usually water but sometimes a gas or a liquid metal (like liquid sodium) or molten salt — is circulated past the reactor core to absorb the heat that it generates. The heat is carried away from the reactor and is then used to generate steam. Most reactor systems employ a cooling system that is physically separated from the water that will be boiled to produce pressurized steam for the
+बनाकर सुखाने तथा पकाने से पहले लकड़ी के गोल फर्मे पर मोड़ लिए जाते हैं, अथवा आरंभ में ही अधगोले के आकार में मशीन द्वारा ढाल लिए जाते हैं। ग्लेज़ किए हुए चीनी मिट्टी के चौके महँगे होते हैं और स्नानागार अस्पताल तथा अन्य स्थानों पर सौंदर्य तथा सफाई के विचार से फर्श या दीवाल में सीमेंट द्वारा बैठा दिए जाते हैं। अब सीमेंट के मोज़ेइक टाइल भी बहुत बनने लगे हैं और इनका प्रचलन दिन पर दिन बढ़ता जा रहा है। ये सब कई डिजाइनों तथा | otta or slate. Modern materials such as concrete and plastic are also used and some clay tiles have a waterproof glaze. A large number of shapes (or &quot;profiles&quot;) of roof tiles have evolved. Floor tiles These are commonly made of ceramic or stone, although recent technological advances have resulted in rubber or glass tiles for floors as well. Ceramic tiles may be painted and glazed. Small mosaic tiles may be laid in various patterns. Floor tiles are typically set into mortar consisting of sand, cement and often a latex additive for extra adhesion. The spaces between the tiles are nowadays filled
 
-### test_query309 · negative_test_query309_00000 · PARTIAL
+### test_query1255 · negative_test_query1255_00000 · PARTIAL
 
-Windows 282397 / 456114 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4709 passage 10
+Windows 293721 / 649166 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 3682 passage 7
 
-Liquid sodium transfers heat in reactors, with different rationale and electrical generation detail.
+Shared DHCP discovery broadcast and provision of IP address, gateway, and DNS configuration.
 
 Evaluation | Training
 ---|---
-परमाणु ऊर्जा द्वारा विद्युत उत्पादन में सोडियम धातु का बृहद् उपयोग होने लगा है। परमाणु रिऐक्टर (Atomic reactor) द्वारा उत्पन्न ऊष्मा को तरल सोडियम के चक्रण (Circulation) द्वारा जल वाष्प बनाने के काम में आते हैं और उत्पन्न वाष्प द्वारा टरबाइन चलने पर विद्युत का उत्पादन होता है। | ide stars that assist in the adaptive optics for land-based visible light telescopes. Heat transfer Liquid sodium is used as a heat transfer fluid in some fast reactors because it has the high thermal conductivity and low neutron absorption cross section required to achieve a high neutron flux in the reactor. The high boiling point of sodium allows the reactor to operate at ambient (normal) pressure, but the drawbacks include its opacity, which hinders visual maintenance, and its
+जब एक डीएचसीपी-कॉन्फ़िगर क्लाइंट (एक कंप्यूटर या कोई अन्य नेटवर्क-युक्त उपकरण) एक नेटवर्क से जुड़ता है, डीएचसीपी क्लाइंट DHCP सर्वर से आवश्यक जानकारी के लिए एक प्रसारण क्वेरी भेजता है। डीएचसीपी सर्वर IP एड्रेस और क्लाइंट कॉन्फ़िगरेशन पैरामीटर की जानकारियों का एक समूह एकत्रित करता है जैसे कि डिफ़ॉल्ट गेटवे, डोमेन नाम, DNS सर्वर अन्य सर्वर जैसे टाइम सर्वर, और दूसरे. एक वैध अनुरोध प्राप्त होने पर, सर्वर कंप्यूटर को एक आईपी | Assistant: In my opinion, DHCP (Dynamic Host Configuration Protocol) is suitable for both server and PC environments in most cases. However, it is essential to consider the specific requirements and network setup before making a final decision. DHCP is a network protocol that automatically assigns IP addresses and other network configuration settings to devices on a network. Here&#x27;s a discussion of how DHCP works: 1. DHCP Discover: When a device connects to a network, it sends out a broadcast message called DHCP Discover, searching for a DHCP server. 2. DHCP Offer: DHCP servers receive the Discover message and respond with a DHCP Offer, providing the device with an available IP address and other network configuration parameters, like subnet mask, default gateway, and DNS server information. 3. DHCP Request: Upon receiving multiple DHCP Offers, the device selects one and sends a DHCP Request message to the chosen server, confirming the assignment. 4. …
 
-### test_query310 · negative_test_query310_00002 · PARTIAL
+### test_query1255 · negative_test_query1255_00000 · PARTIAL
 
-Windows 282408 / 1425171 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 44743 passage 7
+Windows 293721 / 649167 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 3682 passage 8
 
-Follicles blocked with oil produce acne, with different claims on pustules, severity and symptoms.
+Shared network startup discovery and centrally assigned addressing and configuration settings.
 
 Evaluation | Training
 ---|---
-ऐलोपैथिक चिकित्सा विज्ञान के अनुसार मुंहासों का कारण होता है - वसा ग्रन्थियों (सिबेसियस ग्लैंड्स) से निकलने वाले स्राव का रुक जाना। यह स्राव त्वचा को स्निग्ध रखने के लिए रोम छिद्रों से निकलता रहता है। यदि यह रुक जाए तो फुंसी के रूप में त्वचा के नीचे इकट्ठा हो जाता है और कठोर हो जाने पर मुंहासा बन जाता है। इसे &#x27;एक्ने वल्गेरिस&#x27; कहते हैं। इसमें पस पड़ जाए तो इसे कील यानी पिम्पल कहते हैं। पस निकल जाने पर ही यह ठीक होते हैं। | Acne Treatment in Raleigh, NC Most associate acne with teenagers and puberty but a growing number of adults suffer from the condition as well. Acne can ultimately cause scars, so it should always be taken seriously. If you are suffering from acne, it isn&#x27;t hopeless: Call (919) 301-0841 or contact Bhavna Vaidya-Tank online. What is Acne? Acne is the medical term for clogged skin pores. Acne is most often caused by hair follicles underneath your skin becoming clogged with oil, dead skin cells, and other natural substances. When this happens, visible blemishes form. These blemishes are not a serious health risk, but they can cause scars and may also be an indication of a more concerning health issue. Adult acne, despite popular belief, is very real and a concern for many. Acne and acne scars can occur anywhere on your body, but are most commonly found on the: Acne can range anywhere from light to severe, depending on the form it takes. This is because there are several types of acne and several contributing causes of acne. They include: - Hormonal imbalance - Excess oil - Certain
+जब एक डीएचसीपी-कॉन्फ़िगर क्लाइंट (एक कंप्यूटर या कोई अन्य नेटवर्क-युक्त उपकरण) एक नेटवर्क से जुड़ता है, डीएचसीपी क्लाइंट DHCP सर्वर से आवश्यक जानकारी के लिए एक प्रसारण क्वेरी भेजता है। डीएचसीपी सर्वर IP एड्रेस और क्लाइंट कॉन्फ़िगरेशन पैरामीटर की जानकारियों का एक समूह एकत्रित करता है जैसे कि डिफ़ॉल्ट गेटवे, डोमेन नाम, DNS सर्वर अन्य सर्वर जैसे टाइम सर्वर, और दूसरे. एक वैध अनुरोध प्राप्त होने पर, सर्वर कंप्यूटर को एक आईपी | Assistant: In my opinion, DHCP (Dynamic Host Configuration Protocol) is suitable for both server and PC environments, although there are some considerations to keep in mind regarding its implementation and management. DHCP is a network protocol that automatically assigns IP addresses and related network configurations to devices on a network. It simplifies network administration by centrally managing IP address allocation, subnet masks, default gateways, DNS server addresses, and other network parameters. Here&#x27;s how DHCP works: 1. DHCP Discovery: When a device (client) connects to a network for the first time or starts up, it sends a DHCP discovery message, seeking a DHCP server. 2. DHCP Offer: The DHCP server receives the discovery message, checks its pool of available IP addresses, and offers an IP address lease to the client. This offer includes the IP address, subnet mask, lease duration, and other configuration settings. 3. DHCP Request: The client receives multiple offers …
 
-### test_query311 · negative_test_query311_00004 · PARTIAL
+### test_query1255 · negative_test_query1255_00000 · PARTIAL
 
-Windows 282419 / 1459843 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1073 passage 2
+Windows 293722 / 649166 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 3682 passage 7
 
-Tiro, associated with Cicero&#x27;s speeches, devised early shorthand, with different dates and career history.
+Shared automatic initial DHCP setup, address assignment, subnet mask and gateway.
 
 Evaluation | Training
 ---|---
-संसार की भाषाओं में त्वरालेखन का प्रयास प्राय: रोम साम्राज्य में ईसा पूर्व ६३ में हुआ। रोम के सीनेट में सिसरो आदि के भाषणों को नोट करने के लिये मार्कस टुलियस टिरो (Marcus Tullius Tiro) ने त्वरा लेखन की एक प्रणाली का आविष्कार किया, जिसे &#x27;टिरोनियन नोट&#x27; कहा जाता था। इस प्रणाली का प्रचलन रोम साम्राज्य के पतन के पश्चात् कई शताब्दियों बाद तक रहा। इसके साथ ही ईसा की चौथी शताब्दी में ग्रीस में त्वरालेखन का आविष्कार हुआ जिसका प्रचलन आठवीं | Marcus Tullius Tiro (died 4 BC) was first a slave, then a freedman, of Cicero from whom he received his nomen and praenomen. He is frequently mentioned in Cicero&#x27;s letters. After Cicero&#x27;s death Tiro published his former master&#x27;s collected works of letters and speeches. He also wrote a considerable number of books himself, and is thought to have invented an early form of shorthand.
+्वर, और दूसरे. एक वैध अनुरोध प्राप्त होने पर, सर्वर कंप्यूटर को एक आईपी एड्रेस, एक लीज़ (जितने समय तक आबंटन मान्य है) और अन्य आईपी कॉन्फ़िगरेशन पैरामीटर जैसे कि सबनेट मास्क और डिफ़ॉल्ट गेटवे निर्दिष्ट करता है। आमतौर पर बूटिंग के तुरंत बाद क्वेरी की शुरुआत हो जाती है और यह क्लाइंट द्वारा अन्य होस्ट के साथ आईपी आधारित संचार शुरू होने से पहले पूरी होनी चाहिए। | Assistant: In my opinion, DHCP (Dynamic Host Configuration Protocol) is suitable for both server and PC environments in most cases. However, it is essential to consider the specific requirements and network setup before making a final decision. DHCP is a network protocol that automatically assigns IP addresses and other network configuration settings to devices on a network. Here&#x27;s a discussion of how DHCP works: 1. DHCP Discover: When a device connects to a network, it sends out a broadcast message called DHCP Discover, searching for a DHCP server. 2. DHCP Offer: DHCP servers receive the Discover message and respond with a DHCP Offer, providing the device with an available IP address and other network configuration parameters, like subnet mask, default gateway, and DNS server information. 3. DHCP Request: Upon receiving multiple DHCP Offers, the device selects one and sends a DHCP Request message to the chosen server, confirming the assignment. 4. …
 
-### test_query314 · negative_test_query314_00002 · PARTIAL
+### test_query1255 · negative_test_query1255_00001 · PARTIAL
 
-Windows 282455 / 1350829 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 20348 passage 8
+Windows 293723 / 649167 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 3682 passage 8
 
-Counseling requires trained staff and interpersonal rapport, with different planning and personal attributes.
+Shared DHCP address pool, startup request, and time-limited IP lease.
 
 Evaluation | Training
 ---|---
-3. परामर्शदाता के लिये आवश्यक है वह उपयुक्त प्रशिक्षण अनुभव व व्यक्तिगत दृष्टिकोण वाला हो इसके साथ ही वह इस प्रक्रिया के प्रति रूचि रखने वाला और समर्पित हो जिससे वह प्रार्थी के साथ सहजता पूर्वक सम्बन्ध स्थापित कर निर्धारित उद्देश्यों एवं लक्ष्यों को प्राप्त करते हुये समस्या समाधान करने में सहायता दें। | En el caso de realizar una consejería, el trabajador de salud (capacitado) tiene que organizar y planificar sus actividades, ya que supuestamente es responsable de la atención a una población determinada (mujeres en edad fértil, usuarias y nuevas al método, adolescentes, etc.), en un establecimiento estatal (particular), brindando una atención con calidad, por tal motivo, previo a la atención tendría que planificar y organizar el ambiente donde desarrollará los procesos de la consejería, preparándolo y acondicionándolo físicamente, de tal manera que este cause buena impresión al cliente (infraestructura, materiales educativos e insumos); otro aspecto trascendente en la consejería, ser un proceso de relación interpersonal, es la preparación física del trabajador de salud, que condiciones personales debe poseer, como por ejemplo de su preparación cognoscitiva sobre el tema, presentación personal, (ropa sencilla, uniforme adecuado y completo) y entre otros carismático, amable, respetuoso, etc. , ya que este aspecto constituye el eje principal de la consejería, en
+डायनेमिक आबंटन: एक नेटवर्क एडमिनिस्ट्रेटर डीएचसीपी को आईपी एड्रेस की एक श्रंखला प्रदान करता है और लैन पर प्रत्येक क्लाइंट कंप्यूटर का अपना आईपी एड्रेस होता है जो इस ढंग से कॉन्फ़िगर होता है जो नेटवर्क के शुरू होने पर डीएचसीपी सर्वर से एक आईपी एड्रेस का अनुरोध करता है। अनुरोध और अनुदान प्रक्रिया एक नियंत्रित की जा सकने वाली समय अवधि के साथ एक लीज़ की अवधारणा का प्रयोग करती है, ताकि डीएचसीपी सर्वर उन आईपी एड्रेस को | Assistant: In my opinion, DHCP (Dynamic Host Configuration Protocol) is suitable for both server and PC environments, although there are some considerations to keep in mind regarding its implementation and management. DHCP is a network protocol that automatically assigns IP addresses and related network configurations to devices on a network. It simplifies network administration by centrally managing IP address allocation, subnet masks, default gateways, DNS server addresses, and other network parameters. Here&#x27;s how DHCP works: 1. DHCP Discovery: When a device (client) connects to a network for the first time or starts up, it sends a DHCP discovery message, seeking a DHCP server. 2. DHCP Offer: The DHCP server receives the discovery message, checks its pool of available IP addresses, and offers an IP address lease to the client. This offer includes the IP address, subnet mask, lease duration, and other configuration settings. 3. DHCP Request: The client receives multiple offers …
 
-### test_query316 · negative_test_query316_00000 · PARTIAL
+### test_query1255 · negative_test_query1255_00007 · PARTIAL
 
-Windows 282471 / 1424621 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 44562 passage 10
+Windows 293732 / 649166 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 3682 passage 7
 
-Inflation can reduce purchasing power and living standards, with differing examples and further wage and savings impacts.
+Shared DHCP Offer message with proposed address and network configuration.
 
 Evaluation | Training
 ---|---
-मुद्रास्फीति का माप मुद्रास्फीति दर (inflation rate) से करा जाता है, यानि एक वर्ष से दूसरे वर्ष के बीच मूल्य वृद्धि का प्रतिशत। उदाहरण के लिएः 1990 में एक सौ रुपए में जितना सामान आता था, अगर 2000 में उसे खरीदने के लिए दो सौ रुपए व्यय करने पड़े है तो माना जाएगा कि मुद्रा स्फीति शत-प्रतिशत बढ़ गई। अधिक मुद्रास्फीति का जनता पर बुरा असर पड़ता है क्योंकि उनकी क्रय शक्ति कम होने से उनकी आर्थिक स्थिति और जीवन स्तर में गिरावट आती है। भारत में | spowodować inflację, ponieważ konsumenci są gotowi zapłacić więcej za produkt. Popyt, podaż – każdy zna ten ekonomiczny żargon. Jednak najistotniejszą kwestią w tym kontekście jest fakt, że inflacja bezpośrednio wpływa na życie zwykłych ludzi. Inflacja wpływa na Twój standard życia, ponieważ może zmniejszyć Twoją siłę nabywczą. Inflacja może zmusić Cię do ograniczenia luksusów i „zacisnąć pasa”, aby nadążyć za rosnącymi kosztami życia. Te niewielkie wzrosty wydatków mogą również zmniejszyć dochód rozporządzalny i z czasem osłabić wartość oszczędności. Osoby otrzymujące wynagrodzenie doświadczają tego samego problemu, jeśli zarobki pozostaną na stałym poziomie lub jeśli inflacja przewyższy wzrost płac. Unikasz spustoszeń spowodowanych inflacją, jeśli Twój poziom dochodów rośnie w tempie przekraczającym stopę inflacji. Jakie są społeczne koszty wzrostu cen? Konieczność płacenia więcej za produkty jest podobnie dotkliwa jak obniżka płac. Pracodawcy nie mają żadnego wpływu na wzrastanie cen. Czemu
+जब एक डीएचसीपी सर्वर क्लाइंट से एक आईपी लीज़ का अनुरोध प्राप्त करता है, यह क्लाइंट के लिए एक IP एड्रेस सुरक्षित रखता है और क्लाइंट को एक डीएचसीपीOFFER संदेश भेज कर आईपी लीज़ की पेशकश करता है। इस संदेश में क्लाइंट का मैक एड्रेस, सर्वर द्वारा प्रस्तावित आईपी एड्रेस, सबनेट मास्क, लीज़ की अवधि और प्रस्ताव भेजने वाले सर्वर का आईपी एड्रेस होता है। | Assistant: In my opinion, DHCP (Dynamic Host Configuration Protocol) is suitable for both server and PC environments in most cases. However, it is essential to consider the specific requirements and network setup before making a final decision. DHCP is a network protocol that automatically assigns IP addresses and other network configuration settings to devices on a network. Here&#x27;s a discussion of how DHCP works: 1. DHCP Discover: When a device connects to a network, it sends out a broadcast message called DHCP Discover, searching for a DHCP server. 2. DHCP Offer: DHCP servers receive the Discover message and respond with a DHCP Offer, providing the device with an available IP address and other network configuration parameters, like subnet mask, default gateway, and DNS server information. 3. DHCP Request: Upon receiving multiple DHCP Offers, the device selects one and sends a DHCP Request message to the chosen server, confirming the assignment. 4. …
 
-### test_query316 · negative_test_query316_00000 · PARTIAL
+### test_query1255 · negative_test_query1255_00007 · PARTIAL
 
-Windows 282471 / 1424620 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 44562 passage 10
+Windows 293732 / 649167 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 3682 passage 8
 
-Inflation is rising prices over time, lowering purchasing power and living standards, with different measures and causes.
+Shared server address selection, DHCP Offer, subnet mask, and lease duration.
 
 Evaluation | Training
 ---|---
-मुद्रास्फीति का माप मुद्रास्फीति दर (inflation rate) से करा जाता है, यानि एक वर्ष से दूसरे वर्ष के बीच मूल्य वृद्धि का प्रतिशत। उदाहरण के लिएः 1990 में एक सौ रुपए में जितना सामान आता था, अगर 2000 में उसे खरीदने के लिए दो सौ रुपए व्यय करने पड़े है तो माना जाएगा कि मुद्रा स्फीति शत-प्रतिशत बढ़ गई। अधिक मुद्रास्फीति का जनता पर बुरा असर पड़ता है क्योंकि उनकी क्रय शक्ति कम होने से उनकी आर्थिक स्थिति और जीवन स्तर में गिरावट आती है। भारत में | Ceny rosną – widzimy to przechadzając się między sklepowymi półkami. Proces, w czasie którego odnotowuje się wzrost cen różnych produktów w ekonomii nazywa się inflacją. Inflacja to tempo wzrostu cen w danym okresie. Inflacja jest zazwyczaj szerokim miernikiem, takim jak ogólny wzrost cen lub wzrost kosztów życia w kraju. Czemu ceny rosną? Jakie są tego konsekwencje? Inflacja to kwestia, która budzi dużo kontrowersji. Każdy adept ekonomii ma na ten temat swoją opinię. Ilościowe oszacowanie tempa, w jakim następuje spadek siły nabywczej, może znaleźć odzwierciedlenie we wzroście średniego poziomu cen koszyka wybranych towarów i usług w gospodarce w pewnym okresie czasu. Inflacja to tempo wzrostu cen w danym okresie. Inflacja jest zazwyczaj szerokim miernikiem, takim jak ogólny wzrost cen lub wzrost kosztów życia w kraju. Wzrost popytu na produkty i usługi może spowodować inflację, ponieważ konsumenci są gotowi zapłacić więcej za produkt. Popyt, podaż – każdy zna ten ekonomiczny żargon. Jednak najistotniejszą kwestią w tym
+जब एक डीएचसीपी सर्वर क्लाइंट से एक आईपी लीज़ का अनुरोध प्राप्त करता है, यह क्लाइंट के लिए एक IP एड्रेस सुरक्षित रखता है और क्लाइंट को एक डीएचसीपीOFFER संदेश भेज कर आईपी लीज़ की पेशकश करता है। इस संदेश में क्लाइंट का मैक एड्रेस, सर्वर द्वारा प्रस्तावित आईपी एड्रेस, सबनेट मास्क, लीज़ की अवधि और प्रस्ताव भेजने वाले सर्वर का आईपी एड्रेस होता है। | Assistant: In my opinion, DHCP (Dynamic Host Configuration Protocol) is suitable for both server and PC environments, although there are some considerations to keep in mind regarding its implementation and management. DHCP is a network protocol that automatically assigns IP addresses and related network configurations to devices on a network. It simplifies network administration by centrally managing IP address allocation, subnet masks, default gateways, DNS server addresses, and other network parameters. Here&#x27;s how DHCP works: 1. DHCP Discovery: When a device (client) connects to a network for the first time or starts up, it sends a DHCP discovery message, seeking a DHCP server. 2. DHCP Offer: The DHCP server receives the discovery message, checks its pool of available IP addresses, and offers an IP address lease to the client. This offer includes the IP address, subnet mask, lease duration, and other configuration settings. 3. DHCP Request: The client receives multiple offers …
 
-### test_query316 · negative_test_query316_00004 · PARTIAL
+### test_query1259 · negative_test_query1259_00000 · PARTIAL
 
-Windows 282476 / 1424622 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 44562 passage 10
+Windows 293776 / 410786 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2427 passage 14
 
-Greater spending power stimulates demand and raises prices, with wage-cost mechanism versus recovery context.
+Shared premium squares applying only to the turn when first covered by new tiles.
 
 Evaluation | Training
 ---|---
-उत्पादकता से अधिक वेतन वृद्धि लागत मूल्य को बढ़ाते हैं जो नतीजतन मूल्य में वृद्धि कर देते हैं, साथ ही मांग तथा क्रय क्षमता में भी वृद्धि होती हैं जो पहले वाले शीर्षक के अंतर्गत वृद्धि कर देती हैं। | połeczne koszty wzrostu cen? Konieczność płacenia więcej za produkty jest podobnie dotkliwa jak obniżka płac. Pracodawcy nie mają żadnego wpływu na wzrastanie cen. Czemu ceny rosną? Kiedy gospodarka zaczyna odradzać się po dekoniunkturze (jak po globalnej pandemii), ceny zwykle rosną. Ponieważ ludzie chętniej wydają, gdy mają więcej pieniędzy. A korporacje podnoszą ceny, gdy ludzie kupują więcej.
+प्रीमियम वर्ग प्रत्येक शब्द के अंकों को प्रभावित करते हैं जिन्हें उन वर्गों पर खले गए संघटक टाइलों द्वारा उसी खेल में अर्जित किया गया है। एक बार खेले गए प्रीमियम वर्ग, फिर बाद के खेल में नहीं गिने जाते हैं। | added up. The value of each tile is indicated on the tile, and blank tiles are worth zero points. &#42; The main word (defined as the word containing every played letter) is scored. The letter values of the tiles are added up, and tiles placed on DLS and TLS are doubled and tripled in value, respectively. Tiles placed on DWS or TWS squares double or triple the value of the word(s) that include those tiles. &#42;If any &quot;hook&quot; words are played (e.g. playing ANEROID while &quot;hooking&quot; the A to BETTING to make ABETTING), the scores for each word are added separately. This is common for &quot;parallel&quot; plays that make up to eight words in one turn. &#42;Premium squares apply only when newly placed tiles cover them. Any subsequent plays do not count those premium squares. &#42;If a player makes a play where the main word covers two DWS squares, the value of that word is doubled, then redoubled (i.e. 4× the word value). Similarly, if the main word covers two TWS squares, the value of that word is tripled, then retripled (9× the word value). Such plays are often referred to as &quot;double-doubles&quot; and
 
-### test_query317 · negative_test_query317_00006 · PARTIAL
+### test_query1259 · negative_test_query1259_00002 · PARTIAL
 
-Windows 282486 / 1109072 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 1902 passage 1
+Windows 293778 / 545914 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13193 passage 15
 
-Gene therapy trials concentrate in US and Europe and often target cancer, with differing counts and medical detail.
+Shared deduction for remaining rack tiles, but the beneficiary of the added points differs.
 
 Evaluation | Training
 ---|---
-जून 2001 के रूप में, 500 से अधिक नैदानिक ​​जीन थेरेपी के बारे में 3,500 मरीजों को शामिल परीक्षण दुनिया भर में पहचान की गई है। इन के 78% के लगभग संयुक्त राज्य अमेरिका में यूरोप 18% होने के साथ हैं। इन परीक्षणों के कैंसर के विभिन्न प्रकारों पर ध्यान देते हैं, हालांकि अन्य multigenic रोगों के रूप में अच्छी तरह से अध्ययन किया जा रहा है। हाल ही में, दो गंभीर संयुक्त इम्यूनो विकार (&quot;SCID&quot;) के साथ पैदा हुए बच्चों के लिए किया जा रहा अनुवांशिक इंजीनियर | What is gene therapy? Gene therapy is ‘the use of genes as medicine’. It involves the transfer of a therapeutic or working gene copy into specific cells of an individual in order to repair a faulty gene copy. Thus it may be used to replace a faulty gene, or to introduce a new gene whose function is to cure or to favourably modify the clinical course of a condition. The scope of this new approach to the treatment of a condition is broad, with potential in the treatment of many genetic conditions, some forms of cancer and certain viral infections such as AIDS. Gene therapy remains an experimental discipline however and much research remains to be done before this approach to the treatment of certain conditions will realise its full potential. The majority of clinical gene therapy trials are being conducted in the United States and Europe, with only a modest number initiated in other countries, including Australia. The majority of these trials focus on treating acquired conditions such as cancer. A form of immune deficiency called adenosine deaminase (ADA) deficiency was the first
+जब शब्द तैयार करने के लिए अक्षर खत्म हो जाते हैं, तब अंतिम खेल प्रायः विजेता का निर्धारण कर सकता है। यह विशेष रूप से दो से अधिक खिलाड़ियों के बीच कांटे की टक्कर के मामलों में देखा जाता है। जो खिलाड़ी सबसे पहले खेल से बाहर हो जाता है उसके बिना खेले हुए टाइलों के अंकों के योग को बाकी खिलाड़ियों के स्कोर में जोड़ दिया जाता है। जिन खिलाड़ियों के रैक पर टाइलें शेष बच जाती हैं उनके बचे हुए टाइलों का योग उसके स्कोर से घटाया जाता | value on his or her rack. ) When the game ends, each player&#x27;s score is reduced by the sum of his or her unplayed letters. In addition, if a player has used all of his or her letters (known as &quot;going out&quot;), the sum of the other player&#x27;s unplayed letters is added to that player&#x27;s score; in tournament play, a player who goes out adds twice that sum, and his or her opponent is not penalized. Scoreless turns can occur when a player passes, when a player exchanges tiles, or when a player loses a challenge. The latter rule varies slightly in international tournaments. Making a play The first played word must be at least two letters long, and cover H8 (the center square). Thereafter, any move is made by using one or more tiles to place a word on the board. This word may or may not use one or more tiles already on the board, but must join with the cluster of tiles already on the board. This can be achieved in a number of ways (in what follows, it is assumed that the word JACK has been played on a previous turn; letters in parentheses represent tiles already on the board): &#42;Adding one
 
-### test_query319 · negative_test_query319_00001 · PARTIAL
+### test_query1259 · negative_test_query1259_00003 · PARTIAL
 
-Windows 282501 / 577931 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15370 passage 6
+Windows 293780 / 465017 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5220 passage 11
 
-Shiva and Parvati&#x27;s son is raised by Krittikas and destroys Taraka, with different origin variants and plot.
+Shared dictionary criteria, inflections, exclusions, and JACK as an allowed common word.
 
 Evaluation | Training
 ---|---
-हो उठे, व कृतिकालोक चल पड़े। जब माँ पार्वती ने अपने पुत्र को देखा तब वो मातृत्व भाव से भावुक हो उठी, और तत्पश्चात शिव पार्वती ने कृतिकाओं को सारी कहानी सुनाई और अपने पुत्र को लेकर कैलाश वापस आ गए। कृतिकाओं के द्वारा लालन पालन होने के कारण उस बालक का नाम कार्तिकेय पड़ गया। कार्तिकेय ने देवासुर संग्राम का नेतृत्व कर राक्षस तारकासुर का संहार किया।स्कन्द पुराण | th of the birth of the six-faced Skanda, a son of Shiva, exists in a number of very different versions. In part, Skanda is the son of Shiva and Parvati, but he is at the same time the son of Agni and of the six Krittikas. His role is to destroy the terrible demon Taraka.
+कुछ चुनिंदा शब्दकोशों में प्राथमिक प्रविष्टियों और उनके संयुग्मी रूपों को, स्वीकार्य शब्द माना जाता है। जिन शब्दों में हाइफन, बड़े अक्षर (जैसे व्यक्तिवाचक संज्ञा), या अपोसट्रोफी वाले शब्दों को इस्तेमाल करने की अनुमति नहीं है, जबतक की वे स्वीकार्य प्रविष्टियों के रूप में भी दृष्टिगत नहीं होते: &quot;जैक &quot; एक व्यक्तिवाचक संज्ञा है, परन्तु जैक शब्द इसलिए भी स्वीकार्य है क्योंकि उसके कई अन्य उपयोग भी हैं (जैसे मोटर वाहन, | 1/2 a win for both players. Acceptable words Acceptable words are the primary entries in some chosen dictionary, and all of their inflected forms. Words that are hyphenated, capitalized (such as proper nouns), or apostrophized are not allowed, unless they also appear as acceptable entries; JACK is a proper noun, but the word JACK is acceptable because it has other usages as a common noun (automotive, vexillological, etc.) and verb that are acceptable. Acronyms or abbreviations, other than those that have acceptable entries (such as AWOL, RADAR, LASER, and SCUBA) are not allowed. Variant spellings, slang or offensive terms, archaic or obsolete terms, and specialized jargon words are allowed if they meet all other criteria for acceptability; though archaic spellings (e.g. NEEDE for NEED) are generally not allowed. Foreign words are not allowed in the English language Scrabble unless they have been incorporated into the English language – for example, the words PATISSERIE, KILIM, and QI. Vulgar and offensive words are generally excluded from the OSPD4, but are allowed in club
 
-### test_query319 · negative_test_query319_00001 · PARTIAL
+### test_query1259 · negative_test_query1259_00004 · PARTIAL
 
-Windows 282501 / 460353 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4945 passage 3
+Windows 293783 / 461244 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4995 passage 11
 
-Krittikas raised Kartikeya and gave him his name, with different myth and astronomy details.
+Shared expurgation, home-and-school marketing, and access differences, with different OSPD editions.
 
 Evaluation | Training
 ---|---
-हो उठे, व कृतिकालोक चल पड़े। जब माँ पार्वती ने अपने पुत्र को देखा तब वो मातृत्व भाव से भावुक हो उठी, और तत्पश्चात शिव पार्वती ने कृतिकाओं को सारी कहानी सुनाई और अपने पुत्र को लेकर कैलाश वापस आ गए। कृतिकाओं के द्वारा लालन पालन होने के कारण उस बालक का नाम कार्तिकेय पड़ गया। कार्तिकेय ने देवासुर संग्राम का नेतृत्व कर राक्षस तारकासुर का संहार किया।स्कन्द पुराण | ns, the Persians, the Arabs (who called them Thurayya), the Chinese, the Japanese, the Maya, the Aztec, the Sioux and the Cherokee. In Hinduism, the Pleiades are known as Krittika and are associated with the war-god Kartikeya (Murugan, Skanda), who derives his name from them. The god is raised by the six Krittika sisters, also known as the Matrikas. He is said to have developed a face for each of them. The Babylonian
+शामिल किया जाता है। OWL2 और OSPD4 के बीच मुख्य अंतर यह है कि OSPD4 का विपणन &quot;घर और स्कूल&quot; में उपयोग के लिए किया जाता है और इसमें से ऐसे कई शब्द हटाए जाते हैं जो स्रोत शब्दकोशों के अनुसार आक्रामक थे और आधिकारिक स्क्रैबल खिलाड़ी शब्दकोश को स्क्रैबल खेलने के लिए कम उपयुक्त होने का प्रतिपादन किया। OSPD4 पुस्तक भंडारों में उपलब्ध है, जबकि OWL2 केवल राष्ट्रीय स्क्रैबल संस्था के खुदरा वेबसाइट wordgear.com से ही उपलब्ध है (जुलाई 2009 के बाद से, OWL को खरीदने | WL2 and the OSPD5. If the word has only an offensive meaning, it is only included in the OWL2. The key difference between the OSPD5 and the OWL2 is that the OSPD5 is marketed for &quot;home and school&quot; use, with expurgated words which their source dictionaries judged offensive, rendering the Official Scrabble Players Dictionary less fit for official Scrabble play. The OSPD5, released in 2014, is available in bookstores, whereas the OWL2 is only available through NASPA). Collins Scrabble Words In all other countries, the competition word list is Collins Scrabble Words 2015 edition, known as CSW15. Versions of this lexicon prior to 2007 were known as SOWPODS. The lexicon includes all allowed words of length 2 to 15 letters. This list contains all OWL2 words plus words sourced from Chambers and Collins English dictionaries. This book is used to adjudicate at the World Scrabble Championship and all other major international competitions outside of North America. Challenges The penalty for a successfully challenged play is nearly universal: the offending player removes the tiles played
 
-### test_query321 · negative_test_query321_00007 · PARTIAL
+### test_query1259 · negative_test_query1259_00004 · PARTIAL
 
-Windows 282533 / 1624292 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 25782 passage 5
+Windows 293782 / 461244 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4995 passage 11
 
-Vishvakarma is the divine Hindu architect, with festival timing versus earlier names and traditions.
+Shared OWL2 retention of offensive-only words and home-and-school purging in a different OSPD edition.
 
 Evaluation | Training
 ---|---
-विश्वकर्मा जयंती विश्वकर्मा जयंती हिंदू धर्म में ब्रह्मांड के दिव्य वास्तुकार भगवान विश्वकर्मा को समर्पित है। विश्वकर्मा भाद्र केबंगाली महीने के अंतिम दिन, विशेष रूप से भद्रा संक्रांति पर निर्धारित की जाती है। यही कारण है कि जब सूर्य सिंह सेकन्या पर हस्ताक्षर करता है इसे कन्या सक्रांति के रूप में भी जाना जाता है। | Vishvakarma or Vishvakarman () is a craftsman deity and the divine architect of the devas in contemporary Hinduism. In the early texts, the craftsman deity was known as Tvastar and the word &quot;Vishvakarma&quot; was originally used as an epithet for any powerful deity. However, in many later traditions, Vishvakarma became the name of the craftsman god.
+OWL2 और OSPD4 को चार (मूल पांच) प्रमुख महाविद्यालय स्तर के शब्दकोशों, जिसमें मेरियम-वेबस्टर (क्रमशः 10 वीं और 11 वीं संस्करण) शामिल है का उपयोग करके संकलित किया गया। यदि कोई शब्द कम से कम इनमें से किसी एक शब्दकोश में भी दिख जाता है (या पूर्व में कभी उसमें थी), उसे OWL2 और OSPD4 में शामिल कर लिया जाता है, जब तक कि उस शब्द का कोई आक्रामक अर्थ ना हो, ऐसा होने पर वह शब्द केवल OWL2 में शामिल किया जाता है। OWL2 और OSPD4 के बीच मुख्य अंतर यह है कि OSPD4 का विपणन &quot;घर और | WL2 and the OSPD5. If the word has only an offensive meaning, it is only included in the OWL2. The key difference between the OSPD5 and the OWL2 is that the OSPD5 is marketed for &quot;home and school&quot; use, with expurgated words which their source dictionaries judged offensive, rendering the Official Scrabble Players Dictionary less fit for official Scrabble play. The OSPD5, released in 2014, is available in bookstores, whereas the OWL2 is only available through NASPA). Collins Scrabble Words In all other countries, the competition word list is Collins Scrabble Words 2015 edition, known as CSW15. Versions of this lexicon prior to 2007 were known as SOWPODS. The lexicon includes all allowed words of length 2 to 15 letters. This list contains all OWL2 words plus words sourced from Chambers and Collins English dictionaries. This book is used to adjudicate at the World Scrabble Championship and all other major international competitions outside of North America. Challenges The penalty for a successfully challenged play is nearly universal: the offending player removes the tiles played
 
-### test_query323 · negative_test_query323_00000 · PARTIAL
+### test_query1259 · negative_test_query1259_00005 · PARTIAL
 
-Windows 282550 / 851438 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 133 passage 18
+Windows 293785 / 461244 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4995 passage 11
 
-Central African acceleration, FAO losses, 22.8 percent remaining and food insecurity match, with other figures varying.
+Shared Collins competition use, lengths, OWL2 entries, and sources, with differing editions.
 
 Evaluation | Training
 ---|---
-पश्चिम अफ्रीका (West Africa) के मोटे तौर पर ८० प्रतिशत मूल वन हैं।मध्य अफ्रीका (Central Africa) में वनोन्मूलन की दर बढ़ रही है।एफएओ (FAO) के अनुसार अफ्रीका ने किसी भी महाद्वीप की तुलना में अधिकतम वर्षा वनों को खोया। एफएओ (१९९७) के आंकडों के अनुसार पश्चिम अफ्रीका (moist forest) के केवल २२.८ प्रतिशत नाम वन शेष रह गए हैं। इनमें से अधिकाश अवक्रमित हैं। बड़े पैमाने पर वनोन्मूलन से कुछ अफ्रीकी देशों मेंखाद्य सुरक्षा (food security) के लिए खतरा उत्पन्न हो गया है। | Africa is suffering deforestation at twice the world rate, according to the United Nations Environment Programme (UNEP). Some sources claim that deforestation has already wiped out roughly 90% of West Africa&#x27;s original forests. Deforestation is accelerating in Central Africa. According to the FAO, Africa lost the highest percentage of tropical forests of any continent during the 1980s, 1990s, and early 2000s. According to the figures from the FAO (1997), only 22.8% of West Africa&#x27;s moist forests remain, much of this degraded. Nigeria has lost 81% of its old - growth forests in just 15 years (1990 -- 2005). Massive deforestation threatens food security in some African countries. One factor contributing to the continent&#x27;s high rates of deforestation is the dependence of 90% of its population on wood as fuel for heating and cooking.
+अन्य सभी देशों में प्रतिस्पर्धा के लिए टूर्नामेंट और क्लब शब्द सूची (कोलिन्स) का ही प्रयोग किया जाता है जिसे मई 2007 में प्रकाशित किया गया था (SOWPODS देखें) जो 2 से 15 तक के सभी अक्षरों को सूचीबद्ध करता है और इसलिए इसे एक संपूर्ण सन्दर्भ माना जाता है। इस सूची में OWL2 के सभी उपरोक्त उल्लेखित शब्द और साथ ही चेम्बर्स और कोलिन्स अंग्रेजी शब्दकोशों से लिए हुए शब्द शामिल हैं। इस पुस्तक का उपयोग विश्व स्क्रैबल चैम्पियनशिप और उत्तरी | WL2 and the OSPD5. If the word has only an offensive meaning, it is only included in the OWL2. The key difference between the OSPD5 and the OWL2 is that the OSPD5 is marketed for &quot;home and school&quot; use, with expurgated words which their source dictionaries judged offensive, rendering the Official Scrabble Players Dictionary less fit for official Scrabble play. The OSPD5, released in 2014, is available in bookstores, whereas the OWL2 is only available through NASPA). Collins Scrabble Words In all other countries, the competition word list is Collins Scrabble Words 2015 edition, known as CSW15. Versions of this lexicon prior to 2007 were known as SOWPODS. The lexicon includes all allowed words of length 2 to 15 letters. This list contains all OWL2 words plus words sourced from Chambers and Collins English dictionaries. This book is used to adjudicate at the World Scrabble Championship and all other major international competitions outside of North America. Challenges The penalty for a successfully challenged play is nearly universal: the offending player removes the tiles played
 
-### test_query323 · negative_test_query323_00000 · PARTIAL
+### test_query1259 · negative_test_query1259_00006 · SAME
 
-Windows 282551 / 851438 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 133 passage 18
+Windows 293787 / 461245 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train2.jsonl` line 4995 passage 11
 
-Food security threat and 90 percent wood fuel reliance shared, with detailed continental and local losses in English.
+Same challenge penalty and online void rule
 
 Evaluation | Training
 ---|---
-अफ्रीकी देशों मेंखाद्य सुरक्षा (food security) के लिए खतरा उत्पन्न हो गया है। अफ्रीका में वनोन्मूलन की दर सबसे ज्यादा है क्यों की इसकी जनसँख्या का ९० प्रतिशत खाना पकाने आदि के लिए लकड़ी पर निर्भर है। | Africa is suffering deforestation at twice the world rate, according to the United Nations Environment Programme (UNEP). Some sources claim that deforestation has already wiped out roughly 90% of West Africa&#x27;s original forests. Deforestation is accelerating in Central Africa. According to the FAO, Africa lost the highest percentage of tropical forests of any continent during the 1980s, 1990s, and early 2000s. According to the figures from the FAO (1997), only 22.8% of West Africa&#x27;s moist forests remain, much of this degraded. Nigeria has lost 81% of its old - growth forests in just 15 years (1990 -- 2005). Massive deforestation threatens food security in some African countries. One factor contributing to the continent&#x27;s high rates of deforestation is the dependence of 90% of its population on wood as fuel for heating and cooking.
+एक सफलतापूर्वक चुनौती वाले खेल के लिए दंड लगभग सार्वभौमिक है: उल्लंघन करने वाला खिलाड़ी खेले गए टाइल को हटाता है और बारी को खो बैठता है। (हालांकि, कुछ ऑनलाइन खेलों में, &quot;वॉयड&quot; नाम के एक विकल्प का उपयोग किया जा सकता है, जिसमें अस्वीकार्य शब्द स्वचालित रूप से इस कार्यक्रम के द्वारा अस्वीकार कर दिए जाते हैं। खिलाड़ी को फिर एक अन्य खेल शुरू करने की आवश्यकता होती है, जहां कोई जुर्माना लागू नहीं होता। ) | international competitions outside of North America. Challenges The penalty for a successfully challenged play is nearly universal: the offending player removes the tiles played and forfeits his or her turn. (However, in some online games, an option known as &quot;void&quot; may be used, wherein unacceptable words are automatically rejected by the program. The player is then required to make another play, with no penalty applied.) The penalty for an unsuccessful challenge
 
-### test_query323 · negative_test_query323_00004 · PARTIAL
+### test_query1259 · negative_test_query1259_00006 · PARTIAL
 
-Windows 282557 / 851438 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 133 passage 18
+Windows 293787 / 410678 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2422 passage 13
 
-Major Nigerian primary forest loss and 90 percent West African loss shared, with different timelines and causes.
+Shared removal of newly played tiles and forfeiture following a successful challenge.
 
 Evaluation | Training
 ---|---
-एफएओ के मुताबिक, नाइजीरिया में प्राथमिक वनों कीई कटाई की दर दुनिया में उच्चतम है। इसने पिछले ५ सालों में अपने आधे से अधिक प्राथमिक वनों को खो दिया है। इसके कारण हैं कटाई,निर्वाह हेतू खेती (subsistence agriculture) और ईंधन की लकड़ी का संग्रह.पश्चिम अफ्रीका (West Africa) के लगभग ९० प्रतिशत वर्षा वन ख़त्म हो चुके हैं। | Africa is suffering deforestation at twice the world rate, according to the United Nations Environment Programme (UNEP). Some sources claim that deforestation has already wiped out roughly 90% of West Africa&#x27;s original forests. Deforestation is accelerating in Central Africa. According to the FAO, Africa lost the highest percentage of tropical forests of any continent during the 1980s, 1990s, and early 2000s. According to the figures from the FAO (1997), only 22.8% of West Africa&#x27;s moist forests remain, much of this degraded. Nigeria has lost 81% of its old - growth forests in just 15 years (1990 -- 2005). Massive deforestation threatens food security in some African countries. One factor contributing to the continent&#x27;s high rates of deforestation is the dependence of 90% of its population on wood as fuel for heating and cooking.
+एक सफलतापूर्वक चुनौती वाले खेल के लिए दंड लगभग सार्वभौमिक है: उल्लंघन करने वाला खिलाड़ी खेले गए टाइल को हटाता है और बारी को खो बैठता है। (हालांकि, कुछ ऑनलाइन खेलों में, &quot;वॉयड&quot; नाम के एक विकल्प का उपयोग किया जा सकता है, जिसमें अस्वीकार्य शब्द स्वचालित रूप से इस कार्यक्रम के द्वारा अस्वीकार कर दिए जाते हैं। खिलाड़ी को फिर एक अन्य खेल शुरू करने की आवश्यकता होती है, जहां कोई जुर्माना लागू नहीं होता। ) | to replenish his or her rack to seven tiles. If there are not enough tiles in the bag to do so, the player takes all the remaining tiles. After a player plays a word, his or her opponent may choose to challenge any or all the words formed by the play. The player challenged must then look up the words in question, and if any one of them is found to be unacceptable, the play is removed from the board, the player returns the newly played tiles to his or her rack and the turn is forfe
 
-### test_query324 · negative_test_query324_00000 · PARTIAL
+### test_query1260 · negative_test_query1260_00007 · PARTIAL
 
-Windows 282563 / 543199 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13016 passage 4
+Windows 293796 / 543112 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13010 passage 13
 
-Hatha yoga raises kundalini via the central channel and chakras toward head, with differing source and prior practice details.
+Shared heat ignition of injected fuel and combustion pressure driving the piston down.
 
 Evaluation | Training
 ---|---
-हठयोग चित्तवृत्तियों के प्रवाह को संसार की ओर जाने से रोककर अंतर्मुखी करने की एक प्राचीन भारतीय साधना पद्धति है, जिसमें प्रसुप्त कुंडलिनी को जाग्रत कर नाड़ी मार्ग से ऊपर उठाने का प्रयास किया जाता है और विभिन्न चक्रों में स्थिर करते हुए उसे शीर्षस्थ सहस्रार चक्र तक ले जाया जाता है। हठयोग प्रदीपिका इसका प्रमुख ग्रंथ है। | of semen was associated with tapas (asceticism) from at least the time of the epics, and some of the techniques of early Hatha Yoga are likely to have developed as part of ascetic practice. The techniques of early Hatha Yoga work in two ways: mechanically, in practices such as viparītakaraṇī, “the reverser,” in which by standing on one’s head one uses gravity to keep bindu in the head; or by making the breath enter the central channel of the body (sushumna), which runs from the base of the spine to the top of the head, thereby forcing bindu upward. Kundalini In later formulations of Hatha Yoga, the Kaula system of the visualization of the serpent goddess Kuṇḍalini rising as kuṇḍalinī energy through a system of chakras, usually six or seven, is overlaid onto the bindu-oriented system. The same techniques, together with some specifically kuṇḍalinī-oriented ones, are said to effect kuṇḍalinī’s rise up the central channel (which is called the sushumnạ̄ in these traditions) to a store of amṛta (the nectar of immortality) situated in the head, with
+(ग) अंत:क्षेपण ईंधन-&#x27;ईंधन समय नियंत्रक&#x27; से होकर इंजन के सिलिंडरों में जाता है, जहाँ वह जनित्र की उष्ण गैस के संपर्क से प्रज्वलित होता है और इससे सिलिंडर में दाब बढ़ जाती है। जली हुई गैसें पिस्टन को नीचे ढकेलकर अपना कार्य करती हुई क्रैंक के खोल में आती हैं और वहाँ से नोदक-ईषा-केंद्र से निकल जाती है। यह नोदक ईषा खोखली होती है और चूषण नल का काम करती है। | a high voltage pulse that generates the spark which gives it its name and ignites the charge. In the case of a CI engine the fuel injector quickly injects fuel into the combustion chamber as a spray; the fuel ignites due to the high temperature. #Power or working stroke: The pressure of the combustion gases pushes the piston downward, generating more work than it required to compress the charge. Complementary to the compression stroke, the combustion gases expand and as a result their temperature, pressure and density decreases. When the piston is near to BDC the exhaust valve opens. The combustion gases expand irreversibly due to the leftover pressure—in excess of back pressure, the gauge pressure on the exhaust port—; this is called the blowdown. #Exhaust: The exhaust valve remains open while the piston moves upward expelling the combustion gases. For naturally aspirated engines a small part of the combustion gases may remain in the cylinder during normal operation because the piston does not close the combustion chamber completely; these gases dissolve in the next charge.
 
-### test_query324 · negative_test_query324_00000 · PARTIAL
+### test_query1261 · negative_test_query1261_00000 · PARTIAL
 
-Windows 282563 / 543200 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13016 passage 4
+Windows 293797 / 710536 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 2523 passage 3
 
-Kundalini rises via channel to the head, with distinct purpose and practice details.
+Shared organized false beliefs, often of persecution, while other functioning may appear normal.
 
 Evaluation | Training
 ---|---
-हठयोग चित्तवृत्तियों के प्रवाह को संसार की ओर जाने से रोककर अंतर्मुखी करने की एक प्राचीन भारतीय साधना पद्धति है, जिसमें प्रसुप्त कुंडलिनी को जाग्रत कर नाड़ी मार्ग से ऊपर उठाने का प्रयास किया जाता है और विभिन्न चक्रों में स्थिर करते हुए उसे शीर्षस्थ सहस्रार चक्र तक ले जाया जाता है। हठयोग प्रदीपिका इसका प्रमुख ग्रंथ है। | kuṇḍalinī’s rise up the central channel (which is called the sushumnạ̄ in these traditions) to a store of amṛta (the nectar of immortality) situated in the head, with which kuṇḍalinī then floods the body, rejuvenating it and rendering it immortal. Siddhis The aims and results of Hatha Yoga are the same as those of other varieties of yoga practice:
+संविभ्रम (Paranoia) एक गंभीर भावात्मक विकार है और तर्कसंगत, सुसंबद्ध, जटिल तथा प्राय: उत्पीड़क विभ्रमों या मिथ्या विश्वासों का उत्तरोत्तर बढ़ता हुआ सिलसिला इसका आंतरिक लक्षण है। संविभ्रमी व्यक्ति को अपनी योग्यता, प्रभुता, पद की वरिष्ठता, या निरंतर यातना का भ्रम होता है। यह उन्माद का ही एक रूप है, परंतु इसमें अन्य सभी मानसिक क्रियाएँ बहुधा स्वाभाविक अवस्था में रहती हैं। | Delusional disorder is a mental illness in which the patient presents with delusions, but with no accompanying prominent hallucinations, thought disorder, mood disorder, or significant flattening of affect. Delusions are a specific symptom of psychosis. Delusions can be &quot;bizarre&quot; or &quot;non-bizarre&quot; in content; non-bizarre delusions are fixed false beliefs that involve situations that &quot;could&quot; potentially occur in real life, such as being followed or poisoned. Apart from their delusions, people with delusional disorder may continue to socialize and function in a normal manner and their behavior does not necessarily generally seem odd. However, the preoccupation with delusional ideas can be disruptive to their overall lives.
 
-### test_query324 · negative_test_query324_00002 · PARTIAL
+### test_query1263 · negative_test_query1263_00000 · PARTIAL
 
-Windows 282565 / 543195 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13016 passage 1
+Windows 293814 / 469584 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5486 passage 10
 
-Shaiva roots, Matsyendranath, Gorakshanath and modern relevance shared, with Buddhist usage versus legendary origin.
+Shared panentheism as divinity containing and extending beyond the universe.
 
 Evaluation | Training
 ---|---
-हठयोग साधना की मुख्य धारा शैव रही है। यह सिद्धों और बाद में नाथों द्वारा अपनाया गया। मत्स्येन्द्र नाथ तथा गोरख नाथ उसके प्रमुख आचार्य माने गए हैं। गोरखनाथ के अनुयायी प्रमुख रूप से हठयोग की साधना करते थे। उन्हें नाथ योगी भी कहा जाता है। शैव धारा के अतिरिक्त बौद्धों ने भी हठयोग की पद्धति अपनायी थी। इस योग का महत्व वर्तमान काल मे उतना ही है जितना पहले था । | Hatha yoga (Sanskrit , ), also called Haṭhavidyā , is a branch of yoga. The word haṭha (lit. &quot;force&quot;) denotes a system of physical techniques supplementary to a broad conception of yoga. Hindu tradition believes that the deity Shiva is the founder of hatha yoga.See Burley, page 73.See Ganga White, pages 28–29.See Introduction of Daniélou, pp 16–17. In the 20th century, hatha yoga, particularly asanas (the physical postures), became popular throughout the world as a form of physical exercise, and is now colloquially termed as simply &quot;yoga&quot;. Origins Legendary According to legend, Shiva is credited with propounding hatha yoga. It is said that on a lonely island, assuming nobody else would hear him, he gave the knowledge of hatha yoga to Parvati, but a fish heard the entire discourse, remaining still throughout. The fish (matsya) later became a siddha and came to be known as Matsyendranath. Matsyendranath taught hatha yoga to his disciple Gorakshanath and to a limbless man, Cha
+(4) ब्रह्म जगत् से परे भी है। इस मतवाले, जिनको पाश्चात्य देशों में &quot;पैन ऐनथीस्ट&quot; कहते हैं, यह मानते हैं कि जगत् में भगवान की परिसमाप्ति नहीं होती। जगत् तो उसके एक अंश मात्र में है। जगत् शांत है, सीमित है और इसमें भगवान के सभी गुणों का प्रकाश नहीं है। भगवान अनादि, अनंत और अचित्य हैं। जगत् में उनकी सत्ता और स्वरूप का बहुत थोड़े अंश में प्राकट्य है। इस मत के अनुसार समस्त जगत् ब्रह्म है, पर समस्त ब्रह्म जगत् नहीं है। | plain as to Deism why God would create a universe and then abandon it, and as to Pantheism, the origin and purpose of the universe. Pantheism holds that God is the universe and the universe is God, whereas Panentheism holds that God contains, but is not identical to, the Universe. It is also the view of the Liberal Catholic Church; Theosophy; some views of Hinduism except Vaishnav
 
-### test_query326 · negative_test_query326_00000 · PARTIAL
+### test_query1263 · negative_test_query1263_00004 · PARTIAL
 
-Windows 282590 / 555832 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13867 passage 0
+Windows 293820 / 601737 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17067 passage 12
 
-Copper-tin bronze and namesake prehistoric age shared, with different other alloys, terminology and uses.
+Shared a divine source or cause of the whole universe, with distinct arguments and attributes.
 
 Evaluation | Training
 ---|---
-कांसा या कांस्य, किसी तांबे या ताम्र-मिश्रित धातु मिश्रण को कहा जाता है, प्रायः टिन के संग, परंतु कई बार फासफोरस, मैंगनीज़, अल्युमिनियम या सिलिकॉन आदि के संग भी होते हैं। (देखें अधोलिखित सारणी.) यह पुरावस्तुओं में महत्वपूर्ण था, जिसने उस युग को कांस्य युग नाम दिया। इसे अंग्रेजी़ में ब्रोंज़ कहते हैं, जो की फारसी मूल का शब्द है, जिसका अर्थ कांस्य है। | ties in semiconducting ferromagnetic alloys lead to different properties, as first predicted by White, Hogan, Suhl, Tian Abrie and Nakamura. Some alloys are made by melting and mixing two or more metals. Bronze, an alloy of copper and tin, was the first alloy discovered, during the prehistoric period now known as the bronze age; it was harder than pure copper and originally used to make tools and weapons, but was later superseded by metals and alloys with better properties. In later times bronze has been used for ornaments, bells, statues, and bearings. Brass is an alloy made from copper and
+(2) संसारगत कार्य-कारण-नियम को जगत् पर लागू करके यह कहा जाता है कि जैसे यहां प्रत्येक कार्य के उपादान और निमित्त कारण होते हैं, उसी प्रकार समस्त जगत् का उपादान और निमित्त कारण भी होना चाहिए और वह ईश्वर है (कास्मोलॉजिकल, अर्थात् सृष्टिकारण युक्ति)। | that, states Doniger, is uncreated, eternal, infinite, transcendent, the cause, the foundation, the source and the goal of all existence. It is envisioned as either the cause or that which transforms itself into everything that exists in the universe as well as all beings, that which existed before the present universe and time, which exists as current universe and time
 
-### test_query326 · negative_test_query326_00000 · PARTIAL
+### test_query1263 · negative_test_query1263_00005 · PARTIAL
 
-Windows 282590 / 555844 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13867 passage 6
+Windows 293821 / 612833 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17916 passage 10
 
-Copper and tin form bronze, with otherwise distinct archaeological and material details.
+Shared orderly natural processes understood as divine design.
 
 Evaluation | Training
 ---|---
-कांसा या कांस्य, किसी तांबे या ताम्र-मिश्रित धातु मिश्रण को कहा जाता है, प्रायः टिन के संग, परंतु कई बार फासफोरस, मैंगनीज़, अल्युमिनियम या सिलिकॉन आदि के संग भी होते हैं। (देखें अधोलिखित सारणी.) यह पुरावस्तुओं में महत्वपूर्ण था, जिसने उस युग को कांस्य युग नाम दिया। इसे अंग्रेजी़ में ब्रोंज़ कहते हैं, जो की फारसी मूल का शब्द है, जिसका अर्थ कांस्य है। | ce Neolithic times. Copper was the hardest of these metals, and the most widely distributed. It became one of the most important metals to the ancients. Eventually, humans learned to smelt metals such as copper and tin from ore, and, around 2500 BC, began alloying the two metals to form bronze, which is much harder than its ingredients. Tin was rare, however, being found mostly in Great Britain. In the Middle East, people began alloying copper with zinc to form brass.
+(3) संसार की सभी क्रियाओं का कोई न कोई प्रयोजन या उद्देश्य होता है और इसकी सब क्रियाएं नियमपूर्वक और संगठित रीति से चल रही हैं। अतएव इसका नियामक, योजक और प्रबंधक कोई मंगलकारी भगवान होगा (टिलियोलोजिकल, अर्थात् उद्देश्यात्मक युक्ति)। | the Universe appears to be, it functions in a rational fashion according to the natural laws. The natural laws consider the Universe as a whole a perfect work of God. To humans it appears to be evil and imperfect in many ways; however, Pope points out that this is due to our limited mindset and limited intellectual capacity. Pope gets the message across that humans must accept their position in the &quot;Great Chain of Being&quot; which is at a middle stage between the angels and the beasts of the world. If we are able to accomplish this then we potentially could lead happy and virtuous lives. The poem is an affirmative poem of faith: life seems to be chaotic and confusing to man when he is in the center of it, but according to Pope it is really divinely ordered. In Pope&#x27;s world, God exists and is what he centres the Universe around in order to have an ordered structure. The limited intelligence of man can only take in tiny portions of this order and can experience only partial truths, hence man must rely on hope which then leads into faith. Man must be aware of his existence in the
 
-### test_query326 · negative_test_query326_00000 · PARTIAL
+### test_query1265 · negative_test_query1265_00005 · PARTIAL
 
-Windows 282590 / 1551922 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 13649 passage 8
+Windows 293844 / 1628923 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 26625 passage 6
 
-Bronze chiefly alloyed from copper and tin and defines Bronze Age, with different trade and composition details.
+Shared civil hospital and private care, with added government institutions and prominence
 
 Evaluation | Training
 ---|---
-कांसा या कांस्य, किसी तांबे या ताम्र-मिश्रित धातु मिश्रण को कहा जाता है, प्रायः टिन के संग, परंतु कई बार फासफोरस, मैंगनीज़, अल्युमिनियम या सिलिकॉन आदि के संग भी होते हैं। (देखें अधोलिखित सारणी.) यह पुरावस्तुओं में महत्वपूर्ण था, जिसने उस युग को कांस्य युग नाम दिया। इसे अंग्रेजी़ में ब्रोंज़ कहते हैं, जो की फारसी मूल का शब्द है, जिसका अर्थ कांस्य है। | An ancient civilization is deemed to be part of the Bronze Age because it either produced bronze by smelting its own copper and alloying it with tin, arsenic, or other metals, or traded other items for bronze from production areas elsewhere. Bronze is harder and more durable than the other metals available at the time, allowing Bronze Age civilizations to gain a technological advantage.
+कस्बे में 100 बिस्तरों वाला नागरिक अस्पताल और कई अन्य निजी अस्पताल हैं जो कस्बे के निवासियों को स्वास्थ्य सुविधाएं प्रदान करते हैं। | There are many government and private institutions in Nainpur from the point of view of medicine and health. Of these, the 100-bed Civil Hospital Nainpur is the most notable.नैनपुर में चिकित्सा एवं स्वास्थ्य की दृष्टि से कई शासकीय व निजी संस्थाएं हैं. इनमे से 100 बिस्तरीय सिविल अस्पताल नैनपुर सबसे उल्लेखनीय है Nainpur.
 
-### test_query326 · negative_test_query326_00001 · PARTIAL
+### test_query1266 · negative_test_query1266_00003 · PARTIAL
 
-Windows 282591 / 555832 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13867 passage 0
+Windows 293851 / 1586608 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 19311 passage 0
 
-Bronze is copper-tin and used for bells, with distinct color terminology and history.
+Shared BUPC&#x27;s anti-land-acquisition aim, Nandigram project, and political partners.
 
 Evaluation | Training
 ---|---
-काँसा (संस्कृत कांस्य) संस्कृत कोशों के अनुसार श्वेत ताँबे अथवा घंटा बनाने की धातु को कहते हैं। विशुद्ध ताँबा लाल होता है; उसमें राँगा मिलाने से सफेदी आती है। इसलिए ताँबे और राँगे की मिश्रधातु को काँसा या कांस्य कहते हैं। साधारण बोलचाल में कभी–कभी पीतल(Brass) को भी काँसा कह देते हैं, जो ताँबे तथा जस्ते की मिश्रधातु है और पीला होता है। ताँबे और राँगे की मिश्रधातु को &#x27;फूल&#x27; भी कहते हैं। इस लेख में काँसा से अभिप्राय ताँबे और | ties in semiconducting ferromagnetic alloys lead to different properties, as first predicted by White, Hogan, Suhl, Tian Abrie and Nakamura. Some alloys are made by melting and mixing two or more metals. Bronze, an alloy of copper and tin, was the first alloy discovered, during the prehistoric period now known as the bronze age; it was harder than pure copper and originally used to make tools and weapons, but was later superseded by metals and alloys with better properties. In later times bronze has been used for ornaments, bells, statues, and bearings. Brass is an alloy made from copper and
+नन्दीग्राम में रसायन केन्द्र (केमिकल हब) बनाने की राज्य सरकार की योजना को लेकर उठे विवाद के कारण विपक्ष की पार्टियों ने भूमि अधिग्रहण के खिलाफ आवाज उठाई। तृणमूल कांग्रेस, सोश्यलिस्ट यूनिटी सेन्टर ऑफ़ इंडिया ((एसयूसीआई)(SUCI)), जमात उलेमा-ए-हिंद और इंडियन नैशनल कांग्रेस के सहयोग से भूमि उच्छेद प्रतिरोध कमिटी (बीयूपीसी (BUPC) - भूमि-निष्काशन के ख़िलाफ़ लड़ने वाली समिति) की स्थापना की गई। सत्तारूढ़ सीपीआई (एम) (CPI(M)) पार्टी के अनेक | Bhumi Uchhed Pratirodh Committee (&#x27;Committee against Land Evictions&#x27;) was an organisation in West Bengal, India, formed to oppose the set-up of a Special Economic Zone (SEZ) in the rural area of Nandigram. It formed an important role in resisting land-acquisitions in the following Nandigram violence. BUPC was set up on January 5, 2007, through the merger of three existing anti-SEZ initiatives; Krishak Uchchhed Birodhi O Jonoswartho Roksha Committee (Committee Against Eviction of Peasants and to Save People&#x27;s Interest&#x27;, was formed in August 2006 by Socialist Unity Centre of India (SUCI) and Indian National Congress),supported by Bharatiya Janata Party, Krisi Jami Raksha Committee (&#x27;Committee to Save Farmland&#x27;, founded by Trinamool Congress) and Gana Unnoyon O Jana Odhikar Sangram Samity (&#x27;Association for the Struggle of Mass Development and People&#x27;s Right&#x27;, founded by Jamiat Ulema-e-Hind and PCC, CPI(ML)). Sisir Adhikary, a Trinamool Congress MLA, was the convenor of BUPC. The Joint Secretary of the organization was Nanda Patra, a Socialist Unity Centre of India (SUCI) leader.
 
-### test_query326 · negative_test_query326_00002 · PARTIAL
+### test_query1266 · negative_test_query1266_00003 · PARTIAL
 
-Windows 282595 / 417607 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2729 passage 14
+Windows 293851 / 1571091 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 16695 passage 0
 
-Tin-based bearing alloys and phosphorus in copper-tin phosphor bronze shared, with different composition details.
+Shared Nandigram chemical hub, contested expropriation, and BUPC&#x27;s central role.
 
 Evaluation | Training
 ---|---
-ंतु धातु को अधिक कड़ी कर देने के उद्देश्य से उसमें कुछ अन्य धातुएँ भी मिला दी जाती हैं। उदाहरणत:, 24 अथवा अधिक भाग राँगा, 4 भाग ताँबा और 8 भाग ऐंटिमनी प्रसिद्ध &#x27;बैबिट&#x27; मेटल है जिसका नाम आविष्कारक आइज़क (Issac Babiitt) पर पड़ा है। इसका धुरीधरों के लिए बहुत प्रयोग होता है। काँसे में लगभग 1 प्रतिशत फ़ास्फ़ोरस मिला देने से मिश्रधातु अधिक कड़ी और चिमड़ी हो जाती है। ऐसी मिश्रधातु को फ़ॉस्फ़र ब्रॉज कहते हैं। ताँबे और ऐल्युमिनियम की | d alloys Tin in combination with other elements forms a wide variety of useful alloys. Tin is most commonly alloyed with copper. Pewter is 85–99% tin; Bearing metal has a high percentage of tin as well. Bronze is mostly copper (12% tin), while addition of phosphorus gives phosphor bronze. Bell metal is also a copper-tin alloy, containing 22% tin. Tin has sometimes been used in coinage; for example,
+नन्दीग्राम में रसायन केन्द्र (केमिकल हब) बनाने की राज्य सरकार की योजना को लेकर उठे विवाद के कारण विपक्ष की पार्टियों ने भूमि अधिग्रहण के खिलाफ आवाज उठाई। तृणमूल कांग्रेस, सोश्यलिस्ट यूनिटी सेन्टर ऑफ़ इंडिया ((एसयूसीआई)(SUCI)), जमात उलेमा-ए-हिंद और इंडियन नैशनल कांग्रेस के सहयोग से भूमि उच्छेद प्रतिरोध कमिटी (बीयूपीसी (BUPC) - भूमि-निष्काशन के ख़िलाफ़ लड़ने वाली समिति) की स्थापना की गई। सत्तारूढ़ सीपीआई (एम) (CPI(M)) पार्टी के अनेक | In 2006, a proposal by the Haldia Development Authority for a chemical hub covering both Nandigram I and Nandigram II community development blocks, prompted concern and controversy among residents. The HDA intended to expropriate some 10,000 acres (4,000 ha) of land owned by farmers in the region. By 2007, protests by the affected farmers had snowballed into a major movement led by the Bhumi Uchhed Pratirodh Committee; clashes between the protestors and police were later known as the Nandigram violence. The location of the proposed chemical hub was later shifted to Nayachar and the proposal was eventually scrapped.
 
-### test_query327 · negative_test_query327_00002 · PARTIAL
+### test_query1268 · negative_test_query1268_00004 · PARTIAL
 
-Windows 282608 / 1624289 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 25782 passage 2
+Windows 293875 / 1184926 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 9956 passage 9
 
-Vritra is Indra&#x27;s asura and serpent foe blocking rivers, with different interpretations and weapon details.
+Shared elevated monorails taking less space at ground level than conventional trains.
 
 Evaluation | Training
 ---|---
-इन्द्र और वृत्र के युद्ध को आरम्भ से ही सांकेतिक माना गया है। यास्ककृत निरुक्त में कहा गया है कि &#x27;वृत्र&#x27; निरुक्तकारों के अनुसार &#x27;मेघ&#x27; है। ऐतिहासिकों के अनुसार त्वष्टा का पुत्र असुर है (इसी मत का विकसित रूप महाभारत और भागवत महापुराण में वर्णित वृत्र-वध आख्यान है।) और ब्राह्मण ग्रन्थों के अनुसार वह &#x27;अहि&#x27; (सर्प) समान है जिसने अपने शरीर-विस्तार से जल-प्रवाह को रोक लिया था और इन्द्र के द्वारा विदीर्ण किये जाने पर अवरुद्ध जल | Vritra () is a danava in Hinduism. He serves as the personification of drought, and is an adversary of the king of the devas, Indra. As a danava, he belongs to the race of the asuras. Vritra is also known in the Vedas as Ahi (Sanskrit: , lit. &quot;snake&quot;). He appears as a human-like serpent blocking the course of the Rigvedic rivers, and is slain by Indra with his newly-forged vajra.
+ंत्र का उपयोग अपेक्षाकृत हल्के भार को स्थानांतरित करने में होता है। यातायात के साधारण साधन भूमि पर बिछी दो पटरियों पर चलते हैं, किंतु मोनोरेल के डब्बे भूमि से ऊपर आकाश में लगी एकल पटरी की सहायता से लटकते हुए चलते हैं। भूमि पर यातायात की अपेक्षा भूमि से ऊपर यातायात में एक सुविधा यह रहती है कि इसमें भूमि छेंकने की असुविधा नहीं होती, यह कम महत्त्व की बात नहीं है। | nal rodoviário da cidade até a área central, totalizando 6 km de extensão e 11 estações. Atualmente, o monotrilho está desativado e uma parte da via foi destruída em 2003, impossibilitando o reinício imediato das operações. Há planos para a sua revitalização e reativação. O Governo do Estado de São Paulo anunciou em 2009 a intenção de construir linhas de monotrilhos na capital como alternativa de menor custo para a expansão da rede metroviária. Vantagens 1 - A principal vantagem dos monocarris em relação aos sistemas de carris convencionais é que necessitam de muito menos espaço, tanto na horizontal como na vertical. A largura necessária é determinada pelo tamanho do veículo e não pelo tamanho da linha; sendo normalmente, elevados, ocupam muito menos espaço no chão, sendo este limitado praticamente ao pilares de sustentação.
 
-### test_query328 · negative_test_query328_00000 · PARTIAL
+### test_query127 · negative_test_query127_00002 · PARTIAL
 
-Windows 282615 / 1627115 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 26301 passage 6
+Windows 280194 / 563928 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14404 passage 6
 
-Revelation to Muhammad changed qibla from Jerusalem to Mecca, with mosque identification versus prior practice.
+Desensitization addresses phobias through feared situations with therapist-assisted anxiety control, with differing examples.
 
 Evaluation | Training
 ---|---
-मस्जिद अल-क़िबलतेन मुसलमानों के लिए ऐतिहासिक रूप से एक और मस्जिद महत्वपूर्ण है। हदीस के अनुसार यह वह जगह है जहां मुहम्मद को आदेश हुआ कि अपने किबले को यरूशलेम से मक्का की तरफ दिशा बदलें। | In early Islam, Muslims faced in the general direction of Jerusalem as the qibla in their prayers before changing the direction to face the Kaaba, believed by Muslims to be a result of a Quranic verse revelation to Muhammad.
+इसके बाद साइकोथेरेपिस्ट की सहायता से मन में बैठे फोबिया को मिटाने की कोशिश की जा सकती है। इसमें फोबिया-प्रेरक स्थिति से सामना कराते हुए मन में उठने वाली आशंका पर कंट्रोल रखने के उपाय सुझाए जाते हैं। जैसे-जैसे रोगी का आत्मविश्वास लौटता जाता है, वैसे-वैसे उसका भय घटता जाता है। यह डीसेंसीटाइजेशन थैरेपी रोगी में फिर से जीने की ललक पैदा कर देती है। अस्वाभाविक भय की हार और जीवन की जीत होती है। | The most common methods for the treatment of specific phobias are systematic desensitization and in vivo or exposure therapy. Systematic desensitization therapy Systematic desensitization therapy was introduced by Joseph Wolpe in 1958 and employs relaxation techniques with imagined situations. In a controlled environment, usually the therapist&#x27;s office, the patient will be instructed to visualize a threatening situation (i.e., being in the same room with a dog). After determining the patient&#x27;s anxiety level, the therapist then coaches the patient in breathing exercises and relaxation techniques to reduce their anxiety to a normal level. The therapy continues until the imagined situation no longer provokes an anxious response. This method was use in the above-mentioned study done by Drs. Hoffmann and Human whereby twelve female students at the Arcadia campus of Technikon Pretoria College in South Africa were found to possess symptoms of cynophobia. These twelve students were provided with systematic desensitization therapy one hour per week for five to seven weeks; after
 
-### test_query328 · negative_test_query328_00001 · PARTIAL
+### test_query127 · negative_test_query127_00002 · PARTIAL
 
-Windows 282616 / 588902 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16135 passage 2
+Windows 280194 / 563930 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14404 passage 7
 
-Mecca and sacred Medina are restricted to Muslims, with differing boundaries and comparisons.
+Therapeutic gradual exposure reduces fear, with different details about control and dog-specific treatment.
 
 Evaluation | Training
 ---|---
-मक्का की तरह, मदीना शहर केवल मुसलमानों को प्रवेश करने की इजाजत देता है, हालांकि मदीना के हरम (गैर-मुसलमानों के लिए बंद) मक्का की तुलना में बहुत छोटा है, जिसके परिणामस्वरूप मदीना के बाहरी इलाके में कई सुविधाएं गैर- मुस्लिम, जबकि मक्का में गैर-मुसलमानों के लिए बंद क्षेत्र बिल्ट-अप क्षेत्र की सीमा से परे फैला हुआ है। दोनों शहरों की कई मस्जिद उनके उमर (हज के बाद दूसरी तीर्थ यात्रा) पर बड़ी संख्या में मुस्लिमों के लिए गंतव्य | out the United States welcome non-Muslims as a sign of openness to the rest of the community as well as to encourage conversions to Islam. In modern-day Saudi Arabia, the Grand Mosque and all of Mecca are open only to Muslims. Likewise, the Al-Masjid al-Nabawi and the city of Medina that surrounds it are also off-limits to those who do not practice Islam. For mosques
+इसके बाद साइकोथेरेपिस्ट की सहायता से मन में बैठे फोबिया को मिटाने की कोशिश की जा सकती है। इसमें फोबिया-प्रेरक स्थिति से सामना कराते हुए मन में उठने वाली आशंका पर कंट्रोल रखने के उपाय सुझाए जाते हैं। जैसे-जैसे रोगी का आत्मविश्वास लौटता जाता है, वैसे-वैसे उसका भय घटता जाता है। यह डीसेंसीटाइजेशन थैरेपी रोगी में फिर से जीने की ललक पैदा कर देती है। अस्वाभाविक भय की हार और जीवन की जीत होती है। | cure the phobia. As each patient was gradually exposed to the feared stimulus, she was encouraged to approach and finally interact with it as her anxiety decreased, concluding the session when fear had been reduced by 50% or completely eliminated. Once the session was concluded, the patient was then to continue interaction with the feared object on her own to reinforce what had been learned in the therapy session. Dr. Öst&#x27;s results were collected over a seven-year period and concluded that &quot;90% of the patients were much improved or completely recovered after a mean of 2.1 hours of therapy&quot;. Self-help treatment Although most commonly done with the help of a therapist in a professional setting, exposure to dogs is also possible as a self-help treatment. First, the patient is advised to enlist the help of an assistant who can help set-up the exposure environment, assist in handling the dog during sessions, and demonstrate modeling behaviors. This should also be someone whom the patient trusts and who has no fear of dogs. Then, the patient compiles a hierarchy of fear provoking

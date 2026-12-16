@@ -173,7 +173,7 @@ def report(root, merge=False):
              f"Rates cover {len(full):,} questions with all eight distractors screened. "
              'Each passage is counted once per question, even when multiple training windows match it.', '',
              'Qwen3-Embedding-8B retrieved five training windows per evaluation window. '
-             'The raw screen includes Bison SAME and PARTIAL. The selected set includes all SAME and only PARTIAL above 0.80 confidence. '
+             'The raw screen includes Bison SAME and PARTIAL. The selected set includes all SAME and only PARTIAL with confidence of at least 0.80. '
              'AI reviewers estimated the fraction of specific facts shared relative to the window with more claims. '
              'SAME starts at 90% and PARTIAL at 20%. Both count toward retained matches. '
              'DIFFERENT and UNCERTAIN are excluded. The estimates are qualitative and each new pair received one review.', '',

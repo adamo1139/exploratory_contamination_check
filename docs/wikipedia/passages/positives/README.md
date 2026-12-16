@@ -1,8 +1,10 @@
-# Wikipedia relevant passage review
+# Wikipedia relevant passage review · high-confidence selection
 
-Snapshot `1f7bda6cda98b1ef-697500` includes all 24,000 relevant passages. Questions are counted once per language and ID, even if several training windows match.
+[Combined results for both confidence tiers](../README.md)
 
-Qwen3-Embedding-8B retrieved five training windows per evaluation window. Raw flags include all Bison SAME and PARTIAL pairs. Review covered all SAME pairs and PARTIAL pairs with confidence above 0.80. AI reviewers estimated the fraction of shared claims relative to the window with more claims. SAME starts at 90% and PARTIAL at 20%. The counts exclude uncertain and rejected pairs. Each new pair received one review. A window may cover only part of the passage.
+Snapshot `1f7bda6cda98b1ef-1202605` includes all 24,000 relevant passages. Questions are counted once per language and ID, even if several training windows match.
+
+Qwen3-Embedding-8B retrieved five training windows per evaluation window. Raw flags include all Bison SAME and PARTIAL pairs. Review covered all SAME pairs and PARTIAL pairs with confidence of at least 0.80. AI reviewers estimated the fraction of shared claims relative to the window with more claims. SAME starts at 90% and PARTIAL at 20%. The counts exclude uncertain and rejected pairs. Each new pair received one review. A window may cover only part of the passage.
 
 Language | Questions | Raw flags | Selected | SAME | PARTIAL only | Retained | Rate
 ---|---:|---:|---:|---:|---:|---:|---:
@@ -32,7 +34,7 @@ All relevant pairs | 26 | 5,090 | 262 | 76
 
 ## Questions with all eight distractors screened
 
-12,419 questions have complete coverage for both roles. Of these, 251 have relevant matches only, 5,079 have distractor matches only, 1,331 have both and 5,758 have neither. The combined rate is 53.64% for this subset.
+All 24,000 questions have complete coverage for both roles. Of these, 454 have relevant matches only, 9,904 have distractor matches only, 2,666 have both and 10,976 have neither. The combined rate is 54.27% for this subset.
 
 [New relevant pairs from the earlier 269,500-decision snapshot](new.csv) · [All relevant pairs](pairs.csv) · [Queries](queries.csv) · [Summary](summary.csv) · [Distractor review](../negatives/README.md)
 

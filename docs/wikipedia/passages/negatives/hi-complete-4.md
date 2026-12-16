@@ -2,1502 +2,1502 @@
 
 [Review summary](README.md)
 
-### test_query328 · negative_test_query328_00001 · PARTIAL
+### test_query127 · negative_test_query127_00002 · PARTIAL
 
-Windows 282616 / 486904 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 4805 passage 7
+Windows 280194 / 563932 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14404 passage 8
 
-Mecca and Medina restrict non-Muslim access, with different boundaries, pilgrimage and Saudi demographics.
+Both use progressive confrontation of feared scenarios to reduce phobia, with specific dog hierarchy in English.
 
 Evaluation | Training
 ---|---
-मक्का की तरह, मदीना शहर केवल मुसलमानों को प्रवेश करने की इजाजत देता है, हालांकि मदीना के हरम (गैर-मुसलमानों के लिए बंद) मक्का की तुलना में बहुत छोटा है, जिसके परिणामस्वरूप मदीना के बाहरी इलाके में कई सुविधाएं गैर- मुस्लिम, जबकि मक्का में गैर-मुसलमानों के लिए बंद क्षेत्र बिल्ट-अप क्षेत्र की सीमा से परे फैला हुआ है। दोनों शहरों की कई मस्जिद उनके उमर (हज के बाद दूसरी तीर्थ यात्रा) पर बड़ी संख्या में मुस्लिमों के लिए गंतव्य | The official form of Islam is Sunni of the Hanbali school, in its Salafi version. According to official statistics, 75–85% of Saudi Arabian citizens are Sunni Muslims, 10–15% are Shia. (More than 30% of the population is made up of foreign workers who are predominantly but not entirely Muslim.) It is unknown how many Ahmadis there are in the country. The two holiest cities of Islam, Mecca and Medina, are in Saudi Arabia. For many reasons, non-Muslims are not permitted to enter the holy cities although some Western non-Muslims have been able to enter, disguised as Muslims.
+इसके बाद साइकोथेरेपिस्ट की सहायता से मन में बैठे फोबिया को मिटाने की कोशिश की जा सकती है। इसमें फोबिया-प्रेरक स्थिति से सामना कराते हुए मन में उठने वाली आशंका पर कंट्रोल रखने के उपाय सुझाए जाते हैं। जैसे-जैसे रोगी का आत्मविश्वास लौटता जाता है, वैसे-वैसे उसका भय घटता जाता है। यह डीसेंसीटाइजेशन थैरेपी रोगी में फिर से जीने की ललक पैदा कर देती है। अस्वाभाविक भय की हार और जीवन की जीत होती है। | fear response of only 50, however, petting a dog&#x27;s head may cause of fear response of 100. This list of situations looking at dog photos) to most fearful (petting a dog&#x27;s head) and the assistant helps the patient to identify common elements that contribute to the fear (i.e., size of the dog, color, how it moves, noise, whether or not it is restrained, etc.). Next, the assistant helps the patient recreate the least fearful situation in a safe, controlled environment, continuing until the patient has had an opportunity to allow the fear to subside thus reinforcing the realization that the fear is unfounded. Once a situation has been mastered, the next fearful situation is recreated and the process is repeated until all the situations in the hierarchy have been experienced. Sample videos showing humans and dogs interacting without either exhibiting significant fear are available. Recovery timeframe and maintenance Whether utilizing systematic desensitization therapy or exposure therapy, several factors will determine how many sessions will be required to completely remove the
 
-### test_query328 · negative_test_query328_00007 · PARTIAL
+### test_query127 · negative_test_query127_00004 · PARTIAL
 
-Windows 282626 / 612472 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17877 passage 8
+Windows 280196 / 1343116 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 18302 passage 5
 
-Secret Aqaba meeting with Yathrib residents and migration invitation shared, with different motivations and pledges.
+Phobias drive avoidance and can impede ordinary life, with different symptoms and causes.
 
 Evaluation | Training
 ---|---
-ाद को हल करने के लिए, शहर के संबंधित निवासी अल-अकाबा में मुहम्मद के साथ गुप्त रूप से मिले, मक्का और मीना के बीच एक जगह, उन्हें और उनके छोटे समूह विश्वासियों को याथ्रिब आने के लिए आमंत्रित किया, जहां मुहम्मद गुटों के बीच अनिच्छुक मध्यस्थ के रूप में सेवा कर सकते थे और उसका समुदाय स्वतंत्र रूप से अपने विश्वास का अभ्यास कर सकता था। | ) made it possible for him to safely re-enter his native city. Many people were visiting Mecca on business or as pilgrims to the Kaaba. Muhammad took this opportunity to look for a new home for himself and his followers. After several unsuccessful negotiations, he found hope with some men from Yathrib (later called Medina). The Arab population of Yathrib were familiar with monotheism and were prepared for the appearance of a prophet because a Jewish community existed there. They also hoped, by the means of Muhammad and the new faith, to gain supremacy over Mecca; the Yathrib were jealous of its importance as the place of pilgrimage. Converts to Islam came from nearly all Arab tribes in Medina; by June of the subsequent year, seventy-five Muslims came to Mecca for pilgrimage and to meet Muhammad. Meeting him secretly by night, the group made what is known as the &quot;Second Pledge of al-`Aqaba&quot;, or, in Orientalists&#x27; view, the &quot;Pledge of War&quot;. Following the pledges at Aqabah, Muhammad encouraged his followers to emigrate to Yathrib. As with the migration to Abyssinia, the Quraysh
+इस डर के कारण व्यक्ति उन चीजों, व्यक्तियों तथा परिस्थितियों से भागने का प्रयास करता है जिससे उस भयावह स्थिति का सामना न करना पड़े। धीरे-धीरे यह डर इतना बढ़ जाता है कि व्यक्ति हर समय उसी के बारे में सोचता रहता है और डरता है कि कहीं उसका सामना न हो जाए। इस कारण उसके काम-काज और सामान्य जीवन में बहुत परेशानी होती है। | sation d’étouffement, tremblements, sueurs...), sans cependant, pouvoir résister au besoin d’évitement de l’objet de sa phobie. Une phobie est considérée comme grave et nécessite une prise en charge lorsqu’elle oblige l’individu à restreindre ses activités et que sa qualité de vie est impactée de façon importante. Plusieurs phobies sont plus courantes que d’autres, la claustrophobie (peur de se retrouver enfermé), l’agoraphobie (peur des espaces trop ouverts), mais également la phobie de certains animaux (araignées, rongeur, serpent…). Les phobies peuvent survenir durant notre enfance, en ayant subi la peur d’un de nos proches, mais également suite à un accident, traumatisme. Les peurs peuvent également être une conséquence d’angoisses, d’un événement qui n’a pas de lien. Nous pouvons avoir une phobie, et par la suite en développer une autre, puis une autre…
 
-### test_query328 · negative_test_query328_00007 · PARTIAL
+### test_query127 · negative_test_query127_00005 · PARTIAL
 
-Windows 282626 / 612474 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17877 passage 9
+Windows 280197 / 542398 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12960 passage 3
 
-Medina delegation invited Muhammad as neutral arbiter, with different migration, tribal and meeting details.
+Crowds, travel and limited-control situations provoke anxiety and avoidance, with separate panic and social variants.
 
 Evaluation | Training
 ---|---
-ाद को हल करने के लिए, शहर के संबंधित निवासी अल-अकाबा में मुहम्मद के साथ गुप्त रूप से मिले, मक्का और मीना के बीच एक जगह, उन्हें और उनके छोटे समूह विश्वासियों को याथ्रिब आने के लिए आमंत्रित किया, जहां मुहम्मद गुटों के बीच अनिच्छुक मध्यस्थ के रूप में सेवा कर सकते थे और उसका समुदाय स्वतंत्र रूप से अपने विश्वास का अभ्यास कर सकता था। | emigration. However, almost all Muslims managed to leave.Peterson (2006), pp. 86–9 Hijra The Hijra is the migration of Muhammad and his followers from Mecca to Medina in 622 CE. In June 622, warned of a plot to assassinate him, Muhammad secretly slipped out of Mecca and moved his followers to Medina, 450 km north of Mecca. Migration to Medina A delegation, consisting of the representatives of the twelve important clans of Medina, invited Muhammad to serve as chief arbitrator for the entire community; due to his status as a neutral outsider. There was fighting in Yathrib: primarily the dispute involved its Arab and Jewish inhabitants, and was estimated to have lasted for around a hundred years before 620. The recurring slaughters and disagreements over the resulting claims, especially after the Battle of Bu&#x27;ath in which all clans were involved, made it obvious to them that the tribal concept of blood-feud and an eye for an eye were no longer workable unless there was one man with authority to adjudicate in disputed cases. The delegation from Medina pledged themselves and
+अगोराफोबिया से पीड़ित व्यक्ति को घर से बाहर जाने में, दुकानों या सिनेमाघरों में घुमने, भीड़-भाड़ में जाने, ट्रेन में अकेले सफर करने, या सार्वजनिक जगहों में जाने, में घबराहट होती है। यानि ऐसी जगह से जहाँ से निकलना आसान न हो, व्यक्ति को घबराहट होती है और उससे बचने का प्रयास करता है। | become anxious in unfamiliar environments or where they perceive that they have little control. Triggers for this anxiety may include wide-open spaces, crowds (social anxiety), or traveling (even short distances). Agoraphobia is often, but not always, compounded by a fear of social embarrassment, as the agoraphobic fears the onset of a panic attack and appearing distraught in public. Most of the time they avoid these areas and stay in the comfort of their safe haven. This is also sometimes called &quot;social agoraphobia&quot;, which may be a subtype of social anxiety disorder. Agoraphobia is also defined as &quot;a fear, sometimes terrifying, by those who have experienced one or more panic attacks&quot;. In these cases, the sufferer is fearful of a particular place because they have experienced a panic attack at the same location at a previous time. Fearing the onset of another panic attack, the sufferer is fearful or even avoids location. Some refuse to leave their homes even in medical emergencies because the fear of being outside of their comfort areas is too great. Researchers have found
 
-### test_query33 · negative_test_query33_00000 · PARTIAL
+### test_query127 · negative_test_query127_00005 · PARTIAL
 
-Windows 279073 / 863422 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 3924 passage 11
+Windows 280197 / 542392 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12960 passage 0
 
-Burma and Myanmar usage and Bamar origin shared, with different register and geographic details.
+Agoraphobia involves public settings and avoidance or staying home, with differing examples and diagnostic history.
 
 Evaluation | Training
 ---|---
-म्यान्मार दक्षिण एशिया का एक देश है, जिसका भूतपूर्व नाम बर्मा या ब्रह्मदेश था। इसका आधुनिक बर्मी नाम &#x27;म्यान्मा&#x27; ( မြန်မာ = म्रन्मा ) है। बर्मी भाषा में र का उच्चारण य किया जाता है अतः सही उच्चारण म्यान्मा है। इसका पुराना अंग्रेजी नाम बर्मा था जो यहाँ के सर्वाधिक मात्रा में आबाद जाति (नस्ल) बर्मी के नाम पर रखा गया था। इसके उत्तर में चीन, पश्चिम में भारत, बांग्लादेश एवं हिंद महासागर तथा दक्षिण एवं पूर्व की दिशा में थाईलैंड | In English, the country is popularly known as either &quot;Burma&quot; or &quot;Myanmar&quot; i/ˈmjɑːnˌmɑːr/. Both these names are derived from the name of the majority Burmese Bamar ethnic group. Myanmar is considered to be the literary form of the name of the group, while Burma is derived from &quot;Bamar&quot;, the colloquial form of the group&#x27;s name. Depending on the register used, the pronunciation would be Bama (pronounced: [bəmà]) or Myamah (pronounced: [mjəmà]). The name Burma has been in use in English since the 18th century.
+अगोराफोबिया से पीड़ित व्यक्ति को घर से बाहर जाने में, दुकानों या सिनेमाघरों में घुमने, भीड़-भाड़ में जाने, ट्रेन में अकेले सफर करने, या सार्वजनिक जगहों में जाने, में घबराहट होती है। यानि ऐसी जगह से जहाँ से निकलना आसान न हो, व्यक्ति को घबराहट होती है और उससे बचने का प्रयास करता है। | Agoraphobia is an anxiety disorder characterized by anxiety symptoms in reaction to situations where the person perceives the environment to be dangerous, uncomfortable, or unsafe. These situations can include wide-open spaces, uncontrollable social situations, unfamiliar places, shopping malls, airports, and bridges. The term &quot;agoraphobia&quot; was coined by the German psychiatrist Carl Friedrich Otto Westphal, from Greek ἀγορά, meaning &quot;large public square/marketplace&quot; and -φοβία, -phobia, meaning &quot;fear&quot;. Agoraphobia is defined within the DSM-IV TR as a subset of panic disorder, involving the fear of incurring a panic attack in those environments. In the DSM-5, however, agoraphobia is classified as being separate from panic disorder. The sufferers may go to great lengths to avoid those situations, in severe cases becoming unable to leave their homes or safe havens. Although mostly thought to be a fear of public places, it is now believed that agoraphobia develops as a complication of panic attacks. However, evidence indicates the implied one-way causal relationship
 
-### test_query33 · negative_test_query33_00000 · PARTIAL
+### test_query127 · negative_test_query127_00006 · PARTIAL
 
-Windows 279073 / 474093 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5772 passage 1
+Windows 280198 / 570093 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14828 passage 0
 
-Burma and Myanmar names and ethnic origin shared, with geography versus official naming politics.
+Public speaking, cockroaches, heights and water are shared fear examples, with different other examples and explanations.
 
 Evaluation | Training
 ---|---
-म्यान्मार दक्षिण एशिया का एक देश है, जिसका भूतपूर्व नाम बर्मा या ब्रह्मदेश था। इसका आधुनिक बर्मी नाम &#x27;म्यान्मा&#x27; ( မြန်မာ = म्रन्मा ) है। बर्मी भाषा में र का उच्चारण य किया जाता है अतः सही उच्चारण म्यान्मा है। इसका पुराना अंग्रेजी नाम बर्मा था जो यहाँ के सर्वाधिक मात्रा में आबाद जाति (नस्ल) बर्मी के नाम पर रखा गया था। इसके उत्तर में चीन, पश्चिम में भारत, बांग्लादेश एवं हिंद महासागर तथा दक्षिण एवं पूर्व की दिशा में थाईलैंड | level of human development, ranking 150 out of 187 countries. Etymology In 1989, the military government officially changed the English translations of many names dating back to Burma&#x27;s colonial period or earlier, including that of the country itself: &quot;Burma&quot; became &quot;Myanmar&quot;. The renaming remains a contested issue. Many political and ethnic opposition groups and countries continue to use &quot;Burma&quot; because they do not recognise the legitimacy of the ruling military government or its authority to rename the country. The country&#x27;s official full name is the &quot;Republic of the Union of Myanmar&quot; (, &#x27;,). Countries that do not officially recognise that name use the long form &quot;Union of Burma&quot; instead. In English, the country is popularly known as either &quot;Burma&quot; or &quot;Myanmar&quot;. Both these names are derived from the name of the majority Burmese Bamar ethnic group. Myanmar is considered to be the literary form of the name of the group, while Burma is derived from &quot;Bamar&quot;, the colloquial form of the group&#x27;s name. Depending on the register used, the pronunciation would be &#x27; or &#x27;. The name
+सामाजिक दुर्भीति में किसी सामाजिक परिस्थिति जैसे-लोगों के सामने बोलना या लिखना, स्टेज पर भाषण देना, टेलीफोन सुनना, किसी उँचे पद पर आसीन लोगों से बातें करने में परेशानी होती है। विशेष फोबिया में किसी खास चीज या स्थिति में डर लगता है। उँचाई से डर, पानी से डर, तेलचट्टा, बिल्ली, कुत्ते, कीड़े से डर आदि। | following the assumption that people tend to seek information on the issues that concern them the most. His top ten list of fears published 2008 consisted of flying, heights, clowns, intimacy, death, rejection, people, snakes, failure, and driving. Common phobias According to surveys, some of the most common fears are of demons and ghosts, the existence of evil powers, cockroaches, spiders, snakes, heights, water, enclosed spaces, tunnels, bridges, needles, social rejection, failure, examinations and public speaking. A person with arachnophobia may panic or feel uneasy around a spider even though most are harmless. Sometimes, even an object resembling a spider can trigger a panic attack in an arachnophobic individual, which is called automatonophobia. One of the most common phobias in humans is the glossophobia or the fear of public speaking. People may be comfortable speaking inside a room, but when it becomes public speaking, fear enters in the form of suspicion over whether the words uttered are correct or incorrect, because there are many to judge them. Another common
 
-### test_query33 · negative_test_query33_00000 · PARTIAL
+### test_query127 · negative_test_query127_00006 · PARTIAL
 
-Windows 279074 / 986563 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3600 passage 4
+Windows 280198 / 413209 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2529 passage 11
 
-Yangon formerly Rangoon was capital and remains largest while Naypyidaw is capital, with distinct details.
+Social phobia involves public situations and differs from specific phobia, with separate examples and conditioning details.
 
 Evaluation | Training
 ---|---
-ांग्लादेश एवं हिंद महासागर तथा दक्षिण एवं पूर्व की दिशा में थाईलैंड एवं लाओस देश स्थित हैं। यह भारत एवं चीन के बीच एक रोधक राज्य का भी काम करता है। इसकी राजधानी नैय्पिडॉ और सबसे बड़ा शहर देश की पूर्व राजधानी यांगून है, जिसका पूर्व नाम रंगून था। | Yangon (formerly romanized as Rangoon, ; ) is the capital of the Yangon Region and the largest city of Myanmar (also known as Burma). Yangon served as the capital of Myanmar until 2006, when the military government relocated the administrative functions to the purpose-built capital city of Naypyidaw in north central Myanmar. With over seven million people, Yangon is Myanmar&#x27;s most populous city and its most important commercial centre.
+सामाजिक दुर्भीति में किसी सामाजिक परिस्थिति जैसे-लोगों के सामने बोलना या लिखना, स्टेज पर भाषण देना, टेलीफोन सुनना, किसी उँचे पद पर आसीन लोगों से बातें करने में परेशानी होती है। विशेष फोबिया में किसी खास चीज या स्थिति में डर लगता है। उँचाई से डर, पानी से डर, तेलचट्टा, बिल्ली, कुत्ते, कीड़े से डर आदि। | sually develop between the ages of 7 and 9, and these are reflective of normal development. Additionally, specific phobias are most prevalent in children between ages 10 and 13. Social phobia Unlike specific phobias, social phobias include fear of public situations and scrutiny which leads to embarrassment or humiliation in the diagnostic criteria. Cause Environmental Rachman proposed three pathways to acquiring fear conditioning: classical conditioning, vicarious acquisition and informational/instructional acquisition: &#42; Much of the progress in understanding the acquisition
 
-### test_query33 · negative_test_query33_00000 · PARTIAL
+### test_query127 · negative_test_query127_00006 · PARTIAL
 
-Windows 279074 / 815403 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 1989 passage 8
+Windows 280198 / 413208 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2529 passage 11
 
-Naypyidaw capital and Yangon or Rangoon largest city plus neighbors shared, with different geography and census.
+Situational or object-specific fear differs from socially evaluated fear, with distinct examples and taxonomy.
 
 Evaluation | Training
 ---|---
-ांग्लादेश एवं हिंद महासागर तथा दक्षिण एवं पूर्व की दिशा में थाईलैंड एवं लाओस देश स्थित हैं। यह भारत एवं चीन के बीच एक रोधक राज्य का भी काम करता है। इसकी राजधानी नैय्पिडॉ और सबसे बड़ा शहर देश की पूर्व राजधानी यांगून है, जिसका पूर्व नाम रंगून था। | Myanmar (myan-MAR i/miɑːnˈmɑːr/ mee-ahn-MAR, /miˈɛnmɑːr/ mee-EN-mar or /maɪˈænmɑːr/ my-AN-mar (also with the stress on first syllable); Burmese pronunciation: [mjəmà]),[nb 1] officially the Republic of the Union of Myanmar and also known as Burma, is a sovereign state in Southeast Asia bordered by Bangladesh, India, China, Laos and Thailand. One-third of Myanmar&#x27;s total perimeter of 1,930 km (1,200 miles) forms an uninterrupted coastline along the Bay of Bengal and the Andaman Sea. The country&#x27;s 2014 census revealed a much lower population than expected, with 51 million people recorded. Myanmar is 676,578 square kilometres (261,227 sq mi) in size. Its capital city is Naypyidaw and its largest city is Yangon (Rangoon).
+सामाजिक दुर्भीति में किसी सामाजिक परिस्थिति जैसे-लोगों के सामने बोलना या लिखना, स्टेज पर भाषण देना, टेलीफोन सुनना, किसी उँचे पद पर आसीन लोगों से बातें करने में परेशानी होती है। विशेष फोबिया में किसी खास चीज या स्थिति में डर लगता है। उँचाई से डर, पानी से डर, तेलचट्टा, बिल्ली, कुत्ते, कीड़े से डर आदि। | to override their panic reaction. These individuals often report dizziness, loss of bladder or bowel control, tachypnea, feelings of pain, and shortness of breath. Specific phobias A specific phobia is a marked and persistent fear of an object or situation which brings about an excessive or unreasonable fear when in the presence of, or anticipating, a specific object; the specific phobias may also include concerns with losing control, panicking, and fainting which is the direct result of an encounter with the phobia. Specific phobias are defined in relation to objects or situations whereas social phobias emphasize social fear and the evaluations that might accompany them. The DSM breaks specific phobias into five subtypes: animal, natural environment, blood-injection-injury, situational, and other. In children, phobias involving animals, natural environment (darkness), and blood-injection-injury usually develop between the ages of 7 and 9, and these are reflective of normal development. Additionally, specific phobias are most prevalent in children between ages 10 and 13.
 
-### test_query33 · negative_test_query33_00000 · PARTIAL
+### test_query1271 · negative_test_query1271_00002 · PARTIAL
 
-Windows 279073 / 483175 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 2583 passage 13
+Windows 293903 / 805332 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 170 passage 15
 
-Burma and Myanmar and principal neighboring countries shared, with different regional and geologic details.
+Shared Luis Fernández&#x27;s complaints about Ronaldinho&#x27;s nightlife and extended Brazil holidays.
 
 Evaluation | Training
 ---|---
-म्यान्मार दक्षिण एशिया का एक देश है, जिसका भूतपूर्व नाम बर्मा या ब्रह्मदेश था। इसका आधुनिक बर्मी नाम &#x27;म्यान्मा&#x27; ( မြန်မာ = म्रन्मा ) है। बर्मी भाषा में र का उच्चारण य किया जाता है अतः सही उच्चारण म्यान्मा है। इसका पुराना अंग्रेजी नाम बर्मा था जो यहाँ के सर्वाधिक मात्रा में आबाद जाति (नस्ल) बर्मी के नाम पर रखा गया था। इसके उत्तर में चीन, पश्चिम में भारत, बांग्लादेश एवं हिंद महासागर तथा दक्षिण एवं पूर्व की दिशा में थाईलैंड | Myanmar (also known as Burma) is the northwestern-most country of mainland Southeast Asia, bordering China, India, Bangladesh, Thailand and Laos. It lies along the Indian and Eurasian Plates, to the southeast of the Himalayas. To its west is the Bay of Bengal and to its south is the Andaman Sea. It is strategically located near major Indian Ocean shipping lanes.
+2001-02 सत्र के दौरान, पेरिस सैंट-जर्मन के प्रबंधक लुइस फर्नांडीज़ ने दावा किया कि रोनाल्डिन्हो फ़ुटबॉल की बजाए पैरिस के रात्रि जीवन पर अधिक केंद्रित थे और शिकायत की कि ब्राज़ील में उन्होने अपनी छुट्टियां कभी निर्धारित समय पर खत्म नहीं की. PSG में दो वर्ष की कार्यावधि पूरा करने से पहले ही 2003 में, रोनाल्डिन्हो ने PSG के किसी भी यूरोपियन प्रतियोगिता के लिए अर्हता प्राप्त न करने पर, स्पष्ट कर दिया कि वे क्लब छोड़ना चाहते हैं। | Lorient. On 16 March 2002, he recorded a double in PSG&#x27;s 3–1 victory against relegation strugglers Troyes. He scored his final league goal of the season in the club&#x27;s 2–0 win over Metz on 27 April.Ronaldinho was also influential in the 2001–02 Coupe de la Ligue, helping PSG reach the semi-finals where they were eliminated by Bordeaux. In a Round of 16 match against Guingamp, Ronaldinho scored two second half goals in the game after having entered the match as a half-time substitute. Despite Ronaldinho&#x27;s initial success with the club, the season was marred by controversy with Paris Saint-Germain manager Luis Fernández, claiming that the Brazilian was too focused on the Parisian nightlife rather than football, and complained that his holidays in Brazil never ended at the scheduled times.
 
-### test_query33 · negative_test_query33_00001 · PARTIAL
+### test_query1271 · negative_test_query1271_00005 · PARTIAL
 
-Windows 279075 / 474093 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5772 passage 1
+Windows 293908 / 827829 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 6898 passage 10
 
-Military government&#x27;s 1989 renaming of Burma to Myanmar shared, with different etymology and political consequences.
+Shared the four 2005 personal awards, including a second FIFA award.
 
 Evaluation | Training
 ---|---
-बर्मी भाषा में, म्यान्मार को म्यान्मा () या बर्मा () नाम से जाना जाता है। सर्वप्रथम इसकाे ब्रह्मदेश के नाम से जाना जाता था, परंतु बर्मी लाेग &#x27;र&#x27; का उच्चारण &#x27;य&#x27; करतें हैं, अत: नाम &#x27;बय्मा&#x27; हाेकर &#x27;म्यान्मा&#x27; हाे गया। ब्रिटिश राज के बाद इस देश को अंग्रेजी में &#x27;बर्मा&#x27; कहा जाने लगा। सन 1989 मे देश की सैनिक सरकार ने पुराने अंग्रेजी नामों को बदल कर पारंपरिक बर्मी नाम कर दिया। इस तरह बर्मा को &#x27;म्यान्मार&#x27; और पूर्व राजधानी और सबसे बड़े शहर रंगून | level of human development, ranking 150 out of 187 countries. Etymology In 1989, the military government officially changed the English translations of many names dating back to Burma&#x27;s colonial period or earlier, including that of the country itself: &quot;Burma&quot; became &quot;Myanmar&quot;. The renaming remains a contested issue. Many political and ethnic opposition groups and countries continue to use &quot;Burma&quot; because they do not recognise the legitimacy of the ruling military government or its authority to rename the country. The country&#x27;s official full name is the &quot;Republic of the Union of Myanmar&quot; (, &#x27;,). Countries that do not officially recognise that name use the long form &quot;Union of Burma&quot; instead. In English, the country is popularly known as either &quot;Burma&quot; or &quot;Myanmar&quot;. Both these names are derived from the name of the majority Burmese Bamar ethnic group. Myanmar is considered to be the literary form of the name of the group, while Burma is derived from &quot;Bamar&quot;, the colloquial form of the group&#x27;s name. Depending on the register used, the pronunciation would be &#x27; or &#x27;. The name
+2004-05 सत्र के अंत तक, रोनाल्डिन्हो ने ढेरों व्यक्तिगत पुरस्कार बटोरने शुरू कर दिए. सितंबर 2005 में उन्होंने पहली बार शुरू किये गए FIFPro विश्व खिलाड़ी का खिताब अपने नाम किया, इसके अलावा 2005 में उन्हें FIFPro वर्ल्ड XI में भी शामिल किया गया और 2005 का यूरोपियन फ़ुटबॉल खिलाड़ी के खिताब से भी नवाज़ा गया। इसी वर्ष, रोनाल्डिन्हो ने अपने पुरस्कारों के संग्रह में दूसरी बार FIFA विश्व खिलाड़ी का खिताब जोड़ा, उन्होंने 956 अंकों के साथ यह खिताब अपने नाम | By the end of the year 2005, Ronaldinho had started to accumulate a host of personal awards. He won the inaugural FIFPro World Player of the Year in September 2005, in addition to being included in the 2005 FIFPro World XI, and being named the 2005 European Footballer of the Year. Also that year, Ronaldinho was voted the FIFA World Player of the Year for the second consecutive year. He became only the third player to win the award more than once, after three-time winners Ronaldo and Zinedine Zidane. His domination as the world&#x27;s best footballer was undisputed as he also won the prestigious Ballon d&#x27;Or for the only time in his career.On 19 November, Ronaldinho scored twice as Barcelona defeated Real Madrid 3–0 on the road in the first leg of El Clásico. After he sealed the match with his second goal, Madrid fans paid homage to his performance by applauding, so rare a tribute only Diego Maradona had ever been granted previously as a Barcelona player at the Santiago Bernabéu Stadium. Ronaldinho stated, &quot;I will never forget this because it is very rare for any footballer to be
 
-### test_query33 · negative_test_query33_00001 · PARTIAL
+### test_query1271 · negative_test_query1271_00005 · PARTIAL
 
-Windows 279076 / 986563 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3600 passage 4
+Windows 293909 / 827829 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 6898 passage 10
 
-Yangon formerly Rangoon was capital and remains largest, and Burma and Myanmar both named.
+Shared 2005 FIFA award and November 19 win with two goals and opposing fans&#x27; applause.
 
 Evaluation | Training
 ---|---
-ा। इस तरह बर्मा को &#x27;म्यान्मार&#x27; और पूर्व राजधानी और सबसे बड़े शहर रंगून को यांगून नाम दिया गया। | Yangon (formerly romanized as Rangoon, ; ) is the capital of the Yangon Region and the largest city of Myanmar (also known as Burma). Yangon served as the capital of Myanmar until 2006, when the military government relocated the administrative functions to the purpose-built capital city of Naypyidaw in north central Myanmar. With over seven million people, Yangon is Myanmar&#x27;s most populous city and its most important commercial centre.
+श्व खिलाड़ी का खिताब जोड़ा, उन्होंने 956 अंकों के साथ यह खिताब अपने नाम किया जो दूसरे स्थान पर काबिज़ फ्रैंक लम्पार्ड के अंकों (306) से लगभग तीन गुना से भी अधिक था। 19 नवम्बर को,El Clásico में बार्सिलोना ने रियल मैड्रिड को 3-0 से हराया जिसमें रोनाल्डिन्हो ने अकेले दो गोल दागे. अपने दूसरे गोल के साथ जब उन्होंने मैच को समाप्त किया तो मैड्रिड के प्रशंसकों ने खड़े होकर रोनाल्डिन्हो के लिए तालियां बजाई. | By the end of the year 2005, Ronaldinho had started to accumulate a host of personal awards. He won the inaugural FIFPro World Player of the Year in September 2005, in addition to being included in the 2005 FIFPro World XI, and being named the 2005 European Footballer of the Year. Also that year, Ronaldinho was voted the FIFA World Player of the Year for the second consecutive year. He became only the third player to win the award more than once, after three-time winners Ronaldo and Zinedine Zidane. His domination as the world&#x27;s best footballer was undisputed as he also won the prestigious Ballon d&#x27;Or for the only time in his career.On 19 November, Ronaldinho scored twice as Barcelona defeated Real Madrid 3–0 on the road in the first leg of El Clásico. After he sealed the match with his second goal, Madrid fans paid homage to his performance by applauding, so rare a tribute only Diego Maradona had ever been granted previously as a Barcelona player at the Santiago Bernabéu Stadium. Ronaldinho stated, &quot;I will never forget this because it is very rare for any footballer to be
 
-### test_query33 · negative_test_query33_00001 · PARTIAL
+### test_query1271 · negative_test_query1271_00005 · PARTIAL
 
-Windows 279075 / 484480 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 3354 passage 13
+Windows 293909 / 854115 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 725 passage 6
 
-Official Burma to Myanmar change in 1989 shared, with different names and contextual details.
+Shared Barcelona&#x27;s 3–0 win at Madrid and standing ovation after Ronaldinho&#x27;s second goal.
 
 Evaluation | Training
 ---|---
-बर्मी भाषा में, म्यान्मार को म्यान्मा () या बर्मा () नाम से जाना जाता है। सर्वप्रथम इसकाे ब्रह्मदेश के नाम से जाना जाता था, परंतु बर्मी लाेग &#x27;र&#x27; का उच्चारण &#x27;य&#x27; करतें हैं, अत: नाम &#x27;बय्मा&#x27; हाेकर &#x27;म्यान्मा&#x27; हाे गया। ब्रिटिश राज के बाद इस देश को अंग्रेजी में &#x27;बर्मा&#x27; कहा जाने लगा। सन 1989 मे देश की सैनिक सरकार ने पुराने अंग्रेजी नामों को बदल कर पारंपरिक बर्मी नाम कर दिया। इस तरह बर्मा को &#x27;म्यान्मार&#x27; और पूर्व राजधानी और सबसे बड़े शहर रंगून | The official English name was changed by the country&#x27;s government from the ``Union of Burma &#x27;&#x27;to the`` Union of Myanmar&#x27;&#x27; in 1989, and still later to the ``Republic of the Union of Myanmar &#x27;&#x27;, which since then has been the subject of controversies and mixed incidences of adoption.
+श्व खिलाड़ी का खिताब जोड़ा, उन्होंने 956 अंकों के साथ यह खिताब अपने नाम किया जो दूसरे स्थान पर काबिज़ फ्रैंक लम्पार्ड के अंकों (306) से लगभग तीन गुना से भी अधिक था। 19 नवम्बर को,El Clásico में बार्सिलोना ने रियल मैड्रिड को 3-0 से हराया जिसमें रोनाल्डिन्हो ने अकेले दो गोल दागे. अपने दूसरे गोल के साथ जब उन्होंने मैच को समाप्त किया तो मैड्रिड के प्रशंसकों ने खड़े होकर रोनाल्डिन्हो के लिए तालियां बजाई. | In the 2005–06 season, Barcelona repeated their league and Supercup successes. The pinnacle of the league season arrived at the Santiago Bernabéu Stadium in a 3–0 win over Real Madrid. It was Frank Rijkaard&#x27;s second victory at the Bernabéu, making him the first Barcelona manager to win there twice. Ronaldinho&#x27;s performance was so impressive that after his second goal, which was Barcelona&#x27;s third, some Real Madrid fans gave him a standing ovation. In the Champions League, Barcelona beat the English club Arsenal in the final. Trailing 1–0 to a 10-man Arsenal and with less than 15 minutes remaining, they came back to win 2–1, with substitute Henrik Larsson, in his final appearance for the club, setting up goals for Samuel Eto&#x27;o and fellow substitute Juliano Belletti, for the club&#x27;s first European Cup victory in 14 years.
 
-### test_query33 · negative_test_query33_00001 · PARTIAL
+### test_query1271 · negative_test_query1271_00006 · PARTIAL
 
-Windows 279076 / 484480 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 3354 passage 13
+Windows 293911 / 854115 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 725 passage 6
 
-Burma renamed Myanmar, with Rangoon renaming versus official long form and date.
+Shared repeat league success and Barcelona beating Arsenal 2–1 in the Champions League final.
 
 Evaluation | Training
 ---|---
-ा। इस तरह बर्मा को &#x27;म्यान्मार&#x27; और पूर्व राजधानी और सबसे बड़े शहर रंगून को यांगून नाम दिया गया। | The official English name was changed by the country&#x27;s government from the ``Union of Burma &#x27;&#x27;to the`` Union of Myanmar&#x27;&#x27; in 1989, and still later to the ``Republic of the Union of Myanmar &#x27;&#x27;, which since then has been the subject of controversies and mixed incidences of adoption.
+ार्सिलोना चैंपियंस लीग के फाइनल में पहुंचा और 17 मई 2006 को बार्सिलोना ने आर्सेनल को 2-1 से हराकर जीत हासिल की. दो हफ्ते पहले ही, बार्सिलोना ने सेल्टा विगो को 1-0 से हराकर दूसरी बार ला लिगा खिताब पर कब्ज़ा किया था, वहीं रोनाल्डिन्हो को उनके कॅरिअर में पहली बार दोहरी जीत प्राप्त हुई. इस सत्र की समाप्ति तक 26 गोल लगा कर रोनाल्डिन्हो ने अपने कॅरिअर का बेहतरीन प्रदर्शन किया और उन्हें 2005-06 चैंपियन्स लीग के सर्वश्रेष्ठ खिलाड़ी के खिताब | In the 2005–06 season, Barcelona repeated their league and Supercup successes. The pinnacle of the league season arrived at the Santiago Bernabéu Stadium in a 3–0 win over Real Madrid. It was Frank Rijkaard&#x27;s second victory at the Bernabéu, making him the first Barcelona manager to win there twice. Ronaldinho&#x27;s performance was so impressive that after his second goal, which was Barcelona&#x27;s third, some Real Madrid fans gave him a standing ovation. In the Champions League, Barcelona beat the English club Arsenal in the final. Trailing 1–0 to a 10-man Arsenal and with less than 15 minutes remaining, they came back to win 2–1, with substitute Henrik Larsson, in his final appearance for the club, setting up goals for Samuel Eto&#x27;o and fellow substitute Juliano Belletti, for the club&#x27;s first European Cup victory in 14 years.
 
-### test_query33 · negative_test_query33_00002 · PARTIAL
+### test_query1271 · negative_test_query1271_00006 · PARTIAL
 
-Windows 279077 / 815403 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 1989 passage 8
+Windows 293911 / 853173 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 483 passage 19
 
-All five land borders, approximate area and coastline length shared, with different population and geographic specifics.
+Shared the May 17, 2006 Champions League final between Barcelona and Arsenal.
 
 Evaluation | Training
 ---|---
-म्यान्मार दक्षिण पूर्व एशिया का सबसे बड़ा देश है, जिसका कुल क्षेत्रफल 6,78,500 वर्ग किलोमीटर है। म्यान्मार विश्व का चालीसवाँ सबसे बड़ा देश है। इसकी उत्तर-पश्चिमी सीमाएँ भारत के अरुणाचल प्रदेश, नागालैंड, मणिपुर, मिजोरम और बांग्लादेश के चटगाँव प्रांत को मिलती है। उत्तर मे देश की सबसे लंबी सीमा तिब्बत और चीन के उनान प्रांत के साथ है। म्यान्मार के दक्षिण-पूर्व मे लाओस ओर थाईलैंड देश है। म्यान्मार की तट रेखा (1,930 किलोमीटर) देश | Myanmar (myan-MAR i/miɑːnˈmɑːr/ mee-ahn-MAR, /miˈɛnmɑːr/ mee-EN-mar or /maɪˈænmɑːr/ my-AN-mar (also with the stress on first syllable); Burmese pronunciation: [mjəmà]),[nb 1] officially the Republic of the Union of Myanmar and also known as Burma, is a sovereign state in Southeast Asia bordered by Bangladesh, India, China, Laos and Thailand. One-third of Myanmar&#x27;s total perimeter of 1,930 km (1,200 miles) forms an uninterrupted coastline along the Bay of Bengal and the Andaman Sea. The country&#x27;s 2014 census revealed a much lower population than expected, with 51 million people recorded. Myanmar is 676,578 square kilometres (261,227 sq mi) in size. Its capital city is Naypyidaw and its largest city is Yangon (Rangoon).
+ार्सिलोना चैंपियंस लीग के फाइनल में पहुंचा और 17 मई 2006 को बार्सिलोना ने आर्सेनल को 2-1 से हराकर जीत हासिल की. दो हफ्ते पहले ही, बार्सिलोना ने सेल्टा विगो को 1-0 से हराकर दूसरी बार ला लिगा खिताब पर कब्ज़ा किया था, वहीं रोनाल्डिन्हो को उनके कॅरिअर में पहली बार दोहरी जीत प्राप्त हुई. इस सत्र की समाप्ति तक 26 गोल लगा कर रोनाल्डिन्हो ने अपने कॅरिअर का बेहतरीन प्रदर्शन किया और उन्हें 2005-06 चैंपियन्स लीग के सर्वश्रेष्ठ खिलाड़ी के खिताब | The 2006 UEFA Champions League Final was an association football match between Barcelona of Spain and Arsenal of England at the Stade de France in Saint - Denis, Paris, France, on Wednesday, 17 May 2006. It was the final match of the 2005 -- 06 season of Europe&#x27;s primary cup competition, the UEFA Champions League. Barcelona were appearing in their fifth final, having won the competition once in 1992, and lost the other three finals. Arsenal were appearing in the final for the first time and in doing so became the first club from London to feature in the final.
 
-### test_query33 · negative_test_query33_00002 · PARTIAL
+### test_query1272 · negative_test_query1272_00003 · PARTIAL
 
-Windows 279078 / 483175 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 2583 passage 13
+Windows 293919 / 458414 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4835 passage 1
 
-Laos and Thailand borders and Bay of Bengal and Andaman Sea locations shared.
+Shared retirement announcement, reasons and analogue cockpit, with extra details on history and fleet.
 
 Evaluation | Training
 ---|---
-ूर्व मे लाओस ओर थाईलैंड देश है। म्यान्मार की तट रेखा (1,930 किलोमीटर) देश के कुल सीमा का एक तिहाई है। बंगाल की खाड़ी और अंडमान सागर देश के दक्षिण-पश्चिम और दक्षिण में क्रमशः पड़ते है। उत्तर में हेंगडुआन शान पर्वत चीन के साथ सीमा बनाते है। | Myanmar (also known as Burma) is the northwestern-most country of mainland Southeast Asia, bordering China, India, Bangladesh, Thailand and Laos. It lies along the Indian and Eurasian Plates, to the southeast of the Himalayas. To its west is the Bay of Bengal and to its south is the Andaman Sea. It is strategically located near major Indian Ocean shipping lanes.
+पर 10 अप्रैल 2003, एयर फ़्रांस और ब्रिटिश एयरवेज ने घोषणा की कि वे एक साथ वर्ष है कि बाद में रिटायर कॉनकॉर्ड होगा। वे, हवाई यात्रा में मंदी के कारण 11 सितंबर के हमलों और बढ़ती रखरखाव के खर्च के बाद 25 जुलाई 2000 दुर्घटना के बाद कम यात्री संख्या उद्धृत. हालांकि कॉनकॉर्ड एक तकनीकी चमत्कार जब 1970 के दशक में सेवा में शुरू की, 30 साल के अपने कॉकपिट, analogue नियंत्रण और cluttered डायल के साथ बाद में था, दिनांकित देखा, वहाँ के रूप में छोटे वाणिज्यिक दबाव | the charter business was viewed as lucrative by British Airways and Air France. In 1997, British Airways held a promotional contest to mark the 10th anniversary of the airline&#x27;s move into the private sector. The promotion was a lottery to fly to New York held for 190 tickets valued at £5,400 each, to be offered at £10. Contestants had to call a special hotline to compete with up to 20 million people. Retirement On 10 April 2003, Air France and British Airways simultaneously announced that they would retire Concorde later that year. They cited low passenger numbers following 25 July 2000 crash, the slump in air travel following the September 11 attacks, and rising maintenance costs. Although Concorde was technologically advanced when introduced in the 1970s, 30 years later, its analogue cockpit was outdated. There had been little commercial pressure to upgrade Concorde due to a lack of competing aircraft, unlike other airliners of the same era such as the Boeing 747. By its retirement, it was the last aircraft in the British Airways fleet that had a flight engineer;
 
-### test_query33 · negative_test_query33_00002 · PARTIAL
+### test_query1272 · negative_test_query1272_00003 · PARTIAL
 
-Windows 279077 / 483175 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 2583 passage 13
+Windows 293919 / 458413 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4835 passage 0
 
-Southeast Asian location and all five neighbors shared, with different topography and area details.
+Shared retirement year, 2000 crash, September 11 downturn, and maintenance concerns.
 
 Evaluation | Training
 ---|---
-म्यान्मार दक्षिण पूर्व एशिया का सबसे बड़ा देश है, जिसका कुल क्षेत्रफल 6,78,500 वर्ग किलोमीटर है। म्यान्मार विश्व का चालीसवाँ सबसे बड़ा देश है। इसकी उत्तर-पश्चिमी सीमाएँ भारत के अरुणाचल प्रदेश, नागालैंड, मणिपुर, मिजोरम और बांग्लादेश के चटगाँव प्रांत को मिलती है। उत्तर मे देश की सबसे लंबी सीमा तिब्बत और चीन के उनान प्रांत के साथ है। म्यान्मार के दक्षिण-पूर्व मे लाओस ओर थाईलैंड देश है। म्यान्मार की तट रेखा (1,930 किलोमीटर) देश | Myanmar (also known as Burma) is the northwestern-most country of mainland Southeast Asia, bordering China, India, Bangladesh, Thailand and Laos. It lies along the Indian and Eurasian Plates, to the southeast of the Himalayas. To its west is the Bay of Bengal and to its south is the Andaman Sea. It is strategically located near major Indian Ocean shipping lanes.
+पर 10 अप्रैल 2003, एयर फ़्रांस और ब्रिटिश एयरवेज ने घोषणा की कि वे एक साथ वर्ष है कि बाद में रिटायर कॉनकॉर्ड होगा। वे, हवाई यात्रा में मंदी के कारण 11 सितंबर के हमलों और बढ़ती रखरखाव के खर्च के बाद 25 जुलाई 2000 दुर्घटना के बाद कम यात्री संख्या उद्धृत. हालांकि कॉनकॉर्ड एक तकनीकी चमत्कार जब 1970 के दशक में सेवा में शुरू की, 30 साल के अपने कॉकपिट, analogue नियंत्रण और cluttered डायल के साथ बाद में था, दिनांकित देखा, वहाँ के रूप में छोटे वाणिज्यिक दबाव | lso criticised for being uneconomical, and lacking a credible market. Concorde was retired in 2003 after the type&#x27;s only crash in 2000, as well as after a general downturn in the commercial aviation industry, the September 11 attacks in 2001, and a decision by Airbus, the successor to Aérospatiale and BAC, to discontinue maintenance support. Development Early studies The origins of the Concorde project date to the early 1950s, when Arnold Hall, director of the Royal Aircraft Establishment (RAE) asked Morien Morgan to form a committee to study the supersonic transport (
 
-### test_query33 · negative_test_query33_00002 · PARTIAL
+### test_query1272 · negative_test_query1272_00003 · PARTIAL
 
-Windows 279078 / 815403 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 1989 passage 8
+Windows 293919 / 458412 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4835 passage 0
 
-Same Laos and Thailand borders, coastline length and two seas, with different further geographic details.
+Shared Concorde&#x27;s 2003 retirement after a crash and downturn, and its reputation for engineering.
 
 Evaluation | Training
 ---|---
-ूर्व मे लाओस ओर थाईलैंड देश है। म्यान्मार की तट रेखा (1,930 किलोमीटर) देश के कुल सीमा का एक तिहाई है। बंगाल की खाड़ी और अंडमान सागर देश के दक्षिण-पश्चिम और दक्षिण में क्रमशः पड़ते है। उत्तर में हेंगडुआन शान पर्वत चीन के साथ सीमा बनाते है। | Myanmar (myan-MAR i/miɑːnˈmɑːr/ mee-ahn-MAR, /miˈɛnmɑːr/ mee-EN-mar or /maɪˈænmɑːr/ my-AN-mar (also with the stress on first syllable); Burmese pronunciation: [mjəmà]),[nb 1] officially the Republic of the Union of Myanmar and also known as Burma, is a sovereign state in Southeast Asia bordered by Bangladesh, India, China, Laos and Thailand. One-third of Myanmar&#x27;s total perimeter of 1,930 km (1,200 miles) forms an uninterrupted coastline along the Bay of Bengal and the Andaman Sea. The country&#x27;s 2014 census revealed a much lower population than expected, with 51 million people recorded. Myanmar is 676,578 square kilometres (261,227 sq mi) in size. Its capital city is Naypyidaw and its largest city is Yangon (Rangoon).
+पर 10 अप्रैल 2003, एयर फ़्रांस और ब्रिटिश एयरवेज ने घोषणा की कि वे एक साथ वर्ष है कि बाद में रिटायर कॉनकॉर्ड होगा। वे, हवाई यात्रा में मंदी के कारण 11 सितंबर के हमलों और बढ़ती रखरखाव के खर्च के बाद 25 जुलाई 2000 दुर्घटना के बाद कम यात्री संख्या उद्धृत. हालांकि कॉनकॉर्ड एक तकनीकी चमत्कार जब 1970 के दशक में सेवा में शुरू की, 30 साल के अपने कॉकपिट, analogue नियंत्रण और cluttered डायल के साथ बाद में था, दिनांकित देखा, वहाँ के रूप में छोटे वाणिज्यिक दबाव | Twenty aircraft were built including six prototypes and development aircraft. Air France (AF) and British Airways (BA) each received seven aircraft. The research and development failed to make a profit and the two then state-owned airlines bought the aircraft at a huge discount. Among other destinations, Concorde flew regular transatlantic flights from London&#x27;s Heathrow Airport and Paris&#x27;s Charles de Gaulle Airport to John F. Kennedy International Airport in New York, Washington Dulles International Airport and Grantley Adams International Airport in Barbados; it flew these routes in less than half the time of other airliners. Over time, the aircraft became profitable when it found a customer base willing to pay for flights on what was, for most of its career, the fastest commercial airliner in the world. The aircraft has been regarded as an aviation icon and an engineering marvel, while it was also criticised for being uneconomical, and lacking a credible market. Concorde was retired in 2003 after the type&#x27;s only crash in 2000, as well as after a general downturn in the
 
-### test_query33 · negative_test_query33_00002 · PARTIAL
+### test_query1272 · negative_test_query1272_00005 · PARTIAL
 
-Windows 279077 / 474092 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5772 passage 0
+Windows 293923 / 458417 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4835 passage 2
 
-Borders, approximate area and coastline length shared, with different rankings, geography, population and history.
+Shared Air France&#x27;s last commercial US landing and the final F-BVFC flight to Toulouse.
 
 Evaluation | Training
 ---|---
-म्यान्मार दक्षिण पूर्व एशिया का सबसे बड़ा देश है, जिसका कुल क्षेत्रफल 6,78,500 वर्ग किलोमीटर है। म्यान्मार विश्व का चालीसवाँ सबसे बड़ा देश है। इसकी उत्तर-पश्चिमी सीमाएँ भारत के अरुणाचल प्रदेश, नागालैंड, मणिपुर, मिजोरम और बांग्लादेश के चटगाँव प्रांत को मिलती है। उत्तर मे देश की सबसे लंबी सीमा तिब्बत और चीन के उनान प्रांत के साथ है। म्यान्मार के दक्षिण-पूर्व मे लाओस ओर थाईलैंड देश है। म्यान्मार की तट रेखा (1,930 किलोमीटर) देश | Myanmar ( , or (also with the stress on first syllable);), officially the Republic of the Union of Myanmar and also known as Burma, is a sovereign state in Southeast Asia bordered by Bangladesh, India, China, Laos and Thailand. One-third of Myanmar&#x27;s total perimeter of 1,930 km (1,200 miles) forms an uninterrupted coastline along the Bay of Bengal and the Andaman Sea. The country&#x27;s 2014 census revealed a much lower population than expected, with 51 million people recorded. Myanmar is 676,578 square kilometres (261,227 sq mi) in size. Its capital city is Naypyidaw and its largest city is Yangon (Rangoon). Early civilisations in Myanmar included the Tibeto-Burman-speaking Pyu city-states in Upper Burma and the Mon kingdoms in Lower Burma. In the 9th century, the Bamar people entered the upper Irrawaddy valley and, following the establishment of the Pagan Kingdom in the 1050s, the Burmese language, culture and Theravada Buddhism slowly became dominant in the country.
+एयर फ़्रांस ने, 30 मई 2003 को पेरिस से संयुक्त राज्य अमेरिका में न्यूयॉर्क शहर में अंतिम वाणिज्यिक कॉनकॉर्ड लैंडिंग की। अगले सप्ताह, 2 जून और 3 जून 2003 के दौरान F-BTSD ने पेरिस से न्यू यॉर्क के लिए दोतरफा अंतिम उड़ान भरी जहां वापसी की उड़ान में उसे स्टाफ सदस्यों और एयरलाइन कॉनकॉर्ड अभियान के पुराने कर्मचारियों को वापस लाना था। एयर फ़्रांस की कॉनकॉर्ड की अंतिम उड़ान, F-BVFC के टूलूस में सेवानिवृत्त हो जाने पर 27 जून 2003 को हुई। | t it became apparent during the grounding of Concorde that the airlines could make more profit carrying first class passengers subsonically. A lack of commitment to Concorde from Director of Engineering Alan MacDonald was cited as having undermined BA&#x27;s resolve to continue operating Concorde. Air France Air France made its final commercial Concorde landing in the United States in New York City from Paris on 30 May 2003. Air France&#x27;s final Concorde flight took place on 27 June 2003 when F-BVFC retired to Toulou
 
-### test_query33 · negative_test_query33_00002 · PARTIAL
+### test_query1272 · negative_test_query1272_00005 · PARTIAL
 
-Windows 279078 / 474092 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5772 passage 0
+Windows 293923 / 458422 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4835 passage 5
 
-Laos and Thailand borders and coastal length, share and seas align, with different historical and northern geography.
+Shared the May 30 New York landing and June 27 retirement flight to Toulouse.
 
 Evaluation | Training
 ---|---
-ूर्व मे लाओस ओर थाईलैंड देश है। म्यान्मार की तट रेखा (1,930 किलोमीटर) देश के कुल सीमा का एक तिहाई है। बंगाल की खाड़ी और अंडमान सागर देश के दक्षिण-पश्चिम और दक्षिण में क्रमशः पड़ते है। उत्तर में हेंगडुआन शान पर्वत चीन के साथ सीमा बनाते है। | Myanmar ( , or (also with the stress on first syllable);), officially the Republic of the Union of Myanmar and also known as Burma, is a sovereign state in Southeast Asia bordered by Bangladesh, India, China, Laos and Thailand. One-third of Myanmar&#x27;s total perimeter of 1,930 km (1,200 miles) forms an uninterrupted coastline along the Bay of Bengal and the Andaman Sea. The country&#x27;s 2014 census revealed a much lower population than expected, with 51 million people recorded. Myanmar is 676,578 square kilometres (261,227 sq mi) in size. Its capital city is Naypyidaw and its largest city is Yangon (Rangoon). Early civilisations in Myanmar included the Tibeto-Burman-speaking Pyu city-states in Upper Burma and the Mon kingdoms in Lower Burma. In the 9th century, the Bamar people entered the upper Irrawaddy valley and, following the establishment of the Pagan Kingdom in the 1050s, the Burmese language, culture and Theravada Buddhism slowly became dominant in the country.
+एयर फ़्रांस ने, 30 मई 2003 को पेरिस से संयुक्त राज्य अमेरिका में न्यूयॉर्क शहर में अंतिम वाणिज्यिक कॉनकॉर्ड लैंडिंग की। अगले सप्ताह, 2 जून और 3 जून 2003 के दौरान F-BTSD ने पेरिस से न्यू यॉर्क के लिए दोतरफा अंतिम उड़ान भरी जहां वापसी की उड़ान में उसे स्टाफ सदस्यों और एयरलाइन कॉनकॉर्ड अभियान के पुराने कर्मचारियों को वापस लाना था। एयर फ़्रांस की कॉनकॉर्ड की अंतिम उड़ान, F-BVFC के टूलूस में सेवानिवृत्त हो जाने पर 27 जून 2003 को हुई। | Air France made its final commercial Concorde landing in the United States in New York City from Paris on 30 May 2003. Air France&#x27;s final Concorde flight took place on 27 June 2003 when F-BVFC retired to Toulouse. An auction of Concorde parts and memorabilia for Air France was held at Christie&#x27;s in Paris on 15 November 2003; 1,300 people attended, and several lots exceeded their predicted values. French Concorde F-BVFC was retired to Toulouse and kept functional for a short time after the end of service, in case taxi runs were required in support of the French judicial enquiry into the 2000 crash. The aircraft is now fully retired and no longer functional. French Concorde F-BTSD has been retired to the &quot;Musée de l&#x27;Air&quot; at Paris–Le Bourget Airport near Paris; unlike the other museum Concordes, a few of the systems are being kept functional. For instance, the famous &quot;droop nose&quot; can still be lowered and raised. This led to rumours that they could be prepared for future flights for special occasions. French Concorde F-BVFB currently rests at the Auto &amp; Technik Museum
 
-### test_query331 · negative_test_query331_00000 · PARTIAL
+### test_query1273 · negative_test_query1273_00001 · PARTIAL
 
-Windows 282644 / 404501 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2171 passage 11
+Windows 293928 / 599782 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16918 passage 15
 
-Angiosperm ovaries form seed-bearing fruit that disperses seeds, with different dry-fruit examples and wider uses.
+Shared Quran and Muhammad&#x27;s Sunnah as foundations for Islamic legal guidance.
 
 Evaluation | Training
 ---|---
-सपुष्पक पौधों में, अण्डाशय एक फल के रूप में पकता है जिसमें बीज होता है और इसका प्रसार करने का कार्य करता है। सामान्यतः &quot;बीज&quot; के रूप में सन्दर्भित कई संरचनाएँ वास्तव में शुष्क फल हैं। सूर्यमुखी के बीजों को कभी-कभी व्यावसायिक रूप से तब बेचा जाता है जब वे फल की कठोर दीवार के भीतर बन्द रहते हैं, जिसे बीज तक पहुँचने के लिए खुला विभाजित करना चाहिए। पौधों के विभिन्न समूहों में अन्य रूपान्तरण होते हैं, तथाकथित अष्ठिल फल में एक | In botany, a fruit is the seed-bearing structure in flowering plants (also known as angiosperms) formed from the ovary after flowering. Fruits are the means by which angiosperms disseminate seeds. Edible fruits, in particular, have propagated with the movements of humans and animals in a symbiotic relationship as a means for seed dispersal and nutrition; in fact, humans and many animals have become dependent on fruits as a source of food. Accordingly, fruits account for a substantial fraction of the world&#x27;s agricultural output, and some (such as the apple and the pomegranate) have acquired extensive cultural and symbolic meanings. In common language usage, &quot;fruit&quot; normally means the fleshy seed-associated structures of a plant that are sweet or sour, and edible in the raw state, such as apples, bananas, grapes, lemons, oranges, and strawberries. On the other hand, in botanical usage, &quot;fruit&quot; includes many structures that are not commonly called &quot;fruits&quot;, such as bean pods, corn kernels, tomatoes, and wheat grains. The section of a fungus that produces spores is also called a
+ंलग्न (मुलवविस) होने की ज़रूरत है लेकिन मुसलमानों का मानना ​​है कि इन कर्तव्यों का पालन करने के तरीके के बारे में उन्हें और हिदायत की आवश्यकता है। इन मुद्दों के बारे में स्पष्टीकरण पैग़ंबर मुहम्मद की परंपराओं में पाया जा सकता है, इसलिए अधिकांश मामलों में दलीलें क़ुरआन और सून्नत (शरियत ) का आधार हैं। | le Quran and Hadith sources are regarded as infallible, the fiqh standards may change in different contexts. Fiqh covers all aspects of law, including religious, civil, political, constitutional and procedural law. Fiqh deploys the following to create Islamic laws: # Injunctions, revealed principles and interpretations of the Quran (Used by all schools and sects of Islam) # Interpretation of the Sunnah (Muhammad&#x27;s practices, opinions and traditions) and principles therein, after establishing the degree of reliability of hadith
 
-### test_query331 · negative_test_query331_00000 · PARTIAL
+### test_query1273 · negative_test_query1273_00002 · PARTIAL
 
-Windows 282645 / 778957 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 11333 passage 4
+Windows 293929 / 562703 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14334 passage 14
 
-Botanical nuts are hard-shelled seed-containing indehiscent fruit, with different botanical examples and terminology.
+Shared ijma and qiyas as jurisprudential methods when scripture offers no directly applicable ruling.
 
 Evaluation | Training
 ---|---
-विभिन्न समूहों में अन्य रूपान्तरण होते हैं, तथाकथित अष्ठिल फल में एक कठोर फल की परत (अन्तः फलभित्ति) होती है जो वास्तविक बीज से और उसके निकट होती है। बादाम कुछ पौधों के एक-बीज वाले, शक्त छिलके वाले फल होते हैं, जिनमें एकोर्न या हेज़लनट जैसे अस्फुटनशील बीज होते हैं। | A nut is a fruit composed of an inedible hard shell and a seed, which is generally edible. In general usage, a wide variety of dried seeds are called nuts, but in a botanical context &quot;nut&quot; implies that the shell does not open to release the seed (indehiscent). The translation of &quot;nut&quot; in certain languages frequently requires paraphrases, as the word is ambiguous.
+इस्लाम के प्रारंभिक काल में कुछ विषय बिना मिसाल के हैं उन मामलों में, मुसलमान न्यायविद (फ़ुक़ाहा ) अन्य तरीकों से निष्कर्ष पर पहुंचने का प्रयास करते हैं।सुन्नी न्यायविद समुदाय की ऐतिहासिक सहमति (इज्मा ) का प्रयोग करते हैं; आधुनिक युग में अधिकांश न्यायविद भी सादृश्य (क़ियास ) और नए विषयों के नफ़ा और नुक़सान की तुलना (इस्तिसलाह ) का उपयोग करते हैं। इन अतिरिक्त उपकरणों की सहायता से निष्कर्ष आने पर शरिया के हिसाब से कानूनों | study of Islamic law is called Fiqh, or &quot;Islamic jurisprudence&quot;. The methods of jurisprudence used are known as usul al-fiqh (&quot;legal theory&quot;, or &quot;principles of jurisprudence&quot;). Much of it has evolved with the objective to prevent innovation or alteration in the original religion, known as bid‘ah. Four fundamental evidence, codified by ash-Shafi&#x27;i, used are, in order of precedence: the Qur&#x27;an, the Hadith (the practice of Muhammad), the consensus of the Muslim jurists (ijma), and analogical reasoning (qiyas). Rulings over actions can be categorized as those that are obligatory (fardh) recommendanded (mustahabb), permissible (mubah), frowned on (makrooh) and prohibited (haraam). The Quran set the rights, the responsibilities and the rules for people and for societies to adhere to. Muhammad provided an example, which is recorded in the hadith books, showing how he practically implemented those rules in a society. Many of the Sharia laws that differ are devised through Ijtihad where there is no such ruling in the Quran or the Hadiths of Islamic prophet Muhammad regarding a similar
 
-### test_query331 · negative_test_query331_00003 · PARTIAL
+### test_query1274 · negative_test_query1274_00001 · PARTIAL
 
-Windows 282648 / 444211 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4086 passage 14
+Windows 293938 / 532009 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12319 passage 9
 
-Fertilization forms zygote that develops into embryo with endosperm nutrition, with different cover and pollination details.
+Shared informal use of Creole, prominent Spanish and widespread multilingualism.
 
 Evaluation | Training
 ---|---
-ङ) ब्रिटैनिका विश्वकोष के अनुसार बीज वह आकृति है जिसमें भ्रूण बाहरी रक्षा कवच (बीज आवरण) से ढका हो इसके अतिरिक्त खाद्य पदार्थ एन्डोस्पर्म के रूप में उपलब्ध हो तथा यहां यह पदार्थ एन्प्डोस्पर्म के रूप में न हो यहां, बीज पत्रों के रूप में हो। बीज का विकास अंडे व स्पर्म के गर्भाधान क्रिया के द्वारा होता है। और इस प्रकार से उत्पन्न युग्मज में कोशिका तथा नाभकीय विभाजन होता है तथा भ्रूण के रूप में विकसित होता है बीज निर्माण की | ules where the megagametophyte contains the egg cell. After double fertilization, these ovules will become seeds. The ovules are fertilized in a process that starts with pollination, which involves the movement of pollen from the stamens to the stigma of flowers. After pollination, a tube grows from the pollen through the stigma into the ovary to the ovule and two sperm are transferred from the pollen to the megagametophyte. Within the megagametophyte one of the two sperm unites with the egg, forming a zygote, and the second sperm enters the central cell forming the endosperm mother cell, which completes the double fertilization process. Later the zygote will give rise to the embryo of the seed, and the endosperm mother cell will give rise to endosperm, a nutritive tissue used by the embryo. As the ovules develop into seeds, the ovary begins to ripen and the ovary wall, the pericarp, may become fleshy (as in berries or drupes), or form a hard outer covering (as in nuts). In some multiseeded fruits, the extent to which the flesh develops is proportional to the number of
+बेलीज़ में एक विविध समाज है, जो कई समृद्ध संस्कृतियों और भाषाओं से मिलकर बना है जो कि उसके समृद्ध इतिहास को प्रतिबिंबित करते हैं। अंग्रेजी बेलीज की आधिकारिक भाषा है, जबकि बेलीज़ियन क्रियोल अनौपचारिक भाषा है। आबादी में अधिकतर लोग बहुभाषी है, स्पैनिश दूसरी बोली जाने वाली सबसे आम भाषा है। | the primary language of public education, government and most media outlets. The majority of Belizeans regardless of ethnicity speak an English-based creole called Belizean Creole (also referred to as Kriol) for most informal, social and interethnic dialogue. When a Creole language exists alongside its lexifier language, as is the case in Belize, a continuum forms between the Creole and the lexifier language. It is therefore difficult to substantiate or differentiate the number of Creole speakers compared to English speakers. Belizean Creole might best be described as the lingua franca of the nation. Approximately 50% of Belizeans self-identify as Mestizo, Latino, or Hispanic and 30% speak Spanish as a native language. When Belize was a British colony, Spanish was banned in schools but today it is widely taught as a second language. &quot;Kitchen Spanish&quot; is an intermediate form of Spanish mixed with Belizean Creole, spoken in the northern towns such as Corozal and San Pedro. Over half the population is bilingual, and many Belizeans are in fact multilingual. Being a small,
 
-### test_query332 · negative_test_query332_00005 · PARTIAL
+### test_query1274 · negative_test_query1274_00001 · PARTIAL
 
-Windows 282662 / 482974 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 2480 passage 12
+Windows 293938 / 532004 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12319 passage 6
 
-Muhammad&#x27;s Ghurid defeat of Prithviraj Chauhan in 1192 shared, with different subsequent campaigns and combat stats.
+Shared English as Belize&#x27;s official language and Creole as the usual informal language.
 
 Evaluation | Training
 ---|---
-घुरिद शासक मुहम्मद ने 1192 ई, में चौहान वंश के राजा पृथ्वीराज चौहान को हराया था। हसन निज़ामी के १३ वीं शताब्दी के पाठ-ताज-उल-मासिर ’’ के अनुसार, उन्होंने अजमेर, दिल्ली पर नियंत्रण करने के बाद गाहड़वाल वंश के राज्य पर हमला करने का फैसला किया। उन्होंने कुतुब उद-दीन ऐबक द्वारा संचालित 50,000-मजबूत सेना को भेजा। निज़ामी ने कहा कि इस सेना ने &quot;धर्म के दुश्मनों की सेना&quot; (इस्लाम) को हराया। ऐसा प्रतीत होता है कि पराजित सेना जयचंद्र की | 2nd Battle of Tarain Date 1192 Location near Thanesar Result Ghurid victory Territorial changes Mu&#x27;izz al - Din takes Bihar province Belligerents Ghurid Empire Chauhan Rajput Commanders and leaders Mu&#x27;izz al - Din Prithviraj Chauhan † Strength 120,000 300,000 (likely exaggeration) Casualties and losses Prithviraj Chauhan (executed)
+बेलीज़ में एक विविध समाज है, जो कई समृद्ध संस्कृतियों और भाषाओं से मिलकर बना है जो कि उसके समृद्ध इतिहास को प्रतिबिंबित करते हैं। अंग्रेजी बेलीज की आधिकारिक भाषा है, जबकि बेलीज़ियन क्रियोल अनौपचारिक भाषा है। आबादी में अधिकतर लोग बहुभाषी है, स्पैनिश दूसरी बोली जाने वाली सबसे आम भाषा है। | refugees from El Salvador, Guatemala, and Honduras have fled to Belize in significant numbers during the 1980s, and have been significantly adding to this group. These two events have been changing the demographics of the nation for the last 30 years. Languages English is the official language of Belize, a former British colony. English is the primary language of public education, government and most media outlets. The majority of Belizeans regardless of ethnicity speak an English-based creole called Belizean Creole (also referred to as Kriol) for most informal, social and inter
 
-### test_query333 · negative_test_query333_00000 · PARTIAL
+### test_query1274 · negative_test_query1274_00001 · PARTIAL
 
-Windows 282667 / 486902 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 4805 passage 3
+Windows 293938 / 532010 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12319 passage 9
 
-Shared lunar calendar structure and religious use, with different Gregorian and observance details.
+Shared a multiethnic and substantially multilingual population.
 
 Evaluation | Training
 ---|---
-हिजरी या इस्लामी पंचांग को (अरबी: التقويم الهجري; अत-तक्वीम-हिज़री; फारसी: تقویم هجری قمری ‎&#x27;तकवीम-ए-हिज़री-ये-क़मरी) जिसे हिजरी कालदर्शक भी कहते हैं, एक चंद्र कालदर्शक है, जो न सिर्फ मुस्लिम देशों में प्रयोग होता है बल्कि इसे पूरे विश्व के मुस्लिम भी इस्लामिक धार्मिक पर्वों को मनाने का सही समय जानने के लिए प्रयोग करते हैं। यह चंद्र-कालदर्शक है, जिसमें वर्ष में बारह मास, एवं 354 या 355 दिवस होते हैं। क्योंकि यह सौर कालदर्शक से 11 दिवस छोटा | The Islamic, Muslim, or Hijri calendar (Arabic: التقويم الهجري ‎ at - taqwīm al - hijrī) is a lunar calendar consisting of 12 months in a year of 354 or 355 days. It is used (often alongside the Gregorian calendar) to date events in many Muslim countries. It is also used by Muslims to determine the proper days of Islamic holidays and rituals, such as the annual period of fasting and the proper time for the pilgrimage to Mecca.
+बेलीज़ में एक विविध समाज है, जो कई समृद्ध संस्कृतियों और भाषाओं से मिलकर बना है जो कि उसके समृद्ध इतिहास को प्रतिबिंबित करते हैं। अंग्रेजी बेलीज की आधिकारिक भाषा है, जबकि बेलीज़ियन क्रियोल अनौपचारिक भाषा है। आबादी में अधिकतर लोग बहुभाषी है, स्पैनिश दूसरी बोली जाने वाली सबसे आम भाषा है। | th Belizean Creole, spoken in the northern towns such as Corozal and San Pedro. Over half the population is bilingual, and many Belizeans are in fact multilingual. Being a small, multiethnic state, surrounded by Spanish-speaking nations, multilingualism is strongly encouraged. Belize is also home to three Mayan languages: Q’eqchi’, the endangered indigenous Belizean language of Mopan, and Yucatec Maya. Approximately 16,
 
-### test_query333 · negative_test_query333_00000 · PARTIAL
+### test_query1274 · negative_test_query1274_00002 · PARTIAL
 
-Windows 282668 / 486902 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 4805 passage 3
+Windows 293939 / 531991 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12319 passage 0
 
-Hijri calendar has 12 months and 354 or 355 days for Islamic observances, with distinct dating and history.
+Shared dual regional identity, full membership in three organizations, and Commonwealth realm status.
 
 Evaluation | Training
 ---|---
-रह मास, एवं 354 या 355 दिवस होते हैं। क्योंकि यह सौर कालदर्शक से 11 दिवस छोटा है इसलिए इस्लामी धार्मिक तिथियाँ, जो कि इस कालदर्शक के अनुसार स्थिर तिथियों पर होतीं हैं, परंतु हर वर्ष पिछले सौर कालदर्शक से 11 दिन पीछे हो जाती हैं। इसे हिज्रा या हिज्री भी कहते हैं, क्योंकि इसका पहला वर्ष वह वर्ष है जिसमें कि हज़रत मुहम्मद स. अ. की मक्का शहर से मदीना की ओर हिज्ऱत (प्रवास) हुई थी। हर वर्ष के साथ वर्ष संख्या के बाद में H जो हिज्र को संदर्भित | The Islamic, Muslim, or Hijri calendar (Arabic: التقويم الهجري ‎ at - taqwīm al - hijrī) is a lunar calendar consisting of 12 months in a year of 354 or 355 days. It is used (often alongside the Gregorian calendar) to date events in many Muslim countries. It is also used by Muslims to determine the proper days of Islamic holidays and rituals, such as the annual period of fasting and the proper time for the pilgrimage to Mecca.
+बेलीज के लैटिन अमेरिकी और कैरेबियाई क्षेत्र दोनों के साथ मजबूत संबंध होने के कारण इसे सेंट्रल अमेरिकन और कैरेबियन राष्ट्र दोनों में माना जाता है। यह कैरेबियाई समुदाय (कैरिकॉम), लैटिन अमेरिकी और कैरिबियन राज्यों (सीईएलएसी) का समुदाय, और केंद्रीय अमेरिकी एकीकरण प्रणाली (एसआईसीए) तीनों क्षेत्रीय संगठनों में पूर्ण सदस्यता रखने वाले एकमात्र देश है। बेलीज एक राष्ट्रमंडल क्षेत्र है, सम्राट और राज्य के प्रमुख के रूप में | history. Belize is considered a Central American and Caribbean nation with strong ties to both the Latin American and Caribbean regions. It is a member of the Caribbean Community (CARICOM), the Community of Latin American and Caribbean States (CELAC), and the Central American Integration System (SICA), the only country to hold full membership in all three regional organisations. Belize is a Commonwealth realm, with Queen Elizabeth II as its monarch and head of state. Belize is known for its September Celebrations, its extensive coral reefs, and punta music. Etymology The origin of the name Belize is unclear, but the earliest record of the name is found in the journal of the Dominican priest Fray José Delgado, dating to 1677. Delgado recorded the names of three major rivers that he crossed while travelling north along the Caribbean coast: Rio Soyte, Rio Xibum, and Rio Balis. These names, which correspond to the Sittee River, Sibun River and Belize River, were provided to Delgado by his translator. It is likely that Delgado&#x27;s &quot;Balis&quot; was actually the Mayan word belix (or
 
-### test_query333 · negative_test_query333_00000 · PARTIAL
+### test_query1274 · negative_test_query1274_00002 · PARTIAL
 
-Windows 282668 / 612459 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17877 passage 1
+Windows 293939 / 532021 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12319 passage 15
 
-Muhammad&#x27;s Mecca–Medina Hijra begins Hijri calendar, with different calendar mechanics and biography.
+Shared Belize&#x27;s Commonwealth, SICA, and CARICOM participation amid different political details.
 
 Evaluation | Training
 ---|---
-रह मास, एवं 354 या 355 दिवस होते हैं। क्योंकि यह सौर कालदर्शक से 11 दिवस छोटा है इसलिए इस्लामी धार्मिक तिथियाँ, जो कि इस कालदर्शक के अनुसार स्थिर तिथियों पर होतीं हैं, परंतु हर वर्ष पिछले सौर कालदर्शक से 11 दिन पीछे हो जाती हैं। इसे हिज्रा या हिज्री भी कहते हैं, क्योंकि इसका पहला वर्ष वह वर्ष है जिसमें कि हज़रत मुहम्मद स. अ. की मक्का शहर से मदीना की ओर हिज्ऱत (प्रवास) हुई थी। हर वर्ष के साथ वर्ष संख्या के बाद में H जो हिज्र को संदर्भित | sent some followers to Abyssinia before he and his followers migrated from Mecca to Medina (then known as Yathrib) in the year 622. This event, the Hijra, marks the beginning of the Islamic calendar, also known as the Hijri Calendar. In Medina, Muhammad united the tribes under the Constitution of Medina. In December 629, after eight years of intermittent conflict with Me
+बेलीज के लैटिन अमेरिकी और कैरेबियाई क्षेत्र दोनों के साथ मजबूत संबंध होने के कारण इसे सेंट्रल अमेरिकन और कैरेबियन राष्ट्र दोनों में माना जाता है। यह कैरेबियाई समुदाय (कैरिकॉम), लैटिन अमेरिकी और कैरिबियन राज्यों (सीईएलएसी) का समुदाय, और केंद्रीय अमेरिकी एकीकरण प्रणाली (एसआईसीए) तीनों क्षेत्रीय संगठनों में पूर्ण सदस्यता रखने वाले एकमात्र देश है। बेलीज एक राष्ट्रमंडल क्षेत्र है, सम्राट और राज्य के प्रमुख के रूप में | Since 1974 the party system in Belize has been dominated by the centre-left People&#x27;s United Party and the centre-right United Democratic Party, although there have been other small parties that have participated at all levels of elections in the past. Though none of these small political parties have ever won any significant number of seats and/or offices, their challenge has been growing over the years. Foreign relations Belize is a full participating member of the United Nations, Commonwealth of Nations, Organization of American States (OAS), Central American Integration System (SICA), Caribbean Community (CARICOM), CARICOM Single Market and Economy (CSME), Association of Caribbean States (ACS), and the Caribbean Court of Justice (CCJ), which currently pertains only to Barbados, Belize and Guyana. In 2001 the Caribbean Community heads of government voted on a measure declaring that the region should work towards replacing the UK&#x27;s Judicial Committee of the Privy Council with the Caribbean Court of Justice. It is still in the process of acceding to CARICOM and SICA treaties,
 
-### test_query333 · negative_test_query333_00000 · PARTIAL
+### test_query1274 · negative_test_query1274_00002 · DIFFERENT
 
-Windows 282668 / 562683 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14334 passage 0
+Windows 293940 / 385104 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 25 passage 2
 
-Hijra initiates Islamic lunar era and holy dates move against solar calendar, with separate art and calendrical details.
+Shared Elizabeth II as Queen of Belize amid a much longer list of realms and biographical details.
 
 Evaluation | Training
 ---|---
-रह मास, एवं 354 या 355 दिवस होते हैं। क्योंकि यह सौर कालदर्शक से 11 दिवस छोटा है इसलिए इस्लामी धार्मिक तिथियाँ, जो कि इस कालदर्शक के अनुसार स्थिर तिथियों पर होतीं हैं, परंतु हर वर्ष पिछले सौर कालदर्शक से 11 दिन पीछे हो जाती हैं। इसे हिज्रा या हिज्री भी कहते हैं, क्योंकि इसका पहला वर्ष वह वर्ष है जिसमें कि हज़रत मुहम्मद स. अ. की मक्का शहर से मदीना की ओर हिज्ऱत (प्रवास) हुई थी। हर वर्ष के साथ वर्ष संख्या के बाद में H जो हिज्र को संदर्भित | Muhammad said, &quot;Those who will be most severely punished by Allah on the Day of Resurrection will be the image-makers&quot; (reported by al-Bukhaari, see al-Fath, 10/382). However this rule has been interpreted in different ways by different scholars and in different historical periods, and there are examples of paintings of both animals and humans in Mughal, Persian and Turkish art. The existence of this aversion to creating images of animate beings has been used to explain the prevalence of calligraphy, tessellation and pattern as key aspects of Islamic artistic culture. Calendar The formal beginning of the Muslim era was chosen to be the Hijra in 622 CE, which was an important turning point in Muhammad&#x27;s fortunes. The assignment of this year as the year 1 AH (Anno Hegirae) in the Islamic calendar was reportedly made by Caliph Umar. It is a lunar calendar with days lasting from sunset to sunset. Islamic holy days fall on fixed dates of the lunar calendar, which means that they occur in different seasons in different years in the Gregorian calendar. The most important Islamic
+बेलीज एक राष्ट्रमंडल क्षेत्र है, सम्राट और राज्य के प्रमुख के रूप में महारानी एलिजाबेथ द्वितीय हैं। | Elizabeth II (Elizabeth Alexandra Mary; born 21 April 1926) has been Queen of the United Kingdom, Canada, Australia, and New Zealand since 6 February 1952. Additionally, she is Head of the Commonwealth and Queen of 12 countries that have become independent since her accession: Jamaica, Barbados, the Bahamas, Grenada, Papua New Guinea, Solomon Islands, Tuvalu, Saint Lucia, Saint Vincent and the Grenadines, Belize, Antigua and Barbuda, and Saint Kitts and Nevis.
 
-### test_query333 · negative_test_query333_00003 · PARTIAL
+### test_query1274 · negative_test_query1274_00002 · PARTIAL
 
-Windows 282673 / 1115048 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 2493 passage 11
+Windows 293939 / 456772 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4749 passage 15
 
-Ramadan is most revered month and entails daytime abstinence, with different specific duties and local regulations.
+Shared Belize as Central American and a full Caribbean Community member.
 
 Evaluation | Training
 ---|---
-इन सभी महीनों में, रमजान का महीना, सबसे आदरणीय माना जाता है। मुस्लिम लोगों को इस महीने में पूर्ण सादगी से रहना होता है दिन के समय। | 中国侨网6月9日电 据中国领事服务网援引驻阿联酋使馆消息，伊斯兰斋月，即拉马丹月，被穆斯林视为一年中最尊贵的月份，斋月结束后将迎来开斋节。2015年的斋月即将来临，根据伊斯兰教义，斋月期间穆斯林如无特殊豁免原因，须在黎明至日落期间戒饮食、戒丑行、戒秽语、戒邪念等，非穆斯林在斋戒时间段内不得在公共场所或穆斯林面前饮水、进食或吸烟，不得向穆斯林提供可现场消费的食品饮料，亦不得发问质疑穆斯林是否真心斋戒或发表其他挑衅性言论，否则将面临严厉处罚。 中国驻阿联酋使领馆提醒在阿中资企业和非穆斯林中国公民斋月期间严格遵守当地政府法律法规，尊重当地宗教教义和习俗。
+बेलीज के लैटिन अमेरिकी और कैरेबियाई क्षेत्र दोनों के साथ मजबूत संबंध होने के कारण इसे सेंट्रल अमेरिकन और कैरेबियन राष्ट्र दोनों में माना जाता है। यह कैरेबियाई समुदाय (कैरिकॉम), लैटिन अमेरिकी और कैरिबियन राज्यों (सीईएलएसी) का समुदाय, और केंद्रीय अमेरिकी एकीकरण प्रणाली (एसआईसीए) तीनों क्षेत्रीय संगठनों में पूर्ण सदस्यता रखने वाले एकमात्र देश है। बेलीज एक राष्ट्रमंडल क्षेत्र है, सम्राट और राज्य के प्रमुख के रूप में | ic Ocean, which lies to the east and northeast. To the south lies the coastline of the continent of South America. &#42; Politically, the &quot;Caribbean&quot; may be centred on socio-economic groupings found in the region. For example, the bloc known as the Caribbean Community (CARICOM) contains the Co-operative Republic of Guyana, the Republic of Suriname in South America, and Belize in Central America as full members. Bermuda and the Turks and Caicos Islands, which are in the Atlantic Ocean, are associate members of the Caribbean Community. The Commonwealth of the Bahamas is also
 
-### test_query34 · negative_test_query34_00000 · PARTIAL
+### test_query1274 · negative_test_query1274_00002 · DIFFERENT
 
-Windows 279085 / 787055 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 12510 passage 6
+Windows 293940 / 512721 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9639 passage 0
 
-WUDC as leading parliamentary tournament and British format shared, with additional formats and administration.
+Shared Belize as a Commonwealth realm with Elizabeth II, amid the general definition and list.
 
 Evaluation | Training
 ---|---
-दुनिया भर में, संसदीय बहस ही है जिसे अधिकांश देशों में &quot;वाद-विवाद&quot; के रूप में जाना जता है और यही प्राथमिक शैली है जिसका अभ्यास यूनाइटेड किंगडम, ऑस्ट्रेलिया, इंडिया, ग्रीस और अधिकांश अन्य देशों में होता है। दुनिया में संसदीय वाद-विवाद की प्रमुख घटना वर्ल्ड यूनिवर्सिटीज़ डिबेटिंग चैम्पियनशिप, का आयोजन ब्रिटिश संसदीय शैली में किया जाता है। | The World Universities Debating Championship (WUDC) is the world&#x27;s largest debating tournament, and one of the largest annual international student events in the world. It is a parliamentary debating event, held using either the British Parliamentary Debate format (involving four teams of two people in each debate) or the American Parliamentary Debate format (two teams of two people). Each year, the event is hosted by a university selected by the World Universities Debating Council. The tournament is colloquially referred to as &quot;Worlds&quot; and the winners of the open competition acknowledged as the &quot;world champions&quot;.
+बेलीज एक राष्ट्रमंडल क्षेत्र है, सम्राट और राज्य के प्रमुख के रूप में महारानी एलिजाबेथ द्वितीय हैं। | A Commonwealth realm is a sovereign state that is a member of the Commonwealth of Nations and shares the same person, currently Elizabeth II, as its head of state and reigning constitutional monarch, but retains a crown legally distinct from the other realms. As of 2017, there are 16 Commonwealth realms: Antigua and Barbuda, Australia, Barbados, Belize, Canada, Grenada, Jamaica, New Zealand, Papua New Guinea, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Solomon Islands, The Bahamas, Tuvalu and the United Kingdom.
 
-### test_query34 · negative_test_query34_00005 · PARTIAL
+### test_query1274 · negative_test_query1274_00003 · PARTIAL
 
-Windows 279095 / 1586473 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 19289 passage 7
+Windows 293941 / 531994 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12319 passage 1
 
-Both require one side to defend and the other oppose the proposal, with different debate format detail.
+Shared Maya expansion into Belize around 1500 BCE and flourishing until around 900 CE.
 
 Evaluation | Training
 ---|---
-IPDA दोनों टीम वाद-विवाद प्रदान करता है जहां दो अलग अलग वाद-विवाद टीमें और व्यक्ति वाद-विवाद करते हैं। दलीय और व्यक्तिगत वाद-विवाद, दोनों में, दौर के शुरू होने के तीस मिनट पहले विषयों की एक सूची दोनों पक्षों को दी जाती है। एक विषय को लेने के लिए एक जोरदार बहस होती है। दोनों पक्ष, एक जो प्रस्ताव की पुष्टि कर रहा है और दूसरा जो प्रस्ताव का विरोध कर रहा है, एक उद्घाटन भाषण, दूसरे पक्ष के एक पार-परिक्षण और दौर के लिए अंतिम | Teams in a debate competition are given a resolution (a statement). In the competition, one side (called the affirmative) must support the resolution, and the other side (called the negative) must show that the action does not conform to the principle or that the affirmative has not shown how it does so (there are different schools of thought as to the negative&#x27;s burden).
+माया सभ्यता लगभग 1500 ईसा पूर्व के बीच बेलिज में फैली, और लगभग 900 ईस्वी तक वहां विकसित होते रही। माया सभ्यता (600-1000 ईस्वी) के आखिरी शास्त्रीय युग में, लगभग 10 लाख लोग इस क्षेत्र में रहते थे, जो अब बेलीज के अंतर्गत आता है। | and chili peppers. A profusion of languages and subcultures developed within the Maya core culture. Between about 2500 BC and 250 AD, the basic institutions of Maya civilisation emerged. The peak of this civilisation occurred during the classic period, which began about 250 AD. Maya civilisation The Maya civilisation spread across what is now Belize around 1500 BC, and flourished there until about 900 AD. The recorded history of the middle and southern regions is dominated by Caracol, an urban political centre that may have supported over 140,
 
-### test_query34 · negative_test_query34_00007 · PARTIAL
+### test_query1274 · negative_test_query1274_00003 · PARTIAL
 
-Windows 279098 / 1586473 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 19289 passage 7
+Windows 293941 / 531999 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12319 passage 4
 
-Two debate teams argue over a proposition, with distinct format and examples.
+Shared Maya chronology and estimated one-million population in the late Classic period.
 
 Evaluation | Training
 ---|---
-ऑस्ट्रेलेशिया शैली का वाद-विवाद, दो दलों से बना होता है जो एक मुद्दे पर वाद-विवाद करते हैं, जिसे अधिक सामान्यतः एक विषय या प्रस्ताव कहा जाता है। परम्परा द्वारा, यह मुद्दा एक समर्थक वक्तव्य के रूप में प्रस्तुत होता है जिसकी शुरुआत &quot;कि&quot; से होती है, उदाहरण के लिए, &quot;कि कुत्ते, बिल्लियों से बेहतर हैं,&quot; या &quot;यह सभा&quot;, उदाहरण के लिए, &quot;यह सदन एक विश्व सरकार स्थापित करेगी&quot;. मुद्दों के विषय क्षेत्र के अनुसार भिन्न होते हैं। हालांकि, | Teams in a debate competition are given a resolution (a statement). In the competition, one side (called the affirmative) must support the resolution, and the other side (called the negative) must show that the action does not conform to the principle or that the affirmative has not shown how it does so (there are different schools of thought as to the negative&#x27;s burden).
+माया सभ्यता लगभग 1500 ईसा पूर्व के बीच बेलिज में फैली, और लगभग 900 ईस्वी तक वहां विकसित होते रही। माया सभ्यता (600-1000 ईस्वी) के आखिरी शास्त्रीय युग में, लगभग 10 लाख लोग इस क्षेत्र में रहते थे, जो अब बेलीज के अंतर्गत आता है। | spread across what is now Belize around 1500 BC, and flourished there until about 900 AD. The recorded history of the middle and southern regions is dominated by Caracol, an urban political centre that may have supported over 140,000 people. North of the Maya Mountains, the most important political centre was Lamanai. In the late Classic Era of Maya civilisation (600–1000 AD), as many as 1 million people may have lived in the area that is now Belize. When Spanish explorers arrived in the 16th century, the area that is now Belize included three distinct Maya territories: Chetumal province, which encompassed the area around Corozal Bay; Dzuluinicob province, which encompassed the area between the New River and the Sibun River, west to Tipu; and a southern territory controlled by the Manche Ch&#x27;ol Maya, encompassing the area between the Monkey River and the Sarstoon River. Conquest and early colonial period (1506–1862) Spanish conquistadors explored the land and declared it a Spanish colony but chose not to settle because of its lack of resources like gold and the strong
 
-### test_query340 · negative_test_query340_00000 · PARTIAL
+### test_query1274 · negative_test_query1274_00004 · PARTIAL
 
-Windows 282752 / 1175587 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 8860 passage 8
+Windows 293942 / 532013 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12319 passage 11
 
-Hemachandra wrote a grammar of Apabhramsha, with different literary and court history.
+Shared Baymen, logwood settlement, 1786 superintendent, and reluctance to provoke Spain.
 
 Evaluation | Training
 ---|---
-ाकार राजशेखर (दसवीं शती) ने अपभ्रंश कवियों को राजसभा में सम्मानपूर्ण स्थान देकर अपभ्रंश के राजसम्मान की ओर संकेत किया तो टीकाकार पुरुषोत्तम (११वीं शती) ने इसे शिष्टवर्ग की भाषा बतलाया। इसी समय आचार्य हेमचंद्र ने अपभ्रंश का विस्तृत और सोदाहरण व्याकरण लिखकर अपभ्रंश भाषा के गौरवपूर्ण पद की प्रतिष्ठा कर दी। इस प्रकार जो भाषा तीसरी सदी में आभीर आदि जातियों की लोकबोली थी वह छठी शती से साहित्यिक भाषा बन गई और ११वीं शती तक | a nasal consonant was analogous to Gujarati&#x27;s neuter [ũ]. A formal grammar, Prakrita Vyakarana, of the precursor to this language, Gurjar Apabhraṃśa, was written by Jain monk and eminent scholar Acharya Hemachandra Suri in the reign of Chaulukya king Jayasimha Siddharaja of Anhilwara (Patan).
+अंग्रेजी और स्कॉटिश बसने वालों और समुद्री डाकू जो कि बेयमेन के रूप में जाना जाता है 17 वीं और 18 वीं शताब्दी में यहाँ पर प्रवेश किये और यहाँ एक लकड़ी सम्बंधित व्यापार केंद्र और बंदरगाह की स्थापना की जिसे बेलीज़ जिले नाम दिया गया। 1786 में ब्रिटिश ने बेलीज क्षेत्र पर अपना एक अधीक्षक नियुक्त किया था। इससे पहले, ब्रिटिश सरकार ने स्पैनिश हमले के डर से इसे एक कॉलोनी के रूप में मान्यता नहीं दी थी। | catán by the Mayans. English and Scottish settlers and pirates known as the Baymen entered the area in the 17th and 18th centuries respectively and established a logwood trade colony, slave economy and port in what became the Belize District. Baymen first settled on the coast of what is now Belize in 1638, seeking a sheltered region from which they could attack Spanish ships (see English settlement in Belize). The settlers turned to cutting logwood during the 18th century, establishing a system of slave labour using black slaves. The wood yielded a fixing agent for clothing dyes that was vital to the European wool industry. The Spanish granted the British settlers the right to occupy the area and cut logwood in exchange for an end to piracy. The British first appointed a superintendent over the Belize area in 1786. Before then the British government had not recognised the settlement as a colony for fear of provoking a Spanish attack. The delay in government oversight allowed the settlers to establish their own laws and forms of government. During this period, a few wealthy
 
-### test_query341 · negative_test_query341_00004 · PARTIAL
+### test_query1274 · negative_test_query1274_00004 · PARTIAL
 
-Windows 282771 / 826827 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 6282 passage 13
+Windows 293942 / 532000 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12319 passage 4
 
-Soda eases glass melting and makes it soluble, while calcium oxide adds durability, with different other additives.
+Shared Scottish and English Baymen and their seventeenth- and eighteenth-century logwood settlement and port.
 
 Evaluation | Training
 ---|---
-साधारण काच निर्माण के लिए कुछ क्षारीय पदार्थ जैसे सोडा ऐश (Sodium carbonate) का होना भी अति आवश्यक है। इस मिश्रण से द्रवणंक कम और द्रवण क्रिया सरल हो जाती है। केवल इन दो पदार्थों के द्रवण से जो काच बनता है वह जल काच (Water glass) के नाम से प्रसिद्ध है, क्योंकि यह जल विलेय है। काच को स्थायी बनाने के लिए कोई द्विसमाक्षारीय (dibasic) आक्साइड जैसे कैल्सियम आक्साइड (चूना) या सीस आक्साइड को भी मिलाना पड़ता है। रासायनिक नियम के अनुसार, जितने ही अधिक | Fused quartz is a glass made from chemically-pure SiO2 (silica). It has excellent thermal shock characteristics, being able to survive immersion in water while red hot. However, its high melting-temperature (1723 °C) and viscosity make it difficult to work with. Normally, other substances are added to simplify processing. One is sodium carbonate (Na2CO3, &quot;soda&quot;), which lowers the glass transition temperature. The soda makes the glass water-soluble, which is usually undesirable, so lime (calcium oxide [CaO], generally obtained from limestone), some magnesium oxide (MgO) and aluminium oxide (Al2O3) are added to provide for a better chemical durability. The resulting glass contains about 70 to 74% silica by weight and is called a soda-lime glass. Soda-lime glasses account for about 90% of manufactured glass.
+अंग्रेजी और स्कॉटिश बसने वालों और समुद्री डाकू जो कि बेयमेन के रूप में जाना जाता है 17 वीं और 18 वीं शताब्दी में यहाँ पर प्रवेश किये और यहाँ एक लकड़ी सम्बंधित व्यापार केंद्र और बंदरगाह की स्थापना की जिसे बेलीज़ जिले नाम दिया गया। 1786 में ब्रिटिश ने बेलीज क्षेत्र पर अपना एक अधीक्षक नियुक्त किया था। इससे पहले, ब्रिटिश सरकार ने स्पैनिश हमले के डर से इसे एक कॉलोनी के रूप में मान्यता नहीं दी थी। | al period (1506–1862) Spanish conquistadors explored the land and declared it a Spanish colony but chose not to settle because of its lack of resources like gold and the strong defence of the Yucatán by the Mayans. English and Scottish settlers and pirates known as the Baymen entered the area in the 17th and 18th centuries respectively and established a logwood trade colony, slave economy and port in what became the Belize District.
 
-### test_query341 · negative_test_query341_00004 · PARTIAL
+### test_query1274 · negative_test_query1274_00005 · DIFFERENT
 
-Windows 282771 / 1484211 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4061 passage 4
+Windows 293943 / 1524973 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 9648 passage 15
 
-Soda lowers glass melting temperature and lime stabilizes it, with water glass versus colorants.
+Similar economic sectors without a matching place and with different crops and causes.
 
 Evaluation | Training
 ---|---
-साधारण काच निर्माण के लिए कुछ क्षारीय पदार्थ जैसे सोडा ऐश (Sodium carbonate) का होना भी अति आवश्यक है। इस मिश्रण से द्रवणंक कम और द्रवण क्रिया सरल हो जाती है। केवल इन दो पदार्थों के द्रवण से जो काच बनता है वह जल काच (Water glass) के नाम से प्रसिद्ध है, क्योंकि यह जल विलेय है। काच को स्थायी बनाने के लिए कोई द्विसमाक्षारीय (dibasic) आक्साइड जैसे कैल्सियम आक्साइड (चूना) या सीस आक्साइड को भी मिलाना पड़ता है। रासायनिक नियम के अनुसार, जितने ही अधिक | During the late medieval period, glass factories were set up where there was a ready supply of silica, the essential material for glass manufacture. Silica requires a very high temperature to melt, something not all glass factories were able to achieve. Such materials as potash, soda, and lead can be added to lower the melting temperature. Other substances, such as lime, are added to rebuild the weakened network and make the glass more stable. Glass is coloured by adding metallic oxide powders or finely divided metals while it is in a molten state. Copper oxides produce green or bluish green, cobalt makes deep blue, and gold produces wine red and violet glass. Much of modern red glass is produced using copper, which is less expensive than gold and gives a brighter, more vermilion shade of red. Glass coloured while in the clay pot in the furnace is known as pot metal glass, as opposed to flashed glass.
+छोटे, अनिवार्य रूप से निजी उद्यम अर्थव्यवस्था मुख्य रूप से कृषि, कृषि आधारित उद्योग, और बिक्री पर आधारित है, पर्यटन और निर्माण के साथ अधिक से अधिक महत्व संभालने। चीनी, मुख्य फसल, निर्यात का लगभग आधा है, जबकि केले उद्योग देश की सबसे बड़ी नियोक्ता है . साइट्रस उत्पादन चिड़ियों राजमार्ग के साथ एक प्रमुख उद्योग बन गया है। हाल ही में, Cayo जिला में पेट्रोलियम जमा और टोलेडो जिले में संभव जमा की खोजों मौलिक बेलीज के पहले अप्रयुक्त | The economy has traditionally been mainly agricultural, especially citrus fruits, with lemons as an important export crop. The area is also noted for its artisanal breads. Recent immigration from the UK has caused something of a construction boom. There is also a rise in rural tourism (farm stays, etc.)
 
-### test_query341 · negative_test_query341_00005 · PARTIAL
+### test_query1276 · negative_test_query1276_00002 · PARTIAL
 
-Windows 282773 / 826827 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 6282 passage 13
+Windows 293959 / 1373244 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 26935 passage 4
 
-Common glass uses silica, soda and lime and calcium oxide adds durability, with distinct other effects and proportions.
+Shared six levels of whitewater difficulty and severe danger at the top.
 
 Evaluation | Training
 ---|---
-कैसियम आक्साइड काच को रासायनिक स्थायित्व प्रदान करता है, पर अधिक मात्रा में होने पर काच में विकाचण (devitrification) होने की प्रवृत्ति आ जाती है। साधारण काच बालू, सोडा और चूना के मिश्रण से बनाया जाता है। | Fused quartz is a glass made from chemically-pure SiO2 (silica). It has excellent thermal shock characteristics, being able to survive immersion in water while red hot. However, its high melting-temperature (1723 °C) and viscosity make it difficult to work with. Normally, other substances are added to simplify processing. One is sodium carbonate (Na2CO3, &quot;soda&quot;), which lowers the glass transition temperature. The soda makes the glass water-soluble, which is usually undesirable, so lime (calcium oxide [CaO], generally obtained from limestone), some magnesium oxide (MgO) and aluminium oxide (Al2O3) are added to provide for a better chemical durability. The resulting glass contains about 70 to 74% silica by weight and is called a soda-lime glass. Soda-lime glasses account for about 90% of manufactured glass.
+निमंलिखित ६ स्तर के बाधाओं का सामना वाइट वाटर राफ्टिंग में करना पड़ता है इसके अन्य नामों में इंटरनेशनल स्केल ऑफ़ रिवर दिफ्फिकल्टी भी है ये बहुत खतरनाक से मौत के मुह या फिर गंभीर चोट के बीच में आते है। | Whitewater canoeing is the sport of paddling a canoe on a moving body of water, typically a whitewater river. Whitewater canoeing can range from simple, carefree gently moving water, to demanding, dangerous whitewater. River rapids are graded like ski runs according to the difficulty, danger or severity of the rapid. Whitewater grades (or classes) range from I or 1 (the easiest) to VI or 6 (the most difficult/dangerous). Grade/Class I can be described as slightly moving water with ripples. Grade/Class VI can be described as severe or almost unrunnable whitewater, such as Niagara Falls.
 
-### test_query341 · negative_test_query341_00006 · PARTIAL
+### test_query128 · negative_test_query128_00005 · PARTIAL
 
-Windows 282774 / 866233 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 5183 passage 8
+Windows 280206 / 675396 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 6411 passage 15
 
-Boron in glass reduces thermal expansion and increases shock resistance, with different examples and brands.
+Viscosity decreases nonlinearly with temperature, with different liquid scope and hypothetical graphing details.
 
 Evaluation | Training
 ---|---
-कैल्सियम आक्साइड के लिए काच मिश्रण में चूना या चूना-पत्थर मिलाया जाता है। बोरिक अम्ल या सुहागा से काच में विशेष भौतिक गुण उत्पन्न हो जाते हैं, जैसे न्यून प्रसार-गुणांक और अधिक तनाव सहनशीलता, तापीय सहन शक्ति एवं अधिक जल-प्रतिरोधकता। इन गुणों के कारण तापमापी नली, लालटेन की चिमनी और भोजन पकाने के पात्र आदि आकस्मिक ताप परिवर्तन सहनेवाली वस्तुओं का निर्माण करने में, बोरिक आक्साइड की मात्रा अधिक से अधिक और क्षार की मात्रा | Borosilicate glass is a type of glass with silica and boron trioxide as the main glass-forming constituents. Borosilicate glasses are known for having very low coefficients of thermal expansion (≈3 × 10 K at 20 °C), making them resistant to thermal shock, more so than any other common glass. Such glass is less subject to thermal stress and is commonly used for the construction of reagent bottles. Borosilicate glass is sold under such trade names as Borcam, Borosil, DURAN, Pyrex, Supertek, Suprax, Simax, BSA 60, BSC 51 (By NIPRO), Heatex, Endural, Schott, Refmex, Kimble, MG(India) and some (but not all) items sold under different trade names.
+प्रयोगों द्वारा यह पाया गया है कि, काफी हद तक, द्रवों की श्यानता ताप पर निर्भर है। यद्यपि इस क्षेत्र में काफी प्रयोग किए जा चुके हैं, तथापि कोई ऐसा साधारण सूत्र नहीं मिला जो श्यानता तथा ताप के संबंध की उच्च यथार्थता को प्रदर्शित करे। प्राय: यह पाया जाता है कि पूरे क्षेत्र में ताप के बढ़ने के साथ साथ श्यानता घटती चली जाती है, लेकिन श्यानता में यह घटाव प्रति अंश निम्न ताप पर ऊँचे ताप की अपेक्षा ज्याद होता है। श्यानता तथा ताप | Assistant: I&#x27;m unable to directly plot graphs or display images. However, I can guide you on how to create one using data on the relationship between dynamic viscosity and temperature for oil. The general trend you&#x27;ll observe is that as the temperature increases, the dynamic viscosity of oil decreases. This relationship is typically nonlinear. Here&#x27;s a step-by-step guide on how to plot this using a generic dataset or software like Excel, MATLAB, or Python (with libraries such as matplotlib or seaborn): ### Data Preparation First, you would need data points that specify the dynamic viscosity of the oil at various temperatures. This data could look something like this (hypothetical values): &#124; Temperature (°C) &#124; Dynamic Viscosity (Pa.s) &#124; &#124;-------------------&#124;-----------------------&#124; &#124; 0 &#124; 0.9 &#124; &#124; 20 &#124; 0.7 &#124; &#124; 40 &#124; 0.5 &#124; &#124; 60 &#124; 0.35 &#124; &#124; 80 &#124; 0.25 &#124; &#124; 100 &#124; 0.18 &#124; ### Plotting …
 
-### test_query342 · negative_test_query342_00002 · PARTIAL
+### test_query1280 · negative_test_query1280_00001 · PARTIAL
 
-Windows 282779 / 807144 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 426 passage 2
+Windows 293997 / 1315216 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 11199 passage 3
 
-First Buddhist council presided over by Mahakassapa, with venue versus purpose and oral records.
+Shared fibrotic thickening and scarring hindering oxygen transfer into the bloodstream.
 
 Evaluation | Training
 ---|---
-सप्तपर्णी गुफा के स्थल पर पहला बौध परिषत का गठन हुआ था जिसका नेतृत्व महा कस्साप ने किया था। बुद्ध भी कभी-कभार वहाँ रहे थे, और यह अतिथि संयासियों के ठहरने के काम में आता था। | According to the scriptures, soon after the death of the Buddha, the first Buddhist council was held; a monk named Mahākāśyapa (Pāli: Mahākassapa) presided. The goal of the council was to record the Buddha&#x27;s teachings. Upāli recited the vinaya. Ānanda, the Buddha&#x27;s personal attendant, was called upon to recite the dhamma. These became the basis of the Tripitaka. However, this record was initially transmitted orally in form of chanting, and was committed to text in the last century BCE. Both the sūtras and the vinaya of every Buddhist school contain a wide variety of elements including discourses on the Dharma, commentaries on other teachings, cosmological and cosmogonical texts, stories of the Gautama Buddha&#x27;s previous lives, and various other subjects.
+लीय तंतुमयता इसका परिणाम है। तंतुमय निशान ऊतक, वायुकोशीय दीवारों को मोटा करने का कारण बनता है, जो रक्त में ऑक्सीजन का स्थानांतरण और कार्बनडाइऑक्साइड का हटाने कम कर देता है जिस कारण लोच और गैस प्रसार को कम हो जाता है। | The American Lung Association calls pulmonary fibrosis “the formation or development of excess fibrous connective tissue in the lungs,” as well as “scarring of the lungs.” When healthy lung tissue becomes thick and hardened with fibrosis, lung health and function are compromised. Patients with pulmonary fibrosis experience difficulty with breathing. Shortness of breath compromises quality of life and can affect overall health. Fibrosis that interferes with the ability to breathe makes it harder for oxygen to reach the bloodstream. The health of the lungs may worsen because of inflammation, poor nutrition, improper breathing patterns, and impaired function. Lung conditions are widely overlooked in the medical community and can prove fatal: almost 30 percent of all deaths are caused by dysfunctional lungs. Before conditions like pulmonary fibrosis develop, it is critical to relieve lung symptoms to safeguard oxygen supply throughout the body. WHAT CAUSES PULMONARY FIBROSIS? Most cases of lung fibrosis do not have a known cause. Pulmonary fibrosis may be diagnosed as idiopathic
 
-### test_query343 · negative_test_query343_00000 · PARTIAL
+### test_query1280 · negative_test_query1280_00005 · PARTIAL
 
-Windows 282786 / 399715 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2002 passage 0
+Windows 294003 / 1390047 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 32250 passage 1
 
-Chain equals 66 feet, 22 yards, four rods and 100 links, with additional other conversions and history.
+Shared seasonal flu vaccination and quitting smoking in chronic respiratory disease.
 
 Evaluation | Training
 ---|---
-जरीब () लम्बाई नापने की एक इकाई है, साथ ही जिस जंजीर से यह दूरी नापी जाती है उसे भी जरीब कहते हैं। एक जरीब की मानक लम्बाई 66 फीट अथवा 22 गज अथवा 4 लट्ठे (Rods) होती है। जरीब में कुल 100 कड़ियाँ होती हैं, इस प्रकार प्रत्येक कड़ी की लम्बाई 0.6 फ़ुट या 7.92 इंच होती है। | A chain (ch) is a unit of length. It measures 66 feet, or 22 yards, or 100 links, or 4 rods (20.1168 m). There are 10 chains in a furlong, and 80 chains in one statute mile. An acre is the area of 10 square chains (that is, an area of one chain by one furlong). The chain has been used for several centuries in Britain and in some other countries influenced by British practice. By extension, chainage (running distance) is the distance along a curved or straight survey line from a fixed commencing point, as given by an odometer. Origin The chain was commonly used with the mile to indicate land distances and in particular in surveying land for legal and commercial purposes. Starting in the 19th century, the chain was used as a subdivision with the mile to show distances between railway stations, tunnels and bridges. In medieval times, local measures were commonly used, and many units were adopted that gave manageable units; for example the distance from London to York could be quoted in inches, but the resulting huge number would be unmemorable. The locally used units were often
+ज के लिए नेबुलिज़ेद दवायिएँ निर्धारित की जा सकती हैं। प्नयूमोकोच्कल निमोनिया के खिलाफ प्रतिरक्षण और वार्षिक इन्फ्लूएंजा टीकाकरण प्रशासित किया जाना चाहिए। रोगियों को सलाह दी है कि वे कुछ मलिग्नन्किएस के लिए बढ़ा खतरे में हैं चाहिए और अगर वे अब भी धूम्रपान समाप्ति अत्यधिक की सिफारिश की है। उन्हें आवधिक PFTs, सीने में एक्स रे और कैंसर मूल्यांकन / स्क्रीनिंग नैदानिक मूल्यांकन सहित उपयुक्त टेस्ट करने चाहिए कई न्यायालय | A vacinação sazonal da gripe é fundamental para prevenir agravamentos da doença, no caso da bronquite crónica, e também para prevenir a bronquite aguda. Existem vacinas específicas para os grupos de risco, nomeadamente para aqueles que já têm bronquite diagnosticada, e que devem ser discutidas, quer com o médico de medicina geral e familiar, quer com o pneumologista assistente. Nas épocas de maior carga de doença na população o uso de máscara é recomendado. No caso da bronquite crónica, parar de fumar é essencial para atingir uma melhor qualidade de vida, com mais saúde. Além disso, há que evitar, sempre que possível, o contacto com produtos químicos, pó ou outras substâncias tóxicas. Tratamento Na bronquite aguda, normalmente, o tratamento é de suporte, podendo ser usados medicamentos para controlar a febre, para melhorar a respiração, como broncodilatadores, que facilitam a passagem do ar e, em alguns casos, pode ser necessário administrar antibiótico. Na bronquite crónica, a medicação crónica é fundamental e deve ser mantida mesmo quando o
 
-### test_query343 · negative_test_query343_00000 · PARTIAL
+### test_query1280 · negative_test_query1280_00005 · PARTIAL
 
-Windows 282786 / 421477 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2915 passage 1
+Windows 294003 / 1431931 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 47431 passage 6
 
-Gunter chain 66 feet and 100 links, instrument lending name to unit, with added survey history.
+Shared smoking cessation and flu and pneumococcal vaccines for people with lung disease.
 
 Evaluation | Training
 ---|---
-जरीब () लम्बाई नापने की एक इकाई है, साथ ही जिस जंजीर से यह दूरी नापी जाती है उसे भी जरीब कहते हैं। एक जरीब की मानक लम्बाई 66 फीट अथवा 22 गज अथवा 4 लट्ठे (Rods) होती है। जरीब में कुल 100 कड़ियाँ होती हैं, इस प्रकार प्रत्येक कड़ी की लम्बाई 0.6 फ़ुट या 7.92 इंच होती है। | ; for example the distance from London to York could be quoted in inches, but the resulting huge number would be unmemorable. The locally used units were often inconsistent from place to place. In countries influenced by English practice, land plans prepared before about 1960 associated with the sale of land usually have lengths marked in chains and links, and the areas of land parcels are indicated in acres. A rectangle of land one furlong in length and one chain in width has an area of one acre. Instrument In 1620, the clergyman Edmund Gunter developed a method of surveying land accurately with low technology equipment, using what became known as Gunter&#x27;s chain; this was 66 feet long and from the practice of using his chain, the word transferred to the actual measured unit. His chain had 100 links, and the link is used as a subdivision of the chain as a unit of length. Ramsden&#x27;s chain American surveyors sometimes used a longer chain of 100 feet (30.48 m), also of 100 links, known as the engineer&#x27;s chain or Ramsden&#x27;s chain. The first such was constructed by Jesse Ramsden for
+ज के लिए नेबुलिज़ेद दवायिएँ निर्धारित की जा सकती हैं। प्नयूमोकोच्कल निमोनिया के खिलाफ प्रतिरक्षण और वार्षिक इन्फ्लूएंजा टीकाकरण प्रशासित किया जाना चाहिए। रोगियों को सलाह दी है कि वे कुछ मलिग्नन्किएस के लिए बढ़ा खतरे में हैं चाहिए और अगर वे अब भी धूम्रपान समाप्ति अत्यधिक की सिफारिश की है। उन्हें आवधिक PFTs, सीने में एक्स रे और कैंसर मूल्यांकन / स्क्रीनिंग नैदानिक मूल्यांकन सहित उपयुक्त टेस्ट करने चाहिए कई न्यायालय | - der Auswurf verfärbt sich (gelb-grüner Schleim ist zum Beispiel ein Zeichen für eine Infektion mit Bakterien) - der Betroffene fühlt sich müde und hat möglicherweise sogar Fieber - der Betroffene klagt über Brustenge So können Sie vorbeugen Es gibt ein paar einfache Maßnahmen, mit dem Sie dem chronischen Lungenleiden vorbeugen können: - Das beste Mittel, um COPD zu verhindern: Hören Sie mit dem Rauchen auf! Viele Krankenkassen bieten Rauchstopp-Programme an, die den Nikotinverzicht erleichtern. - Vermeiden Sie staubige, kalte oder verschmutzte Luft. Auch Passivrauchen schadet! Schadstoffe können die Lunge schädigen. - Lassen Sie sich gegen Grippe und Pneumokokken impfen. Besonders für Personen, die bereits an COPD leiden, ist das wichtig. Damit lassen sich infektionsbedingte Komplikationen vorbeugen Autor: Kathrin Rothfischer Vorlage: Dr. med. Manfred Werner - Bundesärztekammer (BÄK) et al.: Nationale Versorgungsleitlinie COPD (Stand: Januar 2012) - Rennard S.I.: Looking at the Patient - Approaching the Problem of COPD. The New England Journal of Medicine 2004;
 
-### test_query343 · negative_test_query343_00004 · PARTIAL
+### test_query1281 · negative_test_query1281_00000 · PARTIAL
 
-Windows 282791 / 421477 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2915 passage 1
+Windows 294010 / 413199 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2529 passage 5
 
-Gunter&#x27;s 66-foot surveying chain and acre geometry shared, with other instrument and land record history.
+Shared skin chromatophores allowing reversible color change.
 
 Evaluation | Training
 ---|---
-गुंटर्स जरीब (सर्वेक्षकों की जरीब) - 66 फ़ीट लम्बाई वाली जरीब, मुख्यतः सर्वेक्षण और रकबा नापने के काम आती है। एक जरीब चौड़ा और 10 जरीब लम्बा खेत 1 एकड़ होता है। | ; for example the distance from London to York could be quoted in inches, but the resulting huge number would be unmemorable. The locally used units were often inconsistent from place to place. In countries influenced by English practice, land plans prepared before about 1960 associated with the sale of land usually have lengths marked in chains and links, and the areas of land parcels are indicated in acres. A rectangle of land one furlong in length and one chain in width has an area of one acre. Instrument In 1620, the clergyman Edmund Gunter developed a method of surveying land accurately with low technology equipment, using what became known as Gunter&#x27;s chain; this was 66 feet long and from the practice of using his chain, the word transferred to the actual measured unit. His chain had 100 links, and the link is used as a subdivision of the chain as a unit of length. Ramsden&#x27;s chain American surveyors sometimes used a longer chain of 100 feet (30.48 m), also of 100 links, known as the engineer&#x27;s chain or Ramsden&#x27;s chain. The first such was constructed by Jesse Ramsden for
+त्वचा के स्थायी रंग के अतिरिक्त डाइब्रैंकिआ में संकुचनशील कोशिकाओं का एक त्वचीय तंत्र होता है। इन कोशिकाओं का रंज्यालव (Chromatophore) कहते हैं। इन कोशिकाओं में वर्णक होते हैं। इन कोशिकाओं के प्रसार तथा संकुचन से त्वचा का रंग अस्थायी तौर पर बदल जाता है। | e not the main source of locomotion in most species. The skin is covered in chromatophores, which enable the squid to change color to suit its surroundings, making it practically invisible. The underside is also almost always lighter than the topside, to provide camouflage from both prey and predator. Under the body are openings to the mantle cavity, which contains the gills (ctenidia) and openings to the excretory and reproductive systems. At the
 
-### test_query343 · negative_test_query343_00004 · PARTIAL
+### test_query1282 · negative_test_query1282_00000 · PARTIAL
 
-Windows 282791 / 1267245 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 252 passage 12
+Windows 294024 / 1411724 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 39816 passage 5
 
-Acre is one 66-foot chain by ten chains, commonly expressed in survey units, with additional rod details.
+Shared manual treatment emphasizing musculoskeletal and connective tissue systems.
 
 Evaluation | Training
 ---|---
-गुंटर्स जरीब (सर्वेक्षकों की जरीब) - 66 फ़ीट लम्बाई वाली जरीब, मुख्यतः सर्वेक्षण और रकबा नापने के काम आती है। एक जरीब चौड़ा और 10 जरीब लम्बा खेत 1 एकड़ होता है। | The rod, perch, or pole (sometimes also lug) is a surveyor&#x27;s tool and unit of length of various historical definitions. In British imperial and US customary units it is defined as feet, equal to exactly of a mile, or yards (a quarter of a surveyor&#x27;s chain), and is exactly 5.0292 meters. The rod is useful as a unit of length because integer multiples of it can form one acre of square measure (area). The &#x27;perfect acre&#x27; is a rectangular area of 43,560 square feet, bounded by sides 660 feet (a furlong) long and 66 feet (a chain) wide (220 yards by 22 yards) or, equivalently, 40 rods by 4 rods. An acre is therefore 160 square rods or 10 square chains.
+ऑस्टियोपैथी (Osteopathy) स्वास्थ्य-संरक्षण की एक मैनुअल तकनीक है जो मांशपेशियों एवं कंकालतंत्र की भूमिका पर जोर देती है। इसकी अप्रोच होलिस्टिक होती है, जिसमें शारीरिक, मानसिक, इमोशनल और आध्यात्मिक हर पहलू को शामिल किया जाता है। ऑस्टियोपैथ मरीज के मसल्स, जोड़ों, कनेक्टिव टिश्यू और लिगामंट्स के जरिए शरीर में एनर्जी के प्रवाह को सामान्य करने की कोशिश की जाती है। इससे शरीर के स्केलेटल, नर्वस रेस्पिरेटरी और इम्यून सिस्टम पर | Osteopatía ¿Qué es la Osteopatía? La osteopatía es una terapia manual enfocada a restablecer las superficies de deslizamiento del cuerpo y sus sistemas de sostén y suspensión, formado por tejido conjuntivo, con el fin de darle movilidad, flexibilidad y elasticidad, procurando adaptarse a las condiciones anatómicas y fisiológicas de cada nivel como son: el sistema musculoesquelético, visceral y sacrocraneal.CONSULTAR TARIFAS Una vez valorado el sistema o los sistemas afectados se sigue un orden de tratamiento desde lo más agudo hasta lo más crónico y partiendo de los sistemas de compensación (cintura pélvica y escapular) se va de las palancas más fuertes a las menos resistentes, hasta llegar al síntoma (articulación, órgano, fascia, etc.). Previo al tratamiento, el osteópata debe conocer la biomecánica, fisiología articular y orgánica que le permitirán conocer el funcionamiento fisiológico para valorar el esquema de lesión o sentido de libertad de movimiento restringido, pasando al tratamiento después de una exhaustiva exploración física que nos ayude a
 
-### test_query343 · negative_test_query343_00004 · PARTIAL
+### test_query1282 · negative_test_query1282_00000 · PARTIAL
 
-Windows 282791 / 464372 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5184 passage 0
+Windows 294024 / 1412197 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 39991 passage 2
 
-A 66-foot chain is the width of an acre rectangle one furlong long, with different land-use history.
+Shared holistic manual practice and attempts to restore tissue function.
 
 Evaluation | Training
 ---|---
-गुंटर्स जरीब (सर्वेक्षकों की जरीब) - 66 फ़ीट लम्बाई वाली जरीब, मुख्यतः सर्वेक्षण और रकबा नापने के काम आती है। एक जरीब चौड़ा और 10 जरीब लम्बा खेत 1 एकड़ होता है। | to the length of the furrow in one acre of a ploughed open field (a medieval communal field which was divided into strips). The system of long furrows arose because turning a team of oxen pulling a heavy plough was difficult. This offset the drainage advantages of short furrows and meant furrows were made as long as possible. An acre is an area that is one furlong long and one chain (66 feet or 22 yards) wide. For this reason, the furlong was once also called an acre&#x27;s length, though in modern usage an area of one acre can be of any shape. The term furlong, or shot, was also used to describe a grouping of adjacent strips within an open field. Among the early Anglo-Saxons, the rod was the fundamental unit of land measurement. A furlong was forty rods, an acre four by 40 rods, or four rods by one furlong. and thus 160 square rods. At the time, the Saxons used the North German foot, which was 10 percent longer than the foot of today. When England changed to the shorter foot in the late 13th century, rods and furlongs remained unchanged, since property boundaries were already
+ऑस्टियोपैथी (Osteopathy) स्वास्थ्य-संरक्षण की एक मैनुअल तकनीक है जो मांशपेशियों एवं कंकालतंत्र की भूमिका पर जोर देती है। इसकी अप्रोच होलिस्टिक होती है, जिसमें शारीरिक, मानसिक, इमोशनल और आध्यात्मिक हर पहलू को शामिल किया जाता है। ऑस्टियोपैथ मरीज के मसल्स, जोड़ों, कनेक्टिव टिश्यू और लिगामंट्स के जरिए शरीर में एनर्जी के प्रवाह को सामान्य करने की कोशिश की जाती है। इससे शरीर के स्केलेटल, नर्वस रेस्पिरेटरी और इम्यून सिस्टम पर | Die Osteopathie ist eine ganzheitliche, sanfte und rein manuelle Therapieform. Sie behandelt Bewegungsstörungen, um die Eigendynamik aller Gewebestrukturen wiederherzustellen und die Selbstheilung anzuregen. Bei der Behandlung werden mit Hilfe der Hände Funktionsstörungen erkannt und beseitigt. Der Körper wird sich dann mit einer verbesserten inneren Beweglichkeit bei der Heilung selbst überlassen. Dies sorgt dafür, dass der Körper sein Gleichgewicht wiederfindet und Dysfunktionen ausgleichen kann. Die Osteopathie setzt optimalerweise schon bei reinen Funktionsstörungen, wie z.B. Wirbelblockierungen an, die noch zu keinen strukturellen Veränderungen am Körper, wie sie zum Beispiel im Röntgenbild zu sehen wären, geführt haben. Wenn bereits strukturelle Veränderungen wie Athrosen bestehen, kann die Osteopathie unterstützend eingesetzt werden. In der Humanmedizin hat die Osteopathie eine bereits mehr als hundertjährige Tradition und wurde in den USA von dem Arzt Dr. Andrew Taylor Still (1828–1917) begründet. Die Anwendung der Osteopathie in der Tiermedizin ist dem
 
-### test_query343 · negative_test_query343_00004 · PARTIAL
+### test_query1282 · negative_test_query1282_00000 · PARTIAL
 
-Windows 282791 / 399715 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2002 passage 0
+Windows 294024 / 1364406 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 24292 passage 4
 
-Survey chain is 66 feet and one by ten chains is an acre, with other unit history.
+Shared hands-on holistic treatment and tissue manipulation, with distinct other therapies.
 
 Evaluation | Training
 ---|---
-गुंटर्स जरीब (सर्वेक्षकों की जरीब) - 66 फ़ीट लम्बाई वाली जरीब, मुख्यतः सर्वेक्षण और रकबा नापने के काम आती है। एक जरीब चौड़ा और 10 जरीब लम्बा खेत 1 एकड़ होता है। | A chain (ch) is a unit of length. It measures 66 feet, or 22 yards, or 100 links, or 4 rods (20.1168 m). There are 10 chains in a furlong, and 80 chains in one statute mile. An acre is the area of 10 square chains (that is, an area of one chain by one furlong). The chain has been used for several centuries in Britain and in some other countries influenced by British practice. By extension, chainage (running distance) is the distance along a curved or straight survey line from a fixed commencing point, as given by an odometer. Origin The chain was commonly used with the mile to indicate land distances and in particular in surveying land for legal and commercial purposes. Starting in the 19th century, the chain was used as a subdivision with the mile to show distances between railway stations, tunnels and bridges. In medieval times, local measures were commonly used, and many units were adopted that gave manageable units; for example the distance from London to York could be quoted in inches, but the resulting huge number would be unmemorable. The locally used units were often
+ऑस्टियोपैथी (Osteopathy) स्वास्थ्य-संरक्षण की एक मैनुअल तकनीक है जो मांशपेशियों एवं कंकालतंत्र की भूमिका पर जोर देती है। इसकी अप्रोच होलिस्टिक होती है, जिसमें शारीरिक, मानसिक, इमोशनल और आध्यात्मिक हर पहलू को शामिल किया जाता है। ऑस्टियोपैथ मरीज के मसल्स, जोड़ों, कनेक्टिव टिश्यू और लिगामंट्स के जरिए शरीर में एनर्जी के प्रवाह को सामान्य करने की कोशिश की जाती है। इससे शरीर के स्केलेटल, नर्वस रेस्पिरेटरी और इम्यून सिस्टम पर | Die Osteopathie ist eine sanfte manuelle Therapie, die den Körper ganzheitlich betrachtet und so die Ursachen von Funktions- und Bewegungsstörungen auffindbar und behandelbar macht. In unserer Naturheilpraxis ertastet der Heilpraktiker Wilfred Palandt mit den Händen Störungen im Gewebe, löst diese und ermöglicht dem Körper damit, seine Selbstheilungskräfte zu aktivieren. Der Ferne Osten weiß seit Jahrtausenden, was wir im Westen erst langsam entdecken: wie eng körperliches und seelisches Wohlbefinden mit Bewegung verbunden ist. Sandra Filippi arbeitet mit den Prinzipien von Yin-Yang, den fünf Elementen der Traditionellen Chinesischen Medizin – und mit einem sechsten Sinn für Spaß! Ganzheitliches Personal Training und Coaching · bodyART® Training · Yoga · Reiki. Mehr dazu erfahren Sie hier. Mehr dazu erfahren Sie hier. Es kann eingesetzt werden bei Angstzuständen, Phobien, Panikstörungen posttraumatische Belastungsstörungen, psychosomatischen Störungen, Stress, Burn-out, aktuellen Belastungen sowie zur Unterstützung bei chronischen Krankheiten und Bewältigung
 
-### test_query343 · negative_test_query343_00005 · PARTIAL
+### test_query1282 · negative_test_query1282_00000 · PARTIAL
 
-Windows 282792 / 421478 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2915 passage 1
+Windows 294024 / 1338968 · Qwen rank 5 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 17152 passage 12
 
-Ramsden engineer&#x27;s chain is 100 feet with 100 links, with tags versus historical use.
+Shared hands-only holistic osteopathy and treatment focused on structural function.
 
 Evaluation | Training
 ---|---
-रैम्स्डेन जरीब या इंजीनियर्स जरीब - 100 फ़ीट लम्बाई वाली, प्रत्येक कड़ी 1 फ़ुट की; हर दस कड़ी के बाद एक फूल का टैग लगा होता है जिस पर दहाइयों का उल्लेख होता है। | ors sometimes used a longer chain of 100 feet (30.48 m), also of 100 links, known as the engineer&#x27;s chain or Ramsden&#x27;s chain. The first such was constructed by Jesse Ramsden for the measurement of the Hounslow baseline at the start of the Anglo-French Survey (1784–1790). The term chain in this case usually refers to the measuring instrument rather than a unit of length; the distances measured with such an instrument are normally measured in feet (and usually decimal fractions of a foot, not
+ऑस्टियोपैथी (Osteopathy) स्वास्थ्य-संरक्षण की एक मैनुअल तकनीक है जो मांशपेशियों एवं कंकालतंत्र की भूमिका पर जोर देती है। इसकी अप्रोच होलिस्टिक होती है, जिसमें शारीरिक, मानसिक, इमोशनल और आध्यात्मिक हर पहलू को शामिल किया जाता है। ऑस्टियोपैथ मरीज के मसल्स, जोड़ों, कनेक्टिव टिश्यू और लिगामंट्स के जरिए शरीर में एनर्जी के प्रवाह को सामान्य करने की कोशिश की जाती है। इससे शरीर के स्केलेटल, नर्वस रेस्पिरेटरी और इम्यून सिस्टम पर | OSTEOPATHIE Die Lehre der Osteopathie sieht den Menschen als Kontinuum und betrachtet ihn in seiner Gesamtheit. Das Ziel ist es, im Körper aufgetretene Funktionsstörungen zu erkennen und zu behandeln. Die Therapie wird ausschließlich mit den Händen und ohne Hilfsmittel durchgeführt. Auf der Suche nach den Ursachen der Beschwerden im menschlichen Körper stehen Strukturstörungen und die daraus resultierenden Fehlfunktionen im Vordergrund, die es aufzuspüren und zu behandeln gilt. Aus Sicht der Osteopathie werden demzufolge keine Krankheiten im eigentlichen Sinne, sondern Bewegungsstörungen im Körper behandelt. Diese können sich an einer anderen Stelle des Körpers durch Beschwerden zeigen. In ruhiger Atmosphäre findet das ausführliche Erstgespräch statt, in dem auch Bild- und Laborbefunde besprochen werden können. Nach der Untersuchung Ihres Körpers von Kopf bis Fuß werden die gefundenen Struktur- bzw. Bewegungsstörungen behandelt. Je nach Schweregrad Ihrer Beschwerden und unter Berücksichtigung der Selbstregulation Ihres Körpers werden mögliche weitere
 
-### test_query344 · negative_test_query344_00000 · PARTIAL
+### test_query1282 · negative_test_query1282_00002 · PARTIAL
 
-Windows 282795 / 1028478 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 6350 passage 9
+Windows 294027 / 1338968 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 17152 passage 12
 
-Kanshi Ram founded BSP in 1984 to represent Bahujans, with differing other organizations and demographics.
+Shared manual treatment, full patient history, and addressing underlying dysfunction.
 
 Evaluation | Training
 ---|---
-कांशीराम (15 मार्च 1934 – 9 अक्टूबर 2006) भारतीय राजनीतिज्ञ और समाज सुधारक थे। उन्होंने भारतीय वर्ण व्यवस्था में बहुजनों के राजनीतिक एकीकरण तथा उत्थान के लिए कार्य किया। इसके अन्त में उन्होंने दलित शोषित संघर्ष समिति (डीएसएसएसएस), 1971 में अखिल भारतीय पिछड़ा और अल्पसंख्यक समुदायों कर्मचारी महासंघ (बामसेफ) और 1984 में बहुजन समाज पार्टी (बसपा) की स्थापना की। | The Bahujan Samaj Party (BSP) is a national level political party in India that was formed to represent Bahujans (literally means &quot;community in majority&quot;), referring to Scheduled Castes, Scheduled Tribes, and Other Backward Classes (OBC), along with religious minorities. According to Kanshi Ram, when he founded the party in 1984, the Bahujans comprised 85 percent of India&#x27;s population, but were divided into 6,000 different castes. The party claims to be inspired by the philosophy of Gautama Buddha, B. R. Ambedkar, Mahatma Jyotiba Phule, Narayana Guru, and Chhatrapati Shahuji Maharaj.
+इस पैथी में शरीर की क्रियाशीलता बढ़ाने और दर्द से राहत दिलाने के लिए मैनुअल तकनीकों का इस्तेमाल किया जाता है। इसके एक्सपर्ट मुख्य रूप से बीमारियों से बचाव का काम करते हैं और इलाज में मरीज के बेहतर इलाज के निए एलोपैथी एक्सपर्ट्स के साथ मिलकर काम करते हैं। इसमें लैबोरेटरी जांच के आधार पर सीधे दवा देने के बजाय मरीज की पूरी हिस्ट्री को जानकर समस्या को जड़ से खत्म करने की कोशिश की जाती है। | OSTEOPATHIE Die Lehre der Osteopathie sieht den Menschen als Kontinuum und betrachtet ihn in seiner Gesamtheit. Das Ziel ist es, im Körper aufgetretene Funktionsstörungen zu erkennen und zu behandeln. Die Therapie wird ausschließlich mit den Händen und ohne Hilfsmittel durchgeführt. Auf der Suche nach den Ursachen der Beschwerden im menschlichen Körper stehen Strukturstörungen und die daraus resultierenden Fehlfunktionen im Vordergrund, die es aufzuspüren und zu behandeln gilt. Aus Sicht der Osteopathie werden demzufolge keine Krankheiten im eigentlichen Sinne, sondern Bewegungsstörungen im Körper behandelt. Diese können sich an einer anderen Stelle des Körpers durch Beschwerden zeigen. In ruhiger Atmosphäre findet das ausführliche Erstgespräch statt, in dem auch Bild- und Laborbefunde besprochen werden können. Nach der Untersuchung Ihres Körpers von Kopf bis Fuß werden die gefundenen Struktur- bzw. Bewegungsstörungen behandelt. Je nach Schweregrad Ihrer Beschwerden und unter Berücksichtigung der Selbstregulation Ihres Körpers werden mögliche weitere
 
-### test_query344 · negative_test_query344_00003 · PARTIAL
+### test_query1282 · negative_test_query1282_00003 · PARTIAL
 
-Windows 282801 / 1028478 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 6350 passage 9
+Windows 294028 / 1375919 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 27722 passage 11
 
-BSP founder and year and representation of Dalits and backward groups shared, with different election and ideology details.
+Shared osteopathic practice for neck pain, tennis elbow, digestive issues, headache and sports injuries.
 
 Evaluation | Training
 ---|---
-इसके बाद कांशीराम साहब ने 1981 में एक और सामाजिक संगठन बनाया, जिसे दलित शोषित समाज संघर्ष समिति (डीएसएसएस,DSSS या DS4) के नाम से जाना जाता है. उन्होंने दलित वोट को इकठ्ठा करने की अपनी कोशिश शुरू की और 1984 में उन्होंने बहुजन समाज पार्टी (बसपा) की स्थापना की. उन्होंने अपना पहला चुनाव 1984 में छत्तीसगढ़ की जांजगीर-चांपा सीट से लड़ा था, बीएसपी को उत्तर प्रदेश में सफलता मिली, शुरू में दलितों और अन्य पिछड़े वर्गों के बीच विभाजन को पाटने के | The Bahujan Samaj Party (BSP) is a national level political party in India that was formed to represent Bahujans (literally means &quot;community in majority&quot;), referring to Scheduled Castes, Scheduled Tribes, and Other Backward Classes (OBC), along with religious minorities. According to Kanshi Ram, when he founded the party in 1984, the Bahujans comprised 85 percent of India&#x27;s population, but were divided into 6,000 different castes. The party claims to be inspired by the philosophy of Gautama Buddha, B. R. Ambedkar, Mahatma Jyotiba Phule, Narayana Guru, and Chhatrapati Shahuji Maharaj.
+आर्थराइटिस के दर्द, डिस्क की समस्याओं, कंधों में जकड़न, सिर दर्द, कूल्हे, गर्दन और जोड़ों के दर्द, मसल्स में खिंचाव, स्पोर्ट्स इंजरी, साइटिका, टेनिस एल्बो, तनाव, सांस की समस्याओं, प्रेग्नंसी से जुड़ी दिक्कतों, डाइजेस्टिव प्रॉब्लम आदि में ऑस्टियोपैथी फायदेमंद साबित होती है। | ncerner les os, articulations, muscles, nerfs, ainsi que les troubles digestifs, ORL, psychologiques… pour les nourrissons, les enfants, les adolescents, les adultes, les femmes enceintes, les seniors…. Il est important de souligner que l&#x27;ostéopathie n&#x27;est pas en mesure de tout soigner. Elle traite les personnes souffrant de lumbago, de torticolis, d&#x27;épicondylite, d&#x27;entorses ou autres… En revanche, elle ne soigne pas les fractures ni ne fait pas disparaître l&#x27;arthrose ! Elle peut prendre un grand nombre de troubles digestifs comme les reflux gastro-œsophagiens, hernies hiatales, troubles de la digestion, ballonnements, colites, constipation… C&#x27;est une pratique générale qui permet de prendre en charge des motifs de consultation très variés : céphalées, vertiges, cervicalgies… C&#x27;est un outil supplémentaire au traitement global du corps… Elle est particulièrement indiquée pour corriger les conséquences des chutes et traumatismes mais aussi pour préparer une épreuve et permettre une récupération optimale après l’effort chez le sportif…
 
-### test_query345 · negative_test_query345_00007 · PARTIAL
+### test_query1282 · negative_test_query1282_00003 · PARTIAL
 
-Windows 282827 / 420306 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2855 passage 15
+Windows 294028 / 949202 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 1554 passage 7
 
-Moral intent matters for good and bad actions or karma, with different philosophical claims about consequences.
+Shared claims about osteopathy for joint or musculoskeletal pain, injuries and stress.
 
 Evaluation | Training
 ---|---
-के लिए उसके परिणामों पर ध्यान देना आवश्यक नहीं समझते। कोई कर्म इसलिए शुभ या अशुभ नहीं बन जाता कि उसके परिणाम एक या दूसरी कोटि के हैं। या किसी कार्य के समस्त परिणामों की पूर्वकल्पना वैसी ही कठिन है जैसा कि उनपर नियंत्रण कर सकना। कर्म की अच्छाई बुराई उसकी प्रेरणा (मोटिव) से निर्धारित होती है। जिस कर्म के मूल में शुभ प्रेरणा है वह सत् कर्म है, अशुभ प्रेरणा में जन्म लेनेवाला कर्म असत् कर्म या पाप है। कांटे का कथन है कि शुभ | ism nor that everything that happens to a person is caused by Karma. A central aspect of Buddhist theory of karma is that intent (cetanā) matters and essential to bring about a consequence or phala &quot;fruit&quot; or vipāka &quot;result&quot;. However, good or bad karma accumulates even if there is no physical action, and just having ill or good thoughts create karmic seeds; thus, actions of body, speech or mind all lead to karmic seeds. In the Buddhist traditions, life aspects affected by the law of karma in past and current births of a being include form of rebirth, realm of rebirth, social class, character and major circumstances of a lifetime. It operates like the laws of physics, without external intervention, on every being in all six realms of existence including human beings and gods. A notable aspect of the karma theory in Buddhism is merit transfer. A person accumulates merit not only through intentions and ethical living, but also is able to gain merit from others by exchanging goods and services, such as through dāna (charity to monks or nuns). Further, a person can transfer one&#x27;s
+आर्थराइटिस के दर्द, डिस्क की समस्याओं, कंधों में जकड़न, सिर दर्द, कूल्हे, गर्दन और जोड़ों के दर्द, मसल्स में खिंचाव, स्पोर्ट्स इंजरी, साइटिका, टेनिस एल्बो, तनाव, सांस की समस्याओं, प्रेग्नंसी से जुड़ी दिक्कतों, डाइजेस्टिव प्रॉब्लम आदि में ऑस्टियोपैथी फायदेमंद साबित होती है। | et en minéraux. Allez-voir un ostéopathe pour vos douleurs Dans de nombreux cas, il est possible qu’une personne présente des douleurs inhabituelles. Que ce soit au dos, aux articulations, à la cheville ou encore aux genoux, les localisations sont nombreuses et il en de même pour les causes. Si de nombreuses personnes ont tendance à se tourner vers les médicaments pour soulager ces douleurs temporairement, d’autres préfèrent des solutions durables et efficaces. Parmi elles, on peut citer l’ostéopathie. Outre les douleurs physiques, l’ostéopathie peut être très bénéfique en cas de stress, d’anxiété ou de problèmes affectifs. De plus, l’un des atouts les plus importants de cette pratique est le fait qu’elle soit capable de guérir d’anciennes blessures mal soignées.
 
-### test_query345 · negative_test_query345_00007 · PARTIAL
+### test_query1282 · negative_test_query1282_00003 · PARTIAL
 
-Windows 282827 / 562748 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14337 passage 13
+Windows 294028 / 1058518 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8648 passage 13
 
-Intention governs the ethical nature of acts, with karma and rebirth versus consequences and Kant.
+Shared osteopathic consultations for headache, joint, shoulder and disc pain, sciatica, digestion and stress.
 
 Evaluation | Training
 ---|---
-के लिए उसके परिणामों पर ध्यान देना आवश्यक नहीं समझते। कोई कर्म इसलिए शुभ या अशुभ नहीं बन जाता कि उसके परिणाम एक या दूसरी कोटि के हैं। या किसी कार्य के समस्त परिणामों की पूर्वकल्पना वैसी ही कठिन है जैसा कि उनपर नियंत्रण कर सकना। कर्म की अच्छाई बुराई उसकी प्रेरणा (मोटिव) से निर्धारित होती है। जिस कर्म के मूल में शुभ प्रेरणा है वह सत् कर्म है, अशुभ प्रेरणा में जन्म लेनेवाला कर्म असत् कर्म या पाप है। कांटे का कथन है कि शुभ | e or in a subsequent rebirth. The existence of Karma is a core belief in Buddhism, as with all major Indian religions, it implies neither fatalism nor that everything that happens to a person is caused by Karma. A central aspect of Buddhist theory of karma is that intent (cetanā) matters and essential to bring about a consequence or phala &quot;fruit&quot; or vipāka
+आर्थराइटिस के दर्द, डिस्क की समस्याओं, कंधों में जकड़न, सिर दर्द, कूल्हे, गर्दन और जोड़ों के दर्द, मसल्स में खिंचाव, स्पोर्ट्स इंजरी, साइटिका, टेनिस एल्बो, तनाव, सांस की समस्याओं, प्रेग्नंसी से जुड़ी दिक्कतों, डाइजेस्टिव प्रॉब्लम आदि में ऑस्टियोपैथी फायदेमंद साबित होती है। | Schön, dass Sie sich für eine osteopathische Behandlung interessieren und den Weg zu mir gefunden haben. Als Osteopath (B.Sc. Ost.), Heilpraktiker und Physiotherapeut arbeite ich seit über zwei Jahrzehnten mit dem menschlichen Körper und dessen Fähigkeiten, aber auch seinen Schwächen und Beschwerden. Den einzelnen Menschen in seiner Ganzheit zu erfassen und zu behandeln ist meine tagtägliche Motivation. Die Osteopathie als ganzheitliche, manuelle Betrachtung, bietet die Möglichkeit diverse Symptome und Beschwerden, zumeist auf sanfte Art zu behandeln. Zu den Beschwerden mit denen Menschen zu mir als Osteopath kommen, zählen unter anderem: • Kopfschmerzen, Migräne • Gelenkbeschwerden • Schulterschmerzen • Schmerzen im Bewegungsapparat • Schwindel • Tinnitus (Ohrgeräusche) • Magen-Darm-Probleme • Miktionsprobleme • Menstruationsbeschwerden • Rückenschmerzen, Bandscheibenvorfall • Ischiasschmerz (Hexenschuss) • Stress und Unruhe So unterschiedlich die einzelnen Menschen sind, so vielfältig sind auch die möglichen Techniken, mit welchen sie
 
-### test_query346 · negative_test_query346_00000 · PARTIAL
+### test_query1282 · negative_test_query1282_00003 · PARTIAL
 
-Windows 282829 / 733517 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 5306 passage 3
+Windows 294028 / 1414916 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 40898 passage 0
 
-Ceylon cinnamon is evergreen Lauraceae bark from Sri Lanka, with broader uses and geography in Hindi.
+Shared osteopathy for shoulder and neck pain, sciatica and pelvic discomfort.
 
 Evaluation | Training
 ---|---
-गरम मसालों और औषधि के रूप में प्रयुक्त दालचीनी सिन्नेमोमम ज़ाइलैनिकम ब्राइन. (Cinnamomum zeylanicum Breyn.) नामक पेड़ की छाल का नाम है जिसे अंग्रेजी में &#x27;कैशिया बार्क&#x27; का वृक्ष कहा जाता है,। यह सदाबहार पेड़ लौरेसिई वंश की अन्य प्रमुख प्रजातियों के पेड़ों के समान श्रीलंका, भारत, पूर्वी द्वीप तथा चीन इत्यादि देशों में साधारणतया सुलभ है। इस प्रजाति की अन्य जातियों, यथा सी. ऑब्ट्यूसिफ़ोलियम नीस, भेद कैसिया पी. एवं ई. तथा भेद लौरिरी पी. एंव ई. (C. | Cinnamomum verum, called true cinnamon tree or Ceylon cinnamon tree is a small evergreen tree belonging to the family Lauraceae, native to Sri Lanka. Among other species, its inner bark is used to make cinnamon.
+आर्थराइटिस के दर्द, डिस्क की समस्याओं, कंधों में जकड़न, सिर दर्द, कूल्हे, गर्दन और जोड़ों के दर्द, मसल्स में खिंचाव, स्पोर्ट्स इंजरी, साइटिका, टेनिस एल्बो, तनाव, सांस की समस्याओं, प्रेग्नंसी से जुड़ी दिक्कतों, डाइजेस्टिव प्रॉब्लम आदि में ऑस्टियोपैथी फायदेमंद साबित होती है। | nner, but on a large scale, osteopathic treatments can help you deal with simple things like lower back pain, shoulder, neck and back pain. It can even help you with pelvic girdle pain and sciatica. Of course, you can consult them for disorders like insomnia, swelling, fatigue and high blood pressure.A lot of techniques have been discovered by practitioners that can directly attack at the root of the problem which simple medication cannot solve, all by itself. And, many times you are not sure of what medication to prescribe when the root of the problem is not known. Where do osteopathic treatments fit?
 
-### test_query346 · negative_test_query346_00000 · DIFFERENT
+### test_query1282 · negative_test_query1282_00003 · PARTIAL
 
-Windows 282829 / 733518 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 5306 passage 4
+Windows 294028 / 1178098 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 9168 passage 4
 
-Cinnamomum zeylanicum and Cinnamomum cassia are distinct main species despite similar spice use.
+Shared claims about sciatica, shoulder and joint pain, digestive complaints, headache, and tennis elbow.
 
 Evaluation | Training
 ---|---
-गरम मसालों और औषधि के रूप में प्रयुक्त दालचीनी सिन्नेमोमम ज़ाइलैनिकम ब्राइन. (Cinnamomum zeylanicum Breyn.) नामक पेड़ की छाल का नाम है जिसे अंग्रेजी में &#x27;कैशिया बार्क&#x27; का वृक्ष कहा जाता है,। यह सदाबहार पेड़ लौरेसिई वंश की अन्य प्रमुख प्रजातियों के पेड़ों के समान श्रीलंका, भारत, पूर्वी द्वीप तथा चीन इत्यादि देशों में साधारणतया सुलभ है। इस प्रजाति की अन्य जातियों, यथा सी. ऑब्ट्यूसिफ़ोलियम नीस, भेद कैसिया पी. एवं ई. तथा भेद लौरिरी पी. एंव ई. (C. | Cinnamomum cassia, called Chinese cassia or Chinese cinnamon, is an evergreen tree originating in southern China, and widely cultivated there and elsewhere in southern and eastern Asia (India, Indonesia, Laos, Malaysia, Taiwan, Thailand, and Vietnam). It is one of several species of &quot;Cinnamomum&quot; used primarily for their aromatic bark, which is used as a spice. In the United States, Chinese cassia is the most common type of cinnamon used. The buds are also used as a spice, especially in India, and were once used by the ancient Romans.
+आर्थराइटिस के दर्द, डिस्क की समस्याओं, कंधों में जकड़न, सिर दर्द, कूल्हे, गर्दन और जोड़ों के दर्द, मसल्स में खिंचाव, स्पोर्ट्स इंजरी, साइटिका, टेनिस एल्बो, तनाव, सांस की समस्याओं, प्रेग्नंसी से जुड़ी दिक्कतों, डाइजेस्टिव प्रॉब्लम आदि में ऑस्टियोपैथी फायदेमंद साबित होती है। | Osteopatia jest skuteczną metodą na pozbycie się dolegliwości bólowych ciała (również pourazowych) np. rwy kulszowej, zespołu bolesnego barku, zespołów bólowych kręgosłupa i stawów obwodowych. Skuteczna terapia może zniwelować między innymi: • Czynnościowe zaburzenia narządów i układów ciała np. zaparcia, refluks żołądkowy, zespół jelita drażliwego, przepuklina ślizgowa rozworu przełykowego. • Wady postawy • Migreny i bóle głowy • Stany pooperacyjne np. endoprotezo plastyka • Zespoły przeciążeniowe np. łokieć tenisisty • Zespoły bólowe kręgosłupa oraz kończyn górnych i dolnych - terapia manualna Terapia polega na „wprowadzaniu ruchu” w zablokowany staw, co powoduje zwiększenie zakresu ruchu w jego obrębie oraz zmniejszenie dolegliwości bólowych. Terapia manualna to manipulacje i mobilizacje, techniki HVT itd. - techniki terapeutyczne na tkanki miękkie Podczas zabiegu odnajdywane są dysfunkcje w obrębie tkanek miękkich i usuwane. To między innymi masaż tkanek głębokich, terapia punktów spustowych itd.
 
-### test_query346 · negative_test_query346_00007 · PARTIAL
+### test_query1282 · negative_test_query1282_00004 · PARTIAL
 
-Windows 282842 / 473896 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5757 passage 3
+Windows 294030 / 1071666 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 9682 passage 4
 
-Arab overland spice routes into Alexandria and Venice monopoly shared, with distinct disruptions and trade details.
+Shared repositioning fractured bone with plates, screws or pins and applying a cast.
 
 Evaluation | Training
 ---|---
-अरब व्यापारियों सिकन्दरिया थलचर व्यापार मार्गों के माध्यम से मसाला, मिस्र में लाया जहां यह इटली से वेनिस के व्यापारी जो यूरोप में मसाले के व्यापार पर एकाधिकार आयोजित द्वारा खरीदा गया था। Mamluk सुल्तानों और तुर्क साम्राज्य जैसे अन्य भूमध्य शक्तियों की वृद्धि से इस व्यापार के विघटन, कई कारक है कि नेतृत्व यूरोपीय और अधिक व्यापक रूप से एशिया के लिए अन्य मार्गों के लिए खोज करने के लिए किया गया था। पुर्तगाली व्यापारियों के | , the Middle East, and the east coast of Africa. Arab merchants facilitated the routes through the Middle East and India. This resulted in the Egyptian port city of Alexandria being the main trading center for spices. The most important discovery prior to the European spice trade were the monsoon winds (40 CE). Sailing from Eastern spice cultivators to Western European consumers gradually replaced the land-locked spice routes once facilitated by the Middle East Arab caravans. Middle Ages Spices were among the most demanded and expensive products available in Europe in the Middle Ages, the most common being black pepper, cinnamon (and the cheaper alternative cassia), cumin, nutmeg, ginger and cloves. Given medieval medicine&#x27;s main theory of humorism, spices and herbs were indispensable to balance &quot;humors&quot; in food, a daily basis for good health at a time of recurrent pandemics. Spices were all imported from plantations in Asia and Africa, which made them expensive. From the 8th until the 15th century, the Republic of Venice had the monopoly on spice trade with the Middle East,
+इसी प्रकार की वस्तुओं से स्थिरीकरण किया जाता था, किंतु अब प्लास्टर ऑव पेरिस का उपयोग किया जाता है, जो पानी में सानकर छोप देने पर पत्थर के समान कड़ा हो जाता है। आवश्यक होने पर शस्त्रकर्म करके धातु की पट्टी और पेंचों द्वारा या अस्थि की कील बनाकर टूटे अस्थिभागों को जोड़ा जाता है और तब अंग पर प्लास्टर चढ़ा दिया जाता है। | dormido durante la cirugía. Se administra por vía intravenosa (aguja colocada en la vena) en la mano o el brazo. En algunos casos, se puede utilizar anestesia intradural o, con menor frecuencia, un bloqueo local para dormir sólo el área donde se realizará la cirugía. El método dependerá del lugar de la fractura y de la duración del procedimiento. Descripción del procedimiento Cada cirugía ORIF es distinta según el lugar y el tipo de fractura. En general, se suele colocar una sonda de respiración para ayudarlo a respirar mientras está dormido. Luego, el cirujano lavará la piel con un antiséptico y realizará una incisión. A continuación, se colocará el hueso fracturado en su lugar. Se fijará una placa con tornillos, un alfiler o una varilla que atraviesa el hueso para mantener unidas las partes fracturadas. Se cerrará la incisión con grapas o puntos de sutura. Luego se colocará una venda o un yeso.
 
-### test_query346 · negative_test_query346_00007 · PARTIAL
+### test_query1283 · negative_test_query1283_00005 · PARTIAL
 
-Windows 282842 / 932739 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 788 passage 4
+Windows 294049 / 471364 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5599 passage 10
 
-Muslim sellers and Italian intermediaries dominated trade, motivating Portuguese alternate routes, with conflicting routes and different details.
+Shared Buddhist no-self doctrine and its contrast with teachings affirming an enduring self.
 
 Evaluation | Training
 ---|---
-अरब व्यापारियों सिकन्दरिया थलचर व्यापार मार्गों के माध्यम से मसाला, मिस्र में लाया जहां यह इटली से वेनिस के व्यापारी जो यूरोप में मसाले के व्यापार पर एकाधिकार आयोजित द्वारा खरीदा गया था। Mamluk सुल्तानों और तुर्क साम्राज्य जैसे अन्य भूमध्य शक्तियों की वृद्धि से इस व्यापार के विघटन, कई कारक है कि नेतृत्व यूरोपीय और अधिक व्यापक रूप से एशिया के लिए अन्य मार्गों के लिए खोज करने के लिए किया गया था। पुर्तगाली व्यापारियों के | com as fortunas que poderiam ser ganhas com a venda de produtos orientais na Europa. Os bens de luxo como especiarias, açúcar e seda - raramente encontrados na Europa antes das Cruzadas - eram muito requisitados pelos europeus. Durante séculos, navegantes muçulmanos haviam dominado as rotas marítimas para a Ásia. Eles vendiam produtos asiáticos para comerciantes italianos que então os vendiam para o resto da Europa. Este sistema beneficiava apenas os navegantes muçulmanos e os comerciantes italianos. Outros europeus, principalmente os portugueses, esperavam encontrar uma nova rota marítima para o Oriente que lhes permitisse engajar-se no comércio direto com os países asiáticos. 2. Interesses religiosos
+(2) बौद्धसंप्रदाय में नित्य आत्मा का घोर विरोध किया गया है और उन्होंने अपने मत को &quot;आनात्मवाद&quot; की संज्ञा दी है। परंतु गौड़पाद का कहना है कि एक आत्मा ही जाग्रत, स्वप्न और सुषुप्ति इन तीनों अवस्थाओं में अवस्थि रहकर भी शुद्धत: तुरीयावस्था (चतुर्थ अवस्था) में स्थित है, जहाँ वह न तो स्वयं किसी कारण से उत्पन्न है और न किसी कार्य को उत्पन्न करती है। आत्मा का यह नित्यत्व निश्चय ही बौद्धों की स्वीकार्य नहीं हो सकता। | &quot;Central to Buddhist soteriology is the doctrine of not-self (Pali: anattā, Sanskrit: anātman, the opposed doctrine of ātman is central to Brahmanical thought). Put very briefly, this is the [Buddhist] doctrine that human beings have no soul, no self, no unchanging essence.&quot;;[c] John C. Plott et al (2000), Global History of Philosophy: The Axial Age, Volume 1, Motilal Banarsidass, ISBN 978-8120801585, page 63, Quote: &quot;The Buddhist schools reject any Ātman concept. As we have already observed, this is the basic and ineradicable distinction between Hinduism and Buddhism&quot;;[d] Katie Javanaud (2013), [https://philosophynow.org/issues/97/Is_The_Buddhist_No-Self_Doctrine_Compatible_With_Pursuing_Nirvana Is The Buddhist &#x27;No-Self&#x27; Doctrine Compatible With Pursuing Nirvana?], Philosophy Now;[e] David Loy (1982), Enlightenment in Buddhism and Advaita Vedanta: Are Nirvana and Moksha the Same?, International Philosophical Quarterly, Volume 23, Issue 1, pages 65-74 The ignorance or misperception (avijjā) that anything is permanent or that there is self in
 
-### test_query347 · negative_test_query347_00000 · PARTIAL
+### test_query1283 · negative_test_query1283_00005 · PARTIAL
 
-Windows 282848 / 673745 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 6243 passage 6
+Windows 294049 / 402684 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2103 passage 11
 
-Both define solute as dissolved substance and solvent as dissolving medium, with distinct cases and examples.
+Shared Buddhist anātman rejecting an eternal soul, with distinct accounts of rebirth and Gaudapada.
 
 Evaluation | Training
 ---|---
-ं ही बनते हैं। अधिक घुला हुआ ठोस उससे कभी भी निकल कर अलग हो जा सकता है। घुलनेवाले पदार्थ को विलेय (solute) और घुलानेवाले पदार्थ को विलयाक (solvent) कहते हैं। जब गैसें या कोई ठोस किसी द्रव में घुलता है, तब द्रव को विलायक एवं गैस या ठोस को विलेय कहते हैं। जब एक द्रव दूसरे द्रव में घुलता है, तब अधिक मात्रावाले द्रव को विलायक और कम मात्रावाले द्रव को विलेय कहते हैं। | User: What is a solute? Give an example. 4. What is a solvent? What is the universal solvent? Assistant: 1. A solute is a substance that is dissolved in a solvent to form a solution. An example of a solute is sugar (sucrose) being dissolved in water to make a sugar solution. 2. A solvent is a substance in which a solute is dissolved to form a solution. Water is often referred to as the universal solvent because it has the ability to dissolve a wide range of substances.
+(2) बौद्धसंप्रदाय में नित्य आत्मा का घोर विरोध किया गया है और उन्होंने अपने मत को &quot;आनात्मवाद&quot; की संज्ञा दी है। परंतु गौड़पाद का कहना है कि एक आत्मा ही जाग्रत, स्वप्न और सुषुप्ति इन तीनों अवस्थाओं में अवस्थि रहकर भी शुद्धत: तुरीयावस्था (चतुर्थ अवस्था) में स्थित है, जहाँ वह न तो स्वयं किसी कारण से उत्पन्न है और न किसी कार्य को उत्पन्न करती है। आत्मा का यह नित्यत्व निश्चय ही बौद्धों की स्वीकार्य नहीं हो सकता। | six realms of existence, namely three good realms (heavenly, demi-god, human) and three evil realms (animal, hungry ghosts, hellish). Samsara ends if a person attains nirvana, the &quot;blowing out&quot; of the desires and the gaining of true insight into impermanence and non-self reality. Rebirth Rebirth refers to a process whereby beings go through a succession of lifetimes as one of many possible forms of sentient life, each running from conception to death. In Buddhist thought, this rebirth does not involve any soul, because of its doctrine of anattā (Sanskrit: anātman, no-self doctrine) which rejects the concepts of a permanent self or an unchanging, eternal soul, as it is called in Hinduism and Christianity. According to Buddhism there ultimately is no such thing as a self in any being or any essence in any thing.[a] [b] , Quote: &quot;(...) anatta is the doctrine of non-self, and is an exteme empiricist doctrine that holds that the notion of an unchanging permanent self is a fiction and has no reality. According to Buddhist doctrine, the individual person consists of five skandhas or
 
-### test_query347 · negative_test_query347_00003 · PARTIAL
+### test_query1283 · negative_test_query1283_00005 · PARTIAL
 
-Windows 282856 / 610165 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17700 passage 1
+Windows 294049 / 444441 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4098 passage 13
 
-Ammonia and hydrogen chloride react to a new substance, with product and aqueous chemistry in English.
+Shared the Buddhist rejection of a permanent self or soul.
 
 Evaluation | Training
 ---|---
-(1) दोनों के बीच में रासायनिक क्रिया होकर एक तीसरा पदार्थ बन सकता है, जैसे अमोनिया गैस और हाइड्रोजन क्लोराइड गैसों के मिलाने से होता है; | ide (HCl) and ammonia combine under several different conditions to form ammonium chloride, NH4Cl. In aqueous solution HCl behaves as hydrochloric acid and exists as hydronium and chloride ions. The following reactions illustrate the limitations of Arrhenius&#x27;s definition: # H3O+(aq) + Cl−(aq) + NH3 → Cl
+(2) बौद्धसंप्रदाय में नित्य आत्मा का घोर विरोध किया गया है और उन्होंने अपने मत को &quot;आनात्मवाद&quot; की संज्ञा दी है। परंतु गौड़पाद का कहना है कि एक आत्मा ही जाग्रत, स्वप्न और सुषुप्ति इन तीनों अवस्थाओं में अवस्थि रहकर भी शुद्धत: तुरीयावस्था (चतुर्थ अवस्था) में स्थित है, जहाँ वह न तो स्वयं किसी कारण से उत्पन्न है और न किसी कार्य को उत्पन्न करती है। आत्मा का यह नित्यत्व निश्चय ही बौद्धों की स्वीकार्य नहीं हो सकता। | g in itself. In Buddhism, dukkha is one of the three marks of existence, along with impermanence and anattā (non-self). Buddhism, like other major Indian religions, asserts that everything is impermanent (anicca), but, unlike them, also asserts that there is no permanent self or soul in living beings (anatt
 
-### test_query347 · negative_test_query347_00007 · PARTIAL
+### test_query1284 · negative_test_query1284_00007 · PARTIAL
 
-Windows 282864 / 624672 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 1098 passage 14
+Windows 294066 / 712172 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 2716 passage 7
 
-Cooling and saturation determine crystallization, with different solvents, impurities and growth details.
+Shared 2001 Christian proportion, Presbyterian predominance, and roughly 16 percent Roman Catholics.
 
 Evaluation | Training
 ---|---
-ंढा करने से अधिक मात्रा में विलेय पदार्थ के क्रिस्टल पृथक होकर शुद्ध रूप में प्राप्त होते हैं। अशुद्धियों की मात्रा कम रहने से संतृप्त विलयन नहीं बनता और ठंढा करने से क्रिस्टल नहीं निकलते हैं। | Assistant: If THCa is not crashing out of the pentane solution, there could be several reasons that might affect the crystallization process. To promote crystal growth, consider the following factors: 1. Concentration: Ensure that the concentration of the THCa in the pentane solution is high enough for the crystal growth to occur. A low concentration may prevent THCa from reaching the proper saturation point. Increase the concentrate/pentane ratio to promote crystallization. 2. Cooling rate: Gradually lowering the temperature is important for crystal formation, but if the cooling rate is too slow or too fast, it might impact the crystallization process. Slow cooling encourages larger crystals, while rapid cooling leads to smaller crystals. Experiment with different cooling rates to find the optimal conditions for crystal growth. 3. Cooling temperature: Cooling the solution down to 70°F might not be low enough for the THCa to crash out of the solution. Lower the final …
+2001 की जनगणना के अनुसार, स्कॉटलैंड के नागरिकों में 67% लोगों नें किसी-न-किसी चर्च के सदस्यों के रूप में खुद की पहचान की। जनसंख्या में 65% है ईसाई , ज्यादातर प्रेस्बीस्टेरियन, स्कॉटिश चर्च के सदस्यों और आबादी में केवल 16% रोमन कैथोलिक होने का दावा करते हैं। | Religion in Scotland includes all forms of religious organisation and practice. Christianity is the largest faith in Scotland. In the 2011 census, 53.8% of the Scottish population identified as Christian (declining from 65.1% in 2001) when asked: &quot;What religion, religious denomination or body do you belong to?&quot; . The Church of Scotland, a Presbyterian denomination often known as The Kirk, is recognised in law as the national church of Scotland. It is not an established church and is independent of state control. However, it is the largest religious grouping in Scotland, with 32.4% of the population according to the 2011 census. The other major Christian church is the Roman Catholic Church, the form of Christianity in Scotland prior to the Reformation, which accounted for 15.9% of the population and is especially important in West Central Scotland and the Highlands. Scotland&#x27;s third largest church is the Scottish Episcopal Church.
 
-### test_query349 · negative_test_query349_00000 · PARTIAL
+### test_query1286 · negative_test_query1286_00004 · PARTIAL
 
-Windows 282873 / 960319 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 2144 passage 9
+Windows 294082 / 1271272 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 1029 passage 13
 
-Addiction involves inability to stop and continued use despite health harms, with additional characterization in English.
+Shared positive formation enthalpy requiring energy and negative formation enthalpy releasing energy.
 
 Evaluation | Training
 ---|---
-शारीरिक व मानसिक दुष्प्रभावों के बावजूद सेवन बंद नही रखना या कोशिश करने के बावजूद सेवन बंद नही कर पाना। | and associated negative behaviors. In simple terms, this means people with addiction are unable to control their substance abuse because their desire to use has been replaced by a compulsive need for drugs or alcohol. This compulsion is one of the main characteristics of substance use disorder or addiction. Due to the fact that addiction has a large impact on a person’s brain, substance abuse is clearly not the result of poor morals or lack of self-control as suggested by certain schools of thought. Addiction not only negatively affects brain function but also threatens an individual’s physical and emotional health. Another classic characteristic of addiction is that a person will continue to abuse substances despite the serious consequences it is having on all aspects of their lives. What Is Intensive Outpatient Therapy?
+आवयव तत्वों से जिन यौगिकों के बनने में ऊष्मा क्षेपित होती है उन्हें उष्माक्षेपक यौगिक कहते हैं और जिन यौगिकों के बनने में ऊष्मा शोषित होती है उन्हें उष्माशोषक योगिक कहते हैं। अधिकतर यौगिक उष्माक्षेपक होते हैं, जैसे हाइड्रोजन, क्लोराइड, जल, हाइड्रोजन सलफ़ाइड, सलफर डाइऑक्साइड, कार्बन डाइऑक्साइड, लेड क्लोराइड आदि सब उष्माक्षेपक यौगिक हैं। उष्माशोषक यौगिकों के उदाहरण हाइड्रोजन आयोडाइड, कार्बन डाइसलफाइड, ऐसेटिलीन, | ra abaixo, sem a realização de trabalho nem variações de energia cinética e potencial, a energia liberada pela reação será dada por: (1) Onde: Q é a energia liberada pela combustão; Hp é a entalpia dos produtos da combustão; Hr é a entalpia dos reagentes da combustão. Se os reagentes são estáveis e a reação química ocorre em condições de temperatura e pressão constantes, esta variação de entalpias é denominada de entalpia de formação. As entalpias de formação podem ser positivas ou negativas. Substâncias com entalpia de formação positiva necessitam de energia para serem formadas - reações endotérmicas. Por outro lado, substâncias com entalpia de formação negativa liberam energia quando formadas - reações exotérmicas. Quando a reação química em questão é uma combustão completa, a temperatura e pressão constantes, a variação de entalpia é chamada de entalpia de combustão. Se os produtos da combustão contém água no estado líquido, a entalpia de combustão é chamada de Poder Calorífico Superior - PCS. Por outro lado, se a
 
-### test_query349 · negative_test_query349_00000 · PARTIAL
+### test_query1286 · negative_test_query1286_00004 · PARTIAL
 
-Windows 282873 / 1430927 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 47032 passage 2
+Windows 294082 / 572462 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14996 passage 0
 
-Attempts to stop can fail, with adverse consequences versus sobriety periods and relapse examples.
+Shared distinction between endothermic heat absorption and exothermic heat release.
 
 Evaluation | Training
 ---|---
-शारीरिक व मानसिक दुष्प्रभावों के बावजूद सेवन बंद नही रखना या कोशिश करने के बावजूद सेवन बंद नही कर पाना। | have tried several times to stop or moderate their behavior, only to be repeatedly frustrated by failure. Sometimes, there may be periods of success. For example, a daily drinker may swear off alcohol and go for a few days, weeks, or even months without it. Eventually, however, without major fundamental changes to their lifestyle, they slide back into old patterns and the cycle begins again.
+आवयव तत्वों से जिन यौगिकों के बनने में ऊष्मा क्षेपित होती है उन्हें उष्माक्षेपक यौगिक कहते हैं और जिन यौगिकों के बनने में ऊष्मा शोषित होती है उन्हें उष्माशोषक योगिक कहते हैं। अधिकतर यौगिक उष्माक्षेपक होते हैं, जैसे हाइड्रोजन, क्लोराइड, जल, हाइड्रोजन सलफ़ाइड, सलफर डाइऑक्साइड, कार्बन डाइऑक्साइड, लेड क्लोराइड आदि सब उष्माक्षेपक यौगिक हैं। उष्माशोषक यौगिकों के उदाहरण हाइड्रोजन आयोडाइड, कार्बन डाइसलफाइड, ऐसेटिलीन, | The term endothermic process describes a process or reaction in which the system absorbs energy from its surroundings; usually, but not always, in the form of heat. The term was coined by Marcellin Berthelot from the Greek roots endo-, derived from the word &quot;endon&quot; (ἔνδον) meaning &quot;within&quot; and the root &quot;therm&quot; (θερμ-) meaning &quot;hot.&quot; The intended sense is that of a reaction that depends on absorbing heat if it is to proceed. The opposite of an endothermic process is an exothermic process, one that releases, &quot;gives out&quot; energy in the form of (usually, but not always) heat. Thus in each term (endothermic &amp; exothermic) the prefix refers to where heat goes as the reaction occurs, though in reality it only refers to where the energy goes, without necessarily being in the form of heat. The concept is frequently applied in physical sciences to, for example, chemical reactions, where thermal energy (heat) is converted to chemical bond energy. Endothermic (and exothermic) analysis only accounts for the enthalpy change (∆H) of a reaction. The full energy analysis of a reaction
 
-### test_query349 · negative_test_query349_00001 · PARTIAL
+### test_query1287 · negative_test_query1287_00004 · PARTIAL
 
-Windows 282874 / 1369364 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 25745 passage 10
+Windows 294095 / 464023 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5167 passage 1
 
-Alcohol dependence makes quitting difficult and stopping causes withdrawal, with different tolerance and health details.
+Shared scent marking by rubbing preorbital glands on vegetation.
 
 Evaluation | Training
 ---|---
-जब लोग शराब का सेवन जारी रखते है तो धीरे-धीरे ऐसी आदत बन जाती है कि उसे छोड़ पाना मुश्किल हो जाता है। वह व्यक्ति के जीवन का अभिन्न अंग बन जाता है। छोड़ने की कोशिश करने पर नाना प्रकार के शारीरिक व मानसिक परेशानियाँ होती है और व्यक्ति इसका लगातार सेवन करने के लिए बाध्य हो जाता है। | ¿Qué es el alcoholismo? El alcoholismo es una enfermedad que afecta a muchas persona y en la mayoría de los casos el individuo no ve que realmente hay una adicción, eso es un problema con graves consecuencias. Por eso aceptar dicha adicción y tener la voluntad es muy importante ya que es el primer paso hacia delante para dejar de beber. Una persona adicta al alcohol cada vez tiene que beber más cantidades para tener el mismo efecto, ya que su organismo crea tolerancia a la sustancia. Y es en el tratamiento de desintoxicación que aparecerán los síntomas del síndrome de abstinencia cuando se interrumpe el consumo de alcohol. El alcoholismo afecta la salud física y mental, y causa problemas con la familia, los amigos y el trabajo. Esta enfermedad puede aumentar el riesgo de contraer varios tipos de cáncer. ¿Cuándo se convierte la bebida en un problema? Los problemas con la bebida no se miden con la cantidad ni con la frecuencia con la que se consume. Sino cómo afecta a la vida del individuo con la consume. Podríamos detectar que realmente hay problemas de alcoholismo
+यह गन्ध के ज़रिए, अपने इलाके में मल त्याग करके या आँखों के सामने बनी गन्ध ग्रन्थियों को वनस्पती में रगड़कर भी एक दूसरे से सम्पर्क करते हैं। | nimals such as the common myna and langurs. Marking behaviour is pronounced in males. Males have well-developed preorbital glands (near the eyes). They stand on their hindlegs to reach tall branches and rub the open preorbital glands to deposit their scent there. This posture is also used while foraging. Urine-marking is also observed; the smell of urine is typically stronger
 
-### test_query349 · negative_test_query349_00001 · PARTIAL
+### test_query1287 · negative_test_query1287_00007 · DIFFERENT
 
-Windows 282874 / 1073031 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 9798 passage 8
+Windows 294099 / 1287111 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 4579 passage 13
 
-Alcohol dependence and withdrawal drive continued drinking, with distinct further symptoms and treatment.
+Different or unidentified species, with generic agricultural habitat loss and protected areas.
 
 Evaluation | Training
 ---|---
-जब लोग शराब का सेवन जारी रखते है तो धीरे-धीरे ऐसी आदत बन जाती है कि उसे छोड़ पाना मुश्किल हो जाता है। वह व्यक्ति के जीवन का अभिन्न अंग बन जाता है। छोड़ने की कोशिश करने पर नाना प्रकार के शारीरिक व मानसिक परेशानियाँ होती है और व्यक्ति इसका लगातार सेवन करने के लिए बाध्य हो जाता है। | Tu w pierwszej kolejności wspomina się o braku kontroli nad ilością przyjmowanego alkoholu. Nie bez znaczenia wydaje się jednak również tak zwany głód alkoholowy, a więc trudna do powstrzymania chęć sięgnięcia po alkohol niemal niemożliwa do przezwyciężenia. Walka z tą chęcią jest trudna także z uwagi na jeszcze jeden objaw charakterystyczny dla osób uzależnionych, a więc objawy abstynencyjne. Te pojawiają się zawsze, gdy tylko dojdzie do dłuższej przerwy w przyjmowaniu alkoholu, nic więc dziwnego, że alkoholicy mają tendencję do sięgania po niego przy każdej możliwej okazji. W pewnej chwili nie ma już nawet znaczenia to, czy alkohol jest pity w towarzystwie, czy też w samotności. Im choroba jest bardziej rozwinięta, tym częstsze są też stany utraty świadomości. Osoba uzależniona zaczyna mieć również luki w ciągłości wydarzeń. Mówiąc o leczeniu alkoholizmu warto mieć świadomość tego, że jest to proces, który może zająć nawet dwa lata. Składa się na niego wiele czynników. Leczenie rozpoczyna się w momencie nazwania
+दुनिया के सबसे घनी आबादी वाले क्षेत्रों में से एक में रहने के कारण चौसिंगे का प्राकृतिक आवास कृषि भूमि के हाथों घटता जा रहा है। इसके अलावा चौसिंगा की चार सींग की अद्भुत खोपड़ी के कारण यह अवैध शिकारियों का प्रिय लक्ष्य होता है। यह अनुमान है कि केवल क़रीब १०,००० चौसिंगे जंगली हालात में मौजूद हैं, जिसमें से ज़्यादा संख्या संरक्षित उद्यानों में रहती है। यह प्राणी भारतीय वन्यजीव संरक्षण अधिनियम के तहत संरक्षित है तथा | This species can occur locally in great numbers during the breeding and then effectively disappear. It is probably threatened by habitat degradation caused by expansion of agricultural land, roads, and human settlements. It is harvested for human consumption in Laos and Cambodia. It has been recorded in a number of protected areas, and many more protected areas overlap with its predicted range.
 
-### test_query349 · negative_test_query349_00004 · PARTIAL
+### test_query1288 · negative_test_query1288_00002 · PARTIAL
 
-Windows 282877 / 1103405 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 1367 passage 10
+Windows 294104 / 1349893 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 20069 passage 11
 
-Alcohol abuse impairs personal, social and work functioning, with different mental and physical effects.
+Shared community worker guidance on education, health, nutrition or food, and financial support.
 
 Evaluation | Training
 ---|---
-शराब व्यक्ति के जीवन में कई स्तरों पर अपना प्रभाव डालती है। जैसे-मानसिक स्तर पर उत्तेजना, चिड़चिड़ापन, उदासी, आदि। व्यवसायिक क्षेत्र में कार्य दक्षता और क्षमता में गिरावट। सामाजिक स्तर पर धीरे-धीरे समाजिक गतिविधियों से विमुख होना और दूसरो की नजर में गिरना आदि। | Alkohol to środek prowadzący do uzależnienia, o którym można powiedzieć bez cienia przesady, że jest obecny w naszym codziennym życiu. To stały uczestnik imprez, nie tylko towarzyskich, ale również rodzinnych oraz firmowych. Co ważne, od alkoholu nie stronią nie tylko nasi znajomi, ale również bohaterowie popularnych filmów oraz seriali. Podobnie, jak ma to miejsce w przypadku każdego innego uzależnienia, alkoholizm jest w stanie prowadzić do ograniczenia woli. Upośledza podejmowanie decyzji i z czasem w coraz większym stopniu upośledza sposób, w jaki funkcjonuje osoba uzależniona. Jeśli alkohol jest nadużywany w sposób przewlekły, cierpi na tym nie tylko życie osobiste i zawodowe. Alkohol ma niekorzystny wpływ na funkcjonowanie organizmu prowadząc do rozwoju chorób wątroby, nerek, serca i wrzodów żołądka. Osoba uzależniona z czasem ma też coraz więcej kłopotów z samym funkcjonowaniem w społeczeństwie. Najbardziej popularne jest zwracanie uwagi na cztery fazy choroby alkoholowej. Określono je już w roku 1960 i do dziś nie możemy nie
+3.&#x27;शुभदा&#x27; कार्यकर्ता समुदाय को शिक्षा, स्वास्थ्य व पोषण सहित सामाजिक और आर्थिक सुरक्षा के बारे में उचित परामर्श देते हंै और समाजोपयोगी बातों को पर्याप्त प्रभावी ढंग से समाज को समझाते हैं। | duals who help support our patients’ “social determinants of health”. This can be just about any barrier that is keeping you from reaching your health goal or impacting your physical or mental wellbeing. Your primary care provider, behavioral health professional or other member of your care team can refer you to the Community Health Worker for assistance with things like, assistance filling out complex forms, child care and parenting resources, educational resources, food insecurity, housing or transportation issues, help locating financial resources, help connecting with social support, assistance in signing up for and understanding insurance and more.
 
-### test_query349 · negative_test_query349_00004 · PARTIAL
+### test_query1289 · negative_test_query1289_00000 · PARTIAL
 
-Windows 282877 / 1369365 · Qwen rank 5 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 25745 passage 10
+Windows 294111 / 1489906 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4807 passage 1
 
-Alcohol harms performance and participation at work and in social life, with different manifestations and consumption criteria.
+Shared partial recognition and geography in the Caucasus on the eastern Black Sea.
 
 Evaluation | Training
 ---|---
-शराब व्यक्ति के जीवन में कई स्तरों पर अपना प्रभाव डालती है। जैसे-मानसिक स्तर पर उत्तेजना, चिड़चिड़ापन, उदासी, आदि। व्यवसायिक क्षेत्र में कार्य दक्षता और क्षमता में गिरावट। सामाजिक स्तर पर धीरे-धीरे समाजिक गतिविधियों से विमुख होना और दूसरो की नजर में गिरना आदि। | on la cantidad ni con la frecuencia con la que se consume. Sino cómo afecta a la vida del individuo con la consume. Podríamos detectar que realmente hay problemas de alcoholismo si: - Frecuentemente bebe más de lo que tenia pensado. - Pierde el control en cuanto a su consumo de alcohol. - Pasa mucho tiempo consiguiendo alcohol, bebiendo alcohol o recuperándose de los efectos del alcohol. - Debido al consumo, tiene problemas en el trabajo, en casa o en la escuela. - El alcohol genera problemas con sus relaciones. - Se pierde importantes actividades sociales, escolares o laborales debido a su uso de alcohol Consejos para dejar de beber
+अबखाजिया ( Abhazia) आंशिक रूप से अन्तर्राष्ट्रीय पहचान प्राप्त विवादित क्षेत्र है जिसकी एक स्वतंत्र सरकार है। यह क्षेत्र काला सागर के पूर्वी तट और कॉकस के दक्षिण पश्चिम में स्थित है। यह जॉर्जिया का एक हिस्सा था जो कि इसे आज भी स्वतंत्र देश का दर्जा नहीं देता। | Abkhazia ( ), officially the Republic of Abkhazia, is a partially recognised state in the South Caucasus, on the eastern coast of the Black Sea, at the intersection of Eastern Europe and Western Asia. It covers and has a population of around 245,000. Its capital and largest city is Sukhumi.
 
-### test_query349 · negative_test_query349_00005 · PARTIAL
+### test_query1289 · negative_test_query1289_00000 · PARTIAL
 
-Windows 282878 / 1073029 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 9798 passage 4
+Windows 294111 / 1604842 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22380 passage 9
 
-Willingness to stop drinking and participate is important for professional treatment, with different therapies and family detail.
+Shared partial recognition of Abkhaz independence and Georgia&#x27;s claim to the territory.
 
 Evaluation | Training
 ---|---
-सबसे पहले शराब पीने वाले खुद यह तय करे कि अब मैं शराब नही पीउँगा तो चिकित्सक इनकी मदद कर सकते है। देखा जाता है कि परिवार वाले तो उनके इलाज के लिए तैयार रहते है किन्तु व्यक्ति स्वयं इलाज नहीं कराना चाहता। ऐसी हालत में चिकित्सक का प्रयास सार्थक हो ही नहीं सकता। | Gdy alkoholik uświadomi sobie już swój problem i przestanie wypierać się choroby, zaakceptuje ją i postanowi zerwać z nałogiem, przychodzi moment na decyzję o podjęciu odpowiedniego leczenia. Wiele osób słysząc, że uzależnienie od alkoholu jest nieuleczalne, rezygnuje z jakiejkolwiek formy pomocy. W efekcie nie działa w kierunku zatrzymania rozwoju choroby, a to błąd. Mimo, iż alkoholikiem pozostaje się do końca życia, można dobrze z tym walczyć, żyć i funkcjonować. Stąd nawet jeśli proces wychodzenia z nałogu jest trudny i długotrwały, warto go podjąć. Przy współpracy i zaangażowaniu uzależnionego leczenie alkoholizmu daje znakomite rezultaty. Niezbędna terapia Niestety, trzeba powiedzieć jasno, że skutecznego, domowego sposobu na walkę z alkoholizmem nie ma. Trzeba zgłosić się do specjalisty. Podstawową metodą leczenia jest bowiem terapia uzależnienia. To żmudna praca, której rezultatem mają być głębokie i możliwie jak najtrwalsze zmiany u alkoholika. Chodzi m.in. o zmiany w zachowaniu, postawie, sposobie myślenia osoby
+अबखाजिया ( Abhazia) आंशिक रूप से अन्तर्राष्ट्रीय पहचान प्राप्त विवादित क्षेत्र है जिसकी एक स्वतंत्र सरकार है। यह क्षेत्र काला सागर के पूर्वी तट और कॉकस के दक्षिण पश्चिम में स्थित है। यह जॉर्जिया का एक हिस्सा था जो कि इसे आज भी स्वतंत्र देश का दर्जा नहीं देता। | The political status of Abkhazia is a central issue of the Abkhaz–Georgian conflict and Georgia–Russia relations. Abkhazia has been recognised as an independent state by Russia, Venezuela, Nicaragua, Nauru, and Syria; however, the Georgian government and nearly all United Nations member states consider Abkhazia a sovereign territory of Georgia. Lacking effective control over the Abkhazian territory, Georgia maintains an Abkhaz government-in-exile.
 
-### test_query349 · negative_test_query349_00005 · PARTIAL
+### test_query1289 · negative_test_query1289_00000 · PARTIAL
 
-Windows 282878 / 1328291 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 14561 passage 11
+Windows 294111 / 1508776 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 7311 passage 14
 
-Personal resolve and willingness are key to ending alcohol dependence, with different discussion of family and medical support.
+Shared disputed Caucasus status, limited recognition, and Georgia&#x27;s territorial claim.
 
 Evaluation | Training
 ---|---
-सबसे पहले शराब पीने वाले खुद यह तय करे कि अब मैं शराब नही पीउँगा तो चिकित्सक इनकी मदद कर सकते है। देखा जाता है कि परिवार वाले तो उनके इलाज के लिए तैयार रहते है किन्तु व्यक्ति स्वयं इलाज नहीं कराना चाहता। ऐसी हालत में चिकित्सक का प्रयास सार्थक हो ही नहीं सकता। | terwencja medyczna jest odpowiednio spersonalizowana, aby pacjent czuł bezpiecznie i stabilnie przez cały ten proces. Motywacja i leczenie uzależnienia od alkoholu Motywacja do działania jest kluczem do podjęcia walki i zerwania z nałogiem alkoholowym. Decyzja o powrocie do zdrowia wymaga od uzależnionego silnej woli, popartej chęcią przyznania się do problemu i wzięcia odpowiedzialności za swoje wybory.
+अबखाजिया ( Abhazia) आंशिक रूप से अन्तर्राष्ट्रीय पहचान प्राप्त विवादित क्षेत्र है जिसकी एक स्वतंत्र सरकार है। यह क्षेत्र काला सागर के पूर्वी तट और कॉकस के दक्षिण पश्चिम में स्थित है। यह जॉर्जिया का एक हिस्सा था जो कि इसे आज भी स्वतंत्र देश का दर्जा नहीं देता। | Abkhazia and South Ossetia are disputed territories in the Caucasus. Most countries recognise them as part of Georgia, while Russia, Venezuela, Nicaragua, Nauru, and Syria regard them as independent. Russia&#x27;s initial recognition of the independence of Abkhazia and South Ossetia occurred in the aftermath of the Russo-Georgian War in 2008. The government of Georgia considers the republics to be Russian-occupied territories.
 
-### test_query349 · negative_test_query349_00005 · PARTIAL
+### test_query1289 · negative_test_query1289_00000 · PARTIAL
 
-Windows 282878 / 1062878 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8965 passage 9
+Windows 294111 / 1112366 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 2237 passage 11
 
-Reluctance to seek help can impede alcohol recovery and professional support may help, with different claims on timing.
+Shared Abkhazia&#x27;s disputed, partly recognized status and eastern Black Sea coast.
 
 Evaluation | Training
 ---|---
-सबसे पहले शराब पीने वाले खुद यह तय करे कि अब मैं शराब नही पीउँगा तो चिकित्सक इनकी मदद कर सकते है। देखा जाता है कि परिवार वाले तो उनके इलाज के लिए तैयार रहते है किन्तु व्यक्ति स्वयं इलाज नहीं कराना चाहता। ऐसी हालत में चिकित्सक का प्रयास सार्थक हो ही नहीं सकता। | ego alkoholik nie chce się leczyć? Oba mechanizmy są silnie związane z obroną przed poczuciem winy i strachem oraz pozwalają osobie uzależnionej utrzymać swój wewnętrzny obraz siebie jako osoby kontrolującej swoje picie i uniknąć konfrontacji z trudną rzeczywistością. Właśnie dlatego mechanizm iluzji i zaprzeczenia stanowi barierę przed podjęciem decyzji o leczeniu. Osoba uzależniona może potrzebować wsparcia i profesjonalnej pomocy, aby przełamać te mechanizmy i spojrzeć prawdzie w oczy. Terapia i programy leczenia uzależnień mogą pomóc osobom z chorobą alkoholową zrozumieć swoje iluzje i zaprzeczenia, rozwijać świadomość własnego problemu i przyjąć odpowiedzialność za swoje zdrowie i dobre samopoczucie. „To nie ja mam problem..” - czyli jak alkoholik spostrzega świat i siebie? Jak pomóc alkoholikowi który nie widzi problemu - różne perspektywy Pomoc osobie z problemem alkoholowym, która nie rozumie swojej sytuacji, może być trudnym wyzwaniem. Co można zrobić, kiedy alkoholik nie chce się leczyć? Jak postępować z
+अबखाजिया ( Abhazia) आंशिक रूप से अन्तर्राष्ट्रीय पहचान प्राप्त विवादित क्षेत्र है जिसकी एक स्वतंत्र सरकार है। यह क्षेत्र काला सागर के पूर्वी तट और कॉकस के दक्षिण पश्चिम में स्थित है। यह जॉर्जिया का एक हिस्सा था जो कि इसे आज भी स्वतंत्र देश का दर्जा नहीं देता। | The National Bank of the Republic of Abkhazia (Abkhaz: , ), also known by the short form of Bank of Abkhazia (), is the central bank of the disputed region and partly recognized state of Abkhazia on the eastern coast of the Black Sea. It was established on February 28, 1991 since the adoption of the laws &quot;On the National Bank of the Abkhaz SSR&quot; and &quot;On Banks and Banking of the Abkhaz SSR&quot; passed by the Supreme Soviet of the Abkhaz SSR on February 28, 1991.
 
-### test_query349 · negative_test_query349_00006 · PARTIAL
+### test_query1289 · negative_test_query1289_00001 · PARTIAL
 
-Windows 282879 / 1062862 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8965 passage 3
+Windows 294112 / 1604842 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22380 passage 9
 
-Specialists use detox followed by group therapy for substance recovery, with different supportive treatments.
+Shared claim to sovereign statehood and recognition by Russia, Nicaragua, Venezuela, and Nauru.
 
 Evaluation | Training
 ---|---
-मनश्चिकित्सा केन्द्रों में नशा विमुक्ति केन्द्र होते है जहाँ डी-टोक्सीफिकेशन द्वारा शराब छुड़ाने तथा उसके उपरांत मोटिवेशन थैरपी, फिजियोथैरपी तथा ग्रुप थैरपी द्वारा इससे निजात पाने की कोशिश की जाती है। स्वयं व्यक्ति के प्रबल इच्छाशक्ति तथा परिवार के सहयोग तथा चिकित्सकों के सतत् प्रयास से सफलता पूर्वक इसका इलाज संभव है। | Nie każda próba wyjścia z nałogu kończy się powodzeniem, ale to ośrodki leczenia uzależnień i prowadzone w nich programy terapeutyczne pozwalają zacząć marzyć o życiu wolnym od alkoholu, narkotyków czy leków. W dużej mierze jest to zasługa obecności wykwalifikowanych lekarzy psychiatrów, certyfikowanych psychoterapeutów oraz psychologów, którzy stosują nie tylko odpowiednie kuracje farmakologiczne, ale przede wszystkim pozwalają dotrzeć do prawdziwych przyczyn uzależnienia. To właśnie terapia – grupowa bądź indywidualna – i szczera rozmowa ze specjalistami jest kluczem do wyleczenia i przeciwdziałania nawrotowi choroby. Warto jednak pamiętać, że pierwszym krokiem do odzyskania trzeźwości jest odtrucie organizmu. Zabieg przeprowadzony w ośrodku leczenia uzależnień jest bezpieczny i bezbolesny, i co najważniejsze, pozwala przerwać ciągi alkoholowe i narkotykowe. Detoks to nie tylko usuwanie toksyn z organizmu, ale też uzupełnianie elektrolitów, witamin, minerałów i substancji odżywczych, bez których przywrócenie dobrej formy
+अबख़ाज़िया अपने आप को अबख़ाज़िया गणराज्य अथवा अप्सनी के रूप में एक सम्प्रभु राज्य का दर्जा देता है। इसे रूस, निकारागुआ, वेनेज़ुएला और नौरु ने पूर्ण सम्प्रभु तथा दक्षिण ओसेतिया ने आंशिक सम्प्रभु राष्ट्र का एवं ट्रान्सनिस्ट्रिया और नागोर्नो-काराबाख़ ने अज्ञात राज्य के रूप में रखा है। | The political status of Abkhazia is a central issue of the Abkhaz–Georgian conflict and Georgia–Russia relations. Abkhazia has been recognised as an independent state by Russia, Venezuela, Nicaragua, Nauru, and Syria; however, the Georgian government and nearly all United Nations member states consider Abkhazia a sovereign territory of Georgia. Lacking effective control over the Abkhazian territory, Georgia maintains an Abkhaz government-in-exile.
 
-### test_query349 · negative_test_query349_00006 · PARTIAL
+### test_query1289 · negative_test_query1289_00001 · PARTIAL
 
-Windows 282879 / 1328291 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 14561 passage 11
+Windows 294112 / 1508776 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 7311 passage 14
 
-Motivation and individualized medical treatment figure in alcohol recovery, with differing modalities and family roles.
+Shared recognition of Abkhazia by Russia, Nicaragua, Venezuela, and Nauru.
 
 Evaluation | Training
 ---|---
-मनश्चिकित्सा केन्द्रों में नशा विमुक्ति केन्द्र होते है जहाँ डी-टोक्सीफिकेशन द्वारा शराब छुड़ाने तथा उसके उपरांत मोटिवेशन थैरपी, फिजियोथैरपी तथा ग्रुप थैरपी द्वारा इससे निजात पाने की कोशिश की जाती है। स्वयं व्यक्ति के प्रबल इच्छाशक्ति तथा परिवार के सहयोग तथा चिकित्सकों के सतत् प्रयास से सफलता पूर्वक इसका इलाज संभव है। | terwencja medyczna jest odpowiednio spersonalizowana, aby pacjent czuł bezpiecznie i stabilnie przez cały ten proces. Motywacja i leczenie uzależnienia od alkoholu Motywacja do działania jest kluczem do podjęcia walki i zerwania z nałogiem alkoholowym. Decyzja o powrocie do zdrowia wymaga od uzależnionego silnej woli, popartej chęcią przyznania się do problemu i wzięcia odpowiedzialności za swoje wybory.
+अबख़ाज़िया अपने आप को अबख़ाज़िया गणराज्य अथवा अप्सनी के रूप में एक सम्प्रभु राज्य का दर्जा देता है। इसे रूस, निकारागुआ, वेनेज़ुएला और नौरु ने पूर्ण सम्प्रभु तथा दक्षिण ओसेतिया ने आंशिक सम्प्रभु राष्ट्र का एवं ट्रान्सनिस्ट्रिया और नागोर्नो-काराबाख़ ने अज्ञात राज्य के रूप में रखा है। | Abkhazia and South Ossetia are disputed territories in the Caucasus. Most countries recognise them as part of Georgia, while Russia, Venezuela, Nicaragua, Nauru, and Syria regard them as independent. Russia&#x27;s initial recognition of the independence of Abkhazia and South Ossetia occurred in the aftermath of the Russo-Georgian War in 2008. The government of Georgia considers the republics to be Russian-occupied territories.
 
-### test_query349 · negative_test_query349_00006 · PARTIAL
+### test_query129 · negative_test_query129_00000 · PARTIAL
 
-Windows 282879 / 1430935 · Qwen rank 5 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 47032 passage 10
+Windows 280211 / 1360517 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 23131 passage 9
 
-Detox, a combination of treatments and personal, family and clinician involvement shared, with different specific methods.
+Both contrast salaried work under an employer with independently earning income, with additional self-employment categories.
 
 Evaluation | Training
 ---|---
-मनश्चिकित्सा केन्द्रों में नशा विमुक्ति केन्द्र होते है जहाँ डी-टोक्सीफिकेशन द्वारा शराब छुड़ाने तथा उसके उपरांत मोटिवेशन थैरपी, फिजियोथैरपी तथा ग्रुप थैरपी द्वारा इससे निजात पाने की कोशिश की जाती है। स्वयं व्यक्ति के प्रबल इच्छाशक्ति तथा परिवार के सहयोग तथा चिकित्सकों के सतत् प्रयास से सफलता पूर्वक इसका इलाज संभव है। | l. There are various treatment methods used, usually in conjunction with one another, during the recovery process. Treatment programmes will differ for each individual and will be tailored to suit their unique needs and situations. The most effective types of treatment programmes ensure that individuals in recovery are actively involved every step of the way. When an individual decides to get sober, they are committing to a life of abstinence, meaning no engaging in addictive behaviour or abusing any substances. Sometimes, a planned intervention conducted by friends and family and a counsellor or addictions professional is the focused approach needed to set an addicted person on the road to recovery. Detoxification is the process by which the body clears itself of drugs, and is designed to manage the acute and potentially dangerous physiological effects of stopping drug use.
+है। वह उस कार्य को करता है जो उसका मालिक उसे करने के लिए देता है। इसके बदले में उसे उसका प्रतिफल मिलता है। कार्यकाल की अवधि में वह मालिक की देख-रेख और नियंत्रण में कार्य करता है। दूसरी ओर स्वरोजगार का अर्थ है अपनी जीविका कमाने के लिए स्वयं किसी आर्थिक क्रिया को करना। आइए, पहले नौकरी के विभिन्न अवसरों के बारे में संक्षेप में जानें। | Nómina para autónomos gratis Un autónomo no trabaja para un empleador específico que le paga un sueldo o salario constante. Los autónomos, o contratistas independientes, obtienen ingresos contratando directamente con un comercio o empresa. Los autónomos pueden dedicarse a una gran variedad de ocupaciones, pero por lo general están altamente cualificados en un tipo concreto de trabajo. Pueden serlo escritores, comerciantes, autónomos, comerciantes/inversores, abogados, vendedores y agentes de seguros. Aunque la definición exacta de trabajador autónomo varía según la Oficina de Estadísticas Laborales de EE.UU. (BLS), el Servicio de Impuestos Internos (IRS) y las empresas privadas de investigación, entre los trabajadores autónomos se incluyen los contratistas independientes, los propietarios únicos de empresas y las personas que participan en sociedades. Un trabajador autónomo se refiere a cualquier persona que se gana la vida con cualquier actividad económica independiente, en contraposición a ganarse la vida trabajando para una empresa u otro individuo (un
 
-### test_query35 · negative_test_query35_00002 · PARTIAL
+### test_query129 · negative_test_query129_00000 · PARTIAL
 
-Windows 279102 / 594401 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16536 passage 5
+Windows 280210 / 1426429 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 45284 passage 14
 
-Mucosa, submucosa, muscle layer and nutrient absorption shared, with distinct anatomy details.
+Employment involves contractual work for pay under employer authority, with different examples and legal coverage.
 
 Evaluation | Training
 ---|---
-ल्यूमेन (अवकाशिका) वह गुहा है जहां से पचा हुआ भोजन गुजरता है तथा जहां से पोषक तत्त्व अवशोषित होते हैं। दोनों आंतें संपूर्ण आहार नली के साथ सामान्य संरचना का हिस्सा हैं और कई परतों से बनी है। ल्यूमेन के अंदर से बाहर की ओर आने पर यह किरण सदृश प्रतीत होती है, कोई चीज मुकोजा (ग्रंथिल ऐपीथीलियम और पेशीय मुकोजा), उप मुकोजा, पेशीय बाहरी भाग (आंतरिक भाग गोलाकार और बाह्य भाग लंबबत बना हुआ) तथा अंत में सेरोसा से गुजरती है। | different purposes, these are: enterocytes with microvilli, which digest and absorb nutrients; goblet cells, which secrete mucin, a substance that lubricates the wall of the organ; Paneth cells, most common in the terminal part of the ileum, are only found at the bottom of the intestinal glands and release antimicrobial substances such as alpha defensins and lysozyme; microfold cells, which take up and transport antigens from the lumen to lymphatic cells of the lamina propria; and enteroendocrine cells, which secrete hormones. &#42;&#42;An underlying lamina propria composed of loose connective tissue and containing germinal centers and large aggregates of lymphoid tissue called Peyer&#x27;s patches, which are a distinctive feature of the ileum. &#42;&#42;A thin layer of smooth muscle called muscularis mucosae. &#42;A submucosa formed by dense irregular connective tissue that carries the larger blood vessels and a nervous component called submucosal plexus, which is part of the enteric nervous system. &#42;An external muscular layer formed by two layers of smooth muscle arranged in circular bundles in the
+नौकरी का अर्थ है किसी दूसरे की मजदूरी अथवा वेतन के बदले में कार्य करना। यदि किसी को कार्यालय सहायक के पद पर नियुक्त किया जाता है तो वह उस कार्य को करेगा जो उसका पर्यवेक्षक उसे सौंपता है। अपने कार्य के बदले में प्रतिमास उसे वेतन मिलेगा। इस प्रकार का रोजगार रोजगारदाता एवं कर्मचारी के बीच अनुबंध पर आधारित होता है। कर्मचारी अपने मालिक के लिए कार्य करता है। वह उस कार्य को करता है जो उसका मालिक उसे करने के लिए देता है। इसके | En général, en alternance les contrats d’apprentissage et professionnalisation sont semblables, mais se différencient sur plusieurs aspects. Ce sont des contrats de travail qui lient un employeur et un salarié. Mais qu’est-ce qu’on entend par un contrat de travail ? Qu’est-ce qui différencie un contrat d’apprentissage et contrat de professionnalisation, quelles sont leurs particularités ? Mais qu’est-ce qu’on entend par un contrat de travail d’abord ? Quelques points communs peuvent être constatés sur le contrat d’apprentissage et contrat de professionnalisation, période, avantages. Un contrat de travail peut être défini administrativement et légalement comme une convention par laquelle un individu s’engage de sa propre volonté et par consentement à réaliser et effectuer une tâche ou un travail en contrepartie d’une rémunération. Ce contrat mentionne les attributions, le salaire, une convention ainsi que le pouvoir hiérarchique de l’employeur. En signant un contrat de travail, le salarié a consenti l’autorité de son chef hiérarchique
 
-### test_query35 · negative_test_query35_00002 · PARTIAL
+### test_query129 · negative_test_query129_00003 · PARTIAL
 
-Windows 279102 / 594402 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16536 passage 5
+Windows 280215 / 1360517 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 23131 passage 9
 
-Inner circular and outer longitudinal muscle plus serosa shared, with wider tissues and plexuses differing.
+Both contrast employer-paid wages with making an independent living, with additional occupations and classifications.
 
 Evaluation | Training
 ---|---
-ल्यूमेन (अवकाशिका) वह गुहा है जहां से पचा हुआ भोजन गुजरता है तथा जहां से पोषक तत्त्व अवशोषित होते हैं। दोनों आंतें संपूर्ण आहार नली के साथ सामान्य संरचना का हिस्सा हैं और कई परतों से बनी है। ल्यूमेन के अंदर से बाहर की ओर आने पर यह किरण सदृश प्रतीत होती है, कोई चीज मुकोजा (ग्रंथिल ऐपीथीलियम और पेशीय मुकोजा), उप मुकोजा, पेशीय बाहरी भाग (आंतरिक भाग गोलाकार और बाह्य भाग लंबबत बना हुआ) तथा अंत में सेरोसा से गुजरती है। | onent called submucosal plexus, which is part of the enteric nervous system. &#42;An external muscular layer formed by two layers of smooth muscle arranged in circular bundles in the inner layer and in longitudinal bundles in the outer layer. Between the two layers is the myenteric plexus, formed by nervous tissue and also a part of the enteric nervous system. &#42;A serosa composed of mesothelium, a single layer of flat cells with varying quantities of underlying connective and adipose tissue.
+जब आप कोई रोजगार अपनाते हैं तो आप वह कार्य करते हैं जो आपका रोजगारदाता आपको सौंपता है तथा बदले में आपको मजदूरी अथवा वेतन के रूप में एक निश्चित राशि प्राप्त होती है। लेकिन कोई काम/नौकरी के स्थान पर अपना कोई कार्य कर सकते हैं तथा अपनी आजीविका कमा सकते हैं। | Nómina para autónomos gratis Un autónomo no trabaja para un empleador específico que le paga un sueldo o salario constante. Los autónomos, o contratistas independientes, obtienen ingresos contratando directamente con un comercio o empresa. Los autónomos pueden dedicarse a una gran variedad de ocupaciones, pero por lo general están altamente cualificados en un tipo concreto de trabajo. Pueden serlo escritores, comerciantes, autónomos, comerciantes/inversores, abogados, vendedores y agentes de seguros. Aunque la definición exacta de trabajador autónomo varía según la Oficina de Estadísticas Laborales de EE.UU. (BLS), el Servicio de Impuestos Internos (IRS) y las empresas privadas de investigación, entre los trabajadores autónomos se incluyen los contratistas independientes, los propietarios únicos de empresas y las personas que participan en sociedades. Un trabajador autónomo se refiere a cualquier persona que se gana la vida con cualquier actividad económica independiente, en contraposición a ganarse la vida trabajando para una empresa u otro individuo (un
 
-### test_query35 · negative_test_query35_00003 · PARTIAL
+### test_query1290 · negative_test_query1290_00000 · PARTIAL
 
-Windows 279103 / 594404 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16536 passage 6
+Windows 294121 / 863531 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 3990 passage 7
 
-Goblet mucus lubricates and epithelial projections assist absorption, with distinct lacteal and cell details.
+Shared Harsha dying without an heir, the power vacuum, and Yashovarman ruling Kannauj.
 
 Evaluation | Training
 ---|---
-ग्रंथिल एपीथीलियम में आहार नली की पूरी लंबाई के साथ गॉबलेट कोशिकाएं होती हैं। ये गुप्त श्लेष्मा भोजन के मार्ग को चिकना करने के साथ-साथ इसे पाचक एंजाइम से सुरक्षा प्रदान करती है। विली मुकोसा के आच्छादन होते हैं तथा दुग्ध वाहिनी निहित होने के दौरान, आंत के कुल सतही क्षेत्र को बढ़ाते हैं, जोकि लसीका प्रणाली से जुड़ी होती है तथा रक्त की आपूर्ति से लिपिड व ऊतक द्रव्य हटाने में मदद करती है। माइक्रोविली दीर्घ रोम के | ane, itself formed by three different layers: &#42;&#42;A single layer of tall cells that line the lumen of the organ. The epithelium that forms the innermost part of the mucosa has five distinct types of cells that serve different purposes, these are: enterocytes with microvilli, which digest and absorb nutrients; goblet cells, which secrete mucin, a substance that lubricates the wall of the organ; Paneth cells, most common in the terminal part
+यशोवर्मन का राज्यकाल ७०० से ७४० ई० के बीच में रखा जा सकता है। कन्नौज उसकी राजधानी थी। कान्यकुब्ज (कन्नौज) पर इसके पहले हर्ष का शासन था जो बिना उत्तराधिकारी छोड़े ही मर गये जिससे शक्ति का &#x27;निर्वात&#x27; पैदा हुआ। | The metropolis of Kannauj had suffered a power vacuum following the death of Harsha without an heir, which resulted in the disintegration of the Empire of Harsha. This space was eventually filled by Yashovarman around a century later but his position was dependent upon an alliance with Lalitaditya Muktapida. When Muktapida undermined Yashovarman, a tri-partite struggle for control of the city developed, involving the Pratiharas, whose territory was at that time to the west and north, the Palas of Bengal in the east and the Rashtrakutas, whose base lay at the south in the Deccan. Vatsraja successfully challenged and defeated the Pala ruler Dharmapala and Dantidurga, the Rashtrakuta king, for control of Kannauj.
 
-### test_query35 · negative_test_query35_00004 · PARTIAL
+### test_query1294 · negative_test_query1294_00004 · PARTIAL
 
-Windows 279105 / 594402 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16536 passage 5
+Windows 294179 / 1474621 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2841 passage 2
 
-External muscle layers and the intervening myenteric or Auerbach plexus shared, with different structures and function.
+Shared Ezhimala hills and beach, rare herbs, and Mount Dili lighthouse.
 
 Evaluation | Training
 ---|---
-इसके आसपास पेशीय एक्सटर्ना है जिसमें अनुदैर्ध्य और चिकनी मांसपेशियां होती हैं जो पुनः सतत क्रमाकुंचन व पची हुई सामग्री को आहार नली से बाहर निकालने में मदद करती हैं। पेशियों की दो परतों के बीच में अयुरबेच का प्लेक्सस होता है। | onent called submucosal plexus, which is part of the enteric nervous system. &#42;An external muscular layer formed by two layers of smooth muscle arranged in circular bundles in the inner layer and in longitudinal bundles in the outer layer. Between the two layers is the myenteric plexus, formed by nervous tissue and also a part of the enteric nervous system. &#42;A serosa composed of mesothelium, a single layer of flat cells with varying quantities of underlying connective and adipose tissue.
+ईजीमाला पहाड़ियां और बीच कन्नूर की उत्तरी सीमा पर स्थित है। कन्नूर से 50 किलोमीटर दूर इन पहाड़ियों में दुर्लभ जड़ी-बूटियां पाई जाती हैं। यहां माउंट देली लाइटहाउस भी बना हुआ है जिसकी देखभाल नौसेना द्वारा की जाती है। लाइटहाउस प्रतिबंधित क्षेत्र में है और सैलानियों को यहां जाना मना है। यहां के बीच की रेत अन्य बीचों से अलग है, साथ ही यहां का पानी अन्य स्थानों से अधिक नीला है। यहां की एट्टीकुलम खाड़ी में डॉल्फिनों को देखा | From the 6th century CE to the 11th century CE, Kunhimangalam lay in the lands of the Mushika Kingdom. Those were the years of economic stability. The Ezhimala port came into existence. The Ezhimala hills were known for their rare medicinal herbs that had with mythological significance. Some say the mythogical Sanjeevani (plant) herb is found here. According to mythological stories, it is believed that Lord Hanuman had passed over here while carrying the mountain with sanjeevani for Rama and Lakshmana at Lanka, a chunk fell there. The chunk separated into seven parts and fell. Thus formed seven hills or Ezhimala Carved stone pillars, prehistoric stone forms, burial chambers, caves and granite platforms are visible at the foot of the hills. Sailors came to Ezhimala for the beach and views from the hills. A lighthouse was built at nearby Mount Dili.
 
-### test_query35 · negative_test_query35_00006 · PARTIAL
+### test_query1294 · negative_test_query1294_00005 · PARTIAL
 
-Windows 279107 / 644443 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 3216 passage 4
+Windows 294181 / 398446 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 1842 passage 2
 
-Intestinal bacteria digest otherwise inaccessible components and generate gas, with different absorption and metabolic specifics.
+Shared forested wildlife sanctuary with elephant, bison, deer, and unusual birds.
 
 Evaluation | Training
 ---|---
-बड़ी आंत में कई प्रकार के जीवाणु होते हैं जो मानव शरीर द्वारा स्वयं विखंडित न कर पाने वाले अणुओं के साथ कार्य करते हैं। यह सहजीविता का एक उदाहरण है। ये जीवाणु भी हमारी आंत के अंदर गैसों को बनाते हैं (यह गैस विलोपन होने पर उदर वायु के रूप में गुदा के माध्यम से निकलती है। हालांकि बड़ी आंत मुख्य रूप से पची हुई सामग्री (जोकि हाइपोथेलमस द्वारा विनियमित होती है) से पानी के अवशोषण तथा सोडियम के पुनः अवशोषण के साथ-साथ ईलियम में | User: The CAZymes produced by the human digestive system can only act on digestible starch and monosaccharides such as sucrose or lactose. I also like experimenting with home fermentation. Other polysaccharide components are degraded under the combined action of CAZymes produced by intestinal bacteria, producing gas, heat and short-chain fatty acids, and then Participate in human metabolic processes. These include resistant starch and non-starch polysaccharides that can only be degraded by intestinal flora. Next, we summarize their transport forms and main metabolites under the action of intestinal bacterial CAZyme.
+यह शांत और विशाल अभयारण्य पश्चिमी घाट के ढलान पर स्थित है। उष्णकटिबंधीय पेड़ों से घिर इस अभयारण्य में जीव जंतुओं की अनेक दुर्लभ प्रजातियों को देखा जा सकता है। हिरन, हाथी, बोर और बिसन आदि पशुओं के झुंड यहां सामान्यत: देखे जा सकते हैं। साथ ही तेंदुए, जंगली बिल्ली, गिलहरियों की विविध प्रजातियां और लगभग 160 दुर्लभ पक्षियों की प्रजातियों यहां देखी जा सकती हैं। यह अभयारण्य थलेस्सरी रेलवे स्टेशन से 35 किलोमीटर दूर है। | Wayanad Wildlife Sanctuary (Malayalam: വയനാട് വന്യ����വി സങ്കേതം) is an animal sanctuary in Wayanad, Kerala, India. It has an extent of 344.44 km with four ranges namely Sulthan Bathery, Muthanga, Kurichiat and Tholpetty. A variety of large wild animals such as Indian bison, elephant, deer and tiger are found there. There are also quite a few unusual birds in the sanctuary. In particular, peafowl tend to be very common in the area. Wayanad Wildlife Sanctuary is the second largest wildlife sanctuary in Kerala. It is bestowed with lush green forests and rich wildlife.This wildlife area houses some of the rare and endangered species of both flora and fauna.
 
-### test_query351 · negative_test_query351_00004 · PARTIAL
+### test_query1294 · negative_test_query1294_00005 · DIFFERENT
 
-Windows 282897 / 1134310 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 4430 passage 8
+Windows 294181 / 1471487 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2472 passage 1
 
-Antithrombin inhibition of clotting and heparin&#x27;s thousandfold enhancement shared, with different clinical and molecular detail.
+Several listed animals overlap generically, with no identifiable common sanctuary.
 
 Evaluation | Training
 ---|---
-ा करता है जो प्रतिक्रियाशील साईट लूप के लचीलेपन में वृद्धि के माध्यम से इसके सक्रियण को फलित करता है। सक्रिय AT फिर थ्रोम्बिन और रक्त के थक्के में शामिल अन्य प्रोटीज़ को निष्क्रिय कर देता है, सबसे खासकर कारक Xa को। AT द्वारा इन प्रोटीज़ का निष्क्रियन दर, हेपरिन के बंधन की वजह से 1000-गुना बढ़ सकता है। | nd zum anderen ein erhöhter Verbrauch im Rahmen einer so genannten bakteriellen Sepsis, also einer Blutvergiftung ausgelöst durch Bakterien im Blutkreislauf. Antithrombin-Mangel Antithrombin ist wie Protein C und S ein in der Leber gebildeter Hemmstoff der Blutgerinnung. Es inaktiviert verschiedene Gerinnungsfaktoren und hemmt so die Gerinnung und damit die Bildung von Thrombosen. Heparin verstärkt die Wirkung von Antithrombin um das 1000-fache und beschleunigt so die Inaktivierung. Auf diese Weise entfaltet Heparin seine gerinnungshemmenden Eigenschaften. Prothrombinmutation Prothrombin ist die Vorstufe des so genannten Thrombins. Thrombin ist ebenfalls ein Gerinnungsfaktor spielt aber zudem eine wichtige Schlüsselrolle im gesamten Gerinnungsablauf, da es in der Lage ist die anderen Gerinnungsfaktoren zusätzlich zu aktivieren und so die Gerinnung und nachfolgend die Gerinnselbildung zu verstärken. Liegt eine Prothrombinmutation vor, wird mehr Prothrombin gebildet, als der Körper eigentlich benötigt. Im Anschluss kommt es dadurch auch zu einem vermehrten Anfall von Thrombin
+यह शांत और विशाल अभयारण्य पश्चिमी घाट के ढलान पर स्थित है। उष्णकटिबंधीय पेड़ों से घिर इस अभयारण्य में जीव जंतुओं की अनेक दुर्लभ प्रजातियों को देखा जा सकता है। हिरन, हाथी, बोर और बिसन आदि पशुओं के झुंड यहां सामान्यत: देखे जा सकते हैं। साथ ही तेंदुए, जंगली बिल्ली, गिलहरियों की विविध प्रजातियां और लगभग 160 दुर्लभ पक्षियों की प्रजातियों यहां देखी जा सकती हैं। यह अभयारण्य थलेस्सरी रेलवे स्टेशन से 35 किलोमीटर दूर है। | Bamboo is abundantly available in this sanctuary, as they are a big favourite among the bison. Along with this, the park is known to have a rich floral diversity as well, and many of these species have immense medicinal value, such as Tulsi, Rudraksha, Kalmegh and many moreBison, gibbons, langurs, wild boars, wild cats, leopards etc. are some of the animal species that can be spotted at the Park. One must also keep a lookout for the captivating Pheasant-tailed Jacana, White-breasted Kingfisher, Indian Black drongo, Tailorbird, Jungle Myna, Hornbill, Doves, and many such species.
 
-### test_query351 · negative_test_query351_00004 · PARTIAL
+### test_query1295 · negative_test_query1295_00000 · PARTIAL
 
-Windows 282896 / 1181279 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 9517 passage 10
+Windows 294184 / 438051 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 3400 passage 11
 
-Heparin binds antithrombin III and activates anticoagulation, with different uses and clotting factors.
+Shared the trio&#x27;s score for the 2003 film Kal Ho Naa Ho.
 
 Evaluation | Training
 ---|---
-हेपरिन और इसके निम्न आणविक भार के व्युत्पन्न (जैसे इनोक्सापारिन, डाल्टपारिन, टीन्ज़ापारिन), रोगियों में गहन-शिरा घनास्त्रता और फुफ्फुसीय अन्तःशल्यता को रोकने में प्रभावी हैं, लेकिन ऐसा कोई सबूत नहीं है इनमें से कोई भी एक मृत्यु को रोकने में अधिक प्रभावी है। हेपरिन, एंजाइम प्रावरोधक एंटीथ्रोम्बिन III (AT) में बंध जाता है और एक गठनात्मक परिवर्तन को पैदा करता है जो प्रतिक्रियाशील साईट लूप के लचीलेपन में वृद्धि के माध्यम | . Tiene un efecto inmediato, ya que actúa uniéndose a la antitrombina III potenciando su acción anticoagulante, no permitiendo la activación de las enzimas de la coagulación: trombina, factor Xa, factor IXa.(2)
+शंकर-एहसान-लॉय(अंग्रेजी: Shankar–Ehsaan–Loy) भारतीय संगीतकार तिकड़ी है, यह तिकड़ी शंकर महादेवन, एहसान नूरानी और लॉय मेंडोंसा से मिल कर बनी है और कई भारतीय फिल्मों के लिए संगीत प्रदान करती है। ये बॉलीवुड के सबसे लोकप्रिय और समीक्षकों के द्वारा बहुप्रशंसित संगीत निर्देशकों में एक हैं। उन्होंने कई फिल्मों के लिए प्रसिद्द कार्य किये जैसे मिशन कश्मीर(2000), दिल चाहता है (2001),कल हो ना हो (2003), बंटी और बबली (2005), कभी अलविदा ना कहना (2006), डॉन- द चेस | Kal Ho Naa Ho (English: &quot;Tomorrow May Never Come&quot;), abbreviated as KHNH, is a 2003 Indian romantic drama, directed by debutant director Nikkhil Advani. The film was written by Niranjan Iyengar and Karan Johar and produced by Yash Johar and Karan Johar under their Dharma Productions banner. The soundtrack for the film was composed by Shankar-Ehsaan-Loy, with lyrics written by Javed Akhtar.
 
-### test_query351 · negative_test_query351_00004 · PARTIAL
+### test_query1295 · negative_test_query1295_00007 · PARTIAL
 
-Windows 282897 / 1071678 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 9682 passage 11
+Windows 294193 / 438051 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 3400 passage 11
 
-Heparin enhances antithrombin inhibition of thrombin and Xa, with different dose and activation specifics.
+Shared Kal Ho Naa Ho, Dharma Productions, and director Nikkhil Advani.
 
 Evaluation | Training
 ---|---
-ा करता है जो प्रतिक्रियाशील साईट लूप के लचीलेपन में वृद्धि के माध्यम से इसके सक्रियण को फलित करता है। सक्रिय AT फिर थ्रोम्बिन और रक्त के थक्के में शामिल अन्य प्रोटीज़ को निष्क्रिय कर देता है, सबसे खासकर कारक Xa को। AT द्वारा इन प्रोटीज़ का निष्क्रियन दर, हेपरिन के बंधन की वजह से 1000-गुना बढ़ सकता है। | r los efectos deseados es necesario iniciar la administración con una dosis bolo. Tiene un efecto inmediato, ya que actúa uniéndose a la antitrombina III potenciando su acción anticoagulante, no permitiendo la activación de las enzimas de la coagulación: trombina, factor Xa, factor IXa.(2)
+दिल चाहता है के बाद, उनकी अगली बड़ी फिल्म थी धर्मा प्रोडक्शन की कल हो ना हो, जिसके निर्देशक निखिल अडवाणी थे। | Kal Ho Naa Ho (English: &quot;Tomorrow May Never Come&quot;), abbreviated as KHNH, is a 2003 Indian romantic drama, directed by debutant director Nikkhil Advani. The film was written by Niranjan Iyengar and Karan Johar and produced by Yash Johar and Karan Johar under their Dharma Productions banner. The soundtrack for the film was composed by Shankar-Ehsaan-Loy, with lyrics written by Javed Akhtar.
 
-### test_query353 · negative_test_query353_00007 · PARTIAL
+### test_query1297 · negative_test_query1297_00001 · PARTIAL
 
-Windows 282927 / 1388050 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 31693 passage 10
+Windows 294204 / 596339 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16667 passage 8
 
-Sunlight can harm eyes in winter and sunglasses protect, with different travel and skin advice.
+Shared New Zealand&#x27;s 1876 abolition of provinces and 1989 reorganization of local government.
 
 Evaluation | Training
 ---|---
-जाता है। यह किरणे आँखों के लिए बहुत हानिकारक होती हैं। इनसे बचाव बहुत जरूरी है। अत: यात्रा पर जाते समय विशेषकर बच्चों के लिए उच्च गुणवत्ता वाले चश्मे का होना बहुत जरूरी है। वहाँ पर ठंड बहुत पड़ती है। अत्यधिक ठंड के कारण त्वचा रूखी हो जाती है। त्वचा को रूखी होने से बचाने के लिए विशेषकर होंठो पर एस.पी.एफ. क्रीम का प्रयोग करना चाहिए। | do ciała i twarzy) - redakcja poleca Zimą wiele osób nie zwraca uwagi na negatywny wpływ promieniowania słonecznego na wzrok. Tymczasem jego skutki mogą okazać się bardzo szkodliwe dla zdrowia. Oczy należy chronić przez cały rok, niezależnie od pogody i pory roku. Wzrok Okulary przeciwsłoneczne należy nosić także zimą - redakcja poleca
+1876 में न्यूजीलैंड के अपने प्रांतों को समाप्त करने के बाद, अन्य देशों के प्रणालियों के समान काउंटियों की प्रणाली स्थापित की गई थी, जो 1989 तक अस्तित्व में रही। वहां चेयरमेन थे, मेयर नहीं जैसे कि नगरों और शहरों में थे; कई वैधानिक प्रावधान (जैसे कि कब्र और भूमि उपविभाजन नियंत्रण) काउंटियों से भिन्न थे। | degree of autonomy. Because of financial pressures and the desire to consolidate railways, education, land sales and other policies, government was centralised and the provinces were abolished in 1876. As a result, New Zealand now has no separately represented subnational entities. The provinces are remembered in regional public holidays and sporting rivalries. Since 1876, various councils have administered local areas under legislation determined by the central government. In 1989, the government reorganised local government into the current two-tier structure of regional councils and territorial authorities. The 249 municipalities
 
-### test_query354 · negative_test_query354_00001 · PARTIAL
+### test_query1297 · negative_test_query1297_00001 · PARTIAL
 
-Windows 282929 / 429978 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 2148 passage 9
+Windows 294204 / 1516570 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 8396 passage 0
 
-US PharmD and optional one- or two-year residency shared, with study sequence versus practice context.
+Shared the 1876–1989 duration of New Zealand counties, with Cook County illustrating it.
 
 Evaluation | Training
 ---|---
-संयुक्त राज्य अमेरिका में, सामान्य फार्मासिस्ट डॉक्टर ऑफ फार्मेसी डिग्री (फार्म.डी.) प्राप्त करेंगे। फार्म.डी. कम से कम छह वर्षों में पूरा किया जा सकता है, जिसमें दो वर्ष की प्री-फार्मेसी कक्षाएं और चार वर्ष का व्यावसायिक अध्ययन शामिल है। फार्मेसी स्कूल से स्नातक होने के बाद, यह सुझाव दिया जाता है कि छात्र एक या दो वर्ष की रेसीडेंसी पूरा करें, जो स्वतंत्र रूप से सामान्यीकृत या विशेष फार्मासिस्ट बनने से पहले छात्र के | e doctor is unavailable. In the United States, pharmaceutical care or clinical pharmacy has had an evolving influence on the practice of pharmacy. Moreover, the Doctor of Pharmacy (Pharm. D.) degree is now required before entering practice and some pharmacists now complete one or two years of residency or fellowship training following graduation. In addition, consultant pharmacists, who traditionally operated primarily in nursing homes are now expanding into direct consultation with patients, under the banner of &quot;
+1876 में न्यूजीलैंड के अपने प्रांतों को समाप्त करने के बाद, अन्य देशों के प्रणालियों के समान काउंटियों की प्रणाली स्थापित की गई थी, जो 1989 तक अस्तित्व में रही। वहां चेयरमेन थे, मेयर नहीं जैसे कि नगरों और शहरों में थे; कई वैधानिक प्रावधान (जैसे कि कब्र और भूमि उपविभाजन नियंत्रण) काउंटियों से भिन्न थे। | Cook County was one of the counties of New Zealand in the North Island. It was established in 1876 and comprised the areas which today form the counties of Cook, Waikohu, Uawa, Waiapu and Matakaoa County, extending from Cape Runaway in the north to Paritu in the south. It was disestablished in 1989.
 
-### test_query354 · negative_test_query354_00001 · PARTIAL
+### test_query1297 · negative_test_query1297_00004 · PARTIAL
 
-Windows 282929 / 837841 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 13582 passage 2
+Windows 294207 / 1599718 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 21517 passage 10
 
-US pharmacists require PharmD and may complete one or two years of residency, with differing alternatives and study detail.
+Shared a council governing each Norwegian county and four-year terms through local elections.
 
 Evaluation | Training
 ---|---
-संयुक्त राज्य अमेरिका में, सामान्य फार्मासिस्ट डॉक्टर ऑफ फार्मेसी डिग्री (फार्म.डी.) प्राप्त करेंगे। फार्म.डी. कम से कम छह वर्षों में पूरा किया जा सकता है, जिसमें दो वर्ष की प्री-फार्मेसी कक्षाएं और चार वर्ष का व्यावसायिक अध्ययन शामिल है। फार्मेसी स्कूल से स्नातक होने के बाद, यह सुझाव दिया जाता है कि छात्र एक या दो वर्ष की रेसीडेंसी पूरा करें, जो स्वतंत्र रूप से सामान्यीकृत या विशेष फार्मासिस्ट बनने से पहले छात्र के | e doctor is unavailable. In the United States, pharmaceutical care or clinical pharmacy has had an evolving influence on the practice of pharmacy. Moreover, the Doctor of Pharmacy (Pharm. D.) degree is now required before entering practice and some pharmacists now complete one or two years of residency or fellowship training following graduation. In addition, consultant pharmacists, who traditionally operated primarily in nursing homes are now expanding into direct consultation with patients, under the banner of &quot;senior care pharmacy.&quot;
+प्रत्येक काउंटी का एक अपना काउंटी परिषद (फायल्केस्टिंग) होता है, जिसके प्रतिनिधियों को चुनाव प्रत्येक चार साल में नगरपालिका परिषद के प्रतिनिधियों के साथ ही किया जाता है। काउंटी उच्च विद्यालय और स्थानीय सड़कों जैसे मामले संभालती है और 1 जनवरी 2002 तक अस्पताल भी इसके कार्य क्षेत्र में थे। इसकी जिम्मेदारी अब राज्य-नियंत्रित स्वास्थ्य अधिकारियों और स्वास्थ्य ट्रस्टों को सौंप दी गई है और प्रशासनिक इकाई के रूप में काउंटी | A county council () is the highest governing body of a county municipality (fylkeskommune) in Norway. The county council sets the scope of the county municipal activity. The council is led by the Chairman of the County Council, more commonly called a County Mayor (fylkesordfører). Members of the council are elected for a four-year term through the general local elections. It is common for members of a county council to also hold seats in municipal councils, but very rare that they also hold legislative (Storting) or other government office, without a leave of absence.
 
-### test_query356 · negative_test_query356_00000 · PARTIAL
+### test_query1298 · negative_test_query1298_00003 · PARTIAL
 
-Windows 282948 / 422062 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2948 passage 12
+Windows 294219 / 593729 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16482 passage 0
 
-Anatomy studies structure and microscopic branches cover tissues and cells, with additional anatomy history.
+Shared Sufi whirling as part of sama, Mevlevi practice, and spiritual aims.
 
 Evaluation | Training
 ---|---
-शारीरिकी जीवों की शारीरिक संरचना का अध्ययन है। स्थूल शरीर रचनाविज्ञान के विपरीत, कोशिका विज्ञान और ऊतक विज्ञान सूक्ष्म संरचनाओं से संबंधित हैं। | Anatomy is the branch of biology concerned with the study of the structure of organisms and their parts. Anatomy is inherently tied to embryology, comparative anatomy, evolutionary biology, and phylogeny, as these are the processes by which anatomy is generated over immediate (embryology) and long (evolution) timescales. Human anatomy is one of the basic essential sciences of medicine. The discipline of anatomy is divided into macroscopic and microscopic anatomy. Macroscopic anatomy, or gross anatomy, is the examination of an animal&#x27;s body parts using unaided eyesight. Gross anatomy also includes the branch of superficial anatomy. Microscopic anatomy involves the use of optical instruments in the study of the tissues of various structures, known as histology, and also in the study of cells. The history of anatomy is characterized by a progressive understanding of the functions of the organs and structures of the human body. Methods have also improved dramatically, advancing from the examination of animals by dissection of carcasses and cadavers (corpses) to 20th century
+घुमावदार (Whirling) नृत्य या रूफ़ी घुमाव जो कि सर्वव्यापी रूप से घिरा हुआ है, तुर्की में मौलवी तरीक़े की प्रथाओं (प्रदर्शन) द्वारा पश्चिम में सबसे अच्छी तरह से जाना जाता है, और यह औपचारिक समारोह का हिस्सा है जिसे सामा कहा जाता है। हालांकि, यह अन्य तरीकों द्वारा भी किया जाता है। साम्राज्य धार्मिक उत्साह ( मज्धब, फ़ना) तक पहुंचने की कोशिश करने के लिए किए गए कई सूफ़ी समारोहों में से एक है। मौलवी या मेवलेवी नाम फ़ारसी कवि रूमी से आता | do not see Him, He sees you&quot;. And likewise the prophetic tradition: &quot;The most favored level of faith is to know that God is witness over you, wherever you may be&quot;. Sufi whirling Sufi whirling (or Sufi spinning) is a form of Sama or physically active meditation which originated among Sufis, and which is still practiced by the Sufi Dervishes of the Mevlevi order. It is a customary dance performed within the sema, through which dervishes (also called semazens, from Persian ) aim to reach the source of all perfection, or kemal. This is sought through abandoning one&#x27;s nafs, egos or personal desires, by listening to the music, focusing on God, and spinning one&#x27;s body in repetitive circles, which has been seen as a symbolic imitation of planets in the Solar System orbiting the sun. As explained by Sufis: In the symbolism of the Sema ritual, the semazen&#x27;s camel&#x27;s hair hat (sikke) represents the tombstone of the ego; his wide, white skirt (tennure) represents the ego&#x27;s shroud. By removing his black cloak (hırka), he is spiritually reborn to the truth. At the beginning of the Sema,
 
-### test_query356 · negative_test_query356_00000 · PARTIAL
+### test_query1298 · negative_test_query1298_00003 · PARTIAL
 
-Windows 282948 / 1116745 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 2657 passage 0
+Windows 294220 / 845805 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 8143 passage 16
 
-Macroscopic and microscopic anatomy distinction and cells and tissues shared, with detailed physiology only in French.
+Shared Persian mystic Rumi and the Mevlevi whirling order in Turkey.
 
 Evaluation | Training
 ---|---
-शारीरिकी जीवों की शारीरिक संरचना का अध्ययन है। स्थूल शरीर रचनाविज्ञान के विपरीत, कोशिका विज्ञान और ऊतक विज्ञान सूक्ष्म संरचनाओं से संबंधित हैं। | L&#x27;anatomie et la physiologie sont des branches étroitement liées de la biologie qui se concentrent sur la structure et la fonction des organismes vivants, en particulier en ce qui concerne leurs systèmes et processus physiques. L&#x27;anatomie est l&#x27;étude de la structure et de l&#x27;organisation des organismes vivants, y compris leur composition macroscopique et microscopique. Cela implique d&#x27;examiner les formes, les tailles et les relations des parties du corps, telles que les organes, les tissus et les cellules. L&#x27;anatomie peut être divisée en plusieurs sous-domaines, y compris l&#x27;anatomie générale, qui traite des grandes structures visibles, et l&#x27;anatomie microscopique, qui traite des structures qui ne peuvent être observées qu&#x27;au microscope, telles que les cellules et les tissus. La physiologie , quant à elle, est l&#x27;étude des fonctions et des processus des organismes vivants. Il cherche à comprendre comment divers systèmes corporels fonctionnent, à la fois individuellement et collectivement, pour maintenir la vie et soutenir diverses activités. La physiologie examine les
+़ी समारोहों में से एक है। मौलवी या मेवलेवी नाम फ़ारसी कवि रूमी से आता है, जो खुद को दरवेश मानते थे। यह अभ्यास, हालांकि मनोरंजन के रूप में नहीं है, तुर्की में एक पर्यटक आकर्षण बन गया है। | The Mevlâna Museum, located in Konya, Turkey, is the mausoleum of Jalal ad-Din Muhammad Rumi, a Persian Sufi mystic also known as Mevlâna or Rumi. It was also the dervish lodge (&quot;tekke&quot;) of the Mevlevi order, better known as the whirling dervishes.
 
-### test_query356 · negative_test_query356_00000 · PARTIAL
+### test_query1298 · negative_test_query1298_00003 · PARTIAL
 
-Windows 282948 / 411014 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2437 passage 2
+Windows 294219 / 845805 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 8143 passage 16
 
-Anatomy covers physical structure and divides gross from microscopic tissues and cells, with expanded medical detail.
+Shared the Mevlevi whirling dervishes in Turkey and their association with Rumi.
 
 Evaluation | Training
 ---|---
-शारीरिकी जीवों की शारीरिक संरचना का अध्ययन है। स्थूल शरीर रचनाविज्ञान के विपरीत, कोशिका विज्ञान और ऊतक विज्ञान सूक्ष्म संरचनाओं से संबंधित हैं। | altogether is termed as the human microbiome. The proportions of the elements of the body can be referred to in terms of the main elements, minor ones and trace elements. Material type may also be referred to as including water, protein, connective tissue, fats, carbohydrates and bone. Human anatomy Human anatomy (gr. ἀνατομία, &quot;dissection&quot;, from ἀνά, &quot;up&quot;, and τέμνειν, &quot;cut&quot;) is primarily the scientific study of the morphology of the human body. Anatomy is subdivided into gross anatomy and microscopic anatomy (histology) Gross anatomy (also called topographical anatomy, regional anatomy, or anthropotomy) is the study of anatomical structures that can be seen by the naked eye. Microscopic anatomy involves the use of microscopes to study minute anatomical structures, and is the field of histology which studies the organization of tissues at all levels, from cell biology (previously called cytology), to organs. Anatomy, human physiology (the study of function), and biochemistry (the study of the chemistry of living structures) are complementary basic medical
+घुमावदार (Whirling) नृत्य या रूफ़ी घुमाव जो कि सर्वव्यापी रूप से घिरा हुआ है, तुर्की में मौलवी तरीक़े की प्रथाओं (प्रदर्शन) द्वारा पश्चिम में सबसे अच्छी तरह से जाना जाता है, और यह औपचारिक समारोह का हिस्सा है जिसे सामा कहा जाता है। हालांकि, यह अन्य तरीकों द्वारा भी किया जाता है। साम्राज्य धार्मिक उत्साह ( मज्धब, फ़ना) तक पहुंचने की कोशिश करने के लिए किए गए कई सूफ़ी समारोहों में से एक है। मौलवी या मेवलेवी नाम फ़ारसी कवि रूमी से आता | The Mevlâna Museum, located in Konya, Turkey, is the mausoleum of Jalal ad-Din Muhammad Rumi, a Persian Sufi mystic also known as Mevlâna or Rumi. It was also the dervish lodge (&quot;tekke&quot;) of the Mevlevi order, better known as the whirling dervishes.
 
-### test_query356 · negative_test_query356_00003 · PARTIAL
+### test_query1298 · negative_test_query1298_00005 · PARTIAL
 
-Windows 282951 / 1589861 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 19860 passage 5
+Windows 294223 / 484768 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 3522 passage 13
 
-Statistics applied to biology, planning and interpreting research, with distinct medical versus data collection details.
+Shared Mohammed Abdullah Hassan assembling Horn of Africa Somali soldiers as a Dervish force.
 
 Evaluation | Training
 ---|---
-जैवसांख्यिकी व्यापक अर्थों में जैविक क्षेत्रों में सांख्यिकी का अनुप्रयोग है। चिकित्सा अनुसंधान की योजना, मूल्यांकन और व्याख्या में जैवसांख्यिकी का ज्ञान आवश्यक है। यह महामारी विज्ञान और साक्ष्य-आधारित चिकित्साके लिए भी मौलिक है। | Biostatistics (also known as biometry) is a branch of statistics that applies statistical methods to a wide range of topics in biology. It encompasses the design of biological experiments, the collection and analysis of data from those experiments and the interpretation of the results.
+द्विविश राज्य 20 वीं शताब्दी की शुरुआत में सोमाली सुन्नी इस्लामी राज्य था, जिसे मोहम्मद अब्दुल्ला हसन ने स्थापित किया था, जो धार्मिक नेता थे, जिन्होंने सोमाली सैनिकों को अफ्रीका के हॉर्न से इकट्ठा किया और उन्हें एक वफादार सेना में एकजुट कर दिया जो उन्हें दरवेशी के नाम से जाना जाता था। इस दरवेश सेना ने सोमाली सुल्तानों, इथियोपियाई और यूरोपीय शक्तियों द्वारा दावा की गई भूमि पर विजय के माध्यम से एक शक्तिशाली राज्य बनाने | In the late 19th century, after the Berlin conference had ended, European empires sailed with their armies to the Horn of Africa. The imperial clouds wavering over Somalia alarmed the Dervish leader Mohammed Abdullah Hassan, who gathered Somali soldiers from across the Horn of Africa and began one of the longest anti-colonial wars ever. The Dervish State successfully repulsed the British empire four times and forced it to retreat to the coastal region. As a result of its successes against the British, the Dervish State received support from the Ottoman and German empires. The Turks also named Hassan Emir of the Somali nation, and the Germans promised to officially recognize any territories the Dervishes were to acquire. After a quarter of a century of holding the British at bay, the Dervishes were finally defeated in 1920, when Britain for the first time in Africa used airplanes to bomb the Dervish capital of Taleex. As a result of this bombardment, former Dervish territories were turned into a protectorate of Britain. Italy similarly faced the same opposition from Somali Sultans
 
-### test_query357 · negative_test_query357_00000 · PARTIAL
+### test_query1298 · negative_test_query1298_00005 · PARTIAL
 
-Windows 282956 / 510645 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9316 passage 2
+Windows 294224 / 484768 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 3522 passage 13
 
-Azolla fern floats on water, with broader genus and rapid cultivation versus species&#x27; range and habitat.
+Shared the Dervishes routing British forces four times and forcing coastal retreat.
 
 Evaluation | Training
 ---|---
-एजोला (Azolla) एक तैरती हुई फर्न है जो शैवाल से मिलती-जुलती है। सामान्यतः एजोला धान के खेत या उथले पानी में उगाई जाती है। यह तेजी से बढ़ती है। | Azolla pinnata is a species of fern known by several common names, including mosquitofern, feathered mosquitofern and water velvet. It is native to much of Africa, Asia (Brunei Darussalam, China, India, Japan, Korea, and the Philippines) and parts of Australia. It is an aquatic plant, its frond floating upon the surface of the water. It grows in quiet and slow-moving water bodies, because swift currents and waves break up the plant.
+द्वारा दावा की गई भूमि पर विजय के माध्यम से एक शक्तिशाली राज्य बनाने के लिए हसन को सक्षम बनाया। ब्रिटेन और इटली के खिलाफ प्रतिरोध के कारण इस्लामिक और पश्चिमी दुनिया में दरवेश राज्य ने अधिग्रहण किया। दरवेश राज्य ने ब्रिटिश नेतृत्व वाली सोमाली और इथियोपियाई सेनाओं को चार बार सफलतापूर्वक रद्द कर दिया और उन्हें तटीय क्षेत्र में वापस जाने के लिए मजबूर कर दिया। राजनीति ने अन्य अधिकारियों के साथ संबंध बनाए रखा, तुर्क और | In the late 19th century, after the Berlin conference had ended, European empires sailed with their armies to the Horn of Africa. The imperial clouds wavering over Somalia alarmed the Dervish leader Mohammed Abdullah Hassan, who gathered Somali soldiers from across the Horn of Africa and began one of the longest anti-colonial wars ever. The Dervish State successfully repulsed the British empire four times and forced it to retreat to the coastal region. As a result of its successes against the British, the Dervish State received support from the Ottoman and German empires. The Turks also named Hassan Emir of the Somali nation, and the Germans promised to officially recognize any territories the Dervishes were to acquire. After a quarter of a century of holding the British at bay, the Dervishes were finally defeated in 1920, when Britain for the first time in Africa used airplanes to bomb the Dervish capital of Taleex. As a result of this bombardment, former Dervish territories were turned into a protectorate of Britain. Italy similarly faced the same opposition from Somali Sultans
 
-### test_query357 · negative_test_query357_00000 · PARTIAL
+### test_query1298 · negative_test_query1298_00005 · PARTIAL
 
-Windows 282956 / 510644 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9316 passage 1
+Windows 294225 / 484768 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 3522 passage 13
 
-Aquatic Azolla fern resembles nonfern plants, with differing habitat and morphological details.
+Shared Ottoman and German support, Hassan&#x27;s title, recognition promise, and British victory in 1920.
 
 Evaluation | Training
 ---|---
-एजोला (Azolla) एक तैरती हुई फर्न है जो शैवाल से मिलती-जुलती है। सामान्यतः एजोला धान के खेत या उथले पानी में उगाई जाती है। यह तेजी से बढ़ती है। | Azolla (mosquito fern, duckweed fern, fairy moss, water fern) is a genus of seven species of aquatic ferns in the family Salviniaceae. They are extremely reduced in form and specialized, looking nothing like other typical ferns but more resembling duckweed or some mosses.
+र कर दिया। राजनीति ने अन्य अधिकारियों के साथ संबंध बनाए रखा, तुर्क और जर्मन साम्राज्यों से समर्थन प्राप्त किया। तुर्कों ने सोमाली राष्ट्र के हसन अमीर को भी नामित किया, और जर्मनों ने आधिकारिक तौर पर उन क्षेत्रों को पहचानने का वादा किया जो दरवेश डर्विश हासिल किये थे। 1920 में अंग्रेजों द्वारा दरवेश राज्य को अंततः पराजित किया गया था। | In the late 19th century, after the Berlin conference had ended, European empires sailed with their armies to the Horn of Africa. The imperial clouds wavering over Somalia alarmed the Dervish leader Mohammed Abdullah Hassan, who gathered Somali soldiers from across the Horn of Africa and began one of the longest anti-colonial wars ever. The Dervish State successfully repulsed the British empire four times and forced it to retreat to the coastal region. As a result of its successes against the British, the Dervish State received support from the Ottoman and German empires. The Turks also named Hassan Emir of the Somali nation, and the Germans promised to officially recognize any territories the Dervishes were to acquire. After a quarter of a century of holding the British at bay, the Dervishes were finally defeated in 1920, when Britain for the first time in Africa used airplanes to bomb the Dervish capital of Taleex. As a result of this bombardment, former Dervish territories were turned into a protectorate of Britain. Italy similarly faced the same opposition from Somali Sultans
 
-### test_query357 · negative_test_query357_00001 · PARTIAL
+### test_query1299 · negative_test_query1299_00001 · PARTIAL
 
-Windows 282957 / 1518595 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 8685 passage 6
+Windows 294231 / 1021584 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 5836 passage 11
 
-Azolla biofertilizer improves rice cultivation, with distinct fodder and uses versus nitrogen and weed effects.
+Shared family earthquake plan, established safe places, and taking cover.
 
 Evaluation | Training
 ---|---
-अजोला एक जैव उर्वरक है। एक तरफ जहाँ इसे धान की उपज बढ़ती है वहीं ये कुक्कुट, मछली और पशुओं के चारे के काम आता है। कुछ देशों में तो लोग इसे चटनी व पकोड़े भी बनाते हैं। इससे बायोडीजल तैयार किया जाता है। यहां तक कि लोग इसे अपने घर के ड्रॉइंग रूम को सजाने के लिए भी लगाते हैं। अजोला पशुओं के लिए पौष्टिक आहार है। पशुओं को खिलाने से उनका दुग्ध उत्पादन बढ़ जाता है । | The nitrogen-fixing capability of Azolla has led to widespread use as a biofertiliser, especially in parts of southeast Asia. The plant has been used to bolster agricultural productivity in China for over a thousand years. When rice paddies are flooded in the spring, they can be planted with Azolla, which then quickly multiplies to cover the water, suppressing weeds. The rotting plant material resulting from the die off of this Azolla releases nitrogen into the water for the rice plants, providing up to nine tonnes of protein per hectare per year.
+त बचने में मदद मिलती है। एक घरेलू आपातकालीन योजना तैयार करें। अपने घर में अपने आपातकालीन बचाव वस्‍तुएं व्‍यवस्थित करें और इनका सही रखरखाव बनाए रखें, साथ ही एक साथ ले जाने योग्‍य गेटअवे किट (बचाव किट) भी तैयार करें। गिरने, ढंकने और थामने का अभ्‍यास करें।अपने घर में, स्‍कूल या कार्यस्‍थल में सुरक्षित स्‍थलों को पहचानें। | aseo; herramientas y alambre. Es importante que los ciudadanos estén atentos a las indicaciones de las autoridades de Defensa Civil que van brindando en cada momento a través de los diferentes medios de comunicación. ¿Qué hacer en caso de un terremoto? - Conserve la calma, no permita que el pánico se apodere de usted. - Tranquilice a las personas que estén a su alrededor. - Ejecute las acciones previstas en el plan familiar. - Diríjase a los lugares seguros previamente establecidos; coloque la cabeza entre las rodilla y cúbrala con las manos o póngase en posición fetal, cubriéndose la cabeza. - En general se ha comprobado que cuando las paredes o techos caen queda una zona de sombra que constituye un hueco en el que se puede salvar de ser aplastado. - No utilice los ascensores. - Aléjese de los objetos que puedan caer, deslizarse o quebrarse.
 
-### test_query357 · negative_test_query357_00002 · PARTIAL
+### test_query1299 · negative_test_query1299_00006 · PARTIAL
 
-Windows 282958 / 1518596 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 8685 passage 7
+Windows 294238 / 1052946 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8178 passage 15
 
-Aquatic Azolla and its cyanobacterial fixation of atmospheric nitrogen align, with different growth and symbiosis details.
+Shared gas leak response of opening windows, evacuating and shutting off gas.
 
 Evaluation | Training
 ---|---
-एजोला पानी में पनपने वाला छोटे बारीक पौधों के जाति का होता है जिसे वैज्ञानिक भाषा में फर्न कहा जाता है। एजोला की पंखुड़ियो में एनाबिना (Anabaena,) नामक नील हरित काई के जाति का एक सूक्ष्मजीव होता है जो सूर्य के प्रकाश में वायुमण्डलीय नत्रजन का यौगिकीकरण करता है और हरे खाद की तरह फसल को नत्रजन की पूर्ति करता है। एजोला की विशेषता यह है कि यह अनुकूल वातावरण में ५ दिनों में ही दो-गुना हो जाता है। यदि इसे पूरे वर्ष बढ़ने दिया जाये तो | Azolla floats on the surface of water by means of numerous small, closely overlapping scale-like leaves, with their roots hanging in the water. They form a symbiotic relationship with the cyanobacterium Anabaena azollae, an extracellular endosymbiont (living outside the host&#x27;s cells) which fixes atmospheric nitrogen. The typical limiting factor on its growth is phosphorus; thus, an abundance of phosphorus - due for example to eutrophication or chemical runoff - often leads to Azolla blooms. Unlike all other known plants, its symbiotic microorganism transfers directly from one generation to the next. A. azollae is completely dependent on its host, as several of its genes have either been lost or transferred to the nucleus in Azolla&#x27;s cells.
+यदि आपको गैस की गंध आती है या आप कोई धमाके या सरसराहट की आवाज सुनते हैं, तो एक खिड़की खोलें, हर एक को जल्‍दी से बाहर निकालें और गैस बंद कर दें यदि आप ऐसा कर सकें। यदि आप चिंगारियां निकलती देखें, टूटे हुए तार या बिजली के सिस्‍टम क्षतिग्रस्‍त हो चुके देखें, तो मुख्‍य फ्यूज बॉक्‍स से बिजली आपूर्ति बंद कर दें यदि ऐसा करना सुरक्षित हो। | Der Strom ist ausgefallen? Sie riechen Gas? Keine Panik! Bei Problemen oder Störungen bieten wir Ihnen einen 24-Stunden-Service. Hier finden Sie alle wichtigen Telefonnummern, die Sie im Falle einer Störung bei der Strom-, Gas- und Wasser- oder Fernwärme-versorgung benötigen. Sie erreichen unseren Notdienst rund um die Uhr: Ruhe bewahren - keine Panik Erdgas riecht dank des beigemischten Duftstoffs so intensiv, dass selbst kleinste Gasmengen wahrgenommen werden. Kein offenes Feuer, keine Funken Riecht es nach Gas, ist offenes Feuer tabu. Keine Flammen (Streichhölzer, Kerzen), keine Funken (Feuerzeug), keine Lichtschalter betätigen, nicht im Haus telefonieren, auch nicht mit dem Handy. Fenster auf, keine elektrischen Geräte Alle Fenster öffnen. Frische Luft senkt die Gaskonzentration im Raum. Wenn möglich, Türen und Fenster weit öffnen, für Durchzug sorgen. Gashahn zu Schließen Sie den Hauptabsperrhahn im Keller und/oder den Gashahn am Gaszähler. Mitbewohner warnen Warnen Sie Ihre Mitbewohner und verlassen Sie so schnell wie möglich das Haus. An Türen klopfen, nicht
 
-### test_query357 · negative_test_query357_00002 · DIFFERENT
+### test_query1299 · negative_test_query1299_00006 · PARTIAL
 
-Windows 282958 / 510644 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9316 passage 1
+Windows 294238 / 1172578 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 8527 passage 3
 
-Aquatic Azolla fern shared, with largely different nitrogen fixation, growth and taxonomy.
+Shared ventilation and prompt evacuation during a suspected gas leak.
 
 Evaluation | Training
 ---|---
-एजोला पानी में पनपने वाला छोटे बारीक पौधों के जाति का होता है जिसे वैज्ञानिक भाषा में फर्न कहा जाता है। एजोला की पंखुड़ियो में एनाबिना (Anabaena,) नामक नील हरित काई के जाति का एक सूक्ष्मजीव होता है जो सूर्य के प्रकाश में वायुमण्डलीय नत्रजन का यौगिकीकरण करता है और हरे खाद की तरह फसल को नत्रजन की पूर्ति करता है। एजोला की विशेषता यह है कि यह अनुकूल वातावरण में ५ दिनों में ही दो-गुना हो जाता है। यदि इसे पूरे वर्ष बढ़ने दिया जाये तो | Azolla (mosquito fern, duckweed fern, fairy moss, water fern) is a genus of seven species of aquatic ferns in the family Salviniaceae. They are extremely reduced in form and specialized, looking nothing like other typical ferns but more resembling duckweed or some mosses.
+यदि आपको गैस की गंध आती है या आप कोई धमाके या सरसराहट की आवाज सुनते हैं, तो एक खिड़की खोलें, हर एक को जल्‍दी से बाहर निकालें और गैस बंद कर दें यदि आप ऐसा कर सकें। यदि आप चिंगारियां निकलती देखें, टूटे हुए तार या बिजली के सिस्‍टम क्षतिग्रस्‍त हो चुके देखें, तो मुख्‍य फ्यूज बॉक्‍स से बिजली आपूर्ति बंद कर दें यदि ऐसा करना सुरक्षित हो। | Der Strom ist ausgefallen? Keine Panik! Bei Problemen oder Störungen bieten wir Ihnen einen 24-Stunden-Service. Hier finden Sie alle wichtigen Telefonnummern, die Sie im Falle einer Störung bei der Strom-, Gas- und Wasser- oder Fernwärme-versorgung benötigen. Sie erreichen unseren Notdienst rund um die Uhr: Ruhe bewahren - keine Panik Erdgas riecht dank des beigemischten Duftstoffs so intensiv, dass selbst kleinste Gasmengen wahrgenommen werden. Kein offenes Feuer, keine Funken Riecht es nach Gas, ist offenes Feuer tabu. Keine Flammen (Streichhölzer, Kerzen), keine Funken (Feuerzeug), keine Lichtschalter betätigen, nicht im Haus telefonieren, auch nicht mit dem Handy. Fenster auf, keine elektrischen Geräte Alle Fenster öffnen. Frische Luft senkt die Gaskonzentration im Raum. Wenn möglich, Türen und Fenster weit öffnen, für Durchzug sorgen. Gashahn zu Mitbewohner warnen Warnen Sie Ihre Mitbewohner und verlassen Sie so schnell wie möglich das Haus. An Türen klopfen, nicht klingen um Funkenbildung zu vermeiden. Haus verlassen
 
-### test_query357 · negative_test_query357_00004 · PARTIAL
+### test_query1299 · negative_test_query1299_00006 · PARTIAL
 
-Windows 282961 / 1518595 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 8685 passage 6
+Windows 294238 / 1052947 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8178 passage 15
 
-Azolla spreads in rice paddies and supplies nitrogen as green fertilizer, with differing timings and performance details.
+Shared shutting the gas valve and warning occupants to leave quickly.
 
 Evaluation | Training
 ---|---
-अजोला का प्रयोग मुख्यतः धान की खेती में किया जाता है जिसमें सभी किस्मों का प्रयोग हम कर सकते हैं अगर Junwer29 का प्रयोग करते हैं तो अधिक लाभ मिलता है धान की रोपाई के 20 से 25 दिन बाद हम इसे खेतों में डाल सकते हैं एक बार डालने के बाद आसानी से पूरे खेत में यह फैल जाता है खेती में एजोला को हरी खाद के रूप में रामबाण माना गया है अजोला को खाद के रूप में प्रयोग करने से भूमि में कार्बनिकक गुणों में बढ़ोतरी व फसल में नाइट्रोजन की पूर्ति करना | The nitrogen-fixing capability of Azolla has led to widespread use as a biofertiliser, especially in parts of southeast Asia. The plant has been used to bolster agricultural productivity in China for over a thousand years. When rice paddies are flooded in the spring, they can be planted with Azolla, which then quickly multiplies to cover the water, suppressing weeds. The rotting plant material resulting from the die off of this Azolla releases nitrogen into the water for the rice plants, providing up to nine tonnes of protein per hectare per year.
+यदि आपको गैस की गंध आती है या आप कोई धमाके या सरसराहट की आवाज सुनते हैं, तो एक खिड़की खोलें, हर एक को जल्‍दी से बाहर निकालें और गैस बंद कर दें यदि आप ऐसा कर सकें। यदि आप चिंगारियां निकलती देखें, टूटे हुए तार या बिजली के सिस्‍टम क्षतिग्रस्‍त हो चुके देखें, तो मुख्‍य फ्यूज बॉक्‍स से बिजली आपूर्ति बंद कर दें यदि ऐसा करना सुरक्षित हो। | sperrhahn im Keller und/oder den Gashahn am Gaszähler. Mitbewohner warnen Warnen Sie Ihre Mitbewohner und verlassen Sie so schnell wie möglich das Haus. An Türen klopfen, nicht klingen um Funkenbildung zu vermeiden. Haus verlassen Entstörungsdienst der Stadtwerke (von außerhalb des Gebäudes) anrufen: 02232 702-555
 
-### test_query357 · negative_test_query357_00006 · PARTIAL
+### test_query13 · negative_test_query13_00000 · PARTIAL
 
-Windows 282967 / 510645 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9316 passage 2
+Windows 278823 / 1544037 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 12491 passage 3
 
-Azolla pinnata occurs in India and floats on water, with differing climate and geographic specifics.
+Jayasi&#x27;s epic as Padmini&#x27;s source and possibly fictional character shared, with language and story details.
 
 Evaluation | Training
 ---|---
-अजोला जल की सतह पर मुक्त रूप से तैरने वाला फर्न है। यह छोटे-छोटे समूह में हरित गुक्ष्छ की तरह तैरता है। भारत में मुख्य रूप से &quot;अजोला पिन्नाटा&quot; नामक अजोला की जाति पाई जाती है जो काफी हद तक गर्मी सहन करने वाली जाति है। | Azolla pinnata is a species of fern known by several common names, including mosquitofern, feathered mosquitofern and water velvet. It is native to much of Africa, Asia (Brunei Darussalam, China, India, Japan, Korea, and the Philippines) and parts of Australia. It is an aquatic plant, its frond floating upon the surface of the water. It grows in quiet and slow-moving water bodies, because swift currents and waves break up the plant.
+और इनका ऐतिहासिक अस्तित्व तो प्रायः इतिहासकारों द्वारा काल्पनिक स्वीकार कर लिया गया है। इस नाम का मुख्य स्रोत मलिक मुहम्मद जायसी कृत &#x27;पद्मावत&#x27; नामक महाकाव्य है। अन्य जिस किसी ऐतिहासिक स्रोतों या ग्रंथों में &#x27;पद्मावती&#x27; या &#x27;पद्मिनी&#x27; का वर्णन हुआ है वे सभी &#x27;पद्मावत&#x27; के परवर्ती हैं। | Padmavat (or Padmawat) is an epic poem written in 1540 by Sufi poet Malik Muhammad Jayasi, who wrote it in the Hindustani language of Awadhi, and originally in the Persian Nastaʿlīq script. It is the oldest extant text among the important works in Awadhi. A famous piece of Sufi literature from the period, it relates an allegorical fictional story about the Delhi Sultan Alauddin Khalji&#x27;s desire for the titular Padmavati, the Queen of Chittor. Alauddin Khalji and Padmavati&#x27;s husband Ratan Sen are historical figures, whereas Padmavati may have been a fictional character.
 
-### test_query357 · negative_test_query357_00006 · PARTIAL
+### test_query13 · negative_test_query13_00000 · PARTIAL
 
-Windows 282967 / 510644 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9316 passage 1
+Windows 278823 / 512950 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9676 passage 1
 
-Azolla is a small aquatic fern, with Indian species and heat tolerance versus genus taxonomy.
+Padmavati&#x27;s uncertain historicity and earliest Jayasi Padmavat source shared, with much more plot in English.
 
 Evaluation | Training
 ---|---
-अजोला जल की सतह पर मुक्त रूप से तैरने वाला फर्न है। यह छोटे-छोटे समूह में हरित गुक्ष्छ की तरह तैरता है। भारत में मुख्य रूप से &quot;अजोला पिन्नाटा&quot; नामक अजोला की जाति पाई जाती है जो काफी हद तक गर्मी सहन करने वाली जाति है। | Azolla (mosquito fern, duckweed fern, fairy moss, water fern) is a genus of seven species of aquatic ferns in the family Salviniaceae. They are extremely reduced in form and specialized, looking nothing like other typical ferns but more resembling duckweed or some mosses.
+और इनका ऐतिहासिक अस्तित्व तो प्रायः इतिहासकारों द्वारा काल्पनिक स्वीकार कर लिया गया है। इस नाम का मुख्य स्रोत मलिक मुहम्मद जायसी कृत &#x27;पद्मावत&#x27; नामक महाकाव्य है। अन्य जिस किसी ऐतिहासिक स्रोतों या ग्रंथों में &#x27;पद्मावती&#x27; या &#x27;पद्मिनी&#x27; का वर्णन हुआ है वे सभी &#x27;पद्मावत&#x27; के परवर्ती हैं। | Padmini, also known as Padmavati, was a legendary 13th-14th century Indian queen (Rani). The earliest source to mention her is &quot;Padmavat&quot;, an epic poem written by Malik Muhammad Jayasi in 1540 CE. The text, which features elements of fantasy, describes her story as follows: Padmavati was an exceptionally beautiful princess of the Singhal kingdom (Sri Lanka). Ratan Sen, the Rajput ruler of Chittor, heard about her beauty from a talking parrot named Hiraman. After an adventurous quest, he married her and brought her to Chittor. Alauddin Khalji, the Sultan of Delhi also heard about her beauty, and attacked Chittor to obtain her. Meanwhile, Ratan Sen was killed in a combat with Devpal, the king of Kumbhalner who was also enamoured with Padmavati&#x27;s beauty. Before Alauddin Khalji could capture Chittor, Padmavati and her companions committed Jauhar (self-immolation) to protect their honour.
 
-### test_query36 · negative_test_query36_00004 · PARTIAL
+### test_query13 · negative_test_query13_00002 · PARTIAL
 
-Windows 279114 / 466861 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5336 passage 3
+Windows 278826 / 512950 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9676 passage 1
 
-Centigrade name and water freezing at zero and boiling at 100 shared, with added scale history and definitions.
+Singhal princess, beauty, Ratan Sen&#x27;s marriage, return to Chittor and Khalji&#x27;s siege shared, with different plot details.
 
 Evaluation | Training
 ---|---
-इसे सेन्टीग्रेड पैमाना भी कहते हैं। इस पैमाने के अनुसार पानी, सामान्य दबाव पर 0 डिग्री सेल्सियस पर जमता है और 100 डिग्री सेल्सियस पर उबलता है। | Celsius, also known as centigrade, is a scale and unit of measurement for temperature. As an SI derived unit, it is used by most countries in the world. It is named after the Swedish astronomer Anders Celsius (1701–1744), who developed a similar temperature scale. The degree Celsius (°C) can refer to a specific temperature on the Celsius scale as well as a unit to indicate a temperature interval, a difference between two temperatures or an uncertainty. Before being renamed to honour Anders Celsius in 1948, the unit was called centigrade, from the Latin centum, which means 100, and gradus, which means steps. Celsius temperature scale, also called centigrade temperature scale, scale based on 0° for the freezing point of water and 100° for the boiling point of water. This scale is widely taught in schools today, by international agreement the unit &quot;degree Celsius&quot; and the Celsius scale are currently defined by two different temperatures: absolute zero, and the triple point of VSMOW (specially purified water). This definition also precisely relates the Celsius scale to the kelvin
+जायसी के अनुसार पद्मावती सिंहल द्वीप के राजा गंधर्वसेन की पुत्री थी और चित्तौड़ के राजा रतन सिंह योगी के वेश में वहाँ जाकर अनेक वर्षों के प्रयत्न के पश्चात उसके साथ विवाह कर के उन्हे चित्तौड़ ले आये थे। वह अद्वितीय सुन्दरी थी और रतनसेन के द्वारा निरादृत कवि-पंडित-तांत्रिक राघव चेतन के द्वारा उनके रूप का वर्णन सुनकर दिल्ली के सुल्तान अलाउद्दीन खिलजी ने चित्तौड़गढ़ पर आक्रमण कर दिया था। 8 माह के युद्ध के बाद भी | Padmini, also known as Padmavati, was a legendary 13th-14th century Indian queen (Rani). The earliest source to mention her is &quot;Padmavat&quot;, an epic poem written by Malik Muhammad Jayasi in 1540 CE. The text, which features elements of fantasy, describes her story as follows: Padmavati was an exceptionally beautiful princess of the Singhal kingdom (Sri Lanka). Ratan Sen, the Rajput ruler of Chittor, heard about her beauty from a talking parrot named Hiraman. After an adventurous quest, he married her and brought her to Chittor. Alauddin Khalji, the Sultan of Delhi also heard about her beauty, and attacked Chittor to obtain her. Meanwhile, Ratan Sen was killed in a combat with Devpal, the king of Kumbhalner who was also enamoured with Padmavati&#x27;s beauty. Before Alauddin Khalji could capture Chittor, Padmavati and her companions committed Jauhar (self-immolation) to protect their honour.
 
-### test_query36 · negative_test_query36_00004 · PARTIAL
+### test_query13 · negative_test_query13_00002 · PARTIAL
 
-Windows 279114 / 1354126 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 21215 passage 0
+Windows 278828 / 512950 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9676 passage 1
 
-Normal-pressure freezing and boiling points match, with historical scale reversal only in English.
+Khalji&#x27;s attack and Ratan&#x27;s fatal conflict with Devpal shared, with different rescue and marriage details.
 
 Evaluation | Training
 ---|---
-इसे सेन्टीग्रेड पैमाना भी कहते हैं। इस पैमाने के अनुसार पानी, सामान्य दबाव पर 0 डिग्री सेल्सियस पर जमता है और 100 डिग्री सेल्सियस पर उबलता है। | Since 1743, the Celsius scale has been based on 0 °C for the freezing point of water and 100 °C for the boiling point of water at 1 atm pressure. Prior to 1743 the values were reversed (i.e. the boiling point was 0 degrees and the freezing point was 100 degrees). The 1743 scale reversal was proposed by Jean-Pierre Christin.
+ालकियों में पद्मावती की सखियों के रूप में जाकर राजा रतनसिंह को मुक्त कराया गया। परंतु इस छल का पता चलते ही अलाउद्दीन खिलजी ने प्रबल आक्रमण किया, जिसमें दिल्ली गये प्रायः सारे राजपूत योद्धा मारे गये। राजा रतन सिंह चित्तौड़ लौटे परंतु यहाँ आते ही उन्हें कुंभलनेर पर आक्रमण करना पड़ा और कुंभलनेर के शासक देवपाल के साथ युद्ध में देवपाल मारा गया परंतु राजा रतन सिंह भी अत्यधिक घायल होकर चित्तौड़ लौटे और स्वर्ग सिधार गये। | Padmini, also known as Padmavati, was a legendary 13th-14th century Indian queen (Rani). The earliest source to mention her is &quot;Padmavat&quot;, an epic poem written by Malik Muhammad Jayasi in 1540 CE. The text, which features elements of fantasy, describes her story as follows: Padmavati was an exceptionally beautiful princess of the Singhal kingdom (Sri Lanka). Ratan Sen, the Rajput ruler of Chittor, heard about her beauty from a talking parrot named Hiraman. After an adventurous quest, he married her and brought her to Chittor. Alauddin Khalji, the Sultan of Delhi also heard about her beauty, and attacked Chittor to obtain her. Meanwhile, Ratan Sen was killed in a combat with Devpal, the king of Kumbhalner who was also enamoured with Padmavati&#x27;s beauty. Before Alauddin Khalji could capture Chittor, Padmavati and her companions committed Jauhar (self-immolation) to protect their honour.
 
-### test_query361 · negative_test_query361_00005 · PARTIAL
+### test_query13 · negative_test_query13_00002 · PARTIAL
 
-Windows 283012 / 1282697 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 3541 passage 2
+Windows 278826 / 1058866 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8675 passage 4
 
-Srinagar is Jammu and Kashmir&#x27;s largest capital and noted for waterways, houseboats and gardens.
+Jayasi source, Ratan and Padmavati&#x27;s marriage, beauty and Khalji&#x27;s attack shared, with film casting versus epic plot.
 
 Evaluation | Training
 ---|---
-यह जम्‍मू कश्‍मीर की राजधानी है और यहाँ का सबसे बड़ा शहर है। समुद्र तल से 1730 मी. की ऊँचाई पर स्थित श्रीनगर नहर, हाउस बोट और मुगल गार्डन के लिए मशहूर है। | Srinagar (English: , ) is a city in Indian-administered Jammu and Kashmir in the disputed Kashmir region. It is the largest city and summer capital of Jammu and Kashmir, which is an Indian-administered union territory. It lies in the Kashmir Valley along the banks of the Jhelum River, and the shores of Dal and Anchar lakes, between the Hari Parbat and Shankaracharya hills. The city is known for its natural environment, various gardens, waterfronts and houseboats. It is also known for traditional Kashmiri handicrafts like the Kashmir shawl (made of pashmina and cashmere wool), papier-mâché, wood carving, carpet weaving, and jewel making, as well as for dried fruits. It is the second-largest metropolitan area in the Himalayas (after Kathmandu, the capital of Nepal).
+जायसी के अनुसार पद्मावती सिंहल द्वीप के राजा गंधर्वसेन की पुत्री थी और चित्तौड़ के राजा रतन सिंह योगी के वेश में वहाँ जाकर अनेक वर्षों के प्रयत्न के पश्चात उसके साथ विवाह कर के उन्हे चित्तौड़ ले आये थे। वह अद्वितीय सुन्दरी थी और रतनसेन के द्वारा निरादृत कवि-पंडित-तांत्रिक राघव चेतन के द्वारा उनके रूप का वर्णन सुनकर दिल्ली के सुल्तान अलाउद्दीन खिलजी ने चित्तौड़गढ़ पर आक्रमण कर दिया था। 8 माह के युद्ध के बाद भी | Padmaavat is a 2018 Indian Hindi-language historical drama film directed by Sanjay Leela Bhansali. Based on the epic poem of the same name by Malik Muhammad Jayasi, it stars Deepika Padukone as Rani Padmavati, a Rajput queen known for her beauty, wife of Maharawal Ratan Singh, played by Shahid Kapoor. Sultan Alauddin Khalji, played by Ranveer Singh, hears of her beauty and attacks her kingdom to enslave her. Aditi Rao Hydari, Jim Sarbh, Raza Murad, and Anupriya Goenka featured in supporting roles.
 
-### test_query366 · negative_test_query366_00004 · PARTIAL
+### test_query13 · negative_test_query13_00002 · PARTIAL
 
-Windows 283067 / 1388263 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 31745 passage 1
+Windows 278826 / 1544037 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 12491 passage 3
 
-Adidas supplies NBA teams, with separate uniform rollout and superstar sponsorship details.
+Jayasi&#x27;s story of Ratan Sen, Padmavati and Khalji&#x27;s desire and attack shared, with different publishing and plot details.
 
 Evaluation | Training
 ---|---
-एडिडास नेशनल बास्केटबॉल एसोसिएशन (एनबीए) का प्रमुख प्रायोजक है और उसका आपूर्तिकर्ता भी है। कम्पनी ने हाल ही में एनबीए खेल की एक नयी जर्सी का अनावरण किया है, जिसे 2010–2011 के दौरे में शुरू होने वाले खेलों में सभी एनबीए खिलाडियों के द्वारा पहना जाएगा. | twickelt. Adidas ist derzeit offizieller Ausstatter aller Teams der National Basketball Association (NBA) und sponsert zahlreiche Basketball-Superstars wie Derrick Rose und Dwight Howard. adidas Basketballbekleidung bei ballside.com
+जायसी के अनुसार पद्मावती सिंहल द्वीप के राजा गंधर्वसेन की पुत्री थी और चित्तौड़ के राजा रतन सिंह योगी के वेश में वहाँ जाकर अनेक वर्षों के प्रयत्न के पश्चात उसके साथ विवाह कर के उन्हे चित्तौड़ ले आये थे। वह अद्वितीय सुन्दरी थी और रतनसेन के द्वारा निरादृत कवि-पंडित-तांत्रिक राघव चेतन के द्वारा उनके रूप का वर्णन सुनकर दिल्ली के सुल्तान अलाउद्दीन खिलजी ने चित्तौड़गढ़ पर आक्रमण कर दिया था। 8 माह के युद्ध के बाद भी | Padmavat (or Padmawat) is an epic poem written in 1540 by Sufi poet Malik Muhammad Jayasi, who wrote it in the Hindustani language of Awadhi, and originally in the Persian Nastaʿlīq script. It is the oldest extant text among the important works in Awadhi. A famous piece of Sufi literature from the period, it relates an allegorical fictional story about the Delhi Sultan Alauddin Khalji&#x27;s desire for the titular Padmavati, the Queen of Chittor. Alauddin Khalji and Padmavati&#x27;s husband Ratan Sen are historical figures, whereas Padmavati may have been a fictional character.
 
-### test_query367 · negative_test_query367_00000 · PARTIAL
+### test_query13 · negative_test_query13_00006 · PARTIAL
 
-Windows 283071 / 447843 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4268 passage 0
+Windows 278833 / 512950 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9676 passage 1
 
-Raphael&#x27;s dates, nationality, Renaissance roles and master trio align, with substantial art history in English.
+Ratan Sen, Padmavati and Khalji&#x27;s attack and the story&#x27;s fictional elements overlap, with distinct other plot details.
 
 Evaluation | Training
 ---|---
-राफेल (Raffaello Sanzio da Urbino या Raphael , 1483 – 1520) परम पुनरुत्थान काल के इटली के महान चित्रकार एवं वास्तुशिल्पी थे। लियोनार्डो दा विन्ची , माइकल एंजेलो और राफेल अपने युग के महान कलाकार हैं। | Raffaello Sanzio da Urbino (; April 6 or March 28, 1483 - April 6, 1520), known as Raphael (,), was an Italian painter and architect of the High Renaissance. His work is admired for its clarity of form, ease of composition, and visual achievement of the Neoplatonic ideal of human grandeur. Together with Michelangelo and Leonardo da Vinci, he forms the traditional trinity of great masters of that period. Raphael was enormously productive, running an unusually large workshop and, despite his death at 37, leaving a large body of work. Many of his works are found in the Vatican Palace, where the frescoed Raphael Rooms were the central, and the largest, work of his career. The best known work is The School of Athens in the Vatican Stanza della Segnatura. After his early years in Rome much of his work was executed by his workshop from his drawings, with considerable loss of quality. He was extremely influential in his lifetime, though outside Rome his work was mostly known from his collaborative printmaking. After his death, the influence of his great rival Michelangelo was more
+लिया, परंतु वास्तव में वह आजकल के ऐतिहासिक उपन्यासों की सी कविताबद्ध कथा है, जिसका कलेवर इन ऐतिहासिक बातों पर रचा गया है कि रतनसेन (रत्नसिंह) चित्तौड़ का राजा, पद्मिनी या पद्मावती उसकी राणी और अलाउद्दीन दिल्ली का सुल्तान था, जिसने रतनसेन (रत्नसिंह) से लड़कर चित्तौड़ का किला छीना था। बहुधा अन्य सब बातें कथा को रोचक बनाने के लिए कल्पित खड़ी की गई है; क्योंकि रत्नसिंह एक बरस भी राज्य करने नहीं पाया, ऐसी दशा में योगी बन कर उस | Padmini, also known as Padmavati, was a legendary 13th-14th century Indian queen (Rani). The earliest source to mention her is &quot;Padmavat&quot;, an epic poem written by Malik Muhammad Jayasi in 1540 CE. The text, which features elements of fantasy, describes her story as follows: Padmavati was an exceptionally beautiful princess of the Singhal kingdom (Sri Lanka). Ratan Sen, the Rajput ruler of Chittor, heard about her beauty from a talking parrot named Hiraman. After an adventurous quest, he married her and brought her to Chittor. Alauddin Khalji, the Sultan of Delhi also heard about her beauty, and attacked Chittor to obtain her. Meanwhile, Ratan Sen was killed in a combat with Devpal, the king of Kumbhalner who was also enamoured with Padmavati&#x27;s beauty. Before Alauddin Khalji could capture Chittor, Padmavati and her companions committed Jauhar (self-immolation) to protect their honour.
 
-### test_query367 · negative_test_query367_00003 · PARTIAL
+### test_query13 · negative_test_query13_00006 · PARTIAL
 
-Windows 283074 / 1181768 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 9580 passage 9
+Windows 278833 / 1544037 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 12491 passage 3
 
-Raphael is an Italian Renaissance painter, with different career detail and chronology.
+Padmavat&#x27;s historical Sultan and Ratan Sen and fictionalized love and siege shared, with different claims about Padmavati.
 
 Evaluation | Training
 ---|---
-राफेल का जन्म इटली के उर्बीनो ( Urbino) में हुआ था। उसके पिता जियोवान्नी सान्ती एक चित्रकार थे। 1500 में रैफेल पेरुजिहनो के यहाँ कार्य सीखने लगा। &#x27;सैनिक का स्वप्न&#x27; नामक चित्र की रचना उसने इसी समय की जब वह मात्र 17 वर्ष का था। 1500-1510 का युग रैफेल के लिये एक महान चित्रकार के रूप में उदय का युग था। | Raffaello Sanzio da Urbino (; March 28 or April 6, 1483April 6, 1520), now generally known in English as Raphael ( , ), was an Italian painter and architect of the High Renaissance. His work is admired for its clarity of form, ease of composition, and visual achievement of the Neoplatonic ideal of human grandeur. Together with Leonardo da Vinci and Michelangelo, he forms the traditional trinity of great masters of that period.
+लिया, परंतु वास्तव में वह आजकल के ऐतिहासिक उपन्यासों की सी कविताबद्ध कथा है, जिसका कलेवर इन ऐतिहासिक बातों पर रचा गया है कि रतनसेन (रत्नसिंह) चित्तौड़ का राजा, पद्मिनी या पद्मावती उसकी राणी और अलाउद्दीन दिल्ली का सुल्तान था, जिसने रतनसेन (रत्नसिंह) से लड़कर चित्तौड़ का किला छीना था। बहुधा अन्य सब बातें कथा को रोचक बनाने के लिए कल्पित खड़ी की गई है; क्योंकि रत्नसिंह एक बरस भी राज्य करने नहीं पाया, ऐसी दशा में योगी बन कर उस | Padmavat (or Padmawat) is an epic poem written in 1540 by Sufi poet Malik Muhammad Jayasi, who wrote it in the Hindustani language of Awadhi, and originally in the Persian Nastaʿlīq script. It is the oldest extant text among the important works in Awadhi. A famous piece of Sufi literature from the period, it relates an allegorical fictional story about the Delhi Sultan Alauddin Khalji&#x27;s desire for the titular Padmavati, the Queen of Chittor. Alauddin Khalji and Padmavati&#x27;s husband Ratan Sen are historical figures, whereas Padmavati may have been a fictional character.
 
-### test_query367 · negative_test_query367_00004 · PARTIAL
+### test_query13 · negative_test_query13_00007 · PARTIAL
 
-Windows 283075 / 447843 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4268 passage 0
+Windows 278840 / 512950 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9676 passage 1
 
-Raphael worked at the Vatican in Rome and painted School of Athens, with distinct biographical and visual details.
+Both relate Ratan Sen&#x27;s death, Padmini&#x27;s jauhar and Khalji&#x27;s takeover attempt, with different death accounts and plot.
 
 Evaluation | Training
 ---|---
-1508 में वह रोम गया तथा पोप जूलियस द्वितीय के द्वारा वैटिकन में चित्रांकन के लिये नियुक्त किया गया। शीघ्र ही यह वहाँ का प्रधान चित्रकार हो गया। यहाँ राफेल ने &#x27;स्कूल आॅफ ऐथेन्स&#x27; नामक प्रसिद्ध कृति बनायी। यह चरम पुनरुत्थान काल की उत्तम कृति मानी जाती है। इसमें प्लेटो तथा अरस्तू को बात करते हुए बाहर आते दिखाया है। प्लेटो की हस्तमुद्रा ऊपर की ओर संकेत कर रही है। इसके वस्त्रों का रंग लाल और उसकी सलवटें उर्ध्वलय में हैं। | Raffaello Sanzio da Urbino (; April 6 or March 28, 1483 - April 6, 1520), known as Raphael (,), was an Italian painter and architect of the High Renaissance. His work is admired for its clarity of form, ease of composition, and visual achievement of the Neoplatonic ideal of human grandeur. Together with Michelangelo and Leonardo da Vinci, he forms the traditional trinity of great masters of that period. Raphael was enormously productive, running an unusually large workshop and, despite his death at 37, leaving a large body of work. Many of his works are found in the Vatican Palace, where the frescoed Raphael Rooms were the central, and the largest, work of his career. The best known work is The School of Athens in the Vatican Stanza della Segnatura. After his early years in Rome much of his work was executed by his workshop from his drawings, with considerable loss of quality. He was extremely influential in his lifetime, though outside Rome his work was mostly known from his collaborative printmaking. After his death, the influence of his great rival Michelangelo was more
+ा राजा रत्नसिंह इस लड़ाई में लक्ष्मणसिंह आदि कई सामंतो सहित मारा गया, उसकी राणी पद्मिनी ने कई स्त्रियों सहित जौहर की अग्नि में प्राणाहुति दी; इस प्रकार चित्तौड़ पर थोड़े-से समय के लिए मुसलमानों का अधिकार हो गया। बाकी बहुधा सब बातें कल्पना से खड़ी की गई है।&quot; | Padmini, also known as Padmavati, was a legendary 13th-14th century Indian queen (Rani). The earliest source to mention her is &quot;Padmavat&quot;, an epic poem written by Malik Muhammad Jayasi in 1540 CE. The text, which features elements of fantasy, describes her story as follows: Padmavati was an exceptionally beautiful princess of the Singhal kingdom (Sri Lanka). Ratan Sen, the Rajput ruler of Chittor, heard about her beauty from a talking parrot named Hiraman. After an adventurous quest, he married her and brought her to Chittor. Alauddin Khalji, the Sultan of Delhi also heard about her beauty, and attacked Chittor to obtain her. Meanwhile, Ratan Sen was killed in a combat with Devpal, the king of Kumbhalner who was also enamoured with Padmavati&#x27;s beauty. Before Alauddin Khalji could capture Chittor, Padmavati and her companions committed Jauhar (self-immolation) to protect their honour.
 
-### test_query367 · negative_test_query367_00004 · PARTIAL
+### test_query130 · negative_test_query130_00000 · PARTIAL
 
-Windows 283075 / 447863 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4268 passage 13
+Windows 280220 / 1002333 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4577 passage 2
 
-Raphael moved to Rome in 1508 at invitation of Julius II, with previous art versus School of Athens details.
+Diet affects obesity and other conditions and dietary control can help, with different conditions and purported effects.
 
 Evaluation | Training
 ---|---
-1508 में वह रोम गया तथा पोप जूलियस द्वितीय के द्वारा वैटिकन में चित्रांकन के लिये नियुक्त किया गया। शीघ्र ही यह वहाँ का प्रधान चित्रकार हो गया। यहाँ राफेल ने &#x27;स्कूल आॅफ ऐथेन्स&#x27; नामक प्रसिद्ध कृति बनायी। यह चरम पुनरुत्थान काल की उत्तम कृति मानी जाती है। इसमें प्लेटो तथा अरस्तू को बात करते हुए बाहर आते दिखाया है। प्लेटो की हस्तमुद्रा ऊपर की ओर संकेत कर रही है। इसके वस्त्रों का रंग लाल और उसकी सलवटें उर्ध्वलय में हैं। | Michelangelo&#x27;s Doni Tondo in the kneeling figure on the right, but the rest of the composition is far removed from his style, or that of Leonardo. Though highly regarded at the time, and much later forcibly removed from Perugia by the Borghese, it stands rather alone in Raphael&#x27;s work. His classicism would later take a less literal direction. File:PalaAnsidei.jpg&#124;The Ansidei Madonna, c. 1505, beginning to move on from Perugino File:Raphael - Madonna in the Meadow - Google Art Project.jpg&#124;The Madonna of the Meadow, c. 1506, using Leonardo&#x27;s pyramidal composition for subjects of the Holy Family. File:Raffael stcatherina.jpg&#124;Saint Catherine of Alexandria, 1507, borrows from the pose of Leonardo&#x27;s Leda File:Raffaello, pala baglioni, deposizione.jpg&#124;Deposition of Christ, 1507, drawing from Roman sarcophagi Roman period The Vatican &quot;Stanze&quot; By the end of 1508, he had moved to Rome, where he lived for the rest of his life. He was invited by the new Pope Julius II, perhaps at the suggestion of his architect Donato Bramante, then engaged on St. Peter&#x27;s, who came from just outside
+अनेक रोग, जैसे मधुमेह, बृक्कशोथ, स्थूलता, जठरब्रण इत्यादि आहार से संबंध रखते हैं। इनका निवारण खाद्यों एवं पेयों के नियंत्रण से किया जा सकता है। | 14.01.2022 Leczenie dietą Gdy pojawiają się kłopoty ze zdrowiem w pierwszej kolejności powinno się zastosować terapię pożywieniem. To co spożywasz każdego dnia wpływa na Twój stan psychofizyczny. Jedzenie jest kamieniem węgielnym życia. Odżywia nas, umożliwia rozwój, podtrzymuje naszą egzystencję. Jedzenie terapeutyczne może zapobiegać lub usuwać niektóre dolegliwości. Chińskie powiedzenie „choroba wnika przez usta” dotyczy wielu schorzeń, takich jak wysokie ciśnienie, otyłość, otłuszczona wątroba czy choroby serca – są one ściśle powiązane z dietą. Jeżeli na wczesnym etapie rozwoju tych schorzeń, zmniejszymy spożycie określonych produktów możemy przejąć kontrolę nad swoim zdrowiem i samopoczuciem. Terapia pożywieniem to podejście, w którym w obliczu dolegliwości pożywienie stosujemy jako lekarstwo. Ograniczając spożycie pewnych produktów lub zwiększając konsumpcję danego pożywienia, możemy w naturalny sposób zapobiegać wielu dolegliwościom lub usuwać już istniejące. Istotne jest odpowiednie żywienie w
 
-### test_query367 · negative_test_query367_00006 · PARTIAL
+### test_query1304 · negative_test_query1304_00002 · PARTIAL
 
-Windows 283079 / 447845 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4268 passage 1
+Windows 294294 / 1549678 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 13325 passage 3
 
-Raphael&#x27;s unfinished final Transfiguration at death in 1520 shared, with different completion and broader works.
+Shared urban location on the Sai southeast of Lucknow and administrative division membership.
 
 Evaluation | Training
 ---|---
-राफेल की अन्तिम श्रेष्ठ कृति &#x27;ईसा का दिव्य स्वरुप धारण करना&#x27; है जो उसने 1517 में आरम्भ की तथा 1520 में अपनी मृत्यु तक पूर्ण नहीं कर सके। इसे रैफेल के प्रिय शिष्य ज्यूलियो रोमानो ने पूर्ण किया। 37 वर्ष की आयु में ही रैफेल की मृत्यु हो गयी। किसी भी चित्रकार ने इससे पूर्व इतनी सामाजिक पृतिष्ठा प्राप्त नहीं की थी। | gallery then open to a courtyard on one side, decorated with Roman-style grottesche. He produced a number of significant altarpieces, including The Ecstasy of St. Cecilia and the Sistine Madonna. His last work, on which he was working up to his death, was a large Transfiguration, which together with Il Spasimo shows the direction his art was taking in his final years—more proto-Baroque than Mannerist. File:Raphael&#x27;s Triumph of Galatea 01.jpg&#124;Triumph of Galatea, 1512, his only major mythology, for Chigi&#x27;s villa. File:Raphael - The Miraculous Draft of Fishes - Google Art Project.jpg&#124;The Miraculous Draught of Fishes, 1515, one of the seven remaining Raphael Cartoons for tapestries. File:Raphael Spasimo.jpg&#124;Il Spasimo 1517, brings a new degree of expressiveness to his art. File:Transfiguration Raphael.jpg&#124;Transfiguration, 1520, unfinished at his death. Painting materials Raphael painted several of his works on wood support (Madonna of the Pinks) but he also used canvas (Sistine Madonna) and he was known to employ drying oils such as linseed or walnut oils. His palette was
+यह शहर उत्तर प्रदेश की राजधानी लखनऊ के दक्षिण-पूर्व में, 80 किलो मीटर दूर सई नदी के किनारे बसा हुआ है। पूरे मेहरबान मिश्र मजरे नेरथुवआ का एक ग्राम है जो रायबरेली हैदरगढ रोड पर 40 किलो मीटर पर स्थित है यह लखनऊ डिवीजन का एक हिस्सा है और अक्षांश 25 ° 49 &#x27;उत्तर और 26 ° 36&#x27; उत्तरी और 100 देशांतर ° 41 &#x27;पूर्व और 81 ° 34&#x27; पूर्व के बीच स्थित है। उत्तर में यह जिले लखनऊ और बाराबंकी जिले तहसील हैदर गढ़ तहसील मोहनलाल गंज द्वारा घिरा हुआ है, तहसील मुसाफिर | Raebareli () is a city in Indian state of Uttar Pradesh. It is the administrative headquarters of Raebareli district and a part of Lucknow Division. The city is situated on the banks of the Sai river, southeast of Lucknow. It possesses many architectural features and sites, chief of which is a strong and spacious fort. As of 2011, Raebareli has a population of 191,316 people, in 35,197 households.
 
-### test_query367 · negative_test_query367_00007 · PARTIAL
+### test_query1306 · negative_test_query1306_00001 · PARTIAL
 
-Windows 283080 / 712044 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 2702 passage 3
+Windows 294317 / 406900 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2267 passage 3
 
-Raphael was a Renaissance architect and painter, with distinct building and painting stylistic details.
+Shared body protein breakdown during starvation to sustain essential functions.
 
 Evaluation | Training
 ---|---
-राफेल ने चित्रकला के अलावा वास्तुकला के क्षेत्र में भी काम किया और नाम कमाया। उसने रोमन वास्तुशैली को नया जीवन देने की कोशिश की। रोम का सेंट पीटर गिरिजाघर पुनरुत्थान शैली का उत्कृष्ट उदाहरण है। | Raffaello Sanzio da Urbino (] ; March 28 or April 6, 1483April 6, 1520), known as Raphael ( , ), was an Italian painter and architect of the High Renaissance. His work is admired for its clarity of form, ease of composition, and visual achievement of the Neoplatonic ideal of human grandeur. Together with Michelangelo and Leonardo da Vinci, he forms the traditional trinity of great masters of that period.
+रहता है। ये उपवास की अवस्था में भी बनते रहते हैं। इनके निर्माण के लिए शरीर के सामान्य भाग अपना प्रोटीन ऐमिनो-अम्ल के रूप में प्रदान करते रहते हैं, जिससे ये रासायिनक पदार्थ बनते रहें और शरीर की क्रिया में बाधा न पड़े। | ds containing protein. Ingested proteins are then broken down into amino acids through digestion, which typically involves denaturation of the protein through exposure to acid and hydrolysis by enzymes called proteases. Some ingested amino acids are used for protein biosynthesis, while others are converted to glucose through gluconeogenesis, or fed into the citric acid cycle. This use of protein as a fuel is particularly important under starvation conditions as it allows the body&#x27;s own proteins to be used to support life, particularly those found in muscle. Amino acids are also an important dietary source of nitrogen. History
 
-### test_query368 · negative_test_query368_00000 · PARTIAL
+### test_query1306 · negative_test_query1306_00001 · PARTIAL
 
-Windows 283081 / 558224 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14020 passage 6
+Windows 294316 / 1049020 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 7896 passage 14
 
-London Greenpeace&#x27;s 1990 McDonald&#x27;s leaflet title, allegations and demand to desist and apologize align.
+Shared proteins&#x27; structural roles and functions involving enzymes and hormones.
 
 Evaluation | Training
 ---|---
-मैक्लिबेल ट्राएल, जिसे मैकडॉनल्ड्स रेस्तरां बनाम मौरिस एंड स्टील के नाम से भी जाना जाता है, इस विवाद का एक उदाहरण है। 1990 में, लन्दन ग्रीनपीस (इसका अंतर्राष्ट्रीय समूह ग्रीनपीस से कोई संबंध नहीं है) नामक एक छोटे से समूह से कार्यकर्ताओं ने मैकडॉनल्ड्स के वातावरण, स्वास्थ्य और कार्य के रिकॉर्ड कि आलोचना करते हुए &quot;व्हाट्स रौंग विद मैकडॉनल्ड्स?&quot; शीर्षक के पत्रक वितरित किये. कार्पोरेशन ने समूह को लिखकर इसे रोकने और माफ़ी | in McDonald&#x27;s since the &quot;doors always open&quot; policy. As the staffs introduce, most of the McRefugees stay-in for a short-time-period. Most McRefugees have their own jobs, they reside there for various reasons. Rather than that, the Hong Kong McDonald&#x27;s restaurants are also being as a social center while Hong Kong does not have much. Criticism In 1990, activists from a small group known as London Greenpeace (no connection to the international group Greenpeace) distributed leaflets entitled What&#x27;s wrong with McDonald&#x27;s?, criticizing its environmental, health, and labor record. The corporation wrote to the group demanding they desist and apologize, and, when two of the activists refused to back down, sued them for libel in one of the longest cases in British civil law. A documentary film of the McLibel Trial has been shown in several countries. In the late 1980s, Phil Sokolof, a millionaire businessman who had suffered a heart attack at the age of 43, took out full page newspaper ads in New York, Chicago, and other large cities accusing McDonald&#x27;s menu of being a threat to
+शरीर में कार्बोहाइड्रेट और वसा के समान प्रोटीन का संचय नहीं रहता। शरीर एक जीवित यंत्र है। इसकी रचना का आधार प्रोटीन है। इस यंत्र की यह विशेषता है कि इसके सामान्य भागों में प्रोटीन उपवासकाल में भी आवश्यक अंगों की रक्षा करते रहते हैं। शारीरिक यंत्र का सुचारु रूप से कार्य करते रहना शरीर में बननेवाले रसायनों, किण्वों (एनज़ाइम्स) और हार्मोनों पर निर्भर रहता है। ये उपवास की अवस्था में भी बनते रहते हैं। इनके निर्माण के लिए | Proteínas &#124;Proteínas (do grego &quot;protos&quot; = primeiro) são macromoléculas resultantes da condensação de moléculas de aminoácido, através da ligação peptídica. Juntamente com os glicídios e lipídios, as proteínas constituem a alimentação básica dos animais. No entanto, podemos dizer que as proteínas são ainda mais importantes, pois elas são fundamentais na estrutura, funcionamento e reprodução de todas as células vivas. As proteínas são essenciais ao organismo. Elas desempenham funções de extrema importância para o corpo, como: Componente estrutural dos tecidos corporais (especialmente músculos, cartilagem e ossos), enzimas, hormônios, componentes do sistema imune entre outras. Proteínas são uma fonte de aminoácidos e nitrogênio, necessários para a síntese de proteínas corporais. O papel primário da proteína é suprir aminoácidos para a biossíntese, mas ela pode ser usada também como fonte de energia. As melhores fontes de proteínas são encontradas em alimentos de origem animal, como: carnes, leite e seus derivados, ovo (principalmente a
 
-### test_query368 · negative_test_query368_00001 · PARTIAL
+### test_query1306 · negative_test_query1306_00002 · PARTIAL
 
-Windows 283083 / 558225 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 14020 passage 6
+Windows 294318 / 1411705 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 39808 passage 9
 
-Shared McJob dictionary addition and definition, with additional separate advertising incident.
+Shared baseline adult intake, increased needs in pregnancy, and hepatic and renal burden from excess.
 
 Evaluation | Training
 ---|---
-मैकडॉनल्ड्स के विरोध के बावजूद भी, 2003 में मरियम वेबस्टर्स विज्ञान कॉलिजिअट शब्दकोष में &quot;मैकजॉब&quot; शब्द जोड़ा गया। इसका अर्थ है &quot;कम वेतन वाला कार्य जिसमें कम योग्यता कि आवश्यकता होती है और जो उन्नति के लिए कम मौके प्रदान करता है।&quot; | ssman who had suffered a heart attack at the age of 43, took out full page newspaper ads in New York, Chicago, and other large cities accusing McDonald&#x27;s menu of being a threat to American health, and asking them to stop using beef tallow to cook their french fries. Despite the objections of McDonald&#x27;s, the term &quot;McJob&quot; was added to Merriam-Webster&#x27;s Collegiate Dictionary in 2003. The term was defined as &quot;a low-paying job that requires little skill
+स्वस्थ शरीर के लिए प्रोटीन की दैनिक मात्रा प्राय: निश्चित है। एक युवक के लिए प्रति दिन प्रत्येक किलोग्राम शारीरिक भार के अनुपात में लगभसग एक ग्राम प्रोटीन आवश्यक है और यह आहार से मिलता है। गर्भवती स्त्री तथा बढ़ते हुए शिशु, बालक अथवा तरुण को 50 प्रतिशत अधिक मात्रा में प्रोटीन की आवश्यकता होती है। इससे अधिक प्रोटीन आहार में रहने से शरीर को उसका विश्लेषण करके बहिष्कार करना पड़ता है, जिससे यकृत और वृक्क का कार्य व्यर्थ ही | łych funkcji białek zalicza się między innymi: - regulację gospodarki hormonalnej; - warunkowanie prawidłowego tworzenia kwasów nukleinowych i czynników transkrypcyjnych; - wytwarzanie i przekazywanie impulsów nerwowych; - regulację stężenia metabolitów w komórkach organizmu; - magazynowanie (np. ferrytyna). Jak zatem widać, bez odpowiedniej ilości białek w organizmie, człowiek nie jest w stanie prawidłowo funkcjonować. Zapotrzebowanie organizmu na białko Zalecane minimalne dobowe spożycie białka wynosi 0,8 g/kg masy ciała u zdrowych osób dorosłych, niezależnie od płci czy wskaźnika masy ciała. Zapotrzebowanie to wzrasta jednak wraz z aktywnością fizyczną, a także u osób starszych, kobiet w ciąży i kobiet karmiących piersią. Także w okresie chorób należy zadbać o odpowiednią podaż białka. Nadmiar białka w organizmie Nadmierne spożycie białka i aminokwasów prowadzi do wytwarzania niepożądanej ilości mocznika oraz innych związków. Ilość ta może przekraczać zdolność wątroby i nerek do ich eliminacji. Nie zwiększa to masy
 
-### test_query368 · negative_test_query368_00005 · PARTIAL
+### test_query1306 · negative_test_query1306_00002 · PARTIAL
 
-Windows 283087 / 548107 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13351 passage 10
+Windows 294318 / 682851 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 7212 passage 10
 
-2002 McDonald&#x27;s vegetarian mislabeling suits over fries with beef led to restitution, with different groups and context.
+Shared roughly one gram of daily dietary protein per kilogram of adult weight.
 
 Evaluation | Training
 ---|---
-2002 में, शाकाहारी समूह ने, जिसमें ज़्यादातर हिन्दू और बौद्ध थे, मैकडॉनल्ड्स पर फ्रेंच फ्राइस को शाकाहारी बताकर गलत तरीके से प्रदर्शित करने के लिए सफलतापूर्वक मुकदमा किया, जबकि उसमें गोमांस का शोरबा था। | vegetable under the Perishable Agricultural Commodities Act. This was primarily for trade reasons. French fries do not meet the standard to be listed as a processed food. This classification, referred to as the &quot;French fry rule&quot;, was upheld in the United States Court of Appeals for the Fifth Circuit case Fleming Companies, Inc. v. USDA. In the United States in 2002, the McDonald&#x27;s Corporation agreed to donate to Hindu and other groups to settle lawsuits filed against the chain for mislabeling French fries and hash browns as vegetarian, because their French fries and hash browns were found to contain beef extract added during production. Techniques &#42; Blanching (cooking) &#42; Deep fryer &#42; Deep frying &#42; Vacuum fryer &#42; Chip pan
+स्वस्थ शरीर के लिए प्रोटीन की दैनिक मात्रा प्राय: निश्चित है। एक युवक के लिए प्रति दिन प्रत्येक किलोग्राम शारीरिक भार के अनुपात में लगभसग एक ग्राम प्रोटीन आवश्यक है और यह आहार से मिलता है। गर्भवती स्त्री तथा बढ़ते हुए शिशु, बालक अथवा तरुण को 50 प्रतिशत अधिक मात्रा में प्रोटीन की आवश्यकता होती है। इससे अधिक प्रोटीन आहार में रहने से शरीर को उसका विश्लेषण करके बहिष्कार करना पड़ता है, जिससे यकृत और वृक्क का कार्य व्यर्थ ही | Assistant: The amount of protein you should consume in a day depends on various factors, such as your age, sex, weight, physical activity level, and overall health goals. Generally, it&#x27;s recommended that adults consume 0.8-1 gram of protein per kilogram of body weight per day. For example, if you weigh 70 kg, you should aim to consume around 56-70 grams of protein per day. However, athletes, people who are very active, and older adults may need more protein in their diet. It&#x27;s always best to consult with a qualified healthcare professional or a registered dietitian to determine the right amount of protein you should consume based on your individual requirements.
 
-### test_query368 · negative_test_query368_00007 · PARTIAL
+### test_query1306 · negative_test_query1306_00007 · PARTIAL
 
-Windows 283090 / 768000 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9805 passage 4
+Windows 294328 / 1373976 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 27180 passage 10
 
-Spurlock&#x27;s 2004 McDonald&#x27;s documentary criticizes fast-food nutrition, with distinct corporate response and experiment details.
+Shared gradual refeeding and avoiding digestive overload when breaking a fast.
 
 Evaluation | Training
 ---|---
-मॉरगन स्पर्लौक की 2004 की वृत्तचित्र फिल्म सुपर साइज़ मी यह बताती है कि मैकडॉनल्ड्स के फ़ूड समाज में मोटापे का संक्रमण फैला रहे हैं और यह कि कंपनी अपने ग्राहकों को अपने खाने के बारे में पोषण की सूचना देने में असफल हैं। फिल्म के पहले प्रदर्शन के छः हफ़्तों के बाद, मैकडॉनल्ड्स ने यह घोषणा की कि वह सुपर साइज़ विकल्प हटा रहा है और अडल्ट हैप्पी मील का निर्माण कर रहा है। | Super Size Me is a 2004 American documentary film directed by and starring Morgan Spurlock, an American independent filmmaker. Spurlock&#x27;s film follows a 30-day period from February 1 to March 2, 2003, during which he ate only McDonald&#x27;s food. The film documents this lifestyle&#x27;s drastic effect on Spurlock&#x27;s physical and psychological well-being, and explores the fast food industry&#x27;s corporate influence, including how it encourages poor nutrition for its own profit.
+उपवास तोड़ने के भी विशेष नियम हैं। अनशन: प्राय: फलों के रस से तोड़ा जाता है। रस भी धीरे-धीरे देना चाहिए, जिससे पाचकप्रणाली पर विशेष भार न पड़े। दो तीन दिन थोड़ा रस लेने के पश्चात् आहार के ठोस पदार्थों को भी ऐसे रूप में प्रारंभ करना चाहिए कि आमाशय आदि पर, जो कुछ समय से पाचन के अनभ्यस्त हो गए हैं, अकस्मात् विशेष भार न पड़ जाए। आहार की मात्रा धीरे-धीरे बढ़ानी चाहिए। इस अवधि में शरीर विशेष अधिक मात्रा में प्रोटीन ग्रहण करता है, | n, des nausées, des fringales… et de la mauvaise humeur ! Par contre, après quelques temps, le cerveau sécrète des endorphines, c’est-à-dire de la morphine naturelle, qui donne un effet euphorisant très apprécié. Attention aux jeûnes de plus de 15 jours, car le risque de perte musculaire devient alors très important. Un jeûne “long” n’est que de 6 à 14 jours seulement. &gt; Rompre le jeûne Trop manger après une période de jeûne peut provoquer des crampes d’estomac, des coliques. Il faut donc manger peu, lentement, en utilisant des produits frais et de saison, sans sucre (sauf celui des légumes mais pas celui des fruits sucrés) et sans gluten, sans produits d’origine animale (laits, fromages, viandes). Cette phase de transition dure le temps du jeûne divisé par trois (6 jours de jeûne = 2 jours de transition, par exemple). Comment ça marche ?
 
-### test_query369 · negative_test_query369_00006 · PARTIAL
+### test_query1307 · negative_test_query1307_00007 · PARTIAL
 
-Windows 283102 / 1554342 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 14028 passage 6
+Windows 294337 / 1434015 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 48318 passage 3
 
-Old city with fortress and dense streets and new broad-street town shared, with distinct chronology and landmarks.
+Shared two equal entries per transaction, on debit and credit sides.
 
 Evaluation | Training
 ---|---
-ं प्राचीन दुर्ग तथा पूर्वी भाग में होली रुड अबे तथा राजमहल स्थित हैं। अबे तथा दुर्ग को हाईस्ट्रीट तथा कैनन गेट मार्गों द्वारा संबद्ध किया गया है। नगर के इस भाग में मकान बहुत करीब करीब हैं तथा इमारतें कई तल्ले ऊँची उठती हैं। १८वीं शताब्दी में ग्रेट ब्रिटेन की आर्थिक उन्नति के साथ नगर के उत्तर की ओर एक नए नगर की स्थापना हुई जो प्राचीन भाग से एक लंबे खंड द्वारा अलग होता है। इस नए नगर में सड़कें चौड़ी, सीधी तथा इमारतें खुली | The city consists of an old town, founded in the 11th century, with narrow and irregular streets, including the remains of a fortress and ramparts, plus a new surrounding town with regular and spacious streets and many fine houses.
+डबल एंट्री प्रणाली (Double Entry system): जैसे हम प्रत्येक व्यापार लेनदेन में दो पहलू पाते हैं, जैसे प्राप्त करने वाला पहलू और देय पहलू। इसी प्रकार इस प्रणाली के तहत, हर लेनदेन को दोबारा दर्ज किया जाता है, डेबिट पक्ष पर एक, अर्थात्, प्राप्तकर्ता और क्रेडिट पक्ष पर दूसरा, अर्थात, देय पहलू। | Die doppelte Buchführung (Doppik) zielt auf die Wahrung des Gleichgewichts zwischen Aktiv- und Passivseite der Bilanz. Dazu wird jeder Geschäftsvorfall zweifach in der Geschäftsbuchhaltung erfasst: auf Konto und Gegenkonto – in gleicher Höhe links im Soll und rechts im Haben. Keine Buchung darf ohne entsprechenden Beleg erfolgen. Bebucht wird nicht die Bilanz an sich, sondern Konten zu den einzelnen Bilanzposten. Die Aktiv- und Passivkonten werden am Ende des Geschäftsjahres zur Schlussbilanz zusammengefasst. Doppelt ist diese Form der Buchfuehrung in mehrfacher Hinsicht. Zur Erklärung: Erstens wird jeder Geschäftsvorgang über zwei Konten abgebildet, wie beschrieben. Zweitens sind alle Vorgänge in zwei Büchern enthalten: in zeitlicher Abfolge im Grundbuch und sachlich geordnet nach Konten im Hauptbuch. Drittens lässt sich der wirtschaftliche Erfolg eines Unternehmens auf zweierlei Art messen und belegen: über den Vergleich von Erträgen und Aufwendungen eines Jahres in der Gewinn- und Verlustrechnung (GuV) sowie mittels Gegenüberstellung des Eigenkapitals laut Bilanz
 
-### test_query37 · negative_test_query37_00005 · PARTIAL
+### test_query1307 · negative_test_query1307_00007 · PARTIAL
 
-Windows 279132 / 1408183 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 38515 passage 10
+Windows 294337 / 1050843 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8029 passage 15
 
-Organism interactions with nonliving environment and integrated processes shared, with additional human impact and scales.
+Shared recording each transaction through paired debit and credit entries.
 
 Evaluation | Training
 ---|---
-पारिस्थितिकी तंत्र परिस्थिति-विज्ञान पारिस्थितिकी तंत्र की जैविक और अजैवघटकों का एकीकृत अध्ययन है और एक पारिस्थितिकी तंत्र चौखटे में उनके संपर्क का अध्ययन है। यह विज्ञान पारिस्थितिकी तंत्र के कार्य का निरक्षण करता है और इससे उनके आंशिक जैसे रसायन, आधार-शैल, मिट्टी, पौधें और जानवरों से संबंधित है। पारिस्थितिकी तंत्र शारीरिक और जैविक बनावट का निरीक्षण करता है और इन पारिस्थितिकी तंत्र विशेषताएँ का प्रभाव का | tycznymi, wodnymi i geologicznymi. Procesy badane i obserwowane przez ekologów, nie zachodzą w oderwaniu od siebie – tworzą całość, dzięki której możliwe jest życie na Ziemi. Zależności pomiędzy żywymi organizmami a ich środowiskiem dotyczą całej naszej planety. Wszystko, co robimy, ma wpływ na otaczające nas środowisko. Ponieważ jesteśmy jego elementem, często możemy sami zdecydować, jak będzie ono wyglądało. Naukę o środowisku przyrodniczym można porównać do wielkiego parasola. Znajduje się pod nim wiele różnych dyscyplin naukowych. Nauka o środowisku korzysta z ich doświadczeń, aby jak najlepiej poznać procesy rządzące żywymi organizmami i zależnościami pomiędzy nimi a otaczającym je nieożywionymi elementami środowiska. Pozwala nam także zrozumieć, w jaki sposób człowiek może zmienić swoje oddziaływanie na środowisko. Co badają ekolodzy? Ekolodzy badają oddziaływania pomiędzy istotami żywymi a ich środowiskiem. Oddziaływanie to zachodzi na różnych poziomach: - BIOSFERA – powierzchnia skorupy ziemskiej
+डबल एंट्री प्रणाली (Double Entry system): जैसे हम प्रत्येक व्यापार लेनदेन में दो पहलू पाते हैं, जैसे प्राप्त करने वाला पहलू और देय पहलू। इसी प्रकार इस प्रणाली के तहत, हर लेनदेन को दोबारा दर्ज किया जाता है, डेबिट पक्ष पर एक, अर्थात्, प्राप्तकर्ता और क्रेडिट पक्ष पर दूसरा, अर्थात, देय पहलू। | Passons en revue les bases de la méthode de comptabilité de Pacioli ou de comptabilité en partie double. Sur un bilan ou dans un grand livre, l’actif est égal au passif plus les capitaux propres. Une augmentation de la valeur des actifs est un débit sur le compte et une diminution est un crédit. D’un autre côté, une augmentation du passif ou des capitaux propres est un crédit au compte, noté «CR», et une diminution est un débit, noté «DR». En utilisant la méthode de la double entrée, les comptables saisissent chaque débit et crédit à deux endroits sur le bilan d’une entreprise. Par exemple, la société XYZ émet une facture au client A. Le comptable de la société enregistre le montant de la facture en tant que débit dans la section des comptes clients du bilan et enregistre à nouveau ce même montant en tant que crédit dans la section des revenus. Lorsque le client A paie la facture à la société XYZ, le comptable enregistre le montant comme un crédit dans la section des comptes clients et un débit dans la section des espèces. Cette méthode est
 
-### test_query37 · negative_test_query37_00005 · PARTIAL
+### test_query1308 · negative_test_query1308_00002 · PARTIAL
 
-Windows 279132 / 1408182 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 38515 passage 10
+Windows 294341 / 747278 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 7078 passage 0
 
-Ecology integrates living and nonliving ecosystem structure and interactions, with different examples and scope.
+Shared Malik Kafur&#x27;s 1311 attack on Madurai in the Pandya context.
 
 Evaluation | Training
 ---|---
-पारिस्थितिकी तंत्र परिस्थिति-विज्ञान पारिस्थितिकी तंत्र की जैविक और अजैवघटकों का एकीकृत अध्ययन है और एक पारिस्थितिकी तंत्र चौखटे में उनके संपर्क का अध्ययन है। यह विज्ञान पारिस्थितिकी तंत्र के कार्य का निरक्षण करता है और इससे उनके आंशिक जैसे रसायन, आधार-शैल, मिट्टी, पौधें और जानवरों से संबंधित है। पारिस्थितिकी तंत्र शारीरिक और जैविक बनावट का निरीक्षण करता है और इन पारिस्थितिकी तंत्र विशेषताएँ का प्रभाव का | Ekologia (gr. οἶκος (oíkos) ’dom’ + λόγος (logos) ’nauka’) – nauka o strukturze i funkcjonowaniu przyrody, zajmująca się badaniem wzajemnych zależności między organizmami oraz między organizmami a ich nieożywionym → środowiskiem, (czyli strukturą ekosystemów). Dla ekologów świat jest domem, w którym każda jednostka, każdy osobnik zależy od innych oraz od środowiska, w którym żyje. Ekolodzy badają środowiska naturalne, jak i żyjące w nich gatunki, by je chronić, jeżeli są zagrożone. Wszystkie gatunki i środowiska tworzą biosferę, która z kolei dzieli się na biomy (góry, pustynie itd.) tworzące mozaikę ekosystemów. Czym jest nauka o środowisku? Ekolodzy zajmują się badaniem żywych istot i ich naturalnego środowiska. Patrząc na otaczający ich świat, widzą przede wszystkim zależności: pomiędzy roślinami, zwierzętami, warunkami klimatycznymi, wodnymi i geologicznymi. Procesy badane i obserwowane przez ekologów, nie zachodzą w oderwaniu od siebie – tworzą całość, dzięki której możliwe jest życie na
+धिकार हुआ। मदुरई की संपन्नता शताब्दी के आरंभिक भाग में कुछ कम स्तर पर फिर से वापस आई, फिर यह शहर विजयनगर साम्राज्य के अधीन हो गया और यहां नायक वंश के राजा आए, जिनमें सर्वप्रथम तिरुमल नायक था। पांड्य वंश के अंतिम राजा सुंदर पांड्य के समय मलिक काफूर ने मदुरा पर आक्रमण किया (१३११ ई)। १३७२ में कंपन उदैया ने इसपर अधिकार कर लिया और यह विजयनगर साम्राज्य में मिला लिया गया। १५५९-६३ ई० तक नायक वंश के प्रतिष्ठाता विश्वनाथ ने राज्य | During 1310-1311, the Delhi Sultanate ruler Alauddin Khalji sent an army led by Malik Kafur to the southernmost kingdoms of India. After subjugating the Hoysalas, Malik Kafur invaded the Pandya kingdom (called Ma&#x27;bar in Muslim chronicles), taking advantage of a war of succession between the Pandya brothers Vira and Sundara. During March–April 1311, he raided several places in the Pandya territory, including their capital Madurai. He returned to Delhi with a huge plunder, including elephants, horses, gold and precious stones.
 
-### test_query371 · negative_test_query371_00003 · PARTIAL
+### test_query1308 · negative_test_query1308_00002 · PARTIAL
 
-Windows 283125 / 867117 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 5633 passage 0
+Windows 294341 / 1562284 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 15291 passage 3
 
-Hindu rebirth persists until realization and liberation tied to Brahman, with differing doctrinal and membership claims.
+Shared Kampana&#x27;s conquest, Vijayanagara administration, and rise of Nayak rule, with differing dates.
 
 Evaluation | Training
 ---|---
-‘यदि कोई व्यक्ति हिंदू के रूप में जन्मा है, तो वह सदा के लिये हिंदू ही रहता है’; हालांकि, भारतीय कानून किसी भी ऐसे व्यक्ति को हिंदू के रूप में मान्यता प्रदान करता है, जो स्वयं को हिंदू घोषित करे। हिंदू धर्म के अनुसार, केवल एक ही परम सत्य है (इस सत्य या ब्राह्मण का ज्ञान न होना ही शोक का कारण है और आत्माएं तब तक पुनर्जन्म के शाश्वत चक्र में फंसी रहती है, जब तक उन्हें इस सत्य का ज्ञान न हो जाए) और सत्य तक “पहुंचने” के अनेक पथ—अन्य | There is no permanent heaven or hell in Hinduism. In the afterlife, based on one&#x27;s karma, the soul is reborn as another being in heaven, hell, or a living being on earth (human, animal). Gods too die once their past karmic merit runs out, as do those in hell, and they return getting another chance on earth. This reincarnation continues, endlessly in cycles, until one embarks on a spiritual pursuit, realizes self - knowledge, and thereby gains mokṣa, the final release out of the reincarnation cycles. This release is believed to be a state of utter bliss, which Hindu traditions believe is either related or identical to Brahman, the unchanging reality that existed before the creation of universe, continues to exist, and shall exist after the universe ends.
+धिकार हुआ। मदुरई की संपन्नता शताब्दी के आरंभिक भाग में कुछ कम स्तर पर फिर से वापस आई, फिर यह शहर विजयनगर साम्राज्य के अधीन हो गया और यहां नायक वंश के राजा आए, जिनमें सर्वप्रथम तिरुमल नायक था। पांड्य वंश के अंतिम राजा सुंदर पांड्य के समय मलिक काफूर ने मदुरा पर आक्रमण किया (१३११ ई)। १३७२ में कंपन उदैया ने इसपर अधिकार कर लिया और यह विजयनगर साम्राज्य में मिला लिया गया। १५५९-६३ ई० तक नायक वंश के प्रतिष्ठाता विश्वनाथ ने राज्य | The region was then a part of Vijayanagara Empire, first ruling from Hampi and then headquartered at Chandragiri in present-day Andhra Pradesh. The earliest inscriptions attesting to Vijayanagara rule are those of Kumara Kampana, who defeated the Madurai Sultanate in 1361. from 1364 and 1367, which were found in the precincts of the Kailasanathar Temple and Varadharaja Perumal Temple respectively. The Vijayanagara rulers who controlled the area, appointed chieftains known as Nayaks who ruled over the different regions of the province almost independently. Throughout the second half of the 16th and first half of the 17th centuries, the Aravidu Dynasty tried to maintain a semblance of authority in the southern parts after losing their northern territories in the Battle of Talikota.
 
-### test_query372 · negative_test_query372_00006 · PARTIAL
+### test_query1308 · negative_test_query1308_00004 · PARTIAL
 
-Windows 283141 / 1527123 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 9968 passage 5
+Windows 294346 / 1553075 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 13831 passage 9
 
-East–West Corridor links Silchar and Porbandar under NHAI with six-lane segments, with differing national and local details.
+Shared substantial tourist participation in the local festival, with English specifying Tomatina.
 
 Evaluation | Training
 ---|---
-पूर्णिया से पूर्व-पश्चिम गलियारा मार्ग गुजरती है जो सिलचर, असम को पोरबंदर, गुजरात से जोड़ती है। इस शहर में यह मार्ग एन एच 27 के माध्यम से गुजरती है। यह एक आधुनिक छह लेन राजमार्ग है जो भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (एनएचएआई) द्वारा निर्मित है। राज्य राजमार्ग 60, 62, 65, 77 और 90 भी पूर्णिया से गुजरते हैं। | –West corridor linking Silchar (Assam) and Porbandar (Gujarat) are additional projects. These highway projects are implemented by the National Highway Authority Of India (NHAI). At , it is the largest highway project in India and the fifth longest in the world. It is the first phase of the National Highways Development Project (NHDP), and consists of two, four, and six-lane express highways, built at a cost of . The project was planned in 1999, launched in 2001, and was completed in July 2013.
+। इस उत्सव में भाग लेने के लिए स्थानीय लोगों के अलावा बड़ी संख्या में सैलानी भी यहां आते हैं। | Every year upwards of 40,000 people gather in the town to throw over 115,000 kilograms of tomatoes at each other in the yearly Tomatina festival. The festival is a popular sight and tourists from across Europe flock to the town to join in the fun.
 
-### test_query374 · negative_test_query374_00003 · PARTIAL
+### test_query1308 · negative_test_query1308_00004 · UNCERTAIN
 
-Windows 283156 / 807147 · Qwen rank 1 · Bison SAME · `final_mix/train/ctx_mhret.jsonl` line 426 passage 7
+Windows 294346 / 1565564 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 15796 passage 2
 
-Shared mandala, platforms and stupa layout, with added dimensions, openings and Buddha statues.
+The unnamed Hindi festival cannot be reliably matched to Chicago&#x27;s Taste of Polonia.
 
 Evaluation | Training
 ---|---
-बोरोबुदुर को एक बड़े स्तूप के रूप में निर्मित किया गया और जब इसे ऊपर से देखा जाये तो यह विशाल तांत्रिक बौद्ध मंडल का रूप प्राप्त करता है इसके साथ ही यह बौद्ध ब्रह्माण्ड विज्ञान और मन के स्वभाव को निरूपित करता है। इसका मूल आधार वर्गाकार है जिसकी प्रत्येक भुजा है। इसमें नौ मंजिलें हैं जिनमें से नीचली छः वर्गाकार हैं तथा उपरी तीन वृत्ताकार हैं। उपरी मंजिल पर मध्य में एक बड़े स्तूप के चारों ओर बहत्तर छोटे स्तूप हैं। | Borobudur is built as a single large stupa and, when viewed from above, takes the form of a giant tantric Buddhist mandala, simultaneously representing the Buddhist cosmology and the nature of mind. The original foundation is a square, approximately 118 metres (387 ft) on each side. It has nine platforms, of which the lower six are square and the upper three are circular. The upper platform features seventy-two small stupas surrounding one large central stupa. Each stupa is bell-shaped and pierced by numerous decorative openings. Statues of the Buddha sit inside the pierced enclosures.
+। इस उत्सव में भाग लेने के लिए स्थानीय लोगों के अलावा बड़ी संख्या में सैलानी भी यहां आते हैं। | The festival attracts attendees from Chicago&#x27;s Northwest Side, the rest of Chicago, and outlying areas in the region. It draws both Chicago&#x27;s Polish community as well as people of other ethnic backgrounds. Taste of Polonia is the largest ethnic festival in Chicago, drawing crowds between 40,000 and 60,000 each year over the span of four days.
 
-### test_query374 · negative_test_query374_00003 · PARTIAL
+### test_query131 · negative_test_query131_00003 · PARTIAL
 
-Windows 283157 / 807147 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 426 passage 7
+Windows 280233 / 1131208 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 4152 passage 14
 
-Seventy-two bell-shaped perforated stupas with Buddhas surround a central one, with more design description in English.
+Quotations and narrative or literary examples support rhetoric, with differing other devices.
 
 Evaluation | Training
 ---|---
-री मंजिल पर मध्य में एक बड़े स्तूप के चारों ओर बहत्तर छोटे स्तूप हैं। प्रत्येक स्तूप घण्टी के आकार का है जो कई सजावटी छिद्रों से सहित है। बुद्ध की मूर्तियाँ इन छिद्रयुक्त सहपात्रों के अन्दर स्थापित हैं। | Borobudur is built as a single large stupa and, when viewed from above, takes the form of a giant tantric Buddhist mandala, simultaneously representing the Buddhist cosmology and the nature of mind. The original foundation is a square, approximately 118 metres (387 ft) on each side. It has nine platforms, of which the lower six are square and the upper three are circular. The upper platform features seventy-two small stupas surrounding one large central stupa. Each stupa is bell-shaped and pierced by numerous decorative openings. Statues of the Buddha sit inside the pierced enclosures.
+दोहराता है, मुहावरे-लोकोक्तियों का प्रयोग करता है, किसी कथा-प्रसंग से उसे प्रमाणित करता है। विद्वानों की उक्तियों को उधृत करके उसे ठोस बनाता है, अलंकार-युक्त शब्दावली का प्रयोग करता है और कथ्य को विस्तार देता है। | nu i ich słynne wypowiedzi, cytuje maksymy filozofów, wspomina o ważnych wydarzeniach historycznych (np. „ta bitwa była dla nas jak Waterloo dla Napoleona”) albo powołuje się na ważne utwory.
 
-### test_query374 · negative_test_query374_00003 · PARTIAL
+### test_query131 · negative_test_query131_00004 · PARTIAL
 
-Windows 283157 / 826910 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 6335 passage 4
+Windows 280235 / 1457677 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 847 passage 10
 
-Seventy-two perforated stupas holding Buddha statues shared, with different layout and sculpture damage details.
+Summary helps managers acquire the substance of large reports and act quickly, with distinct format and examples.
 
 Evaluation | Training
 ---|---
-री मंजिल पर मध्य में एक बड़े स्तूप के चारों ओर बहत्तर छोटे स्तूप हैं। प्रत्येक स्तूप घण्टी के आकार का है जो कई सजावटी छिद्रों से सहित है। बुद्ध की मूर्तियाँ इन छिद्रयुक्त सहपात्रों के अन्दर स्थापित हैं। | The Buddha statues are in niches at the Rupadhatu level, arranged in rows on the outer sides of the balustrades, the number of statues decreasing as platforms progressively diminish to the upper level. The first balustrades have 104 niches, the second 104, the third 88, the fourth 72 and the fifth 64. In total, there are 432 Buddha statues at the Rupadhatu level. At the Arupadhatu level (or the three circular platforms), Buddha statues are placed inside perforated stupas. The first circular platform has 32 stupas, the second 24 and the third 16, which adds up to 72 stupas. Of the original 504 Buddha statues, over 300 are damaged (mostly headless), and 43 are missing. Since the monument&#x27;s discovery, heads have been acquired as collector&#x27;s items, mostly by Western museums. Some of these Buddha heads are now displayed in numbers of museums, such as the Tropenmuseum in Amsterdam, Musée Guimet in Paris, and The British Museum in London.
+धिक-से-अधिक फाइलों और पत्रों को निपटा देना चाहते हैं। विशेष रूप से वह अधिकारी जिसने हाल ही में कार्यभार सँभाला है। उस व्यक्ति के पास इतना समय नहीं होता कि वह सभी फाइलें विस्तार से पढ़े, अतः वह संबंधित फाइल की सामग्री का सार प्रस्तुत करने का आदेश दे देता है। इस तरह की स्थितियों में सार बहुत मददगार सिद्ध होता है। सार को पढ़कर अधिकारी तुरत-फुरत ढेर सारी फाइलें निपटा देता है। सार को पढ़कर व्यक्ति अपनी रुचि का समाचार, लेख या | An executive summary (or management summary, sometimes also called speed read) is a short document or section of a document produced for business purposes. It summarizes a longer report or proposal or a group of related reports in such a way that readers can rapidly become acquainted with a large body of material without having to read it all. It usually contains a brief statement of the problem or proposal covered in the major document(s), background information, concise analysis and main conclusions. It is intended as an aid to decision-making by managers and has been described as the most important part of a business plan.
 
-### test_query374 · negative_test_query374_00004 · PARTIAL
+### test_query131 · negative_test_query131_00004 · PARTIAL
 
-Windows 283160 / 807147 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 426 passage 7
+Windows 280236 / 1457677 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 847 passage 10
 
-Borobudur&#x27;s lower square and upper circular levels culminating in central stupa represent cosmology, with different design details.
+Concise summary captures a longer work&#x27;s main points and speeds understanding, with different applications.
 
 Evaluation | Training
 ---|---
-ूर्ण खालीपन अथवा अपने आप अस्तित्वहीन रखना आता है। कामधातु को आधार से निरूपित किया गया है, रूपधातु को पाँच वर्गाकार मंजिलों (सरंचना) से और अरूपधातु को तीन वृत्ताकार मंजिलों तथा विशाल शिखर स्तूप से निरूपित किया गया है। इन तीन स्तरों के स्थापत्य गुणों में लाक्षणिक अन्तर हैं। उदाहरण के लिए रूपधातु में मिलने वाले वर्ग और विस्तृत अलंकरण अरूपधातु के सरल वृत्ताकार मंजिल में लुप्त हो जाते हैं, जिससे रूपों की दुनिया को | Borobudur is built as a single large stupa and, when viewed from above, takes the form of a giant tantric Buddhist mandala, simultaneously representing the Buddhist cosmology and the nature of mind. The original foundation is a square, approximately 118 metres (387 ft) on each side. It has nine platforms, of which the lower six are square and the upper three are circular. The upper platform features seventy-two small stupas surrounding one large central stupa. Each stupa is bell-shaped and pierced by numerous decorative openings. Statues of the Buddha sit inside the pierced enclosures.
+ाइलें निपटा देता है। सार को पढ़कर व्यक्ति अपनी रुचि का समाचार, लेख या कहानी चुन लेता है। कुल मिलाकर ’सार‘ पूरी सामग्री के आधार पर तैयार किया गया वह मसौदा है, जो संक्षिप्त होते हुए भी सामग्री की सभी मुख्य बातों को अपने में समेटे होता है, जिसके आधार पर पूरी सामग्री को समझा जा सकता है। | An executive summary (or management summary, sometimes also called speed read) is a short document or section of a document produced for business purposes. It summarizes a longer report or proposal or a group of related reports in such a way that readers can rapidly become acquainted with a large body of material without having to read it all. It usually contains a brief statement of the problem or proposal covered in the major document(s), background information, concise analysis and main conclusions. It is intended as an aid to decision-making by managers and has been described as the most important part of a business plan.
 
-### test_query376 · negative_test_query376_00005 · PARTIAL
+### test_query131 · negative_test_query131_00007 · PARTIAL
 
-Windows 283187 / 1158158 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 6983 passage 10
+Windows 280239 / 1133667 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 4378 passage 12
 
-Both say evidence is insufficient to endorse e-cigarettes for cessation, with WHO versus Mexican restrictions and claims.
+Brief and direct expression without needless talk shared, with different communication context.
 
 Evaluation | Training
 ---|---
-म्रपान की लत छुडाना चाहते हैं तो उन्हें नैदानिक अध्ययन और विषाक्तता विश्लेषण करने की जरूरत है और उन्हें उचित नियामक ढांचे के अंतर्गत काम करना चाहिए. जब तक वे ऐसा नहीं करते हैं तब तक वि.स्वा.सं. इलेक्ट्रॉनिक सिगरेट को एक उपयुक्त निकोटीन प्रतिस्थापन चिकित्सा के रूप में नहीं मान सकता और निश्चित तौर पर यह इस गलत सलाह को स्वीकार नहीं कर सकता कि इसने इस उत्पाद को समर्थन दिया है।&quot; | La COFEPRIS ha solicitado a las secretarías de salud de las 32 entidades federativas vigilar el cumplimiento de esta legislación y advierte a comercializadores y establecimientos mercantiles que no pueden ni deben vender, ni siquiera por Internet, el cigarro electrónico. Se alerta a la población de que no hay evidencia científica de que el cigarrillo electrónico sea una efectiva alternativa médica para dejar de fumar, puesto que no existen pruebas de la eficacia y seguridad del producto,.por lo que se recomienda no comprarlo. Cabe señalar que en otros países este cigarro tiene varias denominaciones: “cigarro electrónico no flamable”, “dispensador electrónico de nicotina”, “kit de cigarrillo” o “kit de puro”. El consumo de nicotina ocasiona enfermedades respiratorias, neoplasias, problemas cardiovasculares y cerebrovasculares, las cuales pueden causar la muerte del fumador. México es uno de los países con más graves problemas de salud pública originados por el tabaquismo, por lo que dentro de las acciones que actualmente se han instrumentado, se
+वैसे तो हमें अपनी बात कम-से-कम शब्दों में और संक्षेप में कहनी चाहिए तथा अनर्गल बातों से बचना चाहिए, किंतु भावों को पूरी | nd say it straight. Make a request if you have one. Share your opinion succinctly. State what is upsetting you in three sentences or less. Then wait. Stay calm and don’t fill in the space with anxious chatter.
 
-### test_query377 · negative_test_query377_00001 · PARTIAL
+### test_query1310 · negative_test_query1310_00002 · DIFFERENT
 
-Windows 283192 / 798842 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 14221 passage 2
+Windows 294363 / 531499 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12287 passage 6
 
-Pelé, Caine and Stallone in the 1981 German WWII prison-camp film shared, with distinct extra career and plot.
+Different conditions with generic overlap in confusion, low blood pressure, and rapid pulse.
 
 Evaluation | Training
 ---|---
-पेले ने कई आत्मकथाओं का प्रकाशन किया है, डाक्यूमेंटरी और अर्ध-डाक्यूमेंटरी फिल्मों में सितारे बने हैं और अनेकों संगीत रचनाएं बनाई हैं, जिनमें 1977 की फिल्म पेले का समूचा संगीत शामिल है। वे दूसरे विश्वयुद्ध के जर्मन युद्ध के कैदियों के शिविर से बच निकलने की कोशिश के बारे में बनाई गई 1981 की फिल्म एस्केप टू विक्टरी में, 1960 और 1970 के दशकों के अन्य फुटबॉल खिलाड़ियों सहित माइकेल केन और सिल्वेस्टर स्टालोन के साथ देखे गए। | Escape to Victory, known simply as Victory in North America, is a 1981 British-American film about Allied prisoners of war who are interned in a German prison camp during the Second World War who play an exhibition match of football against a German team. The film was directed by John Huston and starred Michael Caine, Sylvester Stallone, Max von Sydow, Daniel Massey, Bobby Moore and Pelé.
+गंभीर ऊष्माघात के मामले में, व्यक्ति भ्रमित या शत्रुतापूर्ण हो सकता है और नशे में धुत्त लग सकता है। हृदय दर और श्वसन दर में वृद्धि होगी (टेकिकार्डिया या टेकिपनिया) क्योंकि रक्तचाप कम हो जाता है और हृदय, शरीर को पर्याप्त ऑक्सीजन की आपूर्ति करने का प्रयास करने लगता है। | Due to these chain of events, immediate treatment of shock is critical to survival. Signs and symptoms The presentation of shock is variable with some people having only minimal symptoms such as confusion and weakness. While the general signs for all types of shock are low blood pressure, decreased urine output, and confusion, these may not always be present. While a fast heart rate is common, those on β-blockers, those who are athletic and in 30% of cases those with shock due to intra abdominal bleeding may have a normal or slow heart rate. Specific subtypes of shock may have additional symptoms.
 
-### test_query377 · negative_test_query377_00001 · PARTIAL
+### test_query1311 · negative_test_query1311_00003 · PARTIAL
 
-Windows 283192 / 1226405 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 6181 passage 3
+Windows 294373 / 724587 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 4199 passage 9
 
-Escape to Victory&#x27;s 1981 cast, footballers and WWII German camp align, with different film and Pelé career details.
+Shared women&#x27;s attendance, goddess worship, and the Attukal temple in Thiruvananthapuram.
 
 Evaluation | Training
 ---|---
-पेले ने कई आत्मकथाओं का प्रकाशन किया है, डाक्यूमेंटरी और अर्ध-डाक्यूमेंटरी फिल्मों में सितारे बने हैं और अनेकों संगीत रचनाएं बनाई हैं, जिनमें 1977 की फिल्म पेले का समूचा संगीत शामिल है। वे दूसरे विश्वयुद्ध के जर्मन युद्ध के कैदियों के शिविर से बच निकलने की कोशिश के बारे में बनाई गई 1981 की फिल्म एस्केप टू विक्टरी में, 1960 और 1970 के दशकों के अन्य फुटबॉल खिलाड़ियों सहित माइकेल केन और सिल्वेस्टर स्टालोन के साथ देखे गए। | Escape to Victory( also known as Victory) is a 1981 American sports war film directed by John Huston and starring Sylvester Stallone, Michael Caine, Max von Sydow and Pelé. The film is about Allied prisoners of war who are interned in a German prison camp during the Second World War who play an exhibition match of football against a German team. The film received great attention upon its theatrical release, as it also starred professional footballers Bobby Moore, Osvaldo Ardiles, Kazimierz Deyna, Paul Van Himst, Mike Summerbee, Hallvar Thoresen, Werner Roth and Pelé. Numerous Ipswich Town players were also in the film, including John Wark, Russell Osman, Laurie Sivell, Robin Turner and Kevin O&#x27;Callaghan. Further Ipswich Town players stood- in for actors in the football scenes – Kevin Beattie for Michael Caine, and Paul Cooper for Sylvester Stallone. Yabo Yablonsky wrote the script and the film was entered into the 12th Moscow International Film Festival.
+अट्टुकल पोंगल महिलाओं द्वारा मनाया जाने वाला एक प्रसिद्ध उत्सव है। यह उत्सव तिरुवनंतपुरम से 2 किलोमीटर दूर देवी के प्राचीन मंदिर में मनाया जाता है। 10 दिनों तक चलने वाले पोंगल उत्सव की शुरुआत मलयालम माह मकरम-कुंभम (फरवरी-मार्च) के भरानी दिवस (कार्तिक चंद्र) को होती है। पोंगल एक प्रकार का व्यंजन है जिसे गुड़, नारियल और केले के निश्चित मात्रा को मिलाकर बनाया जाता है। ऐसा माना जाता है कि यह देवी का पसंदीदा पकवान है। धार्मिक | ues to draw millions of women with each passing year. According to the Attukal Temple Trust, around 4.5 million devotees are expected to attend the pongala in 2016. Attukal Temple is situated near the heart of the city, 2 kilometres away from Sree Padmanabhaswamy Temple, East Fort in Thiruvananthapuram. Devotees believe that all of their wishes will be fulfilled by the goddess, provide prosperity and can attain salvation. Attukal devi is often worshipped in 3 forms such as Maha Saraswati (goddess of knowledge), Maha Lakshmi (goddess of wealth) and Mahakali/ Durga/ Parvathy (goddess of power).
 
-### test_query377 · negative_test_query377_00001 · PARTIAL
+### test_query1311 · negative_test_query1311_00004 · PARTIAL
 
-Windows 283192 / 1276322 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 2168 passage 12
+Windows 294375 / 774374 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 10688 passage 5
 
-Pelé, Caine and Stallone star in 1981 WWII German prisoner film, with differing story and background details.
+Shared Neyyar sanctuary in the Western Ghats and 1958 establishment, with conflicting area figures.
 
 Evaluation | Training
 ---|---
-पेले ने कई आत्मकथाओं का प्रकाशन किया है, डाक्यूमेंटरी और अर्ध-डाक्यूमेंटरी फिल्मों में सितारे बने हैं और अनेकों संगीत रचनाएं बनाई हैं, जिनमें 1977 की फिल्म पेले का समूचा संगीत शामिल है। वे दूसरे विश्वयुद्ध के जर्मन युद्ध के कैदियों के शिविर से बच निकलने की कोशिश के बारे में बनाई गई 1981 की फिल्म एस्केप टू विक्टरी में, 1960 और 1970 के दशकों के अन्य फुटबॉल खिलाड़ियों सहित माइकेल केन और सिल्वेस्टर स्टालोन के साथ देखे गए। | Victory is a 1981 American-British-Italian sports war film directed by John Huston and starring Sylvester Stallone, Michael Caine, Max von Sydow and Pelé. The film is about Allied prisoners of war who are interned in a German prison camp during the Second World War who play an exhibition match of football against a German team.
+तिरुवनंतपुरम से 30 किलोमीटर दूर स्थित यह जगह पश्चिमी घाट पर स्थित है। यहां की झील और बांध पर्यटकों को बहुत लुभाते हैं। अभयारण्य की स्थापना 1958 में की गई थी। इसका क्षेत्रफल 123 वर्ग किलोमीटर में फैला है। यह अभयारण्य नेन्नयर, मुल्लयर और कल्लर नदियों के प्रवाह क्षेत्र में आता है। वॉच टावर, क्रोकोडाइल फार्म, लायन सफारी पार्क और डियर पार्क यहां के मुख्य आकर्षण हैं। यहां से पहाड़ों का बहुत ही सुंदर नजारा दिखाई देता है। वन्य | The Neyyar Wildlife Sanctuary in the southern state of Kerala in India is spread over the southeast corner of the Western Ghats, and covers a total area of 128 km2 . It is located between 77° 8’ to 77° 17’ east longitude and 8° 29’ to 8° 37’ north latitude, central location . Although it was declared as a sanctuary in 1958, not much was done about wildlife conservation, until 1985, when a separate wildlife wing was set up and as a result, conservation efforts have gathered momentum.
 
-### test_query378 · negative_test_query378_00006 · UNCERTAIN
+### test_query1311 · negative_test_query1311_00006 · PARTIAL
 
-Windows 283207 / 1628923 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 26625 passage 6
+Windows 294378 / 1313161 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 10710 passage 0
 
-Public and private medical services overlap, but Hindi does not identify whether the city is Nainpur.
+Shared the KSRTC central Thiruvananthapuram terminal and several interstate destinations.
 
 Evaluation | Training
 ---|---
-शहर में सभी प्रकार की चिकित्सा सुविधाएँ हैं। राज्य सरकार के चिकित्सा विभाग के अधीन एक सुविधा सम्पन्न रेफरल अस्पताल तथा एक आयुर्वैदिक चिकित्सालय का परिचालन होता है। इसके अतिरिक्त कई निजि चिकित्सालय व नर्सिंग होम भी कार्यरत | There are many government and private institutions in Nainpur from the point of view of medicine and health. Of these, the 100-bed Civil Hospital Nainpur is the most notable.नैनपुर में चिकित्सा एवं स्वास्थ्य की दृष्टि से कई शासकीय व निजी संस्थाएं हैं. इनमे से 100 बिस्तरीय सिविल अस्पताल नैनपुर सबसे उल्लेखनीय है Nainpur.
+कोच्चि, चैन्नई, मदुरै, बैंगलोर और कन्याकुमारी से तिरुवनंतपुरम के लिए बसें चलती हैं। लंबी दूरी की बसें केन्द्र बस थाना (केएसआरटीसी, तिरुवनंतपुरम बस अड्डा) से जाती हैं। | Central bus station, also called Thampanoor bus station, is a bus station in Thiruvananthapuram, Kerala, India. It is located opposite the Trivandrum Central railway station at Thampanoor. It is the largest and busiest bus terminal in Kerala with 7.41 acres serving the buses traveling on all routes in Kerala and other inter-state destinations such as Chennai, Bangalore, Mysore, Nagercoil, and Kanyakumari. It is also the headquarters of the Kerala State Road Transport Corporation (KSRTC). A High-tech terminal complex was constructed by Harrisons Malayalam Limited Engineering Department, a Kerala-based construction contracting company.
 
-### test_query379 · negative_test_query379_00005 · PARTIAL
+### test_query1312 · negative_test_query1312_00003 · PARTIAL
 
-Windows 283216 / 468157 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5406 passage 5
+Windows 294384 / 1534452 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 11051 passage 0
 
-Pork is prohibited and other animal foods require appropriate source and slaughter, with distinct religious details.
+Shared Euler diagrams as visual representations of relationships between sets.
 
 Evaluation | Training
 ---|---
-हराम (गैर-हलाल) भोजन का सबसे आम उदाहरण पोर्क (सुअर का मांस उत्पाद) है। जबकि सूअर का मांस ही एकमात्र ऐसा मांस है जिसका सेवन मुसलमानों द्वारा नहीं किया जा सकता है (कुरान इसे मना करता है, सूरा 2:173 और 16:115 अन्य खाद्य पदार्थ जो पवित्रता की स्थिति में नहीं हैं वे भी हराम हैं। गैर-पोर्क वस्तुओं के मानदंड में उनका स्रोत, जानवर की मृत्यु का कारण और इसे कैसे संसाधित किया गया था, शामिल हैं। यह मुस्लिम के मदहब पर भी निर्भर करता है। | ic burial rituals include saying the Salat al-Janazah (&quot;funeral prayer&quot;) over the bathed and enshrouded dead body, and burying it in a grave. Muslims are restricted in their diet. Prohibited foods include pork products, blood, carrion, and alcohol. All meat must come from a herbivorous animal slaughtered in the name of God by a Muslim, Jew, or Christian, with the exception of game
+(छ) ऑयलर आरेख तार्किक सम्बन्धों का आलेखी निरूपण करता है। इसमें वृत्त अथवा अन्य चित्रों द्वारा उन राशियों की श्रेणी को सूचित करते हैं जिनपर निर्दिष्ट गुण लागू होते हैं। | An Euler diagram (, ) is a diagrammatic means of representing sets and their relationships. They are particularly useful for explaining complex hierarchies and overlapping definitions. They are similar to another set diagramming technique, Venn diagrams. Unlike Venn diagrams, which show all possible relations between different sets, the Euler diagram shows only relevant relationships.
 
-### test_query379 · negative_test_query379_00006 · PARTIAL
+### test_query1312 · negative_test_query1312_00003 · PARTIAL
 
-Windows 283217 / 468157 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5406 passage 5
+Windows 294384 / 1534453 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 11051 passage 1
 
-Blood and alcohol are prohibited in Muslim diet, with processed and nonfood products versus slaughter and burial.
+Shared closed shapes representing categories and visually conveying their relationships.
 
 Evaluation | Training
 ---|---
-मुसलमानों को यह भी सुनिश्चित करना चाहिए कि सभी खाद्य पदार्थ (विशेष रूप से प्रसंस्कृत खाद्य पदार्थ), साथ ही साथ सौंदर्य प्रसाधन और फार्मास्यूटिकल्स जैसे गैर-खाद्य पदार्थ हलाल हैं। अक्सर, इन उत्पादों में जानवरों के उत्पाद या अन्य तत्व होते हैं जो मुसलमानों के लिए उनके शरीर पर खाने या उपयोग करने की अनुमति नहीं है। जिन खाद्य पदार्थों को मुसलमानों द्वारा उपभोग के लिए हलाल नहीं माना जाता है उनमें रक्त और मादक पेय जैसे | ic burial rituals include saying the Salat al-Janazah (&quot;funeral prayer&quot;) over the bathed and enshrouded dead body, and burying it in a grave. Muslims are restricted in their diet. Prohibited foods include pork products, blood, carrion, and alcohol. All meat must come from a herbivorous animal slaughtered in the name of God by a Muslim, Jew, or Christian, with the exception of game
+(छ) ऑयलर आरेख तार्किक सम्बन्धों का आलेखी निरूपण करता है। इसमें वृत्त अथवा अन्य चित्रों द्वारा उन राशियों की श्रेणी को सूचित करते हैं जिनपर निर्दिष्ट गुण लागू होते हैं। | Euler diagrams consist of simple closed shapes in a two-dimensional plane that each depict a set or category. How or whether these shapes overlap demonstrates the relationships between the sets. Each curve divides the plane into two regions or &quot;zones&quot;: the interior, which symbolically represents the elements of the set, and the exterior, which represents all elements that are not members of the set. Curves that do not overlap represent disjoint sets, which have no elements in common. Two curves that overlap represent sets that intersect, that have common elements; the zone inside both curves represents the set of elements common to both sets (the intersection of the sets). A curve completely within the interior of another is a subset of it.
 
-### test_query380 · negative_test_query380_00005 · PARTIAL
+### test_query1314 · negative_test_query1314_00002 · PARTIAL
 
-Windows 283227 / 1059677 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8729 passage 8
+Windows 294404 / 1511793 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 7721 passage 3
 
-Fatima was Muhammad&#x27;s daughter and Ali&#x27;s wife, their descendants Sayyid, and Ali remarried after she died.
+Shared flies establishing parasitic larvae at host wounds, with different life-stage detail.
 
 Evaluation | Training
 ---|---
-हजरत मोहम्मद की बेटी फ़ातेमा का एक नाम सय्यदा भी है सय्यदा की औलादों को सैयद कहते है। बीवी फ़ातेमा के पति हजरत अली ने फ़ातेमा की मृत्यु के बाद दूसरी शादियां की उन बीवियों से उत्तपन्न वंश अल्वी कहलाता है। चूंकि फ़ातेमा और अन्य पत्नियों से पैदा हुए बच्चों के पिता हजरत अली ही है इसलिए सैयद वंश के लोग आने सरनेम में अपने बाप हजरत अली का नाम भी उपनाम की तरह लिखते है। | In addition to seventeen daughters, various sources report that Ali had eleven or fourteen, or eighteen sons. His first marriage was to Fatima, daughter of the Islamic prophet Muhammad, who bore Ali three sons, namely, Hasan, Husayn, and Muhsin, though the last one is not mentioned in some sources. Muhsin either died in infancy, or was miscarried after Fatima was injured during a raid on her house to arrest Ali, who had withheld his pledge of allegiance from the first Rashidun caliph Abu Bakr (). The former report appears is Sunni sources and the latter in Shia sources. Hasan and Husayn are recognized as the second and the third Imams in Shia Islam, their descendants being known as the Hasanids and the Husaynids, respectively. They are revered by all Muslims as the progeny of Muhammad and honored by nobility titles such as Sharif and Sayyid. Ali and Fatima also had two daughters, namely, Zaynab and Umm Kulthum. After the death of Fatima in 632 CE, Ali remarried and had more children. Among them, the lineage of Ali continued through Muhammad ibn al-Hanafiya, Abbas ibn Ali, and Umar
+कुछ जन्तु (जैसे मक्खियाँ) किसी अन्य जन्तु के घाव के मांस में अंडा देते हैं। स्पष्ट है, उन अंडों से निकले बच्चों (लार्वों) को त्वचा भेदकर, या रक्त में पहुँचकर, अन्तःपरजीवी बनने का अवसर सदैव रहता है। | PathogenicitySarcophaga peregrina easily breed and multiply where there are garbage (especially having meat), human and animal faeces, and fish baits. Thus their close human contact often results in their infection. They are known to deposit their larvae in the wounds and scratches on skin in humans. As such their larvae have been reported to cause oral and nasal myiasis. In 1987 a clinical case of first human intestinal myasis was reported from a Japanese patient. The live larvae were easily identified from the stool sample. They also infect some species of earthworm and locust.
 
-### test_query380 · negative_test_query380_00005 · PARTIAL
+### test_query1314 · negative_test_query1314_00002 · PARTIAL
 
-Windows 283227 / 513683 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9791 passage 12
+Windows 294404 / 601878 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17076 passage 10
 
-Syed signifies descent from Muhammad and Ali surname honors the ancestor, with different family details.
+Shared wound egg-laying and larvae subsequently burrowing into flesh.
 
 Evaluation | Training
 ---|---
-हजरत मोहम्मद की बेटी फ़ातेमा का एक नाम सय्यदा भी है सय्यदा की औलादों को सैयद कहते है। बीवी फ़ातेमा के पति हजरत अली ने फ़ातेमा की मृत्यु के बाद दूसरी शादियां की उन बीवियों से उत्तपन्न वंश अल्वी कहलाता है। चूंकि फ़ातेमा और अन्य पत्नियों से पैदा हुए बच्चों के पिता हजरत अली ही है इसलिए सैयद वंश के लोग आने सरनेम में अपने बाप हजरत अली का नाम भी उपनाम की तरह लिखते है। | Syed Ali (Arabic and Urdu: سيدعلی) is a family of Syeds in South Asia, notably India and Pakistan. Syed is usually used in front of the given name as a title, and Ali is used as a surname in honour of their ancestor, Ali ibn Abi Talib, the first cousin and son-in-law of Muhammad. In these countries, the title &quot;Syed&quot;, an honorific that denotes descent from Muhammad, is the most common English spelling of the Arabic term Sayyid(سيد).
+कुछ जन्तु (जैसे मक्खियाँ) किसी अन्य जन्तु के घाव के मांस में अंडा देते हैं। स्पष्ट है, उन अंडों से निकले बच्चों (लार्वों) को त्वचा भेदकर, या रक्त में पहुँचकर, अन्तःपरजीवी बनने का अवसर सदैव रहता है। | External sheep parasites include: lice (for different parts of the body), sheep keds, nose bots, sheep itch mites, and maggots. Keds are blood-sucking parasites that cause general malnutrition and decreased productivity, but are not fatal. Maggots are those of the bot fly and the blow-fly. Fly maggots cause the extremely destructive condition of flystrike. Flies lay their eggs in wounds or wet, manure-soiled wool; when the maggots hatch they burrow into a sheep&#x27;s flesh, eventually causing death if untreated
 
-### test_query380 · negative_test_query380_00005 · PARTIAL
+### test_query1314 · negative_test_query1314_00002 · PARTIAL
 
-Windows 283227 / 1059678 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8729 passage 8
+Windows 294404 / 564240 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14425 passage 4
 
-Ali remarried after Fatima died and those descendants called Alawi, with different branch explanations.
+Shared flies laying eggs in wounds and larvae invading the host.
 
 Evaluation | Training
 ---|---
-हजरत मोहम्मद की बेटी फ़ातेमा का एक नाम सय्यदा भी है सय्यदा की औलादों को सैयद कहते है। बीवी फ़ातेमा के पति हजरत अली ने फ़ातेमा की मृत्यु के बाद दूसरी शादियां की उन बीवियों से उत्तपन्न वंश अल्वी कहलाता है। चूंकि फ़ातेमा और अन्य पत्नियों से पैदा हुए बच्चों के पिता हजरत अली ही है इसलिए सैयद वंश के लोग आने सरनेम में अपने बाप हजरत अली का नाम भी उपनाम की तरह लिखते है। | lthum. After the death of Fatima in 632 CE, Ali remarried and had more children. Among them, the lineage of Ali continued through Muhammad ibn al-Hanafiya, Abbas ibn Ali, and Umar al-Atraf, their descendants were honored by the title Alawi (). Respectively, they were born to Khawla al-Hanafiyya, Umm al-Banin, and Umm Habib bint Rabi&#x27;a (al-Sahba).
+कुछ जन्तु (जैसे मक्खियाँ) किसी अन्य जन्तु के घाव के मांस में अंडा देते हैं। स्पष्ट है, उन अंडों से निकले बच्चों (लार्वों) को त्वचा भेदकर, या रक्त में पहुँचकर, अन्तःपरजीवी बनने का अवसर सदैव रहता है। | hough strike is not limited to blow flies, these maggots are a major source of this skin invasion, causing lesions, which, if severe enough, may be lethal. Strike starts when blow flies lay eggs in a wound or fecal material present on the sheep. When the maggots hatch, they begin feeding on the sheep and thus irritating it. As soon as the first wave of maggots hatch, they attract more blow flies, causing the strike. Insecticides are available for blow fly prevention, and precautionary measures may be
 
-### test_query380 · negative_test_query380_00005 · PARTIAL
+### test_query1316 · negative_test_query1316_00000 · PARTIAL
 
-Windows 283227 / 1059679 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8729 passage 9
+Windows 294420 / 1147477 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 5788 passage 2
 
-Alid descendants and Ali&#x27;s marriage to Fatima, daughter of Muhammad, shared, with different genealogy and titles.
+Shared narrow Andean-Pacific strip and all listed land and southern maritime neighbors.
 
 Evaluation | Training
 ---|---
-हजरत मोहम्मद की बेटी फ़ातेमा का एक नाम सय्यदा भी है सय्यदा की औलादों को सैयद कहते है। बीवी फ़ातेमा के पति हजरत अली ने फ़ातेमा की मृत्यु के बाद दूसरी शादियां की उन बीवियों से उत्तपन्न वंश अल्वी कहलाता है। चूंकि फ़ातेमा और अन्य पत्नियों से पैदा हुए बच्चों के पिता हजरत अली ही है इसलिए सैयद वंश के लोग आने सरनेम में अपने बाप हजरत अली का नाम भी उपनाम की तरह लिखते है। | The Alids are those who claim descent from Ali ibn Abi Talib (; 600–661 CE), the fourth Rashidun caliph () and the first imam in Shia Islam. Ali was also the cousin and son-in-law of the Islamic prophet Muhammad. The main branches are the Hasanids and Husaynids, named after Hasan and Husayn, the eldest sons of Ali from his marriage to Fatima, the daughter of Muhammad. As the progeny of Muhammad, they are revered by all Muslims. The Alids have led various movements in Islam, and a line of twelve Alids are the imams in Twelver Shia, the largest Shia branch.
+चिली दक्षिण अमेरिकी में एंडिज पर्वत और प्रशांत महासागर के बीच स्थित लंबा और संकरा देश है। देश के उत्तर में पेरु, उत्तर-पूर्व में बोलीविया, पूर्व में अर्जेन्टीना और दक्षिण छोर पर ड्रेक पैसेज स्थित है। यह दक्षिण अमेरिका के उन दो देशों (दूसरा ईक्वाडोर) में से है, जिसकी सीमाएं ब्राजील से नहीं मिलती है। देश के पश्चिम का पूरा भाग प्रशांत महासागर से लगा हुआ है, जिसकी लंबाई 6,435 किमी से भी अधिक है। दक्षिण अमेरिका महाद्वीप के मध्य | Chile, officially the Republic of Chile, is a country located in western South America. It is the southernmost country in the world and the closest to Antarctica, stretching along a narrow strip of land between the Andes Mountains and the Pacific Ocean. With an area of and a population of 17.5 million as of 2017, Chile shares borders with Peru to the north, Bolivia to the northeast, Argentina to the east, and the Drake Passage to the south. The country also controls several Pacific islands, including Juan Fernández, Isla Salas y Gómez, Desventuradas, and Easter Island, and claims about of Antarctica as the Chilean Antarctic Territory. The capital and largest city of Chile is Santiago, and the national language is Spanish.
 
-### test_query381 · negative_test_query381_00001 · PARTIAL
+### test_query1316 · negative_test_query1316_00000 · PARTIAL
 
-Windows 283235 / 577751 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15355 passage 11
+Windows 294420 / 398321 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 1826 passage 3
 
-Ajatashatru founded Pataliputra and subdued republican Licchavi Vaishali, with broader dynastic history in English.
+Shared Chile&#x27;s narrow Andean-Pacific shape and borders with Peru, Bolivia, and Argentina.
 
 Evaluation | Training
 ---|---
-लिच्छवि संघ अजेय है, अभेद्य है तथा उसके प्रजातंत्रात्मक संगठन को कोई निर्बल नहीं कर सकता। बुद्ध के इन वचनों से अवगत होकर अजातशत्रु ने सीधा आक्रमण करने का विचार त्याग दिया और लिच्छवि संघ को तोड़ने तथा भेद उत्पन्न कर निर्वल बनाने का निंदनीय कार्य अपने मंत्री वस्सकार को सौंपा। अंत में अजात सफल हुआ (भगवतीसूत्र 300)। वैशाली पर आक्रमण करने के निमित्त गंगा के दक्षिण किनारे पर पाटलिपुत्र नगर की स्थापना की, जहाँ मगधसेना संगठित | dynasty were Bimbisara and his son Ajatashatru, who imprisoned his father to ascend the throne. Ajatashatru founded the city of Pataliputra which later became the capital of Magadha. He declared war and conquered Vajji, another powerful Mahajanapada north of Ganges with its capital at Vaishali. Vaishali was ruled by the Licchvi, who had a republican form of government where the king was elected from the number of rajas. Based on the information found in texts pertaining to Jainism and Buddhism, Vaishali was established as a republic by the 6th century BCE, before the birth of Gautama Buddha in 563 BCE, making it the world&#x27;s first republic. The Haryanka dynasty was followed by the Shishunaga dynasty. Later the Nanda Dynasty ruled a vast tract stretching from Bengal to Punjab. The Nanda dynasty was replaced by the Maurya Empire, India&#x27;s first empire. The Maurya Empire and the religion of Buddhism arose in the region that now makes up modern Bihar. The Mauryan Empire, which originated from Magadha in 325 BC, was founded by Chandragupta Maurya, who was born in Magadha. It had its
+चिली दक्षिण अमेरिकी में एंडिज पर्वत और प्रशांत महासागर के बीच स्थित लंबा और संकरा देश है। देश के उत्तर में पेरु, उत्तर-पूर्व में बोलीविया, पूर्व में अर्जेन्टीना और दक्षिण छोर पर ड्रेक पैसेज स्थित है। यह दक्षिण अमेरिका के उन दो देशों (दूसरा ईक्वाडोर) में से है, जिसकी सीमाएं ब्राजील से नहीं मिलती है। देश के पश्चिम का पूरा भाग प्रशांत महासागर से लगा हुआ है, जिसकी लंबाई 6,435 किमी से भी अधिक है। दक्षिण अमेरिका महाद्वीप के मध्य | The geography of Chile is extremely diverse as the country extends from a latitude of 17° South to Cape Horn at 56° (if Chilean claims on Antarctica are included Chile would extend to the South Pole) and from the ocean on the west to Andes on the east. Chile is situated in southern South America, bordering the South Pacific Ocean and a small part of the South Atlantic Ocean. Chile&#x27;s territorial shape is among the world&#x27;s most unusual. From north to south, Chile extends 4270 km , and yet it only averages 177 km east to west. On a map, it looks like a long ribbon reaching from the middle of South America&#x27;s west coast straight down to the southern tip of the continent, where it curves slightly eastward. Diego Ramírez Islands and Cape Horn, the southernmost points in the Americas, where the Pacific and Atlantic oceans turbulently meet, are Chilean territory. Chile&#x27;s northern neighbors are Peru and Bolivia, and its border with Argentina to the east, at 5150 km , is the world&#x27;s third longest.
 
-### test_query381 · negative_test_query381_00001 · PARTIAL
+### test_query1316 · negative_test_query1316_00005 · SAME
 
-Windows 283234 / 1257765 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 13724 passage 6
+Windows 294427 / 392104 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train.jsonl` line 1077 passage 1
 
-Ajatashatru followed Bimbisara and fought Licchavis of Vaishali, with distinct origins and conquests.
+Same Chilean bank, currency, development measures and income status
 
 Evaluation | Training
 ---|---
-ऐसा कहा जाता है कि लिच्छवि लोगों ने बिंबसार के शासनकाल में मगध पर चढ़ाई की थी (ह्वेनसांग का विवरण-बुधिस्ट रेकर्ड ऑव वेस्टर्न वर्ल्ड, भा. 2, 166)। मगध तथा वैशाली राज्यों में संधि के फलस्वरूप वैवाहिक संबंध हो गया परंतु बिंबसार के पश्चात् इस युद्ध का बदला चुकाने का विचार अजातशत्रु ने किया। संसार से विरक्त रहने पर भी बुद्ध ने अजातशत्रु को सचेत किया था कि लिच्छवि संघ अजेय है, अभेद्य है तथा उसके प्रजातंत्रात्मक संगठन को कोई | Ajasaththa (Ajātasattu; 492 to 460 BCEor early 4th century BCE) was a king of the Haryanka dynasty of Magadha in East India. He was the son of King Bimbisara and was a contemporary of both Mahavira (Nigantha Nataputta) and Gautama Buddha. He forcefully took over the kingdom of Magadha from his father and imprisoned him. He fought a war against Vajji, ruled by the Lichchhavis, and conquered the republic of Vesali Ajasaththa followed policies of conquest and expansion. He defeated his neighbours including the king of Kosala; his brothers, when at odds with him, went to Kashi, which had been given to Bimbisara as dowry. This led to a war between Magadha and Kosala. Ajatashatru occupied Kashi and captured the smaller kingdoms. Magadha under Ajasaththa became the most powerful kingdom in North India. He is the inventor of two weapons used in war called rathamusala (Scythed chariot) and mahshilakantaka (engine for ejecting big stones).
+सेंटियागो में चिली के केंद्रीय बैंक ने देश के लिए केंद्रीय बैंक के रूप में कार्य करता है। चिली मुद्रा चिली पीसो (CLP) है। चिली मानव विकास, प्रतिस्पर्धा, प्रति व्यक्ति आय, वैश्वीकरण, आर्थिक स्वतंत्रता और भ्रष्टाचार के कम धारणा में लैटिन अमेरिकी देशों के प्रमुख, दक्षिण अमेरिका के सबसे अधिक स्थिर और समृद्ध देशों में से एक है। जुलाई 2013 के बाद से, चिली, इसलिए एक विकसित देश के रूप में एक &quot;उच्च आय अर्थव्यवस्था&quot; के रूप में विश्व बैंक | The Central Bank of Chile in Santiago serves as the central bank for the country. The Chilean currency is the Chilean peso (CLP). Chile is one of South America&#x27;s most stable and prosperous nations, leading Latin American nations in human development, competitiveness, income per capita, globalization, economic freedom, and low perception of corruption. Since July 2013, Chile is considered by the World Bank as a ``high - income economy &#x27;&#x27;.
 
-### test_query381 · negative_test_query381_00001 · PARTIAL
+### test_query1318 · negative_test_query1318_00004 · DIFFERENT
 
-Windows 283235 / 577736 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15355 passage 3
+Windows 294453 / 1269278 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 640 passage 4
 
-Ajatashatru founded Pataliputra and fought Licchavis, with different accounts of succession and strategy.
+Generic agricultural statistics and overlapping crops from geographically unlinked accounts.
 
 Evaluation | Training
 ---|---
-लिच्छवि संघ अजेय है, अभेद्य है तथा उसके प्रजातंत्रात्मक संगठन को कोई निर्बल नहीं कर सकता। बुद्ध के इन वचनों से अवगत होकर अजातशत्रु ने सीधा आक्रमण करने का विचार त्याग दिया और लिच्छवि संघ को तोड़ने तथा भेद उत्पन्न कर निर्वल बनाने का निंदनीय कार्य अपने मंत्री वस्सकार को सौंपा। अंत में अजात सफल हुआ (भगवतीसूत्र 300)। वैशाली पर आक्रमण करने के निमित्त गंगा के दक्षिण किनारे पर पाटलिपुत्र नगर की स्थापना की, जहाँ मगधसेना संगठित | he two well-known kings from this dynasty were Bimbisara and his son Ajatashatru, who imprisoned his father to ascend the throne. Ajatashatru founded the city of Pataliputra which later became the capital of Magadha. He declared war and conquered
+जिले में कृषि उद्योग प्रमुख उद्योग है। ३३ प्रतिशत जनसंख्या इसी में कार्यरत है। रबी, ख़रीफ़, ज़ायद आदि प्रमुख फ़सलें होती हैं, जिनमें गन्ना, गेहूँ, चावल, मूँगफली की मुख्य उपज हैं। २५ प्रतिशत खेतिहर मजदूर हैं। इस प्रकार ५८ प्रतिशत जनसंख्या कृषि उद्योग से संबंधित है। अन्य कर्मकार ३७ प्रतिशत तथा पारिवारिक उद्योग में ५ प्रतिशत हैं। जिले का उत्तरी क्षेत्र सघन वनों से आच्छादित होने के कारण काष्ठ उद्योग विकसित अवस्था में | More than half of populations of Rajdham are associated with agriculture and allied sectors. Agriculture is the main source of income of the people of this village. Mainly Maize, Wheat, Paddy, Banana, Sugarcane, Sunflowers are produced at large scale. Though this area is flood affected but every year record production of these crops are seen.
 
-### test_query381 · negative_test_query381_00002 · PARTIAL
+### test_query1325 · negative_test_query1325_00003 · PARTIAL
 
-Windows 283238 / 1194992 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 200 passage 8
+Windows 294531 / 1521585 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 9125 passage 13
 
-Licchavi marriage helped expand Gupta political power, with coins and records versus specific emperor and successor.
+Shared concise memorable traditional sayings expressing observations or general principles.
 
 Evaluation | Training
 ---|---
-होने पर गुप्त नरेश लिच्छवि वंश से वैवाहिक संबंध के कारण शक्तिशाली हो गए। गुप्त साम्राज्य का प्रादुर्भाव लिच्छवियों के सहयोग से संभव हो सका था। इसकी पुष्टि गुप्त अभिलेखों तथा स्वर्णमुद्राओं से हो जाती है। | Chandragupta I (Gupta script: &quot;Cha-ndra-gu-pta&quot;, r. c. 319 -335 or 319-350 CE) was a king of the Gupta dynasty, who ruled in northern India. His title &quot;Maharajadhirajaking of great kings&quot;) suggests that he was the first emperor of the dynasty. It is not certain how he turned his small ancestral kingdom into an empire, although a widely-accepted theory among modern historians is that his marriage to the Lichchhavi princess Kumaradevi helped him extend his political power. Their son Samudragupta further expanded the Gupta empire.
+डॉ. भोलानाथ तिवारी के अनुसार, “विभिन्न प्रकार के अनुभवों, पौराणिक तथा ऐतिहासिक व्यक्तियों एवं कथाओं, प्राकृतिक नियमों एवं लोक विश्वास आदि पर आधारित चुटीला, सरगर्भित, सजीव, संक्षिप्त लोक प्रचलित ऐसी उक्तियों को लोकोक्ति कहते हैं जिनका प्रयोग बात की पुष्टि या विरोध, सीख तथा भविष्य कथन आदि के लिए किया जाता है।” | An aphorism (from Greek ἀφορισμός: aphorismos, denoting &#x27;delimitation&#x27;, &#x27;distinction&#x27;, and &#x27;definition&#x27;) is a concise, terse, laconic, or memorable expression of a general truth or principle. Aphorisms are often handed down by tradition from generation to generation.
 
-### test_query381 · negative_test_query381_00003 · PARTIAL
+### test_query1329 · negative_test_query1329_00000 · PARTIAL
 
-Windows 283240 / 1194992 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 200 passage 8
+Windows 294565 / 1184305 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 9864 passage 1
 
-Chandragupta&#x27;s marriage to Kumaradevi and their son Samudragupta shared, with different evidence and power details.
+Shared Ludhiana as Punjab&#x27;s most populous city and a major industrial and commercial center.
 
 Evaluation | Training
 ---|---
-है कि गुप्त नरेश प्रथम चंद्रगुप्त ने लिच्छवि राजकुमारी कुमारदेवी से विवाहोपरांत यह सिक्का निकाला। इस विवाह की पुष्टि समुद्रगुप्त के प्रयाग स्तंभलेख से होती है जहाँ समुद्र निम्न शब्दों में वर्णित किया गया है : - &quot;श्री महाराजाधिराज चंद्रगुप्तस्य लिच्छवि दौहित्रस्य महादेव्यां कुमारदेव्यामुत्पन्नस्य महाराजाधिराज श्री समुद्रगुप्तस्य&quot;। इससे दोनों राष्ट्रों में पारस्परिक सहानुभूति तथा सहयोग रहा। संभवत: | Chandragupta I (Gupta script: &quot;Cha-ndra-gu-pta&quot;, r. c. 319 -335 or 319-350 CE) was a king of the Gupta dynasty, who ruled in northern India. His title &quot;Maharajadhirajaking of great kings&quot;) suggests that he was the first emperor of the dynasty. It is not certain how he turned his small ancestral kingdom into an empire, although a widely-accepted theory among modern historians is that his marriage to the Lichchhavi princess Kumaradevi helped him extend his political power. Their son Samudragupta further expanded the Gupta empire.
+लुधियाना अब पंजाब का सबसे अधिक आबादी वाला महानगरीय शहर है। यहाँ का प्रमुख व्यापार कपड़ा निर्माण, ऊनी वस्त्र, मशीन टूल्स, मोपेड, तथा सिलाई मशीनों के इंजीनियरिंग केंद्र हैं। इसके होज़री माल की पूर्व और पश्चिम के सभी बाजारों में काफी मांग है, और यह ऊनी वस्त्र, मशीन टूल्स, मोपेड, सिलाई मशीन और मोटर पार्ट्स को पूरी दुनिया में निर्यात करता है। | Ludhiana ( ) is the most populous and the largest city in the Indian state of Punjab. The city has an estimated population of 1,618,879 2011 census and distributed over , making Ludhiana the most densely populated urban centre in the state. It is a major industrial center of Northern India, referred to as &quot;India&#x27;s Manchester&quot; by the BBC. It is also known as the commercial capital of Punjab.
 
-### test_query381 · negative_test_query381_00003 · PARTIAL
+### test_query133 · negative_test_query133_00000 · PARTIAL
 
-Windows 283243 / 829355 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 7814 passage 3
+Windows 280271 / 766218 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9557 passage 5
 
-Licchavis took power in Nepal and Newar traditions feature, with different claimed sources of descent and religion.
+Periyar&#x27;s dates, alias, Indian Tamil political and social reform role shared, with caste versus language advocacy.
 
 Evaluation | Training
 ---|---
-नें हरा कर सत्ता अपने अधीन में ले लिया। नेपाल के नेवार लोग लिच्छवियौं के सन्तति है। लिच्छवियौं के परम्परा को अभी तक इन लोगों में जीवित है। | The Licchavis from the Indo-Gangetic plain migrated north and defeated the Kiratas, establishing the Licchavi dynasty. During this era, following the genocide of Shakyas in Lumbini by Virudhaka, the survivors migrated north and entered the forest monastery in Sankhu masquerading as Koliyas. From Sankhu, they migrated to Yambu and Yengal (Lanjagwal and Manjupattan) and established the first permanent Buddhist monasteries of Kathmandu. This created the basis of Newar Buddhism, which is the only surviving Sanskrit-based Buddhist tradition in the world. With their migration, Yambu was called Koligram and Yengal was called Dakshin Koligram during most of the Licchavi era.
+इरोड वेंकट रामासामी पेरियार (17 सितम्बर, 1879-24 दिसम्बर, 1973) जिन्हे पेरियार (तमिल में अर्थ -सम्मानित व्यक्ति) नाम से भी जाना जाता था, बीसवीं सदी के तमिलनाडु के एक प्रमुख राजनेता थे जो दलित-शोषित व गरीबों के उत्थान के लिए कार्यरत रहे। इन्होंने जातिवादी व गैर बराबरी वाले हिन्दुत्व का विरोध किया जो इनके अनुसार दलित समाज के उत्थान का एकमात्र विकल्प था। | Periyar E. V. Ramasamy (Tamil: பெரியார் , Kannada: ಪೆರಿಯಾರ್ ) (September 17, 1879 – December 24, 1973), also known as Ramaswami, EVR, Thanthai Periyar, or Periyar, was a Dravidian social reformer and politician from India, who founded the Self-Respect Movement and Dravidar Kazhagam. Periyar placed great importance on the Tamil language for its benefit and upliftment to the Tamil people and advocated for its preservation. In the wake of the imposition of Hindi throughout the Indian sub-continent and in Tamil Nadu, Periyar stated that &quot;the love of one&#x27;s tongue is the foremost of all loves that are required of the people born in our land. He said that has no love for his tongue has no love for his land. A nation functions on the basis for the love of one&#x27;s language. So it is my prayer that Tamils love for their tongue should grow. I affirm again and again that love of the mother-tongue is a must for those born in Tamil Nadu. The Bengalis love Bengali. The Maharashtrians love for the Marathi language. The Andhras love the Telugu language. But the
 
-### test_query381 · negative_test_query381_00003 · PARTIAL
+### test_query1330 · negative_test_query1330_00006 · PARTIAL
 
-Windows 283239 / 1194992 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 200 passage 8
+Windows 294583 / 560362 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14163 passage 6
 
-Chandragupta I married Licchhavi Kumaradevi, with coin details versus political effects and chronology.
+Shared drainage channels to prevent waterlogging and deterioration of farmland.
 
 Evaluation | Training
 ---|---
-गुप्त कालीन स्वर्ण मुद्राओं में &quot;चंद्रगुप्त व श्री कुमार देवी&quot; के नाम से प्रसिद्ध एक स्वर्णमुद्रा मिलती है जिसके अग्रभाग में राजा तथा रानी की आकृति खुदी है और &quot;चंद्रगुप्त&quot; तथा &quot;श्री कुमार देवी&quot; अंकित है। पृष्ठ भाग पर सिंह की पीठ पर बैठी अंबिका की मूर्ति है। दाहिनी ओर &quot;लिच्छवय:&quot; मुद्रालेख पढ़ा गया है। पर्याप्त विवेचन के पश्चात् यह सिद्ध किया गया है कि गुप्त नरेश प्रथम चंद्रगुप्त ने लिच्छवि राजकुमारी कुमारदेवी से | Chandragupta I (Gupta script: &quot;Cha-ndra-gu-pta&quot;, r. c. 319 -335 or 319-350 CE) was a king of the Gupta dynasty, who ruled in northern India. His title &quot;Maharajadhirajaking of great kings&quot;) suggests that he was the first emperor of the dynasty. It is not certain how he turned his small ancestral kingdom into an empire, although a widely-accepted theory among modern historians is that his marriage to the Lichchhavi princess Kumaradevi helped him extend his political power. Their son Samudragupta further expanded the Gupta empire.
+नहरों से कहीं-कहीं रिसन द्वारा हानि भी बहुत होती है। नहरों के बनने से सामान्य भूगर्भ जलतल ऊँचा हो जाता है। यदि आस-पास की भूमि में पानी के रिसन की क्षमता कम हुई तो जलरोध (Water-logging) की अवस्था हो जाती है और कृषियोग्य भूमि कृषि के आयोग्य होने लगती है। अत: नहरों के निर्माण के साथ-साथ निकासी नालों का निर्माण आवश्यक हो जाता है। यदि ये उपाय यथासमय नहीं कर लिए जाते तो भारी हानि होने की आशंका रहती है, जैसा पंजाब के कुछ क्षेत्रों में हो | tions of salt in the groundwater accumulated on the soil surface over the years. Since most of the farmland did not have proper subsurface drainage to lower the groundwater table, salinization gradually affected crop yields. Drainage through sub-surface drains and drainage channels is essential to prevent a deterioration of crop yields from soil salinization and waterlogging. By 2003, more than 2 million have been equipped with a subsurface drainage system at a cost from 1973 to 2002 of about US$3.1 billion. Health Contrary to many predictions made prior to the Aswan High Dam construction and publications
 
-### test_query385 · negative_test_query385_00007 · PARTIAL
+### test_query1330 · negative_test_query1330_00006 · PARTIAL
 
-Windows 283298 / 1533309 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 10885 passage 5
+Windows 294584 / 560362 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14163 passage 6
 
-Apple pivoted to NeXTSTEP&#x27;s Unix foundation starting in 1997 for Mac OS X, with differing Darwin and UI details.
+Shared agricultural harm from insufficient irrigation drainage and need for drainage channels.
 
 Evaluation | Training
 ---|---
-1997 में, एपल कम्प्यूटर्स ने मेकिन्तोस परिचालन तंत्र के लिए एक नई नीव की मांग की और नेक्स्ट द्वारा विकसित एक परिचालन तंत्र नेक्स्ट स्टेप (NEXTSTEP) को चुना। यह मूल परिचालन तंत्र BSD और मेक कर्नेल पर आधारित था और एपल के अधिग्रहण के बाद इसका नाम डार्विन रख दिया गया। मैक OS X में डारविन के परिनियोजन से ऐसा हुआ। युसेनिक्स (USENIX) सम्मेलन में एक एपल कर्मचारी द्वारा दिए गये बयान के अनुसार डेस्कटॉप कम्प्यूटर बाज़ार में सबसे व्यापक रूप से | After two aborted attempts at creating a successor to the Macintosh System Software called Taligent and Copland, and a four-year development effort spearheaded by Steve Jobs&#x27;s return to Apple in 1997, Apple replaced Mac OS with a new operating system in 2001 named Mac OS X; the X signifying the underlying Unix system family base shared with Jobs&#x27;s development of the NeXTSTEP operating systems on the NeXT computer. It retained most of the user interface design elements of the Classic Mac OS, and there was some overlap of application frameworks for compatibility, but the two operating systems otherwise have completely different origins and architectures.
+तो भारी हानि होने की आशंका रहती है, जैसा पंजाब के कुछ क्षेत्रों में हो गया है। नहरों के साथ-साथ नालों का निर्माण अनिवार्य है। संसार के बहुत से क्षेत्रों में पानी के उपयुक्त निकास न होने के कारण नहरों से लाभ के बजाए हानि हुई है। | tions of salt in the groundwater accumulated on the soil surface over the years. Since most of the farmland did not have proper subsurface drainage to lower the groundwater table, salinization gradually affected crop yields. Drainage through sub-surface drains and drainage channels is essential to prevent a deterioration of crop yields from soil salinization and waterlogging. By 2003, more than 2 million have been equipped with a subsurface drainage system at a cost from 1973 to 2002 of about US$3.1 billion. Health Contrary to many predictions made prior to the Aswan High Dam construction and publications
 
-### test_query385 · negative_test_query385_00007 · PARTIAL
+### test_query1330 · negative_test_query1330_00006 · PARTIAL
 
-Windows 283298 / 1539457 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 11784 passage 2
+Windows 294583 / 560361 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14163 passage 6
 
-Apple selected NeXTSTEP in 1997 as foundation for Mac OS X, with differing technical and release history.
+Shared sustained high groundwater leading to waterlogging, with drainage relevant to crop damage.
 
 Evaluation | Training
 ---|---
-1997 में, एपल कम्प्यूटर्स ने मेकिन्तोस परिचालन तंत्र के लिए एक नई नीव की मांग की और नेक्स्ट द्वारा विकसित एक परिचालन तंत्र नेक्स्ट स्टेप (NEXTSTEP) को चुना। यह मूल परिचालन तंत्र BSD और मेक कर्नेल पर आधारित था और एपल के अधिग्रहण के बाद इसका नाम डार्विन रख दिया गया। मैक OS X में डारविन के परिनियोजन से ऐसा हुआ। युसेनिक्स (USENIX) सम्मेलन में एक एपल कर्मचारी द्वारा दिए गये बयान के अनुसार डेस्कटॉप कम्प्यूटर बाज़ार में सबसे व्यापक रूप से | Ellen Hancock was hired to get the project back on track, but quickly concluded it would never ship. In August 1996, it was announced that Copland was canceled and Apple would look outside the company for a new operating system. Among many choices, they selected NeXTSTEP and purchased NeXT in 1997 to obtain it. In the interim period, while NeXTSTEP was ported to the Mac, Apple released a much more legacy-oriented Mac OS 8 in 1997, followed by Mac OS 9 in 1999. Mac OS X became Apple&#x27;s next-generation operating system with its release in 2001. All of these releases bear functional or cosmetic influence from Copland.
+नहरों से कहीं-कहीं रिसन द्वारा हानि भी बहुत होती है। नहरों के बनने से सामान्य भूगर्भ जलतल ऊँचा हो जाता है। यदि आस-पास की भूमि में पानी के रिसन की क्षमता कम हुई तो जलरोध (Water-logging) की अवस्था हो जाती है और कृषियोग्य भूमि कृषि के आयोग्य होने लगती है। अत: नहरों के निर्माण के साथ-साथ निकासी नालों का निर्माण आवश्यक हो जाता है। यदि ये उपाय यथासमय नहीं कर लिए जाते तो भारी हानि होने की आशंका रहती है, जैसा पंजाब के कुछ क्षेत्रों में हो | The trapping of sediment by the dam has also increased coastline erosion surrounding the Nile Delta. The coastline erodes an estimated per year. Waterlogging and increase in soil salinity Before the construction of the High Dam, groundwater levels in the Nile Valley fluctuated 8–9 m per year with the water level of the Nile. During summer when evaporation was highest, the groundwater level was too deep to allow salts dissolved in the water to be pulled to the surface through capillary action. With the disappearance of the annual flood and heavy year-round irrigation, groundwater levels remained high with little fluctuation leading to waterlogging. Soil salinity also increased because the distance between the surface and the groundwater table was small enough (1–2 m depending on soil conditions and temperature) to allow water to be pulled up by evaporation so that the relatively small concentrations of salt in the groundwater accumulated on the soil surface over the years. Since most of the farmland did not have proper subsurface drainage to lower the groundwater table,
 
-### test_query387 · negative_test_query387_00002 · PARTIAL
+### test_query1332 · negative_test_query1332_00000 · PARTIAL
 
-Windows 283310 / 466864 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5336 passage 5
+Windows 294599 / 1006690 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4872 passage 10
 
-Water boils near 100 Celsius and varies with barometric pressure and altitude, with different precision details.
+Shared Brahma Sutras as foundational to Vedanta and linkage to Upanishadic thought.
 
 Evaluation | Training
 ---|---
-मानक दाब पर जल क्वथनांक 100 सें. है। पर दाब के घटने बढ़ने से क्वथनांक भी घटता-बढ़ता है। पहाड़ों पर वायुमंडल की दाब कम होती है। अत: वहाँ पानी निम्न ताप पर उबलने लगता है। प्रत्येक निश्चित दाब के लिए क्वथन एक निश्चित ताप पर होता है। | ation), the boiling point of VSMOW is slightly less, about 99.974 °C. This boiling-point difference of 16.1 millikelvin between the Celsius scale&#x27;s original definition and the current one (based on absolute zero and the triple point) has little practical meaning in common daily applications because water&#x27;s boiling point is very sensitive to variations in barometric pressure. For example, an altitude change of only 28 cm (11 in) causes the
+ब्रह्मसूत्र, वेदान्त दर्शन का आधारभूत ग्रन्थ है। इसके रचयिता महर्षी बादरायण हैं। इसे वेदान्त सूत्र, उत्तर-मीमांसा सूत्र, शारीरक सूत्र और भिक्षु सूत्र आदि के नाम से भी जाना जाता है। इस पर अनेक आचार्यांने भाष्य भी लिखे हैं। ब्रह्मसूत्र में उपनिषदों की दार्शनिक एवं आध्यात्मिक विचारों को साररूप में एकीकृत किया गया है। | Vedanta (; , ), also known as Uttara Mīmāṃsā, is one of the six orthodox (āstika) schools of Hindu philosophy. The word &quot;Vedanta&quot; means &quot;conclusion of the Vedas&quot;, and encompasses the ideas that emerged from, or were aligned with, the speculations and enumerations contained in the Upanishads, with a focus on knowledge and liberation. Vedanta developed into many schools, all of which base their ideas on the authority of a common group of texts called the Prasthānatrayī , translated as &quot;the three sources&quot;: the Upanishads, the Brahma Sutras and the Bhagavad Gita.
 
-### test_query387 · negative_test_query387_00006 · DIFFERENT
+### test_query1338 · negative_test_query1338_00000 · PARTIAL
 
-Windows 283314 / 528850 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12106 passage 2
+Windows 294662 / 1496372 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5666 passage 1
 
-Supercooled steam condensation and supercooled liquid freezing are separate phase transitions with analogous nucleation.
+Shared Nakula and Sahadeva among the Pandavas, Madri as mother, and the Ashvin twins as fathers.
 
 Evaluation | Training
 ---|---
-यदि गरम वाष्प को ठंडा किया जाए तो इसका ताप घटते हुए 100 सें. तक आता है और उसके बाद द्रवण आरंभ हो जाता है। द्रवण के लिए छोटे-छोटे कणों की आवश्यकता होती है, जिनपर वाष्प जमता है। यदि वाष्प इस प्रकार के कणों से सर्वथा रहित हो उसे शीघ्रता से ठंडा किया जाए, तो वाष्प का ताप 100 सें. से भी नीचे आ सकता है। इस अवस्था को अतिशीतित भाप (Supercooled steam) कहते हैं। यह अवस्था अस्थायी होती है और शीघ्र ही वाष्प द्रवित होने लगती है। | will often supercool several degrees below the freezing point without freezing. Fine emulsions of pure water have been cooled to −38 degrees Celsius without nucleation to form ice.. Nucleation occurs due to fluctuations in the properties of the material. If the material is kept still there is often nothing (such a physical vibration) to trigger this change, and supercooling (or superheating) may occur. Thermodynamically, the supercooled liquid is in the metastable state with respect to the crystalline phase, and it is likely to crystallize suddenly.
+नकुल महान हिन्दू काव्य महाभारत में पाँच पांडवो में से एक थे । नकुल और सहदेव, दोनों माता माद्री के असमान जुड़वा पुत्र थे, जिनका जन्म दैवीय चिकित्सकों अश्विन के वरदान स्वरूप हुआ था, जो स्वयं भी समान जुड़वा बंधु थे। | Before her marriage, Kunti was blessed with a boon by the sage Durvasa, that she could have a son by any god whom she respects without having any marital affair. After Pandu learned of this, he asked her to perform Niyoga and bear him sons using the boon. The first three of the Pandavas were the sons of Kunti, while the younger two were born to Madri after Kunti shared her mantra with her at Pandu&#x27;s request. The divine fathers of the Pandavas were: Dharmadeva, the god of dharma, who fathered Yudhishthira Vayu, the god of wind, who fathered Bhima Indra, the god of rain and the king of gods, who fathered Arjuna The Ashvins, the twin gods of health and medicine, who fathered the twins Nakula and Sahadeva.
 
-### test_query387 · negative_test_query387_00007 · PARTIAL
+### test_query1338 · negative_test_query1338_00003 · PARTIAL
 
-Windows 283316 / 472346 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5665 passage 11
+Windows 294667 / 1496372 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5666 passage 1
 
-High-pressure steam from heated water performs mechanical work, with superheating versus general boiler cycle details.
+Shared Durvasa&#x27;s boon, Kunti&#x27;s three sons, the mantra shared with Madri, and the Ashvins&#x27; twins.
 
 Evaluation | Training
 ---|---
-यांत्रिक ऊर्जा के रूप में परिवर्तित करने में होता है। कोयले इत्यादि को जलाकर जो ऊष्मा प्राप्त होती है, उससे जल का क्वथन होता है। इस भाप को ऊँचे ताप और दाब पर करके उससे इंजन चलाए जाते हैं। इंजन आदि के लिए अतितप्त भाप का उपयोग अधिक उपयुक्त होता है, क्योंकि इससे इंजन की दक्षता अधिक होती है। इसके अतिरिक्त भाप अतितप्त होने से इंजन के पुर्जों का अपरदन (erosion) कम होता है तथा ऊष्मा की हानि भी कम होती है। | A steam engine is a heat engine that performs mechanical work using steam as its working fluid. Steam engines are external combustion engines, where the working fluid is separate from the combustion products. Non-combustion heat sources such as solar power, nuclear power or geothermal energy may be used. The ideal thermodynamic cycle used to analyze this process is called the Rankine cycle. In the cycle, water is heated and transforms into steam within a boiler operating at a high pressure. When expanded through pistons or turbines, mechanical work is done. The reduced-pressure steam is then condensed and pumped back into the boiler. In general usage, the term steam engine can refer to either the integrated steam plants (including boilers etc.) such as railway steam locomotives and portable engines, or may refer to the piston or turbine machinery alone, as in the beam engine and stationary steam engine. Specialized devices such as steam hammers and steam pile drivers are dependent on the steam pressure supplied from a separate boiler. Using boiling water to produce mechanical
+पांडु के बच्चे पैदा करने में असमर्थता (ऋषि किंदमा के श्राप के कारण) के कारण, कुंती को अपने तीन बच्चों को जन्म देने के लिए ऋषि दुर्वासा द्वारा दिए गए वरदान का उपयोग करना पड़ा। उसने पांडु की दूसरी पत्नी, माद्री के साथ वरदान साझा किया, जिसने अश्विनी कुमारों को नकुल और सहदेव को जन्म देने के लिए आमंत्रित किया। कुरु वंश में नकुल को सबसे सुंदर व्यक्ति के रूप में जाना जाता था। | Before her marriage, Kunti was blessed with a boon by the sage Durvasa, that she could have a son by any god whom she respects without having any marital affair. After Pandu learned of this, he asked her to perform Niyoga and bear him sons using the boon. The first three of the Pandavas were the sons of Kunti, while the younger two were born to Madri after Kunti shared her mantra with her at Pandu&#x27;s request. The divine fathers of the Pandavas were: Dharmadeva, the god of dharma, who fathered Yudhishthira Vayu, the god of wind, who fathered Bhima Indra, the god of rain and the king of gods, who fathered Arjuna The Ashvins, the twin gods of health and medicine, who fathered the twins Nakula and Sahadeva.
 
-### test_query388 · negative_test_query388_00000 · PARTIAL
+### test_query1339 · negative_test_query1339_00002 · PARTIAL
 
-Windows 283317 / 824937 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 5267 passage 0
+Windows 294675 / 561953 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14274 passage 10
 
-Zafarnama means victory letter from Guru Gobind Singh to Aurangzeb, with different other letter and historical context.
+Shared economic and family immigration motives and settlement in Toronto, Vancouver, and Montreal.
 
 Evaluation | Training
 ---|---
-भारत के गौरवमयी इतिहास में दो पत्र विश्वविख्यात हुए। पहला पत्र छत्रपति शिवाजी महाराज के द्वारा राजा जयसिंह को लिखा गया तथा दूसरा पत्र गुरु गोविन्द सिंह जी के द्वारा शासक औरंगज़ेब को लिखा गया, जिसे ज़फ़रनामा अर्थात &#x27;विजय पत्र&#x27; कहते हैं। नि:संदेह गुरु गोविंद सिंह का यह पत्र आध्यात्मिकता, कूटनीति तथा शौर्य की अद्भुत त्रिवेणी है। | The Zafarnāma (, , lit. &quot;Epistle of Victory&quot;) was a spiritual victory letter sent by Guru Gobind Singh Ji in 1705 to the Mughal Emperor of India, Aurangzeb after the Battle of Chamkaur. The letter is written in Persian verse.
+कनाडा के लिए आव्रजन आर्थिक नीति और परिवार एकीकरण द्वारा संचालित है। 2001 में, लगभग 250,640 लोग कनाडा में आकर बसे. अधिकांशतः नए चेहरे टोरंटो, वैंकूवर और मॉन्ट्रियल के प्रमुख शहरी क्षेत्रों में बस गए। 1990 के दशक और 2000 के दशक में कनाडा आप्रवासियों का सबसे बड़ा भाग एशिया से आया, जिसमें मध्य पूर्व, दक्षिण एशिया, दक्षिण पूर्व एशिया और पूर्व एशिया शामिल है। कनैडियाई समाज को अक्सर अत्यंत प्रगतिशील, विविध और बहुसांस्कृतिक के रूप में | -capita immigration rates in the world, driven mainly by economic policy and, to a lesser extent family reunification. The Canadian public as-well as the major political parties support the current level of immigration. In 2010, a record 280,636 people immigrated to Canada. The Canadian government anticipated between 280,000 and 305,000 new permanent residents in 2016, a similar number of immigrants as in recent years. New immigrants settle mostly in major urban areas such as Toronto, Montreal and Vancouver. Canada also accepts large numbers of refugees, accounting for over 10 percent of annual global refugee resettlements. About four-fifths of the population lives within 150 km of the contiguous United States border. Approximately 50 percent of Canadians live in urban areas concentrated along the Quebec City–Windsor Corridor, with an additional 30 percent living along the British Columbia Lower Mainland, and the Calgary–Edmonton Corridor in Alberta. Canada spans latitudinally from the 83rd parallel north to the 41st parallel north, and approximately 95% of
 
-### test_query389 · negative_test_query389_00007 · PARTIAL
+### test_query1340 · negative_test_query1340_00001 · PARTIAL
 
-Windows 283344 / 1496093 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5628 passage 1
+Windows 294686 / 815589 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 2032 passage 5
 
-Sushruta Samhita as seminal Ayurveda from Sushruta shared, with vital points versus surgery and general medicine.
+Shared the Pataleshwar shrine dedicated to Shiva with a lingam, with different history.
 
 Evaluation | Training
 ---|---
-े। सुश्रुत (6ठी शताब्दी ईसा पूर्व) ने सुश्रुत संहिता में मानव शरीर के 107 महत्वपूर्ण बिंदुओं की पहचान की और उन्हें परिभाषित किया था। इन 107 बिन्दुओं में से 64 को घातक रूप में वर्गीकृत किया गया है, यदि इन पर छड़ी या मुट्ठी से सही प्रहार से किया जाए तो ये खतरनाक हो सकता है। सुश्रुत के कार्य ने चिकित्सा की व्यवस्था आयुर्वेद को आधार प्रदान किया, जिसे विभिन्न भारतीय युद्ध कलाओं के साथ सिखाया जाता था, जिसका महत्वपूर्ण बिन्दुओं पर | Sushruta, or Suśruta (Sanskrit: सुश्रुत, IAST: , ) is the listed author of the Sushruta Samhita (Sushruta&#x27;s Compendium), a treatise considered to be one of the most important surviving ancient treatises on medicine and is considered a foundational text of Ayurveda. The treatise addresses all aspects of general medicine, but the impressive chapters on surgery have led to the false impression that this is its main topic. The translator G. D. Singhal dubbed Suśruta &quot;the father of plastic surgery&quot; on account of these detailed accounts of surgery.
+नगर के रक्षक भगवान शिव पतालेश्वर नाम से प्रसिद्ध हैं। पतालेश्वर स्थान नाम से मशहूर स्थानीय हिन्दुओं का सबसे महत्त्वपूर्ण पूजास्थल शहर के दक्षिण में रामचौरा के पास रामभद्र में स्थित है। १८९५ में धरती से शिवलिंग मिलने के बाद यहाँ मन्दिर निर्माण हुआ। भीड़ भरे माहौल से दूर बने इस शिव मन्दिर का स्थापत्य साधारण लेकिन आकर्षक है। लगभग २२८०० वर्गफ़ीट में बने इस मन्दिर का वर्तमान स्वरूप १९३२-३४ के बीच अस्तित्व में आया। | The Pataleshwar Mandir is a Hindu Temple in the city of Hajipur, Bihar, India. Dedicated to Lord Shiva, it is located at Jadhua Road, Hajipur. As per local folklore, it is said to have been in existence since ancient period and Lord Shiva is believed to be in the form of Lingam here. Apart from anthropomorphic images of Shiva, the worship of Shiva in the form of a lingam, or linga, is also important. The worship of the Shiva-Linga originated from the famous hymn in the Atharva-Veda Samhitâ sung in praise of the Yupa-Stambha, the sacrificial post.
 
-### test_query390 · negative_test_query390_00002 · PARTIAL
+### test_query1343 · negative_test_query1343_00003 · PARTIAL
 
-Windows 283352 / 519029 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 10668 passage 7
+Windows 294727 / 864922 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 4570 passage 0
 
-Proudhon mutualism and individual or collective production ownership and equivalent labor exchange shared, with different credit detail.
+Shared rounded medial clavicle and articulation with the sternal manubrium.
 
 Evaluation | Training
 ---|---
-परस्परतावादी अराजकतावाद व्यक्तिवाद और सामूहिकतावाद बीच रास्ता था जिसके सूत्रीकरण का श्रेय प्रूधों को जाता है। प्रूधों ने सम्पत्ति और कम्युनिज़म के बीच तालमेल बैठाते हुए एक ऐसी आर्थिक प्रणाली की वकालत की जिसके तहत व्यक्ति को निजी या सामूहिक तौर पर अपने उत्पादन के साधनों (जैसे औज़ार, ज़मीन आदि) का मालिक होने का अधिकार तो होगा, पर उसे उजरत अपने श्रम के मुताबिक ही मिलेगी ताकि समाज में समानता कायम रखी जा सके। इस | Mutualism is an economic theory and anarchist school of thought that advocates a society where each person might possess a means of production, either individually or in purely voluntary collectives, with trade representing equivalent amounts of labor in the free market. Integral to the scheme is the establishment of a mutual-credit bank that would lend to producers at a minimal interest rate, just high enough to cover administration. Mutualism is based on a labor theory of value that holds that when labor or its product is sold, in exchange, it ought to receive goods or services embodying &quot;the amount of labor necessary to produce an article of exactly similar and equal utility&quot;. Mutualism originated from the writings of philosopher Pierre-Joseph Proudhon.
+स्तेर्नोक्लाविकुलर हंसुली के मध्यवर्ती सिरों पर मेंयुब्रिम या स्टेरनम के सबसे उपरी भाग के साथ पाया जाता है। हंसली त्रिकोनिय और गोल होती है और मेंयुब्रिम उत्तल होती है, व ये दोनों हड्डियाँ संधियों में विभाजित है। जोड़ में एक चुस्त सम्पुट होता है और पूर्ण संधिपरक चक्र जो जोड़ की स्थिरता को सुरक्षित रखता है। कस्तोक्लाविक्युलर स्नायु गति पर प्रमुख बंधन है, इसीलिए, जोड़ को प्रमुख रूप से स्थिरता देता है। जोड़ पर | The collarbone is a large doubly curved long bone that connects the arm to the trunk of the body. Located directly above the first rib it acts as a strut to keep the scapula in place so that the arm can hang freely. Medially, it articulates with the manubrium of the sternum (breastbone) at the sternoclavicular joint. At its lateral end it articulates with the acromion, a process of the scapula (shoulder blade) at the acromioclavicular joint. It has a rounded medial end and a flattened lateral end.
 
-### test_query390 · negative_test_query390_00002 · PARTIAL
+### test_query1344 · negative_test_query1344_00000 · PARTIAL
 
-Windows 283353 / 519029 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 10668 passage 7
+Windows 294734 / 1282493 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 3495 passage 12
 
-Proudhon&#x27;s labor exchange equivalence and minimum-interest loans to producers shared, with distinct legacy and ownership details.
+Shared autopsy and lab examination to determine causes and circumstances of accidental or unexplained deaths.
 
 Evaluation | Training
 ---|---
-ने श्रम के मुताबिक ही मिलेगी ताकि समाज में समानता कायम रखी जा सके। इस अर्थव्यवस्था में विनिमय इस नैतिक मूल्य पर आधारित था कि व्यक्ति केवल उतना ही माँगेगा जितना वह स्वयं देने के लिए तैयार हो। प्रूधों ने उत्पादकों को न्यूनतम ब्याज दर पर ऋण देने वाले बैंकों की स्थापना का प्रस्ताव भी किया। इसमें कोई शक नहीं कि प्रूधों के आर्थिक प्रयोग कामयाब नहीं हुए, पर उनके फ़्रांसीसी अनुयायियों ने पहले कम्युनिस्ट इंटरनैशनल की शुरुआत | Mutualism is an economic theory and anarchist school of thought that advocates a society where each person might possess a means of production, either individually or in purely voluntary collectives, with trade representing equivalent amounts of labor in the free market. Integral to the scheme is the establishment of a mutual-credit bank that would lend to producers at a minimal interest rate, just high enough to cover administration. Mutualism is based on a labor theory of value that holds that when labor or its product is sold, in exchange, it ought to receive goods or services embodying &quot;the amount of labor necessary to produce an article of exactly similar and equal utility&quot;. Mutualism originated from the writings of philosopher Pierre-Joseph Proudhon.
+शवपरीक्षा भली प्रकार करना उचित है एवं सहयोग के हेतु रोगग्रसित अंग अथवा ऊतक, की सूक्ष्मदर्शी द्वारा परीक्षा एवं कीटाणुशास्त्रीय परीक्षा अपेक्षित है। उस प्रत्येक मृतक की, जिसकी मृत्यु का कारण आकस्मिक दुर्घटना हो और उचित कारण अज्ञात हो, मृत्यु का कारण एवं उसकी प्रकृति ज्ञात करने के लिए शवपरीक्षा करना नितांत आवश्यक रूप से अपेक्षित है। | n de Justicia, realizando los exámenes y las pruebas de medicina legal y forenses que les fueran solicitados&quot;, establece el propio centro. Los médicos de este instituto realizan pruebas, investigaciones y exámenes en laboratorio, además de autopsias médicas “teniendo como objetivo esclarecer la causa de la muerte y las circunstancias en que se produjo, en los casos de muerte violenta o de causa ignorada, estableciéndose el diagnóstico diferencial entre muerte natural, suicidio, homicidio y accidente (y otros exámenes de cadáveres, por ejemplo de antropología forense, sea para fines de diagnóstico diferencial de la causa de muerte, sea para fines de identificación)”.
 
-### test_query391 · negative_test_query391_00000 · PARTIAL
+### test_query1347 · negative_test_query1347_00000 · PARTIAL
 
-Windows 283366 / 494264 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 6807 passage 2
+Windows 294759 / 1498511 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5953 passage 1
 
-E. O. Lawrence invented cyclotron and won 1939 physics Nobel, with different scientific work and chronology.
+Shared Budaun as the district headquarters in Uttar Pradesh.
 
 Evaluation | Training
 ---|---
-साइक्लोट्रॉन (Cyclotron) एक प्रकार का कण त्वरक है। 1932 ई. में प्रोफेसर ई. ओ. लारेंस (Prof. E.O. Lowrence) ने वर्कले इंस्टिट्यूट, कैलिफोर्निया, में सर्वप्रथम साइक्लोट्रॉन (Cyclotron) का आविष्कार किया। वर्तमान समय में तत्वांतरण (transmutation) तकनीक के लिए यह सबसे प्रबल उपकरण है। साइक्लोट्रॉन के आविष्कार के लिए प्रोफेसर लारेंस को 1939 ई. में &quot;नोबेल पुरस्कार&quot; प्रदान किया गया। | Ernest Orlando Lawrence (August 8, 1901 – August 27, 1958) was a pioneering American nuclear scientist and winner of the Nobel Prize in Physics in 1939 for his invention of the cyclotron. He is known for his work on uranium-isotope separation for the Manhattan Project, as well as for founding the Lawrence Berkeley National Laboratory and the Lawrence Livermore National Laboratory.
+बदायूँ (Budaun) भारत के उत्तर प्रदेश राज्य के बदायूँ ज़िले में स्थित एक नगर है। यह ज़िले का मुख्यालय भी है और एक लोकसभा निर्वाचनक्षेत्र है। बदायूँ गंगा नदी के किनारे बसा हुआ है। | Badaun district (or Budaun) is one of the districts of Uttar Pradesh state of India, with its headquarters in the town of Badaun. The district is part of the Bareilly division, and covers an area of . According to legend, Budaun was named after the Ahir prince Budh.
 
-### test_query391 · negative_test_query391_00005 · PARTIAL
+### test_query1347 · negative_test_query1347_00002 · PARTIAL
 
-Windows 283373 / 581818 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15642 passage 5
+Windows 294761 / 1607987 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22925 passage 2
 
-Magnetic Lorentz force is perpendicular to motion and bends charged-particle paths, with cyclotron versus general formulas.
+Shared eleventh-century inscription naming the city and associating the area with Panchal.
 
 Evaluation | Training
 ---|---
-णों को इस जगह के केंद्र में छोड़ दिया जाता है। यह डीज़ एक बड़े विद्युत चुम्बक के छड़ों के बीच स्थित होते हैं जो इलेक्ट्रोड के समधरातल के लिए स्थैतिक चुम्बकीय क्षेत्र बी लूप को लागू करता है। चुंबकीय क्षेत्र, कण के पथ को झुका देता है, क्योंकि कारण लॉरेंज बल गति की दिशा में लंबवत होता है। | charges and current Force on a charged particle A charged particle moving in a -field experiences a sideways force that is proportional to the strength of the magnetic field, the component of the velocity that is perpendicular to the magnetic field and the charge of the particle. This force is known as the Lorentz force, and is given by \mathbf{F} = q \mathbf{v} \times \mathbf{B}, where is the force, is the electric charge of the particle, is the instantaneous velocity of the particle, and is the magnetic field (in teslas). The Lorentz force is always perpendicular to both the velocity of the particle and the magnetic field that created it. When a charged particle moves in a static magnetic field, it traces a helical path in which the helix axis is parallel to the magnetic field, and in which the speed of the particle remains constant. Because the magnetic force is always perpendicular to the motion, the magnetic field can do no work on an isolated charge. It can only do work indirectly, via the electric field generated by a changing magnetic field. It is often claimed
+11वीं शती के एक अभिलेख में, जो बदायूँ से प्राप्त हुआ है, इस नगर का तत्कालीन नाम वेदामऊ कहा गया है। इस लेख से ज्ञात होता है कि उस समय बदायूँ में पांचाल देश की राजधानी थी। बर्तमान में बदायूँ जिला , रूहेलखण्ड में आता है, रूहेलखण्ड में बरेली , बदायूँ, पीलीभीत, शाहजहाँपुर, मुरादाबाद,सम्भल,अमरोहा,रामपुर,बिजनौर जिले सामिल है। | According to professor Goti John, the city was named () on an 11th-century stone inscription which is held at the Lucknow Museum. At that time, the region was called Panchal (). According to a line of the inscription there was a village named () near the city. Muslim historian Roz Khan Lodhi said that Ashoka the Great built a Buddhist monastery and fort there named (). Geographically, the city of Badaun is located near the Ganges, a holy river.
 
-### test_query393 · negative_test_query393_00001 · PARTIAL
+### test_query1351 · negative_test_query1351_00000 · PARTIAL
 
-Windows 283387 / 808255 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 603 passage 14
+Windows 294815 / 1113367 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 2337 passage 0
 
-Shramana and Buddhism arose in distinct urbanizing culture separate from Kuru-Panchala, with different archaeology detail.
+Shared positive well-being beyond disease absence and awareness of lifestyle habits.
 
 Evaluation | Training
 ---|---
-्ध धर्म सहित श्रमण आंदोलनों को जन्म दिया। यह शहरीकरण और लोहे के उपयोग की दिशा में स्वतंत्र विकास के बाद, इसके पश्चिम में कुरु-पांचाल के वैदिक काल की चित्रित ग्रे वेयर संस्कृति से सांस्कृतिक रूप से अलग था। | During the time between 800 and 200 BCE the Shramana-movement formed, from which originated Jainism and Buddhism. In the same period the first Upanishads were written. After 500 BCE, the so-called &quot;Second urbanization&quot; started, with new urban settlements arising at the Ganges plain, especially the Central Ganges plain. The Central Ganges Plain, where Magadha gained prominence, forming the base of the Mauryan Empire, was a distinct cultural area, with new states arising after 500 BC[web 1] during the so-called &quot;Second urbanization&quot;.[note 3] It was influenced by the Vedic culture, but differed markedly from the Kuru-Panchala region. It &quot;was the area of the earliest known cultivation of rice in South Asia and by 1800 BC was the location of an advanced neolithic population associated with the sites of Chirand and Chechar&quot;. In this region the Shramanic movements flourished, and Jainism and Buddhism originated.
+स्वास्थ्य नहीं सिर्फ रोगों से मुक्त होने का स्थिति होता है, बल्कि यह हमारे जीवन के सभी पहलुओं का प्रत्येक परिपेक्ष्य में सामंजस्यपूर्ण और सुखमय होना चाहिए। स्वास्थ्य को बनाए रखने के लिए नियमित चेकअप, स्वस्थ जीवनशैली, और सकारात्मक मानसिकता महत्वपूर्ण हैं। | Gesundheit - ein grossartiges Wort Nach der Definition der Weltgesundheitsorganisation (WHO) ist sie ein „Zustand vollkommenen körperlichen, seelischen und sozialen Wohlbefindens“ und im engeren Sinn das subjektive Empfinden des Fehlens körperlicher, geistiger und seelischer Störungen oder Veränderungen bzw. ein Zustand, in dem Erkrankungen und pathologische Veränderungen nicht nachgewiesen werden können. Dann gibt es noch die Definition im sozialversicherungsrechtlichen Sinn, die wohl angebrachter wäre, sie wird als ein Zustand verstanden, in dem man seiner Erwerbstätigkeit nachgehen kann. Nun stellt sich die Frage: „Genügt mir das, bin ich damit zufrieden, mit meinem gesundheitlichen Befinden, meiner täglichen Arbeit und meinen Freizeitbeschäftigungen nachzugehen? Wäre es nicht besser, ich könnte dies alles mit mehr Lebensfreude, Lebensenergie und Wohlbefinden tun?&quot; Dies zu erreichen bedingt jedoch, sich bewusst mit seinem Befinden auseinanderzusetzen. Man muss sein Leben und seine Lebensgewohnheiten betrachten und zum Teil krankmachende Einflüsse verändern.
 
-### test_query397 · negative_test_query397_00002 · PARTIAL
+### test_query1351 · negative_test_query1351_00000 · PARTIAL
 
-Windows 283444 / 527406 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12015 passage 12
+Windows 294815 / 920900 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 268 passage 5
 
-Contour feathers cover the bird and large feathers grow on wings and tail, with different types and anatomy.
+Shared positive physical, mental and social well-being and the role of lifestyle.
 
 Evaluation | Training
 ---|---
-वयस्क पक्षी के पर (plumage) तीन प्रकार के होते हैं : देहपिच्छ (contour), रोमपिच्छ (filoplume) और कोमलपिच्छ (down-feather)&#42; देहपिच्छ से अल्पवयस्क और वयस्क पक्षी का अधिकांश ढका होता है। देहपिच्छ बाहर से दिखाई पड़ते हैं और शरीर के आकार को भी बनाते हैं। इनमें पक्ष (wing) और पूँछ भी शामिल होती है। पक्ष के बड़े पर, पक्षपिच्छ (remiges), और पूँछ के बड़े पर, पुच्छपिच्छ (retrices), शरीर के सामान्य आच्छादन से विशेष रूप से अलग हैं। देहपिच्छ शरीर के एक भाग से निकलते हैं, जिसे | tively large, particularly in nocturnal species such as owls. They face forwards in predators and sideways in ducks. The feathers are outgrowths of the epidermis and are found in localized bands from where they fan out over the skin. Large flight feathers are found on the wings and tail, contour feathers cover the bird&#x27;s surface and fine down occurs on young birds and under the contour feathers of water birds. The only cutaneous gland is the single uropygial gland near the base of the tail.
+स्वास्थ्य नहीं सिर्फ रोगों से मुक्त होने का स्थिति होता है, बल्कि यह हमारे जीवन के सभी पहलुओं का प्रत्येक परिपेक्ष्य में सामंजस्यपूर्ण और सुखमय होना चाहिए। स्वास्थ्य को बनाए रखने के लिए नियमित चेकअप, स्वस्थ जीवनशैली, और सकारात्मक मानसिकता महत्वपूर्ण हैं। | Segundo a Organização Mundial da Saúde (OMS), a saúde é a condição de cada ser vivo que tem um nível absoluto tanto física quanto mental e social. Ou seja, o conceito de saúde, não só leva em conta o não aparecimento de doenças ou condições mentais, senão que vai além disso. Em outras palavras, a ideia de saúde pode ser explicada como a eficiência do metabolismo e as funções de um ser vivo no micro (celular) e macro (social). O estilo de vida, ou seja, o tipo de hábitos e costumes que uma pessoa possui, podem ser benéficos para a saúde, mas também pode danificar ou alcançar uma influência negativa sobre ela. Por exemplo, um indivíduo que mantém uma dieta equilibrada e atividade física em uma base diária é mais provável que seja de boa saúde. Por outra parte, uma pessoa que come e bebe demais, descansando e fumando muito, correm sérios riscos de doenças evitáveis. Em termos gerais, a saúde pode ser reconhecida e analisada a partir de duas perspectivas: a da saúde física e a saúde mental, embora na realidade estes são dois aspectos estão
 
-### test_query397 · negative_test_query397_00005 · PARTIAL
+### test_query1351 · negative_test_query1351_00001 · PARTIAL
 
-Windows 283451 / 413904 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2559 passage 13
+Windows 294816 / 1113367 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 2337 passage 0
 
-Structural optics and interference impart blue and iridescent plumage including peacock, with different microscopic details and examples.
+Shared broader positive health encompassing physical, mental and social well-being.
 
 Evaluation | Training
 ---|---
-का की कोशिकाओं में विशेष परिवर्तन के कारण बनता है। नीला रंग पिच्छिका के बक्सनुमा रंगहीन कोशिकाओं की सतह से निकलता है, जो एक पतली, पारदर्शक, रंगहीन उपत्वचा के नीचे होती है। यह उपत्वचा केवल नीला रंग परावर्तित (reflect) करती है, शेष रंग नीचे की कोशिकाओं के काले रंग से अवशोषित (absorb) हो जाते हैं। पिच्छिका की रंगहीन सतह से जो प्रकाशतरंग परावर्तित होती है उसी के व्यतिकरण (interference) से कबूतर, मोर और दूसरे पक्षियों का बहुवर्णभासी (iridescent) रंग | pits in a CD, they behave as a diffraction grating: the grating reflects different wavelengths in different directions due to interference phenomena, separating mixed &quot;white&quot; light into light of different wavelengths. If the structure is one or more thin layers then it will reflect some wavelengths and transmit others, depending on the layers&#x27; thickness. Structural color is studied in the field of thin-film optics. A layman&#x27;s term that describes particularly the most ordered or the most changeable structural colors is iridescence. Structural color is responsible for the blues and greens of the feathers of many birds (the blue jay, for example), as well as certain butterfly wings and beetle shells. Variations in the pattern&#x27;s spacing often give rise to an iridescent effect, as seen in peacock feathers, soap bubbles, films of oil, and mother of pearl, because the reflected color depends upon the viewing angle. Numerous scientists have carried out research in butterfly wings and beetle shells, including Isaac Newton and Robert Hooke. Since 1942, electron micrography has been used,
+इसलिए, स्वास्थ्य को सिर्फ रोगों के अभाव में नहीं, बल्कि एक सकारात्मक और सुखमय जीवन के साथ जोड़ना चाहिए। हमें अपने शारीरिक, मानसिक, और सामाजिक स्वास्थ्य का ध्यान रखना चाहिए ताकि हम खुश, सकारात्मक, और सुरक्षित जीवन जी सकें। | Gesundheit - ein grossartiges Wort Nach der Definition der Weltgesundheitsorganisation (WHO) ist sie ein „Zustand vollkommenen körperlichen, seelischen und sozialen Wohlbefindens“ und im engeren Sinn das subjektive Empfinden des Fehlens körperlicher, geistiger und seelischer Störungen oder Veränderungen bzw. ein Zustand, in dem Erkrankungen und pathologische Veränderungen nicht nachgewiesen werden können. Dann gibt es noch die Definition im sozialversicherungsrechtlichen Sinn, die wohl angebrachter wäre, sie wird als ein Zustand verstanden, in dem man seiner Erwerbstätigkeit nachgehen kann. Nun stellt sich die Frage: „Genügt mir das, bin ich damit zufrieden, mit meinem gesundheitlichen Befinden, meiner täglichen Arbeit und meinen Freizeitbeschäftigungen nachzugehen? Wäre es nicht besser, ich könnte dies alles mit mehr Lebensfreude, Lebensenergie und Wohlbefinden tun?&quot; Dies zu erreichen bedingt jedoch, sich bewusst mit seinem Befinden auseinanderzusetzen. Man muss sein Leben und seine Lebensgewohnheiten betrachten und zum Teil krankmachende Einflüsse verändern.
 
-### test_query399 · negative_test_query399_00003 · PARTIAL
+### test_query1351 · negative_test_query1351_00001 · PARTIAL
 
-Windows 283473 / 1109209 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 1914 passage 4
+Windows 294816 / 1114580 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 2450 passage 1
 
-360-degree evaluation includes employee and manager, peers and clients, with other rating scales and appraisals.
+Shared WHO-style health concept and the goal of broader well-being and quality of life.
 
 Evaluation | Training
 ---|---
-किसी संख्यासूचक या अदिश श्रेणी पद्धति का प्रयोग करना, निष्पादन को मूल्यांकित करने का एक सामान्य तरीका है जिसमें प्रबंधकों को अनगिनत उद्देश्यों/लक्षणों के आधार पर किसी व्यक्ति विशेष को चिन्हित (स्कोर) करने के लिए कहा जाता है। कुछ कंपनियों में, आत्म-मूल्यांकन का निष्पादन करने पर भी कर्मचारियों को उनके प्रबंधक, समपदस्थ-कर्मचारियों, अधीनस्थ-कर्मचारियों और ग्राहकों से मूल्यांकन प्राप्त होते हैं। इसे 360° मूल्यांकन के | Na przełomie kolejnych lat stworzono kilka głównych nurtów, które pozwalają na właściwą ocenę, a wśród nich różnorakie kryteria. Te są konstruowane bezpośrednio w każdym przedsiębiorstwie. Bierze się albowiem pod uwagę jej własne zapotrzebowania oraz wymagania. Oceny okresowe pracowników zezwalają rzecz jasna na poprawę stanu w firmie. Wyróżnia się kilka rodzajów ocen tego typu a wśród nich najczęściej wykorzystywaną jest ocena 360 stopni. Udało nam się zwabić Twoją uwagę tym ciekawym opisem? Świetnie. Zatem zachęcamy – kliknij w link adwokat wrocław i przenieś się do kolejnej strony po fakty. Dzięki niej ocena pracownika przeprowadzana jest poprzez wywiady nie tylko z ocenianym podwładnym, ale również jego środowiskiem w pracy. Tutaj przede wszystkim sięga się po wypowiedzi przełożonych, kolegów czy nawet klientów, z którymi podwładny miał do czynienia. Następnym sposobem, by ocena pracownika przebiegła odpowiednio jest ocena 180 stopni. Jest ona bardzo podobna do tej opisywanej powyżej, rozróżnia się przede wszystkim
+इसलिए, स्वास्थ्य को सिर्फ रोगों के अभाव में नहीं, बल्कि एक सकारात्मक और सुखमय जीवन के साथ जोड़ना चाहिए। हमें अपने शारीरिक, मानसिक, और सामाजिक स्वास्थ्य का ध्यान रखना चाहिए ताकि हम खुश, सकारात्मक, और सुरक्षित जीवन जी सकें। | The World Health Organization (WHO) defines health as “a state of complete physical, mental, and social well-being and not merely the absence of disease or infirmity”. The goal of health care is therefore not just to treat disease and extend quantity of life, but to also promote overall wellbeing and enhance quality of life. But what exactly is quality of life? According to the WHO, quality of life is “an individual’s perception of their position in life in the context of the culture and value systems in which they live and in relation to their goals, expectations, standards and concerns”. It is affected by their “physical health, psychological state, personal beliefs, social relationships and their relationship to salient features of their environment”. A bit of a mouthful for sure. But the bottom line here is that while a person’s quality of life is affected by their health, it is about more than just their health. A person’s quality of life depends on what is important to them, where they have come from, and where they are going. In other words: what constitutes
 
-### test_query4 · negative_test_query4_00002 · PARTIAL
+### test_query1351 · negative_test_query1351_00002 · PARTIAL
 
-Windows 278720 / 1434015 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 48318 passage 3
+Windows 294817 / 1388132 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 31714 passage 0
 
-Double entry records each transaction with debits left and credits right, with added accounting detail in German.
+Shared Sanskrit etymology and meaning of Ayurveda, with extra details on its practice.
 
 Evaluation | Training
 ---|---
-प्रत्येक लेनदेन के दो पक्ष होते हैं। ऋणी या डेबिट पक्ष और धनी या क्रेडिट पक्ष। इस कारण उसका लेखा लिखने के लिए प्रत्येक खाते के दो भाग होते हैं। बायें हाथ की ओर भाग ‘ऋणी पक्ष’ (डेबिट साइड) होता है और दाहिने हाथ की ओर का भाग ‘धनी पक्ष’ (क्रेडिट साइड) होता है। | Die doppelte Buchführung (Doppik) zielt auf die Wahrung des Gleichgewichts zwischen Aktiv- und Passivseite der Bilanz. Dazu wird jeder Geschäftsvorfall zweifach in der Geschäftsbuchhaltung erfasst: auf Konto und Gegenkonto – in gleicher Höhe links im Soll und rechts im Haben. Keine Buchung darf ohne entsprechenden Beleg erfolgen. Bebucht wird nicht die Bilanz an sich, sondern Konten zu den einzelnen Bilanzposten. Die Aktiv- und Passivkonten werden am Ende des Geschäftsjahres zur Schlussbilanz zusammengefasst. Doppelt ist diese Form der Buchfuehrung in mehrfacher Hinsicht. Zur Erklärung: Erstens wird jeder Geschäftsvorgang über zwei Konten abgebildet, wie beschrieben. Zweitens sind alle Vorgänge in zwei Büchern enthalten: in zeitlicher Abfolge im Grundbuch und sachlich geordnet nach Konten im Hauptbuch. Drittens lässt sich der wirtschaftliche Erfolg eines Unternehmens auf zweierlei Art messen und belegen: über den Vergleich von Erträgen und Aufwendungen eines Jahres in der Gewinn- und Verlustrechnung (GuV) sowie mittels Gegenüberstellung des Eigenkapitals laut Bilanz
+आयुर्विज्ञान एक प्राचीन भारतीय चिकित्सा पद्धति है जो भारतीय सभ्यता में हजारों साल से प्रचलित है। इसका नाम &quot;आयुर्वेद&quot; संस्कृत शब्दों &quot;आयुर&quot; (जीवन) और &quot;वेद&quot; (ज्ञान) से मिलकर बना है, जिसका मतलब &quot;जीवन का ज्ञान&quot;। | What is Ayurveda? The word &quot;Ayurveda&quot; derived from Sanskrit, the ancient language of India is composed of the words &quot;Ayur&quot; meaning &quot;life&quot; and &quot;Veda&quot; meaning &quot;knowledge, wisdom&quot;. Ayurveda therefore means nothing less than &quot;knowledge of life&quot;. This fundamental knowledge is the basis of the science of the globality of life (holistic approach). According to the Ayurvedic concept, the body should not be examined separately from the soul and the person should not be cut off from his environment. Between the two exist countless complex interactions and associations. As a result, Ayurvedic diagnosis and therapies take into account all interactions in all areas of human life such as emotions, reason, body, behavior, living environment, social life and seasons. The uses of Ayurveda are varied. They are based on established dietary rules, adapted to the individual constitution of each individual, on a phytotherapy of 3000 different aromatic plants. It includes a wide variety of purification techniques (e.g., Panchakarma), massages and many beneficial treatments - all combined with a spiritual
 
-### test_query4 · negative_test_query4_00003 · DIFFERENT
+### test_query1351 · negative_test_query1351_00002 · PARTIAL
 
-Windows 278722 / 989783 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3785 passage 4
+Windows 294817 / 1496104 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5628 passage 15
 
-Debit and credit entries overlap only generally, with Spanish focused on changing balances by account type.
+Shared Ayurveda&#x27;s historical origin in the Indian subcontinent.
 
 Evaluation | Training
 ---|---
-रेडिट किया जाता है। अर्थात् उस खाते के क्रेडिट भाग में लेनदेन का लेखा किया जाएगा। प्रत्येक लेनदेन में इस तरह एक खाता (डेबिट) तथा दूसरा खाता क्रेडिट किया जाता है। डेबिट (डेबिट) खाते में डेबिट की ओर लेखा तथा क्रेडिट खाते में क्रेडिट की ओर लेखा होता है। क्रेडिट तथा डेबिट लेखा दोहरे लेखे की प्रणाली के अनुसार प्रत्येक लेनदेन के लिए किया जाता है। | miento les ayuda a evitar errores del mantenimiento de registros más adelante. Las cuentas financieras van desde las partidas de patrimonio e ingresos hasta los pasivos, gastos y bienes. Un contador junior o tenedor de libros, debita una cuenta de gastos o activos para aumentar su balance y acredita la cuenta para reducir su valor. El contador realiza la entrada opuesta frente para la cuenta de ingresos, de equidad o de pasivo. Una forma alternativa de debitar y acreditar las cuentas financieras se hace indicando &quot;Dr.&quot; y &quot;Cr.&quot; en las columnas de la cuenta, esto significa registro de débito y registro de crédito, respectivamente. Revisión de las entradas
+आयुर्विज्ञान एक प्राचीन भारतीय चिकित्सा पद्धति है जो भारतीय सभ्यता में हजारों साल से प्रचलित है। इसका नाम &quot;आयुर्वेद&quot; संस्कृत शब्दों &quot;आयुर&quot; (जीवन) और &quot;वेद&quot; (ज्ञान) से मिलकर बना है, जिसका मतलब &quot;जीवन का ज्ञान&quot;। | Ayurveda () is an alternative medicine system with historical roots in the Indian subcontinent. It is heavily practiced in India and Nepal, where around 80% of the population report using Ayurveda. The theory and practice of Ayurveda is pseudoscientific.
 
-### test_query4 · negative_test_query4_00003 · PARTIAL
+### test_query1351 · negative_test_query1351_00003 · PARTIAL
 
-Windows 278722 / 1434015 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 48318 passage 3
+Windows 294818 / 972692 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 2807 passage 13
 
-Double entry records one account debit and one credit, with German adding records and reporting details.
+Shared achieving and maintaining balanced health through diet, lifestyle, yoga, and body-mind attention.
 
 Evaluation | Training
 ---|---
-रेडिट किया जाता है। अर्थात् उस खाते के क्रेडिट भाग में लेनदेन का लेखा किया जाएगा। प्रत्येक लेनदेन में इस तरह एक खाता (डेबिट) तथा दूसरा खाता क्रेडिट किया जाता है। डेबिट (डेबिट) खाते में डेबिट की ओर लेखा तथा क्रेडिट खाते में क्रेडिट की ओर लेखा होता है। क्रेडिट तथा डेबिट लेखा दोहरे लेखे की प्रणाली के अनुसार प्रत्येक लेनदेन के लिए किया जाता है। | Die doppelte Buchführung (Doppik) zielt auf die Wahrung des Gleichgewichts zwischen Aktiv- und Passivseite der Bilanz. Dazu wird jeder Geschäftsvorfall zweifach in der Geschäftsbuchhaltung erfasst: auf Konto und Gegenkonto – in gleicher Höhe links im Soll und rechts im Haben. Keine Buchung darf ohne entsprechenden Beleg erfolgen. Bebucht wird nicht die Bilanz an sich, sondern Konten zu den einzelnen Bilanzposten. Die Aktiv- und Passivkonten werden am Ende des Geschäftsjahres zur Schlussbilanz zusammengefasst. Doppelt ist diese Form der Buchfuehrung in mehrfacher Hinsicht. Zur Erklärung: Erstens wird jeder Geschäftsvorgang über zwei Konten abgebildet, wie beschrieben. Zweitens sind alle Vorgänge in zwei Büchern enthalten: in zeitlicher Abfolge im Grundbuch und sachlich geordnet nach Konten im Hauptbuch. Drittens lässt sich der wirtschaftliche Erfolg eines Unternehmens auf zweierlei Art messen und belegen: über den Vergleich von Erträgen und Aufwendungen eines Jahres in der Gewinn- und Verlustrechnung (GuV) sowie mittels Gegenüberstellung des Eigenkapitals laut Bilanz
+आयुर्विज्ञान का मुख्य उद्देश्य व्यक्ति के स्वास्थ्य और वेलनेस को प्राप्त करना और बनाए रखना है, और इसका दृष्टिकोण सामग्री, आहार, व्यायाम, और योग की बिल्कुल आवश्यकता के हिस्से के रूप में स्वास्थ्य की देखभाल के तरीकों पर है। आयुर्विज्ञान व्यक्ति के तंतु, मनसिक स्वास्थ्य, और आत्मा के संतुलन को भी महत्वपूर्ण मानता है। | What is Ayurveda Ayurveda, known as “The Science of Life and Longevity”, provides practical tools for living life in balance. It is the traditional system of natural healing practiced in India for over 5,000 years. The goal of Ayurveda is to restore and maintain our state of balanced health focusing on proper nutrition, use of herbs, adequate lifestyle, right thinking, seasonal detoxification, along with the practice of Yoga and Meditation. Ayurveda approaches each individual based on their unique body – mind constitution, this way providing specific recommendations for better living. Variables such as diet, seasons, age, weather, relationships, work, can affect our state of balanced health. Knowing our original constitution enables us to make sound choices in our day to day lives to minimize and eliminate the causes of imbalance. From simple changes in our daily routine to the thorough detoxification process of Pancha Karma, Ayurveda creates radical changes resulting in self-healing, health and longevity.
 
-### test_query4 · negative_test_query4_00003 · PARTIAL
+### test_query1351 · negative_test_query1351_00003 · PARTIAL
 
-Windows 278722 / 1050843 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8029 passage 15
+Windows 294818 / 1445517 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 52986 passage 11
 
-Each transaction has corresponding debit and credit entries, with different procedural detail and examples.
+Shared Ayurvedic goals of physical and mental health and the importance of diet.
 
 Evaluation | Training
 ---|---
-रेडिट किया जाता है। अर्थात् उस खाते के क्रेडिट भाग में लेनदेन का लेखा किया जाएगा। प्रत्येक लेनदेन में इस तरह एक खाता (डेबिट) तथा दूसरा खाता क्रेडिट किया जाता है। डेबिट (डेबिट) खाते में डेबिट की ओर लेखा तथा क्रेडिट खाते में क्रेडिट की ओर लेखा होता है। क्रेडिट तथा डेबिट लेखा दोहरे लेखे की प्रणाली के अनुसार प्रत्येक लेनदेन के लिए किया जाता है। | Passons en revue les bases de la méthode de comptabilité de Pacioli ou de comptabilité en partie double. Sur un bilan ou dans un grand livre, l’actif est égal au passif plus les capitaux propres. Une augmentation de la valeur des actifs est un débit sur le compte et une diminution est un crédit. D’un autre côté, une augmentation du passif ou des capitaux propres est un crédit au compte, noté «CR», et une diminution est un débit, noté «DR». En utilisant la méthode de la double entrée, les comptables saisissent chaque débit et crédit à deux endroits sur le bilan d’une entreprise. Par exemple, la société XYZ émet une facture au client A. Le comptable de la société enregistre le montant de la facture en tant que débit dans la section des comptes clients du bilan et enregistre à nouveau ce même montant en tant que crédit dans la section des revenus. Lorsque le client A paie la facture à la société XYZ, le comptable enregistre le montant comme un crédit dans la section des comptes clients et un débit dans la section des espèces. Cette méthode est
+आयुर्विज्ञान का मुख्य उद्देश्य व्यक्ति के स्वास्थ्य और वेलनेस को प्राप्त करना और बनाए रखना है, और इसका दृष्टिकोण सामग्री, आहार, व्यायाम, और योग की बिल्कुल आवश्यकता के हिस्से के रूप में स्वास्थ्य की देखभाल के तरीकों पर है। आयुर्विज्ञान व्यक्ति के तंतु, मनसिक स्वास्थ्य, और आत्मा के संतुलन को भी महत्वपूर्ण मानता है। | Em sânscrito, Ayurveda significa Ciência (veda) da vida (ayur). Longevidade, vitalidade, saúde física, mental e emocional, são os objetivos da Ayurveda que percebe a vida com uma jornada de expansão da consciência e de expressão dos nossos talentos naturais em direção à felicidade, prosperidade e liberdade. A longevidade é citada pelo sábio autor Charak Samhita, como resultado da boa saúde, cuja essência é a dieta. O corpo físico, por sua vez, abriga e dá suporte energético para mente e a consciência. Continue lendo... http://www.kalayasapradhata.blogspot.com.br/
 
-### test_query4 · negative_test_query4_00004 · PARTIAL
+### test_query1351 · negative_test_query1351_00003 · PARTIAL
 
-Windows 278723 / 1050843 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8029 passage 15
+Windows 294818 / 1004778 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4737 passage 9
 
-One debit and one credit per transaction shared, with distinct examples and balance accounting in French.
+Shared balancing body, mind and spirit and inclusion of diet and yoga.
 
 Evaluation | Training
 ---|---
-इसी कारण इस प्रणाली को दोहरे लेखे की प्रणाली कहा गया है। प्रत्येक लेनदेन में दो लेखे एक डेबिट (डेबिट) और एक क्रेडिट होता है। | Passons en revue les bases de la méthode de comptabilité de Pacioli ou de comptabilité en partie double. Sur un bilan ou dans un grand livre, l’actif est égal au passif plus les capitaux propres. Une augmentation de la valeur des actifs est un débit sur le compte et une diminution est un crédit. D’un autre côté, une augmentation du passif ou des capitaux propres est un crédit au compte, noté «CR», et une diminution est un débit, noté «DR». En utilisant la méthode de la double entrée, les comptables saisissent chaque débit et crédit à deux endroits sur le bilan d’une entreprise. Par exemple, la société XYZ émet une facture au client A. Le comptable de la société enregistre le montant de la facture en tant que débit dans la section des comptes clients du bilan et enregistre à nouveau ce même montant en tant que crédit dans la section des revenus. Lorsque le client A paie la facture à la société XYZ, le comptable enregistre le montant comme un crédit dans la section des comptes clients et un débit dans la section des espèces. Cette méthode est
+आयुर्विज्ञान का मुख्य उद्देश्य व्यक्ति के स्वास्थ्य और वेलनेस को प्राप्त करना और बनाए रखना है, और इसका दृष्टिकोण सामग्री, आहार, व्यायाम, और योग की बिल्कुल आवश्यकता के हिस्से के रूप में स्वास्थ्य की देखभाल के तरीकों पर है। आयुर्विज्ञान व्यक्ति के तंतु, मनसिक स्वास्थ्य, और आत्मा के संतुलन को भी महत्वपूर्ण मानता है। | Para os indianos, a doença surge quando a relação entre o indivíduo, o universo e a saúde é corrompida. Esta terapia propõe outras curas e outras formas de encarar os processos de cura. É a medicina oficial da Índia, país onde foi criada há mais de 3.000 anos. Trata-se de um sistema de saúde holístico, no qual se incluem dietas, yoga, meditação, plantas medicinais, jejum, massagens e fármacos ayurvédicos. O seu grande objetivo é o equilíbrio do corpo, mente e espírito. De acordo com a sua filosofia-base, há uma relação entre o indivíduo, o universo e a saúde. A doença surge quando esta ligação é corrompida. Segundo a medicina ayurvédica, existem três forças (doshas), compostas por um ou dois elementos da natureza (água, fogo, terra e ar), que controlam as atividades do organismo. Assim, a probabilidade de a pessoa vir a desenvolver uma determinada patologia é condicionada pelo seu estado de saúde física e mental, estilo de vida e (des)equilíbrio dos doshas. As descobertas da ciência Até ao momento, foram realizados poucos estudos rigorosos

@@ -14,9 +14,9 @@ The primary contrast is **pruned minus replication**. Report replication minus r
 
 ## Freeze the audit before training
 
-1. Finish Wikipedia screening and review for relevant passages and all eight distractors across 16 languages. Check all 24,000 language and question ID combinations for complete coverage. The [697,500-decision snapshot](wikipedia/passages/README.md) has complete distractor coverage for 12,419 questions.
+1. Freeze the [completed Wikipedia review](wikipedia/passages/README.md) covering all 24,000 questions and their 216,000 passages across 16 languages.
 2. Freeze the available evidence for **all ten tasks** at a recorded cutoff. Include [question reviews](questions.md#question-results-by-evaluation-set), shared answer facts, exact and normalized passage matches, lexical matches and reviewed semantic matches. Record unfinished checks and missing sources per task. A missing check or an unflagged sample does not establish absence of overlap.
-3. Record input revisions, checksums, normalization rules, model and prompt revisions, retrieval depth, review thresholds and decision files. For the current Wikipedia passage scan review all Bison SAME pairs plus PARTIAL pairs with probability above 0.80. Use final SAME and PARTIAL decisions. Exclude DIFFERENT and UNCERTAIN from removal on that evidence alone. The 90% and 20% boundaries describe estimated shared facts relative to the window with more claims.
+3. Record input revisions, checksums, normalization rules, model and prompt revisions, retrieval depth, review thresholds and decision files. The Wikipedia scan reviewed all Bison SAME pairs plus PARTIAL pairs with probability of at least 0.50 across two tiers. Use final SAME and PARTIAL decisions. Exclude DIFFERENT and UNCERTAIN from removal on that evidence alone. The 90% and 20% boundaries describe estimated shared facts relative to the window with more claims.
 4. Freeze per-task evaluation masks before seeing scores. Use task, language and query ID together. Keep separate flags for equivalent questions, shared facts, relevant passages and distractors. Preserve the differences between complete, partially screened and unscreened examples.
 
 ## Build the pruned copy
