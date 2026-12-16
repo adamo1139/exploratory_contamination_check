@@ -1,6 +1,6 @@
 # Wikipedia passage review
 
-This [WikipediaRerankingMultilingual scan](../../../../README.md#passage-overlap-in-wikipediarerankingmultilingual) covers the first 87,000 of 1,202,605 Bison decisions. We selected pairs labeled `PARTIAL` with `p_PARTIAL > 0.80`. This score measures model confidence. Reviewers estimated factual overlap separately.
+This [WikipediaRerankingMultilingual scan](../../../../README.md#passage-overlap) covers the first 87,000 of 1,202,605 Bison decisions. We selected pairs labeled `PARTIAL` with `p_PARTIAL > 0.80`. This score measures model confidence. Reviewers estimated factual overlap separately.
 
 ## Preview
 
