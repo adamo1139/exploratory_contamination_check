@@ -1,6 +1,6 @@
 # Additional Chopper MTEB boards
 
-The [Chopper repository](https://github.com/wiiiktor/chopper_demo) reports seven other reranking tasks and two retrieval pipelines. We use the [MTEB task definitions](https://docs.mteb.org/overview/available_tasks/retrieval/) to locate their question sets. This audit compares evaluation queries to the 136,977 Chopper training question groups. It does not rerun leaderboard scoring or compare document text. In particular, the duplicate-question boards contribute the query side only.
+The [Chopper repository](https://github.com/wiiiktor/chopper_demo) reports seven other reranking tasks and two retrieval pipelines. We use the [MTEB task definitions](https://docs.mteb.org/overview/available_tasks/retrieval/) to locate their question sets. This question review compares evaluation queries to the 136,977 Chopper training question groups. It does not rerun leaderboard scoring or compare document text. For document comparisons, see the [passage workflow](passages.md) and [English HotpotQA results](hotpotqa/README.md).
 
 | Task and dataset | Language | Split |
 |---|---|---|

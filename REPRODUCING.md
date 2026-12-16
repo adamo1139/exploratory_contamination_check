@@ -10,7 +10,7 @@ Run commands from the repository root. The scripts use the current directory for
 | Inspect Wikipedia decisions | [Questions](docs/wikipedia/README.md) · [Passages](docs/wikipedia/passages/README.md) | [reviews](reviews/) |
 | Recalculate HotpotQA scores | [Scoring procedure](docs/hotpotqa/README.md) | [rescore_hotpot.py](scripts/rescore_hotpot.py) |
 
-The [two-run retraining design](docs/retraining.md) is tracked in Beads under `chopper-xv4`. Run `bd ready` to see which tasks are unblocked. Training is planned after the Wikipedia review.
+The [two-run retraining design](docs/retraining.md) is tracked in Beads under `chopper-xv4`. Run `bd ready` to see which tasks are unblocked. The Wikipedia review is complete. [Rebuild the two filtered datasets](docs/datasets.md#rebuild-from-the-frozen-mask) from the frozen removal list. Retraining is planned.
 
 ## Continuing an existing run
 
@@ -24,7 +24,9 @@ python reviews/snapshot_wikipedia.py adamo@adamo-rigga
 python reviews/next_wikipedia.py --local "$SNAPSHOT" --previous "$PREVIOUS"
 ```
 
-Within the new snapshot, `delta/review.csv` holds all selected pairs and their decisions. Keep `delta/pending.csv` unchanged because saved batches refer to its row positions. Rerunning the last command refreshes `delta/remaining.csv` with the outstanding pairs.
+Within the new snapshot, `delta/review.csv` holds the first tier of selected pairs and their decisions. Keep `delta/pending.csv` unchanged because saved batches refer to its row positions. Rerunning the last command refreshes `delta/remaining.csv` with the outstanding pairs.
+
+For the second tier of Wikipedia PARTIAL pairs with probability from 0.50 inclusive to 0.80 exclusive, run `python reviews/wikipedia_medium.py "$SNAPSHOT"`. After recording the decisions, repeat with `--report` to generate the report.
 
 ## Local checks
 

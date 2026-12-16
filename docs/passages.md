@@ -2,7 +2,9 @@
 
 This scan compares evaluation document text with all nonblank Chopper training passage text, including context outside KEEP spans. It uses no question rankings, question verdicts or recorded answers. The earlier Wikipedia [evidence experiment](README.md) searched KEEP excerpts. The [nine-board question review](mteb_review/README.md) reports a different measurement.
 
-For the combined positive and negative audit, start with the positive inventory, prepare the symmetric body inventory and follow [the incremental workflow](#all-published-candidates).
+The [completed Wikipedia review](wikipedia/passages/README.md) used Qwen3-Embedding-8B with symmetric passage bodies and Bison. Start with the positive inventory, prepare the [symmetric body inventory](#fresh-symmetric-qwen-run) and then [run Wikipedia separately](#finish-one-benchmark-with-qwen-and-bison). The two-encoder instructions below describe an optional extension.
+
+See also [English HotpotQA candidates](hotpotqa/README.md#uibk-top-100-candidates) and [training data filters](datasets.md).
 
 ## Prepare once
 
@@ -95,11 +97,14 @@ Run in the embedding environment with the cached board data. Preparation reads t
 
 ```bash
 export BODY="$CHOPPER_DATA/passages_body"
-export ALL="$CHOPPER_DATA/passages_all"
+export TASK=WikipediaRerankingMultilingual
+export ALL="$CHOPPER_DATA/passages_wikipedia"
 df -h "$CHOPPER_DATA"
-python -u scripts/prepare_all_passages.py --source "$BODY" --root "$ALL"
+python -u scripts/prepare_all_passages.py --source "$BODY" --root "$ALL" --only "$TASK"
 python -u scripts/compare_passage_bodies.py --root "$ALL"
 ```
+
+Use a separate output directory per benchmark. The pinned HotpotQA files provide only relevant passages for both languages. Running preparation across all tasks without extra rankings stops there. The English audit used the released UIBK top 100. We lacked the Polish candidate list.
 
 Preparation combines the pinned relevance rows with published top-ranked lists where available. It verifies the original positives, checks references against the corpus and stops if a task has no distractors. Candidates without an explicit judgment get a null score. The manifest records coverage per dataset. This scope includes the published candidate pool, which may differ from the passages a particular retriever actually presented to Chopper. The `any` rows in `body_summary.csv` count distinct evaluation questions across all relevance categories.
 

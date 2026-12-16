@@ -2,7 +2,7 @@
 
 ## Question and comparison
 
-How does removing the training examples and passages identified by this audit change reranking quality on the original ten MTEB tasks? Train two models after the Wikipedia review finishes. Evaluate three checkpoints.
+How does removing the training examples and passages identified by this audit change reranking quality on the original ten MTEB tasks? The Wikipedia review is complete and [both filtered datasets](datasets.md) have been built. The planned experiment trains two models and evaluates three checkpoints. The version that drops every affected row is available for a separate sensitivity check.
 
 | Checkpoint | Starting point | Training data | Purpose |
 |---|---|---|---|

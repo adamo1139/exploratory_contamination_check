@@ -1,5 +1,29 @@
 # WikipediaRerankingMultilingual review
 
+We compared Chopper’s published training data with **24,000 questions and 216,000 passages** across 16 languages. Each question has one relevant passage and eight distractors.
+
+| What matched | Distinct questions | Share |
+|---|---:|---:|
+| [Equivalent question or shared answer fact](#question-review) | 110 | 0.46% |
+| [Relevant passage](passages/README.md) | 6,659 | 27.75% |
+| [At least one distractor](passages/README.md) | 17,841 | 74.34% |
+| [Any passage](passages/README.md#results-by-language) | 18,252 | 76.05% |
+| **Question or passage** | **18,253** | **76.05%** |
+
+The two semantic reviews overlap on 109 questions. Joining the [retained question pairs](combined.csv) and [passage counts](passages/queries.csv) by language and query ID gives one additional question beyond the passage review. The [eight-word sequence check](passages/README.md#eight-word-sequence-overlap-in-all-passages) is reported separately.
+
+## Passage review
+
+**11,593** questions matched only through distractors, **411** only through the relevant passage and **6,248** through both. At passage level, 61,642 of 216,000 passages (28.54%) contained a matching window.
+
+AI reviewers compared 145,711 window pairs selected from 1,202,605 Bison decisions. They counted translations and paraphrases when at least 20% of the factual claims in the window with more claims were shared. **348 questions** had a near-complete window match (at least 90%). The other **17,904** had partial matches only.
+
+The first pass covered all Bison `SAME` pairs and `PARTIAL` pairs with confidence ≥ 0.80. It identified 13,024 questions. Reviewing `PARTIAL` pairs from 0.50 up to 0.80 added 5,228. These are estimates of factual overlap. A matched window may be a small part of a passage.
+
+[Side-by-side examples](passages/README.md#preview) · [Results and decisions by language](passages/README.md#results-by-language) · [Passage methodology](../passages.md) · [Training data variants](../datasets.md)
+
+## Question review
+
 The review identified **137 matching pairs across 110 of 24,000 evaluation questions (0.46%)**. The first two passes covered 85 distinct questions. The Luna follow-up added 25 more. Questions are counted by language and query ID.
 
 | Review | Pairs retained | Distinct questions | Evidence |
@@ -30,7 +54,7 @@ Of the 51 additional Luna candidates, the later review classified five as partia
 
 Filter `combined.csv` on `retained_pair=True` for all 137 matches. The `retained_query` flag means at least one pair for that evaluation question was retained. The `luna_followup` and `luna_reason` columns preserve the additional decisions.
 
-## Reproduce the reports
+## Reproduce the question reports
 
 After running the [judge comparison](../decontaminator.md) with the original sampling settings, run these commands from the repository root with CHOPPER_DATA pointing to the training data directory.
 

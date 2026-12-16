@@ -1,6 +1,8 @@
 # RuBQReranking cross-language contamination review
 
-The preliminary review identified **139 of 1,551 Russian evaluation questions (8.96%)** with a semantic or factual match in the published Chopper training data. **89 questions (5.74%)** had an equivalent training question. Shared facts added **50 more questions (3.22%)**.
+The question review identified **139 of 1,551 Russian evaluation questions (8.96%)** with a semantic or factual match in the published Chopper training data. **89 questions (5.74%)** had an equivalent training question. Shared facts added **50 more questions (3.22%)**.
+
+The 199 reviewed pairs map to **284 distinct training rows** across the three training stages. [Both filtered datasets](../datasets.md) remove all 284. The relevant-passage body check found no matches. Semantic passage review for RuBQ remains incomplete.
 
 [Side-by-side questions with English translations](matches.md) · [199 matches with training evidence](matches.csv) · [All 999 screening decisions](screen.csv)
 

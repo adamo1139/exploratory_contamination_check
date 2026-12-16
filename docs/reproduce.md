@@ -1,4 +1,6 @@
-# Reproduce the Wikipedia audit
+# Reproduce the original Wikipedia pilot
+
+This guide covers the BGE and Luna pilot. See the [Wikipedia overview](wikipedia/README.md) for the later question and passage reviews.
 
 [Run history and reference counts](README.md) · [Examples](../README.md) · [Original review](../matches.md)
 

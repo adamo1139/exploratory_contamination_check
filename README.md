@@ -22,7 +22,11 @@ Each row counts questions with at least one matching passage. The checks overlap
 
 Of the 18,252 Wikipedia questions, **348** had a near-complete passage window match and **17,904** had partial matches only. AI reviewers counted windows sharing at least 20% of the factual claims in the window with more claims. [Results by language and confidence tier](docs/wikipedia/passages/README.md#results-by-language)
 
-On English HotpotQA, **606 questions** had a question or passage match. Our [reranking pipeline](docs/hotpotqa/README.md#hotpotqa-scores-after-excluding-flagged-questions) scored **0.8718 NDCG@10** on all 1,000 questions and **0.8565** on the remaining 394.
+On English HotpotQA, **606 questions** had a question or normalized relevant-passage match. Separately, [997 questions](docs/hotpotqa/README.md#uibk-top-100-candidates) had a normalized match among unjudged UIBK candidates. Using the original 606 exclusions, our [reranking pipeline](docs/hotpotqa/README.md#hotpotqa-scores-after-excluding-flagged-questions) scored **0.8718 NDCG@10** on all 1,000 questions and **0.8565** on the remaining 394.
+
+## Training data
+
+We built [two partially decontaminated datasets](docs/datasets.md) from the same 211,577 training rows. Dropping every affected row leaves **103,649 rows**. Removing flagged negatives where the training labels remain valid preserves **180,575 rows**. Both versions use evidence from all ten tasks. Only Wikipedia has a completed semantic passage review.
 
 ## Methods and data
 

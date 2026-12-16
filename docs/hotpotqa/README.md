@@ -14,9 +14,15 @@ We compared complete passages marked relevant in the [MTEB HotpotQAHardNegatives
 
 Each row includes the stricter matches above it. At the normalized threshold, 388 questions had one matching passage and 216 had two. Excluding every question with at least one such match would leave **396 of 1,000 questions**. Of the 47 questions flagged in the [question review](../mteb_review/shortlist.csv), 45 also had a normalized passage match. Combining both checks gives **606 distinct questions (60.6%)**.
 
-These counts cover relevant passages only. The [broader scan](../passages.md#all-published-candidates) also checks negative and unjudged candidates, paraphrases and translations. Its results are pending. To reproduce the table, run [scripts/compare_passage_bodies.py](../../scripts/compare_passage_bodies.py) on the positive inventory and count distinct `evaluation_text` values per `qid` in `body_matches.csv` for `HotpotQAHardNegatives`.
+These counts cover relevant passages only. To reproduce the table, run [scripts/compare_passage_bodies.py](../../scripts/compare_passage_bodies.py) on the positive inventory and count distinct `evaluation_text` values per `qid` in `body_matches.csv` for `HotpotQAHardNegatives`.
 
 Earlier work examined [memorization on HotpotQA](https://aclanthology.org/2025.findings-emnlp.993/) and [5-gram overlap between training and evaluation contexts](https://aclanthology.org/2026.findings-acl.696.pdf#page=21). A separate comparison with the official HotpotQA training split would show how much of the overlap already exists in the source dataset.
+
+## UIBK top 100 candidates
+
+The [released rankings](https://github.com/wiiiktor/chopper_demo/blob/0f7880fd82efdb219fff69ae5fb2d3008be16e71/examples/hotpotqa_hn/uibk-embedding-v1_top100.json.gz) contain 100 candidates per question and 82,044 distinct corpus IDs. For **995 of 1,000 questions**, at least one candidate without a positive relevance label matched training verbatim after allowing title removal. Normalization raised that to **997 of 1,000**. These are counts of questions, not percentages of candidate texts. One candidate (32973396) has only a title, Cameron Bradfield.
+
+The positive references and retrieved candidates form separate sets. The scoring comparison below uses the original 604 relevant-passage matches and 47 question matches. It does not exclude unjudged candidates. The [training data filters](../datasets.md) include matches from both sets. Polish HotpotQA uses a different first-stage retriever. The English rankings do not establish Polish candidate coverage.
 
 ## HotpotQA scores after excluding flagged questions
 
