@@ -17,7 +17,7 @@ def report(root):
     decisions = load_batches(delta)
     queue = delta / 'positive_queue.csv'
     if not queue.exists():
-        write(queue, [r for r in data if r['review'] == 'PENDING'])
+        write(queue, [r for r in data if r['review'] == 'PENDING'], fields=list(data[0]))
     fresh = {key(r) for r in records(queue)}
     if len(by_key) != len(data) or not (fresh | decisions.keys()) <= by_key.keys():
         raise ValueError('Missing or duplicated pairs')
@@ -92,7 +92,7 @@ def report(root):
     joint = Counter((bool(hits[q]['retained']),bool(n)) for q,n in neg.items())
     print(summary[-1], joint)
     write(out/'pairs.csv',pairs)
-    write(out/'new.csv',[r for r in pairs if key(r) in fresh])
+    write(out/'new.csv', [r for r in pairs if key(r) in fresh], fields=list(pairs[0]))
     write(out/'queries.csv',queries)
     write(out/'summary.csv',summary)
     lines = ['# Wikipedia relevant passage review', '',

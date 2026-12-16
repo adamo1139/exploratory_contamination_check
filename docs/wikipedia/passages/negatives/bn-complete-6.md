@@ -2,1502 +2,1502 @@
 
 [Review summary](README.md)
 
-### test_query322 · negative_test_query322_00007 · PARTIAL
+### test_query1334 · negative_test_query1334_00006 · PARTIAL
 
-Windows 189103 / 414478 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2584 passage 6
+Windows 201281 / 1392509 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 33154 passage 12
 
-Caesarean birth exposes prophetic loophole too late
+Both describe separation through sin and reconciliation by faith in Jesus&#x27; crucifixion, while training adds resurrection and the Holy Spirit.
 
 Evaluation | Training
 ---|---
-যুদ্ধে ইয়াং সিওয়ার্ড নিহত হন। ম্যাকডাফ ম্যাকবেথের মুখোমুখি হন। ম্যাকবেথ ঔদ্ধত্য প্রকাশ করে বলেন যে নারীর যোনিসম্ভূত কেউ তাকে হত্যা করতে পারবে না। তখনই ম্যাকডাফ তাকে জানান যে তাকে &quot;মায়ের জরায়ু থেকে অসময়ে তুলে আনা হয়েছিল&quot; (অর্থাৎ, অস্ত্রোপচারের ফলে তাঁর জন্ম। এই কারণে তিনি অযোনিসম্ভূত)। ম্যাকবেথ বুঝতে পারেন যে ডাইনিরা তাকে ভুল পথে চালনা করেছে। কিন্তু ততক্ষণে অনেক দেরি হয়ে গেছে। ম্যাকডাফ ম্যাকবেথের | 8.15–16), (i.e., born by Caesarean section) and is not &quot;of woman born&quot; (an example of a literary quibble), fulfilling the second prophecy. Macbeth realises too late that he has misinterpreted the witches&#x27; words. Though he realises that he is doomed, he continues to fight. Macduff kills and beheads him, thus fulfilling the remaining prophecy. Macduff carries Macbeth&#x27;s head onstage and Malcolm discusses how order has been restored. His last reference to Lady Macbeth, however, reveals &quot;&#x27;tis thought, by self and violent hands / Took off her life&quot; (V.ix.71–72), but the method of her suicide is undisclosed. Malcolm, now the King of Scotland, declares his benevolent intentions for the country and invites all to see him crowned at Scone. Although Malcolm, and not Fleance, is placed on the throne, the witches&#x27; prophecy concerning Banquo (&quot;Thou shalt get kings&quot;) was known to the audience of Shakespeare&#x27;s time to be true: James VI of Scotland (later also James I of England) was supposedly a descendant of Banquo. Sources Macbeth has been compared to Shakespeare&#x27;s Antony and Cleopatra.
+ইহুদি খ্রিস্টধর্মে বিশ্বাস করা হয় পাপ পাপীকে ঈশ্বর থেকে বিচ্ছিন্ন ফেলে যদিও তার মধ্যে মানবজাতির জন্য চরম ভালবাসা আছে। এটা ঈশ্বরের সাথে মানবতার সম্পর্ককে ক্ষতিগ্রস্ত করেছে এবং সম্পূর্ণভাবে ধ্বংস করেছে। যে সম্পর্ক শুধুমাত্র যীশু খ্রিষ্টকে মেনে নেবার এবং ক্রুশে তার মৃত্যুর স্বীকৃতি দ্বারা পুনরুদ্ধার করা যাবে। আদম ঈশ্বরের অবাধ্য হওয়ার কারণেই মানুষের জন্য জীবন নির্ধারিত ছিল। জন ৩:১৬ পদে বাইবেল বলে, &quot;ঈশ্বর | und Heiliger Geist. Wir glauben, dass das Universum durch das Wort Gottes geschaffen ist. Wir glauben, dass alle Menschen erlösungsbedürftig sind, weil sie durch die Sünde aus der ursprünglichen Gemeinschaft mit Gott gefallen sind. Wir glauben an Jesus Christus, den Sohn Gottes, welcher um der Sünde willen am Kreuz gestorben ist. Christus ist auferstanden, in den Himmel gefahren und wird wiederkommen. Wir glauben, dass die zerbrochene Gemeinschaft zwischen Gott und Mensch wieder hergestellt wird, wenn der Mensch umkehrt und sich durch den Glauben an Jesus Christus mit Gott versöhnen lässt. Wir glauben, dass in den an Christus gläubig gewordenen Menschen der Heilige Geist das neue Leben wirkt, dessen Grund und Mitte Jesus Christus ist. Dieses neue Leben im Geist ist ewiges Leben, welche über den Tod hinausführt. Wir glauben, dass die Bibel Gottes Willen für die Gemeinde und unser persönliches Leben offenbart. Sie ist das durch Gottes Geist eingegebene Wort, welches nicht in Frage gestellt werden darf.
 
-### test_query324 · negative_test_query324_00000 · PARTIAL
+### test_query1334 · negative_test_query1334_00006 · PARTIAL
 
-Windows 189119 / 846135 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 8779 passage 11
+Windows 201282 / 387920 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 340 passage 4
 
-RNA is a ribose-containing nucleic acid polymer
+Both link belief in Jesus to eternal life, while evaluation quotes John and training discusses substitution and resurrection.
 
 Evaluation | Training
 ---|---
-রাইবোনিউক্লিক অ্যাসিড (অ্যাক্রোনিম বা সংক্ষিপ্তকরণে আরএনএ বা RNA) হল একটি নিউক্লিক অ্যাসিড যা সরাসরি প্রোটিন সংশ্লেষণের সাথে জড়িত এবং যার পলিনিউক্লিয়োটাইডের মনোমার এককগুলোতে গাঠনিক উপাদানরূপে রাইবোজ শুগার ও অন্যতম বেস বা ক্ষারক হিসেবে ইউরাসিল থাকে। রাইবোনিউক্লিক অ্যাসিড হল একটি গুরুত্বপূর্ণ নিউক্লিওটাইড যা নিউক্লিক অ্যাসিডের দীর্ঘ শৃঙ্খলের ন্যায় সমস্ত জীবন্ত কোষে উপস্থিত রয়েছে। সাধারণত ডিএনএ থেকে | Nucleic acids are biopolymers, or small biomolecules, essential to all known forms of life. They are composed of nucleotides, which are monomers made of three components: a 5 - carbon sugar, a phosphate group and a nitrogenous base. If the sugar is a compound ribose, the polymer is RNA (ribonucleic acid); if the sugar is derived from ribose as deoxyribose, the polymer is DNA (deoxyribonucleic acid).
+ারণেই মানুষের জন্য জীবন নির্ধারিত ছিল। জন ৩:১৬ পদে বাইবেল বলে, &quot;ঈশ্বর জগতকে মহব্বত করেছেন যেন তাঁর একমাত্র পুত্রকে দান করা যায় যে, যে কেহ তাঁহাতে বিশ্বাস করে তারা বিনষ্ট হবেনা, তারা অনন্ত জীবন লাভ করবে।&quot; | Christians believe that Jesus’ death was instrumental in restoring humankind to relationship with God. Christians believe that through faith in Jesus’ substitutionary death and triumphant resurrection people are reunited with God and receive new joy and power in this life as well as eternal life in heaven after the body’s death. Thus the crucifixion of Jesus along with his resurrection restores access to a vibrant experience of God’s presence, love and grace as well as the confidence of eternal life.
 
-### test_query324 · negative_test_query324_00000 · PARTIAL
+### test_query1334 · negative_test_query1334_00006 · PARTIAL
 
-Windows 189119 / 844721 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 6549 passage 9
+Windows 201281 / 471695 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5622 passage 6
 
-RNA transcription, ribose, uracil and protein synthesis
+Both describe sinful humans being reconciled to God through Jesus, while training adds resurrection, salvation and Christology.
 
 Evaluation | Training
 ---|---
-রাইবোনিউক্লিক অ্যাসিড (অ্যাক্রোনিম বা সংক্ষিপ্তকরণে আরএনএ বা RNA) হল একটি নিউক্লিক অ্যাসিড যা সরাসরি প্রোটিন সংশ্লেষণের সাথে জড়িত এবং যার পলিনিউক্লিয়োটাইডের মনোমার এককগুলোতে গাঠনিক উপাদানরূপে রাইবোজ শুগার ও অন্যতম বেস বা ক্ষারক হিসেবে ইউরাসিল থাকে। রাইবোনিউক্লিক অ্যাসিড হল একটি গুরুত্বপূর্ণ নিউক্লিওটাইড যা নিউক্লিক অ্যাসিডের দীর্ঘ শৃঙ্খলের ন্যায় সমস্ত জীবন্ত কোষে উপস্থিত রয়েছে। সাধারণত ডিএনএ থেকে | The expression of genes encoded in DNA begins by transcribing the gene into RNA, a second type of nucleic acid that is very similar to DNA, but whose monomers contain the sugar ribose rather than deoxyribose. RNA also contains the base uracil in place of thymine. RNA molecules are less stable than DNA and are typically single-stranded. Genes that encode proteins are composed of a series of three-nucleotide sequences called codons, which serve as the &quot;words&quot; in the genetic &quot;language&quot;. The genetic code specifies the correspondence during protein translation between codons and amino acids. The genetic code is nearly the same for all known organisms.:4.1
+ইহুদি খ্রিস্টধর্মে বিশ্বাস করা হয় পাপ পাপীকে ঈশ্বর থেকে বিচ্ছিন্ন ফেলে যদিও তার মধ্যে মানবজাতির জন্য চরম ভালবাসা আছে। এটা ঈশ্বরের সাথে মানবতার সম্পর্ককে ক্ষতিগ্রস্ত করেছে এবং সম্পূর্ণভাবে ধ্বংস করেছে। যে সম্পর্ক শুধুমাত্র যীশু খ্রিষ্টকে মেনে নেবার এবং ক্রুশে তার মৃত্যুর স্বীকৃতি দ্বারা পুনরুদ্ধার করা যাবে। আদম ঈশ্বরের অবাধ্য হওয়ার কারণেই মানুষের জন্য জীবন নির্ধারিত ছিল। জন ৩:১৬ পদে বাইবেল বলে, &quot;ঈশ্বর | ssiah differs significantly from the contemporary Jewish concept. The core Christian belief is that through belief in and acceptance of the death and resurrection of Jesus, sinful humans can be reconciled to God and thereby are offered salvation and the promise of eternal life. While there have been many theological disputes over the nature of Jesus over the earliest centuries of Christian history, generally Christians believe that Jesus is God incarnate and &quot;true God and true man&quot; (or both fully divine and
 
-### test_query324 · negative_test_query324_00001 · PARTIAL
+### test_query1335 · negative_test_query1335_00001 · PARTIAL
 
-Windows 189121 / 839066 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 695 passage 3
+Windows 201285 / 856040 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 1217 passage 14
 
-Shared bases and RNA uracil replacing thymine
+Both identify landlocked Burundi and its three neighbors, while evaluation gives lengths and area and training names the capital.
 
 Evaluation | Training
 ---|---
-RNA-এর প্রধান ভূমিকা হল প্রোটিন সংশ্লেষণ নিয়ন্ত্রণের জন্য ডিএনএ থেকে নির্দেশাবলী বহনকারী একটি বার্তাবাহক হিসাবে কাজ করা। আরএনএতে শুগার রিবোজ, ফসফেট এবং নাইট্রোজেনাস বেস অ্যাডেনাইন (এ), গুয়ানিন (জি), সাইটোসিন (সি), এবং ইউরাসিল (ইউ) রয়েছে। ডিএনএ এবং আরএনএ নাইট্রোজেনাস বেস এ, জি এবং সি ভাগ করে নেয়, থাইমিন সাধারণত ডিএনএতে উপস্থিত থাকে এবং ইউরাসিল সাধারণত আরএনএতে উপস্থিত থাকে। | In the biological sciences, nitrogenous bases are increasingly termed nucleobases because of their role in nucleic acids - their flat shape is particularly important when considering their roles as the building blocks of DNA and RNA. A set of five nitrogenous bases is used in the construction of nucleotides, which in turn build up nucleic acids like DNA and RNA. These nitrogenous bases are adenine (A), uracil (U), guanine (G), thymine (T), and cytosine (C). The nitrogenous bases form hydrogen bonds between opposing DNA strands to form the rungs of the ``twisted ladder &#x27;&#x27;or double helix of DNA or a biological catalyst that is found in the nucleotides. Adenine is always paired with thymine, and guanine is always paired with cytosine. These are known as base pairs. Uracil is only present in RNA, replacing thymine. Pyrimidines include thymine, cytosine, and uracil. They have a single ring structure. Purines include adenine and guanine. They have a double ring structure.
+বুরুন্ডি ২৭,৮৩০ বর্গ কিলোমিটার (১০,৭৫০ বর্গ মাইল) আয়তনের সমান একটি এলাকা জুড়ে আছে, যার মধ্যে ২৫,৬৮০ বর্গ কিলোমিটার (৯,৯২০ বর্গ মাইল) ভূমি। দেশটির ১,১৪০ কিলোমিটার (৭১০ মাইল) স্থল সীমান্ত রয়েছে: এরমধ্যে ২৩৬ কিলোমিটার (১৪৭ মাইল) কঙ্গোর সাথে, ৩১৫ কিলোমিটার (১৯৬ মাইল) রুয়ান্ডার সাথে এবং ৫৮৯ কিলোমিটার (৩৬৬ মাইল) তানজানিয়ার সাথে সীমানা ভাগ করা হয়েছে। একটি স্থলবেষ্টিত দেশ হিসাবে বুরুন্ডির কোন উপকূলরেখা নেই। এটি কঙ্গো-নীল | Burundi (, ), officially the Republic of Burundi (, ; , or ), is a landlocked country amid the African Great Lakes region where East and Central Africa converge. It is bordered by Rwanda to the north, Tanzania to the east and southeast, and the Democratic Republic of the Congo to the west; Lake Tanganyika lies along its southwestern border. The capital is Gitega, having moved from Bujumbura in February 2019.
 
-### test_query324 · negative_test_query324_00001 · PARTIAL
+### test_query1336 · negative_test_query1336_00000 · PARTIAL
 
-Windows 189121 / 844721 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 6549 passage 9
+Windows 201297 / 712385 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 2741 passage 4
 
-DNA transcribed to ribose-and-uracil RNA for translation
+Both define discrimination through actual or perceived group membership, while evaluation gives categories and training discusses exclusion.
 
 Evaluation | Training
 ---|---
-RNA-এর প্রধান ভূমিকা হল প্রোটিন সংশ্লেষণ নিয়ন্ত্রণের জন্য ডিএনএ থেকে নির্দেশাবলী বহনকারী একটি বার্তাবাহক হিসাবে কাজ করা। আরএনএতে শুগার রিবোজ, ফসফেট এবং নাইট্রোজেনাস বেস অ্যাডেনাইন (এ), গুয়ানিন (জি), সাইটোসিন (সি), এবং ইউরাসিল (ইউ) রয়েছে। ডিএনএ এবং আরএনএ নাইট্রোজেনাস বেস এ, জি এবং সি ভাগ করে নেয়, থাইমিন সাধারণত ডিএনএতে উপস্থিত থাকে এবং ইউরাসিল সাধারণত আরএনএতে উপস্থিত থাকে। | The expression of genes encoded in DNA begins by transcribing the gene into RNA, a second type of nucleic acid that is very similar to DNA, but whose monomers contain the sugar ribose rather than deoxyribose. RNA also contains the base uracil in place of thymine. RNA molecules are less stable than DNA and are typically single-stranded. Genes that encode proteins are composed of a series of three-nucleotide sequences called codons, which serve as the &quot;words&quot; in the genetic &quot;language&quot;. The genetic code specifies the correspondence during protein translation between codons and amino acids. The genetic code is nearly the same for all known organisms.:4.1
+বৈষম্য বলতে মানুষের মধ্যে এমন পার্থক্যকরণকে বোঝানো হয় যা তার গোষ্ঠী, শ্রেণী বা অন্যান্য ক্যাটাগরির উপর ভিত্তি করে করা হয়। জাতি, লিঙ্গ, বয়স, ধর্ম, অক্ষমতা সেইসাথে অন্যান্য ক্যাটাগরির ভিত্তিতে মানুষ বৈষম্যের শিকার হতে পারে। বৈষম্য বিশেষত তখনই ঘটে যখন ব্যক্তিবিশেষ বা গোষ্ঠীবিশেষের সাথে নির্দিষ্ট গোষ্ঠী বা সামাজিক বিভাগে তাদের প্রকৃত বা অনুভূত সদস্যতার ভিত্তিতে এমন অন্যায়ভাবে আচরণ করা হয় যা অন্য লোকেদের | In human social affairs, discrimination is treatment or consideration of, or making a distinction in favor of or against, a person based on the group, class, or category to which the person is perceived to belong rather than on individual attributes. This includes treatment of an individual or group, based on their actual or perceived membership in a certain group or social category, &quot;in a way that is worse than the way people are usually treated&quot;. It involves the group&#x27;s initial reaction or interaction going on to influence the individual&#x27;s actual behavior towards the group leader or the group, restricting members of one group from opportunities or privileges that are available to another group, leading to the exclusion of the individual or entities based on logical or irrational decision making.
 
-### test_query324 · negative_test_query324_00002 · PARTIAL
+### test_query1336 · negative_test_query1336_00000 · PARTIAL
 
-Windows 189122 / 839066 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 695 passage 3
+Windows 201298 / 712385 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 2741 passage 4
 
-Uracil replaces thymine among RNA bases
+Both describe worse treatment and denial of opportunities to a group, while training gives wider contextual detail.
 
 Evaluation | Training
 ---|---
-রাইবোনিউক্লিক অ্যাসিডের সমস্ত উপাদান ডিএনএ-এর মতোই থাকে, যার মধ্যে শুধুমাত্র ২টি প্রধান পার্থক্য রয়েছে। আরএনএ-তে ডিএনএর মতো অ্যাডেনিন, গুয়ানিন, সাইটোসিন নামক একই নাইট্রোজেন বেস রয়েছে, তবে থাইমিন যা ইউরাসিল দ্বারা প্রতিস্থাপিত হয়। অ্যাডেনিন এবং ইউরাসিল RNA-এর প্রধান বেস হিসাবে বিবেচিত হয় এবং উভয়ই ২টি হাইড্রোজেন বন্ডের সাহায্যে বেস-জোট গঠন করে। | In the biological sciences, nitrogenous bases are increasingly termed nucleobases because of their role in nucleic acids - their flat shape is particularly important when considering their roles as the building blocks of DNA and RNA. A set of five nitrogenous bases is used in the construction of nucleotides, which in turn build up nucleic acids like DNA and RNA. These nitrogenous bases are adenine (A), uracil (U), guanine (G), thymine (T), and cytosine (C). The nitrogenous bases form hydrogen bonds between opposing DNA strands to form the rungs of the ``twisted ladder &#x27;&#x27;or double helix of DNA or a biological catalyst that is found in the nucleotides. Adenine is always paired with thymine, and guanine is always paired with cytosine. These are known as base pairs. Uracil is only present in RNA, replacing thymine. Pyrimidines include thymine, cytosine, and uracil. They have a single ring structure. Purines include adenine and guanine. They have a double ring structure.
+ুভূত সদস্যতার ভিত্তিতে এমন অন্যায়ভাবে আচরণ করা হয় যা অন্য লোকেদের তুলনায় খারাপ আচরণ হিসেবে প্রতীয়মান হয়। এর মধ্যে অন্তর্ভুক্ত রয়েছে নির্দিষ্ট গোষ্ঠীর সদস্যদেরকে অন্য গ্রুপের সদস্যদের জন্য উপলব্ধ সুযোগ বা বিশেষাধিকার থেকে সীমাবদ্ধ করা। | In human social affairs, discrimination is treatment or consideration of, or making a distinction in favor of or against, a person based on the group, class, or category to which the person is perceived to belong rather than on individual attributes. This includes treatment of an individual or group, based on their actual or perceived membership in a certain group or social category, &quot;in a way that is worse than the way people are usually treated&quot;. It involves the group&#x27;s initial reaction or interaction going on to influence the individual&#x27;s actual behavior towards the group leader or the group, restricting members of one group from opportunities or privileges that are available to another group, leading to the exclusion of the individual or entities based on logical or irrational decision making.
 
-### test_query324 · negative_test_query324_00002 · PARTIAL
+### test_query1336 · negative_test_query1336_00000 · PARTIAL
 
-Windows 189122 / 844721 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 6549 passage 9
+Windows 201297 / 1393868 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 33644 passage 14
 
-RNA contains uracil in place of thymine
+Both describe unfair treatment on grounds including age, sex, religion and disability, while training adds legal and social consequences.
 
 Evaluation | Training
 ---|---
-রাইবোনিউক্লিক অ্যাসিডের সমস্ত উপাদান ডিএনএ-এর মতোই থাকে, যার মধ্যে শুধুমাত্র ২টি প্রধান পার্থক্য রয়েছে। আরএনএ-তে ডিএনএর মতো অ্যাডেনিন, গুয়ানিন, সাইটোসিন নামক একই নাইট্রোজেন বেস রয়েছে, তবে থাইমিন যা ইউরাসিল দ্বারা প্রতিস্থাপিত হয়। অ্যাডেনিন এবং ইউরাসিল RNA-এর প্রধান বেস হিসাবে বিবেচিত হয় এবং উভয়ই ২টি হাইড্রোজেন বন্ডের সাহায্যে বেস-জোট গঠন করে। | The expression of genes encoded in DNA begins by transcribing the gene into RNA, a second type of nucleic acid that is very similar to DNA, but whose monomers contain the sugar ribose rather than deoxyribose. RNA also contains the base uracil in place of thymine. RNA molecules are less stable than DNA and are typically single-stranded. Genes that encode proteins are composed of a series of three-nucleotide sequences called codons, which serve as the &quot;words&quot; in the genetic &quot;language&quot;. The genetic code specifies the correspondence during protein translation between codons and amino acids. The genetic code is nearly the same for all known organisms.:4.1
+বৈষম্য বলতে মানুষের মধ্যে এমন পার্থক্যকরণকে বোঝানো হয় যা তার গোষ্ঠী, শ্রেণী বা অন্যান্য ক্যাটাগরির উপর ভিত্তি করে করা হয়। জাতি, লিঙ্গ, বয়স, ধর্ম, অক্ষমতা সেইসাথে অন্যান্য ক্যাটাগরির ভিত্তিতে মানুষ বৈষম্যের শিকার হতে পারে। বৈষম্য বিশেষত তখনই ঘটে যখন ব্যক্তিবিশেষ বা গোষ্ঠীবিশেষের সাথে নির্দিষ্ট গোষ্ঠী বা সামাজিক বিভাগে তাদের প্রকৃত বা অনুভূত সদস্যতার ভিত্তিতে এমন অন্যায়ভাবে আচরণ করা হয় যা অন্য লোকেদের | Discriminación e igualdad La discriminación es una práctica cotidiana que consiste en dar un trato desfavorable o de desprecio inmerecido a determinada persona o grupo, que a veces no percibimos, pero que en algún momento la hemos causado o recibido. Hay grupos humanos que son víctimas de la discriminación todos los días por alguna de sus características físicas o su forma de vida. El origen étnico o nacional, el sexo, la edad, la discapacidad, la condición social o económica, la condición de salud, el embarazo, la lengua, la religión, las opiniones, las preferencias sexuales, el estado civil y otras diferencias pueden ser motivo de distinción, exclusión o restricción de derechos. Los efectos de la discriminación en la vida de las personas son negativos y tienen que ver con la pérdida de derechos y la desigualdad para acceder a ellos; lo cual puede orillar al aislamiento, a vivir violencia e incluso, en casos extremos, a perder la vida. Para efectos de la Ley Federal para Prevenir y Eliminar la Discriminación, se entenderá por esta cualquier situación que
 
-### test_query324 · negative_test_query324_00003 · PARTIAL
+### test_query1336 · negative_test_query1336_00000 · PARTIAL
 
-Windows 189123 / 846135 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 8779 passage 11
+Windows 201298 / 1393868 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 33644 passage 14
 
-DNA and RNA contain sugar, phosphate and bases
+Both describe unfavorable treatment and restriction of rights, while training lists grounds and wider consequences.
 
 Evaluation | Training
 ---|---
-ডিঅক্সিরাইবোনিউক্লিক অ্যাসিড (ডিএনএ) এবং রাইবোনিউক্লিক অ্যাসিড (আরএনএ) মূলত কোষ জীববিজ্ঞানের সবচেয়ে গুরুত্বপূর্ণ অণু, যা সমস্ত জীবনের উপর ভিত্তি করে জেনেটিক তথ্য সংরক্ষণ করার জন্য দায়ী। তাদের উভয়ের মধ্যে রৈখিক পলিমার, শর্করা, ফসফেট এবং বেস রয়েছে, তবে কিছু মূল পার্থক্য রয়েছে যা দুটিকে আলাদা করে। এই পার্থক্যগুলি দুটি অণুকে একসাথে কাজ করতে এবং তাদের প্রয়োজনীয় ভূমিকা পালন করতে সাহায্য করে। এখানে, আমরা ডিএনএ | Nucleic acids are biopolymers, or small biomolecules, essential to all known forms of life. They are composed of nucleotides, which are monomers made of three components: a 5 - carbon sugar, a phosphate group and a nitrogenous base. If the sugar is a compound ribose, the polymer is RNA (ribonucleic acid); if the sugar is derived from ribose as deoxyribose, the polymer is DNA (deoxyribonucleic acid).
+ুভূত সদস্যতার ভিত্তিতে এমন অন্যায়ভাবে আচরণ করা হয় যা অন্য লোকেদের তুলনায় খারাপ আচরণ হিসেবে প্রতীয়মান হয়। এর মধ্যে অন্তর্ভুক্ত রয়েছে নির্দিষ্ট গোষ্ঠীর সদস্যদেরকে অন্য গ্রুপের সদস্যদের জন্য উপলব্ধ সুযোগ বা বিশেষাধিকার থেকে সীমাবদ্ধ করা। | Discriminación e igualdad La discriminación es una práctica cotidiana que consiste en dar un trato desfavorable o de desprecio inmerecido a determinada persona o grupo, que a veces no percibimos, pero que en algún momento la hemos causado o recibido. Hay grupos humanos que son víctimas de la discriminación todos los días por alguna de sus características físicas o su forma de vida. El origen étnico o nacional, el sexo, la edad, la discapacidad, la condición social o económica, la condición de salud, el embarazo, la lengua, la religión, las opiniones, las preferencias sexuales, el estado civil y otras diferencias pueden ser motivo de distinción, exclusión o restricción de derechos. Los efectos de la discriminación en la vida de las personas son negativos y tienen que ver con la pérdida de derechos y la desigualdad para acceder a ellos; lo cual puede orillar al aislamiento, a vivir violencia e incluso, en casos extremos, a perder la vida. Para efectos de la Ley Federal para Prevenir y Eliminar la Discriminación, se entenderá por esta cualquier situación que
 
-### test_query324 · negative_test_query324_00003 · PARTIAL
+### test_query1336 · negative_test_query1336_00001 · PARTIAL
 
-Windows 189123 / 817158 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 2420 passage 15
+Windows 201299 / 819660 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 3081 passage 7
 
-DNA stores genes in sugar-phosphate-base chain
+Both describe controversial quotas intended to remedy discrimination and criticized as reverse discrimination, while training adds case law.
 
 Evaluation | Training
 ---|---
-ডিঅক্সিরাইবোনিউক্লিক অ্যাসিড (ডিএনএ) এবং রাইবোনিউক্লিক অ্যাসিড (আরএনএ) মূলত কোষ জীববিজ্ঞানের সবচেয়ে গুরুত্বপূর্ণ অণু, যা সমস্ত জীবনের উপর ভিত্তি করে জেনেটিক তথ্য সংরক্ষণ করার জন্য দায়ী। তাদের উভয়ের মধ্যে রৈখিক পলিমার, শর্করা, ফসফেট এবং বেস রয়েছে, তবে কিছু মূল পার্থক্য রয়েছে যা দুটিকে আলাদা করে। এই পার্থক্যগুলি দুটি অণুকে একসাথে কাজ করতে এবং তাদের প্রয়োজনীয় ভূমিকা পালন করতে সাহায্য করে। এখানে, আমরা ডিএনএ | The vast majority of living organisms encode their genes in long strands of DNA (deoxyribonucleic acid). DNA consists of a chain made from four types of nucleotide subunits, each composed of: a five-carbon sugar (2&#x27;-deoxyribose), a phosphate group, and one of the four bases adenine, cytosine, guanine, and thymine.:2.1
+বিশ্বের সমস্ত অংশে অনেক দেশ এবং প্রতিষ্ঠানে বৈষম্যমূলক ঐতিহ্য, নীতি, ধারণা, অনুশীলন এবং আইন বিদ্যমান এবং সেই অঞ্চলগুলিতেও বৈষম্য বিদ্যমান যেখানে বৈষম্যকে সাধারণত ঘৃণা করা হয়। কিছু কিছু স্থানে, যারা বর্তমান বা অতীতে বৈষম্যের শিকার হয়েছে বলে মনে করা হয় তাদের উপকার করার জন্য কোটার মতো প্রচেষ্টা ব্যবহার করা হয়েছে। এই প্রচেষ্টাগুলি প্রায়ই বিতর্কের সম্মুখীন, এবং কখনও কখনও এগুলো পাল্টা বৈষম্য বলে অভিহিত হয়। | Affirmative action is a subject of controversy. Some policies adopted as affirmative action, such as racial quotas or gender quotas for collegiate admission, have been criticized as a form of reverse discrimination, and such implementation of affirmative action has been ruled unconstitutional by the majority opinion of Gratz v. Bollinger. Affirmative action as a practice was upheld by the Supreme Court&#x27;s decision in Grutter v. Bollinger in 2003. Affirmative action policies were developed in order to correct decades of discrimination stemming from the Reconstruction Era by granting disadvantaged minorities opportunities. Many believe that the diversity of current American society suggests that affirmative action policies succeeded and are no longer required. Opponents of affirmative action argue that these policies are outdated and lead to reverse discrimination which entails favoring one group over another based upon racial preference rather than achievement.
 
-### test_query324 · negative_test_query324_00004 · PARTIAL
+### test_query1337 · negative_test_query1337_00001 · PARTIAL
 
-Windows 189125 / 1091740 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 344 passage 1
+Windows 201309 / 466481 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5314 passage 2
 
-Transcribed mRNA templates a specified peptide sequence
+Both describe sweet, soluble sugars and name glucose, fructose and sucrose, while training adds chemical classes and evaluation contrasts nonsugars.
 
 Evaluation | Training
 ---|---
-বা বার্তাবাহী আর.এন.এ: যে সব RNA জিনের সংকেত অনুযায়ী প্রোটিন সংশ্লেষের ছাঁচ হিসেবে কার্যকর হয়ে নির্দিষ্ট অ্যামিনো অ্যাসিড অনুক্রম বাছাই করে তাই mRNA। DNA থেকে ট্রান্সক্রিপশনের মাধ্যমে mRNA সৃষ্টি হয়। mRNA চেইন এর মত। mRNA নির্দিষ্ট প্রোটিন সংশ্লেষণের বার্তা বহন করে। কোষের মোট RNA এর ৫-১০ ভাগ mRNA। | mRNA, matrycowy (lub informacyjny) RNA (ang. messengerRNA) - cząsteczki kwasu rybonukleinowego zawierające przepisaną z genów, zakodowaną informację genetyczną o sekwencji poszczególnych polipeptydów. Cząsteczki te po przyłączeniu się do rybosomów stanowią matrycę - kolejne trójki nukleotydów mRNA (tzw. kodony) są rozpoznawane przez odpowiednie fragmenty (tzw. antykodony) cząsteczek transportujących aminokwasy (tRNA), dzięki czemu w procesie translacji powstaje właściwa sekwencja peptydu. mRNA u prokariotów ma od końca 5&#x27; niekodujące sekwencje liderowe (mogące brać udział w regulacji ekspresji genów), kodon AUG (metionina- aminokwas zapoczątkowujący każdą biosyntezę białka), inicjujący syntezę białek, a następnie rejon kodujący (kodony) zakończony kodonem terminacyjnym STOP (UAA, UAG, UGA - nie kodują żadnego aminokwasu). mRNA u eukariotów powstaje podczas transkrypcji jako heterogenne hnRNA (pre-mRNA), a następnie ulega obróbce posttranskrypcyjnej, podczas której dodawana jest czapeczka, wycinane są introny (splicing), i dodawany
+স্বাদের ভিত্তিতে কার্বোহাইড্রেট দুই প্রকার। যথা- ১। সুগার ( এরা মিষ্টি , দানাদার এবং পানিতে দ্রবণীয়, যেমন- গ্লুকোজ, ফ্রুক্টোজ, সুকরোজ ইত্যাদি।) ও ২। নন-সুগার (এরা মিষ্টি নয়, অদানাদার এবং পানিতে অদ্রবণীয়, যেমন-স্টার্চ, সেলুলোজ, গ্লাইকোজেন ইত্যাদি) | Sugar is the generalized name for sweet, short-chain, soluble carbohydrates, many of which are used in food. They are composed of carbon, hydrogen, and oxygen. There are various types of sugar derived from different sources. Simple sugars are called monosaccharides and include glucose (also known as dextrose), fructose, and galactose. The table or granulated sugar most customarily used as food is sucrose, a disaccharide. (In the body, sucrose hydrolyses into fructose and glucose.) Other disaccharides include maltose and lactose. Longer chains of sugars are called oligosaccharides. Chemically-different substances may also have a sweet taste, but are not classified as sugars. Some are used as lower-calorie food substitutes for sugar described as artificial sweeteners. Sugars are found in the tissues of most plants, but are present in sufficient concentrations for efficient extraction only in sugarcane and sugar beet. Sugarcane refers to any of several species of giant grass in the genus Saccharum that have been cultivated in tropical climates in South Asia and Southeast Asia since
 
-### test_query324 · negative_test_query324_00004 · PARTIAL
+### test_query1337 · negative_test_query1337_00007 · PARTIAL
 
-Windows 189125 / 406904 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2267 passage 5
+Windows 201315 / 846135 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 8779 passage 11
 
-DNA transcribed to mRNA template for protein synthesis
+Both identify RNA and DNA, while evaluation gives heredity and training explains nucleotide composition.
 
 Evaluation | Training
 ---|---
-বা বার্তাবাহী আর.এন.এ: যে সব RNA জিনের সংকেত অনুযায়ী প্রোটিন সংশ্লেষের ছাঁচ হিসেবে কার্যকর হয়ে নির্দিষ্ট অ্যামিনো অ্যাসিড অনুক্রম বাছাই করে তাই mRNA। DNA থেকে ট্রান্সক্রিপশনের মাধ্যমে mRNA সৃষ্টি হয়। mRNA চেইন এর মত। mRNA নির্দিষ্ট প্রোটিন সংশ্লেষণের বার্তা বহন করে। কোষের মোট RNA এর ৫-১০ ভাগ mRNA। | some amino acids specified by more than one codon. Genes encoded in DNA are first transcribed into pre-messenger RNA (mRNA) by proteins such as RNA polymerase. Most organisms then process the pre-mRNA (also known as a primary transcript) using various forms of Post-transcriptional modification to form the mature mRNA, which is then used as a template for protein synthesis by the ribosome. In prokaryotes the mRNA may either be used as soon as it is produced, or
+নিউক্লিক এসিক সাধারণত দুই ধরনের হয়ে থাকে। একটি ডিএনএ এবং অপরটি আরএনএ। সাধারণত নিউক্লিক এসিড বংশগতির সংরক্ষণ এবং তা বংশানুক্রমে প্রজন্ম হতে প্রজন্মে প্রবাহিত করে। | Nucleic acids are biopolymers, or small biomolecules, essential to all known forms of life. They are composed of nucleotides, which are monomers made of three components: a 5 - carbon sugar, a phosphate group and a nitrogenous base. If the sugar is a compound ribose, the polymer is RNA (ribonucleic acid); if the sugar is derived from ribose as deoxyribose, the polymer is DNA (deoxyribonucleic acid).
 
-### test_query324 · negative_test_query324_00004 · PARTIAL
+### test_query1340 · negative_test_query1340_00007 · PARTIAL
 
-Windows 189125 / 1452685 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 269 passage 9
+Windows 201348 / 796773 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 13912 passage 5
 
-RNA templates protein&#x27;s specified amino-acid order
+Both connect ammonium chloride to Nordic salmiak and beverages, while adding different food applications and sensory details.
 
 Evaluation | Training
 ---|---
-বা বার্তাবাহী আর.এন.এ: যে সব RNA জিনের সংকেত অনুযায়ী প্রোটিন সংশ্লেষের ছাঁচ হিসেবে কার্যকর হয়ে নির্দিষ্ট অ্যামিনো অ্যাসিড অনুক্রম বাছাই করে তাই mRNA। DNA থেকে ট্রান্সক্রিপশনের মাধ্যমে mRNA সৃষ্টি হয়। mRNA চেইন এর মত। mRNA নির্দিষ্ট প্রোটিন সংশ্লেষণের বার্তা বহন করে। কোষের মোট RNA এর ৫-১০ ভাগ mRNA। | In biology, translation is the process in living cells in which proteins are produced using RNA molecules as templates. The generated protein is a sequence of amino acids. This sequence is determined by the sequence of nucleotides in the RNA. The nucleotides are considered three at a time. Each such triple results in addition of one specific amino acid to the protein being generated. The matching from nucleotide triple to amino acid is called the genetic code. The translation is performed by a large complex of functional RNA and proteins called ribosomes. The entire process is called gene expression.
+নর্ডিক দেশগুলোতে সালমিয়াক নামক একটি জনপ্রিয় মিষ্টির স্বাদ বর্ধনে নিশাদল ব্যবহৃত হয়। নিশাদল ব্যবহারে বিস্কুট মুচমুচে হয়। &quot;সালমিয়াক্কি কোসেনকোভা&quot; নামক তরলে নির্যাস সৃষ্টিতেও এর প্রয়োগ রয়েছে। ইরান, তাজিকিস্তান, ভারত, পাকিস্তান ও আরব রাষ্ট্রগুলোতে জিলাপি ও সমুচা তৈরিতে এর ব্যবহার দেখা যায়। | Salty liquorice, also known as salmiak or salmiakki (in Finland), is a variety of liquorice flavoured with ammonium chloride, common in the Nordic countries, the Netherlands, and northern Germany. Ammonium chloride gives salty liquorice an astringent, salty taste (hence the name), which has been described as &quot;tongue-numbing&quot; and &quot;almost-stinging&quot;. Salty liquorice is an acquired taste and people not familiar with ammonium chloride might find the taste physically overwhelming and unlikeable. Salty liquorice candies are almost always black or very dark brown and can range from very soft to very hard and may be brittle. The other colours used are white and variants of grey. Salty liquorice is also used as a flavouring in other products, such as ice creams and alcoholic beverages.
 
-### test_query324 · negative_test_query324_00004 · PARTIAL
+### test_query1341 · negative_test_query1341_00001 · PARTIAL
 
-Windows 189125 / 1134322 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 4430 passage 14
+Windows 201350 / 599776 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16918 passage 12
 
-Transcribed mRNA carries DNA instructions for protein assembly
+Both identify the Quran and Sunnah as definitive religious sources, while evaluation concerns worship and training discusses divine law.
 
 Evaluation | Training
 ---|---
-বা বার্তাবাহী আর.এন.এ: যে সব RNA জিনের সংকেত অনুযায়ী প্রোটিন সংশ্লেষের ছাঁচ হিসেবে কার্যকর হয়ে নির্দিষ্ট অ্যামিনো অ্যাসিড অনুক্রম বাছাই করে তাই mRNA। DNA থেকে ট্রান্সক্রিপশনের মাধ্যমে mRNA সৃষ্টি হয়। mRNA চেইন এর মত। mRNA নির্দিষ্ট প্রোটিন সংশ্লেষণের বার্তা বহন করে। কোষের মোট RNA এর ৫-১০ ভাগ mRNA। | Die mRNA ist eine Arbeitskopie der DNA. Im Verlaufe der sogenannten Transkription wird die Information eines Gens Nucleotid für Nucleotid (gewissermaßen Buchstabe für Buchstabe) in eine Prä-mRNA umgeschrieben. Bei höheren Zellen sind darin noch einige überflüssige Abschnitte enthalten, die anschließend herausgeschnitten – in der Fachsprache: gespleißt – werden, bevor die nun fertige mRNA den Zellkern verläßt und in das Cytoplasma wandert, wo dann nach dieser Vorlage die Proteine zusammengesetzt werden. Bei der neuen Methode blockieren kurze RNA-Fragmente, die wie ein Negativ zu der mutierten Stelle auf der fehlerhaften Prä-mRNAs passen, deren Spleißung. Die therapeutische RNA bindet im Bereich der Mutation und macht es dem zuständigen Enzymkomplex unmöglich, die Prä-mRNA zu verarbeiten. Als Ergebnis werden nur noch korrekte Arbeitskopien produziert, welche die richtigen genetische Anweisungen tragen. In ihrer Experimenten führten Kole, seine Doktorandin Linda Groman sowie Daniel Suter und Daniel Schümperli vom zoologischen Institut der Universität Bern
+ইবাদত হলো সম্পূর্ণরূপে কুরআন-সুন্নাহ নির্ভর বিষয়। আল্লাহ কীভাবে কোন পদ্ধতিতে তাঁর দাসত্ব তথা ইবাদত পছন্দ করেন, তা কেবল কুরআন ও রাসুলুল্লাহ সুন্নাহ ব্যতীত অন্য কোনো মাধ্যমে জানা কারও পক্ষে সম্ভব নয়। তাই ইবাদাতের ক্ষেত্রে নব-উদ্ভাবন বা মনগড়া পদ্ধতির কোনো অবকাশ নেই। কেননা কীভাবে ইবাদত করলে আল্লাহ খুশি ও সন্তুষ্ট হবেন তা কুরআন ও সুন্নাহর মাধ্যমেই আল্লাহ তাঁর বান্দাদেরকে পরিপূর্ণরূপে জানিয়ে দিয়েছেন। তাই | to sharia and religion overlooking custom and culture, even if high-ranking religious authorities have stated the opposite.&quot; Sources of sharia law According to human notions of sharia, there are two sources of sharia (understood as the divine law): the Quran and the Sunnah. The Quran is viewed as the unalterable word of God. It is considered in Islam to be an infallible part of sharia. The Quran covers a host of topics including God, personal laws for Muslim men and Muslim women, laws on community life, laws on expected interaction of Muslims with non-Muslims,
 
-### test_query324 · negative_test_query324_00004 · PARTIAL
+### test_query1341 · negative_test_query1341_00003 · PARTIAL
 
-Windows 189125 / 1345348 · Qwen rank 5 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 18880 passage 15
+Windows 201353 / 479783 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 878 passage 15
 
-Messenger RNA encodes specified amino-acid sequence
+Both identify Islam&#x27;s five obligatory practices, while training names them and adds other religious acts.
 
 Evaluation | Training
 ---|---
-বা বার্তাবাহী আর.এন.এ: যে সব RNA জিনের সংকেত অনুযায়ী প্রোটিন সংশ্লেষের ছাঁচ হিসেবে কার্যকর হয়ে নির্দিষ্ট অ্যামিনো অ্যাসিড অনুক্রম বাছাই করে তাই mRNA। DNA থেকে ট্রান্সক্রিপশনের মাধ্যমে mRNA সৃষ্টি হয়। mRNA চেইন এর মত। mRNA নির্দিষ্ট প্রোটিন সংশ্লেষণের বার্তা বহন করে। কোষের মোট RNA এর ৫-১০ ভাগ mRNA। | In much the same way that we use short search queries to navigate the World Wide Web, cells use short segments of genetic code to find and regulate matching information. The proteins that mediate these searches are highly conserved in plants and animals and are essential for viability and fertility. Craig Mello is investigating how these search mechanisms work and how organisms use them to regulate, share, and propagate genetic information. Cells have been living in the &quot;information age&quot; for billions of years and have highly sophisticated ways of handling information. At any given moment cells express thousands of genes, which produce RNA and protein products that carry out all the many functions required for life. For genes that encode proteins, gene expression copies the genetic information into long messenger RNA (mRNA) molecules. Cellular machines called ribosomes then slide along the mRNA, reading the information and assembling the specified protein from chemical building blocks called amino acids. Each of the 20 different amino acids is specified by three-letter words of
+ইসলাম ধর্মে ইবাদত এর পাঁচটি স্তম্ভ রয়েছে। এই পাঁচটি বিষয়ের উপর দৃঢ় বিশ্বাস স্থাপন করা প্রত্যেক মুসলমানের জন্য ফরজ। | There are five basic religious acts in Islam, collectively known as&#x27; The Pillars of Islam &#x27;(arkan al - Islam; also arkan ad - din, ``pillars of religion &#x27;&#x27;), which are considered obligatory for all believers. The Quran presents them as a framework for worship and a sign of commitment to the faith. They are (1) the creed (Shahada), (2) daily prayers (Salah), (3) almsgiving (Zakat), (4) fasting during Ramadan (Sawm) and (5) the pilgrimage to Mecca (Hajj) at least once in a lifetime. Both Shia and Sunni sects agree on the essential details for the performance of these acts. Apart from these, Muslims also perform other religious acts. Notable among them are charity (Sadaqah) and recitation of the Quran.
 
-### test_query325 · negative_test_query325_00001 · PARTIAL
+### test_query1341 · negative_test_query1341_00003 · PARTIAL
 
-Windows 189132 / 1219004 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 4640 passage 9
+Windows 201353 / 468160 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5406 passage 7
 
-Bharata was Dushyanta and Shakuntala&#x27;s son
+Both identify five obligatory pillars as a worship framework, while training lists the acts and testimony.
 
 Evaluation | Training
 ---|---
-র সাথে অকৃত্রিম প্রেমে পড়েছিলেন এবং তাদের একটি শিশুর জন্ম হয়েছিল, যেটি পরে ঋষি কণ্বের আশ্রমে বেড়ে ওঠে এবং তাকে শকুন্তলা নামে ডাকা হয়। পরে, শকুন্তলা রাজা দুষ্মন্তের প্রেমে পড়েন এবং ভরত নামে একটি সন্তানের জন্ম দেন, যিনি হিন্দু ঐতিহ্য অনুসারে দেশের নাম দেন। | In Hindu scriptures, Bharata is an ancestor of the Pandavas and the Kauravas in the Sanskrit epic Mahabharata. Though the Bhāratas are a prominent community in the Rigveda, the story of Bharata is first told in the Adi Parva of the Mahabharata, wherein he is the son of Dushyanta and Shakuntala. The story of his parents and his birth is also related in Kalidasa&#x27;s famous play Abhijñānashākuntala.
+ইসলাম ধর্মে ইবাদত এর পাঁচটি স্তম্ভ রয়েছে। এই পাঁচটি বিষয়ের উপর দৃঢ় বিশ্বাস স্থাপন করা প্রত্যেক মুসলমানের জন্য ফরজ। | āʿah (), &quot;the Last Hour&quot;; and al-Qāriʿah (), &quot;The Clatterer&quot;. Divine will The concept of divine will is referred to as al-qadā wa&#x27;l-qadar (), which literally derives from a root that means to to measure. Everything, good and bad, is believed to have been decreed. Five pillars The Pillars of Islam (arkan al-Islam; also arkan ad-din, &quot;pillars of religion&quot;) are five basic acts in Islam, considered obligatory for all believers. The Quran presents them as a framework for worship and a sign of commitment to the faith. They are (1) the creed (shahadah), (2) daily prayers (salat), (3) almsgiving (zakah), (4) fasting during Ramadan and (5) the pilgrimage to Mecca (hajj) at least once in a lifetime if you are financially and physically able to. Both Shia and Sunni sects agree on the essential details for the performance of these acts. Testimony The Shahadah, which is the basic creed of Islam that must be recited under oath with the specific statement: &quot;&#x27;&quot;, or &quot;I testify that there is no god but God, Muhammad is the messenger of God.&quot; This testament is a foundation for all
 
-### test_query326 · negative_test_query326_00000 · PARTIAL
+### test_query1341 · negative_test_query1341_00004 · PARTIAL
 
-Windows 189139 / 1096603 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 768 passage 1
+Windows 201354 / 845572 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 7811 passage 4
 
-Foot fetish, foreplay and possible orgasm
+Both state that five daily prayers are obligatory, while training adds solar timing and evaluation gives religious rank.
 
 Evaluation | Training
 ---|---
-পদমৈথুন অভেদকারী যৌনসহবাস-এর একটি নমুনা বিশেষ যা পূর্বরাগের ক্রিয়া হিসাবে অথবা যৌনসঙ্গীটির রাগমোচন গ্রহণ করা পর্যন্ত সম্পাদিত হতে পারে। যাদের পাদদেশ বস্তুকাম আছে, যারা তাদের পুরুষাঙ্গে পায়ের পাতাদ্বয়ের দর্শনমাত্র এবং অনুভবে বিশেষভাবে কামোত্তেজিত হয়ে ওঠে, তাদের কাছে এই দুটিই খুব জনপ্রিয়। পদমৈথুনের সর্ব্বোচ স্তরে তীব্র রাগমোচন (যদি রাগমোচনের উদ্দেশে করা হয়) এবং শক্তিশালী লিঙ্গ ঋজুতা এবং আরো সবল | ten wir dabei jemanden. Lässt sich der zweite Punkte mit einem Nein beantworten, ist jeder Fetisch willkommen. Besonders beliebt: Fußfetisch Der Fußfetisch war schon immer sehr beliebt. Nackte, kleine Füße mit zarter, sanfter Haut, perfekt gepflegt, machen Männer einfach verrückt. Sie spielen mit den Zehen nuckeln daran oder lutschen. Es macht sie einfach geil und viele Frauen genießen dieses Fetisch, denn sie können einfach daliegen und sich verwöhnen lassen. Welche Dame wünscht sich nicht genau das! Geile Frauenfüße machen uns verrückt, verwirren uns total und als Mann können wir dabei ganz schnell die Kontrolle über unsere Gedanken verlieren. Dabei kann dieser Fetisch zum Hauptfokus werden. Männer können sogar durchs Lecken und Tasten abspritzen, andere ziehen die Füße als ein Vor- oder Nachspiel ein. Es gibt unbegrenzte Möglichkeiten bei diesem Fetisch. Ebenso gut kann die Fantasie mit anderen Fetischwünschen kombiniert werden.
+সালাত: নামাজ বা সালাত হল ইসলাম ধর্মের প্রধান ইবাদাত। প্রতিদিন ৫ ওয়াক্ত নামাজ আদায় করা প্রত্যেক মুসলিমের জন্য আবশ্যক। ঈমান বা বিশ্বাসের পর নামাযই ইসলামের সবচেয়ে গুরুত্বপূর্ণ স্তম্ভ। | The five daily prayers are obligatory (fard) and they are performed at times determined essentially by the position of the Sun in the sky. Hence, salah times vary at different locations on the Earth.
 
-### test_query327 · negative_test_query327_00003 · PARTIAL
+### test_query1341 · negative_test_query1341_00004 · PARTIAL
 
-Windows 189156 / 487328 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 5083 passage 1
+Windows 201354 / 622922 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 911 passage 9
 
-Same three hydropower dams exceed 10 GW
+Both identify salat as the principal practical observance, while training discusses Adhan and other duties.
 
 Evaluation | Training
 ---|---
-যদিও ঠিক কতটুকু ক্ষমতার অধিকারী হলে একটি জলবিদ্যুৎ কেন্দ্রকে &#x27;বড়&#x27; বলা যাবে তার সীমা নেই, তারপরও কয়েকশ&#x27; মেগাওয়াট থেকে ১০ গিগাওয়াটেরও বেশি ক্ষমতার বিদ্যুৎ কেন্দ্রগুলোকেই সাধারণত &#x27;বড়&#x27; বলা হয়। বর্তমানে শুধুমাত্র তিনটি কেন্দ্র আছে যা ১০ গিগাওয়াটের থেকেও বেশি বিদ্যুৎ উৎপাদন করতে সক্ষম; সেগুলো হলো: ত্রি জর্জেস ড্যাম (২২.৫ গিগাওয়াট), ইটাপু ড্যাম (১৪ গিগাওয়াট), গুরি ড্যাম (১০.২ গিগাওয়াট)। বড় জলবিদ্যুৎ | Hydropower is produced in 150 countries, with the Asia-Pacific region generating 32 percent of global hydropower in 2010. China is the largest hydroelectricity producer, with 721 terawatt-hours of production in 2010, representing around 17 percent of domestic electricity use. There are now three hydroelectricity plants larger than 10 GW: the Three Gorges Dam in China, Itaipu Dam across the Brazil/Paraguay border, and Guri Dam in Venezuela. The cost of hydroelectricity is low, making it a competitive source of renewable electricity. The average cost of electricity from a hydro plant larger than 10 megawatts is 3 to 5 U.S. cents per kilowatt-hour.
+সালাত: নামাজ বা সালাত হল ইসলাম ধর্মের প্রধান ইবাদাত। প্রতিদিন ৫ ওয়াক্ত নামাজ আদায় করা প্রত্যেক মুসলিমের জন্য আবশ্যক। ঈমান বা বিশ্বাসের পর নামাযই ইসলামের সবচেয়ে গুরুত্বপূর্ণ স্তম্ভ। | Assistant: Capítulo 45 O PRIMEIRO RAIO DE LUZ: SOBRE A ORAÇÃO (NAMAZ) Após considerarmos as crenças da Fé, agora discutiremos sobre os preceitos físicos e práticos. O mais importante deles é o Salat/Namaz, ou orações obrigatórias e opcionais. Portanto, no chamado para a oração, o Adhan, é anunciado &#x27;Hai aala khairil aml.&#x27; - venham e se juntem ao melhor dos atos! Mas há um grupo que escolheu evitar o uso dessa expressão em sua oração! Salat, como anunciado em cada chamada para a oração, é o aspecto mais importante da prática da Fé Muçulmana. Isso não significa que, tendo realizado o ato mais importante, não haja necessidade de praticar os outros preceitos. Em Sua Sabedoria Perfeita, Allah concebeu as normas de ação mais benéficas para a raça humana. Por exemplo, alguém poderia dizer que a carne é o melhor alimento. Mas isso não significa que os outros alimentos não sejam bons! …
 
-### test_query328 · negative_test_query328_00000 · DIFFERENT
+### test_query1341 · negative_test_query1341_00004 · PARTIAL
 
-Windows 189165 / 1362835 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 23840 passage 10
+Windows 201354 / 562695 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14334 passage 8
 
-Equal opposite forces amid three-law overview
+Both describe obligatory salat five times daily, while training adds language, direction and testimony.
 
 Evaluation | Training
 ---|---
-যখন কোন বস্তু দ্বিতীয় একটি বস্তুর উপর F বল প্রয়োগ করলে অপর বস্তুটি প্রথম বস্তুর উপর −F বল প্রয়োগ করবে এবং উভয় বলের মান সমান হবে। সুতরাং F বল প্রয়োগকারী বস্তুটি পিছনে সরে যাবে। নিউটনের তৃতীয় সূত্রের সারাংশ হলো, &quot;প্রত্যেক ক্রিয়ারই একটি সমান ও বিপরীত প্রতিক্রিয়া আছে&quot;। | As leis de newton na pratica sao usadas para ver as forcas atuantes no corpo, Bem vamos ao que interessa que sao as 3 leis de newton 1)Principio da Inercia--&gt; Todo corpo tende a manter-se seu movimento original, ou seja se um corpo esta parada ele tende a ficar parado a menos que voce aplique a ele uma forca externa, quando um corpo esta em movimento o mesmo tende a permanecer em movimento a menos que voce aplique uma forca que faca-o parar ou mudar de trajetoria 2)Principio Fundamental da Dinamica--&gt; Aplicando-se uma forca em corpos de massas diferentes a aceleracao é diferente, ou seja, que a aceleracao depende da m do corpo e da forca aplicada.Equacionando o que acabei de dizer teremos: F=m.a 3)Principio da acao e reacao--&gt; Quer dizer que todo corpo que exerce uma forca tambem sofre a mesma em direcao contraria, ou seja, se voce esta parada seu peso exerce uma forca no chao e o chao exerce uma forca contraria a forca peso (chamada Normal) ps: So um complemento a balanca nao mede o peso e sim a normal, por isso colocar uma pessoa sobre uma balanca que esta em um elevador em
+সালাত: নামাজ বা সালাত হল ইসলাম ধর্মের প্রধান ইবাদাত। প্রতিদিন ৫ ওয়াক্ত নামাজ আদায় করা প্রত্যেক মুসলিমের জন্য আবশ্যক। ঈমান বা বিশ্বাসের পর নামাযই ইসলামের সবচেয়ে গুরুত্বপূর্ণ স্তম্ভ। | the specific statement: &quot;&#x27;&quot;, or &quot;I testify that there is no god but God, Muhammad is the messenger of God.&quot; This testament is a foundation for all other beliefs and practices in Islam. Muslims must repeat the shahadah in prayer, and non-Muslims wishing to convert to Islam are required to recite the creed. Prayer File:Fatih Mosque-Prishtinë.jpg&#124;The weekly Jumu&#x27;ah prayer, being held in Pristina, Kosovo. File:Mosque.jpg&#124;Muslim men prostrating during prayer in the Umayyad Mosque, Damascus. Ritual prayers, called Ṣalāh or Ṣalāt (Arabic: صلاة), must be performed five times a day. Salat is intended to focus the mind on God, and is seen as a personal communication with him that expresses gratitude and worship. Salat is compulsory but flexibility in the specifics is allowed depending on circumstances. The prayers are recited in the Arabic language, and consist of verses from the Qur&#x27;an. The prayers are done with the chest in direction of the kaaba though in the early days of Islam, they were done in direction of Jerusalem. A mosque is a place of worship for Muslims, who
 
-### test_query328 · negative_test_query328_00003 · PARTIAL
+### test_query1341 · negative_test_query1341_00004 · PARTIAL
 
-Windows 189169 / 819299 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 2983 passage 1
+Windows 201354 / 622914 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 911 passage 1
 
-General relativity explains gravity through spacetime geometry
+Both call salat the most important practical observance, while training discusses the call to prayer and evaluation gives frequency.
 
 Evaluation | Training
 ---|---
-ক্ষিকতা। উইলিয়াম কিংডন ক্লিফোর্ড এবং আলবার্ট আইনস্টাইন মহাকর্ষকে আপেক্ষিক বলবিজ্ঞানের আওতায় আনার প্রয়াস করেছিলেন। এক্ষেত্রে মহাকর্ষ দিয়ে বক্র বিশ্বের ব্যাখ্যা দিতে ব্যবকলনীয় জ্যামিতি ব্যবহার করা হয়েছিল। এই চর্চা সাধারণ আপেক্ষিকতা নামে পরিচিত। | General relativity (GR, also known as the general theory of relativity or GTR) is the geometric theory of gravitation published by Albert Einstein in 1915 and the current description of gravitation in modern physics. General relativity generalizes special relativity and refines Newton&#x27;s law of universal gravitation, providing a unified description of gravity as a geometric property of space and time, or spacetime. In particular, the &quot;&quot; is directly related to the energy and momentum of whatever matter and radiation are present. The relation is specified by the Einstein field equations, a system of partial differential equations.
+সালাত: নামাজ বা সালাত হল ইসলাম ধর্মের প্রধান ইবাদাত। প্রতিদিন ৫ ওয়াক্ত নামাজ আদায় করা প্রত্যেক মুসলিমের জন্য আবশ্যক। ঈমান বা বিশ্বাসের পর নামাযই ইসলামের সবচেয়ে গুরুত্বপূর্ণ স্তম্ভ। | User: I prefer concise translations. I finally finished translating a chapter from the book I&#x27;ve been working on two days ago. traduza o texto completo e perfeitamente para o portugues e mantenha a formatação original das palavras Chapter 45 THE FIRST RAY OF LIGHT: ABOUT PRAYER (NAMAZ) After considering the beliefs of Faith, we now discuss about the physical and practical tenets. The most important of these is Salat/Namaz or mandatory and optional prayers. Therefore in the call for prayer, the Adhan, it is announced ‘Hai aala khairil aml.’- come and join the best of acts! But there is one group that chose to avoid using this expression in their Adhan! Salat, as announced in every call for the prayer, is the most important aspect of the practice of the Muslim Faith. This doesn’t mean that having performed the most important …
 
-### test_query328 · negative_test_query328_00003 · PARTIAL
+### test_query1341 · negative_test_query1341_00006 · PARTIAL
 
-Windows 189169 / 718187 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 3433 passage 2
+Windows 201356 / 1533946 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 10982 passage 12
 
-Einstein&#x27;s general relativity treats gravity geometrically
+Both describe dawn-to-sunset Ramadan fasting and abstentions, while training adds calendar and terminology details.
 
 Evaluation | Training
 ---|---
-ক্ষিকতা। উইলিয়াম কিংডন ক্লিফোর্ড এবং আলবার্ট আইনস্টাইন মহাকর্ষকে আপেক্ষিক বলবিজ্ঞানের আওতায় আনার প্রয়াস করেছিলেন। এক্ষেত্রে মহাকর্ষ দিয়ে বক্র বিশ্বের ব্যাখ্যা দিতে ব্যবকলনীয় জ্যামিতি ব্যবহার করা হয়েছিল। এই চর্চা সাধারণ আপেক্ষিকতা নামে পরিচিত। | General relativity (GR, also known as the general theory of relativity or GTR) is the geometric theory of gravitation published by Albert Einstein in 1915 and the current description of gravitation in modern physics. General relativity is considered probably the most beautiful of all existing physical theories. General relativity generalizes special relativity and Newton&#x27;s law of universal gravitation, providing a unified description of gravity as a geometric property of space and time, or spacetime. In particular, the &quot;&quot; is directly related to the energy and momentum of whatever matter and radiation are present. The relation is specified by the Einstein field equations, a system of partial differential equations.
+রোজা: সুবহে সাদেক থেকে সূর্যাস্ত পর্যন্ত সকল প্রকার পানাহার, পাপাচার, কামাচার এবং সেই সাথে যাবতীয় ভোগ-বিলাস থেকেও বিরত থাকার নাম রোযা। ইসলামী বিধান অনুসারে, প্রতিটি প্রাপ্তবয়স্ক মুসলমানের জন্য রমজান মাসের প্রতি দিন রোজা রাখা ফরজ। | In Islam, fasting (known as , ; or , ; , also commonly known as or () in non-Arab Muslim countries) is the practice of abstaining, usually from food, drink, smoking, sexual activity and anything which substitutes food and drink. During the holy month of Ramadan, is observed between dawn and nightfall when the of the Maghrib prayer is sounded. Ramadan is the ninth month of the Muslim lunar calendar and fasting is a requirement for Muslims as it is the fourth of the five pillars of Islam.
 
-### test_query328 · negative_test_query328_00003 · PARTIAL
+### test_query1341 · negative_test_query1341_00006 · PARTIAL
 
-Windows 189169 / 844015 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 5654 passage 15
+Windows 201356 / 1115048 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 2493 passage 11
 
-Einstein&#x27;s relativity describes gravity through spacetime curvature
+Both describe dawn-to-sunset Ramadan abstention, while training adds exemptions and UAE public guidance.
 
 Evaluation | Training
 ---|---
-ক্ষিকতা। উইলিয়াম কিংডন ক্লিফোর্ড এবং আলবার্ট আইনস্টাইন মহাকর্ষকে আপেক্ষিক বলবিজ্ঞানের আওতায় আনার প্রয়াস করেছিলেন। এক্ষেত্রে মহাকর্ষ দিয়ে বক্র বিশ্বের ব্যাখ্যা দিতে ব্যবকলনীয় জ্যামিতি ব্যবহার করা হয়েছিল। এই চর্চা সাধারণ আপেক্ষিকতা নামে পরিচিত। | The Einstein field equations (EFE; also known as Einstein&#x27;s equations) comprise the set of 10 equations in Albert Einstein&#x27;s general theory of relativity that describe the fundamental interaction of gravitation as a result of spacetime being curved by mass and energy. First published by Einstein in 1915 as a tensor equation, the EFE relate local &quot;&quot; (expressed by the Einstein tensor) with the local energy and momentum within that spacetime (expressed by the stress–energy tensor).
+রোজা: সুবহে সাদেক থেকে সূর্যাস্ত পর্যন্ত সকল প্রকার পানাহার, পাপাচার, কামাচার এবং সেই সাথে যাবতীয় ভোগ-বিলাস থেকেও বিরত থাকার নাম রোযা। ইসলামী বিধান অনুসারে, প্রতিটি প্রাপ্তবয়স্ক মুসলমানের জন্য রমজান মাসের প্রতি দিন রোজা রাখা ফরজ। | 中国侨网6月9日电 据中国领事服务网援引驻阿联酋使馆消息，伊斯兰斋月，即拉马丹月，被穆斯林视为一年中最尊贵的月份，斋月结束后将迎来开斋节。2015年的斋月即将来临，根据伊斯兰教义，斋月期间穆斯林如无特殊豁免原因，须在黎明至日落期间戒饮食、戒丑行、戒秽语、戒邪念等，非穆斯林在斋戒时间段内不得在公共场所或穆斯林面前饮水、进食或吸烟，不得向穆斯林提供可现场消费的食品饮料，亦不得发问质疑穆斯林是否真心斋戒或发表其他挑衅性言论，否则将面临严厉处罚。 中国驻阿联酋使领馆提醒在阿中资企业和非穆斯林中国公民斋月期间严格遵守当地政府法律法规，尊重当地宗教教义和习俗。
 
-### test_query328 · negative_test_query328_00004 · PARTIAL
+### test_query1341 · negative_test_query1341_00007 · PARTIAL
 
-Windows 189170 / 609962 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17678 passage 15
+Windows 201357 / 740173 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6146 passage 0
 
-Classical phase states exact, definite position and momentum incompatible
+Both give the once-in-a-lifetime Hajj obligation for those capable, while evaluation dates it and training describes meaning and scale.
 
 Evaluation | Training
 ---|---
-চিরায়ত বলবিদ্যায় কোন বস্তুর অবস্থান এবং গতিবেগ সম্পর্কে নির্ভুল পরিমাপ এবং ভবিষ্যদ্বাণী গণনা করা সম্ভব। কিন্তু হাইজেনবার্গের অনিশ্চয়তা নীতির কারণে কোয়ান্টাম বলবিদ্যায় কোনো কণার সম্পূর্ণ অবস্থা, যেমন এর অবস্থা, বেগ একইসাথে বের করা সম্ভব নয়। | ; for it to be experimentally found to have a definite momentum, it must have free motion; these two are logically incompatible. Classical kinematics does not primarily demand experimental description of its phenomena. It allows completely precise description of an instantaneous state by a value in phase space, the Cartesian product of configuration and momentum spaces. This description simply assumes or imagines a state as a physically existing entity without concern about its experimental measurability. Such a description of an initial condition, together with Newton&#x27;s laws of motion, allows a precise deterministic and causal prediction of a final condition, with a definite trajectory of passage. Hamiltonian dynamics can be used for this. Classical kinematics also allows the description of a process analogous to the initial and final condition description used by quantum mechanics. Lagrangian mechanics applies to this. For processes that need account to be taken of actions of a small number of Planck constants, classical kinematics is not adequate; quantum mechanics is needed.
+হজ্জ: শারীরিক ও আর্থিকভাবে সক্ষম প্রত্যেক মুসলমান নর-নারীর জন্য জীবনে একবার হজ্জ্ব সম্পাদন করা ফরজ বা আবশ্যিক। আরবি জিলহজ্জ্ব মাসের ৮ থেকে ১২ তারিখ হজ্জ্বের জন্য নির্ধরিত সময়। | The Hajj ( ; Arabic: ‎ ‎ &quot;Ḥaǧǧ &quot; &quot;pilgrimage&quot;) is an annual Islamic pilgrimage to Mecca, the most holy city for Muslims, and a mandatory religious duty for Muslims that must be carried out at least once in their lifetime by all adult Muslims who are physically and financially capable of undertaking the journey, and can support their family during their absence. It is one of the five pillars of Islam, alongside Shahadah, Salat, Zakat, and Sawm. The Hajj is the largest annual gathering of people in the world. The state of being physically and financially capable of performing the Hajj is called &quot;istita&#x27;ah&quot;, and a Muslim who fulfills this condition is called a &quot;mustati&quot;. The Hajj is a demonstration of the solidarity of the Muslim people, and their submission to God (Allah). The word Hajj means &quot;to intend a journey&quot;, which connotes both the outward act of a journey and the inward act of intentions.
 
-### test_query328 · negative_test_query328_00004 · PARTIAL
+### test_query1341 · negative_test_query1341_00007 · PARTIAL
 
-Windows 189170 / 448402 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4299 passage 3
+Windows 201357 / 740180 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6146 passage 8
 
-Uncertainty bars exact simultaneous position and momentum
+Both give the Hajj obligation once for those able, while training adds pilgrimage crowd and incident details.
 
 Evaluation | Training
 ---|---
-চিরায়ত বলবিদ্যায় কোন বস্তুর অবস্থান এবং গতিবেগ সম্পর্কে নির্ভুল পরিমাপ এবং ভবিষ্যদ্বাণী গণনা করা সম্ভব। কিন্তু হাইজেনবার্গের অনিশ্চয়তা নীতির কারণে কোয়ান্টাম বলবিদ্যায় কোনো কণার সম্পূর্ণ অবস্থা, যেমন এর অবস্থা, বেগ একইসাথে বের করা সম্ভব নয়। | ticles and waves (also known as wavicles). Another new concept, the uncertainty principle, states that some of their properties taken together, such as their simultaneous position and momentum, cannot be measured exactly. In more recent times, wave–particle duality has been shown to apply not only to photons but to increasingly massive particles as well. Interactions of particles in the framework of quantum field theory are understood as creation and annih
+হজ্জ: শারীরিক ও আর্থিকভাবে সক্ষম প্রত্যেক মুসলমান নর-নারীর জন্য জীবনে একবার হজ্জ্ব সম্পাদন করা ফরজ বা আবশ্যিক। আরবি জিলহজ্জ্ব মাসের ৮ থেকে ১২ তারিখ হজ্জ্বের জন্য নির্ধরিত সময়। | There have been incidents during the Hajj&#x27;, the Muslim pilgrimage to the city of Mecca, that have caused loss of life. Every follower of Islam is required to visit Mecca during the Hajj at least once in his or her lifetime, if able to do so; the pilgrimage is one of the Five Pillars of Islam. During the month of the Hajj, Mecca must cope with as many as three million pilgrims.
 
-### test_query328 · negative_test_query328_00007 · PARTIAL
+### test_query1343 · negative_test_query1343_00000 · PARTIAL
 
-Windows 189174 / 1257193 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 13574 passage 5
+Windows 201375 / 575113 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15174 passage 3
 
-Edwin Hubble&#x27;s work established cosmic expansion
+Both define skin itch, the same four stimuli and unmyelinated C-fibres, while training adds other types and mechanisms.
 
 Evaluation | Training
 ---|---
-স্থান-কাল (মহাবিশ্বের চাঁদর) প্রসারিত হচ্ছে যার অর্থ মহাবিশ্বের সমস্ত কিছুই রাবার ব্যান্ডের মতো প্রসারিত হচ্ছে। এই গতি সবচেয়ে বেশি অস্পষ্ট কারণ এটি কোনও ভৌত গতি নয়, বরং মহাবিশ্বের প্রকৃতিতে পরিবর্তন। এই সম্প্রসারণ যাচাইয়ের প্রাথমিক উৎস সরবরাহ করেছিলেন এডউইন হাবল, এবং তিনি দেখিয়েছিলেন যে সমস্ত ছায়াপথ এবং দূরবর্তী জ্যোতির্বৈজ্ঞানিক বস্তু পৃথিবী থেকে দূরে সরে যাচ্ছিল। এটি হাবলের সূত্র হিসেবে পরিচিত, যা | In astronomy, a Hubble bubble would be&quot; a departure of the local value of the Hubble constant from its globally averaged value,&quot; or, more technically,&quot; a local monopole in the peculiar velocity field, perhaps caused by a local void in the mass density.&quot; The Hubble constant, named for astronomer Edwin Hubble, whose work made clear the expansion of the universe, measures the rate at which expansion occurs. In accordance with the Copernican principle that the Earth is not in a central, specially favored position, one would expect that measuring this constant at any point in the universe would yield the same value. If, on the other hand, Earth were at or near the center of a very low- density region of interstellar space( a relative void), denser material in a shell around it would strongly attract material away from the centerpoint. Thus, stars inside such a&quot; Hubble bubble&quot; would accelerate away from Earth much faster than the general expansion of the universe. This situation would provide an alternative to dark energy in explaining the apparent accelerating universe.
+ত্বকে উদ্ভূত চুলকানিকে প্রুরিটোসেপ্টিভ বলা হয় এবং যা যান্ত্রিক, রাসায়নিক, তাপীয় এবং বৈদ্যুতিক উদ্দীপনা সহ বিভিন্ন ধরনের উদ্দীপনা দ্বারা প্ররোচিত হতে পারে। হিস্টামাইন -প্ররোচিত চুলকানির জন্য দায়ী প্রাথমিক অ্যাফারেন্ট নিউরনগুলি হল অমিলিনেটেড সি-ফাইবার । | quine, a drug Related to pregnancy &#42; Gestational pemphigoid, a dermatosis of pregnancy &#42; Intrahepatic cholestasis of pregnancy, a medical condition in which cholestasis occurs &#42; Pruritic urticarial papules and plaques of pregnancy (PUPPP), a chronic hives-like rash Mechanism Itch can originate in the peripheral nervous system (dermal or neuropathic) or in the central nervous system (neuropathic, neurogenic, or psychogenic). Dermal/pruritoceptive Itch originating in the skin is known as pruritoceptive, and can be induced by a variety of stimuli, including mechanical, chemical, thermal, and electrical stimulation. The primary afferent neurons responsible for histamine-induced itch are unmyelinated C-fibres. Two major classes of human C-fibre nociceptors exist: mechano-responsive nociceptors and mechano-insensitive nociceptors. Mechano-responsive nociceptors have been shown in studies to respond to mostly pain, and mechano-insensitive receptors respond mostly to itch induced by histamine. However, it does not explain mechanically induced itch or when itch is produced without
 
-### test_query328 · negative_test_query328_00007 · PARTIAL
+### test_query1343 · negative_test_query1343_00001 · PARTIAL
 
-Windows 189174 / 410182 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2401 passage 7
+Windows 201377 / 575114 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 15174 passage 3
 
-Galaxies recede because space itself expands
+Both describe unresolved itch mechanisms and possible fiber classes, while training adds receptor responses.
 
 Evaluation | Training
 ---|---
-স্থান-কাল (মহাবিশ্বের চাঁদর) প্রসারিত হচ্ছে যার অর্থ মহাবিশ্বের সমস্ত কিছুই রাবার ব্যান্ডের মতো প্রসারিত হচ্ছে। এই গতি সবচেয়ে বেশি অস্পষ্ট কারণ এটি কোনও ভৌত গতি নয়, বরং মহাবিশ্বের প্রকৃতিতে পরিবর্তন। এই সম্প্রসারণ যাচাইয়ের প্রাথমিক উৎস সরবরাহ করেছিলেন এডউইন হাবল, এবং তিনি দেখিয়েছিলেন যে সমস্ত ছায়াপথ এবং দূরবর্তী জ্যোতির্বৈজ্ঞানিক বস্তু পৃথিবী থেকে দূরে সরে যাচ্ছিল। এটি হাবলের সূত্র হিসেবে পরিচিত, যা | web/20090325093856/http://bcp.phys.strath.ac.uk/the_group/r/uf/2002-OC-causality.pdf archive] So-called superluminal motion is seen in certain astronomical objects, such as the relativistic jets of radio galaxies and quasars. However, these jets are not moving at speeds in excess of the speed of light: the apparent superluminal motion is a projection effect caused by objects moving near the speed of light and approaching Earth at a small angle to the line of sight: since the light which was emitted when the jet was farther away took longer to reach the Earth, the time between two successive observations corresponds to a longer time between the instants at which the light rays were emitted. In models of the expanding universe, the farther galaxies are from each other, the faster they drift apart. This receding is not due to motion through space, but rather to the expansion of space itself. For example, galaxies far away from Earth appear to be moving away from the Earth with a speed proportional to their distances. Beyond a boundary called the Hubble sphere, the rate at which
+য়া জানায়। যাইহোক, এটি যান্ত্রিকভাবে প্ররোচিত চুলকানি বা ফ্লেয়ার প্রতিক্রিয়া ছাড়াই উত্পাদিত চুলকানি ব্যাখ্যা করে না যাতে কোনও হিস্টামিন জড়িত থাকে না। অতএব, এটা সম্ভব যে প্রুরিটোসেপ্টিভ নার্ভ ফাইবারে বিভিন্ন শ্রেণীর ফাইবার থাকে, যা বর্তমান গবেষণায় অস্পষ্ট। | mostly pain, and mechano-insensitive receptors respond mostly to itch induced by histamine. However, it does not explain mechanically induced itch or when itch is produced without a flare reaction which involves no histamine. Therefore, it is possible that pruritoceptive nerve fibres have different classes of fibres, which is unclear in current research
 
-### test_query329 · negative_test_query329_00001 · PARTIAL
+### test_query1343 · negative_test_query1343_00002 · PARTIAL
 
-Windows 189179 / 1007727 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4939 passage 6
+Windows 201379 / 575117 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15174 passage 5
 
-American engineer Shannon founded information theory
+Both report that skin-layer removal abolishes itch and deep tissue lacks itch sensation, while training adds prior experiments and distribution.
 
 Evaluation | Training
 ---|---
-থ্য সম্প্রচার করতে হলে সেই বার্তা বা তথ্যকে বহন করার জন্য একটি সংকেত আবশ্যক, অর্থাৎ একটি আধুনিক যোগাযোগ ব্যবস্থায় সংকেত ছাড়া তথ্যের কোনও ভৌত অস্তিত্ব নেই। এরই প্রেক্ষিতে মার্কিন প্রকৌশলী ক্লড শ্যানন ১৯৪০-এর দশকের শেষভাগে এসে ১৯৪৮ সালে তথ্য তত্ত্ব নামক তত্ত্বটি প্রতিষ্ঠা করেন ও সেখানে তথ্যের একটি বৈপ্লবিক গাণিতিক ও পরিমাণবাচক সংজ্ঞা প্রদান করেন। শ্যানন সম্পূর্ণরূপে প্রকৌশল তথা প্রযুক্তিগত ও গাণিতিক | Claude Elwood Shannon (April 30, 1916 – February 24, 2001) was an American mathematician, electrical engineer, computer scientist and cryptographer known as the &quot;father of information theory&quot;. He is credited alongside George Boole for laying the foundations of the Information Age.
+বাধিক সংবেদনশীলতা ঘটেছে। এই ত্বকের স্তরগুলি অস্ত্রোপচারের মাধ্যমে অপসারণ করা রোগীর চুলকানি বোঝার ক্ষমতাকে সরিয়ে দেয়। পেশী বা জয়েন্টগুলিতে কখনও চুলকানি অনুভূত হয় না, যা দৃঢ়ভাবে পরামর্শ দেয় যে গভীর টিস্যুতে সম্ভবত চুলকানি সংকেত দেওয়ার যন্ত্র থাকে না। | does not explain mechanically induced itch or when itch is produced without a flare reaction which involves no histamine. Therefore, it is possible that pruritoceptive nerve fibres have different classes of fibres, which is unclear in current research. Studies have been done to show that itch receptors are found only on the top two skin layers, the epidermis and the epidermal/dermal transition layers. Shelley and Arthur had verified the depth by injecting individual itch powder spicules (Mucuna pruriens), and found that maximal sensitivity was found at the basal cell layer or the innermost layer of the epidermis. Surgical removal of those skin layers removed the ability for a patient to perceive itch. Itch is never felt in muscle or joints, which strongly suggests that deep tissue probably does not contain itch signaling apparatuses. Sensitivity to pruritic stimuli is evenly distributed across the skin, and has a clear spot distribution with similar density to that of pain. The different substances that elicit itch upon intracutaneous injection (injection within the skin) elicit
 
-### test_query329 · negative_test_query329_00001 · PARTIAL
+### test_query1343 · negative_test_query1343_00004 · PARTIAL
 
-Windows 189184 / 1187749 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 10285 passage 2
+Windows 201381 / 575111 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15174 passage 2
 
-Text, images and sound digitally encoded
+Both discuss capsaicin, saponins and reduced itch under nerve block, while training adds categories of central and neuropathic itch.
 
 Evaluation | Training
 ---|---
-রিমাণও বেশি হবে। শ্যানন প্রতিটি ক্ষুদ্রতম একক সংকেতের সম্ভাবনা তথা অনিশ্চয়তা-মাত্রাকে একটি হ্যাঁ-না প্রশ্নের উত্তর হিসেবে কল্পনা করেন, যা দুইটি মাত্র অঙ্ক দিয়ে প্রকাশ করা সম্ভব: ০ (না) ও ১ (হ্যাঁ)। অর্থাৎ পাঠ্য (টেক্সট), শ্রাব্য (অডিও), দৃশ্য স্থিরচিত্র (ইমেজ) বা চলমান চিত্র (ভিডিও), ইত্যাদি সব ধরনের তথ্যকে শেষ বিচারে ০ ও ১ এই দুইটি অঙ্ক-ভিত্তিক সংকেতে রূপান্তরিত করা সম্ভব, যে অঙ্কগুলির ইংরেজি নাম বাইনারি ডিজিট বা | Nullen und Einsen sind ein Alphabet, das informationsverlustfrei in andere Alphabete übersetzt und von ihnen ebenso informationsverlustfrei rückübersetzt werden kann. -- Es ist unsinnig, die Definition von,,alphabet im allgemeinen auf das lateinische Alphabet im besonderen zu begrenzen, da dieselbe Te xtinformation arbiträr als Buchstaben, Morse- ode, Flaggenzeichen oder Sequenzen von Nullen und Einsen codiert werden kann. Während das Alphabet Computern und Internet technisch eingeschrieben ist, können z. b. Bilder und Töne erst dann digital gespeichert und prozessiert werden, wenn sie von analogen Licht- und Tonsignalen in numerischen Code übersetzt wurden, eine Übersetzung, die im Gegensatz zur digitalen Speicherung konventioneller Texte, verlustbehaftet, also irreversibel und asymmetrisch ist. Töne und Bilder sind per se nicht codiert, sondern müssen in Codes gerastert werden, um computerberechenbar zu sein; jeder Text hingegen, der mit einem Setzkasten oder einer Schreibmaschine geschrieben werden kann, ist bereits codiert. Literatur ist daher in digitalen
+নোসিসেপ্টর এক্সিটোটক্সিন ক্যাপসাইসিন দিয়ে চিকিত্সা করা ত্বকের অঞ্চলে চুলকানি সহজেই বিলুপ্ত হয় তবে ত্বকের অঞ্চলে অপরিবর্তিত থাকে যা অ্যান্টি-ইনফ্ল্যামেটরি স্যাপোনিন দিয়ে চিকিত্সার মাধ্যমে স্পর্শকে সংবেদনশীল করে তোলে। যদিও পরীক্ষামূলকভাবে প্ররোচিত চুলকানি এখনও সম্পূর্ণ A-ফাইবার পরিবাহী ব্লকের অধীনে অনুভূত হতে পারে, তবে এটি উল্লেখযোগ্যভাবে হ্রাস পেয়েছে। সামগ্রিকভাবে, ত্বকের উপরের স্তরে অবস্থিত | nociceptor excitotoxin capsaicin, but remains unchanged in skin areas which were rendered touch-insensitive by pretreatment with saponins, an anti-inflammatory agent. Although experimentally induced itch can still be perceived under a complete A-fiber conduction block, it is significantly diminished. Overall, itch sensation is mediated by A-delta and C nociceptors located in the uppermost layer of the skin. Neuropathic Neuropathic itch can originate at any point along the afferent pathway as a result of damage of the nervous system. They could include diseases or disorders in the central nervous system or peripheral nervous system. Examples of neuropathic itch in origin are notalgia paresthetica, brachioradial pruritus, brain tumors, multiple sclerosis, peripheral neuropathy, and nerve irritation. Neurogenic Neurogenic itch, which is itch induced centrally but with no neural damage, is mostly associated with increased accumulation of exogenous opioids and possibly synthetic opioids. Psychogenic Itch is also associated with some symptoms of psychiatric disorders such as
 
-### test_query329 · negative_test_query329_00001 · PARTIAL
+### test_query1344 · negative_test_query1344_00000 · PARTIAL
 
-Windows 189185 / 467040 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5347 passage 8
+Windows 201389 / 465794 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5270 passage 11
 
-Basic information unit bit abbreviates binary digit
+Both date first Bank of England notes to 1694, while adding different monetary and issuance history.
 
 Evaluation | Training
 ---|---
-কেতে রূপান্তরিত করা সম্ভব, যে অঙ্কগুলির ইংরেজি নাম বাইনারি ডিজিট বা সংক্ষেপে বিট (বিট নামটি শ্যাননই প্রথম জনপ্রিয় করেন)। শ্যাননের মতে এই &quot;বিট&quot;-ই হল সব ধরনের তথ্যের ক্ষুদ্রতম মৌলিক, গাণিতিক, পরিমাপযোগ্য একক, যাকে বর্তমান তথ্য তত্ত্বে শ্যাননের সম্মানে &quot;শ্যানন&quot; বলেও ডাকা হয় (আরও সঠিকভাবে বলতে বিট হল সাংকেতিক উপাত্তের একক, আর শ্যানন হল প্রতিটি বিটের সাথে সংশ্লিষ্ট তথ্যের একক)। বিংশ শতাব্দীর দ্বিতীয়ার্ধে যে ডিজিটাল | The bit is a basic unit of information in computing and digital communications. A bit can have only one of two values, and may therefore be physically implemented with a two-state device. These values are most commonly represented as either a . The term bit is a portmanteau of binary digit. In information theory, the bit is equivalent to the unit shannon, named after Claude Shannon. The two values can also be interpreted as logical values (true/false, yes/no), algebraic signs (+/−), activation states (on/off), or any other two-valued attribute. The correspondence between these values and the physical states of the underlying storage or device is a matter of convention, and different assignments may be used even within the same device or program. The length of a binary number may be referred to as its bit-length. In information theory, one bit is typically defined as the uncertainty of a binary random variable that is 0 or 1 with equal probability, or the information that is gained when the value of such a variable becomes known. In quantum computing, a quantum bit or
+বহু শতাব্দী ধরে মুদ্রানীতি মূলত (১) ধাতব মুদ্রা সংক্রান্ত সিদ্ধান্ত এবং (২) ঋণ সৃষ্টির জন্য কাগজী মুদ্রা ছাপার সিদ্ধান্তের উপর ভিত্তি করে প্রণয়ন করা হতো। ১৬৯৪ সালে ব্যাংক অব ইংল্যান্ড প্রতিষ্ঠার পর তারা কাগজী মুদ্রা ছাপা শুরু করে। তখন ব্যাংক অব ইংল্যান্ড ছাপাক্রিত মুদ্রার বিপরীতে নির্দিষ্ট পরিমাণ সোনা গচ্ছিত বা মজুত রাখত। ব্যাংক অব ইংল্যান্ড প্রতিষ্ঠার পর থেকে মুদ্রানীতি প্রণয়ন ও পরিচাননার বিষয়টি | ly on the issue of banknotes in England and Wales, a process that started with the Bank Charter Act of 1844 when the rights of other banks to issue notes was restricted. The bank issued its first banknotes in 1694, although before 1745 they were written for irregular amounts, rather than predefined multiples of a pound. It tended to be times of war, which put inflationary pressure on the British economy, that led to greater note issue. In 1759, during the Seven Years&#x27; War, when the lowest-value note issued by the Bank was £20, a £
 
-### test_query329 · negative_test_query329_00001 · PARTIAL
+### test_query1344 · negative_test_query1344_00000 · PARTIAL
 
-Windows 189186 / 1007722 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4939 passage 1
+Windows 201391 / 387155 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 237 passage 5
 
-Shannon&#x27;s mathematical theory foundations of Information Age
+Both identify the American central bank&#x27;s 1913 creation, while adding different history of central banking and crises.
 
 Evaluation | Training
 ---|---
-সাথে সংশ্লিষ্ট তথ্যের একক)। বিংশ শতাব্দীর দ্বিতীয়ার্ধে যে ডিজিটাল তথা দ্বি-আঙ্কিক তথ্য ও যোগাযোগ প্রযুক্তি বিপ্লবটি সংঘটিত হয়, তা সম্পূর্ণরূপে শ্যাননের এই গাণিতিক তত্ত্বের ভিত্তির উপরে দাঁড়িয়ে আছে। আধুনিক ডিজিটাল বিশ্বের সবকিছুর মূলে রয়েছে শ্যাননের তত্ত্ব। তাই শ্যাননকে &quot;তথ্য যুগের জনক&quot; বলা হয়। | His mathematical theory of information laid the foundations for the field of information theory, with his famous paper being called the &quot;Magna Carta of the Information Age&quot; by Scientific American. He also made contributions to artificial intelligence. His achievements are said to be on par with those of Albert Einstein and Alan Turing in their fields.
+িক রাখার জন্য কেন্দ্রীয় ব্যাংকসমূহকে প্রায় প্রতি মাসেই সুদের হার সমন্বয় করতে হতো। ১৮৭০ সাল থেকে ১৯২০ সাল পর্যন্ত শিল্পোন্নত দেশসমূহ তাদের নিজস্ব কেন্দ্রীয় ব্যাংক ব্যবস্থা গড়ে তোলে। যার মধ্যে ১৯১৩ সালে আমেরিকার কেন্দ্রীয় ব্যাংক ব্যবস্থা ফেডারেল রিজার্ভ সিস্টেম প্রতিষ্ঠা অন্যতম। তখন থেকেই কেন্দ্রীয় ব্যাংককে ঋণের সর্বশেষ আশ্রয়স্থল হিসেবে বিবেচনা করা হতো।ফেডারেল রিজার্ভ সিস্টেম প্রতিষ্ঠার পর থেকে | The Federal Reserve System (also known as the Federal Reserve or simply the Fed) is the central banking system of the United States of America. It was created on December 23, 1913, with the enactment of the Federal Reserve Act, after a series of financial panics (particularly the panic of 1907) led to the desire for central control of the monetary system in order to alleviate financial crises. Over the years, events such as the Great Depression in the 1930s and the Great Recession during the 2000s have led to the expansion of the roles and responsibilities of the Federal Reserve System.
 
-### test_query329 · negative_test_query329_00001 · PARTIAL
+### test_query1344 · negative_test_query1344_00000 · PARTIAL
 
-Windows 189179 / 1007722 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4939 passage 1
+Windows 201391 / 428869 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 1736 passage 3
 
-Shannon&#x27;s mathematical theory founded information theory
+Both date the Fed to 1913, while training discusses its statutory origins and expansion and evaluation gives international context.
 
 Evaluation | Training
 ---|---
-থ্য সম্প্রচার করতে হলে সেই বার্তা বা তথ্যকে বহন করার জন্য একটি সংকেত আবশ্যক, অর্থাৎ একটি আধুনিক যোগাযোগ ব্যবস্থায় সংকেত ছাড়া তথ্যের কোনও ভৌত অস্তিত্ব নেই। এরই প্রেক্ষিতে মার্কিন প্রকৌশলী ক্লড শ্যানন ১৯৪০-এর দশকের শেষভাগে এসে ১৯৪৮ সালে তথ্য তত্ত্ব নামক তত্ত্বটি প্রতিষ্ঠা করেন ও সেখানে তথ্যের একটি বৈপ্লবিক গাণিতিক ও পরিমাণবাচক সংজ্ঞা প্রদান করেন। শ্যানন সম্পূর্ণরূপে প্রকৌশল তথা প্রযুক্তিগত ও গাণিতিক | His mathematical theory of information laid the foundations for the field of information theory, with his famous paper being called the &quot;Magna Carta of the Information Age&quot; by Scientific American. He also made contributions to artificial intelligence. His achievements are said to be on par with those of Albert Einstein and Alan Turing in their fields.
+িক রাখার জন্য কেন্দ্রীয় ব্যাংকসমূহকে প্রায় প্রতি মাসেই সুদের হার সমন্বয় করতে হতো। ১৮৭০ সাল থেকে ১৯২০ সাল পর্যন্ত শিল্পোন্নত দেশসমূহ তাদের নিজস্ব কেন্দ্রীয় ব্যাংক ব্যবস্থা গড়ে তোলে। যার মধ্যে ১৯১৩ সালে আমেরিকার কেন্দ্রীয় ব্যাংক ব্যবস্থা ফেডারেল রিজার্ভ সিস্টেম প্রতিষ্ঠা অন্যতম। তখন থেকেই কেন্দ্রীয় ব্যাংককে ঋণের সর্বশেষ আশ্রয়স্থল হিসেবে বিবেচনা করা হতো।ফেডারেল রিজার্ভ সিস্টেম প্রতিষ্ঠার পর থেকে | The Federal Reserve System (also known as the Federal Reserve or simply the Fed) is the central banking system of the United States. It was created on December 23, 1913, with the enactment of the Federal Reserve Act, after a series of financial panics (particularly the panic of 1907) led to the desire for central control of the monetary system in order to alleviate financial crises. Over the years, events such as the Great Depression in the 1930s and the Great Recession during the 2000s have led to the expansion of the roles and responsibilities of the Federal Reserve System.
 
-### test_query329 · negative_test_query329_00001 · PARTIAL
+### test_query1344 · negative_test_query1344_00000 · PARTIAL
 
-Windows 189184 / 467040 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5347 passage 8
+Windows 201391 / 1337001 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 16638 passage 8
 
-Shannon bit expresses uncertainty through binary yes-no
+Both identify the Fed and 1913 establishment, while training discusses regional banks and evaluation describes wider central-bank development.
 
 Evaluation | Training
 ---|---
-রিমাণও বেশি হবে। শ্যানন প্রতিটি ক্ষুদ্রতম একক সংকেতের সম্ভাবনা তথা অনিশ্চয়তা-মাত্রাকে একটি হ্যাঁ-না প্রশ্নের উত্তর হিসেবে কল্পনা করেন, যা দুইটি মাত্র অঙ্ক দিয়ে প্রকাশ করা সম্ভব: ০ (না) ও ১ (হ্যাঁ)। অর্থাৎ পাঠ্য (টেক্সট), শ্রাব্য (অডিও), দৃশ্য স্থিরচিত্র (ইমেজ) বা চলমান চিত্র (ভিডিও), ইত্যাদি সব ধরনের তথ্যকে শেষ বিচারে ০ ও ১ এই দুইটি অঙ্ক-ভিত্তিক সংকেতে রূপান্তরিত করা সম্ভব, যে অঙ্কগুলির ইংরেজি নাম বাইনারি ডিজিট বা | The bit is a basic unit of information in computing and digital communications. A bit can have only one of two values, and may therefore be physically implemented with a two-state device. These values are most commonly represented as either a . The term bit is a portmanteau of binary digit. In information theory, the bit is equivalent to the unit shannon, named after Claude Shannon. The two values can also be interpreted as logical values (true/false, yes/no), algebraic signs (+/−), activation states (on/off), or any other two-valued attribute. The correspondence between these values and the physical states of the underlying storage or device is a matter of convention, and different assignments may be used even within the same device or program. The length of a binary number may be referred to as its bit-length. In information theory, one bit is typically defined as the uncertainty of a binary random variable that is 0 or 1 with equal probability, or the information that is gained when the value of such a variable becomes known. In quantum computing, a quantum bit or
+িক রাখার জন্য কেন্দ্রীয় ব্যাংকসমূহকে প্রায় প্রতি মাসেই সুদের হার সমন্বয় করতে হতো। ১৮৭০ সাল থেকে ১৯২০ সাল পর্যন্ত শিল্পোন্নত দেশসমূহ তাদের নিজস্ব কেন্দ্রীয় ব্যাংক ব্যবস্থা গড়ে তোলে। যার মধ্যে ১৯১৩ সালে আমেরিকার কেন্দ্রীয় ব্যাংক ব্যবস্থা ফেডারেল রিজার্ভ সিস্টেম প্রতিষ্ঠা অন্যতম। তখন থেকেই কেন্দ্রীয় ব্যাংককে ঋণের সর্বশেষ আশ্রয়স্থল হিসেবে বিবেচনা করা হতো।ফেডারেল রিজার্ভ সিস্টেম প্রতিষ্ঠার পর থেকে | A Federal Reserve Bank is a regional bank of the Federal Reserve System, the central banking system of the United States. There are twelve in total, one for each of the twelve Federal Reserve Districts that were created by the Federal Reserve Act of 1913. The banks are jointly responsible for implementing the monetary policy set forth by the Federal Open Market Committee, and are divided as follows:
 
-### test_query329 · negative_test_query329_00001 · PARTIAL
+### test_query1344 · negative_test_query1344_00000 · PARTIAL
 
-Windows 189185 / 1442659 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 51922 passage 14
+Windows 201392 / 387152 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 237 passage 2
 
-Shannon measures information, bit measures encoded space
+Both connect central-bank monetary policy with interest-rate influence, while evaluation gives historical motivation and training defines the money-supply objective.
 
 Evaluation | Training
 ---|---
-কেতে রূপান্তরিত করা সম্ভব, যে অঙ্কগুলির ইংরেজি নাম বাইনারি ডিজিট বা সংক্ষেপে বিট (বিট নামটি শ্যাননই প্রথম জনপ্রিয় করেন)। শ্যাননের মতে এই &quot;বিট&quot;-ই হল সব ধরনের তথ্যের ক্ষুদ্রতম মৌলিক, গাণিতিক, পরিমাপযোগ্য একক, যাকে বর্তমান তথ্য তত্ত্বে শ্যাননের সম্মানে &quot;শ্যানন&quot; বলেও ডাকা হয় (আরও সঠিকভাবে বলতে বিট হল সাংকেতিক উপাত্তের একক, আর শ্যানন হল প্রতিটি বিটের সাথে সংশ্লিষ্ট তথ্যের একক)। বিংশ শতাব্দীর দ্বিতীয়ার্ধে যে ডিজিটাল | Szanon (ang. shannon) jest używany jako jednostka ilości informacji i czasem odróżniany od bitu traktowanego jako jednostka ilości miejsca zajętego przez tę informację (jeśli informacja zajmuje 1000 bitów, ale da się skompresować bezstratnie do 500, to ma 500 szanonów); nat jest jednostką ilości informacji mierzonej przez logarytm naturalny ilości możliwości (1 nat = log2(e) bitów, 1 bit = ln(2) natów); ban lub hartlej (alternatywna nazwa; ang. hartley) jest jednostką mierzącą ilość informacji ilością cyfr dziesiętnych potrzebnych do zapisania informacji (z ułamkami, więc 1 ban = ln(10) natów = log2(10) bitów). Jako słowo może być określony rozmiar rejestru uniwersalnego procesora, albo szerokość magistrali danych (uwaga: komputer może mieć wiele magistrali o różnych szerokościach – wtedy określa się słowo dla wskazanej magistrali); z zasady jest wielokrotnością bajta.
+হিসেবে বিবেচনা করা হতো।ফেডারেল রিজার্ভ সিস্টেম প্রতিষ্ঠার পর থেকে ধীরে ধীরে সকলেই এটা অনুধাবন করতে শুরু করে যে, সুদের হারের সাথে গোটা অর্থনীতির একটা সম্পর্ক আছে। যার ফলে পরবর্তীতে, শুধুমাত্র মুদ্রা ছাপা ও মুদ্রার মান বজায় রাখাই নয় বরং সুদের হার নিয়ন্ত্রণের কথা বিবেচনা করেই মুদ্রানীতি প্রনয়ন ও পরিচালনা করা শুরু হয়। | Monetary policy concerns the actions of a central bank or other regulatory authorities that determine the size and rate of growth of the money supply. For example, in the United States, the Federal Reserve is in charge of monetary policy, and implements it primarily by performing operations that influence short - term interest rates.
 
-### test_query329 · negative_test_query329_00001 · PARTIAL
+### test_query1344 · negative_test_query1344_00005 · PARTIAL
 
-Windows 189186 / 1007727 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4939 passage 6
+Windows 201400 / 1584393 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 18933 passage 5
 
-Shannon founded information theory and Information Age
+Both describe buying and selling government securities for monetary policy, while training distinguishes rates and quantitative easing.
 
 Evaluation | Training
 ---|---
-সাথে সংশ্লিষ্ট তথ্যের একক)। বিংশ শতাব্দীর দ্বিতীয়ার্ধে যে ডিজিটাল তথা দ্বি-আঙ্কিক তথ্য ও যোগাযোগ প্রযুক্তি বিপ্লবটি সংঘটিত হয়, তা সম্পূর্ণরূপে শ্যাননের এই গাণিতিক তত্ত্বের ভিত্তির উপরে দাঁড়িয়ে আছে। আধুনিক ডিজিটাল বিশ্বের সবকিছুর মূলে রয়েছে শ্যাননের তত্ত্ব। তাই শ্যাননকে &quot;তথ্য যুগের জনক&quot; বলা হয়। | Claude Elwood Shannon (April 30, 1916 – February 24, 2001) was an American mathematician, electrical engineer, computer scientist and cryptographer known as the &quot;father of information theory&quot;. He is credited alongside George Boole for laying the foundations of the Information Age.
+খোলা বাজার কার্যক্রম: দেশের অর্থনীতিক অবস্থা বিবেচনা করে কেন্দ্রীয় ব্যাংক বা আর্থিক কর্তৃপক্ষ তার সদস্য ব্যাংকগুলোর সাথে সরকারী বিভিন্ন মেয়াদী সিকিউরিটিজ এবং বন্ডসমূহ কেনা-বেচা করে। কেন্দ্রীয় ব্যাংক যদি মনে করে অর্থনীতিতে বা অর্থবাজারে নগদ অর্থ সরবারহ বৃদ্ধি করা প্রয়োজন, তখন কেন্দ্রীয় ব্যাংক তার সদস্য ব্যাংকগুলোর কাছ থেকে নগদ অর্থের বিনিময়ে উক্ত সিকিউরিটিজ ও বন্ডসমূহ কিনে নেয়। এতে অর্থনীতিতে নগদ | Standard central bank monetary policies are usually enacted by buying or selling government bonds on the open market to reach a desired target for the interbank interest rate. However, if a recession or depression continues even when a central bank has lowered interest rates targets to nearly zero, the central bank can no longer lower interest rates — a situation known as the liquidity trap. The central bank may then attempt to stimulate the economy by implementing quantitative easing, that is, by buying financial assets without reference to interest rates. This policy is sometimes described as a last resort to stimulate the economy.
 
-### test_query329 · negative_test_query329_00005 · PARTIAL
+### test_query1344 · negative_test_query1344_00005 · PARTIAL
 
-Windows 189200 / 1100205 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 1088 passage 2
+Windows 201401 / 1584398 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 18933 passage 10
 
-Modern computing acquires and analyzes abundant biomedical data
+Both link central-bank bond purchases to increased liquidity, while evaluation adds sales and training details quantitative easing.
 
 Evaluation | Training
 ---|---
-বর্তমান যুগে এসে জীববিজ্ঞান ও চিকিৎসাবিজ্ঞান ক্ষেত্রে নতুন নতুন পর্যবেক্ষণ ও পরীক্ষণ প্রযুক্তির সাহায্যে জীবদেহ ও জীবদেহ থেকে উৎপাদিত পদার্থসমূহ সম্পর্কে অভূতপূর্ব দ্রুতগতিতে বিপুল পরিমাণ তথ্য আহরণ ও সংরক্ষণ করা হচ্ছে। ফলে এইসব জৈব ও জৈব-চিকিৎসাগত তথ্যগুলিকে আর কেবল মানুষের একার পক্ষে বিশ্লেষণ করা সম্ভব নয়। তাই শক্তিশালী আধুনিক পরিগণন (কম্পিউটিং) প্রযুক্তি ব্যবহার করে এগুলি অনুধাবন করা ও এগুলির উপকারী | Rafael Magdalena: «El cuerpo humano es un sistema tan complejo que es necesario estudiarlo con métodos que encuentren por sí mismos las respuestas» Las herramientas de Big Data analizan las reacciones del organismo a través de la predicción, la clasificación y la creación de modelos Gracias a los avances informáticos, el aumento de la capacidad de almacenamiento de los discos duros y la disminución de los precios, resulta relativamente fácil adquirir y acumular datos. La ciencia de datos es la actividad que se dedica a procesarlos y estudiarlos, pero ¿cómo se analizan en grandes cantidades? Rafael Magdalena, profesor titular del Departamento de Ingeniería Electrónica de la Universidad de València y miembro del grupo de investigación IDAL (Intelligent Data Analysis Laboratory), tiene experiencia en estos asuntos: entre sus labores en el equipo se encuentra el mantenimiento de infraestructuras informáticas, la instalación de servidores y la preparación de procesos previos a la recogida de información. El docente detalla cómo las herramientas de Big Data extraen
+র বিনিময়ে উক্ত সিকিউরিটিজ ও বন্ডসমূহ কিনে নেয়। এতে অর্থনীতিতে নগদ অর্থ সরবারহ বেড়ে যায়। অন্য দিকে কেন্দ্রীয় ব্যাংক যদি মনে করে অর্থনীতিতে নগদ অর্থ হ্রাস করা দরকার, তখন কেন্দ্রীয় ব্যাংক তার সদস্য ব্যাংকগুলোর কাছে নগদ অর্থের বিনিময়ে উক্ত সিকিউরিটিজ ও বন্ডসমূহ বিক্রি করে। এতে অর্থনীতিতে নগদ অর্থ সরবারহ হ্রাস পায়। সরকারী বিভিন্ন মেয়াদী সিকিউরিটিজ এবং বন্ডসমূহ কেনা-বেচার এই প্রক্রিয়াই খোলা বাজার | A central bank enacts quantitative easing by purchasing, regardless of interest rates, a predetermined quantity of bonds or other financial assets on financial markets from private financial institutions. This action increases the excess reserves that banks hold. The goal of this policy is to ease financial conditions, increase market liquidity, and encourage private bank lending.
 
-### test_query329 · negative_test_query329_00005 · PARTIAL
+### test_query1344 · negative_test_query1344_00005 · PARTIAL
 
-Windows 189203 / 903284 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_qasper.jsonl` line 1452 passage 4
+Windows 201400 / 1584395 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 18933 passage 7
 
-Biochemical sequences predict function and support drug discovery
+Both describe asset purchases from banks increasing money supply, while training explains distinct quantitative-easing terms.
 
 Evaluation | Training
 ---|---
-িড, প্রোটিন, ইত্যাদির অনুক্রম বা কাঠামো। এই অনুক্রম বা কাঠামোগুলিকে বিশ্লেষণ করে ও একে অপরের সাথে তুলনা করে এগুলির কাজ নির্ণয় করা হয়, এবং এগুলিকে সুবিন্যস্ত করে সূচীবদ্ধ করে উপাত্তভাণ্ডার বা তথ্যভাণ্ডার নির্মাণ করা হয়। ভিন্ন ভিন্ন জীবের জৈব উপাত্ত তুলনা করে সেগুলির মধ্যে বিবর্তনগত সম্পর্কও নির্ণয় করা হয়। এছাড়া জীব দ্বারা উৎপন্ন ঔষধি যৌগগুলিও এই ক্ষেত্রে বিশ্লেষণ করা হয়। ভাষাবিজ্ঞানীরা যেমন ভাষিক | To make predictions about the structure and function of compounds or proteins, the understanding of these sequences is critical for bioinformatics tasks with the final goal of accelerating drug discovery. Much like a linguist who uses the tools of language to bring out hidden knowledge, biochemical sequences can be processed to propose novel solutions, such as predicting interactions between chemicals and proteins or generating new compounds based on the level of understanding. In this section, we will review the applications of some of the NLP-concepts to biochemical data in order to solve bio/cheminformatics problems.
+খোলা বাজার কার্যক্রম: দেশের অর্থনীতিক অবস্থা বিবেচনা করে কেন্দ্রীয় ব্যাংক বা আর্থিক কর্তৃপক্ষ তার সদস্য ব্যাংকগুলোর সাথে সরকারী বিভিন্ন মেয়াদী সিকিউরিটিজ এবং বন্ডসমূহ কেনা-বেচা করে। কেন্দ্রীয় ব্যাংক যদি মনে করে অর্থনীতিতে বা অর্থবাজারে নগদ অর্থ সরবারহ বৃদ্ধি করা প্রয়োজন, তখন কেন্দ্রীয় ব্যাংক তার সদস্য ব্যাংকগুলোর কাছ থেকে নগদ অর্থের বিনিময়ে উক্ত সিকিউরিটিজ ও বন্ডসমূহ কিনে নেয়। এতে অর্থনীতিতে নগদ | Similar to conventional open-market operations used to implement monetary policy, a central bank implements quantitative easing by buying financial assets from commercial banks and other financial institutions, thus raising the prices of those financial assets and lowering their yield, while simultaneously increasing the money supply. However, in contrast to normal policy, quantitative easing usually involves the purchase of riskier or longer-term assets (rather than short-term government bonds) of predetermined amounts at a large scale, over a pre-committed period of time.
 
-### test_query329 · negative_test_query329_00006 · PARTIAL
+### test_query1344 · negative_test_query1344_00005 · PARTIAL
 
-Windows 189207 / 1003221 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4630 passage 14
+Windows 201401 / 1584395 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 18933 passage 7
 
-Internet abundance requires finding evaluating and using information
+Both note that central-bank asset purchases increase money supply, while evaluation details sales and training distinguishes quantitative easing.
 
 Evaluation | Training
 ---|---
-আধুনিক যুগে এসে তথ্য ও যোগাযোগ প্রযুক্তির সহায়তায় আন্তর্জাল (ইন্টারনেট) ও সামাজিক যোগাযোগ মাধ্যমগুলির মাধ্যমে প্রতিটি ব্যক্তি বিপুল পরিমাণ তথ্যের সান্নিধ্যে আসে। এই তথ্যগুলি কীভাবে সৃষ্টি হয়েছে, এগুলির গুণমান কীরকম, কীভাবে চাহিদামাফিক তথ্য খুঁজে বের করে সেগুলির মূল্যায়ন করে সেগুলিকে ব্যক্তিগত, সামাজিক, পেশাগত বা শিক্ষাগত জীবনের বিভিন্ন লক্ষ্য অর্জনে সঠিকভাবে ব্যবহার করা যায়, এই ব্যাপারগুলিকে একত্রে | ¿QUÉ ES LA COMPETENCIA PARA MANEJAR INFORMACIÓN (CMI)? El desarrollo de las Tecnologías de la Información y la Comunicación (TIC), especialmente el advenimiento de Internet, han traído como consecuencia pasar de una época en que la información era escasa, costosa y de difícil acceso a otra en la que es abundante, fácil de acceder y en muchísimos casos gratuita. Para las Instituciones Educativas de menores recursos (especialmente las que pertenecen a países en desarrollo como Colombia) esto significa, por una parte, la oportunidad de acceder, a gran cantidad de recursos valiosos antes escasos o inexistentes, tales como bibliotecas, laboratorios, mapotecas, hemerotecas, revistas, etc, que en muchos casos son gratuitos; y por la otra, la necesidad urgente de enseñar a los estudiantes a encontrar esa información, evaluarla de manera crítica y usarla efectivamente. Como acertadamente afirmó el premio Nobel Herbert Simon, el significado de &quot;saber&quot; ha pasado de poder recordar y repetir información a poder encontrarla y utilizarla (Simon, 1996). La cantidad abrumadora de
+র বিনিময়ে উক্ত সিকিউরিটিজ ও বন্ডসমূহ কিনে নেয়। এতে অর্থনীতিতে নগদ অর্থ সরবারহ বেড়ে যায়। অন্য দিকে কেন্দ্রীয় ব্যাংক যদি মনে করে অর্থনীতিতে নগদ অর্থ হ্রাস করা দরকার, তখন কেন্দ্রীয় ব্যাংক তার সদস্য ব্যাংকগুলোর কাছে নগদ অর্থের বিনিময়ে উক্ত সিকিউরিটিজ ও বন্ডসমূহ বিক্রি করে। এতে অর্থনীতিতে নগদ অর্থ সরবারহ হ্রাস পায়। সরকারী বিভিন্ন মেয়াদী সিকিউরিটিজ এবং বন্ডসমূহ কেনা-বেচার এই প্রক্রিয়াই খোলা বাজার | Similar to conventional open-market operations used to implement monetary policy, a central bank implements quantitative easing by buying financial assets from commercial banks and other financial institutions, thus raising the prices of those financial assets and lowering their yield, while simultaneously increasing the money supply. However, in contrast to normal policy, quantitative easing usually involves the purchase of riskier or longer-term assets (rather than short-term government bonds) of predetermined amounts at a large scale, over a pre-committed period of time.
 
-### test_query329 · negative_test_query329_00006 · PARTIAL
+### test_query1344 · negative_test_query1344_00005 · PARTIAL
 
-Windows 189208 / 1221374 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 5126 passage 7
+Windows 201400 / 1584398 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 18933 passage 10
 
-Digital literacy includes critical thinking and effective use
+Both describe a central bank buying securities to increase liquidity, while training focuses on quantitative easing and reserve effects.
 
 Evaluation | Training
 ---|---
-্ন লক্ষ্য অর্জনে সঠিকভাবে ব্যবহার করা যায়, এই ব্যাপারগুলিকে একত্রে তথ্য-সাক্ষরতা নাম দেওয়া হয়েছে। ডিজিটাল তথ্যনির্ভর বিশ্বে তথ্য সাক্ষরতা একটি মৌলিক মানবাধিকারে পরিণত হয়েছে। এই ধারণাটির সাথে চিরায়ত সাক্ষরতা, পরিগণকযন্ত্র (কম্পিউটার) সাক্ষরতা, গবেষণা দক্ষতা ও সমালোচনামূলক চিন্তার ক্ষমতার মতো ধারণাগুলির ঘনিষ্ঠ সম্পর্ক আছে। গণতান্ত্রিক, বহুমতভিত্তিক, সামাজিক অন্তর্ভুক্তিমূলক দেশ, জাতি ও সমাজ নির্মাণে | also defined the field as electracy. IML is a combination of information literacy and media literacy. The purpose of being information and media literate is to engage in a digital society; one needs to be able to understand, inquire, create, communicate and think critically. It is important to effectively access, organize, analyze, evaluate, and create messages in a variety of forms. The transformative nature of IML includes creative works and creating new knowledge; to publish and collaborate responsibly requires ethical, cultural and social understanding.
+খোলা বাজার কার্যক্রম: দেশের অর্থনীতিক অবস্থা বিবেচনা করে কেন্দ্রীয় ব্যাংক বা আর্থিক কর্তৃপক্ষ তার সদস্য ব্যাংকগুলোর সাথে সরকারী বিভিন্ন মেয়াদী সিকিউরিটিজ এবং বন্ডসমূহ কেনা-বেচা করে। কেন্দ্রীয় ব্যাংক যদি মনে করে অর্থনীতিতে বা অর্থবাজারে নগদ অর্থ সরবারহ বৃদ্ধি করা প্রয়োজন, তখন কেন্দ্রীয় ব্যাংক তার সদস্য ব্যাংকগুলোর কাছ থেকে নগদ অর্থের বিনিময়ে উক্ত সিকিউরিটিজ ও বন্ডসমূহ কিনে নেয়। এতে অর্থনীতিতে নগদ | A central bank enacts quantitative easing by purchasing, regardless of interest rates, a predetermined quantity of bonds or other financial assets on financial markets from private financial institutions. This action increases the excess reserves that banks hold. The goal of this policy is to ease financial conditions, increase market liquidity, and encourage private bank lending.
 
-### test_query33 · negative_test_query33_00000 · PARTIAL
+### test_query1344 · negative_test_query1344_00005 · PARTIAL
 
-Windows 185651 / 461713 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5025 passage 0
+Windows 201401 / 1584393 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 18933 passage 5
 
-Nearly verbatim bone definition and functions amid additions
+Both describe government bond sales and purchases for monetary policy, while training adds the liquidity trap and asset buying.
 
 Evaluation | Training
 ---|---
-হাড় হল একটি কঠিন অঙ্গ, যা মেরুদণ্ডী প্রাণীর কঙ্কাল তৈরি করে। হাড়গুলি দেহের বিভিন্ন অঙ্গকে সুরক্ষা দেয়, লোহিত এবং শ্বেত রক্তকণিকা তৈরি করে, খনিজ পদার্থ জমা রাখে, শরীরের কাঠামো তৈরি করে, এবং চলনে সহায়তা করে। দেহের হাড় বিভিন্ন আকারের হয় এবং এর একটি জটিল অভ্যন্তরীণ এবং বাহ্যিক কাঠামো থাকে। এগুলি হালকা হলেও শক্ত হয়, এবং একাধিক কাজ সম্পন্ন করে। | A bone is a rigid organ that constitutes part of the vertebral skeleton. Bones support and protect the various organs of the body, produce red and white blood cells, store minerals and also enable mobility as well as support for the body. Bone tissue is a type of dense connective tissue. Bones come in a variety of shapes and sizes and have a complex internal and external structure. They are lightweight yet strong and hard, and serve multiple functions. Mineralized osseous tissue, or bone tissue, is of two types, cortical and cancellous, and gives a bone rigidity and a coral-like three-dimensional internal structure. Other types of tissue found in bones include marrow, endosteum, periosteum, nerves, blood vessels and cartilage. Bone is an active tissue composed of different types of bone cells. Osteoblasts are involved in the creation and mineralisation of bone; osteocytes and osteoclasts are involved in the reabsorption of bone tissue. The mineralised matrix of bone tissue has an organic component mainly of collagen and an inorganic component of bone mineral made up of various
+র বিনিময়ে উক্ত সিকিউরিটিজ ও বন্ডসমূহ কিনে নেয়। এতে অর্থনীতিতে নগদ অর্থ সরবারহ বেড়ে যায়। অন্য দিকে কেন্দ্রীয় ব্যাংক যদি মনে করে অর্থনীতিতে নগদ অর্থ হ্রাস করা দরকার, তখন কেন্দ্রীয় ব্যাংক তার সদস্য ব্যাংকগুলোর কাছে নগদ অর্থের বিনিময়ে উক্ত সিকিউরিটিজ ও বন্ডসমূহ বিক্রি করে। এতে অর্থনীতিতে নগদ অর্থ সরবারহ হ্রাস পায়। সরকারী বিভিন্ন মেয়াদী সিকিউরিটিজ এবং বন্ডসমূহ কেনা-বেচার এই প্রক্রিয়াই খোলা বাজার | Standard central bank monetary policies are usually enacted by buying or selling government bonds on the open market to reach a desired target for the interbank interest rate. However, if a recession or depression continues even when a central bank has lowered interest rates targets to nearly zero, the central bank can no longer lower interest rates — a situation known as the liquidity trap. The central bank may then attempt to stimulate the economy by implementing quantitative easing, that is, by buying financial assets without reference to interest rates. This policy is sometimes described as a last resort to stimulate the economy.
 
-### test_query33 · negative_test_query33_00000 · PARTIAL
+### test_query1344 · negative_test_query1344_00006 · PARTIAL
 
-Windows 185651 / 539351 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12773 passage 3
+Windows 201403 / 539644 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12792 passage 7
 
-Skeleton provides protection support and movement
+Both describe central-bank issuance of paper notes and coins, while evaluation discusses supply increases and training mentions digital currencies.
 
 Evaluation | Training
 ---|---
-হাড় হল একটি কঠিন অঙ্গ, যা মেরুদণ্ডী প্রাণীর কঙ্কাল তৈরি করে। হাড়গুলি দেহের বিভিন্ন অঙ্গকে সুরক্ষা দেয়, লোহিত এবং শ্বেত রক্তকণিকা তৈরি করে, খনিজ পদার্থ জমা রাখে, শরীরের কাঠামো তৈরি করে, এবং চলনে সহায়তা করে। দেহের হাড় বিভিন্ন আকারের হয় এবং এর একটি জটিল অভ্যন্তরীণ এবং বাহ্যিক কাঠামো থাকে। এগুলি হালকা হলেও শক্ত হয়, এবং একাধিক কাজ সম্পন্ন করে। | functions. Together the bones in the body form the skeleton. They provide a frame to keep the body supported, and an attachment point for skeletal muscles, tendons, ligaments and joints, which function together to generate and transfer forces so that individual body parts or the whole body can be manipulated in three-dimensional space (the interaction between bone and muscle is studied in biomechanics). Bones protect internal organs, such as the skull protecting the brain or the ribs protecting the heart and lungs. Because of the way that bone is formed, bone has a high compressive strength of about 170 MPa (1800 kgf/cm²), poor tensile strength of 104–121 MPa, and a very low shear stress strength (51.6 MPa). This means that bone resists pushing(compressional) stress well, resist pulling(tensional) stress less well, but only poorly resists shear stress (such as due to torsional loads). While bone is essentially brittle, bone does have a significant degree of elasticity, contributed chiefly by collagen. The macroscopic yield strength of cancellous bone has been investigated
+ধাতব মুদ্রা ও কাগুজে মুদ্রা সরবারহ নিয়ন্ত্রণ: এক্ষেত্রেও দেশের অর্থনীতিক অবস্থা বিবেচনা করে কেন্দ্রীয় ব্যাংক বা আর্থিক কর্তৃপক্ষ ধাতব মুদ্রা ও কাগুজে মুদ্রা সরবারহ নিয়ন্ত্রণ করে। কেন্দ্রীয় ব্যাংক যদি মনে করে অর্থনীতিতে নগদ অর্থ সরবারহ বৃদ্ধি করা দরকার, তখন কেন্দ্রীয় ব্যাংক নতুন ধাতব ও কাগুজে মুদ্রা মুদ্রণ ও বাণিজ্যিক ব্যাংকের মাধ্যমে অর্থনীতিতে সরবারহ করে। এতে বাজারে নগদ অর্থ সরবারহ বেড়ে যায়। অন্য | ssuance).● TED Video: ● Corresponding written article: Currency may be Internet-based and digital, for instance, Bitcoin and not tied to any specific country, or the IMF&#x27;s SDR that is based on a basket of currencies (and assets held). Control and production In most cases, a central bank has a monopoly right to issue of coins and banknotes (fiat money) for its own area of circulation (a country or group of countries); it regulates the production of currency by banks (credit) through monetary policy.
 
-### test_query33 · negative_test_query33_00000 · PARTIAL
+### test_query1344 · negative_test_query1344_00006 · PARTIAL
 
-Windows 185651 / 973755 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 2871 passage 6
+Windows 201403 / 387152 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 237 passage 2
 
-Bone marrow produces blood and bones protect organs
+Both connect central banks with control of the money supply, while giving different instruments.
 
 Evaluation | Training
 ---|---
-হাড় হল একটি কঠিন অঙ্গ, যা মেরুদণ্ডী প্রাণীর কঙ্কাল তৈরি করে। হাড়গুলি দেহের বিভিন্ন অঙ্গকে সুরক্ষা দেয়, লোহিত এবং শ্বেত রক্তকণিকা তৈরি করে, খনিজ পদার্থ জমা রাখে, শরীরের কাঠামো তৈরি করে, এবং চলনে সহায়তা করে। দেহের হাড় বিভিন্ন আকারের হয় এবং এর একটি জটিল অভ্যন্তরীণ এবং বাহ্যিক কাঠামো থাকে। এগুলি হালকা হলেও শক্ত হয়, এবং একাধিক কাজ সম্পন্ন করে। | contiennent de la moelle . À l’intérieur de la moelle, des millions de cellules sanguines sont fabriquées tous les jours. Certains os ont pour rôle de protéger des organes importants : - Le crâne protège le cerveau . - La cage thoracique protège le cœur, les poumons . Quelques informations à connaître : - L’os le plus long s’appelle le fémur , c’est celui d Pour consulter la fiche en entier, inscris-toi gratuitement sur Cours.fr, tu pourras accéder à toutes les fiches de cours dans toutes les matières.
+ধাতব মুদ্রা ও কাগুজে মুদ্রা সরবারহ নিয়ন্ত্রণ: এক্ষেত্রেও দেশের অর্থনীতিক অবস্থা বিবেচনা করে কেন্দ্রীয় ব্যাংক বা আর্থিক কর্তৃপক্ষ ধাতব মুদ্রা ও কাগুজে মুদ্রা সরবারহ নিয়ন্ত্রণ করে। কেন্দ্রীয় ব্যাংক যদি মনে করে অর্থনীতিতে নগদ অর্থ সরবারহ বৃদ্ধি করা দরকার, তখন কেন্দ্রীয় ব্যাংক নতুন ধাতব ও কাগুজে মুদ্রা মুদ্রণ ও বাণিজ্যিক ব্যাংকের মাধ্যমে অর্থনীতিতে সরবারহ করে। এতে বাজারে নগদ অর্থ সরবারহ বেড়ে যায়। অন্য | Monetary policy concerns the actions of a central bank or other regulatory authorities that determine the size and rate of growth of the money supply. For example, in the United States, the Federal Reserve is in charge of monetary policy, and implements it primarily by performing operations that influence short - term interest rates.
 
-### test_query33 · negative_test_query33_00000 · PARTIAL
+### test_query1344 · negative_test_query1344_00007 · PARTIAL
 
-Windows 185651 / 539356 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12773 passage 5
+Windows 201405 / 425216 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 519 passage 1
 
-Bones form skeleton supporting body and motion
+Both define the bank rate as the central-bank lending rate to commercial banks, while training discusses Indian repo rates and related details.
 
 Evaluation | Training
 ---|---
-হাড় হল একটি কঠিন অঙ্গ, যা মেরুদণ্ডী প্রাণীর কঙ্কাল তৈরি করে। হাড়গুলি দেহের বিভিন্ন অঙ্গকে সুরক্ষা দেয়, লোহিত এবং শ্বেত রক্তকণিকা তৈরি করে, খনিজ পদার্থ জমা রাখে, শরীরের কাঠামো তৈরি করে, এবং চলনে সহায়তা করে। দেহের হাড় বিভিন্ন আকারের হয় এবং এর একটি জটিল অভ্যন্তরীণ এবং বাহ্যিক কাঠামো থাকে। এগুলি হালকা হলেও শক্ত হয়, এবং একাধিক কাজ সম্পন্ন করে। | ne up along the walls of these channels and begin depositing concentric lamellae of matrix, while osteoclasts dissolve the temporarily calcified cartilage. Function Bones have a variety of functions: Mechanical Bones serve a variety of mechanical functions. Together the bones in the body form the skeleton. They provide a frame to keep the body supported, and an attachment point for skeletal muscles, tendons, ligaments and joints, which function together to generate and transfer forces so that individual body
+ব্যাংক হার পরিবর্তন: কেন্দ্রীয় ব্যাংক যে হারে তফসিলীভুক্ত বাণিজ্যিক ব্যাংকসমূহকে ঋণ প্রদান করে তাই ব্যাংক হার নামে পরিচিত। কেন্দ্রীয় ব্যাংক যদি মনে করে অর্থনীতিতে বা অর্থবাজারে অর্থ সরবারহ বৃদ্ধি করা দরকার, তখন ব্যাংক হার কমিয়ে দেয়। আবার যদি মনে করে অর্থনীতিতে অর্থ সরবারহ কমানো দরকার, তখন ব্যাংক হার বাড়িয়ে দেয়। | Bank rate in India is determined by Reserve Bank of India (RBI). It is the rate at which RBI gives loan to commercial banks with collateral (RBI act 1934 sec. 49) The RBI also provides short term loans to its clients (keeping collateral) which is called the repo rate. RBI revises this rate periodically. However, there is no predetermined schedule. The repo rates are changed re-actively depending on the economy. Like other countries, repo rates affect the money flow into the nation&#x27;s economy and affect the inflation and commercial banks&#x27; lending or interest rate The Indian bank rate is 6.25%, which is same as the rate for Marginal Standing Facility (MSF)
 
-### test_query33 · negative_test_query33_00001 · PARTIAL
+### test_query1345 · negative_test_query1345_00001 · PARTIAL
 
-Windows 185652 / 461713 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5025 passage 0
+Windows 201408 / 387680 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 303 passage 15
 
-Dense matrix structure and remodeling cell functions match
+Both describe the Frankish victory at Tours in 732, while evaluation emphasizes cavalry and training emphasizes its aftermath.
 
 Evaluation | Training
 ---|---
-অস্থি কলা (অসেয়াস কলা) হল একটি শক্ত কলা, এক ধরনের ঘন যোজক কলা। অভ্যন্তরীণভাবে এটির একটি মৌচাকের মতো ছাঁচ রয়েছে, যা হাড়কে কাঠিন্য দেয়। অস্থি কলাগুলি বিভিন্ন ধরনের অস্থি কোষ দিয়ে গঠিত। অস্টিওব্লাস্ট এবং অস্টিওসাইট গুলি হাড়ের গঠন করে এবং হাড়ের খনিজায়ন ঘটায়; অস্টিওক্ল্যাস্ট গুলি অস্থি কলার পুনঃস্থাপনের (অস্টিওক্ল্যাস্টগুলি অস্থি কলাগুলি ভেঙে দেয় এবং খনিজগুলি মুক্ত করে, যার ফলে অস্থি কলা থেকে রক্তে | A bone is a rigid organ that constitutes part of the vertebral skeleton. Bones support and protect the various organs of the body, produce red and white blood cells, store minerals and also enable mobility as well as support for the body. Bone tissue is a type of dense connective tissue. Bones come in a variety of shapes and sizes and have a complex internal and external structure. They are lightweight yet strong and hard, and serve multiple functions. Mineralized osseous tissue, or bone tissue, is of two types, cortical and cancellous, and gives a bone rigidity and a coral-like three-dimensional internal structure. Other types of tissue found in bones include marrow, endosteum, periosteum, nerves, blood vessels and cartilage. Bone is an active tissue composed of different types of bone cells. Osteoblasts are involved in the creation and mineralisation of bone; osteocytes and osteoclasts are involved in the reabsorption of bone tissue. The mineralised matrix of bone tissue has an organic component mainly of collagen and an inorganic component of bone mineral made up of various
+দ্ধ করার পরিবর্তে ঘোড়ায় চড়ে যুদ্ধ করত। যখন ফ্রাঙ্কিশ শাসক চার্লস মার্টেলের বাহিনী ৭৩২ সালে তুরের যুদ্ধে উমাইয়া আরবকে পরাজিত করে, তখনও ফ্রাঙ্কিশ বাহিনী বেশিরভাগ পদাতিক সৈন্য ছিল। যারা যুদ্ধে ঘোড়া ব্যবহার করেছিল, তাদেরও যুদ্ধের সময় ঘোড়া থেকে নামতে হত। | at the Battle of Tours in 732 led to the reconquest of southern France by the Franks, but the main reason for the halt of Islamic growth in Europe was the overthrow of the Umayyad Caliphate and its replacement by the Abbasid Caliphate.
 
-### test_query33 · negative_test_query33_00001 · PARTIAL
+### test_query1345 · negative_test_query1345_00004 · PARTIAL
 
-Windows 185652 / 539367 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12773 passage 14
+Windows 201415 / 850237 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 13159 passage 12
 
-Osteoblast formation and osteoclast breakdown release minerals
+Both identify the tenth-century institution and describe fiefs and provisions, while training adds tenure terms and knight ranks.
 
 Evaluation | Training
 ---|---
-অস্থি কলা (অসেয়াস কলা) হল একটি শক্ত কলা, এক ধরনের ঘন যোজক কলা। অভ্যন্তরীণভাবে এটির একটি মৌচাকের মতো ছাঁচ রয়েছে, যা হাড়কে কাঠিন্য দেয়। অস্থি কলাগুলি বিভিন্ন ধরনের অস্থি কোষ দিয়ে গঠিত। অস্টিওব্লাস্ট এবং অস্টিওসাইট গুলি হাড়ের গঠন করে এবং হাড়ের খনিজায়ন ঘটায়; অস্টিওক্ল্যাস্ট গুলি অস্থি কলার পুনঃস্থাপনের (অস্টিওক্ল্যাস্টগুলি অস্থি কলাগুলি ভেঙে দেয় এবং খনিজগুলি মুক্ত করে, যার ফলে অস্থি কলা থেকে রক্তে | osteocytes probably for the purposes of communication. &#42; Osteoclasts are the cells responsible for bone resorption, thus they break down bone. New bone is then formed by the osteoblasts. Bone is constantly remodelled by the resorption of osteoclasts and created by osteoblasts. Osteoclasts are large cells with multiple nuclei located on bone surfaces in what are called Howship&#x27;s lacunae (or resorption pits). These lacunae are the result of surrounding bone tissue that has been reabsorbed. Because the osteoclasts are derived from a monocyte stem-cell lineage, they are equipped with phagocytic-like mechanisms similar to circulating macrophages. Osteoclasts mature and/or migrate to discrete bone surfaces. Upon arrival, active enzymes, such as tartrate resistant acid phosphatase, are secreted against the mineral substrate. The reabsorption of bone by osteoclasts also plays a role in calcium homeostasis. Extracellular Bones consist of living cells embedded in a mineralized organic matrix. This matrix consists of organic components, mainly collagen – &quot;organic&quot; referring to materials
+১০ম শতাব্দীতে নাইট বিষয়ক প্রতিষ্ঠানগুলো পরিচিতি লাভ করতে থাকে। নাইট উপাধি দিয়ে মূলত সেনাদের বুঝানো হত, এবং অভিজাত শ্রেণীর লোকজন, যেমন জমিদারদের উচ্চতর পদক্রম ছিল। অভিজাতগণ সামন্তদের বিশ্বস্ততা, প্রতিরক্ষা ও সেবার জন্য জমির রাজস্বের অংশ প্রদান করতেন। এছাড়া অভিজাতগণ নাইটদের তাদের প্রয়োজনীয় উপকরণ, খাদ্য, বর্ম, অস্ত্র, ঘোড়া ও অর্থ প্রদান করতেন। রাজস্ব গ্রহণের মেয়াদ অনুযায়ী নাইটদের কোন জমির উপর আধিপত্য | The institution of knights was already well - established by the 10th century. While the knight was essentially a title denoting a military office, the term could also be used for positions of higher nobility such as landholders. The higher nobles grant the vassals their portions of land (fiefs) in return for their loyalty, protection, and service. The nobles also provided their knights with necessities, such as lodging, food, armour, weapons, horses, and money. The knight generally held his lands by military tenure which was measured through military service that usually lasted 40 days a year. The military service was the quid pro quo for each knight&#x27;s fief. Vassals and lords could maintain any number of knights, although knights with more military experience were those most sought after. Thus, all petty nobles intending to become prosperous knights needed a great deal of military experience. A knight fighting under another&#x27;s banner was called a knight bachelor while a knight fighting under his own banner was a knight banneret.
 
-### test_query33 · negative_test_query33_00001 · PARTIAL
+### test_query1345 · negative_test_query1345_00004 · PARTIAL
 
-Windows 185652 / 539362 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12773 passage 9
+Windows 201416 / 850237 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 13159 passage 12
 
-Osteoblast mineralization and osteoclast resorption shared
+Both describe military service for land, experience preferences and knight bachelor, with differing length of tenure and added context.
 
 Evaluation | Training
 ---|---
-অস্থি কলা (অসেয়াস কলা) হল একটি শক্ত কলা, এক ধরনের ঘন যোজক কলা। অভ্যন্তরীণভাবে এটির একটি মৌচাকের মতো ছাঁচ রয়েছে, যা হাড়কে কাঠিন্য দেয়। অস্থি কলাগুলি বিভিন্ন ধরনের অস্থি কোষ দিয়ে গঠিত। অস্টিওব্লাস্ট এবং অস্টিওসাইট গুলি হাড়ের গঠন করে এবং হাড়ের খনিজায়ন ঘটায়; অস্টিওক্ল্যাস্ট গুলি অস্থি কলার পুনঃস্থাপনের (অস্টিওক্ল্যাস্টগুলি অস্থি কলাগুলি ভেঙে দেয় এবং খনিজগুলি মুক্ত করে, যার ফলে অস্থি কলা থেকে রক্তে | are involved in the creation and mineralization of bone tissue, osteocytes, and osteoclasts, which are involved in the reabsorption of bone tissue. Osteoblasts and osteocytes are derived from osteoprogenitor cells, but osteoclasts are derived from the same cells that differentiate to form macrophages and monocytes. Within the marrow of the bone there are also hematopoietic stem cells. These cells give rise to other cells, including white blood cells, red blood cells,
+করতেন। রাজস্ব গ্রহণের মেয়াদ অনুযায়ী নাইটদের কোন জমির উপর আধিপত্য থাকত, যা তার কর্মজীবনের সম্পূর্ণ সময় থাকত। প্রত্যেক নাইট জমির পরিবর্তে তার সেবা প্রদান করতেন। সামন্ত ও জমিদারদের বহু সংখ্যক নাইট থাকতে পারত, তবে অধিক অভিজ্ঞতা লব্ধ নাইটই সকলের প্রথম পছন্দ ছিল। ফলে, সকল নিম্ন শ্রেণীর অভিজাতদেরই সফল নাইট হওয়ার জন্য সেনাবাহিনীর অভিজ্ঞতা প্রয়োজন হতো। অপর একজন নাইটের অধীনে যুদ্ধ করা নাইটকে বলা হতো নাইট ব্যাচেলর | The institution of knights was already well - established by the 10th century. While the knight was essentially a title denoting a military office, the term could also be used for positions of higher nobility such as landholders. The higher nobles grant the vassals their portions of land (fiefs) in return for their loyalty, protection, and service. The nobles also provided their knights with necessities, such as lodging, food, armour, weapons, horses, and money. The knight generally held his lands by military tenure which was measured through military service that usually lasted 40 days a year. The military service was the quid pro quo for each knight&#x27;s fief. Vassals and lords could maintain any number of knights, although knights with more military experience were those most sought after. Thus, all petty nobles intending to become prosperous knights needed a great deal of military experience. A knight fighting under another&#x27;s banner was called a knight bachelor while a knight fighting under his own banner was a knight banneret.
 
-### test_query33 · negative_test_query33_00002 · PARTIAL
+### test_query1345 · negative_test_query1345_00004 · PARTIAL
 
-Windows 185654 / 461713 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5025 passage 0
+Windows 201415 / 644768 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 3242 passage 7
 
-Cortical cancellous types and marrow structures match
+Both discuss the rising military role of knights and landholder incentives, while each details different social consequences and obligations.
 
 Evaluation | Training
 ---|---
-প্রধানত কোলাজেনের (এক ধরনের প্রোটিন) একটি জৈব উপাদান রয়েছে যার নাম ওসেইন এবং বিভিন্ন লবণের সমন্বয়ে গঠিত হাড়ের খনিজর একটি অজৈব উপাদান আছে। অস্থি কলা হল দুই প্রকারের খনিজযুক্ত কলা, সেগুলি হল কর্টিকাল অস্থি এবং ক্যান্সেলাস অস্থি। হাড়ের অন্য ধরনের কলাগুলির মধ্যে রয়েছে অস্থি মজ্জা, এন্ডোস্টিয়াম, পেরিওস্টিয়াম, স্নায়ু, রক্তনালী ও তরুণাস্থি। | A bone is a rigid organ that constitutes part of the vertebral skeleton. Bones support and protect the various organs of the body, produce red and white blood cells, store minerals and also enable mobility as well as support for the body. Bone tissue is a type of dense connective tissue. Bones come in a variety of shapes and sizes and have a complex internal and external structure. They are lightweight yet strong and hard, and serve multiple functions. Mineralized osseous tissue, or bone tissue, is of two types, cortical and cancellous, and gives a bone rigidity and a coral-like three-dimensional internal structure. Other types of tissue found in bones include marrow, endosteum, periosteum, nerves, blood vessels and cartilage. Bone is an active tissue composed of different types of bone cells. Osteoblasts are involved in the creation and mineralisation of bone; osteocytes and osteoclasts are involved in the reabsorption of bone tissue. The mineralised matrix of bone tissue has an organic component mainly of collagen and an inorganic component of bone mineral made up of various
+১০ম শতাব্দীতে নাইট বিষয়ক প্রতিষ্ঠানগুলো পরিচিতি লাভ করতে থাকে। নাইট উপাধি দিয়ে মূলত সেনাদের বুঝানো হত, এবং অভিজাত শ্রেণীর লোকজন, যেমন জমিদারদের উচ্চতর পদক্রম ছিল। অভিজাতগণ সামন্তদের বিশ্বস্ততা, প্রতিরক্ষা ও সেবার জন্য জমির রাজস্বের অংশ প্রদান করতেন। এছাড়া অভিজাতগণ নাইটদের তাদের প্রয়োজনীয় উপকরণ, খাদ্য, বর্ম, অস্ত্র, ঘোড়া ও অর্থ প্রদান করতেন। রাজস্ব গ্রহণের মেয়াদ অনুযায়ী নাইটদের কোন জমির উপর আধিপত্য | 立。这意味着专业战士的重要性上升，因此领主努力通过物质利益和誓言使他们臣服于自己的服务。只要骑士拥有自己的土地，他们就免除了禁规的赋税和服务义务，并且在一定程度上还收到了“礼物”（最初是可以撤销的）。同时，农民成功抵抗领主权力的可能性下降了。即使许多继续生活在堡主家中的骑士过着相当悲惨的生活，几乎没有除了他们的马、剑、长矛和盔甲之外的私有财产，但他们在这个好战的时代就已经在战斗中比农民和市民更胜一筹，因此成为了领主。社会的中间阶层，用一个不合时宜的说法，趋向于一分为二：大多数人的地位下降，而武装士兵的地位上升。当然，我们在这里讨论的是男性；封建社会在结构上总是男性化的。 这个阶层发展了其特定的行为规范和集体传记。通过传播关于高贵、勇敢和虔诚的骑士的故事，即使是坐在马上手持武器的最可怜的家伙也可以视自己为这些英雄的后代。骑士文
 
-### test_query33 · negative_test_query33_00002 · PARTIAL
+### test_query1346 · negative_test_query1346_00001 · PARTIAL
 
-Windows 185654 / 539368 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12773 passage 14
+Windows 201423 / 837094 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 12889 passage 10
 
-Collagen organic matrix and inorganic mineral salts
+Both define domestic poultry by utility and name common meat and egg birds, while training adds more species and usage.
 
 Evaluation | Training
 ---|---
-প্রধানত কোলাজেনের (এক ধরনের প্রোটিন) একটি জৈব উপাদান রয়েছে যার নাম ওসেইন এবং বিভিন্ন লবণের সমন্বয়ে গঠিত হাড়ের খনিজর একটি অজৈব উপাদান আছে। অস্থি কলা হল দুই প্রকারের খনিজযুক্ত কলা, সেগুলি হল কর্টিকাল অস্থি এবং ক্যান্সেলাস অস্থি। হাড়ের অন্য ধরনের কলাগুলির মধ্যে রয়েছে অস্থি মজ্জা, এন্ডোস্টিয়াম, পেরিওস্টিয়াম, স্নায়ু, রক্তনালী ও তরুণাস্থি। | acellular Bones consist of living cells embedded in a mineralized organic matrix. This matrix consists of organic components, mainly collagen – &quot;organic&quot; referring to materials produced as a result of the human body – and inorganic components, primarily hydroxyapatite and other salts of calcium and phosphate. Above 30% of the acellular part of bone consists of the organic components, and 70% of salts. The strands of collagen give bone its tensile strength, and the interspersed crystals of
+&quot;পোল্ট্রি&quot; শব্দটি দ্বারা সবধরনের পোষ্য প্রাণীকে বুঝায় যেগুলোকে প্রয়োজনে বড় করা হয় ও পালা হয়, কিন্তু পোল্ট্রি বলতে খাঁচার পাখিকে বুঝানো হয়না যেমন টিয়া পাখি, ময়না। &quot;পোল্ট্রি&quot; কে বলা যায় একধরনের পোষ্য গেলোয়ানোসেরা, যাদের মাঝে রয়েছে মুগরী, টার্কি, হাঁস, যাদেরকে মাংস ও ডিমের জন্য পালা হয়। | &quot;Poultry&quot; is a term used for any kind of domesticated bird, captive-raised for its utility, and traditionally the word has been used to refer to wildfowl (Galliformes) and waterfowl (Anseriformes). &quot;Poultry&quot; can be defined as domestic fowls, including chickens, turkeys, geese and ducks, raised for the production of meat or eggs and the word is also used for the flesh of these birds used as food. The Encyclopædia Britannica lists the same bird groups but also includes guinea fowl and squabs (young pigeons). In R. D. Crawford&#x27;s Poultry breeding and genetics, squabs are omitted but Japanese quail and common pheasant are added to the list, the latter frequently being bred in captivity and released into the wild. In his 1848 classic book on poultry, Ornamental and Domestic Poultry: Their History, and Management, Edmund Dixon included chapters on the peafowl, guinea fowl, mute swan, turkey, various types of geese, the muscovy duck, other ducks and all types of chickens including bantams. In colloquial speech, the term &quot;fowl&quot; is often used near-synonymously with &quot;domesticated chicken&quot;
 
-### test_query33 · negative_test_query33_00002 · PARTIAL
+### test_query1346 · negative_test_query1346_00001 · PARTIAL
 
-Windows 185654 / 461715 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5025 passage 1
+Windows 201423 / 837095 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 12889 passage 10
 
-Collagen and inorganic mineral salts in matrix
+Both discuss domestic birds and poultry terminology, while training emphasizes fowl and game distinctions.
 
 Evaluation | Training
 ---|---
-প্রধানত কোলাজেনের (এক ধরনের প্রোটিন) একটি জৈব উপাদান রয়েছে যার নাম ওসেইন এবং বিভিন্ন লবণের সমন্বয়ে গঠিত হাড়ের খনিজর একটি অজৈব উপাদান আছে। অস্থি কলা হল দুই প্রকারের খনিজযুক্ত কলা, সেগুলি হল কর্টিকাল অস্থি এবং ক্যান্সেলাস অস্থি। হাড়ের অন্য ধরনের কলাগুলির মধ্যে রয়েছে অস্থি মজ্জা, এন্ডোস্টিয়াম, পেরিওস্টিয়াম, স্নায়ু, রক্তনালী ও তরুণাস্থি। | of bone tissue has an organic component mainly of collagen and an inorganic component of bone mineral made up of various salts. In the human body at birth, there are over 270 bones, but many of these fuse together during development, leaving a total of 206 separate bones in the adult, not counting numerous small sesamoid bones. The largest bone in the body is the thigh-bone (femur) and the smallest is the stapes in the middle ear. Structure Bone is not a uniformly solid material, but is mostly a matrix. The primary tissue of bone, bone tissue (osseous tissue), is relatively hard and lightweight. Its matrix is mostly made up of a composite material incorporating the inorganic mineral calcium phosphate in the chemical arrangement termed calcium hydroxylapatite (this is the bone mineral that gives bones their rigidity) and collagen, an elastic protein which improves fracture resistance. Bone is formed by the hardening of this matrix around entrapped cells. When these cells become entrapped from osteoblasts they become osteocytes. Layered structure Cortical bone The hard
+&quot;পোল্ট্রি&quot; শব্দটি দ্বারা সবধরনের পোষ্য প্রাণীকে বুঝায় যেগুলোকে প্রয়োজনে বড় করা হয় ও পালা হয়, কিন্তু পোল্ট্রি বলতে খাঁচার পাখিকে বুঝানো হয়না যেমন টিয়া পাখি, ময়না। &quot;পোল্ট্রি&quot; কে বলা যায় একধরনের পোষ্য গেলোয়ানোসেরা, যাদের মাঝে রয়েছে মুগরী, টার্কি, হাঁস, যাদেরকে মাংস ও ডিমের জন্য পালা হয়। | geese, the muscovy duck, other ducks and all types of chickens including bantams. In colloquial speech, the term &quot;fowl&quot; is often used near-synonymously with &quot;domesticated chicken&quot; (Gallus gallus), or with &quot;poultry&quot; or even just &quot;bird&quot;, and many languages do not distinguish between &quot;poultry&quot; and &quot;fowl&quot;. Both words are also used for the flesh of these birds. Poultry can be distinguished from &quot;game&quot;, defined as wild birds or mammals hunted for food or sport, a word also used to describe the flesh of these when eaten.
 
-### test_query33 · negative_test_query33_00002 · PARTIAL
+### test_query1346 · negative_test_query1346_00003 · PARTIAL
 
-Windows 185654 / 539349 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12773 passage 2
+Windows 201427 / 501078 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 7838 passage 1
 
-Bone matrix composed of collagen and mineral salts
+Both describe a contest between two cocks and 6000 years of history, while giving different geographic and documentation details.
 
 Evaluation | Training
 ---|---
-প্রধানত কোলাজেনের (এক ধরনের প্রোটিন) একটি জৈব উপাদান রয়েছে যার নাম ওসেইন এবং বিভিন্ন লবণের সমন্বয়ে গঠিত হাড়ের খনিজর একটি অজৈব উপাদান আছে। অস্থি কলা হল দুই প্রকারের খনিজযুক্ত কলা, সেগুলি হল কর্টিকাল অস্থি এবং ক্যান্সেলাস অস্থি। হাড়ের অন্য ধরনের কলাগুলির মধ্যে রয়েছে অস্থি মজ্জা, এন্ডোস্টিয়াম, পেরিওস্টিয়াম, স্নায়ু, রক্তনালী ও তরুণাস্থি। | ite and other salts of calcium and phosphate. Above 30% of the acellular part of bone consists of the organic components, and 70% of salts. The strands of collagen give bone its tensile strength, and the interspersed crystals of hydroxyapatite give bone its compressional strength. These effects are synergistic. The inorganic composition of bone (bone mineral) is primarily formed from salts of calcium and phosphate, the major salt being hydroxyapatite (Ca10(PO4)6(OH)2). The exact composition of the matrix may change over time and with nutrition, with the ratio of calcium to phosphate varying between 1.3 and 2.0 (per weight), and trace minerals such as magnesium, sodium, potassium and carbonate also being found. The organic part of matrix is mainly composed of Type I collagen. Collagen composes 90–95% of the organic matrix, with remainder of the matrix being a homogenous liquid called ground substance consisting of proteoglycans such as hyaluronic acid and chondroitin sulfate. Collagen consists of strands of repeating units, which give bone tensile strength, and are arranged in an
+মোরগ লড়াই হলো পৃথিবীর সবচেয়ে পুরনো দর্শকদের খেলা যেটির উৎপত্তি হয়েছে ৬,০০০বছর পূর্বে পার্সিয়াতে। দুইজন পুরুষকে (মোরগ) লড়াই করার জন্য পাঠানো হয়, আর তারা ততক্ষন পর্যন্ত লড়াই করবে যতক্ষন পর্যন্ত অন্য মোরগ আহত বা মারা না যায়। এই খেলাটি প্রাচীন ভারত, চীন, গ্রীক এবং রোমানদের ঐতিহ্যের অংশ হয়ে গিয়েছে। প্রাণীদের প্রতি নিশংসতার জন্য বর্তমানে কয়েকটি দেশে এই খেলাকে নিষিদ্ধ করা হয়েছে। | A cockfight is a blood sport between two cocks, or gamecocks, held in a ring called a cockpit. The history of raising fowl for fighting goes back 6,000 years. The first documented use of the &quot;word&quot; gamecock, denoting use of the cock as to a &quot;game&quot;, a sport, pastime or entertainment, was recorded in 1634, after the term &quot;cock of the game&quot; used by George Wilson, in the earliest known book on the sport of cockfighting in &quot;The Commendation of Cocks and Cock Fighting&quot; in 1607. But it was during Magellan&#x27;s voyage of discovery of the Philippines in 1521 when modern cockfighting was first witnessed and documented by Antonio Pigafetta, Magellan&#x27;s chronicler, in the kingdom of Taytay.
 
-### test_query33 · negative_test_query33_00003 · PARTIAL
+### test_query1346 · negative_test_query1346_00005 · PARTIAL
 
-Windows 185655 / 461715 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5025 passage 1
+Windows 201429 / 837092 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 12889 passage 9
 
-Bone fusion and largest smallest bones match
+Both describe domestic geese&#x27;s size, diet, memory and Chinese geese&#x27;s eggs and guarding, while training adds meat and down uses.
 
 Evaluation | Training
 ---|---
-জন্মের সময় মানবদেহে ৩০০ টিরও বেশি হাড় থাকে, তবে এইগুলির মধ্যে অনেকগুলি বিকাশের সময় একসঙ্গে যুক্ত হয়ে যায়, এর ফলে প্রাপ্তবয়স্কদের দেহে, অসংখ্য ছোট সিসাময়েড অস্থি বাদ দিয়ে মোট ২১২ টি পৃথক হাড় থাকে। দেহের বৃহত্তম হাড় হল ঊর্বস্থি (ফিমার) বা উরুর হাড়, এবং সবচেয়ে ছোটটি হল মধ্যকর্ণের স্টেপিস। | of bone tissue has an organic component mainly of collagen and an inorganic component of bone mineral made up of various salts. In the human body at birth, there are over 270 bones, but many of these fuse together during development, leaving a total of 206 separate bones in the adult, not counting numerous small sesamoid bones. The largest bone in the body is the thigh-bone (femur) and the smallest is the stapes in the middle ear. Structure Bone is not a uniformly solid material, but is mostly a matrix. The primary tissue of bone, bone tissue (osseous tissue), is relatively hard and lightweight. Its matrix is mostly made up of a composite material incorporating the inorganic mineral calcium phosphate in the chemical arrangement termed calcium hydroxylapatite (this is the bone mineral that gives bones their rigidity) and collagen, an elastic protein which improves fracture resistance. Bone is formed by the hardening of this matrix around entrapped cells. When these cells become entrapped from osteoblasts they become osteocytes. Layered structure Cortical bone The hard
+গৃহপালিত রাজহাঁসগুলো বন্য রাজহাঁস থেকে অনেক বেশি বড় হয়ে থাকে ও মোটা গলা থাকে। চীনা রাজহাঁসকে ডিম উৎপাদনের জন্য পালন করা হয়। তারা সাধারণত ঘাস খেয়ে থাকে। তাদের স্মৃতিশক্তি প্রখর এবং তাদেরকে বহু দূরে ঘুরতে যেতে দেয়া যায়, কারণ তারা সন্ধ্যা হওয়ার পূর্বেই ঘরে ফিরে আসতে পারে। চীনা রাজহাঁসগুলো অন্যান্য রাজহাঁস থেকে বেশি আগ্রাসী হয় ও প্রচুর শব্দ করে, যার কারণে অপরিচিত লোকের আগমন বুঝতে এটিকে ব্যবহার করা হয়। | Domestic geese are much larger than their wild counterparts and tend to have thick necks, an upright posture, and large bodies with broad rear ends. The greylag-derived birds are large and fleshy and used for meat, while the Chinese geese have smaller frames and are mainly used for egg production. The fine down of both is valued for use in pillows and padded garments. They forage on grass and weeds, supplementing this with small invertebrates, and one of the attractions of rearing geese is their ability to grow and thrive on a grass-based system. They are very gregarious and have good memories and can be allowed to roam widely in the knowledge that they will return home by dusk. The Chinese goose is more aggressive and noisy than other geese and can be used as a guard animal to warn of intruders. The flesh of meat geese is dark-coloured and high in protein, but they deposit fat subcutaneously, although this fat contains mostly monounsaturated fatty acids. The birds are killed either around 10 or about 24 weeks. Between these ages, problems with dressing the carcase occur because of
 
-### test_query33 · negative_test_query33_00004 · PARTIAL
+### test_query1346 · negative_test_query1346_00005 · PARTIAL
 
-Windows 185656 / 461713 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5025 passage 0
+Windows 201430 / 837092 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 12889 passage 9
 
-Lightweight hard bone structure and specialized remodeling shared
+Both describe Chinese geese guarding, dark high-protein meat and slaughter ages, while training covers other breeds and uses.
 
 Evaluation | Training
 ---|---
-হাড় সব জায়গায় একরকম কঠিন হয়না, তবে একটি নমনীয় খাঁচা (প্রায় ৩০%) এবং আবদ্ধ খনিজ (প্রায় ৭০%) নিয়ে গঠিত, যা জটিলভাবে বোনা এবং অন্তহীনভাবে বিশেষায়িত হাড়ের কোষগুলির একটি বিভাগ দ্বারা পুনঃনির্মিত হয়। তাদের অনন্য সৃষ্টি এবং নকশা, হালকা ওজন সত্ত্বেও হাড়কে তুলনামূলকভাবে কঠিন এবং শক্তিশালী করে তোলে। | A bone is a rigid organ that constitutes part of the vertebral skeleton. Bones support and protect the various organs of the body, produce red and white blood cells, store minerals and also enable mobility as well as support for the body. Bone tissue is a type of dense connective tissue. Bones come in a variety of shapes and sizes and have a complex internal and external structure. They are lightweight yet strong and hard, and serve multiple functions. Mineralized osseous tissue, or bone tissue, is of two types, cortical and cancellous, and gives a bone rigidity and a coral-like three-dimensional internal structure. Other types of tissue found in bones include marrow, endosteum, periosteum, nerves, blood vessels and cartilage. Bone is an active tissue composed of different types of bone cells. Osteoblasts are involved in the creation and mineralisation of bone; osteocytes and osteoclasts are involved in the reabsorption of bone tissue. The mineralised matrix of bone tissue has an organic component mainly of collagen and an inorganic component of bone mineral made up of various
+র শব্দ করে, যার কারণে অপরিচিত লোকের আগমন বুঝতে এটিকে ব্যবহার করা হয়। রাজহাঁসের মাংসের টুকরো ঘাঢ় রঙের হয়ে থাকে যাতে প্রচুর পরিমাণে আমিষ বিদ্যমান। এই পাখিগুলোকে ১০ থেকে ২৪ সপ্তাহের মাঝে মেরে ফেলা হয়। | Domestic geese are much larger than their wild counterparts and tend to have thick necks, an upright posture, and large bodies with broad rear ends. The greylag-derived birds are large and fleshy and used for meat, while the Chinese geese have smaller frames and are mainly used for egg production. The fine down of both is valued for use in pillows and padded garments. They forage on grass and weeds, supplementing this with small invertebrates, and one of the attractions of rearing geese is their ability to grow and thrive on a grass-based system. They are very gregarious and have good memories and can be allowed to roam widely in the knowledge that they will return home by dusk. The Chinese goose is more aggressive and noisy than other geese and can be used as a guard animal to warn of intruders. The flesh of meat geese is dark-coloured and high in protein, but they deposit fat subcutaneously, although this fat contains mostly monounsaturated fatty acids. The birds are killed either around 10 or about 24 weeks. Between these ages, problems with dressing the carcase occur because of
 
-### test_query33 · negative_test_query33_00004 · PARTIAL
+### test_query1346 · negative_test_query1346_00005 · PARTIAL
 
-Windows 185656 / 539368 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12773 passage 14
+Windows 201430 / 837093 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 12889 passage 9
 
-Mineral and organic proportions match bone matrix
+Both give approximately the same slaughter ages, while training explains intermediate dressing difficulties and evaluation describes noise and meat.
 
 Evaluation | Training
 ---|---
-হাড় সব জায়গায় একরকম কঠিন হয়না, তবে একটি নমনীয় খাঁচা (প্রায় ৩০%) এবং আবদ্ধ খনিজ (প্রায় ৭০%) নিয়ে গঠিত, যা জটিলভাবে বোনা এবং অন্তহীনভাবে বিশেষায়িত হাড়ের কোষগুলির একটি বিভাগ দ্বারা পুনঃনির্মিত হয়। তাদের অনন্য সৃষ্টি এবং নকশা, হালকা ওজন সত্ত্বেও হাড়কে তুলনামূলকভাবে কঠিন এবং শক্তিশালী করে তোলে। | acellular Bones consist of living cells embedded in a mineralized organic matrix. This matrix consists of organic components, mainly collagen – &quot;organic&quot; referring to materials produced as a result of the human body – and inorganic components, primarily hydroxyapatite and other salts of calcium and phosphate. Above 30% of the acellular part of bone consists of the organic components, and 70% of salts. The strands of collagen give bone its tensile strength, and the interspersed crystals of
+র শব্দ করে, যার কারণে অপরিচিত লোকের আগমন বুঝতে এটিকে ব্যবহার করা হয়। রাজহাঁসের মাংসের টুকরো ঘাঢ় রঙের হয়ে থাকে যাতে প্রচুর পরিমাণে আমিষ বিদ্যমান। এই পাখিগুলোকে ১০ থেকে ২৪ সপ্তাহের মাঝে মেরে ফেলা হয়। | s fat contains mostly monounsaturated fatty acids. The birds are killed either around 10 or about 24 weeks. Between these ages, problems with dressing the carcase occur because of the presence of developing pin feathers.
 
-### test_query33 · negative_test_query33_00005 · PARTIAL
+### test_query1348 · negative_test_query1348_00002 · PARTIAL
 
-Windows 185657 / 539349 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12773 passage 2
+Windows 201449 / 529481 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12154 passage 7
 
-Collagen percentage ground substance and hydroxyapatite strength
+Both date the large-screen iPad announcement to January 27, 2010, while evaluation gives iPod touch history and training discusses app compatibility.
 
 Evaluation | Training
 ---|---
-হাড়ের ম্যাট্রিক্সটি ৯০% থেকে ৯৫% পর্যন্ত স্থিতিস্থাপক কোলাজেন তন্তু দ্বারা গঠিত, যাদের ওসেইন বলা হয়, এবং বাকিটি গ্রাউন্ড সাবস্টেন্স। The elasticity of collagen improves fracture resistance. অজৈব খনিজ লবণ ক্যালসিয়াম ফসফেট, ক্যালসিয়াম হাইড্রক্সিঅ্যাপেটাইট নামে পরিচিত রাসায়নিক ব্যবস্থায়, আবদ্ধ হবার ফলে খাঁচাটি শক্ত হয়ে যায়। এটি হল হাড়ের খনিজ যা হাড়কে শক্ত করে। | ite and other salts of calcium and phosphate. Above 30% of the acellular part of bone consists of the organic components, and 70% of salts. The strands of collagen give bone its tensile strength, and the interspersed crystals of hydroxyapatite give bone its compressional strength. These effects are synergistic. The inorganic composition of bone (bone mineral) is primarily formed from salts of calcium and phosphate, the major salt being hydroxyapatite (Ca10(PO4)6(OH)2). The exact composition of the matrix may change over time and with nutrition, with the ratio of calcium to phosphate varying between 1.3 and 2.0 (per weight), and trace minerals such as magnesium, sodium, potassium and carbonate also being found. The organic part of matrix is mainly composed of Type I collagen. Collagen composes 90–95% of the organic matrix, with remainder of the matrix being a homogenous liquid called ground substance consisting of proteoglycans such as hyaluronic acid and chondroitin sulfate. Collagen consists of strands of repeating units, which give bone tensile strength, and are arranged in an
+সেপ্টেম্বর ৫, ২০০৭ এ অ্যাপল আইপড টাচের ঘোষণা দেয়, আইফোনের মত দেখতে নতুন আইপড। জানুয়ারি ২৭, ২০১০ সালে অ্যাপল আইফোন ও আইপড থেকে বেশ বড় স্ক্রিনের আইপ্যাডের ঘোষণা দেয়। | non-holiday quarter (Q1 FY 2009) during the recession with revenue of $8.16 billion and profit of $1.21 billion. After years of speculation and multiple rumored &quot;leaks&quot;, Apple announced a large screen, tablet-like media device known as the iPad on January 27, 2010. The iPad ran the same touch-based operating system as the iPhone, and many iPhone apps were compatible with the iPad. This gave the iPad a large app catalog on launch, despite very little development time before the release. Later that year on April 3, 2010, the iPad was launched in
 
-### test_query33 · negative_test_query33_00005 · PARTIAL
+### test_query1349 · negative_test_query1349_00000 · PARTIAL
 
-Windows 185657 / 539368 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12773 passage 14
+Windows 201460 / 730255 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 4899 passage 9
 
-Collagen strength and calcium phosphate mineral composition
+Both describe corporate legal separateness, while training adds ownership arrangements and commercial aims of government firms.
 
 Evaluation | Training
 ---|---
-হাড়ের ম্যাট্রিক্সটি ৯০% থেকে ৯৫% পর্যন্ত স্থিতিস্থাপক কোলাজেন তন্তু দ্বারা গঠিত, যাদের ওসেইন বলা হয়, এবং বাকিটি গ্রাউন্ড সাবস্টেন্স। The elasticity of collagen improves fracture resistance. অজৈব খনিজ লবণ ক্যালসিয়াম ফসফেট, ক্যালসিয়াম হাইড্রক্সিঅ্যাপেটাইট নামে পরিচিত রাসায়নিক ব্যবস্থায়, আবদ্ধ হবার ফলে খাঁচাটি শক্ত হয়ে যায়। এটি হল হাড়ের খনিজ যা হাড়কে শক্ত করে। | acellular Bones consist of living cells embedded in a mineralized organic matrix. This matrix consists of organic components, mainly collagen – &quot;organic&quot; referring to materials produced as a result of the human body – and inorganic components, primarily hydroxyapatite and other salts of calcium and phosphate. Above 30% of the acellular part of bone consists of the organic components, and 70% of salts. The strands of collagen give bone its tensile strength, and the interspersed crystals of
+কর্পোরেশন বা সংবিধিবদ্ধ প্রতিষ্ঠান বা বিধিবদ্ধ সংস্থা হল রাষ্ট্র কর্তৃক অনুমোদিত একদল লোক বা একটি সংস্থা, যা একক সত্তা ( আইনত কোনও ব্যক্তিও হতে পারে ) হিসাবে কাজ করে এবং আইনিভাবেও নির্দিষ্ট কিছু উদ্দেশ্যে স্বতন্ত্র হিসেবেই স্বীকৃত। প্রাথমিকভাবে অন্তর্ভুক্ত সংস্থাগুলি সনদের (অর্থাৎ রাষ্ট্র কর্তৃক প্রদত্ত বা কোনও সংসদ/আইনসভা কর্তৃক অনুমোদিত বিশেষ কোন আইন দ্বারা) মাধ্যমে প্রতিষ্ঠিত হয়েছিল। বেশিরভাগ এখতিয়ার | This is a list of government-owned companies. A government-owned corporation is a legal entity that undertakes commercial activities on behalf of an owner government. Their legal status varies from being a part of government to stock companies with a state as a regular stockholder. There is no standard definition of a government-owned corporation (GOC) or state-owned enterprise (SOE), although the two terms can be used interchangeably. The defining characteristics are that they have a distinct legal form and they are established to operate in commercial affairs. While they may also have public policy objectives, GOCs should be differentiated from other forms of government agencies or state entities established to pursue purely non-financial objectives.
 
-### test_query33 · negative_test_query33_00005 · PARTIAL
+### test_query1349 · negative_test_query1349_00000 · PARTIAL
 
-Windows 185657 / 1012205 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 5207 passage 7
+Windows 201460 / 730253 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 4899 passage 7
 
-Collagen fiber and crystalline salt matrix resists fractures
+Both describe corporations as legally distinct, while training focuses on Ethiopian state-owned firms and their objectives.
 
 Evaluation | Training
 ---|---
-হাড়ের ম্যাট্রিক্সটি ৯০% থেকে ৯৫% পর্যন্ত স্থিতিস্থাপক কোলাজেন তন্তু দ্বারা গঠিত, যাদের ওসেইন বলা হয়, এবং বাকিটি গ্রাউন্ড সাবস্টেন্স। The elasticity of collagen improves fracture resistance. অজৈব খনিজ লবণ ক্যালসিয়াম ফসফেট, ক্যালসিয়াম হাইড্রক্সিঅ্যাপেটাইট নামে পরিচিত রাসায়নিক ব্যবস্থায়, আবদ্ধ হবার ফলে খাঁচাটি শক্ত হয়ে যায়। এটি হল হাড়ের খনিজ যা হাড়কে শক্ত করে। | un complemento completo de minerales del hueso-edificio junto con estas medicaciones para la ventaja óptima. El poder del colágeno Los avances recientes en la comprensión de la estructura normal y de la función del hueso han revolucionado el acercamiento alimenticio a la salud óptima del hueso. Los investigadores ahora están descubriendo la importancia vital del colágeno para alcanzar resistencia a la tensión óptima del hueso. Sorprenderán a la mayoría de la gente muy conocer ese colágeno, un tipo resistente de molécula de proteína, compone la mayor parte de la estructura del hueso.7 la matriz esponjosa de las fibras del colágeno y de las sales cristalinas dentro del hueso es cruciales a las fuerzas de compresión absorbentes resistir las fracturas de tensión,8 mucho pues las ayudas extensibles de los puentes de acero proporcionan flexibilidad de modo que el puente pueda soportar los vientos de la fuerza del vendaval y la circulación densa.
+কর্পোরেশন বা সংবিধিবদ্ধ প্রতিষ্ঠান বা বিধিবদ্ধ সংস্থা হল রাষ্ট্র কর্তৃক অনুমোদিত একদল লোক বা একটি সংস্থা, যা একক সত্তা ( আইনত কোনও ব্যক্তিও হতে পারে ) হিসাবে কাজ করে এবং আইনিভাবেও নির্দিষ্ট কিছু উদ্দেশ্যে স্বতন্ত্র হিসেবেই স্বীকৃত। প্রাথমিকভাবে অন্তর্ভুক্ত সংস্থাগুলি সনদের (অর্থাৎ রাষ্ট্র কর্তৃক প্রদত্ত বা কোনও সংসদ/আইনসভা কর্তৃক অনুমোদিত বিশেষ কোন আইন দ্বারা) মাধ্যমে প্রতিষ্ঠিত হয়েছিল। বেশিরভাগ এখতিয়ার | This is a list of government-owned companies of Ethiopia. A Government-owned corporation is a legal entity that undertakes commercial activities on behalf of an owner government. Their legal status varies from being a part of government to stock companies with a state as a regular stockholder. There is no standard definition of a government-owned corporation (GOC) or state-owned enterprise (SOE), although the two terms can be used interchangeably. The defining characteristics are that they have a distinct legal shape and they are established to operate in commercial affairs. While they may also have public policy objectives, GOCs should be differentiated from other forms of government agencies or state entities established to pursue purely non-financial objectives.
 
-### test_query33 · negative_test_query33_00005 · PARTIAL
+### test_query1349 · negative_test_query1349_00000 · PARTIAL
 
-Windows 185657 / 461715 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5025 passage 1
+Windows 201460 / 1074274 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 9895 passage 0
 
-Hydroxyapatite rigidity and collagen fracture resistance match
+Both describe corporate legal personhood, while evaluation discusses state chartering and training lists rights and limited liability.
 
 Evaluation | Training
 ---|---
-হাড়ের ম্যাট্রিক্সটি ৯০% থেকে ৯৫% পর্যন্ত স্থিতিস্থাপক কোলাজেন তন্তু দ্বারা গঠিত, যাদের ওসেইন বলা হয়, এবং বাকিটি গ্রাউন্ড সাবস্টেন্স। The elasticity of collagen improves fracture resistance. অজৈব খনিজ লবণ ক্যালসিয়াম ফসফেট, ক্যালসিয়াম হাইড্রক্সিঅ্যাপেটাইট নামে পরিচিত রাসায়নিক ব্যবস্থায়, আবদ্ধ হবার ফলে খাঁচাটি শক্ত হয়ে যায়। এটি হল হাড়ের খনিজ যা হাড়কে শক্ত করে। | of bone tissue has an organic component mainly of collagen and an inorganic component of bone mineral made up of various salts. In the human body at birth, there are over 270 bones, but many of these fuse together during development, leaving a total of 206 separate bones in the adult, not counting numerous small sesamoid bones. The largest bone in the body is the thigh-bone (femur) and the smallest is the stapes in the middle ear. Structure Bone is not a uniformly solid material, but is mostly a matrix. The primary tissue of bone, bone tissue (osseous tissue), is relatively hard and lightweight. Its matrix is mostly made up of a composite material incorporating the inorganic mineral calcium phosphate in the chemical arrangement termed calcium hydroxylapatite (this is the bone mineral that gives bones their rigidity) and collagen, an elastic protein which improves fracture resistance. Bone is formed by the hardening of this matrix around entrapped cells. When these cells become entrapped from osteoblasts they become osteocytes. Layered structure Cortical bone The hard
+কর্পোরেশন বা সংবিধিবদ্ধ প্রতিষ্ঠান বা বিধিবদ্ধ সংস্থা হল রাষ্ট্র কর্তৃক অনুমোদিত একদল লোক বা একটি সংস্থা, যা একক সত্তা ( আইনত কোনও ব্যক্তিও হতে পারে ) হিসাবে কাজ করে এবং আইনিভাবেও নির্দিষ্ট কিছু উদ্দেশ্যে স্বতন্ত্র হিসেবেই স্বীকৃত। প্রাথমিকভাবে অন্তর্ভুক্ত সংস্থাগুলি সনদের (অর্থাৎ রাষ্ট্র কর্তৃক প্রদত্ত বা কোনও সংসদ/আইনসভা কর্তৃক অনুমোদিত বিশেষ কোন আইন দ্বারা) মাধ্যমে প্রতিষ্ঠিত হয়েছিল। বেশিরভাগ এখতিয়ার | e enterprise. To many, the term “corporation” connotes a complex legal and financial structure, but this is not truly so. A corporation, once formed, is treated as although it were a distinct person. It features to boost buy, sell and lease property, to enter into contracts, to sue or be sued in a court of justice and to conduct almost any other legitimate business. The benefits of a corporation, as perhaps you might well know, are that its liabilities (i.e. debts) are not charged against the corporations, shareholders. Consist of words, if anyone might have formed a small corporation and your a friend will be only shareholders, neither of you become held liable for debts entered into by the corporation (i.e. debts that either of your or any employees of the corporation entered into as agents of the corporation, and on its behalf).
 
-### test_query33 · negative_test_query33_00006 · PARTIAL
+### test_query1349 · negative_test_query1349_00000 · PARTIAL
 
-Windows 185658 / 461713 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5025 passage 0
+Windows 201460 / 730246 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 4899 passage 0
 
-Cortical cancellous bone and active cellular remodeling
+Both describe corporations as distinct legal entities, while training is specific to Chinese state-owned businesses and evaluation discusses charters.
 
 Evaluation | Training
 ---|---
-অস্টিওব্লাস্টস এবং অস্টিওক্লাস্টস হিসাবে পরিচিত বিশেষ হাড়ের কোষগুলি দ্বারা দেহের হাড় সারা জীবন সক্রিয়ভাবে নির্মিত এবং পুনর্নির্মিত হয়। যে কোনও একটি হাড়ের মধ্যে, কলাগুলি দুটি প্রধান নমুনায় বোনা হয়, যাদের নাম কর্টিকাল এবং ক্যান্সেলাস হাড়। এদের প্রতিটির বিভিন্ন চেহারা এবং বৈশিষ্ট্য আছে। | A bone is a rigid organ that constitutes part of the vertebral skeleton. Bones support and protect the various organs of the body, produce red and white blood cells, store minerals and also enable mobility as well as support for the body. Bone tissue is a type of dense connective tissue. Bones come in a variety of shapes and sizes and have a complex internal and external structure. They are lightweight yet strong and hard, and serve multiple functions. Mineralized osseous tissue, or bone tissue, is of two types, cortical and cancellous, and gives a bone rigidity and a coral-like three-dimensional internal structure. Other types of tissue found in bones include marrow, endosteum, periosteum, nerves, blood vessels and cartilage. Bone is an active tissue composed of different types of bone cells. Osteoblasts are involved in the creation and mineralisation of bone; osteocytes and osteoclasts are involved in the reabsorption of bone tissue. The mineralised matrix of bone tissue has an organic component mainly of collagen and an inorganic component of bone mineral made up of various
+কর্পোরেশন বা সংবিধিবদ্ধ প্রতিষ্ঠান বা বিধিবদ্ধ সংস্থা হল রাষ্ট্র কর্তৃক অনুমোদিত একদল লোক বা একটি সংস্থা, যা একক সত্তা ( আইনত কোনও ব্যক্তিও হতে পারে ) হিসাবে কাজ করে এবং আইনিভাবেও নির্দিষ্ট কিছু উদ্দেশ্যে স্বতন্ত্র হিসেবেই স্বীকৃত। প্রাথমিকভাবে অন্তর্ভুক্ত সংস্থাগুলি সনদের (অর্থাৎ রাষ্ট্র কর্তৃক প্রদত্ত বা কোনও সংসদ/আইনসভা কর্তৃক অনুমোদিত বিশেষ কোন আইন দ্বারা) মাধ্যমে প্রতিষ্ঠিত হয়েছিল। বেশিরভাগ এখতিয়ার | This is a list of government-owned companies of China. A Government-owned corporation is a legal entity that undertakes commercial activities on behalf of an owner government. Their legal status varies from being a part of government to stock companies with a state as a regular stockholder. There is no standard definition of a government-owned corporation (GOC) or state-owned enterprise (SOE), although the two terms can be used interchangeably. The defining characteristics are that they have a distinct legal shape and they are established to operate in commercial affairs. While they may also have public policy objectives, GOCs should be differentiated from other forms of government agencies or state entities established to pursue purely non-financial objectives.
 
-### test_query33 · negative_test_query33_00006 · PARTIAL
+### test_query1349 · negative_test_query1349_00004 · PARTIAL
 
-Windows 185658 / 539367 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12773 passage 14
+Windows 201466 / 1074274 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 9895 passage 0
 
-Osteoclast resorption and osteoblast formation continuously remodel bone
+Both describe legal separateness and shareholder liability, while training gives corporate powers and evaluation describes board selection.
 
 Evaluation | Training
 ---|---
-অস্টিওব্লাস্টস এবং অস্টিওক্লাস্টস হিসাবে পরিচিত বিশেষ হাড়ের কোষগুলি দ্বারা দেহের হাড় সারা জীবন সক্রিয়ভাবে নির্মিত এবং পুনর্নির্মিত হয়। যে কোনও একটি হাড়ের মধ্যে, কলাগুলি দুটি প্রধান নমুনায় বোনা হয়, যাদের নাম কর্টিকাল এবং ক্যান্সেলাস হাড়। এদের প্রতিটির বিভিন্ন চেহারা এবং বৈশিষ্ট্য আছে। | osteocytes probably for the purposes of communication. &#42; Osteoclasts are the cells responsible for bone resorption, thus they break down bone. New bone is then formed by the osteoblasts. Bone is constantly remodelled by the resorption of osteoclasts and created by osteoblasts. Osteoclasts are large cells with multiple nuclei located on bone surfaces in what are called Howship&#x27;s lacunae (or resorption pits). These lacunae are the result of surrounding bone tissue that has been reabsorbed. Because the osteoclasts are derived from a monocyte stem-cell lineage, they are equipped with phagocytic-like mechanisms similar to circulating macrophages. Osteoclasts mature and/or migrate to discrete bone surfaces. Upon arrival, active enzymes, such as tartrate resistant acid phosphatase, are secreted against the mineral substrate. The reabsorption of bone by osteoclasts also plays a role in calcium homeostasis. Extracellular Bones consist of living cells embedded in a mineralized organic matrix. This matrix consists of organic components, mainly collagen – &quot;organic&quot; referring to materials
+নিবন্ধনকৃত কর্পোরেশনগুলির বৈধ আইনি সত্ত্বা আছে এবং তাদের শেয়ারগুলি শেয়ারহোল্ডারদের মালিকানাধীন। এগুলোর দায়বদ্ধতা সাধারণত তাদের বিনিয়োগের মধ্যেই সীমাবদ্ধ থাকে। শেয়ারহোল্ডাররা সাধারণত কোনও কর্পোরেশন সক্রিয়ভাবে পরিচালনা করে না; বরং তারা কর্পোরেশনকে নিয়ন্ত্রণ করার জন্য পরিচালনা পর্ষদ নিয়োগ করেন। অধিকাংশ ক্ষেত্রেই, একজন শেয়ারহোল্ডার কোনও কর্পোরেশনের পরিচালক বা কর্মকর্তা হিসাবেও কাজ করার ক্ষমতা | e enterprise. To many, the term “corporation” connotes a complex legal and financial structure, but this is not truly so. A corporation, once formed, is treated as although it were a distinct person. It features to boost buy, sell and lease property, to enter into contracts, to sue or be sued in a court of justice and to conduct almost any other legitimate business. The benefits of a corporation, as perhaps you might well know, are that its liabilities (i.e. debts) are not charged against the corporations, shareholders. Consist of words, if anyone might have formed a small corporation and your a friend will be only shareholders, neither of you become held liable for debts entered into by the corporation (i.e. debts that either of your or any employees of the corporation entered into as agents of the corporation, and on its behalf).
 
-### test_query330 · negative_test_query330_00000 · PARTIAL
+### test_query1349 · negative_test_query1349_00004 · PARTIAL
 
-Windows 189212 / 404875 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2186 passage 2
+Windows 201466 / 1138965 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 4899 passage 8
 
-Imperial and US land area unit with variants
+Both give limited liability and separation of shareholders from management with appointed directors, while training adds company forms and startup costs.
 
 Evaluation | Training
 ---|---
-একর ক্ষেত্রফল পরিমাপের একটি একক যা বিভিন্ন পদ্ধতিতে এবং সাম্রাজ্যবাদ আমেরিকায় প্রচলিত পদ্ধতি হিসেবে নিরূপিত হয়। আন্তর্জাতিক একর এবং মার্কিনী একর - উভয়ই বর্তমানে বিশ্বের সর্বত্রই প্রচলিত আছে। একর সাধারণতঃ ভূ-ভাগে জমির পরিমাপ নির্ণয়ে ব্যবহার করা হয়। | The acre is a unit of land area used in the imperial and US customary systems. It is defined as the area of 1 chain by 1 furlong (66 by 660 feet), which is exactly equal to of a square mile, 43,560 square feet, approximately 4,047 m2, or about 40% of a hectare. The acre is commonly used in Antigua and Barbuda Australia, American Samoa, The Bahamas, Belize, the British Virgin Islands, the Cayman Islands, Canada, Dominica, the Falkland Islands, Grenada, Ghana, Guam, the Northern Mariana Islands, India, Sri Lanka, Bangladesh, Nepal, Ireland, Jamaica, Montserrat, Myanmar, Pakistan, Samoa, St. Lucia, St. Helena, St. Kitts and Nevis, St. Vincent and the Grenadines, Turks and Caicos, the United Kingdom, the United States and the US Virgin Islands. The international symbol of the acre is ac. The most commonly used acre today is the international acre. In the United States both the international acre and the US survey acre are in use
+নিবন্ধনকৃত কর্পোরেশনগুলির বৈধ আইনি সত্ত্বা আছে এবং তাদের শেয়ারগুলি শেয়ারহোল্ডারদের মালিকানাধীন। এগুলোর দায়বদ্ধতা সাধারণত তাদের বিনিয়োগের মধ্যেই সীমাবদ্ধ থাকে। শেয়ারহোল্ডাররা সাধারণত কোনও কর্পোরেশন সক্রিয়ভাবে পরিচালনা করে না; বরং তারা কর্পোরেশনকে নিয়ন্ত্রণ করার জন্য পরিচালনা পর্ষদ নিয়োগ করেন। অধিকাংশ ক্ষেত্রেই, একজন শেয়ারহোল্ডার কোনও কর্পোরেশনের পরিচালক বা কর্মকর্তা হিসাবেও কাজ করার ক্ষমতা | 株式会社では、社員である株主は間接有限責任であり、株式の引受け価格を限度とする責任を負い、会社債権者に対して直接弁済の義務を負いません。 また、所有と経営の分離が図られており、株主は、原則として業務執行には参加しないとしています。株主によって構成される株主総会と、株主総会の決議によって選任される取締役がおかれます。 &#124;株式会社 &#124;持分会社 &#124;合名会社 &#124;合資会社 &#124;合同会社 &#124;社員の責任 &#124;関節責任 &#124;直接責任 &#124;直接責任 &#124;関節責任 &#124;有限責任 &#124;無限責任 &#124;無限責任社員と有限責任社員が併存 &#124;有限責任 &#124;所有と経営の関係 &#124;所有と経営の分離 &#124;所有と経営の一致 なお、株式会社の設立に係る法定費用は約24万円、合同会社の場合は約10万円かかります。 ちなみに、中部管轄の新規一般貨物運送事業許可の状況から、霊柩を除き個人での取得は少数です。
 
-### test_query330 · negative_test_query330_00000 · PARTIAL
+### test_query1349 · negative_test_query1349_00004 · PARTIAL
 
-Windows 189212 / 404878 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2186 passage 4
+Windows 201466 / 1393539 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 33534 passage 14
 
-International and US survey acres measure land
+Both describe corporate legal separateness and stock ownership, while training expands on LLPs and taxation.
 
 Evaluation | Training
 ---|---
-একর ক্ষেত্রফল পরিমাপের একটি একক যা বিভিন্ন পদ্ধতিতে এবং সাম্রাজ্যবাদ আমেরিকায় প্রচলিত পদ্ধতি হিসেবে নিরূপিত হয়। আন্তর্জাতিক একর এবং মার্কিনী একর - উভয়ই বর্তমানে বিশ্বের সর্বত্রই প্রচলিত আছে। একর সাধারণতঃ ভূ-ভাগে জমির পরিমাপ নির্ণয়ে ব্যবহার করা হয়। | United Kingdom, the United States and the US Virgin Islands. The international symbol of the acre is ac. The most commonly used acre today is the international acre. In the United States both the international acre and the US survey acre are in use, but differ by only two parts per million, see below. The most common use of the acre is to measure tracts of land. One international acre is defined as exactly square metres. An acre was defined in the Middle Ages, being the amount of land that could be ploughed in one day with a yoke of oxen. Description One acre equals 0.0015625 square miles, 4,840 square yards, 43,560 square feet or about 4047 m2 (see below). While all modern variants of the acre contain 4,840 square yards, there are alternative definitions of a yard, so the exact size of an acre depends on which yard it is based. Originally, an acre was understood as a selion of land sized at forty perches (660 ft, or 1 furlong) long and four perches (66 ft) wide; this may have also been understood as an approximation of the amount of land a yoke of oxen could plough
+নিবন্ধনকৃত কর্পোরেশনগুলির বৈধ আইনি সত্ত্বা আছে এবং তাদের শেয়ারগুলি শেয়ারহোল্ডারদের মালিকানাধীন। এগুলোর দায়বদ্ধতা সাধারণত তাদের বিনিয়োগের মধ্যেই সীমাবদ্ধ থাকে। শেয়ারহোল্ডাররা সাধারণত কোনও কর্পোরেশন সক্রিয়ভাবে পরিচালনা করে না; বরং তারা কর্পোরেশনকে নিয়ন্ত্রণ করার জন্য পরিচালনা পর্ষদ নিয়োগ করেন। অধিকাংশ ক্ষেত্রেই, একজন শেয়ারহোল্ডার কোনও কর্পোরেশনের পরিচালক বা কর্মকর্তা হিসাবেও কাজ করার ক্ষমতা | An LLP or limited liability partnership is designed to protect the individuals. Partners in a limited liability partnership are only liable for their share or investment in the partnership. In most cases, LLPs will not run the day to day operations or manage the company. That will be done by the general partners in the business. When a company incorporates, it becomes a separate legal entity. Corporations can own land, property and engage in lawsuits. If a corporation is sued, the personal assets of the owners are safe, as the corporation is separate. A corporation may be public, by selling stocks, or it may be private, with private ownership. There are two distinctions in corporate taxation choices. Under normal circumstances a corporation is a C corporation. When a company incorporates, they usually have a specific deadline to file for S corporation status. However a C corporation can file for S corporation status at a later date too. An S corporation is not treated as a separate entity as far as tax purposes. The owners are responsible for profits on an individual basis. Profits
 
-### test_query330 · negative_test_query330_00000 · PARTIAL
+### test_query1349 · negative_test_query1349_00006 · PARTIAL
 
-Windows 189212 / 481052 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 1498 passage 14
+Windows 201471 / 433364 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 2771 passage 2
 
-Acre measures land in imperial and US systems
+Both equate US LLCs with GmbHs, while evaluation discusses their development and training details naming and legal status.
 
 Evaluation | Training
 ---|---
-একর ক্ষেত্রফল পরিমাপের একটি একক যা বিভিন্ন পদ্ধতিতে এবং সাম্রাজ্যবাদ আমেরিকায় প্রচলিত পদ্ধতি হিসেবে নিরূপিত হয়। আন্তর্জাতিক একর এবং মার্কিনী একর - উভয়ই বর্তমানে বিশ্বের সর্বত্রই প্রচলিত আছে। একর সাধারণতঃ ভূ-ভাগে জমির পরিমাপ নির্ণয়ে ব্যবহার করা হয়। | The acre is a unit of land area used in the imperial and US customary systems. It is defined as the area of 1 chain by 1 furlong (66 by 660 feet), which is exactly equal to ​ ⁄ of a square mile, 43,560 square feet, approximately 4,047 m, or about 40% of a hectare.
+েলশ্যাফট মিট বেসচারানকটার হাফতং বা জিএমবিএইচ নামে পরিচিত ছিল। বিংশ শতাব্দীর শেষ প্রান্তিকে, নন-কর্পোরেট সংগঠনের এই নতুন রূপটি মার্কিন যুক্তরাষ্ট্র এবং অন্যান্য দেশেও প্রচলিত ছিল এবং এটি বা এলএলসি নামে পরিচিত ছিল। যেহেতু প্রযুক্তিগতভাবে জিএমবিএইচ এবং এলএলসি সংগঠনগুলো কর্পোরেশন নয় (যদিও তাদের অনেকগুলি একই ধরনের বৈশিষ্ট্য আছে), তাই এগুলো সম্পর্কে এই নিবন্ধে আলোচনা করা হবে না। | A Gesellschaft mit beschränkter Haftung (] , abbreviated GmbH ] and also GesmbH in Austria) is a type of legal entity very common in Germany, Austria, Switzerland (where it is equivalent to a S.à r.l.) and Liechtenstein. In the United States, the equivalent type of entity is the limited liability company (LLC). The name of the GmbH form emphasizes the fact that the owners (&quot;Gesellschafter&quot;, also known as members) of the entity are not personally liable for the company&#x27;s debts. &quot;GmbH&quot;s are considered legal persons under German and Austrian law. Other variations include mbH (used when the term &quot;Gesellschaft&quot; is part of the company name itself), and gGmbH (&quot;gemeinnützige&quot; GmbH) for non-profit companies.
 
-### test_query330 · negative_test_query330_00000 · PARTIAL
+### test_query1349 · negative_test_query1349_00007 · PARTIAL
 
-Windows 189212 / 404881 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2186 passage 6
+Windows 201473 / 1074274 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 9895 passage 0
 
-International and US survey acre both in use
+Both describe corporate ownership, contracts and lawsuits, while evaluation concerns historical organizations and training adds limited liability.
 
 Evaluation | Training
 ---|---
-একর ক্ষেত্রফল পরিমাপের একটি একক যা বিভিন্ন পদ্ধতিতে এবং সাম্রাজ্যবাদ আমেরিকায় প্রচলিত পদ্ধতি হিসেবে নিরূপিত হয়। আন্তর্জাতিক একর এবং মার্কিনী একর - উভয়ই বর্তমানে বিশ্বের সর্বত্রই প্রচলিত আছে। একর সাধারণতঃ ভূ-ভাগে জমির পরিমাপ নির্ণয়ে ব্যবহার করা হয়। | land a yoke of oxen could plough in one day. A square enclosing one acre is approximately 69.57 yards, or 208 ft on a side. As a unit of measure, an acre has no prescribed shape; any area of 43,560 square feet is an acre. Differences between international and US survey acres In the international yard and pound agreement of 1959 the United States and five countries of the Commonwealth of Nations defined the international yard to be exactly 0.9144 metres. Consequently, the international acre is exactly square metres. Both the international acre and the US survey acre contain of a square mile or 4,840 square yards, but there are alternative definitions of a yard (see survey foot and survey yard), so the exact size of an acre depends on which yard it is based upon. The US survey acre is about square metres; its exact value ( m2) is based on an inch defined by 1 metre = 39.37 inches exactly, as established by the Mendenhall Order. Surveyors in the United States use both international and survey feet, and consequently, both varieties of acre. Since the difference between
+গঠন, দাফন কার্য সমাধাকারী সংগঠন, রাজনৈতিক দল এবং কারিগর বা ব্যবসায়ী সংস্থার ব্যয় বহনকারী হিসেবে কাজ করত। এই কর্পোরেশনগুলো সম্পত্তির আইনি মালিকানা এবং চুক্তি সাক্ষর করার, উপহার গ্রহণ, আইনি অধিকার প্রাপ্তি, মামলা দায়ের কিংবা মামলা করার এবং সাধারণভাবে প্রতিনিধিদের মাধ্যমে আইনি কাজ করার অধিকার ছিল। বেসরকারি সংস্থাগুলিকে সম্রাট কর্তৃক মনোনীত সুযোগ-সুবিধা এবং স্বাধীনতা দেওয়া হয়েছিল। | e enterprise. To many, the term “corporation” connotes a complex legal and financial structure, but this is not truly so. A corporation, once formed, is treated as although it were a distinct person. It features to boost buy, sell and lease property, to enter into contracts, to sue or be sued in a court of justice and to conduct almost any other legitimate business. The benefits of a corporation, as perhaps you might well know, are that its liabilities (i.e. debts) are not charged against the corporations, shareholders. Consist of words, if anyone might have formed a small corporation and your a friend will be only shareholders, neither of you become held liable for debts entered into by the corporation (i.e. debts that either of your or any employees of the corporation entered into as agents of the corporation, and on its behalf).
 
-### test_query330 · negative_test_query330_00002 · PARTIAL
+### test_query135 · negative_test_query135_00000 · PARTIAL
 
-Windows 189214 / 404882 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2186 passage 6
+Windows 186950 / 1095605 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 680 passage 1
 
-Survey and international acres differ by 0.016 square meters
+Android is open source and developers reuse code
 
 Evaluation | Training
 ---|---
-ফলশ্রুতিতে আন্তর্জাতিক একর সমান দাঁড়ায় ৪,০৪৬.৮৫৬৪২২৪ বর্গমিটার (প্রায়)। তারপর থেকেই মার্কিন যুক্তরাষ্ট্র এবং বহিঃবিশ্বের সাথে একরের পার্থক্য দাঁড়ায় ০.০১৬ বর্গমিটার, এটি তেমন গুরুত্বপূর্ণ নয় যা আলোচনার মাধ্যমে সমাধান করা যেতে পারে। | stablished by the Mendenhall Order. Surveyors in the United States use both international and survey feet, and consequently, both varieties of acre. Since the difference between the US survey acre and international acre is only about a quarter of the size of an A4 sheet of paper (0.016 square metres, 160 square centimetres or 24.8 square inches), it is usually not important which one is
+অ্যান্ড্রয়েড (অপারেটিং সিস্টেম) একটি ওপেন সোর্স মোবাইল অপারেটিং সিস্টেম যা বিভিন্ন মুক্ত সোর্স প্রজেক্টের ওপর ভিত্তি করে তৈরি। একজন অ্যান্ড্রয়েড ডেভেলপার এই প্ল্যাটফর্মের ওপর তৈরি ফোনের সোর্সকোড প্রবেশাধিকার রাখে। সহজ কথায় একজন ডেভেলপার চাইলে ইন্টারফেস নিয়ন্ত্রণ করে এবং বিভিন্ন ছোটখাটো কাজ করে প্ল্যাটফর্মের ভালোমন্দ নির্ধারণে সাহায্য করতে পারে। গুগলের অ্যান্ড্রয়েড মুক্ত সোর্স হিসেবে থাকায় বড় | 素。采用开放源代码技术的嵌入式系统开发要求开发商/卖方充分理解嵌入式软件组件的许可证。Android是非常有吸引力的，因为依据Apache 2.0授权许可的条款，所有内核包封装都是开放的，这就允许大家将其源代码用于自己的开源应用程序中，不管是商业盈利用途还是免费提供出去。
 
-### test_query330 · negative_test_query330_00002 · PARTIAL
+### test_query135 · negative_test_query135_00000 · PARTIAL
 
-Windows 189214 / 404873 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2186 passage 0
+Windows 186950 / 1306870 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 9179 passage 7
 
-International acre conversion and negligible 0.016-square-meter difference
+Google&#x27;s smartphone system builds on open Linux software
 
 Evaluation | Training
 ---|---
-ফলশ্রুতিতে আন্তর্জাতিক একর সমান দাঁড়ায় ৪,০৪৬.৮৫৬৪২২৪ বর্গমিটার (প্রায়)। তারপর থেকেই মার্কিন যুক্তরাষ্ট্র এবং বহিঃবিশ্বের সাথে একরের পার্থক্য দাঁড়ায় ০.০১৬ বর্গমিটার, এটি তেমন গুরুত্বপূর্ণ নয় যা আলোচনার মাধ্যমে সমাধান করা যেতে পারে। | acre and international acre is only about a quarter of the size of an A4 sheet of paper (0.016 square metres, 160 square centimetres or 24.8 square inches), it is usually not important which one is being discussed. Areas are seldom measured with sufficient accuracy for the different definitions to be detectable. South Asia In India, residential plots are measured in cents or decimel, which is one hundredth of an acre, or . In Sri Lanka the division of an acre into 160 perches or 4 roods is common. Equivalence to other units of area 1 international acre is equal to the following metric units: &#42;0.40468564224 hectare (A square with 100 m sides has an area of 1 hectare.) &#42;4,046.8564224 square metres 1 United States survey acre is equal to: &#42;0.404687261 hectare &#42;4,046.87261 square metres (1 square kilometre is equal to 247.105 acres) 1 acre (both variants) is equal to the following customary units: &#42;66 feet × 660 feet (43,560 square feet) &#42;10 square chains (1 chain 66 feet 22 yards 4 rods 100 links) &#42;1 acre is
+অ্যান্ড্রয়েড (অপারেটিং সিস্টেম) একটি ওপেন সোর্স মোবাইল অপারেটিং সিস্টেম যা বিভিন্ন মুক্ত সোর্স প্রজেক্টের ওপর ভিত্তি করে তৈরি। একজন অ্যান্ড্রয়েড ডেভেলপার এই প্ল্যাটফর্মের ওপর তৈরি ফোনের সোর্সকোড প্রবেশাধিকার রাখে। সহজ কথায় একজন ডেভেলপার চাইলে ইন্টারফেস নিয়ন্ত্রণ করে এবং বিভিন্ন ছোটখাটো কাজ করে প্ল্যাটফর্মের ভালোমন্দ নির্ধারণে সাহায্য করতে পারে। গুগলের অ্যান্ড্রয়েড মুক্ত সোর্স হিসেবে থাকায় বড় | Muitos se perguntam o que é o Android, se você é um desses que tem pesquisado por celulares ou smartphones a expressão “sistema operacional Android” sem dúvidas aparece no resultado de suas buscas diversas vezes, se a dúvida é essa, saiba que você chegou ao lugar certo, afinal aqui é o Blog Aplicativosandroid e o nosso assunto é Android. Tecnicamente falando, o Android é… Android é o sistema operacional que o Google criou para smartphones, ele roda sobre o Linux que é um software livre. Imagine seu computador, sem o Windows ele seria apenas um amontoado de peças sem uso nenhum, ou seja, o Windows dá uso para o seu computador. O Android é a mesma coisa, ele dá uso ao seu celular, que é um pequeno computador. Esse sistema permite que desenvolvedores usem a linguagem de programação Java, controlando o dispositivo via bibliotecas desenvolvidas pelo Google. Existem, atualmente, mais de 100 mil aplicações disponíveis para Android que possui 12 milhões de linhas de código – sendo eles em Java, XML, C e C++. Na prática, o Android é… Ele é um sistema que
 
-### test_query330 · negative_test_query330_00005 · PARTIAL
+### test_query135 · negative_test_query135_00002 · PARTIAL
 
-Windows 189217 / 404877 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train.jsonl` line 2186 passage 3
+Windows 186953 / 1015938 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 5458 passage 7
 
-European acre variation, France 4,221 and German variants
+Android Linux platform and compatible apps overlap
 
 Evaluation | Training
 ---|---
-ম্যাট্রিক পদ্ধতি প্রচলনের পূর্বে ইউরোপের অনেক দেশই তাদের নিজস্ব পদ্ধতিতে একরকে প্রয়োগ করতো। ফলে এক দেশের সাথে অন্য দেশের মানদণ্ড একরূপ হতো না। এরই প্রেক্ষাপটে ফান্সে ১ একরে ৪,২২১ বর্গ মিটার চিহ্নিত করা হয়। উল্লেখ্য, শুধুমাত্র জার্মানীর বিভিন্ন প্রদেশে বিভিন্ন ধরনের একরের মানদণ্ড প্রচলিত ছিল। | d &quot;furlong&quot; itself derives from the fact that it is one furrow long. Before the enactment of the metric system, many countries in Europe used their own official acres. These were differently sized in different countries, for instance, the historical French acre was 4,221 square metres, whereas in Germany as many variants of &quot;acre&quot; existed as there were German states. Statutory values for the acre were enacted in England, and, subsequently
+২। অ্যান্ড্রয়েড একটি ওপেন সোর্স প্লাটফর্ম যা লিনাক্স কার্নেল এবং একাধিক ওপেন সোর্স লাইব্রেরির ওপর ভিত্তি করে তৈরি। অ্যান্ড্রয়েড অ্যাপসগুলো অ্যান্ড্রয়েড ডিভাইসে চালানো যাবে। ডেভেলপাররা বিনামূল্যে অ্যান্ড্রয়েড প্ল্যাটফর্ম প্রসারিত করতে ভূমিকা রাখতে পারে। | ielen und Apps Android-App zum Erstellen angepasster Emoticons Android ist das mobile Betriebssystem von Google und entsprang 2007 einem Konsortium aus zahlreichen Herstellern von Mobilgeräte-Hersteller und Software- und Telekommunikationsunternehmen, der sogenannten Open Handset Alliance. Android basiert auf Linux und auf offenen Standards für Mobilgeräte, ist aber derzeit auch in Wearables, Fernsehgeräten, Autos, Spielkonsolen und vielen weiteren Geräten zu finden. Android verfügt über einen eigenen Shop für Anwendungen namens Google Play. Malavida sucht und analysiert die relevantesten Anwendungen für Android, damit Benutzer wie du über optimale Informationen beim Installieren der Apps auf eurem Smartphone verfügen.
 
-### test_query331 · negative_test_query331_00000 · PARTIAL
+### test_query135 · negative_test_query135_00002 · PARTIAL
 
-Windows 189220 / 1456390 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 693 passage 2
+Windows 186953 / 1306870 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 9179 passage 7
 
-Imphal capital, northeast India and neighboring states
+Android rests on free Linux and supports developers
 
 Evaluation | Training
 ---|---
-মণিপুর (; ) হল উত্তর-পূর্ব ভারতের একটি রাজ্য। মণিপুরের রাজধানী ইম্ফল। এই রাজ্যের উত্তরে নাগাল্যান্ড, দক্ষিণে মিজোরাম, পশ্চিমে আসাম ও পূর্বদিকে মিয়ানমার। এই রাজ্যের আয়তন । | Manipur, (, : ) historically known as Kangleipak, is a state in northeast India, with the city of Imphal as its capital. It is bounded by the Indian states of Nagaland to the north, Mizoram to the south and Assam to the west. It also borders two regions of Myanmar, Sagaing Region to the east and Chin State to the south. The state covers an area of . The official and most widely spoken language is Meitei language (officially known as Manipuri language). Native to the Meitei people, it is also used as a lingua franca by smaller communities, who speak a variety of other Tibeto-Burman languages. Manipur has been at the crossroads of Asian economic and cultural exchange for more than 2,500 years. This exchange connects the Indian subcontinent and Central Asia to Southeast Asia, East Asia, Siberia, regions in the Arctic, Micronesia and Polynesia enabling migration of people, cultures and religions.
+২। অ্যান্ড্রয়েড একটি ওপেন সোর্স প্লাটফর্ম যা লিনাক্স কার্নেল এবং একাধিক ওপেন সোর্স লাইব্রেরির ওপর ভিত্তি করে তৈরি। অ্যান্ড্রয়েড অ্যাপসগুলো অ্যান্ড্রয়েড ডিভাইসে চালানো যাবে। ডেভেলপাররা বিনামূল্যে অ্যান্ড্রয়েড প্ল্যাটফর্ম প্রসারিত করতে ভূমিকা রাখতে পারে। | Muitos se perguntam o que é o Android, se você é um desses que tem pesquisado por celulares ou smartphones a expressão “sistema operacional Android” sem dúvidas aparece no resultado de suas buscas diversas vezes, se a dúvida é essa, saiba que você chegou ao lugar certo, afinal aqui é o Blog Aplicativosandroid e o nosso assunto é Android. Tecnicamente falando, o Android é… Android é o sistema operacional que o Google criou para smartphones, ele roda sobre o Linux que é um software livre. Imagine seu computador, sem o Windows ele seria apenas um amontoado de peças sem uso nenhum, ou seja, o Windows dá uso para o seu computador. O Android é a mesma coisa, ele dá uso ao seu celular, que é um pequeno computador. Esse sistema permite que desenvolvedores usem a linguagem de programação Java, controlando o dispositivo via bibliotecas desenvolvidas pelo Google. Existem, atualmente, mais de 100 mil aplicações disponíveis para Android que possui 12 milhões de linhas de código – sendo eles em Java, XML, C e C++. Na prática, o Android é… Ele é um sistema que
 
-### test_query333 · negative_test_query333_00001 · PARTIAL
+### test_query1352 · negative_test_query1352_00001 · PARTIAL
 
-Windows 189249 / 741407 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6307 passage 2
+Windows 201493 / 549505 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13437 passage 0
 
-Approximately 200 jasmines native to Eurasia and Oceania
+Both give the water molecule&#x27;s composition and systematic name, but disagree on IUPAC status and add different properties.
 
 Evaluation | Training
 ---|---
-জুঁই ইউরেশিয়া, অস্ট্রেলেশিয়া এবং ওশেনিয়া অঞ্চলের স্থানীয় ফুল, যদিও ২০০টির মধ্যে একটি মাত্র প্রজাতি ইউরোপের স্থানীয়।এশিয়া ও দক্ষিণ-পূর্ব এশিয়া এর মূল উত্‍পত্তিস্থান.Jasminum flumiese (যা ভুল নামে অর্থাত্‍ &quot;ব্রাজিলীয় জুঁই&quot; নামে পরিচিত) এবং Jasminum dichotomum (সোনালী জুঁই) হাওয়েই and ফ্লোরিডায় দুষ্প্রাপ্য প্রজাতি. Jasminum polyanthum, শ্বেত জুঁই নামেও পরিচিত,অস্ট্রেলিয়ায় একটি দুষ্প্রাপ্য প্রজাতি. | Jasmine (taxonomic name Jasminum ) is a genus of shrubs and vines in the olive family (Oleaceae). It contains around 200 species native to tropical and warm temperate regions of Eurasia, Australasia and Oceania. Jasmines are widely cultivated for the characteristic fragrance of their flowers. A number of unrelated plants contain the word &quot;Jasmine&quot; in their common names (see Other plants called &quot;Jasmine&quot;).
+জল বা পানির রাসায়নিক সংকেত হল H2O। ইউপ্যাক (IUPAC) নিয়ম অনুযায়ী পানির রাসায়নিক নাম ডাইহাইড্রোজেন মনোঅক্সাইড। অর্থাৎ জল বা পানির একেকটি অণু একটি অক্সিজেন পরমাণু এবং দু&#x27;টি হাইড্রোজেন পরমাণুর সমযোজী বন্ধনে গঠিত। এই H2O যৌগটির একটি প্রধান বৈশিষ্ট্য হল - অপেক্ষাকৃত অল্প তাপমাত্রার পরিসরের মধ্যে এর তিনটি বিভিন্ন অবস্থা— কঠিন, তরল ও বায়বীয় পরিলক্ষিত হয়। হাইড্রোজেন পরমাণু 104.45° কোণে অক্সিজেন পরমাণুর সাথে সংযুক্ত থাকে। | by IUPAC nomenclature. In keeping with the basic rules of chemical nomenclature, water would have a systematic name of dihydrogen monoxide, but this is not among the names published by the International Union of Pure and Applied Chemistry. It is a rarely used name of water, and mostly used in various hoaxes or spoofs that call for this &quot;lethal chemical&quot; to be banned, such as in the dihydrogen monoxide hoax. Other systematic names for water include hydroxic acid, hydroxylic acid, and hydrogen hydroxide, using acid and base names. None of these exotic names are used widely. Properties Water is the chemical substance with chemical formula ; one molecule of water has two hydrogen atoms covalently bonded to a single oxygen atom. Water is a tasteless, odorless liquid at ambient temperature and pressure, and appears colorless in small quantities, although it has its own intrinsic very light blue hue. Ice also appears colorless, and water vapor is essentially invisible as a gas. Water is primarily a liquid under standard conditions, which is not predicted from its relationship
 
-### test_query333 · negative_test_query333_00002 · DIFFERENT
+### test_query1352 · negative_test_query1352_00001 · PARTIAL
 
-Windows 189250 / 741407 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6307 passage 2
+Windows 201495 / 450004 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4382 passage 1
 
-Olive family shared, Jasmineae sections absent
+Both give water&#x27;s standard boiling point and pressure dependence, while providing different applications and other phase details.
 
 Evaluation | Training
 ---|---
-প্রজাতি ও গণসহকারে Jasminum জলপাই পরিবারের (Oleaceae) Jasmineae হিসেবে বিন্যস্ত হয়। Jasminum কে পাঁচটি সেকশনে ভাগ করা হয়—Alternifolia, Jasminum, Primulina, Trifoliolata, এবং Unifoliolata. | Jasmine (taxonomic name Jasminum ) is a genus of shrubs and vines in the olive family (Oleaceae). It contains around 200 species native to tropical and warm temperate regions of Eurasia, Australasia and Oceania. Jasmines are widely cultivated for the characteristic fragrance of their flowers. A number of unrelated plants contain the word &quot;Jasmine&quot; in their common names (see Other plants called &quot;Jasmine&quot;).
+লনাঙ্ক এবং ১০০° সেলসিয়াসকে বলা হয় জল বা পানির স্ফুটনাঙ্ক। গলনাঙ্ক ও স্ফুটনাঙ্কের এই মান (যথাক্রমে, ০° ও ১০০° সেলসিয়াস) এক বায়ুমণ্ডলীয় চাপেই পরিলক্ষিত হয়। বলা বাহুল্য, বায়ু-চাপের পরিবর্তনের সংগে সমস্ত পদার্থের গলনাঙ্ক ও স্ফুটনাঙ্কের মানের পরিবর্তন হয়। জলীয় বাষ্প ঊর্ধ বায়ুমণ্ডলে ঠাণ্ডা হয়ে যখন সূক্ষ্ম জল-কণা ও বরফ-কণায় রুপান্তরিত হয়, তখন তাকে আমরা বলি মেঘ। যখন জল-কণাগুলি আকারে বৃদ্ধি পেয়ে পৃথিবীর | such as natural gas lines are sometimes specified in inches of water, typically written as w.c. (water column) or w.g. (inches water gauge). A typical gas-using residential appliance in the US is rated for a maximum of 14 w.c., which is approximately 35 hPa. Similar metric units with a wide variety of names and notation based on millimetres, centimetres or metres are now less commonly used. Boiling point of water Clean fresh water boils at about 100 C at earth&#x27;s standard atmospheric pressure. The boiling point is the temperature at which the vapor pressure is equal to the atmospheric pressure around the water. Because of this, the boiling point of water is lower at lower pressure and higher at higher pressure. This is why cooking at high elevations requires adjustments to recipes. A rough approximation of elevation can be obtained by measuring the temperature at which water boils; in the mid-19th century, this method was used by explorers. Measurement and maps An important application of the knowledge that atmospheric pressure varies directly with altitude was in
 
-### test_query334 · negative_test_query334_00000 · PARTIAL
+### test_query1352 · negative_test_query1352_00001 · PARTIAL
 
-Windows 189257 / 1588638 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 19671 passage 1
+Windows 201493 / 549508 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13437 passage 1
 
-Gaudiya Chaitanya embodies both Radha and Krishna
+Both discuss systematic water naming, with divergent IUPAC status and different structural or nomenclature details.
 
 Evaluation | Training
 ---|---
-পরম্পরা অনুসারে, এই আরাধনাকে বোঝার জন্য বিভিন্ন ব্যাখ্যার মধ্যে একটি ব্যক্তিগতবাদের সাধারণ উৎস আছে। বিশেষত চৈতন্যবাদী গৌড়ীয় বৈষ্ণবতত্ত্ব ও মিশন গভীরভাবে &quot;ব্যক্তিনিষ্ঠবাদী&quot;, যা কৃষ্ণের সর্বোচ্চতা, রাধা-কৃষ্ণের রূপে চৈতন্য মহাপ্রভুর পরিচয়, ব্যক্তির নিজের বাস্তবিকতা ও নিত্যতা, এবং সর্বপ্রথম ও প্রধানতম ভাবে একজন ব্যক্তির রূপে পরম সত্য ও ঈশ্বরের কাছে পৌঁছানোর ঘোষণা করে। | Chaitanya Mahaprabhu (; born Vishvambhar Mishra), was a 15th-century Indian Hindu saint from Bengal who is considered to be the combined avatar of Radha and Krishna by his disciples and various scriptures. Chaitanya Mahaprabhu&#x27;s mode of worshipping Krishna with bhajan-kirtan and dance had a profound effect on Vaishnavism in Bengal. He was also the chief proponent of the Vedantic philosophy of Achintya Bheda Abheda Tattva. Mahaprabhu founded Gaudiya Vaishnavism ( the Brahma-Madhva-Gaudiya Sampradaya). He expounded Bhakti yoga and popularized the chanting of the Hare Krishna Maha-mantra. He composed the Shikshashtakam (eight devotional prayers).
+জল বা পানির রাসায়নিক সংকেত হল H2O। ইউপ্যাক (IUPAC) নিয়ম অনুযায়ী পানির রাসায়নিক নাম ডাইহাইড্রোজেন মনোঅক্সাইড। অর্থাৎ জল বা পানির একেকটি অণু একটি অক্সিজেন পরমাণু এবং দু&#x27;টি হাইড্রোজেন পরমাণুর সমযোজী বন্ধনে গঠিত। এই H2O যৌগটির একটি প্রধান বৈশিষ্ট্য হল - অপেক্ষাকৃত অল্প তাপমাত্রার পরিসরের মধ্যে এর তিনটি বিভিন্ন অবস্থা— কঠিন, তরল ও বায়বীয় পরিলক্ষিত হয়। হাইড্রোজেন পরমাণু 104.45° কোণে অক্সিজেন পরমাণুর সাথে সংযুক্ত থাকে। | ropyran. The simplest systematic name of water is hydrogen oxide. This is analogous to related compounds such as hydrogen peroxide, hydrogen sulfide, and deuterium oxide (heavy water). The polarized form of the water molecule, , is also called hydron hydroxide by IUPAC nomenclature. In keeping with the basic rules of chemical nomenclature, water would have a systematic name of dihydrogen monoxide, but this is not among the names published by the International
 
-### test_query335 · negative_test_query335_00003 · PARTIAL
+### test_query1352 · negative_test_query1352_00002 · PARTIAL
 
-Windows 189268 / 386418 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 146 passage 9
+Windows 201498 / 385629 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 68 passage 13
 
-Quito Observatory among South America&#x27;s oldest
+Both quantify freshwater, ice, groundwater and minor reservoirs, while evaluation adds the water cycle and training adds total distribution.
 
 Evaluation | Training
 ---|---
-Jump up ^ http://oaq.epn.edu.ec/ Official Web Site of one of the oldest Observatories in South America, the Quito Astronomical Observatory | One of the oldest observatories in South America is the Quito Astronomical Observatory. Founded in 1873 and located 12 minutes south of the Equator in Quito, Ecuador. The Quito Astronomical Observatory is the National Observatory of Ecuador and is located in the Historic Center of Quito and is managed by the National Polytechnic School.
+িবীর পানির মাত্র ২.৫% হল বিশুদ্ধ পানি এবং বাকি ৯৮.৮% হল ভূগর্ভস্থ পানি ও বরফ। বিশুদ্ধ পানির ০.৩%-এরও কম অংশ পাওয়া যায় নদীতে, হ্রদে ও বায়ুমণ্ডলে এবং তার চেয়েও ন্যূনতর অংশ পাওয়া যায় বিভিন্ন জীবের শরীর ও উৎপাদিত পণ্যে। পৃথিবীতে পানি প্রতিনিয়তই বাষ্পীভবন, ঘনীভবন, বাষ্পত্যাগ, ইত্যাদি বিশিষ্ট পানিচক্র মাধ্যমে ঘূর্ণমান। বাষ্পীভবন ও বাষ্পত্যাগের কারণেই পৃথিবীতে বৃষ্টিপাত, তুষারপাত ইত্যাদি ঘটে। | Water covers 71% of the Earth&#x27;s surface. It is vital for all known forms of life. On Earth, 96.5% of the planet&#x27;s crust water is found in seas and oceans, 1.7% in groundwater, 1.7% in glaciers and the ice caps of Antarctica and Greenland, a small fraction in other large water bodies, 0.001% in the air as vapor, clouds (formed of ice and liquid water suspended in air), and precipitation. Only 2.5% of this water is freshwater, and 98.8% of that water is in ice (excepting ice in clouds) and groundwater. Less than 0.3% of all freshwater is in rivers, lakes, and the atmosphere, and an even smaller amount of the Earth&#x27;s freshwater (0.003%) is contained within biological bodies and manufactured products. A greater quantity of water is found in the earth&#x27;s interior.
 
-### test_query336 · negative_test_query336_00001 · PARTIAL
+### test_query1352 · negative_test_query1352_00002 · PARTIAL
 
-Windows 189277 / 660064 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 4813 passage 10
+Windows 201498 / 819454 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 3029 passage 4
 
-Dopamine reinforces smoking, withdrawal maintains dependence
+Both give about 2.5 percent freshwater and a tiny surface fraction, while adding different water cycle or mantle information.
 
 Evaluation | Training
 ---|---
-ূমপান করতে বাধ্য করতে পারে, প্রকৃত অভ্যাসটি আসলে অপারেন্ট কন্ডিশনিং এর একটি ফল। প্রাথমিক পর্যায়ে, ধূমপান আনন্দদায়ক অনুভূতি প্রদান করে (ডোপামিন ব্যবস্থার উপর তার ক্রিয়ার কারণে) এবং এইভাবে ইতিবাচক পুনর্প্ররোচনা বা পজিটিভ রিইনফোর্সমেন্ট এর একটি উৎস হিসেবে কাজ করে। একজন ব্যক্তি বহু বছর ধরে ধূমপান করার পর, প্রত্যাহারের উপসর্গ এবং নেতিবাচক পুনর্প্ররোচনা বা নেগেটিভ রিইনফোর্সমেন্টকে এড়ানোই প্রধান প্রেরণা হয়ে | Assistant: 1. Tobacco is highly addictive due to the presence of nicotine, a naturally occurring chemical that acts as a stimulant and addictive substance. When tobacco is smoked, nicotine is rapidly absorbed into the bloodstream through the lungs. It then reaches the brain within seconds, binding to specific receptors and releasing dopamine, a neurotransmitter associated with pleasure and reward. This release of dopamine creates a pleasurable sensation, reinforcing the behavior and leading to addiction. Studies have shown that nicotine addiction is as difficult to break as addiction to heroin or cocaine, making it one of the most addictive substances known. Nicotine withdrawal symptoms, such as irritability, anxiety, and cravings, further contribute to the addictive nature of tobacco. 2. While tobacco itself has no recognized medicinal uses, certain derivatives of tobacco, such as nicotine replacement products (e.g., patches, gums, and lozenges), are used in nicotine replacement therapy to help individuals quit tobacco …
+িবীর পানির মাত্র ২.৫% হল বিশুদ্ধ পানি এবং বাকি ৯৮.৮% হল ভূগর্ভস্থ পানি ও বরফ। বিশুদ্ধ পানির ০.৩%-এরও কম অংশ পাওয়া যায় নদীতে, হ্রদে ও বায়ুমণ্ডলে এবং তার চেয়েও ন্যূনতর অংশ পাওয়া যায় বিভিন্ন জীবের শরীর ও উৎপাদিত পণ্যে। পৃথিবীতে পানি প্রতিনিয়তই বাষ্পীভবন, ঘনীভবন, বাষ্পত্যাগ, ইত্যাদি বিশিষ্ট পানিচক্র মাধ্যমে ঘূর্ণমান। বাষ্পীভবন ও বাষ্পত্যাগের কারণেই পৃথিবীতে বৃষ্টিপাত, তুষারপাত ইত্যাদি ঘটে। | The total volume of water on Earth is estimated at 1.386 billion km3 (333 million cubic miles), with 97.5% being salt water and 2.5% being fresh water. Of the fresh water, only 0.3% is in liquid form on the surface. In addition, the lower mantle of inner earth may hold as much as 5 times more water than all surface water combined (all oceans, all lakes, all rivers).
 
-### test_query336 · negative_test_query336_00003 · PARTIAL
+### test_query1352 · negative_test_query1352_00002 · PARTIAL
 
-Windows 189280 / 1395490 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 34327 passage 1
+Windows 201497 / 560886 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14190 passage 2
 
-Smoking causes bronchial inflammation, cough and breathing difficulty
+Both describe global saltwater, groundwater and frozen fractions, while giving different figures and other reservoirs.
 
 Evaluation | Training
 ---|---
-ব্রংকাইটিসঃ ধূমপান থেকে শ্বাসনালিতে প্রদাহ এবং কাশির সৃষ্টি হয়। একে ব্রংকাইটিস বলে। এতে শ্বাসনালি ধীরে ধীরে সংকুচিত হয়। হাঁপানি শ্বাসকষ্ট সৃষ্টি হয়। ফুসফস অনেকাংশে নিষ্ক্রিয় হয়। | So erkennen Sie COPD Quälender Husten, zäher Auswurf und schlimme Atemnot - die chronisch obstruktive Lungenerkrankung (COPD), auch Raucherhusten genannt, ist keine harmlose Erkältung, sondern eine chronische Erkrankung der Lunge. Um schwere Komplikationen zu verhindern, ist eine frühe Therapie notwendig. Welche Anzeichen typisch für eine COPD sind, erfahren Sie hier. Etwa ein Prozent der Deutschen leidet an COPD. Nach Aussagen des Statistischen Bundesamts rangierte das Lungenleiden 2010 auf Platz fünf der Todesursachenstatistik. Hauptursache für die entzündeten und dauerhaft verengten Atemwege ist das Rauchen. Tatsächlich sind knapp 90 Prozent aller Betroffenen Raucher oder Ex-Raucher. Auch die chronische Bronchitis wird vor allem durch Rauchen verursacht. Dabei handelt es sich um eine dauerhafte Entzündung der Atemwege. Anders als die COPD ist eine chronische Bronchitis normalerweise heilbar, denn hier haben noch keine Umbauprozesse des Gewebes stattgefunden, die in einer bleibenden Verengung der Bronchien enden. Unbehandelt kann chronische Bronchitis Auslöser der COPD
+ভূপৃষ্ঠের ৭০.৯% অংশ জুড়ে পানির অস্তিত্ব রয়েছে এবং পৃথিবীর প্রায় সমস্ত জীবের জীবনধারণের জন্যই পানি একটি অত্যাবশ্যক পদার্থ। পৃথিবীতে প্রাপ্ত পানির ৯৬.৫% পাওয়া যায় মহাসাগরে, ১.৭% ভূগর্ভে, ১.৭% হিমশৈল ও তুষার হিসেবে, একটি ক্ষুদ্র অংশ অন্যান্য বড় জলাশয়ে এবং ০.০০১% বায়ুমণ্ডলে অবস্থিত মেঘ, জলীয় বাষ্প হিসেবে ও বৃষ্টিপাত, তুষারপাত, ইত্যাদিরূপে। পৃথিবীর পানির মাত্র ২.৫% হল বিশুদ্ধ পানি এবং বাকি ৯৮.৮% হল ভূগর্ভস্থ পানি | ater to the maximum degree. Out of all the water on Earth, saline water in oceans, seas and saline groundwater make up about 97% of it. Only 2.5–2.75% is fresh water, including 1.75–2% frozen in glaciers, ice and snow, 0.5–0.75% as fresh groundwater and soil moisture, and less than 0.01% of it as surface water in lakes, swamps and rivers. Freshwater lakes contain about 87% of this fresh surface water, including 29% in the African Great Lakes, 20% in Lake Baikal in Russia, 21% in the North American Great Lakes,
 
-### test_query336 · negative_test_query336_00005 · PARTIAL
+### test_query1352 · negative_test_query1352_00005 · PARTIAL
 
-Windows 189283 / 1128959 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 3940 passage 11
+Windows 201503 / 549505 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13437 passage 0
 
-Medication plus behavioral support improves smoking cessation
+Both describe water&#x27;s standard state, taste, odor and visual appearance, while training also discusses chemical names and composition.
 
 Evaluation | Training
 ---|---
-ায় দেখা গেছে যে ওষুধ এবং আচরণগত সমর্থনের সমন্বয় ন্যূনতম হস্তক্ষেপ বা স্বাভাবিক যত্নের চেয়ে বেশি কার্যকর ছিল। কোচরেনের আরেকটি পর্যালোচনা &quot;পরামর্শ প্রদান করে যে ধূমপান বন্ধ করা বা হঠাৎ করে ত্যাগ করার ফলে উচ্চতর ত্যাগের হার বৃদ্ধি পায় না; তাই কীভাবে ধূমপান ত্যাগ করা যেতে পারে সে ব্যাপারে জনগণকে একাধিক বিকল্প দেওয়া যেতে পারে, এবং যারা বিশেষভাবে ধূমপান কমাতে চান তাদের সমর্থন প্রদান করা যেতে পারে। | o, an Asthma Bronchiale zu erkranken, nimmt bei Passivrauchern um 40 bis 60 Prozent zu. Über 40% der Raucher würden ja gerne aufhören, geben aber auch zu, dass sie es letztlich nicht schaffen. Denn neben der körperlichen Abhängigkeit ist Nikotinsucht durch eine starke psychische Komponente gekennzeichnet. Versuche, den Rauchausstieg mit Willenskraft, dem so genannten „kalten Entzug” alleine zu bewältigen sind häufig nicht erfolgreich. Nach einem Jahr sind mit dieser Methode nur circa drei bis fünf Prozent der Raucher immer noch abstinent. Deutlich steigern lassen sich die Erfolgschancen von ausstiegsmotivierten Rauchern durch das Zusammenspiel von ärztlicher Unterstützung, verhaltenstherapeutischen Ansätzen und den Einsatz von Medikamenten.
+স্বাভাবিক চাপ ও তাপমাত্রায় পানি তরল পদার্থ। পানি স্বাদ ও গন্ধহীন। পানি ও বরফের নিজস্ব বর্ণ সামান্য নীল হলেও, কম পরিমাণে উপস্থিত থাকলে উভয়ই বর্ণহীন মনে হয়। পানিীয় বাষ্পও বর্ণহীন, ফলে অদৃশ্য। | by IUPAC nomenclature. In keeping with the basic rules of chemical nomenclature, water would have a systematic name of dihydrogen monoxide, but this is not among the names published by the International Union of Pure and Applied Chemistry. It is a rarely used name of water, and mostly used in various hoaxes or spoofs that call for this &quot;lethal chemical&quot; to be banned, such as in the dihydrogen monoxide hoax. Other systematic names for water include hydroxic acid, hydroxylic acid, and hydrogen hydroxide, using acid and base names. None of these exotic names are used widely. Properties Water is the chemical substance with chemical formula ; one molecule of water has two hydrogen atoms covalently bonded to a single oxygen atom. Water is a tasteless, odorless liquid at ambient temperature and pressure, and appears colorless in small quantities, although it has its own intrinsic very light blue hue. Ice also appears colorless, and water vapor is essentially invisible as a gas. Water is primarily a liquid under standard conditions, which is not predicted from its relationship
 
-### test_query337 · negative_test_query337_00000 · PARTIAL
+### test_query1352 · negative_test_query1352_00005 · PARTIAL
 
-Windows 189287 / 1477111 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 3150 passage 11
+Windows 201503 / 549506 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13437 passage 0
 
-Rangpur hosts Rokeya, Cadet and Carmichael institutions
+Both describe colorless-looking ice, invisible vapor and liquid water under standard conditions, while training compares hydrides.
 
 Evaluation | Training
 ---|---
-রংপুর বিভাগের একমাত্র পুর্ণাঙ্গ সরকারি বিশ্ববিদ্যালয় বেগম রোকেয়া বিশ্ববিদ্যালয়, মুক্তিযুদ্ধে ৬ নম্বর সেক্টরে জীবন ত্যাগকারী বীর মুক্তিযোদ্ধা শহীদ আবু মঈন মোহাম্মদ আশফাকুস সামাদ বীর উত্তম এর স্মরণে প্রতিষ্ঠিত বীর উত্তম শহীদ সামাদ স্কুল এন্ড কলেজ, সেনাবাহিনী কর্তৃক পরিচালিত রংপুর ক্যাডেট কলেজ এবং উত্তরবঙ্গের অক্সফোর্ড খ্যাত কারমাইকেল কলেজ এই শহরের দক্ষিণাংশে অবস্থিত। | The major cities of this new division are Rangpur, Saidpur and Dinajpur. Rangpur has well-known educational institutions, such as Carmichael College, Hajee Mohammad Danesh Science and Technology University, Rangpur Medical College, Rangpur Cadet College, Begum Rokeya University and Bangladesh Army University of Science and Technology, Saidpur.
+স্বাভাবিক চাপ ও তাপমাত্রায় পানি তরল পদার্থ। পানি স্বাদ ও গন্ধহীন। পানি ও বরফের নিজস্ব বর্ণ সামান্য নীল হলেও, কম পরিমাণে উপস্থিত থাকলে উভয়ই বর্ণহীন মনে হয়। পানিীয় বাষ্পও বর্ণহীন, ফলে অদৃশ্য। | Ice also appears colorless, and water vapor is essentially invisible as a gas. Water is primarily a liquid under standard conditions, which is not predicted from its relationship to other analogous hydrides of the oxygen family in the periodic table, which are gases such as hydrogen sulfide. The elements surrounding oxygen in the periodic table, nitrogen, fluorine, phosphorus, sulfur and chlorine, all combine with hydrogen to produce gases under standard conditions. The reason that water forms a liquid is that oxygen is more electron
 
-### test_query338 · negative_test_query338_00002 · PARTIAL
+### test_query1352 · negative_test_query1352_00006 · PARTIAL
 
-Windows 189301 / 557202 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13945 passage 3
+Windows 201504 / 549516 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13437 passage 15
 
-Wöhler produced aluminum in 1827 and credited
+Both describe transmission of visible sunlight and absorption of most UV and IR, while training adds exceptions and other wavelengths.
 
 Evaluation | Training
 ---|---
-১৭৬০ সালের দিকে অ্যালুমিনিয়াম উৎপাদন নিয়ে প্রথম কাজ শুরু হয়। যদিও এর বেশ পরে ১৮২৪ সালে ওলন্দাজ রসায়নবিদ হান্স ক্রিশ্চিয়ান ওরস্টেড প্রথম একাজে সাফল্য লাভ করেন। ১৮২৭ সালে আরেক জার্মান বিজ্ঞানী ফ্রিডরিক ভোলার ওরস্টেডের পরীক্ষাটি বিশদভাবে আবার পরিচালনা করেন এবং ১৮৪৫ প্রথম অ্যালুমিনিয়ামের ন্যায় ভৌত ধর্ম বিশিষ্ট কিছু টুকরো আবিষ্কারে সক্ষম হন। এর বহুপরে তাকেই অ্যালুমিনিয়ামের আবিষ্কারকের মর্যাদা দেয়া | was pure potassium. He conducted a similar experiment in 1827 by mixing anhydrous aluminium chloride with potassium and produced aluminium. Wöhler is therefore generally credited with isolating aluminium (Latin alumen, alum). Further, Pierre Berthier discovered aluminium in bauxite ore. Henri Etienne Sainte-Claire Deville improved Wöhler&#x27;s method in 1846. As described in his 1859 book, aluminium trichloride could be reduced by sodium, which was more convenient and less expensive than potassium, which Wöhler had used. In the mid-1880s, aluminium metal was exceedingly difficult to produce, which made pure aluminium more valuable than gold. So celebrated was the metal that bars of aluminium were exhibited at the Exposition Universelle of 1855. Napoleon III of France is reputed to have held a banquet where the most honored guests were given aluminium utensils, while the others made do with gold. Aluminium was selected as the material to use for the 100 oz capstone of the Washington Monument in 1884, a time when one ounce (30 grams) cost the daily wage of a common worker on
+দৃশ্যমান তড়িচ্চুম্বকীয় বর্ণালীতে স্বচ্ছ হওয়ায় পানিতে সূর্যের আলো প্রবেশ করতে পারে, যা জলজ উদ্ভিদের জীবনধারণে গুরুত্বপূর্ণ ভূমিকা পালন করে। যদিও অতিবেগুনী এবং অবলোহিত রশ্মিসমূহের প্রায় সম্পূর্ণ অংশই পানিতে শোষিত হয়। | hus most rain is slightly acidic. If high amounts of nitrogen and sulfur oxides are present in the air, they too will dissolve into the cloud and rain drops, producing acid rain. Electromagnetic absorption Water is relatively transparent to visible light, near ultraviolet light, and far-red light, but it absorbs most ultraviolet light, infrared light, and microwaves. Most photoreceptors and photosynthetic pigments utilize the portion of the light spectrum that is transmitted well through water. Microwave ovens take advantage of
 
-### test_query338 · negative_test_query338_00004 · PARTIAL
+### test_query1352 · negative_test_query1352_00007 · PARTIAL
 
-Windows 189305 / 557204 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13945 passage 4
+Windows 201505 / 549513 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13437 passage 6
 
-Bayer alkali treatment separates insoluble impurities
+Both explain water polarity, dipole attraction and hydrogen bonds, while training adds boiling point and bond dynamics.
 
 Evaluation | Training
 ---|---
-এ পদ্ধতিতে বক্সাইটকে অ্যালুমিনিয়াম অক্সাইডে পরিণত করা হয়। প্রথমে বক্সাইটকে বিগলিত করা হয়। এরপর তাকে সোডিয়াম হাইড্রক্সাইডের গরম দ্রবণে মিশ্রিত করা হয়। তারপর একটি ডাইজেস্টার পাত্রে উচ্চ চাপ প্রয়োগ করলে অ্যালুমিনিয়াম হাইড্রক্সাইড পাওয়া যায় এবং অপদ্রব্যগুলো অদ্রবণীয় হয়ে আলাদা হয়ে যায়। | Bauxite is converted to aluminium oxide (Al2O3) by the Bayer process. Relevant chemical equations are: Al2O3 + 2 NaOH → 2 NaAlO2 + H2O 2 H2O + NaAlO2 → Al(OH)3 + NaOH The intermediate, sodium aluminate, with the simplified formula NaAlO2, is soluble in strongly alkaline water, and the other components of the ore are not. Depending on the quality of the bauxite ore, twice as much waste (&quot;Bauxite tailings&quot;) as alumina is generated. The conversion of alumina to aluminium metal is achieved by the Hall–Héroult process. In this energy-intensive process, a solution of alumina in a molten (950 and) mixture of cryolite (Na3AlF6) with calcium fluoride is electrolyzed to produce metallic aluminium: Al3+ + 3 e− → Al The liquid aluminium metal sinks to the bottom of the solution and is tapped off, and usually cast into large blocks called aluminium billets for further processing. Oxygen is produced at the anode: 2 O2− + C → CO2 + 4 e− The carbon anode is consumed by reaction with oxygen to form carbon dioxide gas, with a small quantity of
+অক্সিজেন পরমাণুর তড়িৎ-ঋণাত্মকতা হাইড্রোজেনের তুলনায় বেশি হওয়ায় তাতে সামান্য ঋণাত্মক তড়িৎআধান থাকে এবং হাইড্রোজেন পরমাণুগুলি সামান্য পরিমাণে ধনাত্মক তড়িৎধর্মী হয়। এরফলে পানির অণুতে একটি দ্বিমেরু ভ্রামকের সৃষ্টি হয়। এই ধর্মের জন্যে পানির অণুগুলি তার আকারের তুলনায় অস্বাভাবিক রকমের বেশি সংখ্যক আন্তঃআণবিক হাইড্রোজেন বন্ধনী তৈরী করতে পারে। এইসব কারণে পানির অণুগুলির মধ্যে সংসক্তি বল অত্যন্ত দৃঢ় | as hydrogen sulfide. The elements surrounding oxygen in the periodic table, nitrogen, fluorine, phosphorus, sulfur and chlorine, all combine with hydrogen to produce gases under standard conditions. The reason that water forms a liquid is that oxygen is more electronegative than all of these elements with the exception of fluorine. Oxygen attracts electrons much more strongly than hydrogen, resulting in a net positive charge on the hydrogen atoms, and a net negative charge on the oxygen atom. These atomic charges give each water molecule a net dipole moment. Electrical attraction between water molecules due to this dipole pulls individual molecules closer together, making it more difficult to separate the molecules and therefore raising the boiling point. This attraction is known as hydrogen bonding. The molecules of water are constantly moving in relation to each other, and the hydrogen bonds are continually breaking and reforming at timescales faster than 200 femtoseconds (2×10−13 seconds). However, these bonds are strong enough to create many of the peculiar properties of
 
-### test_query338 · negative_test_query338_00004 · PARTIAL
+### test_query1352 · negative_test_query1352_00007 · PARTIAL
 
-Windows 189305 / 557199 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13945 passage 1
+Windows 201506 / 1573507 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 17120 passage 2
 
-Bayer process converts bauxite with sodium hydroxide
+Both define capillary rise against gravity, while evaluation gives causes, surface tension and plants and training supplies synonyms.
 
 Evaluation | Training
 ---|---
-এ পদ্ধতিতে বক্সাইটকে অ্যালুমিনিয়াম অক্সাইডে পরিণত করা হয়। প্রথমে বক্সাইটকে বিগলিত করা হয়। এরপর তাকে সোডিয়াম হাইড্রক্সাইডের গরম দ্রবণে মিশ্রিত করা হয়। তারপর একটি ডাইজেস্টার পাত্রে উচ্চ চাপ প্রয়োগ করলে অ্যালুমিনিয়াম হাইড্রক্সাইড পাওয়া যায় এবং অপদ্রব্যগুলো অদ্রবণীয় হয়ে আলাদা হয়ে যায়। | Jamaica; it is also mined from lesser deposits in China, India, Indonesia, Russia, and Suriname. Production and refinement Bayer process and Hall–Héroult processes Bauxite is converted to aluminium oxide (Al2O3) by the Bayer process. Relevant chemical equations are: Al2O3 + 2 NaOH → 2 NaAlO2 + H2
+করতে পারে। এইসব কারণে পানির অণুগুলির মধ্যে সংসক্তি বল অত্যন্ত দৃঢ় হয়। যে কারণে পানির পৃষ্ঠটান এবং কৈশিকীয় বলের মান বেশি হয়। অত্যন্ত সরু নল (কৈশিকীয় নল) দ্বারা মাধ্যাকর্ষণের বিপরীতে পানির ওপরে উঠে যাওয়ার প্রবণতাকে কৈশিকীয় ক্রিয়া বলে। পানির এই ধর্মের জন্যেই মাটি থেকে পানি শোষণ করে বেঁচে থাকা উদ্ভিদেরা তা করতে পারে। | Capillary action (sometimes called capillarity, capillary motion, capillary rise, capillary effect, or wicking) is the process of a liquid flowing in a narrow space without the assistance of, or even in opposition to, any external forces like gravity.
 
-### test_query338 · negative_test_query338_00006 · PARTIAL
+### test_query1352 · negative_test_query1352_00007 · PARTIAL
 
-Windows 189307 / 1486463 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4365 passage 3
+Windows 201505 / 599682 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16912 passage 12
 
-Molten cryolite and alumina electrolyzed near 950°C
+Both link electronegativity and dipole attraction in water, while evaluation explicitly discusses hydrogen bonding and training moves to oxides.
 
 Evaluation | Training
 ---|---
-এটি মূলত তড়িৎ বিশ্লেষণ পদ্ধতিতে অ্যালুমিনিয়াম ধাতুর পৃথকীকরণ প্রক্রিয়া। অ্যালুমিনাকে ৯৫০-৯৮০ ডিগ্রি সেলসিয়াস বিগলিত করা হয়। প্রকৃতপক্ষে অ্যালুমিনার গলনাঙ্ক এর চেয়েও বেশি। ক্রাইওলাইট (Na3AlF6) প্রয়োগে এই তাপমাত্রায় বিগলন কার্য সম্পন্ন হয়। এরপর তড়িৎ বিশ্লেষণ শুরু হলে পাত্রের তলায় গলিত ধাতু তৈরি হতে থাকে। এই ধাতুর প্রবাহকে নিয়ন্ত্রণ করে বিশাল বিশাল অ্যালুমিনিয়াম দন্ড তৈরি করা হয় যা অ্যালুমিনিয়াম | The Hall–Héroult process is the major industrial process for smelting aluminium. It involves dissolving aluminium oxide (alumina) (obtained most often from bauxite, aluminium&#x27;s chief ore, through the Bayer process) in molten cryolite, and electrolyzing the molten salt bath, typically in a purpose-built cell. The Hall–Héroult process applied at industrial scale happens at 940–980 °C and produces 99.5–99.8% pure aluminium. Recycled aluminum requires no electrolysis, thus it does not end up in this process.
+অক্সিজেন পরমাণুর তড়িৎ-ঋণাত্মকতা হাইড্রোজেনের তুলনায় বেশি হওয়ায় তাতে সামান্য ঋণাত্মক তড়িৎআধান থাকে এবং হাইড্রোজেন পরমাণুগুলি সামান্য পরিমাণে ধনাত্মক তড়িৎধর্মী হয়। এরফলে পানির অণুতে একটি দ্বিমেরু ভ্রামকের সৃষ্টি হয়। এই ধর্মের জন্যে পানির অণুগুলি তার আকারের তুলনায় অস্বাভাবিক রকমের বেশি সংখ্যক আন্তঃআণবিক হাইড্রোজেন বন্ধনী তৈরী করতে পারে। এইসব কারণে পানির অণুগুলির মধ্যে সংসক্তি বল অত্যন্ত দৃঢ় | a simple liquid with just van der Waals forces. Also, since oxygen has a higher electronegativity than hydrogen, the charge difference makes it a polar molecule. The interactions between the different dipoles of each molecule cause a net attraction force. Due to its electronegativity, oxygen forms chemical bonds with almost all other elements to give corresponding oxides. The surface of most metals, such as aluminium
 
-### test_query338 · negative_test_query338_00006 · PARTIAL
+### test_query1352 · negative_test_query1352_00007 · PARTIAL
 
-Windows 189307 / 557204 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13945 passage 4
+Windows 201505 / 599681 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16912 passage 12
 
-Cryolite electrolysis produces molten aluminum and billets
+Both connect oxygen electronegativity with molecular polarity and hydrogen-bond attraction, while training discusses other oxygen compounds.
 
 Evaluation | Training
 ---|---
-এটি মূলত তড়িৎ বিশ্লেষণ পদ্ধতিতে অ্যালুমিনিয়াম ধাতুর পৃথকীকরণ প্রক্রিয়া। অ্যালুমিনাকে ৯৫০-৯৮০ ডিগ্রি সেলসিয়াস বিগলিত করা হয়। প্রকৃতপক্ষে অ্যালুমিনার গলনাঙ্ক এর চেয়েও বেশি। ক্রাইওলাইট (Na3AlF6) প্রয়োগে এই তাপমাত্রায় বিগলন কার্য সম্পন্ন হয়। এরপর তড়িৎ বিশ্লেষণ শুরু হলে পাত্রের তলায় গলিত ধাতু তৈরি হতে থাকে। এই ধাতুর প্রবাহকে নিয়ন্ত্রণ করে বিশাল বিশাল অ্যালুমিনিয়াম দন্ড তৈরি করা হয় যা অ্যালুমিনিয়াম | Bauxite is converted to aluminium oxide (Al2O3) by the Bayer process. Relevant chemical equations are: Al2O3 + 2 NaOH → 2 NaAlO2 + H2O 2 H2O + NaAlO2 → Al(OH)3 + NaOH The intermediate, sodium aluminate, with the simplified formula NaAlO2, is soluble in strongly alkaline water, and the other components of the ore are not. Depending on the quality of the bauxite ore, twice as much waste (&quot;Bauxite tailings&quot;) as alumina is generated. The conversion of alumina to aluminium metal is achieved by the Hall–Héroult process. In this energy-intensive process, a solution of alumina in a molten (950 and) mixture of cryolite (Na3AlF6) with calcium fluoride is electrolyzed to produce metallic aluminium: Al3+ + 3 e− → Al The liquid aluminium metal sinks to the bottom of the solution and is tapped off, and usually cast into large blocks called aluminium billets for further processing. Oxygen is produced at the anode: 2 O2− + C → CO2 + 4 e− The carbon anode is consumed by reaction with oxygen to form carbon dioxide gas, with a small quantity of
+অক্সিজেন পরমাণুর তড়িৎ-ঋণাত্মকতা হাইড্রোজেনের তুলনায় বেশি হওয়ায় তাতে সামান্য ঋণাত্মক তড়িৎআধান থাকে এবং হাইড্রোজেন পরমাণুগুলি সামান্য পরিমাণে ধনাত্মক তড়িৎধর্মী হয়। এরফলে পানির অণুতে একটি দ্বিমেরু ভ্রামকের সৃষ্টি হয়। এই ধর্মের জন্যে পানির অণুগুলি তার আকারের তুলনায় অস্বাভাবিক রকমের বেশি সংখ্যক আন্তঃআণবিক হাইড্রোজেন বন্ধনী তৈরী করতে পারে। এইসব কারণে পানির অণুগুলির মধ্যে সংসক্তি বল অত্যন্ত দৃঢ় | to 60 cm thick is first heated with a small oxy-acetylene flame and then quickly cut by a large stream of . Compounds The oxidation state of oxygen is −2 in almost all known compounds of oxygen. The oxidation state −1 is found in a few compounds such as peroxides. Compounds containing oxygen in other oxidation states are very uncommon: −1/2 (superoxides), −1/3 (ozonides), 0 (elemental, hypofluorous acid), +1/2 (dioxygenyl), +1 (dioxygen difluoride), and +2 (oxygen difluoride). Oxides and other inorganic compounds Water () is an oxide of hydrogen and the most familiar oxygen compound. Hydrogen atoms are covalently bonded to oxygen in a water molecule but also have an additional attraction (about 23.3 kJ·mol−1 per hydrogen atom) to an adjacent oxygen atom in a separate molecule. These hydrogen bonds between water molecules hold them approximately 15% closer than what would be expected in a simple liquid with just van der Waals forces. Also, since oxygen has a higher electronegativity than hydrogen, the charge difference makes it a polar molecule. The interactions
 
-### test_query339 · negative_test_query339_00000 · PARTIAL
+### test_query1353 · negative_test_query1353_00000 · PARTIAL
 
-Windows 189310 / 1602618 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22001 passage 6
+Windows 201507 / 738751 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 5972 passage 7
 
-Lost biography and unknown family, Conon and Eratosthenes
+Both connect statehood to governmental power over territory, while evaluation uses Weber and Somaliland and training lists legal criteria.
 
 Evaluation | Training
 ---|---
-আর্কিমিডিসের বন্ধু হেরাক্লিডিস তার একটি জীবনী লিখেছিলেন, কিন্তু সেটি পরবর্তীতে হারিয়ে যায়। আর্কিমিডিসের জীবনের অনেক খুঁটিনাটি তথ্য তাই আর জানা যায়নি। যেমন তিনি বিয়ে করেছিলেন কিনা, তার কোন সন্তান ছিল কিনা এগুলো এখনো অজানা। যৌবনে আর্কিমিডিস সম্ভবত মিসরের আলেকজান্দ্রিয়ায় পড়াশুনা করেছিলেন, যেখানে কোনোন অভ সামোস এবং এরাতোস্থেনেস অফ সিরেন তার সহপাঠী ছিলেন। তিনি কোনোন অভ সামোসকে তার বন্ধু হিসেবে উল্লেখ | Archimedes was born c. 287 BC in the seaport city of Syracuse, Sicily, at that time a self-governing colony in Magna Graecia. The date of birth is based on a statement by the Byzantine Greek historian John Tzetzes that Archimedes lived for 75 years before his death in 212 BC. In the Sand-Reckoner, Archimedes gives his father&#x27;s name as Phidias, an astronomer about whom nothing else is known. A biography of Archimedes was written by his friend Heracleides, but this work has been lost, leaving the details of his life obscure. It is unknown, for instance, whether he ever married or had children, or if he ever visited Alexandria, Egypt, during his youth. From his surviving written works, it is clear that he maintained collegiate relations with scholars based there, including his friend Conon of Samos and the head librarian Eratosthenes of Cyrene.
+প্রায়োগিক দিক থেকে দেখতে গেলে, ম্যাক্স ওয়েবারের প্রভাবশালী সঙ্গানুযায়ী- এটি এমন একটি সংস্থা , নির্দিষ্ট এলাকার ভেতর আইনসিদ্ধ বলপ্রয়োগের ক্ষেত্রে যার রয়েছে একচ্ছত্র আধিপত্য। এমন কর্তৃপক্ষ সংশ্লিষ্ট এলাকায় নিজস্ব আইনি আদেশ আরোপ করতে পারে, এমনকি যদি সেই কর্তৃপক্ষ আইনগতভাবে অপরাপর রাষ্ট্র দ্বারা, রাষ্ট্র হিসেবে স্বীকৃত নাও হয় তবুও। উদাহরণ হিসেবে সোমালিল্যান্ডের সোমালি অঞ্চলের কথা বলা যেতে পারে। | A sovereign state is, in international law, a nonphysical juridical entity that is represented by one centralized government that has sovereignty over a geographic area. International law defines sovereign states as having a permanent population, defined territory, one government, and the capacity to enter into relations with other sovereign states. It is also normally understood that a sovereign state is neither dependent on nor subjected to any other power or state.
 
-### test_query339 · negative_test_query339_00000 · PARTIAL
+### test_query1353 · negative_test_query1353_00004 · PARTIAL
 
-Windows 189310 / 484496 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 3362 passage 11
+Windows 201513 / 422067 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2948 passage 15
 
-Lost Heracleides biography, unknown family and Alexandria contemporaries
+Both connect storable agricultural surpluses with a division of labor, while evaluation links this to centralization and training compares cultivation methods.
 
 Evaluation | Training
 ---|---
-আর্কিমিডিসের বন্ধু হেরাক্লিডিস তার একটি জীবনী লিখেছিলেন, কিন্তু সেটি পরবর্তীতে হারিয়ে যায়। আর্কিমিডিসের জীবনের অনেক খুঁটিনাটি তথ্য তাই আর জানা যায়নি। যেমন তিনি বিয়ে করেছিলেন কিনা, তার কোন সন্তান ছিল কিনা এগুলো এখনো অজানা। যৌবনে আর্কিমিডিস সম্ভবত মিসরের আলেকজান্দ্রিয়ায় পড়াশুনা করেছিলেন, যেখানে কোনোন অভ সামোস এবং এরাতোস্থেনেস অফ সিরেন তার সহপাঠী ছিলেন। তিনি কোনোন অভ সামোসকে তার বন্ধু হিসেবে উল্লেখ | Archimedes was born c. 287 BC in the seaport city of Syracuse, Sicily, at that time a self-governing colony in Magna Graecia. The date of birth is based on a statement by the Byzantine Greek historian John Tzetzes that Archimedes lived for 75 years. In The Sand Reckoner, Archimedes gives his father&#x27;s name as Phidias, an astronomer about whom nothing else is known. Plutarch wrote in his Parallel Lives that Archimedes was related to King Hiero II, the ruler of Syracuse. A biography of Archimedes was written by his friend Heracleides but this work has been lost, leaving the details of his life obscure. It is unknown, for instance, whether he ever married or had children. During his youth, Archimedes may have studied in Alexandria, Egypt, where Conon of Samos and Eratosthenes of Cyrene were contemporaries. He referred to Conon of Samos as his friend, while two of his works (The Method of Mechanical Theorems and the Cattle Problem) have introductions addressed to Eratosthenes.
+প্রাথমিক স্তরের রাষ্ট্রের অস্তিত্ব দেখতে পাওয়া যায় যখনই ক্ষমতাকে টেকসইভাবে কেন্দ্রীভূত করা যায়। “কৃষি ও কলম” প্রায় সব ক্ষেত্রেই এই প্রক্রিয়ার সাথে যুক্ত। কৃষি, উদ্বৃত্ত ফসল উৎপাদন ও তার সঞ্চয়কে সম্ভব করে তুলেছে। এটাই পর্যায়ক্রমে এমন এক শ্রেণীর উদ্ভব সম্ভব করে তুলেছে যারা কৃষি উদ্বৃত্তের মজুত নিয়ন্ত্রণ ও রক্ষা করতো। একই সাথে এই কাজে সময় ব্যয় করায় তারা ক্রমেই তাদের নিজেদের জীবিকানির্বাহী | civilisations. All civilizations have depended on agriculture for subsistence. Grain farms can result in accumulated storage and a surplus of food, particularly when people use intensive agricultural techniques such as artificial fertilisation, irrigation and crop rotation. It is possible but more difficult to accumulate horticultural production, and so civilisations based on horticultural gardening have been very rare. Grain surpluses have been especially important because they can be stored for a long time. A surplus of food permits some people to do things besides produce food for a
 
-### test_query339 · negative_test_query339_00001 · PARTIAL
+### test_query1354 · negative_test_query1354_00005 · PARTIAL
 
-Windows 189312 / 1602619 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22001 passage 7
+Windows 201524 / 1174622 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 8748 passage 4
 
-Roman soldier killed Archimedes during siege of Syracuse
+Both discuss food and water for hepatitis A and blood for B, while training adds examples and personal vaccination details.
 
 Evaluation | Training
 ---|---
-২১২ খৃস্টপূর্বাব্দে দ্বিতীয় পিউনিক যুদ্ধের সময় আর্কিমিডিস নিহত হন, যখন রোমান সেনাপতি জেনারেল মার্কাস ক্লডিয়াস মার্সেলাস দুই বছর ধরে অবরোধের পর সিরাকিউজ শহর দখল করেন। প্লুটার্খের বিবরণ অনুযায়ী, সিরাকিউজের পতনের সময় আর্কিমিডিস একটি গাণিতিক চিত্র নিয়ে ব্যস্ত ছিলেন। এক রোমান সৈন্য তাকে কাজ বন্ধ করে জেনারেল মার্সেলাসের সাথে দেখা করতে যাওয়ার নির্দেশ দেয়। আর্কিমিডিস তার কাজ শেষ না করে যেতে অস্বীকৃতি | Archimedes died during the siege of Syracuse, when he was killed by a Roman soldier despite orders that he should not be harmed. Cicero describes visiting Archimedes&#x27; tomb, which was surmounted by a sphere and a cylinder that Archimedes requested be placed there to represent his mathematical discoveries.
+১. হেপাটাইটিস-এ ও ই খাদ্য ও পানির মাধ্যমে সংক্রমিত হয়। আর বি, সি এবং ডি দূষিত রক্ত, সিরিঞ্জ এবং আক্রান্ত ব্যক্তির সঙ্গে শারীরিক সম্পর্কের মাধ্যমে ছড়ায়। তাই সব সময় বিশুদ্ধ খাদ্য ও পানি খেতে হবে। শরীরে রক্ত নেয়ার দরকার হলে অবশ্যই প্রয়োজনীয় স্ক্রিনিং করে নিতে হবে। ডিসপোজেবল সিরিঞ্জ ব্যবহার করাটাও খুবই জরুরী। | óżnika: 1. Wirusowe Zapalenie Wątroby A Można się jej nabawić poprzez spożywanie: - zakażonej wody, lodu, - owoców morza, wyłowionych z zakażonych zbiorników wodnych, - surowych warzyw i owoców, - nieugotowanej żywności, zakażonej podczas przygotowywania lub serwowania. Najłatwiej zachorować tam gdzie są niskie standardy higieniczne i sanitarne. Czas odporności: na swoim przypadku mogę powiedzieć, że po około 14 – 18 latach od szczepienia przeciwciał mam w organizmie bardzo dużo. Są różne źródła podające, że szczepienie powinno się utrzymywać od 10 nawet do 30 lat. Sugerowałbym jednak raz na kilka lat sprawdzić czy jest się odpornym. 2. Wirusowe Zapalenie Wątroby B Najłatwiej zarazić się WZW B jeśli choroba powszechnie występuje w miejscu, do którego zmierzacie lub poprzez kontakt z krwią i płynami ustrojowymi osoby zarażonej. Chorobę możecie złapać poprzez interwencje zdrowotne medyczne czy dentystyczne, w trakcie bezpośredniego kontaktu z ludzką krwią i płynami ustrojowymi. WZW B możemy zarazić się również w trakcie
 
-### test_query339 · negative_test_query339_00001 · PARTIAL
+### test_query1354 · negative_test_query1354_00005 · PARTIAL
 
-Windows 189314 / 1602619 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22001 passage 7
+Windows 201524 / 566010 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14548 passage 7
 
-Soldier killed Archimedes despite orders to spare him
+Both distinguish food-related and blood or body-fluid transmission across hepatitis types, while giving different prevention and course details.
 
 Evaluation | Training
 ---|---
-হয় এবং লোভে পড়ে তাকে হত্যা করে। বলা হয়ে থাকে যে, জেনারেল মার্সেলাস আর্কিমিডিসের বৈজ্ঞানিক প্রতিভা সম্পর্কে অবগত ছিলেন এবং তিনি তার কোন ক্ষতি না করার জন্য নির্দেশ দিয়েছিলেন। আর্কিমিডিসের মৃত্যুসংবাদ তাই তাকে ক্ষুব্ধ করে। | Archimedes died during the siege of Syracuse, when he was killed by a Roman soldier despite orders that he should not be harmed. Cicero describes visiting Archimedes&#x27; tomb, which was surmounted by a sphere and a cylinder that Archimedes requested be placed there to represent his mathematical discoveries.
+১. হেপাটাইটিস-এ ও ই খাদ্য ও পানির মাধ্যমে সংক্রমিত হয়। আর বি, সি এবং ডি দূষিত রক্ত, সিরিঞ্জ এবং আক্রান্ত ব্যক্তির সঙ্গে শারীরিক সম্পর্কের মাধ্যমে ছড়ায়। তাই সব সময় বিশুদ্ধ খাদ্য ও পানি খেতে হবে। শরীরে রক্ত নেয়ার দরকার হলে অবশ্যই প্রয়োজনীয় স্ক্রিনিং করে নিতে হবে। ডিসপোজেবল সিরিঞ্জ ব্যবহার করাটাও খুবই জরুরী। | positions and tend to affect characteristic populations. Ischemic hepatitis results from reduced blood flow to the liver as in shock, heart failure, or vascular insufficiency. Infectious Viral hepatitis Viral hepatitis is the most common type of hepatitis worldwide. Viral hepatitis is caused by five different viruses (hepatitis A, B, C, D, and E). Hepatitis A and hepatitis E behave similarly: they are both transmitted by the fecal-oral route, are more common in developing countries, and are self-limiting illnesses that do not lead to chronic hepatitis. Hepatitis B, hepatitis C, and hepatitis D are transmitted when blood or mucus membranes are exposed to infected blood and body fluids, such as semen and vaginal secretions. Viral particles have also been found in saliva and breastmilk. However, kissing, sharing utensils, and breastfeeding do not lead to transmission unless these fluids are introduced into open sores or cuts. Hepatitis B and C can present either acutely or chronically. Hepatitis D is a defective virus that requires hepatitis B to replicate and is only found
 
-### test_query339 · negative_test_query339_00001 · PARTIAL
+### test_query1354 · negative_test_query1354_00005 · PARTIAL
 
-Windows 189312 / 539891 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12804 passage 15
+Windows 201524 / 1155556 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 6681 passage 1
 
-Marcellus besieged Syracuse, Archimedes died when city fell
+Both mention food transmission for A and blood transmission for B and C, while differing on sexual transmission and adding distinct health details.
 
 Evaluation | Training
 ---|---
-২১২ খৃস্টপূর্বাব্দে দ্বিতীয় পিউনিক যুদ্ধের সময় আর্কিমিডিস নিহত হন, যখন রোমান সেনাপতি জেনারেল মার্কাস ক্লডিয়াস মার্সেলাস দুই বছর ধরে অবরোধের পর সিরাকিউজ শহর দখল করেন। প্লুটার্খের বিবরণ অনুযায়ী, সিরাকিউজের পতনের সময় আর্কিমিডিস একটি গাণিতিক চিত্র নিয়ে ব্যস্ত ছিলেন। এক রোমান সৈন্য তাকে কাজ বন্ধ করে জেনারেল মার্সেলাসের সাথে দেখা করতে যাওয়ার নির্দেশ দেয়। আর্কিমিডিস তার কাজ শেষ না করে যেতে অস্বীকৃতি | and a new immense altar, the &quot;Hiero&#x27;s Ara&quot;, built. Under his rule lived the most famous Syracusan, the mathematician and natural philosopher Archimedes. Among his many inventions were various military engines including the claw of Archimedes, later used to resist the Roman siege of 214 BC–212 BC. Literary figures included Theocritus and others. Hiero&#x27;s successor, the young Hieronymus (ruled from 215 BC), broke the alliance with the Romans after their defeat at the Battle of Cannae and accepted Carthage&#x27;s support. The Romans, led by consul Marcus Claudius Marcellus, besieged the city in 214 BC. The city held out for three years, but fell in 212 BC. The successes of the Syracusians in repelling the Roman siege had made them overconfident. In 212 BC, the Romans received information that the city&#x27;s inhabitants were to participate in the annual festival to their goddess Artemis. A small party of Roman soldiers approached the city under the cover of night and managed to scale the walls to get into the outer city and with reinforcements soon took control, killing Archimedes in
+১. হেপাটাইটিস-এ ও ই খাদ্য ও পানির মাধ্যমে সংক্রমিত হয়। আর বি, সি এবং ডি দূষিত রক্ত, সিরিঞ্জ এবং আক্রান্ত ব্যক্তির সঙ্গে শারীরিক সম্পর্কের মাধ্যমে ছড়ায়। তাই সব সময় বিশুদ্ধ খাদ্য ও পানি খেতে হবে। শরীরে রক্ত নেয়ার দরকার হলে অবশ্যই প্রয়োজনীয় স্ক্রিনিং করে নিতে হবে। ডিসপোজেবল সিরিঞ্জ ব্যবহার করাটাও খুবই জরুরী। | Transmitida normalmente através de alimentos ou contato pessoal. Vem e dura aproximadamente 1 mês. É uma infecção leve e cura sozinha. Existe vacina. - Hepatite B Transmitida principalmente através de relações sexuais e contato sanguíneo. Existe vacina. Age surdamente no fígado por até 20, 30 anos. Leva à cirrose, ao câncer de fígado e à morte. Há tratamento. As curas totais são raras, mas é possível conviver com a doença, tratando-a por períodos de tempo variáveis. - Hepatite C A maior epidemia da humanidade hoje, superior à AIDS/HIV em 5 vezes. A transmissão é por contato sanguíneo, via transfusões, dentistas, seringas compartidas, etc. Não se transmite por sexo (a menos que haja sangramento mútuo) Não tem vacina. Existem subdivisões de seu vírus (o genótipo 1, 2 e 3 e os raros 4, 5 e 6). Existem, no mundo cerca de 200 milhões de pessoas que carregam o vírus da hepatite C. A hepatite C é a principal causa de transplantes de fígado, respondendo por 40% dos casos. Pode causar cirrose, câncer de fígado e morte. Hepatite D A infecção causada
 
-### test_query339 · negative_test_query339_00001 · PARTIAL
+### test_query1355 · negative_test_query1355_00000 · PARTIAL
 
-Windows 189312 / 476744 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5940 passage 4
+Windows 201527 / 798850 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 14222 passage 4
 
-Marcellus captured Syracuse about 212 BCE
+Both report Rutherford&#x27;s 1909 test of Thomson&#x27;s model and 1911 interpretation, while training explains the resulting nucleus model.
 
 Evaluation | Training
 ---|---
-২১২ খৃস্টপূর্বাব্দে দ্বিতীয় পিউনিক যুদ্ধের সময় আর্কিমিডিস নিহত হন, যখন রোমান সেনাপতি জেনারেল মার্কাস ক্লডিয়াস মার্সেলাস দুই বছর ধরে অবরোধের পর সিরাকিউজ শহর দখল করেন। প্লুটার্খের বিবরণ অনুযায়ী, সিরাকিউজের পতনের সময় আর্কিমিডিস একটি গাণিতিক চিত্র নিয়ে ব্যস্ত ছিলেন। এক রোমান সৈন্য তাকে কাজ বন্ধ করে জেনারেল মার্সেলাসের সাথে দেখা করতে যাওয়ার নির্দেশ দেয়। আর্কিমিডিস তার কাজ শেষ না করে যেতে অস্বীকৃতি | hanism that dropped a ball into a container after each mile traveled. Cicero (106–43 BC) mentions Archimedes briefly in his dialogue De re publica, which portrays a fictional conversation taking place in 129 BC. After the capture of Syracuse c. 212 BC, General Marcus Claudius Marcellus is said to have taken back to Rome two mechanisms, constructed by Archimedes and used as aids in astronomy, which showed the motion of the
+১৯০৯ সালে বিজ্ঞানী আর্নেস্ট রাদারফোর্ড ও তার দুই সহকর্মী থমসন পরমানু মডেল প্রমাণের লক্ষ্যে আলফা কণিকা বিক্ষেপণ পরীক্ষা সম্পাদন করেন। পরীক্ষালব্দ্ধ ফলাফল থেকে ১৯১১ সালে তিনি এই সিদ্ধান্তে উপনীত হন যে, | The Rutherford model is a model of the atom devised by Ernest Rutherford. Rutherford directed the famous Geiger–Marsden experiment in 1909 which suggested, upon Rutherford&#x27;s 1911 analysis, that J. J. Thomson&#x27;s plum pudding model of the atom was incorrect. Rutherford&#x27;s new model for the atom, based on the experimental results, contained the new features of a relatively high central charge concentrated into a very small volume in comparison to the rest of the atom and with this central volume also containing the bulk of the atomic mass of the atom. This region would be known as the &quot;nucleus&quot; of the atom.
 
-### test_query339 · negative_test_query339_00001 · PARTIAL
+### test_query1355 · negative_test_query1355_00000 · PARTIAL
 
-Windows 189312 / 1602617 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22001 passage 5
+Windows 201527 / 1452867 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 292 passage 2
 
-Marcellus besieged Syracuse in Second Punic War
+Both report Rutherford&#x27;s 1909 experiment and 1911 analysis, while training gives the named experiment and implications.
 
 Evaluation | Training
 ---|---
-২১২ খৃস্টপূর্বাব্দে দ্বিতীয় পিউনিক যুদ্ধের সময় আর্কিমিডিস নিহত হন, যখন রোমান সেনাপতি জেনারেল মার্কাস ক্লডিয়াস মার্সেলাস দুই বছর ধরে অবরোধের পর সিরাকিউজ শহর দখল করেন। প্লুটার্খের বিবরণ অনুযায়ী, সিরাকিউজের পতনের সময় আর্কিমিডিস একটি গাণিতিক চিত্র নিয়ে ব্যস্ত ছিলেন। এক রোমান সৈন্য তাকে কাজ বন্ধ করে জেনারেল মার্সেলাসের সাথে দেখা করতে যাওয়ার নির্দেশ দেয়। আর্কিমিডিস তার কাজ শেষ না করে যেতে অস্বীকৃতি | The standard versions of Archimedes&#x27; life were written long after his death by Greek and Roman historians. The earliest reference to Archimedes occurs in The Histories by Polybius ( 200–118 BC), written about 70 years after his death. It sheds little light on Archimedes as a person, and focuses on the war machines that he is said to have built in order to defend the city from the Romans. Polybius remarks how, during the Second Punic War, Syracuse switched allegiances from Rome to Carthage, resulting in a military campaign under the command of Marcus Claudius Marcellus and Appius Claudius Pulcher, who besieged the city from 213 to 212 BC. He notes that the Romans underestimated Syracuse&#x27;s defenses, and mentions several machines Archimedes designed, including improved catapults, crane-like machines that could be swung around in an arc, and other stone-throwers. Although the Romans ultimately captured the city, they suffered considerable losses due to Archimedes&#x27; inventiveness.
+১৯০৯ সালে বিজ্ঞানী আর্নেস্ট রাদারফোর্ড ও তার দুই সহকর্মী থমসন পরমানু মডেল প্রমাণের লক্ষ্যে আলফা কণিকা বিক্ষেপণ পরীক্ষা সম্পাদন করেন। পরীক্ষালব্দ্ধ ফলাফল থেকে ১৯১১ সালে তিনি এই সিদ্ধান্তে উপনীত হন যে, | The Rutherford model was devised by the New Zealand-born physicist Ernest Rutherford to describe an atom. Rutherford directed the Geiger–Marsden experiment in 1909, which suggested, upon Rutherford&#x27;s 1911 analysis, that J. J. Thomson&#x27;s plum pudding model of the atom was incorrect. Rutherford&#x27;s new model for the atom, based on the experimental results, contained new features of a relatively high central charge concentrated into a very small volume in comparison to the rest of the atom and with this central volume containing most of the atom&#x27;s mass. This region would be known as the atomic nucleus.
 
-### test_query339 · negative_test_query339_00002 · PARTIAL
+### test_query1355 · negative_test_query1355_00000 · PARTIAL
 
-Windows 189315 / 1602619 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22001 passage 7
+Windows 201527 / 1265311 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 15746 passage 2
 
-Tomb sculpture features sphere and cylinder
+Both report the experiment and analysis years and the Thomson-model connection, while training describes central charge and mass.
 
 Evaluation | Training
 ---|---
-আর্কিমিডিসের সমাধিফলকে একটি ভাস্কর্য রয়েছে যা সমান উচ্চতা ও ব্যাসের একটি গোলক ও একটি সিলিন্ডার নিয়ে গঠিত, যা তার সবচেয়ে বিখ্যাত আবিষ্কারগুলোর একটিকে নির্দেশ করে। তিনি প্রমাণ করেছিলেন যে সমান উচ্চতা ও ব্যাসবিশিষ্ট একটি গোলক ও একটি সিলিন্ডারের ক্ষেত্রে গোলকটির আয়তন ও পৃষ্ঠতলের ক্ষেত্রফল সিলিন্ডারের আয়তন ও পৃষ্ঠতলের ক্ষেত্রফলের দুই তৃতীয়াংশ। আর্কিমিডিসের মৃত্যুর ১৩৭ বছর পর ৭৫ খ্রিষ্টাব্দে রোমান বক্তা | Archimedes died during the siege of Syracuse, when he was killed by a Roman soldier despite orders that he should not be harmed. Cicero describes visiting Archimedes&#x27; tomb, which was surmounted by a sphere and a cylinder that Archimedes requested be placed there to represent his mathematical discoveries.
+১৯০৯ সালে বিজ্ঞানী আর্নেস্ট রাদারফোর্ড ও তার দুই সহকর্মী থমসন পরমানু মডেল প্রমাণের লক্ষ্যে আলফা কণিকা বিক্ষেপণ পরীক্ষা সম্পাদন করেন। পরীক্ষালব্দ্ধ ফলাফল থেকে ১৯১১ সালে তিনি এই সিদ্ধান্তে উপনীত হন যে, | The Rutherford model was devised by Ernest Rutherford to describe an atom. Rutherford directed the Geiger – Marsden experiment in 1909 which suggested, upon Rutherford&#x27;s 1911 analysis, that J. J. Thomson&#x27;s plum pudding model of the atom was incorrect. Rutherford&#x27;s new model for the atom, based on the experimental results, contained new features of a relatively high central charge concentrated into a very small volume in comparison to the rest of the atom and with this central volume also containing the bulk of the atomic mass of the atom. This region would be known as the&quot; nucleus&quot; of the atom.
 
-### test_query339 · negative_test_query339_00002 · PARTIAL
+### test_query1355 · negative_test_query1355_00001 · PARTIAL
 
-Windows 189316 / 1602619 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22001 passage 7
+Windows 201528 / 817229 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 2439 passage 3
 
-Cicero located and visited Archimedes&#x27; tomb
+Both place protons and neutrons at the center and most mass in the nucleus, while training gives discovery history and nuclear force.
 
 Evaluation | Training
 ---|---
-য়াংশ। আর্কিমিডিসের মৃত্যুর ১৩৭ বছর পর ৭৫ খ্রিষ্টাব্দে রোমান বক্তা সিসেরো সিরাকিউজের এগ্রিজেনটিন গেইটের কাছে ঝোপঝাড় পরিবেষ্টিত অবস্থায় আর্কিমিডিসের কবর আবিষ্কার করেন। | Archimedes died during the siege of Syracuse, when he was killed by a Roman soldier despite orders that he should not be harmed. Cicero describes visiting Archimedes&#x27; tomb, which was surmounted by a sphere and a cylinder that Archimedes requested be placed there to represent his mathematical discoveries.
+পরমাণুর একটি কেন্দ্র আছে। এই কেন্দ্রের নাম নিউক্লিয়াস। নিউক্লিয়াসের ভেতরে ধনাত্মক চার্জবাহী কণিকা ও নিরপেক্ষ কণিকা এবং নিউক্লিয়াসের বাইরে ইলেকট্রন অবস্থান করে। যেহেতু আপেক্ষিকভাবে ইলেকট্রনের ভর শূন্য ধরা হয় কাজেই নিউক্লিয়াসের ভেতরে অবস্থিত প্রোটন এবং নিউট্রনের ভরই পরমাণুর ভর হিসেবে বিবেচনা করা হয়। | The atomic nucleus is the small, dense region consisting of protons and neutrons at the center of an atom, discovered in 1911 by Ernest Rutherford based on the 1909 Geiger -- Marsden gold foil experiment. After the discovery of the neutron in 1932, models for a nucleus composed of protons and neutrons were quickly developed by Dmitri Ivanenko and Werner Heisenberg. Almost all of the mass of an atom is located in the nucleus, with a very small contribution from the electron cloud. Protons and neutrons are bound together to form a nucleus by the nuclear force.
 
-### test_query339 · negative_test_query339_00002 · PARTIAL
+### test_query1355 · negative_test_query1355_00001 · PARTIAL
 
-Windows 189315 / 476754 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5940 passage 9
+Windows 201528 / 448404 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4299 passage 4
 
-Equal-sized circumscribed cylinder has three-halves sphere measurements
+Both discuss the small electron mass and charged or neutral particles, while training gives additional physical and historical context.
 
 Evaluation | Training
 ---|---
-আর্কিমিডিসের সমাধিফলকে একটি ভাস্কর্য রয়েছে যা সমান উচ্চতা ও ব্যাসের একটি গোলক ও একটি সিলিন্ডার নিয়ে গঠিত, যা তার সবচেয়ে বিখ্যাত আবিষ্কারগুলোর একটিকে নির্দেশ করে। তিনি প্রমাণ করেছিলেন যে সমান উচ্চতা ও ব্যাসবিশিষ্ট একটি গোলক ও একটি সিলিন্ডারের ক্ষেত্রে গোলকটির আয়তন ও পৃষ্ঠতলের ক্ষেত্রফল সিলিন্ডারের আয়তন ও পৃষ্ঠতলের ক্ষেত্রফলের দুই তৃতীয়াংশ। আর্কিমিডিসের মৃত্যুর ১৩৭ বছর পর ৭৫ খ্রিষ্টাব্দে রোমান বক্তা | n this treatise addressed to Dositheus, Archimedes obtains the result of which he was most proud, namely the relationship between a sphere and a circumscribed cylinder of the same height and diameter. The volume is 3 for the sphere, and 23 for the cylinder. The surface area is 42 for the sphere, and 62 for the cylinder (including its two bases), where is the radius of the sphere and cylinder. The sphere has a volume
+পরমাণুর একটি কেন্দ্র আছে। এই কেন্দ্রের নাম নিউক্লিয়াস। নিউক্লিয়াসের ভেতরে ধনাত্মক চার্জবাহী কণিকা ও নিরপেক্ষ কণিকা এবং নিউক্লিয়াসের বাইরে ইলেকট্রন অবস্থান করে। যেহেতু আপেক্ষিকভাবে ইলেকট্রনের ভর শূন্য ধরা হয় কাজেই নিউক্লিয়াসের ভেতরে অবস্থিত প্রোটন এবং নিউট্রনের ভরই পরমাণুর ভর হিসেবে বিবেচনা করা হয়। | conservation of energy and conservation of momentum, which let us make calculations of particle interactions on scales of magnitude that range from stars to quarks. These are the prerequisite basics of Newtonian mechanics, a series of statements and equations in Philosophiae Naturalis Principia Mathematica, originally published in 1687. Dividing an atom The negatively charged electron has a mass equal to of that of a hydrogen atom. The remainder of the hydrogen atom&#x27;s mass comes from the positively charged proton. The atomic number of an element is the number of protons in its nucleus. Neutrons are neutral particles having a mass slightly greater than that of the proton
 
-### test_query339 · negative_test_query339_00003 · PARTIAL
+### test_query1355 · negative_test_query1355_00001 · PARTIAL
 
-Windows 189317 / 476765 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5940 passage 15
+Windows 201528 / 396411 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 1590 passage 1
 
-Hiero&#x27;s gold crown tested without melting it
+Both locate protons, neutrons and nearly all mass in the nucleus, while training adds discovery history and binding forces.
 
 Evaluation | Training
 ---|---
-আর্কিমিডিসের সবচেয়ে জনপ্রিয় আবিষ্কারগুলোর মধ্যে একটি ছিল অনিয়মিত আকারের বস্তুর আয়তন পরিমাপের পদ্ধতি। ভিট্রুভিয়াসের বিবরণ অনুযায়ী, রাজা দ্বিতীয় হিয়েরোর জন্য লরেল পাতার মুকুটের মত দেখতে একটি সোনার মুকুট প্রস্তুত করা হয়েছিল। আর্কিমিডিসকে দায়িত্ব দেয়া হয়েছিল মুকুটটি খাঁটি সোনার কিনা সেটা নিশ্চিত করার। সহজ পদ্ধতি ছিল মুকুটটি গলিয়ে তার ঘনত্ব নির্ণয় করা, কিন্তু রাজা মুকুটটি নষ্ট করতে রাজি ছিলেন | a votive crown for a temple had been made for King Hiero II, who had supplied the pure gold to be used, and Archimedes was asked to determine whether some silver had been substituted by the dishonest goldsmith. Archimedes had to solve the problem without damaging the crown, so he could not melt it down into a regularly shaped body in order to calculate its density. While taking a bath, he noticed that the level of the water in the tub rose as he got in, and realized that this effect could be used to determine the volume of the crown. For practical purposes water is incompressible, so the submerged crown would displace an amount of water equal to its own volume. By dividing the mass of the crown by the volume of water displaced, the density of the crown could be obtained. This density would be lower than that of gold if cheaper and less dense metals had been added. Archimedes then took to the streets naked, so excited by his discovery that he had forgotten to dress, crying &quot;Eureka!&quot; (, heúrēka!&quot;, meaning &quot;I have found [it]!&quot;). The test was conducted successfully, proving that
+পরমাণুর একটি কেন্দ্র আছে। এই কেন্দ্রের নাম নিউক্লিয়াস। নিউক্লিয়াসের ভেতরে ধনাত্মক চার্জবাহী কণিকা ও নিরপেক্ষ কণিকা এবং নিউক্লিয়াসের বাইরে ইলেকট্রন অবস্থান করে। যেহেতু আপেক্ষিকভাবে ইলেকট্রনের ভর শূন্য ধরা হয় কাজেই নিউক্লিয়াসের ভেতরে অবস্থিত প্রোটন এবং নিউট্রনের ভরই পরমাণুর ভর হিসেবে বিবেচনা করা হয়। | The atomic nucleus is the small, dense region consisting of protons and neutrons at the center of an atom, discovered in 1911 by Ernest Rutherford based on the 1909 Geiger–Marsden gold foil experiment. After the discovery of the neutron in 1932, models for a nucleus composed of protons and neutrons were quickly developed by Dmitri Ivanenko and Werner Heisenberg. Almost all of the mass of an atom is located in the nucleus, with a very small contribution from the electron cloud. Protons and neutrons are bound together to form a nucleus by the nuclear force.
 
-### test_query339 · negative_test_query339_00003 · PARTIAL
+### test_query1355 · negative_test_query1355_00001 · PARTIAL
 
-Windows 189318 / 476765 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5940 passage 15
+Windows 201528 / 677490 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 6633 passage 8
 
-Rising bath water suggested nondestructive displacement density measurement
+Both give particle locations, proton and neutron charges and negligible electron mass, while training adds element identity and reactivity.
 
 Evaluation | Training
 ---|---
-িয়ে তার ঘনত্ব নির্ণয় করা, কিন্তু রাজা মুকুটটি নষ্ট করতে রাজি ছিলেন না। আর্কিমিডিস যখন এ সমস্যা নিয়ে ভাবছিলেন, তখন হঠাৎ গোসল করতে গিয়ে তিনি লক্ষ করেন যে তিনি পানিতে নামা মাত্র বাথটাবের পানির উচ্চতা বৃদ্ধি পাচ্ছে। তিনি বুঝতে পারেন যে পানির এই ধর্মকে ঘনত্ব পরিমাপে ব্যবহার করা সম্ভব। যেহেতু ব্যবহারিক কাজের জন্য পানি অসংকোচনশীল, তাই পানিতে নিমজ্জিত মুকুট তার আয়তনের সমান পরিমাণ পানি স্থানচ্যুত করবে। এই অপসারিত | a votive crown for a temple had been made for King Hiero II, who had supplied the pure gold to be used, and Archimedes was asked to determine whether some silver had been substituted by the dishonest goldsmith. Archimedes had to solve the problem without damaging the crown, so he could not melt it down into a regularly shaped body in order to calculate its density. While taking a bath, he noticed that the level of the water in the tub rose as he got in, and realized that this effect could be used to determine the volume of the crown. For practical purposes water is incompressible, so the submerged crown would displace an amount of water equal to its own volume. By dividing the mass of the crown by the volume of water displaced, the density of the crown could be obtained. This density would be lower than that of gold if cheaper and less dense metals had been added. Archimedes then took to the streets naked, so excited by his discovery that he had forgotten to dress, crying &quot;Eureka!&quot; (, heúrēka!&quot;, meaning &quot;I have found [it]!&quot;). The test was conducted successfully, proving that
+পরমাণুর একটি কেন্দ্র আছে। এই কেন্দ্রের নাম নিউক্লিয়াস। নিউক্লিয়াসের ভেতরে ধনাত্মক চার্জবাহী কণিকা ও নিরপেক্ষ কণিকা এবং নিউক্লিয়াসের বাইরে ইলেকট্রন অবস্থান করে। যেহেতু আপেক্ষিকভাবে ইলেকট্রনের ভর শূন্য ধরা হয় কাজেই নিউক্লিয়াসের ভেতরে অবস্থিত প্রোটন এবং নিউট্রনের ভরই পরমাণুর ভর হিসেবে বিবেচনা করা হয়। | Assistant: Protons, neutrons, and electrons are subatomic particles that make up atoms. Protons are positively charged particles found in the nucleus (central part) of an atom. They have a relative mass of 1 and a charge of +1. The number of protons in an atom determines its atomic number and therefore its identity as a particular element. Neutrons are neutral particles also found in the nucleus of an atom. They have a relative mass of 1 but no charge. Neutrons help stabilize the nucleus by counteracting the repulsive forces between positively charged protons. Electrons are negatively charged particles that orbit the nucleus of an atom in specific energy levels or electron shells. They have almost negligible mass compared to protons and neutrons. Electrons are involved in chemical reactions and determine the reactivity and behavior of atoms. The number of electrons in an atom is equal to the number of protons in …
 
-### test_query339 · negative_test_query339_00003 · PARTIAL
+### test_query1355 · negative_test_query1355_00002 · PARTIAL
 
-Windows 189319 / 476765 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train2.jsonl` line 5940 passage 15
+Windows 201529 / 727258 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 4528 passage 1
 
-Displaced volume, lower alloy density and Eureka cry
+Both describe equal proton and electron counts in a neutral atom, while training explains atomic number and evaluation gives the orbit analogy.
 
 Evaluation | Training
 ---|---
-্জিত মুকুট তার আয়তনের সমান পরিমাণ পানি স্থানচ্যুত করবে। এই অপসারিত পানির আয়তন দ্বারা মুকুটের ভরকে ভাগ করে মুকুটের ঘনত্ব পরিমাপ করা সম্ভব। যদি মুকুটের উপাদানে সোনার সাথে অন্য কোন কম ঘনত্বের সস্তা ধাতু যোগ করা হয় তাহলে তার ঘনত্ব খাঁটি সোনার ঘনত্বের চেয়ে কম হবে। বলা হয়ে থাকে যে এই আবিষ্কার আর্কিমিডিসকে এতই উত্তেজিত করেছিল যে তিনি নগ্ন অবস্থায় শহরের রাস্তায় &quot;ইউরেকা&quot; (গ্রিক: &quot;εὕρηκα!&quot; ; অর্থ &quot;আমি পেয়েছি!&quot;) বলে | a votive crown for a temple had been made for King Hiero II, who had supplied the pure gold to be used, and Archimedes was asked to determine whether some silver had been substituted by the dishonest goldsmith. Archimedes had to solve the problem without damaging the crown, so he could not melt it down into a regularly shaped body in order to calculate its density. While taking a bath, he noticed that the level of the water in the tub rose as he got in, and realized that this effect could be used to determine the volume of the crown. For practical purposes water is incompressible, so the submerged crown would displace an amount of water equal to its own volume. By dividing the mass of the crown by the volume of water displaced, the density of the crown could be obtained. This density would be lower than that of gold if cheaper and less dense metals had been added. Archimedes then took to the streets naked, so excited by his discovery that he had forgotten to dress, crying &quot;Eureka!&quot; (, heúrēka!&quot;, meaning &quot;I have found [it]!&quot;). The test was conducted successfully, proving that
+সৌরজগতে সূর্যকে কেন্দ্র করে বিভিন্ন কক্ষপথে যেমন গ্রহগুলো ঘুরে তেমনি নিউক্লিয়াসকে কেন্দ্র করে বিভিন্ন কক্ষপথে ইলেকট্রনগুলো ঘুরছে। কোনো পরমানুর নিউক্লিয়াসে যে কয়টি প্রোটন থাকে নিউক্লিয়াসের বাইরে সেই কয়টি ইলেকট্রন থাকে। যেহেতু প্রোটন এবং ইলেকট্রনের আধান একে অপরের সমান ও বিপরীত চিহ্নের তাই পরমানুর সামগ্রিকভাবেই আধান শূন্য। | The atomic number or proton number (symbol Z) of a chemical element is the number of protons found in the nucleus of an atom. It is identical to the charge number of the nucleus. The atomic number uniquely identifies a chemical element. In an uncharged atom, the atomic number is also equal to the number of electrons.
 
-### test_query339 · negative_test_query339_00003 · PARTIAL
+### test_query1355 · negative_test_query1355_00003 · PARTIAL
 
-Windows 189318 / 568726 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14730 passage 8
+Windows 201530 / 852495 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 341 passage 18
 
-Water displacement determines crown volume and density
+Both compare electron orbits to the solar system and describe attraction, while training discusses Bohr quantization and evaluation invokes Rutherford.
 
 Evaluation | Training
 ---|---
-িয়ে তার ঘনত্ব নির্ণয় করা, কিন্তু রাজা মুকুটটি নষ্ট করতে রাজি ছিলেন না। আর্কিমিডিস যখন এ সমস্যা নিয়ে ভাবছিলেন, তখন হঠাৎ গোসল করতে গিয়ে তিনি লক্ষ করেন যে তিনি পানিতে নামা মাত্র বাথটাবের পানির উচ্চতা বৃদ্ধি পাচ্ছে। তিনি বুঝতে পারেন যে পানির এই ধর্মকে ঘনত্ব পরিমাপে ব্যবহার করা সম্ভব। যেহেতু ব্যবহারিক কাজের জন্য পানি অসংকোচনশীল, তাই পানিতে নিমজ্জিত মুকুট তার আয়তনের সমান পরিমাণ পানি স্থানচ্যুত করবে। এই অপসারিত | many other cities was very hard, and coated the inner surfaces of the pipes, so lead poisoning was unlikely. Vitruvius related the famous story about Archimedes and his detection of adulterated gold in a royal crown. When Archimedes realized the volume of the crown could be measured exactly by the displacement created in a bath of water, he ran into the street with the cry of &quot;Eureka!&quot;, and the discovery enabled him to compare the density of the crown with pure gold. He showed the crown had been alloyed with silver, and the king was defrauded.
+ধনাত্মক চার্জবাহী নিউক্লিয়াসের প্রতি ঋণাত্মক চার্জবাহী ইলেকট্রন এক ধরনের আকর্ষণ বল অনুভব করে। এই আকর্ষণ বল কেন্দ্রমুখী এবং এই কেন্দ্রমুখী বলের কারণে পৃথিবী যেরকম সূর্যের চারদিকে ঘুরে ইলেকট্রন সেরকম নিউক্লিয়াসের চারদিকে ঘুরে। রাদারফোর্ডের পরমানু মডেলকে সৌরজগতের সাথে তুলনা করা হয়েছে বলে এ মডেলটিকে সোলার সিস্টেম মডেল বা সৌর মডেল বলে। আবার, এ মডেলের মাধ্যমে বিজ্ঞানী রাদারফোর্ড সর্বপ্রথম নিউক্লিয়াস | The energy levels of hydrogen can be calculated fairly accurately using the Bohr model of the atom, which conceptualizes the electron as &quot;orbiting&quot; the proton in analogy to the Earth&#x27;s orbit of the Sun. However, the electromagnetic force attracts electrons and protons to one another, while planets and celestial objects are attracted to each other by gravity. Because of the discretization of angular momentum postulated in early quantum mechanics by Bohr, the electron in the Bohr model can only occupy certain allowed distances from the proton, and therefore only certain allowed energies.
 
-### test_query339 · negative_test_query339_00003 · PARTIAL
+### test_query1355 · negative_test_query1355_00003 · PARTIAL
 
-Windows 189319 / 476766 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5940 passage 15
+Windows 201530 / 1452869 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 292 passage 4
 
-Naked Eureka cry and crown silver adulteration
+Both describe Rutherford&#x27;s positively charged nucleus and surrounding electrons, while training adds the scattering interpretation and calculations.
 
 Evaluation | Training
 ---|---
-্জিত মুকুট তার আয়তনের সমান পরিমাণ পানি স্থানচ্যুত করবে। এই অপসারিত পানির আয়তন দ্বারা মুকুটের ভরকে ভাগ করে মুকুটের ঘনত্ব পরিমাপ করা সম্ভব। যদি মুকুটের উপাদানে সোনার সাথে অন্য কোন কম ঘনত্বের সস্তা ধাতু যোগ করা হয় তাহলে তার ঘনত্ব খাঁটি সোনার ঘনত্বের চেয়ে কম হবে। বলা হয়ে থাকে যে এই আবিষ্কার আর্কিমিডিসকে এতই উত্তেজিত করেছিল যে তিনি নগ্ন অবস্থায় শহরের রাস্তায় &quot;ইউরেকা&quot; (গ্রিক: &quot;εὕρηκα!&quot; ; অর্থ &quot;আমি পেয়েছি!&quot;) বলে | aked, so excited by his discovery that he had forgotten to dress, crying &quot;Eureka!&quot; (, heúrēka!&quot;, meaning &quot;I have found [it]!&quot;). The test was conducted successfully, proving that silver had indeed been mixed in. The story of the golden crown does not appear in the known works of Archimedes. Moreover, the practicality of the method it describes has been called into question, due to the extreme accuracy with which one would have to measure the water displacement. Archimedes
+ধনাত্মক চার্জবাহী নিউক্লিয়াসের প্রতি ঋণাত্মক চার্জবাহী ইলেকট্রন এক ধরনের আকর্ষণ বল অনুভব করে। এই আকর্ষণ বল কেন্দ্রমুখী এবং এই কেন্দ্রমুখী বলের কারণে পৃথিবী যেরকম সূর্যের চারদিকে ঘুরে ইলেকট্রন সেরকম নিউক্লিয়াসের চারদিকে ঘুরে। রাদারফোর্ডের পরমানু মডেলকে সৌরজগতের সাথে তুলনা করা হয়েছে বলে এ মডেলটিকে সোলার সিস্টেম মডেল বা সৌর মডেল বলে। আবার, এ মডেলের মাধ্যমে বিজ্ঞানী রাদারফোর্ড সর্বপ্রথম নিউক্লিয়াস | Rutherford interpreted the result of the Geiger–Marsden experiment as an indication of a Coulomb collision with a single massive positive particle. This led him to the conclusion that the atom&#x27;s positive charge could not be diffuse but instead must be concentrated in a single massive core: the atomic nucleus. Calculations indicated that the charge necessary to accomplish this deflection was approximately 100 times the charge of the electron, close to the atomic number of gold. This led to the development of the Rutherford model of the atom in which a positive nucleus made up of Ne positive particles, or protons, was surrounded by N orbiting electrons of charge -e to balance the nuclear charge. This model was eventually superseded by the Bohr atom, incorporating some early results from quantum mechanics.
 
-### test_query339 · negative_test_query339_00003 · PARTIAL
+### test_query1355 · negative_test_query1355_00006 · PARTIAL
 
-Windows 189320 / 814556 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 1786 passage 7
+Windows 201534 / 468144 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5405 passage 9
 
-Greek Eureka means I have found it
+Both describe electron exclusion and the need for distinct quantum numbers, while training discusses orbital transitions.
 
 Evaluation | Training
 ---|---
-বস্থায় শহরের রাস্তায় &quot;ইউরেকা&quot; (গ্রিক: &quot;εὕρηκα!&quot; ; অর্থ &quot;আমি পেয়েছি!&quot;) বলে চিৎকার করতে করতে দৌড়াতে শুরু করেছিলেন। | ``Eureka &#x27;&#x27;comes from the Ancient Greek word εὕρηκα heúrēka, meaning`` I have found (it)&#x27;&#x27;, which is the first person singular perfect indicative active of the verb εὑρίσκω heuriskō ``I find &#x27;&#x27;. It is closely related to heuristic, which refers to experience - based techniques for problem solving, learning, and discovery.
+একটি পরামাণুতে দুটি ইলেক্ট্রনের (সাধারণভাবে দুটি ফার্মিয়ন এর) চারটি কোয়ান্টাম সংখ্যার মান কখনও একই হতে পারে না। অন্ততপক্ষে একটির মান দুটি ইলেক্ট্রনের বেলায় ভিন্ন হতে হয়। | of quantum numbers such as energy, angular momentum and projection of angular momentum, and only a discrete set of these orbitals exist around the nucleus. According to the Pauli exclusion principle each orbital can be occupied by up to two electrons, which must differ in their spin quantum number. Electrons can transfer between different orbitals by the emission or absorption of photons with an energy that matches the difference in potential. Other methods of orbital transfer include collisions with particles, such as electrons, and the Auger effect. To escape the atom, the energy of the electron must be increased above its binding energy to the atom. This occurs
 
-### test_query339 · negative_test_query339_00003 · PARTIAL
+### test_query1355 · negative_test_query1355_00007 · PARTIAL
 
-Windows 189317 / 568726 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14730 passage 8
+Windows 201535 / 862919 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 3708 passage 19
 
-Vitruvius recounts Archimedes testing purity of royal crown
+Both describe lower energy levels filling first, while evaluation gives the n-plus-l rule and training gives shell capacities and exceptions.
 
 Evaluation | Training
 ---|---
-আর্কিমিডিসের সবচেয়ে জনপ্রিয় আবিষ্কারগুলোর মধ্যে একটি ছিল অনিয়মিত আকারের বস্তুর আয়তন পরিমাপের পদ্ধতি। ভিট্রুভিয়াসের বিবরণ অনুযায়ী, রাজা দ্বিতীয় হিয়েরোর জন্য লরেল পাতার মুকুটের মত দেখতে একটি সোনার মুকুট প্রস্তুত করা হয়েছিল। আর্কিমিডিসকে দায়িত্ব দেয়া হয়েছিল মুকুটটি খাঁটি সোনার কিনা সেটা নিশ্চিত করার। সহজ পদ্ধতি ছিল মুকুটটি গলিয়ে তার ঘনত্ব নির্ণয় করা, কিন্তু রাজা মুকুটটি নষ্ট করতে রাজি ছিলেন | many other cities was very hard, and coated the inner surfaces of the pipes, so lead poisoning was unlikely. Vitruvius related the famous story about Archimedes and his detection of adulterated gold in a royal crown. When Archimedes realized the volume of the crown could be measured exactly by the displacement created in a bath of water, he ran into the street with the cry of &quot;Eureka!&quot;, and the discovery enabled him to compare the density of the crown with pure gold. He showed the crown had been alloyed with silver, and the king was defrauded.
+পরমাণুতে ইলেক্ট্রনসমূহ বিভিন্ন শক্তিস্তর দখলের সময় প্রথমে সবচেয়ে কম শক্তিসম্পন্ন স্তরে অবস্থান গ্রহণ করবে, নিম্ন শক্তিস্তর পূর্ণ হওয়ার পর পরবর্তী অপেক্ষাকৃত উচ্চতর শক্তি সম্পন্ন স্তরে গমন করবে। কোন স্তরের শক্তির মান নির্ভর করবে (n+l) এর মানের উপর।যেখানে n হলো কক্ষপথ নম্বর এবং l হলো অরবিটালের সহকারী কোয়ান্টাম সংখ্যা। | Each shell can contain only a fixed number of electrons: The first shell can hold up to two electrons, the second shell can hold up to eight (2 + 6) electrons, the third shell can hold up to 18 (2 + 6 + 10) and so on. The general formula is that the nth shell can in principle hold up to 2 (n) electrons. Since electrons are electrically attracted to the nucleus, an atom&#x27;s electrons will generally occupy outer shells only if the more inner shells have already been completely filled by other electrons. However, this is not a strict requirement: atoms may have two or even three incomplete outer shells. (See Madelung rule for more details.) For an explanation of why electrons exist in these shells see electron configuration.
 
-### test_query339 · negative_test_query339_00004 · SAME
+### test_query1357 · negative_test_query1357_00000 · PARTIAL
 
-Windows 189323 / 476736 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train2.jsonl` line 5940 passage 0
+Windows 201545 / 422509 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2971 passage 0
 
-Hand-driven screw pumps irrigation water and granulated solids
+Both give Herodotus&#x27;s epithet and Histories as an inquiry into Greco-Persian conflict, while adding different etymological or biographical context.
 
 Evaluation | Training
 ---|---
-্কিমিডিসের স্ক্রু তৈরি করেন। এটি ছিল প্রকৃতপক্ষে একটি সিলিন্ডারের ভেতরে আবদ্ধ একটি স্ক্রু আকৃতির ঘূর্ণায়মান ধাতব ব্লেড যাকে হাত দিয়ে ঘুরানো হত। এই যন্ত্রটি খাল থেকে উঁচু জমিতে সেচের জন্যও ব্যবহার করা হত। বর্তমানকালেও পানি এবং কয়লা, শস্যদানা জাতীয় ক্ষুদ্রাকৃতির পদার্থ উত্তোলনের জন্য আর্কিমিডিসের স্ক্রু ব্যবহার করা হয়। ভিট্রুভিয়াসের বিবরণ অনুযায়ী, আর্কিমিডিসের স্ক্রু সম্ভবত প্রাচীন ব্যবিলনের | eloped in order to remove the bilge water. Archimedes&#x27; machine was a device with a revolving screw-shaped blade inside a cylinder. It was turned by hand, and could also be used to transfer water from a body of water into irrigation canals. The Archimedes&#x27; screw is still in use today for pumping liquids and granulated solids such as coal and grain. The Archimedes&#x27; screw described in Roman times by Vitruvius may have been an improvement on
+ইংরেজি &quot;হিস্টরি&quot; (History) শব্দের বাংলা প্রতিশব্দ হিসেবে &quot;ইতিহাস&quot; শব্দটি এসেছে। ইংরেজি History শব্দটি এসেছে গ্রিক ও লাতিন শব্দ ἱστορία - Historia থেকে, যার অর্থ সত্যানুসন্ধান বা গবেষণা। ইতিহাসের জনক হিসেবে খ্যাত গ্রিসের হেরোডোটাস তাঁর গ্রিক ও পারসিকদের মধ্যে সামরিক সংঘর্ষের ঘটনাসম্বলিত গ্রন্থের নামকরণ করেন Historia (যার ইংরেজি অনুবাদ করা হয়েছে &quot;Histories&quot;)। মূলত ঘটনার অনুসন্ধান অর্থে হেরোডোটাস Historia শব্দটি ব্যবহার করেন। | Herodotus (; Hēródotos,) was a Greek historian who was born in Halicarnassus, Caria (modern-day Bodrum, Turkey) and lived in the fifth century BC ( 484– 425 BC), a contemporary of Socrates. He is widely referred to as &quot;The Father of History&quot; (first conferred by Cicero); he was the first historian known to have broken from Homeric tradition to treat historical subjects as a method of investigation—specifically, by collecting his materials systematically and critically, and then arranging them into a historiographic narrative. The Histories is the only work which he is known to have produced, a record of his &quot;inquiry&quot; (or historía) on the origins of the Greco-Persian Wars, including a wealth of geographical and ethnographical information. Some of his stories were fanciful and others inaccurate; yet he states that he was reporting only what was told to him and was often correct in his information. Despite Herodotus&#x27; historical significance, little is known of his personal history. Place in history Herodotus announced the size and scope of his work at the beginning of his
 
-### test_query339 · negative_test_query339_00004 · PARTIAL
+### test_query1358 · negative_test_query1358_00000 · PARTIAL
 
-Windows 189323 / 476737 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5940 passage 1
+Windows 201555 / 1324542 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 13667 passage 1
 
-Screw still pumps coal, grain and water
+Both give viruses&#x27; size range and comparison with bacteria, while training discusses composition and bacterial anatomy.
 
 Evaluation | Training
 ---|---
-্কিমিডিসের স্ক্রু তৈরি করেন। এটি ছিল প্রকৃতপক্ষে একটি সিলিন্ডারের ভেতরে আবদ্ধ একটি স্ক্রু আকৃতির ঘূর্ণায়মান ধাতব ব্লেড যাকে হাত দিয়ে ঘুরানো হত। এই যন্ত্রটি খাল থেকে উঁচু জমিতে সেচের জন্যও ব্যবহার করা হত। বর্তমানকালেও পানি এবং কয়লা, শস্যদানা জাতীয় ক্ষুদ্রাকৃতির পদার্থ উত্তোলনের জন্য আর্কিমিডিসের স্ক্রু ব্যবহার করা হয়। ভিট্রুভিয়াসের বিবরণ অনুযায়ী, আর্কিমিডিসের স্ক্রু সম্ভবত প্রাচীন ব্যবিলনের | irrigation canals. The Archimedes&#x27; screw is still in use today for pumping liquids and granulated solids such as coal and grain. The Archimedes&#x27; screw described in Roman times by Vitruvius may have been an improvement on a screw pump that was used to irrigate the Hanging Gardens of Babylon. The world&#x27;s first seagoing steamship with a screw propeller was the SS Archimedes, which was launched in 1839 and named in honor of Archimedes and his work on the screw. Claw of Archimedes The Claw of Archimedes is a weapon that he is said to have designed in order to defend the city of Syracuse. Also known as &quot;the ship shaker,&quot; the claw consisted of a crane-like arm from which a large metal grappling hook was suspended. When the claw was dropped onto an attacking ship the arm would swing upwards, lifting the ship out of the water and possibly sinking it. There have been modern experiments to test the feasibility of the claw, and in 2005 a television documentary entitled Superweapons of the Ancient World built a version of the claw and concluded that it was a workable device. Heat ray
+ভাইরাস ব্যাকটেরিয়া থেকে ক্ষুদ্র। ইলেকট্রন অণুবীক্ষণ যন্ত্র ছাড়া এদের দেখা যায়না। এদের আকার সাধারণত ১০ nm থেকে ৩০০ nm পর্যন্ত হয়ে থাকে। তবে কিছু ভাইরাস এর চেয়েও বড় হতে পারে।সবচেয়ে বড় ভাইরাস&#x27;ভ্যাকসিনিয়া&#x27;। সবচেয়ে ছোট ভাইরাস &#x27;ফুট অ্যান্ড মাউথ&#x27;ভাইরাস। | res compuestos de material genético, una cubierta proteica y una capa lipídica, por lo que requieren las células de otros organismos para reproducirse. Debido a su composición elemental su tamaño es muy reducido, siendo unas 100 veces más pequeños que las bacterias. Así pues, los virus más grandes apenas llegan al tamaño de la bacteria más pequeña, con un diámetro entre 10 y 300 nanómetros (nm), aunque puede haberlos de más grandes. Bacterias Las bacterias son organismos procariotas unicelulares más complejos que los virus, la cual posee una pared celular rígida que envuelve el citoplasma dentro de la célula. Las bacterias son procariotas, que a diferencia de los organismos eucariotas (animales, plantas, hongos) no disponen de núcleo ni orgánulos internos, lo que equivale a un tamaño menor que las células vegetales y animales.
 
-### test_query339 · negative_test_query339_00004 · DIFFERENT
+### test_query1358 · negative_test_query1358_00002 · PARTIAL
 
-Windows 189323 / 476735 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5940 passage 0
+Windows 201557 / 535096 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12509 passage 5
 
-Screw mechanism shared amid ship history
+Both note DNA or RNA viral genomes and dependence on hosts, while training chiefly discusses DNA and inheritance.
 
 Evaluation | Training
 ---|---
-্কিমিডিসের স্ক্রু তৈরি করেন। এটি ছিল প্রকৃতপক্ষে একটি সিলিন্ডারের ভেতরে আবদ্ধ একটি স্ক্রু আকৃতির ঘূর্ণায়মান ধাতব ব্লেড যাকে হাত দিয়ে ঘুরানো হত। এই যন্ত্রটি খাল থেকে উঁচু জমিতে সেচের জন্যও ব্যবহার করা হত। বর্তমানকালেও পানি এবং কয়লা, শস্যদানা জাতীয় ক্ষুদ্রাকৃতির পদার্থ উত্তোলনের জন্য আর্কিমিডিসের স্ক্রু ব্যবহার করা হয়। ভিট্রুভিয়াসের বিবরণ অনুযায়ী, আর্কিমিডিসের স্ক্রু সম্ভবত প্রাচীন ব্যবিলনের | poem Carmen de ponderibus et mensuris of the 4th or 5th century describes the use of a hydrostatic balance to solve the problem of the crown, and attributes the method to Archimedes. Archimedes&#x27; screw A large part of Archimedes&#x27; work in engineering arose from fulfilling the needs of his home city of Syracuse. The Greek writer Athenaeus of Naucratis described how King Hiero II commissioned Archimedes to design a huge ship, the Syracusia, which could be used for luxury travel, carrying supplies, and as a naval warship. The Syracusia is said to have been the largest ship built in classical antiquity. According to Athenaeus, it was capable of carrying 600 people and included garden decorations, a gymnasium and a temple dedicated to the goddess Aphrodite among its facilities. Since a ship of this size would leak a considerable amount of water through the hull, the Archimedes&#x27; screw was purportedly developed in order to remove the bilge water. Archimedes&#x27; machine was a device with a revolving screw-shaped blade inside a cylinder. It was turned by hand, and could also be used to
+ভাইরাসের দেহে কোন নিউক্লিয়াস ও সাইটোপ্লাজম নেই; কেবল প্রোটিন এবং নিউক্লিক এসিড দিয়ে দেহ গঠিত। কেবলমাত্র উপযুক্ত পোষকদেহের অভ্যন্তরে বংশবৃদ্ধি করতে পারে। এদের অভ্যন্তরীণ তথ্য বহনকারী সূত্রক দুই প্রকারের হতে পারে: ডিএনএ এবং আরএনএ। | chromosomes The molecular basis for genes is deoxyribonucleic acid (DNA). DNA is composed of a chain of nucleotides, of which there are four types: adenine (A), cytosine (C), guanine (G), and thymine (T). Genetic information exists in the sequence of these nucleotides, and genes exist as stretches of sequence along the DNA chain. Viruses are the only exception to this rule—sometimes viruses use the very similar molecule, RNA, instead of DNA as their genetic material. Viruses cannot reproduce without a host and are unaffected by many genetic processes, so tend not to be considered living organisms. DNA normally exists as a double-stranded molecule, coiled into the shape of a double helix. Each nucleotide in DNA preferentially pairs with its partner nucleotide on the opposite strand: A pairs with T, and C pairs with G. Thus, in its two-stranded form, each strand effectively contains all necessary information, redundant with its partner strand. This structure of DNA is the physical basis for inheritance: DNA replication duplicates the genetic information by splitting the strands
 
-### test_query339 · negative_test_query339_00004 · PARTIAL
+### test_query1358 · negative_test_query1358_00002 · PARTIAL
 
-Windows 189323 / 568727 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14730 passage 9
+Windows 201557 / 1324542 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 13667 passage 1
 
-Vitruvius describes screw for raising irrigation water
+Both describe viral composition and host-dependent replication, while training gives size and bacterial comparisons.
 
 Evaluation | Training
 ---|---
-্কিমিডিসের স্ক্রু তৈরি করেন। এটি ছিল প্রকৃতপক্ষে একটি সিলিন্ডারের ভেতরে আবদ্ধ একটি স্ক্রু আকৃতির ঘূর্ণায়মান ধাতব ব্লেড যাকে হাত দিয়ে ঘুরানো হত। এই যন্ত্রটি খাল থেকে উঁচু জমিতে সেচের জন্যও ব্যবহার করা হত। বর্তমানকালেও পানি এবং কয়লা, শস্যদানা জাতীয় ক্ষুদ্রাকৃতির পদার্থ উত্তোলনের জন্য আর্কিমিডিসের স্ক্রু ব্যবহার করা হয়। ভিট্রুভিয়াসের বিবরণ অনুযায়ী, আর্কিমিডিসের স্ক্রু সম্ভবত প্রাচীন ব্যবিলনের | , he ran into the street with the cry of &quot;Eureka!&quot;, and the discovery enabled him to compare the density of the crown with pure gold. He showed the crown had been alloyed with silver, and the king was defrauded. Dewatering machines Vitruvius described the construction of the Archimedes&#x27; screw in Chapter 10, although did not mention Archimedes by name. It was a device widely used for raising water to irrigate fields and dewater mines. Other lifting machines mentioned in De architectura include the endless chain of buckets and the reverse overshot water-wheel. Remains of the water wheels used for lifting water have been discovered in old mines such as those at Rio Tinto in Spain and Dolaucothi in west Wales. One of the wheels from Rio Tinto is now in the British Museum, and one from the latter in the National Museum of Wales. The remains were discovered when these mines were reopened in modern mining attempts. They would have been used in a vertical sequence, with 16 such mills capable of raising water at least 96 ft above the water table. Each wheel would have been worked by a
+ভাইরাসের দেহে কোন নিউক্লিয়াস ও সাইটোপ্লাজম নেই; কেবল প্রোটিন এবং নিউক্লিক এসিড দিয়ে দেহ গঠিত। কেবলমাত্র উপযুক্ত পোষকদেহের অভ্যন্তরে বংশবৃদ্ধি করতে পারে। এদের অভ্যন্তরীণ তথ্য বহনকারী সূত্রক দুই প্রকারের হতে পারে: ডিএনএ এবং আরএনএ। | res compuestos de material genético, una cubierta proteica y una capa lipídica, por lo que requieren las células de otros organismos para reproducirse. Debido a su composición elemental su tamaño es muy reducido, siendo unas 100 veces más pequeños que las bacterias. Así pues, los virus más grandes apenas llegan al tamaño de la bacteria más pequeña, con un diámetro entre 10 y 300 nanómetros (nm), aunque puede haberlos de más grandes. Bacterias Las bacterias son organismos procariotas unicelulares más complejos que los virus, la cual posee una pared celular rígida que envuelve el citoplasma dentro de la célula. Las bacterias son procariotas, que a diferencia de los organismos eucariotas (animales, plantas, hongos) no disponen de núcleo ni orgánulos internos, lo que equivale a un tamaño menor que las células vegetales y animales.
 
-### test_query339 · negative_test_query339_00005 · PARTIAL
+### test_query1358 · negative_test_query1358_00002 · PARTIAL
 
-Windows 189325 / 476737 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5940 passage 1
+Windows 201557 / 1616494 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 24392 passage 3
 
-Syracuse defense claw and 2005 documentary test
+Both give protein-encapsulated DNA or RNA and host-dependent replication, while training discusses bacteriophages specifically.
 
 Evaluation | Training
 ---|---
-&quot;দ্য ক্ল অভ আর্কিমিডিস&quot; বা &quot;আর্কিমিডিসের থাবা&quot; একটি অস্ত্র যা আর্কিমিডিস তার শহর সিরাকিউজকে বহিঃস্থ আক্রমণ থেকে রক্ষার জন্য উদ্ভাবন করেছিলেন বলে বলা হয়ে থাকে। এ যন্ত্রটিতে একটি ক্রেনের ন্যায় বাহু এবং তাতে ঝুলানো একটি বিশাল ধাতব আংটা ছিল। এই আংটার সাহায্যে আক্রমণকারী জাহাজকে উল্টে ফেলা হত। আধুনিককালে এই যন্ত্রের কার্যকারিতা নিয়ে বেশ কিছু পরীক্ষা করা হয়েছে। ২০০৫ সালে &quot;সুপারউইপনস অভ দ্য এনসিয়েন্ট ওয়ার্ল্ড&quot; | irrigation canals. The Archimedes&#x27; screw is still in use today for pumping liquids and granulated solids such as coal and grain. The Archimedes&#x27; screw described in Roman times by Vitruvius may have been an improvement on a screw pump that was used to irrigate the Hanging Gardens of Babylon. The world&#x27;s first seagoing steamship with a screw propeller was the SS Archimedes, which was launched in 1839 and named in honor of Archimedes and his work on the screw. Claw of Archimedes The Claw of Archimedes is a weapon that he is said to have designed in order to defend the city of Syracuse. Also known as &quot;the ship shaker,&quot; the claw consisted of a crane-like arm from which a large metal grappling hook was suspended. When the claw was dropped onto an attacking ship the arm would swing upwards, lifting the ship out of the water and possibly sinking it. There have been modern experiments to test the feasibility of the claw, and in 2005 a television documentary entitled Superweapons of the Ancient World built a version of the claw and concluded that it was a workable device. Heat ray
+ভাইরাসের দেহে কোন নিউক্লিয়াস ও সাইটোপ্লাজম নেই; কেবল প্রোটিন এবং নিউক্লিক এসিড দিয়ে দেহ গঠিত। কেবলমাত্র উপযুক্ত পোষকদেহের অভ্যন্তরে বংশবৃদ্ধি করতে পারে। এদের অভ্যন্তরীণ তথ্য বহনকারী সূত্রক দুই প্রকারের হতে পারে: ডিএনএ এবং আরএনএ। | A bacteriophage (), also known informally as a phage (), is a virus that infects and replicates within bacteria and archaea. The term was derived from &quot;bacteria&quot; and the Greek φαγεῖν (), meaning &quot;to devour&quot;. Bacteriophages are composed of proteins that encapsulate a DNA or RNA genome, and may have structures that are either simple or elaborate. Their genomes may encode as few as four genes (e.g. MS2) and as many as hundreds of genes. Phages replicate within the bacterium following the injection of their genome into its cytoplasm.
 
-### test_query339 · negative_test_query339_00006 · PARTIAL
+### test_query1358 · negative_test_query1358_00004 · PARTIAL
 
-Windows 189327 / 476741 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5940 passage 3
+Windows 201559 / 1541850 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 12154 passage 5
 
-Lucian and Anthemius accounts of burning ships
+Both explain lytic release of newly produced phages, while training describes additional stages and evaluation gives the T2 example.
 
 Evaluation | Training
 ---|---
-দ্বিতীয় শতকের লেখক লুসিয়ানের বর্ণনা অনুযায়ী, সিরাকিউজ যখন আক্রান্ত হয়, আর্কিমিডিস শত্রুপক্ষের জাহাজ আগুনে ভস্মীভূত করেন। ট্রেলসের এনথেমিয়াসের বিবরণ অনুযায়ী, আর্কিমিডিস অনেকগুলি আয়নার সাহায্যে আক্রমণকারী জাহাজের উপর সূর্যরশ্মি কেন্দ্রীভূত করে সেগুলোতে অগ্নিসংযোগ করেন। | collectively as a parabolic reflector to burn ships attacking Syracuse. The 2nd century AD author Lucian wrote that during the Siege of Syracuse (c. 214–212 BC), Archimedes destroyed enemy ships with fire. Centuries later, Anthemius of Tralles mentions burning-glasses as Archimedes&#x27; weapon. The device, sometimes called the &quot;Archimedes heat ray&quot;, was used to focus sunlight onto approaching ships, causing them to catch fire. This purported weapon has been the subject of ongoing debate about its credibility since the Renaissance. René Descartes rejected it as false, while modern researchers have attempted to recreate the effect using only the means that would have been available to Archimedes. It has been suggested that a large array of highly polished bronze or copper shields acting as mirrors could have been employed to focus sunlight onto a ship. This would have used the principle of the parabolic reflector in a manner similar to a solar furnace. A test of the Archimedes heat ray was carried out in 1973 by the Greek scientist Ioannis Sakkas. The experiment took place at
+১. লাইটিক চক্র: ভাইরাস পরজীবী হিসেবে বংশবৃদ্ধি করে তাই এদের বংশবিস্তার প্রক্রিয়া প্রত্যক্ষ করা কঠিন। যে জীবনচক্রে বিভিন্ন ধাপ অতিক্রম করে ফাযের (অণুজীব আক্রমণকারী ভাইরাস) অপত্য কোষগুলো শেষ পর্যায়ে ব্যাকটেরিয়াকে বিগলিত করে মুক্ত হয়, সে জীবনচক্রকে লাইটিক চক্র বলে। লাইটিক চক্র সম্পন্নকারী ফাজকে লাইটিক ফাজ বলে। লাইটিক চক্র সাধারণত ব্যাকটেরিওফাযের জীবনচক্রে দেখা যায়। নিচে T2 ভাইরাসের E. coli ব্যাকটেরিয়ার | The phage can attach to the surface of a bacterium using the proteins on its &#x27;feet&#x27; (tail fibers), and inject its genetic material (either DNA or RNA). This genetic material uses the host cell&#x27;s ribosomes to replicate, and synthesize proteins for the capsid and tail of the phage. New phages are assembled within the cell until the cellular membrane lyses (splits open). The newly made phages are now free to attack more cells. This process is known as the Lytic cycle.
 
-### test_query339 · negative_test_query339_00007 · PARTIAL
+### test_query1358 · negative_test_query1358_00004 · PARTIAL
 
-Windows 189328 / 476741 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5940 passage 3
+Windows 201559 / 1541847 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 12154 passage 2
 
-Renaissance debate, Descartes&#x27;s rejection and modern tests
+Both connect T2, E. coli and lysis releasing new phages, while training covers the Hershey–Chase findings.
 
 Evaluation | Training
 ---|---
-রেনেসাঁ যুগ থেকেই অবশ্য এই জনশ্রুতির সত্যতা নিয়ে বিতর্ক চলে আসছে। রেনে দেকার্ত একে অসত্য বলে প্রত্যাখ্যান করেছেন, যদিও বর্তমানকালের বিজ্ঞানীরা শুধুমাত্র আর্কিমিডিসের যুগে সহজলভ্য যন্ত্রপাতির সাহায্যে এই প্রক্রিয়ার সম্ভাব্যতা যাচাই করার চেষ্টা করে যাচ্ছেন। অনেকের ধারণা, সারিবদ্ধভাবে সাজানো অনেকগুলো চকচকে পলিশ করা ব্রোঞ্জ বা তামার পাতের সাহায্যে জাহাজের উপর সূর্যরশ্মি কেন্দ্রীভূত করা সম্ভব। এতে | collectively as a parabolic reflector to burn ships attacking Syracuse. The 2nd century AD author Lucian wrote that during the Siege of Syracuse (c. 214–212 BC), Archimedes destroyed enemy ships with fire. Centuries later, Anthemius of Tralles mentions burning-glasses as Archimedes&#x27; weapon. The device, sometimes called the &quot;Archimedes heat ray&quot;, was used to focus sunlight onto approaching ships, causing them to catch fire. This purported weapon has been the subject of ongoing debate about its credibility since the Renaissance. René Descartes rejected it as false, while modern researchers have attempted to recreate the effect using only the means that would have been available to Archimedes. It has been suggested that a large array of highly polished bronze or copper shields acting as mirrors could have been employed to focus sunlight onto a ship. This would have used the principle of the parabolic reflector in a manner similar to a solar furnace. A test of the Archimedes heat ray was carried out in 1973 by the Greek scientist Ioannis Sakkas. The experiment took place at
+১. লাইটিক চক্র: ভাইরাস পরজীবী হিসেবে বংশবৃদ্ধি করে তাই এদের বংশবিস্তার প্রক্রিয়া প্রত্যক্ষ করা কঠিন। যে জীবনচক্রে বিভিন্ন ধাপ অতিক্রম করে ফাযের (অণুজীব আক্রমণকারী ভাইরাস) অপত্য কোষগুলো শেষ পর্যায়ে ব্যাকটেরিয়াকে বিগলিত করে মুক্ত হয়, সে জীবনচক্রকে লাইটিক চক্র বলে। লাইটিক চক্র সম্পন্নকারী ফাজকে লাইটিক ফাজ বলে। লাইটিক চক্র সাধারণত ব্যাকটেরিওফাযের জীবনচক্রে দেখা যায়। নিচে T2 ভাইরাসের E. coli ব্যাকটেরিয়ার | The T2 phage can quickly turn an E. coli cell into a T2-producing factory that releases phages when the cell ruptures. Experiments conducted in 1952 by Alfred Hershey and Martha Chase demonstrated how the DNA of viruses is injected into the bacterial cells, while most of the viral proteins remain outside. The injected DNA molecules cause the bacterial cells to produce more viral DNA and proteins. These discoveries supported that DNA, rather than proteins, is the hereditary material.
 
-### test_query34 · negative_test_query34_00001 · PARTIAL
+### test_query1358 · negative_test_query1358_00005 · PARTIAL
 
-Windows 185662 / 528411 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12078 passage 8
+Windows 201561 / 1541850 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 12154 passage 5
 
-Vernal equinox near March 21 begins Western Aries
+Both describe phage attachment using tail proteins, while evaluation gives specific receptor details and training covers the remaining cycle.
 
 Evaluation | Training
 ---|---
-পাশ্চাত্য হিসাবে ২২শে মার্চ, ভারতবর্ষের পশ্চিমবঙ্গের কলকাতা শহরে ভোর ৬টায় জন্ম হলে জাতকের সূর্য্যরাশি হবে মেষ, অথচ ভারতীয় মতে ঐ জাতকের সূর্য্যরাশি হবে মীন। এই পার্থক্যের রহস্য লুকিয়ে আছে অয়নাংশে। পাশ্চাত্য মতে রাশিচক্রের শুরুতে সূর্য্যের আপেক্ষিক সঞ্চার মহাবিষুব বিন্দুতে হয়। এই দিনটি ২১শে মার্চ বলে ধরা হয়। এই রাশিচক্র সায়ন রাশিচক্র বলে পরিচিত। বাস্তবে পৃথিবী নিজ অক্ষের চারিদিকে লাটিমের মত ঘোরার | th), by which celestial longitude is measured in degrees east of the vernal equinox (the ascending intersection of the ecliptic and equator). The Sun&#x27;s placement upon the vernal equinox, which occurs annually around 21 March, defines the starting point for measurement, the first degree of which is historically known as the &quot;first point of Aries&quot;. The first 30° along the ecliptic is nominally designated as the zodiac sign Aries, which no longer falls within the proximity of the constellation Aries since the effect of
+পৃষ্ঠলগ্ন হওয়া: এ পর্যায়ে T2 ভাইরাস পোষক E. coli ব্যাকটেরিয়ার কোষপ্রাচীরে স্পর্শকতন্তু ও স্পাইক এর সাহায্যে পৃষ্টলগ্ন হয়। E. coli ব্যাকটেরিয়ার কোষপ্রাচীরে ফায প্রোটিনের জন্য রিসেপ্টর সাইড থাকায় রিসেপ্টর সাইডের প্রোটিনের সাথে ফায ক্যাপসিডের স্পর্শক তন্তুর প্রোটিনের রাসায়নিক ক্রিয়ার ফলে ফাযটি ব্যাকটেরিয়ার প্রাচীরে সংযুক্ত হয়ে যায়। | The phage can attach to the surface of a bacterium using the proteins on its &#x27;feet&#x27; (tail fibers), and inject its genetic material (either DNA or RNA). This genetic material uses the host cell&#x27;s ribosomes to replicate, and synthesize proteins for the capsid and tail of the phage. New phages are assembled within the cell until the cellular membrane lyses (splits open). The newly made phages are now free to attack more cells. This process is known as the Lytic cycle.
 
-### test_query340 · negative_test_query340_00000 · PARTIAL
+### test_query1358 · negative_test_query1358_00007 · PARTIAL
 
-Windows 189330 / 540010 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12814 passage 1
+Windows 201563 / 1541850 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 12154 passage 5
 
-Glacier-carried debris forms lateral, terminal and ground moraines
+Both describe host-mediated production of capsid and tail proteins, while training adds attachment, assembly and release.
 
 Evaluation | Training
 ---|---
-৪) তলদেশ-গ্রাবরেখা [Ground Moraine] : হিমবাহের সঞ্চয়কাজের ফলে যে সমস্ত ভূমিরূপের সৃষ্টি হয়, গ্রাবরেখা [Moraine] হল তাদের মধ্যে অন্যতম একটি ভূমিরূপ । পার্বত্য অঞ্চল দিয়ে হিমবাহ প্রবাহিত হওয়ার সময় ক্ষয় পাওয়া শিলাখন্ড, নুড়ি, কাঁকর, বালি প্রভৃতি হিমবাহের সঙ্গে বয়ে চলে। এই সব বিচ্ছিন্ন ও ক্ষয়প্রাপ্ত শিলাখন্ডের কিছু অংশ হিমবাহের দু’পাশে, সামনে ও তলদেশে স্তূপাকারে সঞ্চিত হয় । সঞ্চিত এইসব শিলাস্তূপকে গ্রাবরেখা বলে । | A moraine is any glacially formed accumulation of unconsolidated glacial debris (soil and rock) that occurs in both currently and formerly glaciated regions on Earth (i.e. a past glacial maximum), through geomorphological processes. Moraines are formed from debris previously carried along by a glacier and normally consist of somewhat rounded particles ranging in size from large boulders to minute glacial flour. Lateral moraines are formed at the side of the ice flow and terminal moraines at the foot, marking the maximum advance of the glacier. Other types of moraine include ground moraines, till-covered areas with irregular topography, and medial moraines which are formed where two glaciers meet. Characteristics Moraines may be composed of debris ranging in size from silt-sized glacial flour to large boulders. The debris is typically sub-angular to rounded in shape. Moraines may be on the glacier’s surface or deposited as piles or sheets of debris where the glacier has melted. Moraines may also occur when glacier- or iceberg-transported rocks fall into a body of water as the
+প্রোটিন সংশ্লেষণ: ভাইরাসের DNA পোষক কোষে প্রবেশ করার পর ব্যাকটেরিয়া কোষের DNA-এর উপর কর্তৃত্ব প্রতিষ্ঠা করে ও পলিমারেজ এনজাইমের সহায়তায় mRNA উৎপাদরেন মাধ্যমে প্রোটিন তৈরি শুরু করে। এই প্রোটিন পরবর্তীতে ভাইরাসের বহিঃরাবনণ বা খোলস (মাথা ও লেজ) তৈরিতে অংশগ্রহণ করে। | The phage can attach to the surface of a bacterium using the proteins on its &#x27;feet&#x27; (tail fibers), and inject its genetic material (either DNA or RNA). This genetic material uses the host cell&#x27;s ribosomes to replicate, and synthesize proteins for the capsid and tail of the phage. New phages are assembled within the cell until the cellular membrane lyses (splits open). The newly made phages are now free to attack more cells. This process is known as the Lytic cycle.
 
-### test_query340 · negative_test_query340_00000 · PARTIAL
+### test_query1358 · negative_test_query1358_00007 · PARTIAL
 
-Windows 189331 / 540010 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12814 passage 1
+Windows 201563 / 1541847 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 12154 passage 2
 
-Moraines accumulate debris of varying sizes including till
+Both describe injected viral DNA leading the bacterium to make viral proteins, while training addresses heredity and evaluation describes shell synthesis.
 
 Evaluation | Training
 ---|---
-েশে স্তূপাকারে সঞ্চিত হয় । সঞ্চিত এইসব শিলাস্তূপকে গ্রাবরেখা বলে । শিলাখন্ড বা শিলাচূর্ণ, নুড়ি, কাঁকর, বালি প্রভৃতি হিমবাহের তলায় স্তূপাকারে সঞ্চিত হলে তাকে ভূমি-গ্রাবরেখা বা তলদেশ-গ্রাবরেখা [Ground Moraine] বলে । | A moraine is any glacially formed accumulation of unconsolidated glacial debris (soil and rock) that occurs in both currently and formerly glaciated regions on Earth (i.e. a past glacial maximum), through geomorphological processes. Moraines are formed from debris previously carried along by a glacier and normally consist of somewhat rounded particles ranging in size from large boulders to minute glacial flour. Lateral moraines are formed at the side of the ice flow and terminal moraines at the foot, marking the maximum advance of the glacier. Other types of moraine include ground moraines, till-covered areas with irregular topography, and medial moraines which are formed where two glaciers meet. Characteristics Moraines may be composed of debris ranging in size from silt-sized glacial flour to large boulders. The debris is typically sub-angular to rounded in shape. Moraines may be on the glacier’s surface or deposited as piles or sheets of debris where the glacier has melted. Moraines may also occur when glacier- or iceberg-transported rocks fall into a body of water as the
+প্রোটিন সংশ্লেষণ: ভাইরাসের DNA পোষক কোষে প্রবেশ করার পর ব্যাকটেরিয়া কোষের DNA-এর উপর কর্তৃত্ব প্রতিষ্ঠা করে ও পলিমারেজ এনজাইমের সহায়তায় mRNA উৎপাদরেন মাধ্যমে প্রোটিন তৈরি শুরু করে। এই প্রোটিন পরবর্তীতে ভাইরাসের বহিঃরাবনণ বা খোলস (মাথা ও লেজ) তৈরিতে অংশগ্রহণ করে। | The T2 phage can quickly turn an E. coli cell into a T2-producing factory that releases phages when the cell ruptures. Experiments conducted in 1952 by Alfred Hershey and Martha Chase demonstrated how the DNA of viruses is injected into the bacterial cells, while most of the viral proteins remain outside. The injected DNA molecules cause the bacterial cells to produce more viral DNA and proteins. These discoveries supported that DNA, rather than proteins, is the hereditary material.
 
-### test_query340 · negative_test_query340_00000 · PARTIAL
+### test_query136 · negative_test_query136_00001 · PARTIAL
 
-Windows 189330 / 540011 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12814 passage 1
+Windows 186960 / 535662 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12542 passage 7
 
-Glacial debris deposited in piles or sheets
+Radioactive stable categories and carbon isotope examples
 
 Evaluation | Training
 ---|---
-৪) তলদেশ-গ্রাবরেখা [Ground Moraine] : হিমবাহের সঞ্চয়কাজের ফলে যে সমস্ত ভূমিরূপের সৃষ্টি হয়, গ্রাবরেখা [Moraine] হল তাদের মধ্যে অন্যতম একটি ভূমিরূপ । পার্বত্য অঞ্চল দিয়ে হিমবাহ প্রবাহিত হওয়ার সময় ক্ষয় পাওয়া শিলাখন্ড, নুড়ি, কাঁকর, বালি প্রভৃতি হিমবাহের সঙ্গে বয়ে চলে। এই সব বিচ্ছিন্ন ও ক্ষয়প্রাপ্ত শিলাখন্ডের কিছু অংশ হিমবাহের দু’পাশে, সামনে ও তলদেশে স্তূপাকারে সঞ্চিত হয় । সঞ্চিত এইসব শিলাস্তূপকে গ্রাবরেখা বলে । | surface or deposited as piles or sheets of debris where the glacier has melted. Moraines may also occur when glacier- or iceberg-transported rocks fall into a body of water as the ice melts. Formation Debris could have been scraped off a valley floor as
+কিছু সমস্থানিক তেজস্ক্রিয়, এদেরকে বলে তেজস্ক্রিয় সমস্থানিক বা রেডিও নিউক্লাইড। আবার কিছু সমস্থানিক তেজস্ক্রিয় ক্ষয় প্রদর্শন করে না, এদেরকে বলে স্থায়ী সমস্থানিক। যেমন- একটি কার্বনের তেজস্ক্রিয় সমস্থানিক আবার এবং কার্বনের স্থায়ী সমস্থানিক। প্রাকৃতিকভাবে উৎপন্ন সমস্থানিকের সংখ্যা ৩৩৯, এদের মধ্যে ২৮ টি হল প্রাইমর্ডিয়াল বা আদিম এবং ২৫৯ টি স্থায়ী সমস্থানিক। প্রাইমোর্ডিয়াল সমস্থানিক হল সেসব | , the three isotopes of carbon are known as carbon-12, carbon-13, and carbon-14, often abbreviated to 12C, 13C, and 14C. Carbon in everyday life and in chemistry is a mixture of 12C (about 98.9%), 13C (about 1.1%) and about 1 atom per trillion of 14C. Except in the case of the isotopes of hydrogen (which differ greatly from each other in relative mass—enough to cause chemical effects), the isotopes of a given element are chemically nearly indistinguishable. All of the elements have some isotopes that are radioactive (radioisotopes), although not all of these radioisotopes occur naturally. The radioisotopes typically decay into other elements upon radiating an alpha or beta particle. If an element has isotopes that are not radioactive, these are termed &quot;stable&quot; isotopes. All of the known stable isotopes occur naturally (see primordial isotope). The many radioisotopes that are not found in nature have been characterized after being artificially made. Certain elements have no stable isotopes and are composed only of radioactive isotopes: specifically the elements without any stable
 
-### test_query340 · negative_test_query340_00001 · PARTIAL
+### test_query136 · negative_test_query136_00001 · PARTIAL
 
-Windows 189332 / 540010 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12814 passage 1
+Windows 186961 / 521279 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 11042 passage 2
 
-Debris deposits at glacier sides, foot and base
+Primordial isotopes predate Earth and include long-lived radioactive species
 
 Evaluation | Training
 ---|---
-৫) আবদ্ধ গ্রাবরেখা: হিমবাহের সঞ্চয়কাজের ফলে যে সমস্ত ভূমিরূপের সৃষ্টি হয়, গ্রাবরেখা [Moraine] হল তাদের মধ্যে অন্যতম একটি ভূমিরূপ । পার্বত্য অঞ্চল দিয়ে হিমবাহ প্রবাহিত হওয়ার সময় ক্ষয় পাওয়া শিলাখন্ড, নুড়ি, কাঁকর, বালি প্রভৃতি হিমবাহের সঙ্গে বয়ে চলে। এই সব বিচ্ছিন্ন ও ক্ষয়প্রাপ্ত শিলাখন্ডের কিছু অংশ হিমবাহের দু’পাশে, সামনে ও তলদেশে স্তূপাকারে সঞ্চিত হয় । সঞ্চিত এইসব শিলাস্তূপকে গ্রাবরেখা বলে । শিলাখন্ড বা | A moraine is any glacially formed accumulation of unconsolidated glacial debris (soil and rock) that occurs in both currently and formerly glaciated regions on Earth (i.e. a past glacial maximum), through geomorphological processes. Moraines are formed from debris previously carried along by a glacier and normally consist of somewhat rounded particles ranging in size from large boulders to minute glacial flour. Lateral moraines are formed at the side of the ice flow and terminal moraines at the foot, marking the maximum advance of the glacier. Other types of moraine include ground moraines, till-covered areas with irregular topography, and medial moraines which are formed where two glaciers meet. Characteristics Moraines may be composed of debris ranging in size from silt-sized glacial flour to large boulders. The debris is typically sub-angular to rounded in shape. Moraines may be on the glacier’s surface or deposited as piles or sheets of debris where the glacier has melted. Moraines may also occur when glacier- or iceberg-transported rocks fall into a body of water as the
+িম এবং ২৫৯ টি স্থায়ী সমস্থানিক। প্রাইমোর্ডিয়াল সমস্থানিক হল সেসব সমস্থানিক যেগুলো পৃথিবী সৃষ্টির পূর্ব হতে বর্তমান অবস্থা পর্যন্ত একই রূপে অক্ষত রয়েছে। ধারণা করা হয় যে কিছু কিছু স্থায়ী সমস্থানিকও তেজস্ক্রিয় যাদের অর্ধায়ু বা হাফ-লাইফ অত্যন্ত দীর্ঘ। প্রাকৃতিক ও কৃত্রিমভাবে সৃষ্ট মোট সমস্থানিকের সংখ্যা হল ৩১০০ টি। | In geochemistry, geophysics and geonuclear physics, primordial nuclides, also known as primordial isotopes, are nuclides found on Earth that have existed in their current form since before Earth was formed. Primordial nuclides were present in the interstellar medium from which the solar system was formed, and were formed in the Big Bang, by nucleosynthesis in stars and supernovae followed by mass ejection, by cosmic ray spallation, and potentially from other processes. They are the stable nuclides plus the long-lived fraction of radionuclides surviving in the primordial solar nebula through planet accretion until the present. Only 286 such nuclides are known.
 
-### test_query340 · negative_test_query340_00001 · PARTIAL
+### test_query136 · negative_test_query136_00002 · PARTIAL
 
-Windows 189333 / 540010 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12814 passage 1
+Windows 186963 / 551968 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13606 passage 6
 
-Transported debris accumulates into moraines
+Standard isotope notation uses mass and proton numbers
 
 Evaluation | Training
 ---|---
-রে সঞ্চিত হয় । সঞ্চিত এইসব শিলাস্তূপকে গ্রাবরেখা বলে । শিলাখন্ড বা শিলাচূর্ণ, নুড়ি, কাঁকর, বালি প্রভৃতি হিমবাহের মধ্যে আটকে পড়ে স্তূপাকারে সঞ্চিত হয়ে আবদ্ধ-গ্রাবরেখার সৃষ্টি করে । | A moraine is any glacially formed accumulation of unconsolidated glacial debris (soil and rock) that occurs in both currently and formerly glaciated regions on Earth (i.e. a past glacial maximum), through geomorphological processes. Moraines are formed from debris previously carried along by a glacier and normally consist of somewhat rounded particles ranging in size from large boulders to minute glacial flour. Lateral moraines are formed at the side of the ice flow and terminal moraines at the foot, marking the maximum advance of the glacier. Other types of moraine include ground moraines, till-covered areas with irregular topography, and medial moraines which are formed where two glaciers meet. Characteristics Moraines may be composed of debris ranging in size from silt-sized glacial flour to large boulders. The debris is typically sub-angular to rounded in shape. Moraines may be on the glacier’s surface or deposited as piles or sheets of debris where the glacier has melted. Moraines may also occur when glacier- or iceberg-transported rocks fall into a body of water as the
+যেমন— , , , , , ইত্যাদি।). প্রতিটি মৌলের প্রতীক একটি নির্দিষ্ট পারমাণবিক সংখ্যা নির্দেশ করায় অনেক সময় শুধুমাত্র ভরসংখ্যা উল্লেখ করা হয় (যেমন— , , , , , ইত্যাদি)। কখনো কখনো নিউক্লিয় আইসোমার নির্দেশ করতে ভরসংখ্যার শেষে m যুক্ত করা হয় (যেমন— (ট্যান্টালাম-180m)। উল্লেখিত সংকেত ব্যবস্থাটি হল আইসোটোপের আদর্শ সংকেত যা এখন &quot;AZE সংকেত&quot; নামে পরিচিত যেখানে A হল ভরসংখ্যা, Z হল পারমাণবিক সংখ্যা এবং E হল মৌলটির প্রতীক। | elements use 3-letter symbols based on their atomic numbers. For example, &quot;Uno&quot; was the temporary symbol for hassium which had the temporary name of unniloctium and &quot;Uuo&quot; is the symbol for ununoctium (temporary name) with the atomic number 118. Chemical symbols may be modified by the use of prepended superscripts or subscripts to specify a particular isotope of an atom. Additionally, appended superscripts may be used to indicate the ionization or oxidation state of an element. They are widely used in chemistry and they have been officially chosen by the International Union of Pure and Applied Chemistry. There are also some historical symbols that are no longer officially used. Attached subscripts or superscripts specifying a nucleotide or molecule have the following meanings and positions: &#42; The nucleon number (mass number) is shown in the left superscript position (e.g., 14N) &#42; The proton number (atomic number) may be indicated in the left subscript position (e.g., 64Gd) &#42; If necessary, a state of ionization or an excited state may be indicated in the right superscript
 
-### test_query340 · negative_test_query340_00001 · PARTIAL
+### test_query136 · negative_test_query136_00002 · PARTIAL
 
-Windows 189332 / 540014 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12814 passage 3
+Windows 186962 / 551968 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13606 passage 6
 
-Glacier transports debris and deposits at terminus
+Isotope mass superscript and atomic number subscript match
 
 Evaluation | Training
 ---|---
-৫) আবদ্ধ গ্রাবরেখা: হিমবাহের সঞ্চয়কাজের ফলে যে সমস্ত ভূমিরূপের সৃষ্টি হয়, গ্রাবরেখা [Moraine] হল তাদের মধ্যে অন্যতম একটি ভূমিরূপ । পার্বত্য অঞ্চল দিয়ে হিমবাহ প্রবাহিত হওয়ার সময় ক্ষয় পাওয়া শিলাখন্ড, নুড়ি, কাঁকর, বালি প্রভৃতি হিমবাহের সঙ্গে বয়ে চলে। এই সব বিচ্ছিন্ন ও ক্ষয়প্রাপ্ত শিলাখন্ডের কিছু অংশ হিমবাহের দু’পাশে, সামনে ও তলদেশে স্তূপাকারে সঞ্চিত হয় । সঞ্চিত এইসব শিলাস্তূপকে গ্রাবরেখা বলে । শিলাখন্ড বা | öller, P., 2006. Rogen moraine: an example of glacial reshaping of preexisting landforms. Quaternary Science Reviews, 25:362-389 in Härjedalen, Sweden, the landform’s type locality. End or terminal moraines End moraines, or terminal moraines, are ridges of unconsolidated debris deposited at the snout or end of the glacier. They usually reflect the shape of the glacier&#x27;s terminus. Glaciers act much like a conveyor belt, carrying debris from the top of the glacier to the bottom where it deposits it in end moraines. End moraine size and shape are determined by whether the glacier is advancing, receding or at equilibrium. The longer the terminus of the glacier stays in one place, the more debris accumulate in the moraine. There are two types of end moraines: terminal and recessional. Terminal moraines mark the maximum advance of the glacier. Recessional moraines are small ridges left as a glacier pauses during its retreat. After a glacier retreats, the end moraine may be destroyed by postglacial erosion. Recessional moraine Recessional moraines are often observed as a
+কোন মৌলিক পদার্থের আইসোটোপ বা নিউক্লাইডকে মৌলিক পদার্থটির নামের পর হাইফেন বসিয়ে এর ভরসংখ্যা যোগ করে প্রকাশ করা হয় (যেমন— হিলিয়াম-3, হিলিয়াম-4, কার্বন-12, কার্বন-14, ইউরেনিয়াম-235, ইউরেনিয়ান-239 ইত্যাদি)। রাসায়নিক প্রতীক দিয়ে আইসোটোপ লেখার ক্ষেত্রে প্রতীকটির বাম পার্শ্বে উপরে ভরসংখ্যা এবং বাম পার্শ্বে নিচে পারমাণবিক সংখ্যা উল্লেখ করতে হয় (যেমন— , , , , , ইত্যাদি।). প্রতিটি মৌলের প্রতীক একটি নির্দিষ্ট পারমাণবিক | elements use 3-letter symbols based on their atomic numbers. For example, &quot;Uno&quot; was the temporary symbol for hassium which had the temporary name of unniloctium and &quot;Uuo&quot; is the symbol for ununoctium (temporary name) with the atomic number 118. Chemical symbols may be modified by the use of prepended superscripts or subscripts to specify a particular isotope of an atom. Additionally, appended superscripts may be used to indicate the ionization or oxidation state of an element. They are widely used in chemistry and they have been officially chosen by the International Union of Pure and Applied Chemistry. There are also some historical symbols that are no longer officially used. Attached subscripts or superscripts specifying a nucleotide or molecule have the following meanings and positions: &#42; The nucleon number (mass number) is shown in the left superscript position (e.g., 14N) &#42; The proton number (atomic number) may be indicated in the left subscript position (e.g., 64Gd) &#42; If necessary, a state of ionization or an excited state may be indicated in the right superscript
 
-### test_query340 · negative_test_query340_00001 · PARTIAL
+### test_query136 · negative_test_query136_00005 · PARTIAL
 
-Windows 189332 / 540012 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12814 passage 2
+Windows 186966 / 419809 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2835 passage 15
 
-Ice collects eroded valley debris and deposits lateral ridges
+Same protons electrons determine nearly identical isotope chemistry
 
 Evaluation | Training
 ---|---
-৫) আবদ্ধ গ্রাবরেখা: হিমবাহের সঞ্চয়কাজের ফলে যে সমস্ত ভূমিরূপের সৃষ্টি হয়, গ্রাবরেখা [Moraine] হল তাদের মধ্যে অন্যতম একটি ভূমিরূপ । পার্বত্য অঞ্চল দিয়ে হিমবাহ প্রবাহিত হওয়ার সময় ক্ষয় পাওয়া শিলাখন্ড, নুড়ি, কাঁকর, বালি প্রভৃতি হিমবাহের সঙ্গে বয়ে চলে। এই সব বিচ্ছিন্ন ও ক্ষয়প্রাপ্ত শিলাখন্ডের কিছু অংশ হিমবাহের দু’পাশে, সামনে ও তলদেশে স্তূপাকারে সঞ্চিত হয় । সঞ্চিত এইসব শিলাস্তূপকে গ্রাবরেখা বলে । শিলাখন্ড বা | the glacier has melted. Moraines may also occur when glacier- or iceberg-transported rocks fall into a body of water as the ice melts. Formation Debris could have been scraped off a valley floor as a glacier advanced or may have fallen off the valley walls as a result of frost wedging or landslide, when melting. Types of moraines Moraines can be classified either by origin, location with respect to a glacier or former glacier, or by shape. The first approach is suitable for moraines associated with contemporary glaciers—but more difficult to apply to old moraines, which are defined by their particular morphology, since their origin is debated. Some moraine types are known only from ancient glaciers, while medial moraines of valley glaciers are poorly preserved and difficult to distinguish after the retreat or melting of the glacier. Lateral moraines Lateral moraines are parallel ridges of debris deposited along the sides of a glacier. The unconsolidated debris can be deposited on top of the glacier by frost shattering of the valley walls and/or from tributary streams
+একটি নিরপেক্ষ পরমাণুতে সমসংখ্যক ইলেকট্রন এবং প্রোটন থাকে। তাই, কোন মৌলের সকল সমস্থানিকে সমান সংখ্যক ইলেকট্রন ও প্রোটন থাকে, এমনকি এদের ইলেকট্রন বিন্যাসও একই, কারণ একটি পরমাণুর রাসায়নিক বৈশিষ্ট্য এর ইলেকট্রন বিন্যাসের উপর নির্ভরশীল। একারণে একই মৌলের সমস্থানিকসমূহ প্রায় অভিন্ন রাসায়নিক বৈশিষ্ট্য প্রদর্শন করে। | number of protons in the atomic nucleus also determines its electric charge, which in turn determines the number of electrons of the atom in its non-ionized state. The electrons are placed into atomic orbitals that determine the atom&#x27;s various chemical properties. The number of neutrons in a nucleus usually has very little effect on an element&#x27;s chemical properties (except in the case of hydrogen and deuterium). Thus, all carbon isotopes have nearly identical chemical properties because they all have six protons and six electrons, even though carbon atoms may, for example, have 6 or 8 neutrons. That is why the atomic number, rather than mass number or atomic weight, is considered the identifying characteristic of a chemical element. The symbol for atomic number is Z. Isotopes Isotopes are atoms of the same element (that is, with the same number of protons in their atomic nucleus), but having different numbers of neutrons. Most (66 of 94) naturally occurring elements have more than one stable isotope. Thus, for example, there are three main isotopes of carbon. All carbon atoms
 
-### test_query340 · negative_test_query340_00002 · PARTIAL
+### test_query136 · negative_test_query136_00005 · PARTIAL
 
-Windows 189334 / 1610713 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 23387 passage 15
+Windows 186966 / 476295 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5907 passage 5
 
-Glacial drift includes unsorted sand, gravel and boulders
+Neutral atoms&#x27; equal counts and electron-determined chemistry
 
 Evaluation | Training
 ---|---
-♦ অবক্ষেপ [Drift]: পর্বতের নিম্নাংশ ও নিম্নভূমিতে হিমবাহ প্রধানত অবক্ষেপণ করে থাকে । নদী যেমন তার বাহিত বস্তুগুলিকে যথা- নুড়ি, পাথর, কাদা, বালি, কাঁকর প্রভৃতি আকৃতি অনুসারে বিভিন্ন অংশে সঞ্চিয় করে, হিমবাহ তা করে না । হিমবাহ উপর থেকে বিভিন্ন আকৃতির শিলাচূর্ণ একই সঙ্গে নিয়ে এসে এক জায়গায় জমা করে, এগুলিকে একত্রে অবক্ষেপ [Drift] বলে । | Retreating glaciers leave behind material called drift composed of silt, clay, sand, gravel, and boulders. Glacial drift includes unsorted material called till and layers deposited by meltwater streams called outwash. While drift from early (pre-Illinoian) glaciations has been found in some parts of the region, much of the incised Paleozoic Plateau of Wisconsin and northwestern Illinois has no evidence of glaciation.
+একটি নিরপেক্ষ পরমাণুতে সমসংখ্যক ইলেকট্রন এবং প্রোটন থাকে। তাই, কোন মৌলের সকল সমস্থানিকে সমান সংখ্যক ইলেকট্রন ও প্রোটন থাকে, এমনকি এদের ইলেকট্রন বিন্যাসও একই, কারণ একটি পরমাণুর রাসায়নিক বৈশিষ্ট্য এর ইলেকট্রন বিন্যাসের উপর নির্ভরশীল। একারণে একই মৌলের সমস্থানিকসমূহ প্রায় অভিন্ন রাসায়নিক বৈশিষ্ট্য প্রদর্শন করে। | the chemical element to which the atom belongs. For example, the atomic number of chlorine is 17; this means that each chlorine atom has 17 protons and that all atoms with 17 protons are chlorine atoms. The chemical properties of each atom are determined by the number of (negatively charged) electrons, which for neutral atoms is equal to the number of (positive) protons so that the total charge is zero. For example, a neutral chlorine atom has 17 protons and 17 electrons, whereas a Cl− anion has 17 protons and 18 electrons for a total charge of −1. All atoms of a given element are not necessarily identical, however, as the number of neutrons may vary to form different isotopes, and energy levels may differ forming different nuclear isomers. For example, there are two stable isotopes of chlorine: with 35 − 17 18 neutrons and with 37 − 17 20 neutrons. Hydrogen ion In chemistry, the term proton refers to the hydrogen ion, . Since the atomic number of hydrogen is 1, a hydrogen ion has no electrons and corresponds to a bare nucleus, consisting of a proton (and 0 neutrons
 
-### test_query340 · negative_test_query340_00002 · PARTIAL
+### test_query136 · negative_test_query136_00006 · PARTIAL
 
-Windows 189334 / 540010 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12814 passage 1
+Windows 186967 / 419809 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2835 passage 15
 
-Transported rock debris deposited across many particle sizes
+Isotopes same proton count but varying neutron count
 
 Evaluation | Training
 ---|---
-♦ অবক্ষেপ [Drift]: পর্বতের নিম্নাংশ ও নিম্নভূমিতে হিমবাহ প্রধানত অবক্ষেপণ করে থাকে । নদী যেমন তার বাহিত বস্তুগুলিকে যথা- নুড়ি, পাথর, কাদা, বালি, কাঁকর প্রভৃতি আকৃতি অনুসারে বিভিন্ন অংশে সঞ্চিয় করে, হিমবাহ তা করে না । হিমবাহ উপর থেকে বিভিন্ন আকৃতির শিলাচূর্ণ একই সঙ্গে নিয়ে এসে এক জায়গায় জমা করে, এগুলিকে একত্রে অবক্ষেপ [Drift] বলে । | A moraine is any glacially formed accumulation of unconsolidated glacial debris (soil and rock) that occurs in both currently and formerly glaciated regions on Earth (i.e. a past glacial maximum), through geomorphological processes. Moraines are formed from debris previously carried along by a glacier and normally consist of somewhat rounded particles ranging in size from large boulders to minute glacial flour. Lateral moraines are formed at the side of the ice flow and terminal moraines at the foot, marking the maximum advance of the glacier. Other types of moraine include ground moraines, till-covered areas with irregular topography, and medial moraines which are formed where two glaciers meet. Characteristics Moraines may be composed of debris ranging in size from silt-sized glacial flour to large boulders. The debris is typically sub-angular to rounded in shape. Moraines may be on the glacier’s surface or deposited as piles or sheets of debris where the glacier has melted. Moraines may also occur when glacier- or iceberg-transported rocks fall into a body of water as the
+সমস্থানিকসমূহের ইলেকট্রন ও প্রোটন সংখ্যা সমান থাকলেও নিউট্রন সংখ্যা ভিন্ন থাকে। তাই এদের ভরসংখ্যাও ভিন্ন হয়। যেমনঃ- ওজোন ও অক্সিজেন। | number of protons in the atomic nucleus also determines its electric charge, which in turn determines the number of electrons of the atom in its non-ionized state. The electrons are placed into atomic orbitals that determine the atom&#x27;s various chemical properties. The number of neutrons in a nucleus usually has very little effect on an element&#x27;s chemical properties (except in the case of hydrogen and deuterium). Thus, all carbon isotopes have nearly identical chemical properties because they all have six protons and six electrons, even though carbon atoms may, for example, have 6 or 8 neutrons. That is why the atomic number, rather than mass number or atomic weight, is considered the identifying characteristic of a chemical element. The symbol for atomic number is Z. Isotopes Isotopes are atoms of the same element (that is, with the same number of protons in their atomic nucleus), but having different numbers of neutrons. Most (66 of 94) naturally occurring elements have more than one stable isotope. Thus, for example, there are three main isotopes of carbon. All carbon atoms
 
-### test_query342 · negative_test_query342_00003 · PARTIAL
+### test_query136 · negative_test_query136_00006 · PARTIAL
 
-Windows 189356 / 1493849 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5329 passage 5
+Windows 186967 / 468142 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5405 passage 5
 
-Matrix multiplication produces matrix from two matrices
+Atomic number fixed, isotope neutron count varies
 
 Evaluation | Training
 ---|---
-ম্যাট্রিক্স গুনন বলতে মুলত দুইটি ম্যাট্রিক্সের গুণনকে বুঝায়। এক্ষেত্রে প্রথম ম্যাট্রিক্সের সারি দিয়ে এবং দ্বিতীয় ম্যাট্রিক্সের কলামকে গুণ করা হয়। উদাহরণ স্বরূপ বলা যায় যদি- | In mathematics, particularly in linear algebra, matrix multiplication is a binary operation that produces a matrix from two matrices. For matrix multiplication, the number of columns in the first matrix must be equal to the number of rows in the second matrix. The resulting matrix, known as the matrix product, has the number of rows of the first and the number of columns of the second matrix. The product of matrices and is denoted as .
+সমস্থানিকসমূহের ইলেকট্রন ও প্রোটন সংখ্যা সমান থাকলেও নিউট্রন সংখ্যা ভিন্ন থাকে। তাই এদের ভরসংখ্যাও ভিন্ন হয়। যেমনঃ- ওজোন ও অক্সিজেন। | element is equal to the number of protons in each atom, and defines the element. For example, all carbon atoms contain 6 protons in their atomic nucleus; so the atomic number of carbon is 6. Carbon atoms may have different numbers of neutrons; atoms of the same element having different numbers of neutrons are known as isotopes of the element. The number of protons in the atomic nucleus also determines its electric charge, which in turn determines the number of electrons of the atom in its non-ionized state. The electrons are placed into atomic orbitals that determine the atom&#x27;s various chemical properties. The
 
-### test_query342 · negative_test_query342_00003 · PARTIAL
+### test_query1360 · negative_test_query1360_00000 · PARTIAL
 
-Windows 189356 / 1493853 · Qwen rank 2 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 5329 passage 11
+Windows 201582 / 706006 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 1991 passage 9
 
-Entries correspond to first rows and second columns
+Both describe religious practice, worldviews and the contested definition, while training lists scholars and critiques of Western bias.
 
 Evaluation | Training
 ---|---
-ম্যাট্রিক্স গুনন বলতে মুলত দুইটি ম্যাট্রিক্সের গুণনকে বুঝায়। এক্ষেত্রে প্রথম ম্যাট্রিক্সের সারি দিয়ে এবং দ্বিতীয় ম্যাট্রিক্সের কলামকে গুণ করা হয়। উদাহরণ স্বরূপ বলা যায় যদি- | The figure to the right illustrates diagrammatically the product of two matrices and , showing how each intersection in the product matrix corresponds to a row of and a column of .
+ধর্ম ( ধর্‌মো) হলো নির্দিষ্ট আচরণ ও অনুশীলন, নৈতিকতা, বিশ্বাস, বিশ্বদৃষ্টিভঙ্গি, গ্রন্থ, পবিত্র স্থান, ভবিষ্যদ্বাণী, ধর্মে নীতিশাস্ত্র বা সংস্থার একটি সামাজিক-সাংস্কৃতিক ব্যবস্থা, যা মানবতাকে অতিপ্রাকৃত, অতীন্দ্রিয় এবং আধ্যাত্মিকতা উপাদানগুলোর সাথে সম্পর্কিত করে; কিন্তু, কোনো অবিকল একটি ধর্ম গঠন করে তা নিয়ে কোনো পণ্ডিতের ঐকমত্য নেই। | The definition of religion is a controversial subject in religious studies. Some scholars define &quot;religion&quot; as a cultural system of behaviors and practices, others as a &quot;comprehensive worldview&quot; or a &quot;moral community called a church&quot;. Some scholars, such as Wilfred Cantwell Smith, have tried to correct a perceived Judeo-Christian and Western bias in the definition and study of religion. Thinkers such as Daniel Dubuisson have doubted that the term &quot;religion&quot; has any meaning outside of western cultures, while others, such as Ernst Feil even doubt that it has any specific, universal meaning even there.
 
-### test_query342 · negative_test_query342_00004 · SAME
+### test_query1360 · negative_test_query1360_00002 · PARTIAL
 
-Windows 189357 / 1493852 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 5329 passage 9
+Windows 201586 / 536299 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12579 passage 1
 
-Sum of corresponding row and column products
+Both list the five groups representing 84 percent of the world, while discussing different additional affiliation facts.
 
 Evaluation | Training
 ---|---
-১ম ম্যাট্রিক্সের ১ম সারির ভুক্তিসমূহ দিয়ে ২য় ম্যাট্রিক্সের ১ম কলামের অনুরুপ ভুক্তিসমূহকে গুণ করতে হবে এবং গুণফলগুলোকে সমষ্টিবদ্ধ আকারে লিখতে হবে। গুণফলগুলোর সমষ্টি হলো AB ম্যাট্রিক্সের ১ম সারির ১ম ভুক্তি। | That is, the entry of the product is obtained by multiplying term-by-term the entries of the th row of and the th column of , and summing these products. In other words, is the dot product of the th row of and the th column of .
+বিশ্বব্যাপী আনুমানিক ১০,০০০ স্বতন্ত্র ধর্ম রয়েছে। বিশ্বের জনসংখ্যার প্রায় ৮৪℅ খ্রীষ্টধর্ম, ইসলাম, সনাতন ধর্ম, বৌদ্ধধর্ম বা লোকধর্মের, কোনো না কোনো ধরনের সাথে যুক্ত। ধর্মীয়ভাবে অসম্পৃক্ত জনসংখ্যার মধ্যে রয়েছে যারা কোনো নির্দিষ্ট ধর্ম, নাস্তিক এবং অজ্ঞেয়বাদীদের সাথে সনাক্ত করে না। যদিও ধর্মীয়ভাবে অসম্পৃক্তরা বিশ্বব্যাপী বৃদ্ধি পেয়েছে, কিন্তু ধর্মীয়ভাবে অসম্পৃক্তদের অনেকেরই এখনও বিভিন্ন ধর্মীয় | psychological study about the nature of religiousness suggests that it is better to refer to religion as a largely invariant phenomenon that should be distinguished from cultural norms (i.e. &quot;religions&quot;). Some scholars classify religions as either universal religions that seek worldwide acceptance and actively look for new converts, or ethnic religions that are identified with a particular ethnic group and do not seek converts. Others reject the distinction, pointing out that all religious practices, whatever their philosophical origin, are ethnic because they come from a particular culture. Demographics The five largest religious groups by world population, estimated to account for 5.8 billion people and 84% of the population, are Christianity, Islam, Buddhism, Hinduism (with the relative numbers for Buddhism and Hinduism dependent on the extent of syncretism) and traditional folk religion. A global poll in 2012 surveyed 57 countries and reported that 59% of the world&#x27;s population identified as religious, 23% as not religious, 13% as &quot;convinced atheists&quot;, and also a 9%
 
-### test_query342 · negative_test_query342_00007 · PARTIAL
+### test_query1360 · negative_test_query1360_00003 · PARTIAL
 
-Windows 189360 / 1493849 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 5329 passage 5
+Windows 201588 / 536302 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12579 passage 2
 
-Inner dimensions match, product retains outer dimensions
+Both list the academic disciplines and explain theories of religion, while training includes unaffiliated populations and etymology.
 
 Evaluation | Training
 ---|---
-যদি A(m×n) একটি m সংখ্যাক সারি এবং n সংখ্যাক কলাম বিশিষ্ট ম্যাট্রিক্স হয় এবং B(p×q) একটি p সংখ্যাক সারি এবং q সংখ্যাক কলাম বিশিষ্ট ম্যাট্রিক্স হয় তাহলে A এবং B ম্যাট্রিক্সটি গুনন যোগ্য হবে যদি যদি n=p হয় এবং গুনের পর ম্যাট্রিক্স AB পাওয়া গেলে এতে m সংখ্যাক সারি এবং q সংখ্যাক কলাম থাকবে। অর্থাৎ দুটি ম্যাট্রিক্সের গুনফল ম্যাট্রিক্সের সারি সংখ্যা হবে প্রথম ম্যাট্রিক্সের সারি সংখ্যার সমান এবং গুনফল ম্যট্রিক্সের কলাম সংখ্যা | In mathematics, particularly in linear algebra, matrix multiplication is a binary operation that produces a matrix from two matrices. For matrix multiplication, the number of columns in the first matrix must be equal to the number of rows in the second matrix. The resulting matrix, known as the matrix product, has the number of rows of the first and the number of columns of the second matrix. The product of matrices and is denoted as .
+ধর্মীয় অধ্যয়ন ধর্মতত্ত্ব, তুলনামূলক ধর্মতত্ত্ব এবং সামাজিক বৈজ্ঞানিক অধ্যয়নসহ বিভিন্ন গ্রন্থগত শাখা নিয়ে গঠিত। ধর্মের তত্ত্বগুলো ধর্মের উৎপত্তি এবং কাজের জন্য বিভিন্ন ব্যাখ্যা প্রদান করে, যার মধ্যে ধর্মীয় সত্ত্বা এবং বিশ্বাসের তত্ত্ববিদ্যার ভিত্তিও রয়েছে। | rnatural exist – are unknown and perhaps unknowable), have grown globally, many of the unaffiliated still have various religious beliefs. About 16% of the world&#x27;s population is religiously unaffiliated. The study of religion encompasses a wide variety of academic disciplines, including theology, comparative religion and social scientific studies. Theories of religion offer various explanations for the origins and workings of religion. Religion is one of the ten function systems of modern societies. Etymology and history of the concept of Religion Religion Religion (from O.Fr. religion &quot;religious
 
-### test_query342 · negative_test_query342_00007 · PARTIAL
+### test_query1360 · negative_test_query1360_00005 · PARTIAL
 
-Windows 189361 / 1493849 · Qwen rank 2 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 5329 passage 5
+Windows 201590 / 556914 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13925 passage 11
 
-Product retains first matrix rows and second columns
+Both describe ancient religio and the modern seventeenth-century concept, while training adds causes and sacred-text context.
 
 Evaluation | Training
 ---|---
-্যাট্রিক্সের সারি সংখ্যার সমান এবং গুনফল ম্যট্রিক্সের কলাম সংখ্যা হবে দ্বিতীয় ম্যাট্রিক্সের কলাম সংখ্যার সমান। AB ম্যাট্রিক্সের আকার হবে (m×q) অর্থাৎ এতে m সংখ্যাক সারি এবং q সংখ্যাক কলাম থাকবে। | In mathematics, particularly in linear algebra, matrix multiplication is a binary operation that produces a matrix from two matrices. For matrix multiplication, the number of columns in the first matrix must be equal to the number of rows in the second matrix. The resulting matrix, known as the matrix product, has the number of rows of the first and the number of columns of the second matrix. The product of matrices and is denoted as .
+প্রাচীন ও মধ্যযুগীয় পৃথিবীতে, আধুনিক ‘religion’ শব্দের ব্যুৎপত্তিগত লাতিন শব্দমূল religio -কে বোঝা হতো ব্যক্তিবিশেষের উপাসনা করার গুণ হিসেবে; কখনই মতবাদ, চর্চা কিংবা জ্ঞানের উৎসকে নির্দেশ করতে ব্যবহৃত হতো না। ধর্মের আধুনিক ধারণা এমন এক বিমূর্ততা, যা ধর্মকে কতকগুলো স্বতন্ত্র বিশ্বাস বা মতবাদের সমষ্টি হিসেবে উপস্থাপন করে। ধর্মের অর্থ হিসেবে এটি অতি সাম্প্রতিক একটি উদ্ভাবন, ইংরেজি ভাষা যার ব্যাপক ব্যবহার সপ্তাদশ | In the ancient and medieval world, the etymological Latin root religio was understood as an individual virtue of worship, never as doctrine, practice, or actual source of knowledge. The modern concept of &quot;religion&quot; as an abstraction which entails distinct sets of beliefs or doctrines is a recent invention in the English language since such usage began with texts from the 17th century due to the splitting of Christendom during the Protestant Reformation and more prevalent colonization or globalization in the age of exploration which involved contact with numerous foreign and indigenous cultures with non-European languages. It was in the 17th century that the concept of &quot;religion&quot; received its modern shape despite the fact that ancient texts like the Bible, the Quran, and other ancient sacred texts did not have a concept of religion in the original languages and neither did the people or the cultures in which these sacred texts were written. For example, the Greek word threskeia, which was used by Greek writers such as Herodotus and Josephus and is found in texts like the New
 
-### test_query343 · negative_test_query343_00002 · PARTIAL
+### test_query1360 · negative_test_query1360_00005 · PARTIAL
 
-Windows 189364 / 986338 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3588 passage 7
+Windows 201591 / 556914 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13925 passage 11
 
-Extra body weight loads joints and accelerates degeneration
+Both trace the seventeenth-century shift to Protestant division and wider cross-cultural contact, while training adds ancient and scriptural context.
 
 Evaluation | Training
 ---|---
-অতিরিক্ত ওজনঃ অস্থিসন্ধি ক্ষয় খানিকটা শরীরের বাড়তি ওজনের সম্পর্কিত। অতিরিক্ত ওজন জয়েন্টগুলোর উপর অতিরিক্ত চাপ স্থাপন করে। তাই স্থূলকায় ব্যক্তিরা সাধারনত বাতরোগে বেশি ভুগে থাকেন। | wana aktywność, ponieważ wzmacnia ona mięśnie, stabilizuje stawy i wspomaga odżywianie chrząstki. Masa ciała Dodatkowy ciężar może zwiększać nacisk na stawy i często przyspiesza proces zwyrodnienia chrząstki, powodując chorobę zwyrodnieniową stawów. Utrzymanie prawidłowej masy ciała jest podstawowym sposobem na zmniejszenie ryzyka wystąpienia choroby zwyrodnieniowej stawów. Wiek
+অতি সাম্প্রতিক একটি উদ্ভাবন, ইংরেজি ভাষা যার ব্যাপক ব্যবহার সপ্তাদশ শতাব্দী থেকে লক্ষণীয়। এসময় ‘ধর্ম’ বলতে বোঝানো হতে থাকে ‘উপাসনা ধর্মকে’। ইতিহাসবেত্তারা এর কারণ হিসেবে প্রটেস্ট্যান্ট সংস্কারের সময়ে খ্রিষ্ট ধর্মের বিভাজন ও ভ্রমণের যুগে বৈশ্বায়নকে দায়ী করে থাকেন। এ যুগে, ইউরোপীয়দের সাথে অসংখ্য ভিন্ন সংস্কৃতির ও ভাষার দেশী-বিদেশী জনপদের যোগাযোগ স্থাপন আরও সাধারণ একটি ব্যাপারে পরিণত হয়। আবার এসব | In the ancient and medieval world, the etymological Latin root religio was understood as an individual virtue of worship, never as doctrine, practice, or actual source of knowledge. The modern concept of &quot;religion&quot; as an abstraction which entails distinct sets of beliefs or doctrines is a recent invention in the English language since such usage began with texts from the 17th century due to the splitting of Christendom during the Protestant Reformation and more prevalent colonization or globalization in the age of exploration which involved contact with numerous foreign and indigenous cultures with non-European languages. It was in the 17th century that the concept of &quot;religion&quot; received its modern shape despite the fact that ancient texts like the Bible, the Quran, and other ancient sacred texts did not have a concept of religion in the original languages and neither did the people or the cultures in which these sacred texts were written. For example, the Greek word threskeia, which was used by Greek writers such as Herodotus and Josephus and is found in texts like the New
 
-### test_query343 · negative_test_query343_00002 · DIFFERENT
+### test_query1360 · negative_test_query1360_00005 · PARTIAL
 
-Windows 189364 / 1289414 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 5050 passage 11
+Windows 201593 / 556915 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13925 passage 11
 
-Obesity linked to osteoarthritis amid BMI advice
+Both discuss threskeia as worship and its modern translation, while training adds the Arabic din example.
 
 Evaluation | Training
 ---|---
-অতিরিক্ত ওজনঃ অস্থিসন্ধি ক্ষয় খানিকটা শরীরের বাড়তি ওজনের সম্পর্কিত। অতিরিক্ত ওজন জয়েন্টগুলোর উপর অতিরিক্ত চাপ স্থাপন করে। তাই স্থূলকায় ব্যক্তিরা সাধারনত বাতরোগে বেশি ভুগে থাকেন। | D – Dieta – Nunca é demais enfatizar: Controlar o peso é fundamental. A obesidade, além de ser uma das principais causas de artrose, também agrava muito os sintomas. Se o seu índice de massa corpórea (IMC) for maior que 25, vc deve reduzir seu peso. Calcule da seguinte forma: multiplique sua altura por ela mesma. Depois divida seu peso pelo resultado obtido. Exemplo: 1,60m, 80 kg: 1,60×1,60 = 2,56; 80 dividido por 2,56 = 31,25. Portanto o IMC = 31,25, caracterizando obesidade (IMC maior que 30). Muitas pessoas desistem de emagrecer achando que não vão conseguir chegar a um peso “normal”, e acabam nem mesmo tentando. No entanto, está comprovado que emagrecer pelo menos 5% do peso corporal já melhora os sintomas da artrose. Ou seja, no exemplo citado acima, se uma pessoa de 80kg emagrecer 4kg já irá sentir melhora da artrose! E – Exercício – Todos os estudos comprovam: a atividade física melhora os sintomas da artrose. Muitas pessoas preferem ficar em repouso com medo da dor, o que atrofia os músculos e piora os sintomas. Por isso há necessidade de
+ণে ধর্মের ধারণার কোন সুস্পষ্ট উল্লেখ ছিল না। এমনকি যে সংস্কৃতিতে এই ধর্মগ্রন্হসমূহ লেখা হয় কিংবা যারা এই গ্রন্হগুলো অনুসরণ করতেন তাদেরও ধর্মের কোন সুস্পষ্ট ধারণা ছিল না। উদাহরণস্বরূপ, গ্রিক শব্দ threskeia (উচ্চারণ: থ্রেসকিয়া বা থ্রিসকিয়া) -এর কথা বলা যায়, যেটি হিরোডোটাস ও জোসিফাসের মত প্রখ্যাত গ্রিক লেখকেরা ‘উপাসনা’ অর্থে ব্যবহার করতেন। অথচ আজকের দিনে নিউ টেস্টামেন্টে এর অনুবাদ করা হয়েছে ‘ধর্ম’ হিসেবে। | in which these sacred texts were written. For example, the Greek word threskeia, which was used by Greek writers such as Herodotus and Josephus and is found in texts like the New Testament, is sometimes translated as &quot;religion&quot; today, however, the term was understood as &quot;worship&quot; well into the medieval period. In the Quran, the Arabic word din is often translated as &quot;religion&quot; in modern translations, but up to the mid-1600s translators expressed din as &quot;law&quot;. Even in the 1st century AD, Josephus had used the Greek term ioudaismos, which some translate as &quot;
 
-### test_query343 · negative_test_query343_00003 · PARTIAL
+### test_query1360 · negative_test_query1360_00005 · PARTIAL
 
-Windows 189365 / 1494656 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5438 passage 11
+Windows 201594 / 556915 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 13925 passage 11
 
-Bacterial infection triggers inflammatory reactive arthritis
+Both contrast historical and modern translations of worship and din, with extra Greek terminology and a discrepant century.
 
 Evaluation | Training
 ---|---
-ব্যাকটেরিয়ার সংক্রমণঃ কতিপয় ব্যাকটেরিয়ার সংক্রমণ যেমন ক্লিবসেলা (klebsiella) ও এলার্জি স্বল্পমেয়াদী বাতব্যথার উদ্ভব ঘটাতে পারে। সংক্রমণের কারণে সংঘটিত বাতরোগকে রিএকটিভ আর্থ্রাইটিস (Reactive arthritis) বলে। | Reactive arthritis, also known as Reiter&#x27;s syndrome, is a form of inflammatory arthritis that develops in response to an infection in another part of the body (cross-reactivity). Coming into contact with bacteria and developing an infection can trigger the disease. By the time the patient presents with symptoms, often the &quot;trigger&quot; infection has been cured or is in remission in chronic cases, thus making determination of the initial cause difficult.
+অথচ আজকের দিনে নিউ টেস্টামেন্টে এর অনুবাদ করা হয়েছে ‘ধর্ম’ হিসেবে। মধ্যযুগেও উক্ত শব্দটি ‘উপাসনা’ কিংবা এর সমার্থক ভাব প্রকাশে ব্যবহৃত হতো। আবার কুরঅানের ক্ষেত্রে, অধিকাংশ সময়ই আরবী শব্দ دين (উচ্চারণ: দ্বীন) -এর আধুনিক ইংরেজি অনুবাদ করা হয় ‘religion’ বা ধর্ম হিসেবে, কিন্তু সপ্তাদশ শতকের মধ্যভাগ পর্যন্ত অনুবাদকেরা এই শব্দটি ব্যবহার করতেন ‘আইন’ বোঝাতে। এমনকি খ্রিষ্টপূর্ব ১ম শতকেও গ্রিক দার্শনিক জোসিফাস গ্রিক শব্দ | in which these sacred texts were written. For example, the Greek word threskeia, which was used by Greek writers such as Herodotus and Josephus and is found in texts like the New Testament, is sometimes translated as &quot;religion&quot; today, however, the term was understood as &quot;worship&quot; well into the medieval period. In the Quran, the Arabic word din is often translated as &quot;religion&quot; in modern translations, but up to the mid-1600s translators expressed din as &quot;law&quot;. Even in the 1st century AD, Josephus had used the Greek term ioudaismos, which some translate as &quot;
 
-### test_query343 · negative_test_query343_00003 · PARTIAL
+### test_query1360 · negative_test_query1360_00005 · PARTIAL
 
-Windows 189365 / 1275836 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 2047 passage 15
+Windows 201596 / 537119 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12627 passage 15
 
-Infection can trigger reactive arthritis and joint pain
+Both describe modern Asian religion labels and the Japanese language issue around 1853, while training adds Greek and Latin examples.
 
 Evaluation | Training
 ---|---
-ব্যাকটেরিয়ার সংক্রমণঃ কতিপয় ব্যাকটেরিয়ার সংক্রমণ যেমন ক্লিবসেলা (klebsiella) ও এলার্জি স্বল্পমেয়াদী বাতব্যথার উদ্ভব ঘটাতে পারে। সংক্রমণের কারণে সংঘটিত বাতরোগকে রিএকটিভ আর্থ্রাইটিস (Reactive arthritis) বলে। | , aby zapobiec nadkażeniu bakteryjnemu). Wirusowe zapalenie rogówki może niestety powodować szacunku.Odczynowe, albo reaktywne zapalenie błony maziowej stawu to najczęściej powikłanie przebytej infekcji. Zazwyczaj wiąże się z przebytą wcześniej (lub nadal trwającą) infekcją układu moczowo-płciowego, biegunką bakteryjną lub zakażeniem borellią, która po pewnym czasie daje powikłania w postaci bólu i obrzęku
+প্রথম চলিত ভাষায় ‘বৌদ্ধ ধর্ম’ (Buddhism), ‘হিন্দু ধর্ম’ (Hinduism), ‘তাওবাদ’ (Taoism), ‘কনফুসিয়ানিজম’ (Confucianism) প্রভৃতি শব্দের উন্মেষ ঘটে। জাপানের সুদীর্ঘ ইতিহাস পর্যালোচনায় দেখা যায়, জাপানে কখনই কোথাও ‘ধর্মের’ কোন ধারণা ছিল না। যেহেতু জাপানী ভাষায় ‘ধর্ম’ বোঝাতে কোন শব্দ ছিল না, এমনকি এর কাছাকাছি ভাব প্রকাশ করে এমন কোন শব্দও না থাকায়, যখন ১৮৫৩ সালে মার্কিন রণতরীগুলো জাপানের উপকূলে এর জলসীমায় অবস্থান নেয় এবং তৎকালীর জাপান | &quot;religion&quot; in modern translations, but up to the mid-1600s translators expressed din as &quot;law&quot;. Even in the 1st century AD, Josephus had used the Greek term ioudaismos, which some translate as &quot;Judaism&quot; today, even though he used it as an ethnic term, not one linked to modern abstract concepts of religion as a set of beliefs. It was in the 19th century that the terms &quot;Buddhism&quot;, &quot;Hinduism&quot;, &quot;Taoism&quot;, and &quot;Confucianism&quot; first emerged. Throughout its long history, Japan had no concept of &quot;religion&quot; since there was no corresponding Japanese word, nor anything close to its meaning, but when American warships appeared off the coast of Japan in 1853 and forced the Japanese government to sign treaties demanding, among other things, freedom of religion, the country had to contend with this Western idea. According to the philologist Max Müller in the 19th century, the root of the English word &quot;religion&quot;, the Latin religio, was originally used to mean only &quot;reverence for God or the gods, careful pondering of divine things, piety&quot; (which Cicero further derived to mean &quot;diligence&quot;). Max
 
-### test_query343 · negative_test_query343_00005 · PARTIAL
+### test_query1360 · negative_test_query1360_00005 · PARTIAL
 
-Windows 189367 / 573772 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15088 passage 2
+Windows 201594 / 556914 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13925 passage 11
 
-Cartilage covers bone, wears away causing movement pain
+Both discuss the historical shift in terms translated as religion and mention threskeia, while training emphasizes the seventeenth-century concept.
 
 Evaluation | Training
 ---|---
-শরীরের ভিতরের সচল অস্থিসন্ধিসমূহে যেমন হাত পায়ের আঙ্গুল,হাঁটু, কব্জি, গোড়ালি ইত্যাদিতে যে হাড়দ্বয় যুক্ত থাকে তাদের যুক্তপ্রান্তে তরুনাস্থি(Cartilage) থাকে। এই তরুনাস্থি হাড়দ্বয়ের সঞ্চালনজনিত ঘর্ষণ প্রতিহত করে। ফলে দৈনন্দিন জীবনে স্বাভাবিক অস্থিসন্ধি সঞ্চালন হয় বেদনাহীন। কোন কারণে তরুনাস্থির অবক্ষয় হলে তা অস্থিসন্ধির সঞ্চালনে যন্ত্রণা সৃষ্টি করে। | ge are listed below. &#42; Osteoarthritis: Osteoarthritis is a disease of the whole joint, however one of the most affected tissues is the articular cartilage. The cartilage covering bones (articular cartilage—a subset of hyaline cartilage) is thinned, eventually completely wearing away, resulting in a &quot;bone against bone&quot; within the joint, leading to reduced motion, and pain. Osteoarthritis affects the joints exposed to high stress and is therefore considered the result of &quot;wear and tear&quot; rather than a true disease. It is treated by arthroplasty, the replacement of the joint by a synthetic
+অথচ আজকের দিনে নিউ টেস্টামেন্টে এর অনুবাদ করা হয়েছে ‘ধর্ম’ হিসেবে। মধ্যযুগেও উক্ত শব্দটি ‘উপাসনা’ কিংবা এর সমার্থক ভাব প্রকাশে ব্যবহৃত হতো। আবার কুরঅানের ক্ষেত্রে, অধিকাংশ সময়ই আরবী শব্দ دين (উচ্চারণ: দ্বীন) -এর আধুনিক ইংরেজি অনুবাদ করা হয় ‘religion’ বা ধর্ম হিসেবে, কিন্তু সপ্তাদশ শতকের মধ্যভাগ পর্যন্ত অনুবাদকেরা এই শব্দটি ব্যবহার করতেন ‘আইন’ বোঝাতে। এমনকি খ্রিষ্টপূর্ব ১ম শতকেও গ্রিক দার্শনিক জোসিফাস গ্রিক শব্দ | In the ancient and medieval world, the etymological Latin root religio was understood as an individual virtue of worship, never as doctrine, practice, or actual source of knowledge. The modern concept of &quot;religion&quot; as an abstraction which entails distinct sets of beliefs or doctrines is a recent invention in the English language since such usage began with texts from the 17th century due to the splitting of Christendom during the Protestant Reformation and more prevalent colonization or globalization in the age of exploration which involved contact with numerous foreign and indigenous cultures with non-European languages. It was in the 17th century that the concept of &quot;religion&quot; received its modern shape despite the fact that ancient texts like the Bible, the Quran, and other ancient sacred texts did not have a concept of religion in the original languages and neither did the people or the cultures in which these sacred texts were written. For example, the Greek word threskeia, which was used by Greek writers such as Herodotus and Josephus and is found in texts like the New
 
-### test_query343 · negative_test_query343_00005 · PARTIAL
+### test_query1360 · negative_test_query1360_00005 · PARTIAL
 
-Windows 189367 / 1167457 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 7964 passage 2
+Windows 201595 / 537119 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12627 passage 15
 
-Cartilage loss creates joint friction and pain
+Both discuss Josephus&#x27;s ethnic sense of ioudaismos and the emergence of modern labels, while training adds din and Japan.
 
 Evaluation | Training
 ---|---
-শরীরের ভিতরের সচল অস্থিসন্ধিসমূহে যেমন হাত পায়ের আঙ্গুল,হাঁটু, কব্জি, গোড়ালি ইত্যাদিতে যে হাড়দ্বয় যুক্ত থাকে তাদের যুক্তপ্রান্তে তরুনাস্থি(Cartilage) থাকে। এই তরুনাস্থি হাড়দ্বয়ের সঞ্চালনজনিত ঘর্ষণ প্রতিহত করে। ফলে দৈনন্দিন জীবনে স্বাভাবিক অস্থিসন্ধি সঞ্চালন হয় বেদনাহীন। কোন কারণে তরুনাস্থির অবক্ষয় হলে তা অস্থিসন্ধির সঞ্চালনে যন্ত্রণা সৃষ্টি করে। | Arthrose L’arthrose, qu’est ce que c’est ? L’arthrose, aussi appelée « ostéoarthrite », est une maladie causée par l’usure du cartilage situé aux extrémités des os des articulations. Le frottement des os provoque des douleurs et parfois même des blocages. En vieillissant, elle peut toucher différentes parties du corps : genoux, hanches, doigts, chevilles, colonne vertébrale, cervicale… Des excroissances osseuses, appelées « ostéophytes », se développent en raison des morceaux de cartilage qui se détachent de l’os. Diagnostic L’arthrose du genou, appelée encore gonarthrose, correspond à la disparition du cartilage. L’usure peut intéresser soit une partie de l’articulation ou un seul des 3 compartiments du genou, on parle d’arthrose uni-compartimentale ; ou les 3 parties du genou, on parle alors d’arthrose tri-compartimentale ou globale. L’arthrose uni-compartimentale peut soit toucher le compartiment interne ou externe mais aussi plus rarement le compartiment fémoro-patellaire. Ces trois compartiments peuvent s’user de façon séparé
+াতে। এমনকি খ্রিষ্টপূর্ব ১ম শতকেও গ্রিক দার্শনিক জোসিফাস গ্রিক শব্দ ioudaismos (উচ্চারণ: ইউদাইসমোস) -কে ‘সম্প্রদায়’ অর্থে ব্যবহার করতেন, যার সাথে আধুনিককালের এক সেট বিমূর্ত ধারণা ও বিশ্বাসের সমাহার হিসেবে ধর্মের যে সংজ্ঞা প্রণীত হয়েছে তার কোন সম্পর্ক নেই। যদিও বর্তমানকালে অনেকেই ioudaismos -কে ‘ইহুদি ধর্ম’ (Judaism) হিসেবে অনুবাদ করেন। উনবিংশ শতকেই প্রথম চলিত ভাষায় ‘বৌদ্ধ ধর্ম’ (Buddhism), ‘হিন্দু ধর্ম’ (Hinduism), ‘তাওবাদ’ (Taoism), | &quot;religion&quot; in modern translations, but up to the mid-1600s translators expressed din as &quot;law&quot;. Even in the 1st century AD, Josephus had used the Greek term ioudaismos, which some translate as &quot;Judaism&quot; today, even though he used it as an ethnic term, not one linked to modern abstract concepts of religion as a set of beliefs. It was in the 19th century that the terms &quot;Buddhism&quot;, &quot;Hinduism&quot;, &quot;Taoism&quot;, and &quot;Confucianism&quot; first emerged. Throughout its long history, Japan had no concept of &quot;religion&quot; since there was no corresponding Japanese word, nor anything close to its meaning, but when American warships appeared off the coast of Japan in 1853 and forced the Japanese government to sign treaties demanding, among other things, freedom of religion, the country had to contend with this Western idea. According to the philologist Max Müller in the 19th century, the root of the English word &quot;religion&quot;, the Latin religio, was originally used to mean only &quot;reverence for God or the gods, careful pondering of divine things, piety&quot; (which Cicero further derived to mean &quot;diligence&quot;). Max
 
-### test_query344 · negative_test_query344_00001 · PARTIAL
+### test_query1360 · negative_test_query1360_00005 · PARTIAL
 
-Windows 189372 / 1619364 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 24895 passage 12
+Windows 201594 / 537119 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12627 passage 15
 
-Mujib Year declared for 2020–21 with extended duration
+Both give the din translation shift and invoke Josephus, while training adds the modern terms and Japan.
 
 Evaluation | Training
 ---|---
-২০১৮ সালের ৬ জুলাই আওয়ামী লীগের কেন্দ্রীয় কার্যালয়ে উপদেষ্টা পরিষদ ও কেন্দ্রীয় কার্যনির্বাহী সংসদের যৌথ সভার শুরুতে প্রধানমন্ত্রী শেখ হাসিনা ২০২০-২১ সালকে &#x27;মুজিববর্ষ&#x27; হিসেবে পালনের ঘোষণা দেন। প্রথম ঘোষণা অনুযায়ী, &#x27;মুজিববর্ষ&#x27; ২০২০ সালের ১৭ই মার্চে শুরু হয়ে ২০২১ সালের ২৬ই মার্চ পর্যন্ত পালন করার পরিকল্পনা ছিল। তবে পরবর্তীতে এর সময় ২০২১ সালের ১৬ই ডিসেম্বর পর্যন্ত বর্ধিত করা হয়। পরে সরকার পুনরায় মুজিব | Mujib Year () was the year declared to celebrate on the occasion of the centennial birth anniversary of the founding leader of Bangladesh, Sheikh Mujibur Rahman. The Government of Bangladesh had declared the year 2020-21 as the Mujib Year. This year was celebrated from March 17, 2020, to March 31, 2022 (extended to 1 year, from 17 March 2021 to 31 March 2022). Bangabandhu Mujib was born on March 17, 1920, in Bengal Presidency (now in Tungipara village of the Gopalganj district of Bangladesh).
+অথচ আজকের দিনে নিউ টেস্টামেন্টে এর অনুবাদ করা হয়েছে ‘ধর্ম’ হিসেবে। মধ্যযুগেও উক্ত শব্দটি ‘উপাসনা’ কিংবা এর সমার্থক ভাব প্রকাশে ব্যবহৃত হতো। আবার কুরঅানের ক্ষেত্রে, অধিকাংশ সময়ই আরবী শব্দ دين (উচ্চারণ: দ্বীন) -এর আধুনিক ইংরেজি অনুবাদ করা হয় ‘religion’ বা ধর্ম হিসেবে, কিন্তু সপ্তাদশ শতকের মধ্যভাগ পর্যন্ত অনুবাদকেরা এই শব্দটি ব্যবহার করতেন ‘আইন’ বোঝাতে। এমনকি খ্রিষ্টপূর্ব ১ম শতকেও গ্রিক দার্শনিক জোসিফাস গ্রিক শব্দ | &quot;religion&quot; in modern translations, but up to the mid-1600s translators expressed din as &quot;law&quot;. Even in the 1st century AD, Josephus had used the Greek term ioudaismos, which some translate as &quot;Judaism&quot; today, even though he used it as an ethnic term, not one linked to modern abstract concepts of religion as a set of beliefs. It was in the 19th century that the terms &quot;Buddhism&quot;, &quot;Hinduism&quot;, &quot;Taoism&quot;, and &quot;Confucianism&quot; first emerged. Throughout its long history, Japan had no concept of &quot;religion&quot; since there was no corresponding Japanese word, nor anything close to its meaning, but when American warships appeared off the coast of Japan in 1853 and forced the Japanese government to sign treaties demanding, among other things, freedom of religion, the country had to contend with this Western idea. According to the philologist Max Müller in the 19th century, the root of the English word &quot;religion&quot;, the Latin religio, was originally used to mean only &quot;reverence for God or the gods, careful pondering of divine things, piety&quot; (which Cicero further derived to mean &quot;diligence&quot;). Max
 
-### test_query344 · negative_test_query344_00006 · PARTIAL
+### test_query1360 · negative_test_query1360_00005 · PARTIAL
 
-Windows 189379 / 1619364 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 24895 passage 12
+Windows 201595 / 467130 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5354 passage 7
 
-Mujib centennial observance began March 17, 2020
+Both describe ioudaismos as cultural membership before its translation as Judaism, while giving different writings and terminology history.
 
 Evaluation | Training
 ---|---
-তে বলা হয়, &quot;স্বাধীন বাংলাদেশের মহান স্থপতি জাতির পিতা বঙ্গবন্ধু শেখ মুজিবুর রহমানের জন্মশতবার্ষিকী উদ্‌যাপনের লক্ষ্যে সরকার ২০২০ সালের ১৭ মার্চ থেকে ২০২১ সালের ২৬ মার্চ সময়কে মুজিববর্ষ হিসেবে ঘোষণা করে। কিন্তু মুজিববর্ষ উদ্‌যাপনের লক্ষ্যে গৃহীত কর্মসূচিগুলো কোভিড-১৯ বৈশ্বিক মহামারির কারণে নির্ধারিত সময়ে যথযাথভাবে করা সম্ভব হয়নি। সে কারণে মুজিববর্ষের সময়কাল ২০২০ সালের ১৭ মার্চ থেকে ২০২১ সালের ১৬ | Mujib Year () was the year declared to celebrate on the occasion of the centennial birth anniversary of the founding leader of Bangladesh, Sheikh Mujibur Rahman. The Government of Bangladesh had declared the year 2020-21 as the Mujib Year. This year was celebrated from March 17, 2020, to March 31, 2022 (extended to 1 year, from 17 March 2021 to 31 March 2022). Bangabandhu Mujib was born on March 17, 1920, in Bengal Presidency (now in Tungipara village of the Gopalganj district of Bangladesh).
+াতে। এমনকি খ্রিষ্টপূর্ব ১ম শতকেও গ্রিক দার্শনিক জোসিফাস গ্রিক শব্দ ioudaismos (উচ্চারণ: ইউদাইসমোস) -কে ‘সম্প্রদায়’ অর্থে ব্যবহার করতেন, যার সাথে আধুনিককালের এক সেট বিমূর্ত ধারণা ও বিশ্বাসের সমাহার হিসেবে ধর্মের যে সংজ্ঞা প্রণীত হয়েছে তার কোন সম্পর্ক নেই। যদিও বর্তমানকালে অনেকেই ioudaismos -কে ‘ইহুদি ধর্ম’ (Judaism) হিসেবে অনুবাদ করেন। উনবিংশ শতকেই প্রথম চলিত ভাষায় ‘বৌদ্ধ ধর্ম’ (Buddhism), ‘হিন্দু ধর্ম’ (Hinduism), ‘তাওবাদ’ (Taoism), | verb , &quot;to side with or imitate the [Judeans]&quot;), and it was ultimately inspired by the Hebrew יהודה, Yehudah, &quot;Judah&quot;; in Hebrew: יַה��דוּת, Yahadut. The term Ἰουδαϊσμός first appears in the Hellenistic Greek book of 2 Maccabees in the 2nd century BCE. In the context of the age and period it meant &quot;seeking or forming part of a cultural entity&quot; and resembled its antonym hellenismos, a word that signified a people&#x27;s submission unto Hellenic (Greek) cultural norms. The conflict between iudaismos and hellenismos lay behind the Maccabean revolt and hence the invention of the term iudaismos. Shaye J. D. Cohen writes in his book The Beginnings of Jewishness: We are tempted, of course, to translate [Ioudaïsmos] as &quot;Judaism,&quot; but this translation is too narrow, because in this first occurrence of the term, Ioudaïsmos has not yet be reduced to designation of a religion. It means rather &quot;the aggregate of all those characteristics that makes Judaeans Judaean (or Jews Jewish).&quot; Among these characteristics, to be sure, are practices and beliefs that we would today
 
-### test_query344 · negative_test_query344_00007 · PARTIAL
+### test_query1360 · negative_test_query1360_00005 · PARTIAL
 
-Windows 189382 / 1619364 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 24895 passage 12
+Windows 201590 / 537119 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12627 passage 15
 
-March 2020 start and extension beyond March 2021
+Both contrast reverence or worship with the modern abstract concept, while training gives examples from Arabic, Greek and Japanese.
 
 Evaluation | Training
 ---|---
-করোনা মহামারির কারণে সঠিক সময়ে অর্থাৎ ২০২০ সালের ১৭ই মার্চ হতে ২০২১ সাল পর্যন্ত মুজিববর্ষ উদযাপনের কোনো আয়োজন সুসম্পন্ন করা না গেলেও, ২০২১ সালের মার্চ মাস থেকে শুরু করে এ উপলক্ষ্যে বছরব্যাপী নানা আয়োজনের পরিকল্পনা করা হয়। মুজিববর্ষ উপলক্ষ্যে করা এই আয়োজনগুলোর মাঝে উল্লেখযোগ্য হলো:- | Mujib Year () was the year declared to celebrate on the occasion of the centennial birth anniversary of the founding leader of Bangladesh, Sheikh Mujibur Rahman. The Government of Bangladesh had declared the year 2020-21 as the Mujib Year. This year was celebrated from March 17, 2020, to March 31, 2022 (extended to 1 year, from 17 March 2021 to 31 March 2022). Bangabandhu Mujib was born on March 17, 1920, in Bengal Presidency (now in Tungipara village of the Gopalganj district of Bangladesh).
+প্রাচীন ও মধ্যযুগীয় পৃথিবীতে, আধুনিক ‘religion’ শব্দের ব্যুৎপত্তিগত লাতিন শব্দমূল religio -কে বোঝা হতো ব্যক্তিবিশেষের উপাসনা করার গুণ হিসেবে; কখনই মতবাদ, চর্চা কিংবা জ্ঞানের উৎসকে নির্দেশ করতে ব্যবহৃত হতো না। ধর্মের আধুনিক ধারণা এমন এক বিমূর্ততা, যা ধর্মকে কতকগুলো স্বতন্ত্র বিশ্বাস বা মতবাদের সমষ্টি হিসেবে উপস্থাপন করে। ধর্মের অর্থ হিসেবে এটি অতি সাম্প্রতিক একটি উদ্ভাবন, ইংরেজি ভাষা যার ব্যাপক ব্যবহার সপ্তাদশ | &quot;religion&quot; in modern translations, but up to the mid-1600s translators expressed din as &quot;law&quot;. Even in the 1st century AD, Josephus had used the Greek term ioudaismos, which some translate as &quot;Judaism&quot; today, even though he used it as an ethnic term, not one linked to modern abstract concepts of religion as a set of beliefs. It was in the 19th century that the terms &quot;Buddhism&quot;, &quot;Hinduism&quot;, &quot;Taoism&quot;, and &quot;Confucianism&quot; first emerged. Throughout its long history, Japan had no concept of &quot;religion&quot; since there was no corresponding Japanese word, nor anything close to its meaning, but when American warships appeared off the coast of Japan in 1853 and forced the Japanese government to sign treaties demanding, among other things, freedom of religion, the country had to contend with this Western idea. According to the philologist Max Müller in the 19th century, the root of the English word &quot;religion&quot;, the Latin religio, was originally used to mean only &quot;reverence for God or the gods, careful pondering of divine things, piety&quot; (which Cicero further derived to mean &quot;diligence&quot;). Max
 
-### test_query347 · negative_test_query347_00000 · PARTIAL
+### test_query1360 · negative_test_query1360_00006 · PARTIAL
 
-Windows 189400 / 1289418 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 5050 passage 13
+Windows 201598 / 556902 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13925 passage 0
 
-Obesity stigma and discrimination begin in childhood
+Both trace religion to Latin religio and reverence and discuss Cicero, while training adds competing derivations and medieval usage.
 
 Evaluation | Training
 ---|---
-তা সাধারণভাবেই বেশ কিছু নেতিবাচক একঘেয়েমির সঙ্গে জুড়ে আছে। সমস্ত বয়সের মানুষ এর জন্য সামাজিকভাবে কলঙ্কিত হিসেবে বিবেচিত হয়, এবং এরা টিটকিরির শিকার হতে পারে অথবা সতীর্থরা তাকে এড়িয়ে চলতে পারে। স্থূলতা আবার বৈষম্যেরও কারণ হয়। | A sociedade discrimina constantemente a pessoa obesa, como se ela fosse a única responsável pelo seu estado. Mas isso não condiz com a realidade. Na verdade, o obeso nada mais é do que vítima de uma série de factores orgânicos, ambientais e psicossociais que têm implicações fortes para o controle da doença, caracterizada pelo excesso de gordura no corpo. Entre tanta discriminação e preconceito, é muito difícil manter uma auto-imagem positiva, sem depressão e outras perturbações. O desprezo ao obeso e a preocupação com a magreza começam na infância. A discriminação contra pessoas obesas é tão generalizada quanto o preconceito. As estatísticas mostraram que as pessoas obesas apresentam menor probabilidade de completar o mesmo número de anos escolares, de serem aceites em escolas de prestígio e ingressar em profissões desejáveis. No entanto, o problema não termina com a Universidade. As pessoas obesas enfrentam discriminação ao procurar emprego e no ambiente de trabalho, onde encontram dificuldade de colocação no mercado de trabalho.
+উনিশ শতকের প্রখ্যাত ভাষাতত্ত্ববিদ ম্যাক্স মুলারের মতে, ইংরেজি ভাষায় ব্যবহৃত ‘religion’ শব্দটির শব্দমূল, লাতিন religio (উচ্চারণ: রিলিজিও) শব্দটি মূলত ব্যবহৃত হতো “ঈশ্বর কিংবা ঈশ্বরবর্গের প্রতি নিষ্ঠা, পবিত্র বিষয়সমূহ সম্পর্কে সাবধানী চিন্তা ও ভক্তি (যেটিকে পরবর্তীতে সিসারো ‘অধ্যবসায়’ হিসেবে ব্যাক্ত করেন)” অর্থে। ম্যাক্স মুলার পৃথিবীর বিভিন্ন প্রান্তের বহু সংস্কৃতিকে ইতিহাসের এই সন্ধিক্ষণে অনুরূপ ক্ষমতা-কাঠামোর | various explanations for the origins and workings of religion. Religion is one of the ten function systems of modern societies. Etymology and history of the concept of Religion Religion Religion (from O.Fr. religion &quot;religious community&quot;, from L. religionem (nom. religio) &quot;respect for what is sacred, reverence for the gods&quot;, &quot;obligation, the bond between man and the gods&quot; ) is derived from the Latin religiō, the ultimate origins of which are obscure. One possible interpretation traced to Cicero, connects &#x27; &quot;read&quot;, i.e. re (again) with lego in the sense of &quot;choose&quot;, &quot;go over again&quot; or &quot;consider carefully&quot;. Modern scholars such as Tom Harpur and Joseph Campbell favor the derivation from &#x27; &quot;bind, connect&quot;, probably from a prefixed &#x27;, i.e. re (again) + ligare or &quot;to reconnect&quot;, which was made prominent by St. Augustine, following the interpretation of Lactantius. The medieval usage alternates with order in designating bonded communities like those of monastic orders: &quot;we hear of the &#x27;religion&#x27; of the Golden Fleece, of a knight &#x27;of the religion of Avys&#x27;&quot;. In the ancient and
 
-### test_query347 · negative_test_query347_00000 · PARTIAL
+### test_query1360 · negative_test_query1360_00007 · PARTIAL
 
-Windows 189400 / 1398120 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 35118 passage 0
+Windows 201600 / 556912 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13925 passage 10
 
-Weight teasing and discrimination extend to young people
+Both describe the variable translation of religion and dharma and South Asian law, while training adds examples from Japan and Hebrew.
 
 Evaluation | Training
 ---|---
-তা সাধারণভাবেই বেশ কিছু নেতিবাচক একঘেয়েমির সঙ্গে জুড়ে আছে। সমস্ত বয়সের মানুষ এর জন্য সামাজিকভাবে কলঙ্কিত হিসেবে বিবেচিত হয়, এবং এরা টিটকিরির শিকার হতে পারে অথবা সতীর্থরা তাকে এড়িয়ে চলতে পারে। স্থূলতা আবার বৈষম্যেরও কারণ হয়। | âquinées, blâmées, maltraîtées, ou discriminées. Nul n&#x27;échappe aujourd&#x27;hui à cette banalisation de la stigmatisation sociale liée au poids. Nombreux et nombreux sont ceux qui ont tiré la sonnette d&#x27;alarme. C&#x27;est notre regard de l&#x27;autre et la considération de l&#x27;autre que nous devons tous changer. LES MANNEQUINS GRANDE TAILLE FONT SENSATION DANS LES FASHION WEEK Cette reconfiguration doit s&#x27;opérer à tous les niveaux de la société : dans les écoles, dans les médias, sur les lieux de travail, les établissements de santé, etc… DEFILE DE MODE : COLLECTION MATTE PRINTEMPS/ETE MIAMI JE M&#x27;ASSUME ET JE ME SENS BIEN ! Les moqueries et les traitements injustes sur les réseaux sociaux ont des conséquences néfastes et renforcent ce préjugé persistant, enraciné dans la société actuelle et chez les plus jeunes, déjà, apparait des phrases bénissantes, les taquineries, au sujet de leur surpoids.
+অনেক ভাষাতেই এমন শব্দাবলি রয়েছে যেগুলোকে ‘ধর্ম’ হিসেবে অনুবাদ করা যেতে পারে, কিন্তু ভাষাভাষিরা হয়তো ভিন্নভাবে সেগুলো ব্যবহার করতে পারেন। আবার কিছু ভাষায় ধর্ম বলতে কোন শব্দই নেই। উদাহরণস্বরূপ, সংস্কৃত धर्म (উচ্চারণ: ধার্মা বা dharma) শব্দটিকে কখনও কখনও ‘উপাসনা ধর্ম’ হিসেবে ভাষান্তর করা হলেও এর আরেকটি অর্থ ‘আইন’। চিরায়ত যুগে দক্ষিণ এশিয়ায় ভক্তির মাধ্যমে প্রায়শ্চিত্ত (penance through piety) এবং ধর্মানুষ্ঠানিক ও ব্যবহারিক | ce&quot;). Max Müller characterized many other cultures around the world, including Egypt, Persia, and India, as having a similar power structure at this point in history. What is called ancient religion today, they would have only called &quot;law&quot;. Some languages have words that can be translated as &quot;religion&quot;, but they may use them in a very different way, and some have no word for religion at all. For example, the Sanskrit word dharma, sometimes translated as &quot;religion&quot;, also means law. Throughout classical South Asia, the study of law consisted of concepts such as penance through piety and ceremonial as well as practical traditions. Medieval Japan at first had a similar union between &quot;imperial law&quot; and universal or &quot;Buddha law&quot;, but these later became independent sources of power. There is no precise equivalent of &quot;religion&quot; in Hebrew, and Judaism does not distinguish clearly between religious, national, racial, or ethnic identities. One of its central concepts is &quot;halakha&quot;, meaning the &quot;walk&quot; or &quot;path&quot; sometimes translated as &quot;law&quot;, which guides religious practice and belief
 
-### test_query347 · negative_test_query347_00000 · PARTIAL
+### test_query1361 · negative_test_query1361_00002 · PARTIAL
 
-Windows 189400 / 1398119 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 35118 passage 0
+Windows 201606 / 650712 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 3843 passage 10
 
-Weight stigma includes teasing and discrimination
+Both place treatment concealment and placebo in a double-blind trial, while training adds trial phase and bias rationale.
 
 Evaluation | Training
 ---|---
-তা সাধারণভাবেই বেশ কিছু নেতিবাচক একঘেয়েমির সঙ্গে জুড়ে আছে। সমস্ত বয়সের মানুষ এর জন্য সামাজিকভাবে কলঙ্কিত হিসেবে বিবেচিত হয়, এবং এরা টিটকিরির শিকার হতে পারে অথবা সতীর্থরা তাকে এড়িয়ে চলতে পারে। স্থূলতা আবার বৈষম্যেরও কারণ হয়। | STOP A LA GROSSOPHOBIE - ÉLOGE DE LA DIFFÉRENCE GROSSOPHOBIE C&#x27;est quoi la grossophobie ? Ce phénomène néfaste et croissant dans nos sociétés se nourrit de la stigmatisation de certaines personnes en surpoids. C&#x27;est quoi ? La grossophobie est un néologisme désignant l&#x27;ensemble des attitudes et des comportements hostiles qui stigmatisent et discriminent les personnes grosses, en surpoids ou obèses. Rondelettes, potelées, grassouillettes ou grosses… peut-on expliquer le comportement irrationnel, voire méchant, de certains envers ceux ou celles qui ont un indice de masse corporelle (IMC) élevé ? S&#x27;ACCEPTER Notre société actuelle de la performance et de l&#x27;immédiateté, ne supporte plus, ou pire, stigmatize les mots attribués à tord aux personnes surpoids : manque d&#x27;autodiscipline, manque de motivation… Que ce soit aux États-unis ou en Europe, ne nombreuses personnes en surpoids sont tâquinées, blâmées, maltraîtées, ou discriminées. Nul n&#x27;échappe aujourd&#x27;hui à cette banalisation de la stigmatisation sociale liée au poids. Nombreux et nombreux sont ceux
+র জন্য কোন মানসম্মত চিকিৎসা পাওয়া যায় না, তখন একটি ডামি বা প্লাসিবো চিকিৎসা ব্যবহার করা হয়। কখনও কখনও গবেষকরা বা পরীক্ষায় জড়িত রোগীরা জানেন না কে কোন চিকিৎসা নিচ্ছে। এটি একটি &#x27;ডাবল ব্লাইন্ড&#x27; ট্রায়াল হিসাবে পরিচিত। | User: In which of the following phases is it essential that physicians do not know which patients have been given the new drug? a. Phase four b. Phase three c. Phase one d. Phase two Assistant: b. Phase three During phase three of clinical trials, it is essential that physicians do not know which patients have been given the new drug versus those who have been given a placebo or the standard treatment. This is known as a double-blind study, which helps to reduce bias in the trial&#x27;s findings, ensuring that the observed effects of the drug are due to its efficacy and not external factors or biases.
 
-### test_query347 · negative_test_query347_00003 · PARTIAL
+### test_query1361 · negative_test_query1361_00002 · PARTIAL
 
-Windows 189405 / 549521 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13438 passage 2
+Windows 201606 / 838460 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 296 passage 12
 
-Early Venus figures and leaner classical sculpture
+Both define double-blinding through masking treatment from patients and researchers, while giving different placebo and bias context.
 
 Evaluation | Training
 ---|---
-মানব দেহের ভাস্কর্য বিষয়ক প্রথম রূপায়ণ হয়েছিল ২০,০০০—৩৫,০০০বছর আগে, যেখানে ভীষণ মোটা এক মহিলাকে তুলে ধরা হয়েছিল। কেউ কেউ ভেনাস মূর্তিকেই মেদের বাড়বাড়ন্তের প্রবণতার জন্য দায়ী করেন, কেউ কেউ আবার মনে করেন সময়ের সাথে সাথেই মানুষের মধ্যে মুটিয়ে যাওয়া বেড়ে গেছে। গ্রিক ও রোমান শিল্পকলায় যদিও অত্যধিক স্থূলতা অনুপস্থিত, এবং তা সম্ভবত সংযম বা পরিমিতির আদর্শের কারণেই। খ্রীষ্ট ইউরোপীয় ইতিহাসের বেশিরভাগ | 193 ; Triangle: If (hips − bust) ≥ 3.6&quot; AND (hips − waist) [http://www.associationofmodelagents.org/become-a-model/getting-started-as-a-model.html &quot;Getting Started as a Model&quot;]. associationofmodelagents.org. Cultural perceptions The thin hourglass figure, seen as the bodily ideal of today by some, has not always been the desired body shape. The ideal body type as envisioned by members of society has changed throughout history. Stone age venus figurines show the earliest body type preference: dramatic steatopygia. The emphasis on protruding belly, breasts, and buttocks is likely a result of both the aesthetic of being well fed and aesthetic of being fertile, traits that were more difficult to achieve at the time. In the sculpture from Classical Greece and Ancient Rome the female bodies are more tubular and regularly proportioned. There is essentially no emphasis given to any particular body part, not the breasts, buttocks, or belly. Part of this may be due simply to the fact that the development of artistic technique had not reached the point that naturalistic humans could
+র জন্য কোন মানসম্মত চিকিৎসা পাওয়া যায় না, তখন একটি ডামি বা প্লাসিবো চিকিৎসা ব্যবহার করা হয়। কখনও কখনও গবেষকরা বা পরীক্ষায় জড়িত রোগীরা জানেন না কে কোন চিকিৎসা নিচ্ছে। এটি একটি &#x27;ডাবল ব্লাইন্ড&#x27; ট্রায়াল হিসাবে পরিচিত। | A blind or blinded - experiment is an experiment in which information about the test is masked (kept) from the participant, to reduce or eliminate bias, until after a trial outcome is known. It is understood that bias may be intentional or unconscious, thus no dishonesty is implied by blinding. If both tester and subject are blinded, the trial is called a double - blind experiment.
 
-### test_query348 · negative_test_query348_00003 · PARTIAL
+### test_query1361 · negative_test_query1361_00007 · PARTIAL
 
-Windows 189417 / 1343965 · Qwen rank 5 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 18519 passage 7
+Windows 201615 / 972679 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 2807 passage 5
 
-Engineering applies scientific and mathematical knowledge to problems
+Both describe homeopathy as unsupported, placebo-equivalent and without active ingredients, while adding different examples and context.
 
 Evaluation | Training
 ---|---
-পুরকৌশল হচ্ছে সমাজের বিভিন্ন সমাধানের নিমিত্তে প্রাকৃতিক এবং বৈজ্ঞানিক ধারণা এবং নীতিগুলোর প্রয়োগ। গণিত ও পদার্থবিজ্ঞানের সূত্রকে অধিকতর বাস্তবভিত্তিক সমস্যা সমাধানে ব্যবহারের মধ্য দিয়ে পুরকৌশল পেশা আজকের অবস্থানে আসতে সক্ষম হয়েছে। যেহুতু পুরকৌশলের বিস্তৃতি অনেক ব্যপক, এর জ্ঞান কাঠামোবিদ্যা, বস্তুবিদ্যা, ভূবিজ্ঞান, ভূতত্ত্ব, মাটি, জলবিজ্ঞান, পরিবেশবিদ্যা, বলবিদ্যা এবং বিজ্ঞানের আর শাখার সাথে | Pensando nisso, listamos 5 aplicativos ótimos voltados para engenharia e que consideramos essencial para facilitar a vida de todo engenheiro. De forma bem abrangente e superficial podemos definir a engenharia como a aplicação do conhecimento científico, econômico, social e prático, com o intuito de inventar, desenhar, construir, manter e melhorar estruturas, máquinas, aparelhos, sistemas, materiais e processos. O profissional da engenharia adquire e aplica conhecimentos matemáticos, técnicos e científicos na criação, aperfeiçoamento e implementação de utilidades que realizem uma determinada função ou objetivo. Durante os processos de criação, aperfeiçoamento e implementação, o engenheiro reúne vários conhecimentos especializados com o objetivo de viabilizar as utilidades, sempre levando em conta a sociedade, a técnica, a economia e o meio ambiente. Ao contrário do que muitos leigos pensam, a engenharia não é só relacionada à matemática, mas também está muitas vezes diretamente ligada à outras ciências, às artes, à biologia, à medicina e até a
+বিশ্বাসযোগ্য বৈজ্ঞানিক প্রমাণের অভাব যার কার্যকারিতা সমর্থন করে এবং সক্রিয় উপাদান ছাড়া এর প্রস্তুতির ব্যবহার হোমিওপ্যাথিকে ছদ্মবিজ্ঞান এবং হাতুড়ে হিসাবে চিহ্নিত করে, ইংল্যান্ডের চিফ মেডিক্যাল অফিসার, ডেম স্যালি ডেভিস, বলেছেন যে হোমিওপ্যাথিক প্রস্তুতি &quot;আবর্জনা&quot; এবং প্লেসবোসের চেয়ে বেশি কিছু নয়। ২০১৩ সালে, মার্ক ওয়ালপোর্ট, যুক্তরাজ্য সরকারী প্রধান বৈজ্ঞানিক উপদেষ্টা এবং বিজ্ঞান বিভাগের সরকারি অফিস | The idea is that by ingesting something which causes a certain symptom can, in fact, cure somebody who already has those symptoms. This is a baseless claim on its own, but becomes especially inane (and irrelevant) when paired with homeopathy&#x27;s other hallmark principle — that diluting an active ingredient actually increases its strength. Even if you dilute it so much that there&#x27;s literally no single molecule of the ingredient left. Indeed, all homeopathic &quot;medicines&quot; are no such thing — it&#x27;s just various ways of selling overpriced water solutions, with no true effect beyond that of a placebo, to credulous consumers. It&#x27;s practically the sort of thing that the term &quot;pseudo-science&quot; was created for. And that&#x27;s the very process — of testing a theory, finding it lacking, and dubbing it as such — that practitioners of things like energy healing and thought field therapy are incensed about being accurately cited in their Wiki pages. Your move, holistic healers.
 
-### test_query348 · negative_test_query348_00004 · PARTIAL
+### test_query1365 · negative_test_query1365_00004 · PARTIAL
 
-Windows 189419 / 1602621 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22001 passage 9
+Windows 201651 / 1580832 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 18318 passage 2
 
-Archimedes applied mathematics to buoyancy and designed screw
+Both link Company-to-Crown transfer to the 1857 Rebellion, while evaluation details Chittagong boundaries and training specifies the 1858 act.
 
 Evaluation | Training
 ---|---
-পদার্থবিজ্ঞান এবং গণিতের সূত্রগুলিকে পুরকৌশলের জন্য ব্যবহার উপযোগী করে গড়ে তোলার প্রথম প্রচেষ্টাটি করেন আর্কিমিডিস তৃতীয় খ্রিস্টপূর্বাব্দ সালে, যার মধ্যে আর্কিমিডিসের তত্ত্ব অন্তর্গত ছিল, যা প্লবতা সম্পর্কে আমাদের ধারণা মজবুত করতে সাহায্য করে এবং আমাদেরকে বিভিন্ন ব্যবহারউপযোগী সমাধান যেমন আর্কিমিডিসের স্ক্রু বানাতে সাহায্য করে। ব্রহ্মগুপ্ত, একজন ভারতীয় গণিতবিদ, সপ্তম খ্রিস্টাব্দে হিন্দু-আরবিক | Archimedes&#x27; other mathematical achievements include deriving an approximation of pi, defining and investigating the Archimedean spiral, and devising a system using exponentiation for expressing very large numbers. He was also one of the first to apply mathematics to physical phenomena, working on statics and hydrostatics. Archimedes&#x27; achievements in this area include a proof of the law of the lever, the widespread use of the concept of center of gravity, and the enunciation of the law of buoyancy or Archimedes&#x27; principle. He is also credited with designing innovative machines, such as his screw pump, compound pulleys, and defensive war machines to protect his native Syracuse from invasion.
+সিপাহী বিদ্রোহের পরে ১৮৫৭ সালে ব্রিটিশ সরকার কোম্পানীর কাছ থেকে ভারত শাসন ভার নিয়ে নেয়, এর মধ্যে পার্বত্য চট্টগ্রামের শাসনভার ও অন্তর্গত ছিল, যা তখনো পর্যন্ত আনুষ্ঠানিক ভাবে চট্টগ্রাম থেকে আলাদা করা হয় নি। তবে, ব্রিটিশ সরকার নতুন দায়িত্বভার গ্রহণ করার পর পার্বত্য চট্টগ্রামের সীমানা নির্দেশ করে একটি প্রত্যাদেশ বাংলা ৬ শ্রাবণ ১১৭০ সনে জারি করেন। প্রত্যাদেশ অনুযায়ী ফেনী নদী হতে শঙ্খ নদীর মধ্যবর্তী সকল | The company eventually came to rule large areas of India, exercising military power and assuming administrative functions. Company rule in India effectively began in 1757 after the Battle of Plassey and lasted until 1858. Following the Indian Rebellion of 1857, the Government of India Act 1858 led to the British Crown assuming direct control of India in the form of the new British Raj.
 
-### test_query348 · negative_test_query348_00005 · PARTIAL
+### test_query1366 · negative_test_query1366_00003 · PARTIAL
 
-Windows 189421 / 387488 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train.jsonl` line 276 passage 10
+Windows 201667 / 809238 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 765 passage 7
 
-Civil engineering degrees, curriculum and advanced specialization
+Both describe two seasonal observances and Durga worship in autumn, while evaluation adds textual origins and training describes Navaratri&#x27;s duration.
 
 Evaluation | Training
 ---|---
-পুর-প্রকৌশলী সাধারণত পুরকৌশল এর উপর একটি একাডেমিক ডিগ্রী নিয়ে থাকেন। এর শিক্ষাবর্ষ ৩ থেকে ৫ বছর হয়ে থাকে, এবং সম্পন্ন ডিগ্রী প্রকৌশল স্নাতক, বা বিজ্ঞান স্নাতক হিসেবে মনোনীত করা হয়। পুরকৌশল পাঠ্যক্রমে সাধারণত পদার্থবিদ্যা, গণিত, প্রকল্প ব্যবস্থাপনা, নকশা এবং নির্দিষ্ট বিষয় অন্তর্ভুক্ত আছে। পুরকৌশলের প্রয়োজনীয় শাখায় প্রাথমিক কোর্স গ্রহণ করার পর, তারা উন্নতির সাপেক্ষে এক বা একাধিক শাখার উপর বিশেষত্ব লাভ | Civil engineers typically possess an academic degree in civil engineering. The length of study is three to five years, and the completed degree is designated as a bachelor of engineering, or a bachelor of science in engineering. The curriculum generally includes classes in physics, mathematics, project management, design and specific topics in civil engineering. After taking basic courses in most sub-disciplines of civil engineering, they move onto specialize in one or more sub-disciplines at advanced levels. While an undergraduate degree (BEng / BSc) normally provides successful students with industry - accredited qualification, some academic institutions offer post-graduate degrees (MEng / MSc), which allow students to further specialize in their particular area of interest.
+দুর্গাপূজা হল শক্তির অধিষ্ঠাত্রী পার্বতীদেবীর দুর্গা রূপের উপাসনার উৎসব। দুর্গাপূজা শরৎ (আশ্বিন) এবং বসন্ত (চৈত্র) ঋতুর শুক্লপক্ষে অনুষ্ঠিত হয়। মার্কণ্ডেয় চণ্ডী অনুযায়ী, দুর্গাপূজার প্রথম প্রচলন হয়েছিল বসন্ত ঋতুতে রাজা সুরথ এবং বৈশ্য সমাধি কর্তৃক। দেবী ভাগবত ও কালিকাপুরাণে উল্লেখ আছে, শরৎকালে শ্রীরামচন্দ্র দেবী পার্বতীর দুর্গতিনাশিনী দুর্গা রূপের পূজা করেছিলেন রাবণ বধের নিমিত্তে; এজন্য একে, | Navaratri (Sanskrit: नवरात्रि, literally ``nine nights &#x27;&#x27;), also spelled Navratri or Navarathri, is a nine nights (and ten days) Hindu festival, celebrated in the Tamil month of Purattasi (17th September to 17th October) every year. It is celebrated differently in various parts of the Indian subcontinent. There are two seasonal Navaratri in a year. This festival in this month is called Sharada Navaratri that is the most celebrated for Goddess Durga.
 
-### test_query35 · negative_test_query35_00000 · PARTIAL
+### test_query1367 · negative_test_query1367_00000 · PARTIAL
 
-Windows 185672 / 551111 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13549 passage 0
+Windows 201675 / 716467 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 3231 passage 0
 
-Rock cycle transforms three classes over time
+Both say Plato was Socrates&#x27;s student and question the historical accuracy of his portrayals, while adding different biographical context.
 
 Evaluation | Training
 ---|---
-শিলাসমূহকে কিছু বৈশিষ্ট্যের ভিত্তিতে শ্রেণিতে বিভক্ত করা হয় যেমনঃ খনিজ ও রাসায়নিক গঠন, ভেদ্যতা, উপাদানের গঠনবিন্যাস এবং কণার আকৃতি। এই বাহ্যিক বৈশিষ্ট্যগুলি শিলা গঠন প্রক্রিয়ার ফলে সৃষ্টি হয়। শিলা চক্র নামক ভূতাত্ত্বিক একটি মডেল অনুসারে, অনেক সময় পর পর এক প্রকার শিলা অন্য প্রকার শিলাতে রূপান্তরিত হয়। এই রূপান্তরের ফলে শিলার তিনটি সাধারণ শ্রেণি দেখা দেয়ঃ আগ্নেয় শিলা, পাললিক শিলা ও রূপান্তরিত শিলা। | solid Earth materials. These typically fall into one of two categories: rock and unconsolidated material. Rock There are three major types of rock: igneous, sedimentary, and metamorphic. The rock cycle is an important concept in geology which illustrates the relationships between these three types of rock, and magma. When a rock crystallizes from melt (magma and/or lava), it is an igneous rock. This rock can be weathered and eroded, and then redeposited and lithified into a sedimentary rock, or be turned into a metamorphic rock due to heat and pressure that change the mineral content of the rock which gives it a characteristic fabric. The sedimentary rock can then be subsequently turned into a metamorphic rock due to heat and pressure and is then weathered, eroded, deposited, and lithified, ultimately becoming a sedimentary rock. Sedimentary rock may also be re-eroded and redeposited, and metamorphic rock may also undergo additional metamorphism. All three types of rocks may be re-melted; when this happens, a new magma is formed, from which an igneous rock may once again
+প্লেটোর সক্রেটিসের প্রতিনিধিত্ব সহজবোধ্য নয়। প্লেটো সক্রেটিসের একজন ছাত্র ছিলেন এবং পাঁচ দশক ধরে তাকে ছাড়িয়ে গেছেন। সক্রেটিসের গুণাবলী উপস্থাপনে প্লেটো কতটা বিশ্বস্ত তা বিতর্কের বিষয়; তিনি সক্রেটিসের নিজস্ব মতামত ব্যতীত অন্য কোন মতের প্রতিনিধিত্ব করেননি এমন দৃষ্টিভঙ্গি অনেক সমসাময়িক পণ্ডিতদের দ্বারা শেয়ার করা হয়নি। এই সন্দেহের চালক হল সক্রেটিসের চরিত্রের অসঙ্গতি যা তিনি উপস্থাপন করেছেন। এই | Socrates ( ; Greek: Σωκράτης , &quot;Sōkrátēs&quot;; 470/469 – 399 BC) was a classical Greek (Athenian) philosopher credited as one of the founders of Western philosophy. He is an enigmatic figure known chiefly through the accounts of classical writers, especially the writings of his students Plato and Xenophon and the plays of his contemporary Aristophanes. Plato&#x27;s dialogues are among the most comprehensive accounts of Socrates to survive from antiquity, though it is unclear the degree to which Socrates himself is &quot;hidden behind his &#x27;best disciple&#x27;, Plato&quot;.
 
-### test_query35 · negative_test_query35_00000 · PARTIAL
+### test_query1367 · negative_test_query1367_00002 · PARTIAL
 
-Windows 185672 / 411777 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2467 passage 1
+Windows 201680 / 716467 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 3231 passage 0
 
-Three rock classes and composition reflects formation
+Both cite Aristophanes as a source on Socrates, while evaluation describes The Clouds and training discusses other sources.
 
 Evaluation | Training
 ---|---
-শিলাসমূহকে কিছু বৈশিষ্ট্যের ভিত্তিতে শ্রেণিতে বিভক্ত করা হয় যেমনঃ খনিজ ও রাসায়নিক গঠন, ভেদ্যতা, উপাদানের গঠনবিন্যাস এবং কণার আকৃতি। এই বাহ্যিক বৈশিষ্ট্যগুলি শিলা গঠন প্রক্রিয়ার ফলে সৃষ্টি হয়। শিলা চক্র নামক ভূতাত্ত্বিক একটি মডেল অনুসারে, অনেক সময় পর পর এক প্রকার শিলা অন্য প্রকার শিলাতে রূপান্তরিত হয়। এই রূপান্তরের ফলে শিলার তিনটি সাধারণ শ্রেণি দেখা দেয়ঃ আগ্নেয় শিলা, পাললিক শিলা ও রূপান্তরিত শিলা। | In geology, rock or stone is a naturally occurring solid aggregate of one or more minerals or mineraloids. For example, the common rock granite is a combination of the quartz, feldspar and biotite minerals. The Earth&#x27;s outer solid layer, the lithosphere, is made of rock. Rocks have been used by mankind throughout history. From the Stone Age, rocks have been used for tools. The minerals and metals found in rocks have been essential to human civilization. Three major groups of rocks are defined: igneous, sedimentary, and metamorphic. The scientific study of rocks is called petrology, which is an essential component of geology. Classification At a granular level, rocks are composed of grains of minerals, which, in turn, are homogeneous solids formed from a chemical compound that is arranged in an orderly manner. The aggregate minerals forming the rock are held together by chemical bonds. The types and abundance of minerals in a rock are determined by the manner in which the rock was formed. Many rocks contain silica (SiO2); a compound of silicon and oxygen that forms 74.3% of the
+অ্যারিস্টোফেনেস সহ অ্যাথেনিয়ান কমেডির লেখকরাও সক্রেটিস সম্পর্কে মন্তব্য করেছিলেন। সক্রেটিসকে নিয়ে অ্যারিস্টোফেনেসের সবচেয়ে গুরুত্বপূর্ণ কমেডি হল দ্য ক্লাউডস, যেখানে সক্রেটিস একটি কেন্দ্রীয় চরিত্র। এই নাটকে, অ্যারিস্টোফেনেস সক্রেটিসের একটি ব্যঙ্গচিত্র উপস্থাপন করেন যা সফিজমের দিকে ঝুঁকে পড়ে,[23] সক্রেটিসকে একজন অযৌক্তিক নাস্তিক বলে উপহাস করে। সক্রেটিস ইন ক্লাউডস প্রাকৃতিক দর্শনে আগ্রহী, যা প্লেটোর | Socrates ( ; Greek: Σωκράτης , &quot;Sōkrátēs&quot;; 470/469 – 399 BC) was a classical Greek (Athenian) philosopher credited as one of the founders of Western philosophy. He is an enigmatic figure known chiefly through the accounts of classical writers, especially the writings of his students Plato and Xenophon and the plays of his contemporary Aristophanes. Plato&#x27;s dialogues are among the most comprehensive accounts of Socrates to survive from antiquity, though it is unclear the degree to which Socrates himself is &quot;hidden behind his &#x27;best disciple&#x27;, Plato&quot;.
 
-### test_query35 · negative_test_query35_00000 · PARTIAL
+### test_query1367 · negative_test_query1367_00007 · PARTIAL
 
-Windows 185672 / 551114 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13549 passage 2
+Windows 201693 / 1409401 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 38934 passage 7
 
-Three rock classes and rock cycle named
+Both characterize Socrates as ugly, unwashed and attention-grabbing, while training adds military service and his questioning habits.
 
 Evaluation | Training
 ---|---
-শিলাসমূহকে কিছু বৈশিষ্ট্যের ভিত্তিতে শ্রেণিতে বিভক্ত করা হয় যেমনঃ খনিজ ও রাসায়নিক গঠন, ভেদ্যতা, উপাদানের গঠনবিন্যাস এবং কণার আকৃতি। এই বাহ্যিক বৈশিষ্ট্যগুলি শিলা গঠন প্রক্রিয়ার ফলে সৃষ্টি হয়। শিলা চক্র নামক ভূতাত্ত্বিক একটি মডেল অনুসারে, অনেক সময় পর পর এক প্রকার শিলা অন্য প্রকার শিলাতে রূপান্তরিত হয়। এই রূপান্তরের ফলে শিলার তিনটি সাধারণ শ্রেণি দেখা দেয়ঃ আগ্নেয় শিলা, পাললিক শিলা ও রূপান্তরিত শিলা। | mes from research on solid Earth materials. These typically fall into one of two categories: rock and unconsolidated material. Rock There are three major types of rock: igneous, sedimentary, and metamorphic. The rock cycle is an important concept in
+সক্রেটিস এথেনীয় জনসাধারণের এবং বিশেষ করে এথেনীয় যুবকদের কাছ থেকে প্রচুর আগ্রহ আকর্ষণ করেছিলেন। তিনি কুখ্যাতভাবে কুৎসিত ছিলেন, তার একটি চ্যাপ্টা নাক, চোখ বুলিয়ে যাওয়া এবং একটি বড় পেট ছিল; তার বন্ধুরা তার চেহারা নিয়ে মজা করে। সক্রেটিস তার নিজের চেহারা এবং ব্যক্তিগত আরাম সহ বস্তুগত আনন্দের প্রতি উদাসীন ছিলেন। তিনি ব্যক্তিগত স্বাস্থ্যবিধি অবহেলা করতেন, খুব কমই স্নান করতেন, খালি পায়ে হাঁটতেন, এবং শুধুমাত্র | iz achatado, rechonchudo, malvestido e um pouco estranho, Sócrates era um sujeito deslocado. Embora fosse feio e não tomasse banho com frequência, ele tinha um grande carisma e uma mente brilhante. Todos em Atenas concordavam que nunca existiu alguém como ele e provavelmente jamais existiria. Ele era único. Mas também era extremamente inoportuno. Ele se considerava um daqueles insetos de picada dolorosa, um moscardo. São irritantes, mas não causam danos tão sérios. No entanto, nem todos em Atenas concordavam com isso. Alguns o amavam; outros o consideravam uma influência perigosa. Quando jovem, Sócrates foi um bravo soldado que lutou na Guerra do Peloponeso contra os espartanos e seus aliados. Quando atingiu a meia-idade, ele perambulava pela ágora, parava as pessoas de tempos em tempos e fazia perguntas embaraçosas. Isso era mais ou menos tudo o que fazia. Porém, suas perguntas eram afiadíssimas: pareciam simples, mas não eram.
 
-### test_query35 · negative_test_query35_00000 · PARTIAL
+### test_query1368 · negative_test_query1368_00003 · DIFFERENT
 
-Windows 185672 / 474540 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5803 passage 10
+Windows 201701 / 417025 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2702 passage 1
 
-Rock classes classified by composition and texture
+Both quote a command to multiply, but evaluation describes creation and training addresses the covenant with Noah.
 
 Evaluation | Training
 ---|---
-শিলাসমূহকে কিছু বৈশিষ্ট্যের ভিত্তিতে শ্রেণিতে বিভক্ত করা হয় যেমনঃ খনিজ ও রাসায়নিক গঠন, ভেদ্যতা, উপাদানের গঠনবিন্যাস এবং কণার আকৃতি। এই বাহ্যিক বৈশিষ্ট্যগুলি শিলা গঠন প্রক্রিয়ার ফলে সৃষ্টি হয়। শিলা চক্র নামক ভূতাত্ত্বিক একটি মডেল অনুসারে, অনেক সময় পর পর এক প্রকার শিলা অন্য প্রকার শিলাতে রূপান্তরিত হয়। এই রূপান্তরের ফলে শিলার তিনটি সাধারণ শ্রেণি দেখা দেয়ঃ আগ্নেয় শিলা, পাললিক শিলা ও রূপান্তরিত শিলা। | composition and texture of rocks. Petrologists also include the principles of geochemistry and geophysics through the study of geochemical trends and cycles and the use of thermodynamic data and experiments in order to better understand the origins of rocks. Branches There are three branches of petrology, corresponding to the three types of rocks: igneous, metamorphic, and sedimentary, and another dealing with experimental techniques: &#42;Igneous petrology focuses on the composition and texture of igneous rocks (rocks such as granite or basalt which have crystallized from molten rock or magma). Igneous rocks include volcanic and plutonic rocks. &#42;Sedimentary petrology focuses on the composition and texture of sedimentary rocks (rocks such as sandstone, shale, or limestone which consist of pieces or particles derived from other rocks or biological or chemical deposits, and are usually bound together in a matrix of finer material). &#42;Metamorphic petrology focuses on the composition and texture of metamorphic rocks (rocks such as slate, marble, gneiss, or schist which started out as
+ঈশ্বর মানবজাতিকে আশীর্বাদ করেন এবং আদেশ দেন &quot;ফলশালী ও বহুগুণে বেড়ে ওঠো&quot; এবং তাদের দান করে বলেন &quot;সমুদ্রের মাছ, বাতাসের পাখি, গবাদি পশু এবং সমস্ত পৃথিবীর উপরে এবং সমস্ত লতানো জিনিসের উপরে তোমাদের কর্তৃত্ব দান করলাম যা পৃথিবীতে লম্বা হয়। &quot;(আদিপুস্তক ১.২৬-২৭)। | ah offered burnt offerings to the , who said: &quot;I will not again curse the ground any more for man&#x27;s sake; for the imagination of man&#x27;s heart [is] evil from his youth; neither will I again smite any more every thing living, as I have done.&quot; () &quot;And God blessed Noah and his sons, and said unto them, Be fruitful, and multiply, and replenish the earth.&quot; () They were also told that all fowls, land animals, and fishes would be afraid
 
-### test_query35 · negative_test_query35_00001 · PARTIAL
+### test_query1368 · negative_test_query1368_00003 · DIFFERENT
 
-Windows 185673 / 411783 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2467 passage 4
+Windows 201701 / 417026 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2702 passage 2
 
-Gradual transitions and subdivisions of rock classes
+The blessing has parallel wording, but training concerns Noah after the flood and evaluation concerns creation.
 
 Evaluation | Training
 ---|---
-এই তিনটি শ্রেণি আবার অনেক ধরনের উপশ্রেণিতে বিভক্ত। যা হোক, শিলাসমূহের রূপান্তরের পেছনে কোনো বাঁধাধরা নিয়ম থাকে না। তাদের মধ্যে উপস্থিত খনিজ দ্রব্যের অনুপাতের বৃদ্ধি বা হ্রাসের দ্বারা তারা এক শ্রেণি হতে অন্য শ্রেণির শিলায় ধীরে ধীরে রূপান্তরিত হয়। যার ফলে হয়ত স্বতন্ত্র বৈশিষ্ট্যসম্পন্ন কোনো শিলাকে সহজেই শনাক্ত করা যায় অন্য শ্রেণির শিলার খনিজ দ্রব্যের সাথে তুলনা করে। এজন্য যে শিলার শ্রেণিগুলোর নামকরণ করা | in which the rock was formed. Many rocks contain silica (SiO2); a compound of silicon and oxygen that forms 74.3% of the Earth&#x27;s crust. This material forms crystals with other compounds in the rock. The proportion of silica in rocks and minerals is a major factor in determining their name and properties. Rocks are geologically classified according to characteristics such as mineral and chemical composition, permeability, the texture of the constituent particles, and particle size. These physical properties are the end result of the processes that formed the rocks. Over the course of time, rocks can transform from one type into another, as described by the geological model called the rock cycle. These events produce three general classes of rock: igneous, sedimentary, and metamorphic. The three classes of rocks are subdivided into many groups. However, there are no hard and fast boundaries between allied rocks. By increase or decrease in the proportions of their constituent minerals they pass by every gradation into one another, the distinctive structures also of one kind of rock
+ঈশ্বর মানবজাতিকে আশীর্বাদ করেন এবং আদেশ দেন &quot;ফলশালী ও বহুগুণে বেড়ে ওঠো&quot; এবং তাদের দান করে বলেন &quot;সমুদ্রের মাছ, বাতাসের পাখি, গবাদি পশু এবং সমস্ত পৃথিবীর উপরে এবং সমস্ত লতানো জিনিসের উপরে তোমাদের কর্তৃত্ব দান করলাম যা পৃথিবীতে লম্বা হয়। &quot;(আদিপুস্তক ১.২৬-২৭)। | have done.&quot; () &quot;And God blessed Noah and his sons, and said unto them, Be fruitful, and multiply, and replenish the earth.&quot; () They were also told that all fowls, land animals, and fishes would be afraid of them. Furthermore, as well as green plants, every moving thing would be their food with the exception that the blood was not to be eaten. Man&#x27;s life blood would be required from the beasts and from man. &quot;Whoso sheddeth man&#x27;s blood, by man shall his blood be shed: for in the image of God made he man.&quot; (9:6) A rainbow, called &quot;my bow&quot;, was given as the sign of a covenant &quot;between me and you and every living creature that [is] with you, for perpetual generations&quot;, () called the Noahic covenant or the rainbow covenant. Noah died 350 years after the flood, at the age of 950, the last of the extremely long-lived antediluvian Patriarchs. The maximum human lifespan, as depicted by the Bible, diminishes rapidly thereafter, from almost 1,000 years to the 120 years of Moses. () Noah&#x27;s drunkenness After the flood, Noah became a husbandman and he planted a vineyard: and he drank of the
 
-### test_query35 · negative_test_query35_00002 · PARTIAL
+### test_query1368 · negative_test_query1368_00006 · PARTIAL
 
-Windows 185675 / 411785 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2467 passage 5
+Windows 201704 / 624465 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 1075 passage 5
 
-Igneous etymology formation and three melting triggers
+Both describe the serpent tempting Eve with knowledge and the forbidden fruit, while evaluation continues through the judgment and training contrasts a parody.
 
 Evaluation | Training
 ---|---
-আগ্নেয় নামটি লাতিন শব্দ &quot;ইগ্নিয়াস&quot; থেকে এসেছে যার অর্থ হচ্ছে আগুন। আগ্নেয় শিলা উৎপন্ন হয় লাভা শীতল ও শক্ত হওয়ার কারণে। এই লাভা উৎপন্ন হয় পৃথিবীর গহ্বর কিংবা ক্রাস্টের আংশিক গলিত বিদ্যমান পাথরের কারণে। সাধারণত তাপমাত্রা বৃদ্ধি, চাপ হ্রাস ও গাঠনিক পরিবর্তন, এই তিনটি কারণের একটি অথবা তিনটির কারণেই পাথর গলন শুরু হয়। | rock (derived from the Latin word igneus meaning of fire, from ignis meaning fire) forms through the cooling and solidification of magma or lava. This magma can be derived from partial melts of pre-existing rocks in either a planet&#x27;s mantle or crust. Typically, the melting of rocks is caused by one or more of three processes: an increase in temperature, a decrease in pressure, or a change in composition. Igneous rocks are divided into two main categories: plutonic rock and volcanic. Plutonic or intrusive rocks result when magma cools and crystallizes slowly within the Earth&#x27;s crust. A common example of this type is granite. Volcanic or extrusive rocks result from magma reaching the surface either as lava or fragmental ejecta, forming minerals such as pumice or basalt. The chemical abundance and the rate of cooling of magma typically forms a sequence known as Bowen&#x27;s reaction series. Most major igneous rocks are found along this scale. About 64.7% of the Earth&#x27;s crust by volume consists of igneous rocks; making it the most plentiful category. Of these, 66% are basalts and gabbros,
+একটি সর্প সেই মহিলাকে(আদমের সহায়ক হবা) ঈশ্বরের আদেশ অমান্য করতে এবং জ্ঞানের গাছের ফল খেতে প্ররোচিত করে, যা জ্ঞান দেয়। মহিলা আদমকে অনুরূপভাবে কাজটি করার জন্য রাজি করে, যার পরে তারা জ্ঞানবৃক্ষের ফলটি খায়। অতঃপর তার তাদের নগ্নতার বিষয়ে সচেতন হয় এবং গাছের পাতা দ্বারা নিজেদের আচ্ছাদন করে এবং ঈশ্বরের দৃষ্টিতে আড়াল করে। ঈশ্বর আদমকে প্রশ্ন করলে তিনি হবাকে দোষ দেয়। প্রথমে সর্পের উপরে ঈশ্বর রায় পাঠান। ফলটি হবার | Assistant: The story you&#x27;re referencing is a creative and humorous spin on the biblical account found in the Book of Genesis. In the traditional narrative of Adam and Eve, the serpent is indeed a central figure, often associated with Satan, who tempts Eve by promising knowledge comparable to that of the divine: the understanding of good and evil. The forbidden fruit, typically represented as an apple in Western art and literature, symbolizes this knowledge that was off-limits to Adam and Eve. In the canonical text, the serpent doesn&#x27;t lure them out of the garden with tales of other wonders in the world, such as delicious apples elsewhere or exotic plants like cannabis. Instead, the lure is the fruit from the &quot;tree of the knowledge of good and evil&quot; within Eden itself, which God had specifically forbidden them to eat. When they do partake of the fruit, this act of disobedience results …
 
-### test_query35 · negative_test_query35_00002 · PARTIAL
+### test_query1369 · negative_test_query1369_00000 · PARTIAL
 
-Windows 185675 / 537862 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12675 passage 3
+Windows 201709 / 400595 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2031 passage 5
 
-Lava cools and solidifies into igneous rock
+Both connect Afri with ancient Libya, dust and the Berber hypothesis, while training adds the provincial and later usages.
 
 Evaluation | Training
 ---|---
-আগ্নেয় নামটি লাতিন শব্দ &quot;ইগ্নিয়াস&quot; থেকে এসেছে যার অর্থ হচ্ছে আগুন। আগ্নেয় শিলা উৎপন্ন হয় লাভা শীতল ও শক্ত হওয়ার কারণে। এই লাভা উৎপন্ন হয় পৃথিবীর গহ্বর কিংবা ক্রাস্টের আংশিক গলিত বিদ্যমান পাথরের কারণে। সাধারণত তাপমাত্রা বৃদ্ধি, চাপ হ্রাস ও গাঠনিক পরিবর্তন, এই তিনটি কারণের একটি অথবা তিনটির কারণেই পাথর গলন শুরু হয়। | Lava is the molten rock expelled by a volcano during an eruption. The resulting rock after solidification and cooling is also called lava. The molten rock is formed in the interior of some planets, including Earth, and some of their satellites. The source of the heat that melts the rock within the earth is geothermal energy. When first erupted from a volcanic vent, lava is a liquid usually at temperatures from 700 to. A lava flow is a moving outpouring of lava, which is created during a non-explosive effusive eruption. When it has stopped moving, lava solidifies to form igneous rock. The term lava flow is commonly shortened to lava. Although lava can be up to 100,000 times more viscous than water, lava can flow great distances before cooling and solidifying because of its thixotropic and shear thinning properties. Explosive eruptions produce a mixture of volcanic ash and other fragments called tephra, rather than lava flows. The word &quot;lava&quot; comes from Italian, and is probably derived from the Latin word labes which means a fall or slide. The first use in connection with
+আফ্রি ছিল একটি ল্যাটিন নাম যা নীলদের পশ্চিমে তৎকালীন উত্তর আফ্রিকার অধিবাসীদের বোঝাতে ব্যবহৃত হত, ব্যাপক অর্থে ভূমধ্যসাগরের দক্ষিণে (প্রাচীন লিবিয়া) সমস্ত ভূমিকে উল্লেখ করা হয়। এই নামটি মূলত লিবিয়ার একটি আদিবাসী উপজাতির, যাদেরকে আধুনিক বারবারদের পূর্বপুরুষ বলে মনে হয়। নামটি সাধারণত ফিনিশিয়ান শব্দ -এর সাথে যুক্ত ছিল যার অর্থ &quot;ধুলো&quot;, কিন্তু ১৯৮১ সালের একটি অনুমান দাবি করেছে যে এটি বারবার শব্দ ইফ্রি (বহুবচন: | refer to the inhabitants of Africa, which in its widest sense referred to all lands south of the Mediterranean (Ancient Libya). This name seems to have originally referred to a native Libyan tribe; see Terence#Biography for discussion. The name is usually connected with Hebrew or Phoenician &#x27;dust&#x27;, but a 1981 hypothesis has asserted that it stems from the Berber ifri (plural ifran) &quot;cave&quot;, in reference to cave dwellers. The same word may be found in the name of the Banu Ifran from Algeria and Tripolitania, a Berber tribe originally from Yafran (also known as Ifrane) in northwestern Libya. Under Roman rule, Carthage became the capital of the province of Africa Proconsularis, which also included the coastal part of modern Libya. The Latin suffix &quot;-ica&quot; can sometimes be used to denote a land (e.g., in Celtica from Celtae, as used by Julius Caesar). The later Muslim kingdom of Ifriqiya, modern-day Tunisia, also preserved a form of the name. According to the Romans, Africa lay to the west of Egypt, while &quot;Asia&quot; was used to refer to Anatolia and lands to the east. A definite
 
-### test_query35 · negative_test_query35_00005 · SAME
+### test_query1369 · negative_test_query1369_00000 · PARTIAL
 
-Windows 185678 / 411786 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train.jsonl` line 2467 passage 5
+Windows 201710 / 400595 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2031 passage 5
 
-Same crust shares, igneous proportions and oceanic basalt
+Both give the Berber cave etymology and name Banu Ifran, while training covers broader etymology and history.
 
 Evaluation | Training
 ---|---
-পৃথিবীর ক্রাস্টের আয়তনের প্রায় ৬৫% আগ্নেয় শিলা দিয়ে তৈরি, যার ফলে সর্বোচ্চ প্রাচুর্যতাপূর্ণ শ্রেণি হিসেবে বিবেচিত। এদের মধ্যে ৬৬% ব্যাসাল্ট ও গ্যাব্রো, ১৬% গ্রানাইট, ১৭% গ্র‍্যানোডিউরাইট এবং ডিউরাইট। শুধু ০.৬% হচ্ছে সায়নাইট ও ০.৩% হলো আল্ট্রামাফিক। সামুদ্রিক ক্রাস্টের ৯৯%ই ব্যাসাল্ট যা মূলত মাফিক (ম্যাগ্নেসিয়াম ও আয়রন সমৃদ্ধ শিলা) সমৃদ্ধ আগ্নেয় শিলা। কন্টিনেটাল ক্রাস্টের বেশিরভাগ অঞ্চল জুড়ে থাকে | ks are found along this scale. About 64.7% of the Earth&#x27;s crust by volume consists of igneous rocks; making it the most plentiful category. Of these, 66% are basalts and gabbros, 16% are granite, and 17% granodiorites and diorites. Only 0.6% are syenites and 0.3% peridotites and dunites. The oceanic crust is 99% basalt, which is an igneous rock of mafic composition. Granites and
+ু ১৯৮১ সালের একটি অনুমান দাবি করেছে যে এটি বারবার শব্দ ইফ্রি (বহুবচন: ইফরান) থেকে এসেছে যার অর্থ &quot;গুহা&quot;। একই শব্দ আলজেরিয়া এবং ত্রিপোলিটানিয়া থেকে আসা বানু ইফরানের নামে পাওয়া যেতে পারে। বনু ইফরান হলো একটি বর্বর উপজাতি যারা মূলত উত্তর-পশ্চিম লিবিয়ার ইয়াফরান এবং মরক্কোর ইফরান শহরে বাস করত। | refer to the inhabitants of Africa, which in its widest sense referred to all lands south of the Mediterranean (Ancient Libya). This name seems to have originally referred to a native Libyan tribe; see Terence#Biography for discussion. The name is usually connected with Hebrew or Phoenician &#x27;dust&#x27;, but a 1981 hypothesis has asserted that it stems from the Berber ifri (plural ifran) &quot;cave&quot;, in reference to cave dwellers. The same word may be found in the name of the Banu Ifran from Algeria and Tripolitania, a Berber tribe originally from Yafran (also known as Ifrane) in northwestern Libya. Under Roman rule, Carthage became the capital of the province of Africa Proconsularis, which also included the coastal part of modern Libya. The Latin suffix &quot;-ica&quot; can sometimes be used to denote a land (e.g., in Celtica from Celtae, as used by Julius Caesar). The later Muslim kingdom of Ifriqiya, modern-day Tunisia, also preserved a form of the name. According to the Romans, Africa lay to the west of Egypt, while &quot;Asia&quot; was used to refer to Anatolia and lands to the east. A definite
 
-### test_query35 · negative_test_query35_00005 · PARTIAL
+### test_query137 · negative_test_query137_00001 · PARTIAL
 
-Windows 185679 / 449072 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4332 passage 11
+Windows 186970 / 1221100 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 5072 passage 1
 
-Continental crust widely composed of granitic rock
+Mirabai married Rana Sanga&#x27;s eldest son Bhojraj
 
 Evaluation | Training
 ---|---
-ৃদ্ধ আগ্নেয় শিলা। কন্টিনেটাল ক্রাস্টের বেশিরভাগ অঞ্চল জুড়ে থাকে গ্রানাইট ও গ্রানাইট জাতীয় শিলা বা গ্রানিটোইডস দ্বারা। | of the Earth during all geologic periods, although much of it is of Precambrian age. Granitic rock is widely distributed throughout the continental crust and is the most abundant basement rock that underlies the relatively thin sedimentary veneer of the continents. Origin Granite has a felsic composition and is more common in recent geologic time in contrast to Earth&#x27;s ultramafic ancient igneous history. Felsic rocks are less dense than mafic and ultramafic rocks, and thus they tend to
+শৈশবেই চিতোর-রাজ রানা সঙ্গার জ্যেষ্ঠ পুত্র ভোজ রাজের সাথে মীরার বিয়ের হয়। যোদ্ধা পরিবারের সদস্য হয়ে মীরা উল্লেখ করেন যে তিনি প্রকৃতই শ্রীকৃষ্ণের সাথে বিবাহবন্ধনে আবদ্ধ হয়েছেন। ফলে, শ্বশুরবাড়ীর লোকজন তার ঈশ্বর ভক্তি নিয়ে প্রশ্ন তোলেন। | Bhojraj Singh Sisodia (c. 14??–1526) was the eldest son of Rana Sanga, ruler of Mewar in western India. He is best known as the husband of the reputed bhakti poet-saint Meerabai.
 
-### test_query35 · negative_test_query35_00006 · PARTIAL
+### test_query1370 · negative_test_query1370_00001 · PARTIAL
 
-Windows 185680 / 819462 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 3029 passage 14
+Windows 201722 / 1352775 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 20892 passage 13
 
-Sedimentary particles settle cement and precipitate in water
+Both describe brain imaging in people in love, while emphasizing different neurochemical and addiction findings.
 
 Evaluation | Training
 ---|---
-পাললিক শিলা পৃথিবী পৃষ্ঠে তৈরি হয় পাথর, খনিজ ও মৃত জীব না উদ্ভিদদেহের টুকরার সিমেন্টেশন ও জমাট প্রক্রিয়ার দরুন কিংবা পানিতে রাসায়নিক পদার্থ ও জৈব দ্রব্য পতিত এবং বৃদ্ধি হওয়ার ফলে যাকে সেডিমেন্টেশন বলা হয়। এই প্রক্রিয়ার ফলে পাথরের টুকরা তৈরি হয় কিংবা জৈব কণাগুলো একত্র হয়ে জমাট বাঁধে এবং এই প্রক্রিয়ার ফলে খনিজ দ্রব্য দ্রবণ থেকে বাষ্পীভূত হয়ে যায়। এরপরে কণাগুলো স্বাভাবিক তাপমাত্রা ও চাপে সিমেন্টেশন | Sedimentary rocks are types of rock that are formed by the deposition and subsequent cementation of that material at the Earth&#x27;s surface and within bodies of water. Sedimentation is the collective name for processes that cause mineral or organic particles (detritus) to settle in place. The particles that form a sedimentary rock by accumulating are called sediment. Before being deposited, the sediment was formed by weathering and erosion from the source area, and then transported to the place of deposition by water, wind, ice, mass movement or glaciers, which are called agents of denudation. Sedimentation may also occur as minerals precipitate from water solution or shells of aquatic creatures settle out of suspension.
+নৃতাত্ত্বিক হেলেন ফিশার, তার বই কেন আমরা ভালোবাসি, তে মস্তিষ্কের স্ক্যান ব্যবহার করে দেখান যে প্রেম মস্তিষ্কে একটি রাসায়নিক বিক্রিয়ার ফল। নোরপাইনফ্রাইন এবং ডোপামিন, মস্তিষ্কের অন্যান্য রাসায়নিকের মধ্যে, মানুষের পাশাপাশি অ-মানব প্রাণীদের মধ্যে উত্তেজনা এবং আনন্দের জন্য দায়ী। ফিশার &quot;প্রেমে&quot; একজন ব্যক্তির মস্তিষ্কের ক্রিয়াকলাপ অধ্যয়ন করতে এমআরআই ব্যবহার করেন এবং তিনি উপসংহারে আসেন যে প্রণয় ক্ষুধার মতো | ionate love uses the same system in the brain that gets activated when a person is addicted to drugs,&quot; co-author Arthur Aron, a psychologist at the State University of New York at Stony Brook, said. Their study looked at magnetic resonance images of the brains of 10 women and seven men who claimed that they were deeply in love.
 
-### test_query35 · negative_test_query35_00006 · PARTIAL
+### test_query1371 · negative_test_query1371_00000 · PARTIAL
 
-Windows 185680 / 411775 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2467 passage 0
+Windows 201740 / 849005 · Qwen rank 1 · Bison SAME · `final_mix/train/ctx_mhtrain2.jsonl` line 12066 passage 6
 
-Sedimentation components mechanisms and cementation closely match
+Both describe debates on origins and the 1820s expansion, with a different ancient date and extra terminology history.
 
 Evaluation | Training
 ---|---
-পাললিক শিলা পৃথিবী পৃষ্ঠে তৈরি হয় পাথর, খনিজ ও মৃত জীব না উদ্ভিদদেহের টুকরার সিমেন্টেশন ও জমাট প্রক্রিয়ার দরুন কিংবা পানিতে রাসায়নিক পদার্থ ও জৈব দ্রব্য পতিত এবং বৃদ্ধি হওয়ার ফলে যাকে সেডিমেন্টেশন বলা হয়। এই প্রক্রিয়ার ফলে পাথরের টুকরা তৈরি হয় কিংবা জৈব কণাগুলো একত্র হয়ে জমাট বাঁধে এবং এই প্রক্রিয়ার ফলে খনিজ দ্রব্য দ্রবণ থেকে বাষ্পীভূত হয়ে যায়। এরপরে কণাগুলো স্বাভাবিক তাপমাত্রা ও চাপে সিমেন্টেশন | tes and diorites. Only 0.6% are syenites and 0.3% peridotites and dunites. The oceanic crust is 99% basalt, which is an igneous rock of mafic composition. Granites and similar rocks, known as meta-granitoids, form much of the continental crust. Over 700 types of igneous rocks have been described, most of them having formed beneath the surface of Earth&#x27;s crust. These have diverse properties, depending on their composition and the temperature and pressure conditions in which they were formed. Sedimentary Sedimentary rocks are formed at the earth&#x27;s surface by the accumulation and cementation of fragments of earlier rocks, minerals, and organisms or as chemical precipitates and organic growths in water (sedimentation). This process causes clastic sediments (pieces of rock) or organic particles (detritus) to settle and accumulate, or for minerals to chemically precipitate (evaporite) from a solution. The particulate matter then undergoes compaction and cementation during at moderate temperatures and pressures (diagenesis). Before being deposited, sediments are formed by weathering or
+যদিও অধিকাংশ পণ্ডিত বিশ্বায়নের উৎপত্তি আধুনিক সময়ে হয়েছে বলে উল্লেখ করেছেন; তবে অনেকে এটি ইউরোপীয়দের সামুদ্রিক আবিষ্কারের মহান যুগের, অর্থাৎ নতুন পৃথিবীতে অভিযানের অনেক আগে এর ইতিহাসের সন্ধান করেন, কেউ কেউ আবার খ্রিষ্টপূর্ব তৃতীয় শতকের কথা বলে থাকেন। ব্যাপক মাত্রায় বিশ্বায়ন শুরু হয়েছিলো ১৮২০-এর দশকে। উনিশ শতকের শেষ এবং বিশ শতকের শুরুতে বিশ্ব অর্থনীতি ও সংস্কৃতির যোগসূত্র (connectivity) খুবই দ্রুততার সাথে | Though many scholars place the origins of globalization in modern times, others trace its history long before the European Age of Discovery and voyages to the New World, some even to the third millennium BC. Large - scale globalization began in the 1820s. In the late 19th century and early 20th century, the connectivity of the world&#x27;s economies and cultures grew very quickly. The term globalization is recent, only establishing its current meaning in the 1970s.
 
-### test_query35 · negative_test_query35_00007 · PARTIAL
+### test_query1371 · negative_test_query1371_00000 · PARTIAL
 
-Windows 185682 / 411781 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2467 passage 3
+Windows 201741 / 849005 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 12066 passage 6
 
-Exact sedimentary crust and shale proportions plus fossils
+Both describe rapid modern connectivity and the term&#x27;s 1970s meaning, while training adds proposed origins and 1820s expansion.
 
 Evaluation | Training
 ---|---
-পলি/পললসমূহ (সেডিমেন্ট) জমা হওয়ার পূর্বে, পলিসমূহ পাথরের ওয়েদারিং ও ভাঙ্গনের ফলে গঠিত হয় এবং পানি, বায়ু, বরফ, ও যথেষ্ট ঘনত্ববিশিষ্ট বরফ গ্ল্যাসিয়ার এর চলাচলের কারণে জমাট বাঁধার স্থানে গমন করে। আয়তনের দিক থেকে, ক্রাস্টের ৭.৯% তৈরি হয় পাললিক শিলা দ্বারা, ৮২% শতাংশ থাকে শ্লেটজাতীয় নরম শিলা এবং বাকি অংশ চুনাপাথর, বেলেপাথর ও এক প্রকার পাললিক শিলা আর্কোজ দ্বারা পূর্ণ থাকে। কিছু কিছু পাললিক শিলার ভেতরে ফসিল পাওয়া | to the place of deposition by water, wind, ice, mass movement or glaciers (agents of denudation). Mud rocks comprise 65% (mudstone, shale and siltstone); sandstones 20 to 25% and carbonate rocks 10 to 15% (limestone and dolostone). About 7.9% of the crust by volume is composed of sedimentary rocks, with 82% of those being shales, while the remainder consist of limestone (6%), sandstone and arkoses (12%). Sedimentary rocks often contain fossils. Sedimentary rocks form under the influence of gravity and typically are deposited in horizontal or near horizontal layers or strata and may be referred to as stratified rocks. A small fraction of sedimentary rocks deposited on steep slopes will show cross bedding where one layer stops abruptly along an interface where another layer eroded the first as it was laid atop the first. Metamorphic Metamorphic rocks are formed by subjecting any rock type—sedimentary rock, igneous rock or another older metamorphic rock—to different temperature and pressure conditions than those in which the original rock was formed. This process is called
+ুরুতে বিশ্ব অর্থনীতি ও সংস্কৃতির যোগসূত্র (connectivity) খুবই দ্রুততার সাথে বৃদ্ধি পায়। বিশ্বায়ন পরিভাষাটি সাম্প্রতিক, ১৯৭০-এর দশক থেকে এটি বর্তমান অর্থে ব্যবহার শুরু হয়েছে। | Though many scholars place the origins of globalization in modern times, others trace its history long before the European Age of Discovery and voyages to the New World, some even to the third millennium BC. Large - scale globalization began in the 1820s. In the late 19th century and early 20th century, the connectivity of the world&#x27;s economies and cultures grew very quickly. The term globalization is recent, only establishing its current meaning in the 1970s.
 
-### test_query35 · negative_test_query35_00007 · PARTIAL
+### test_query1371 · negative_test_query1371_00004 · PARTIAL
 
-Windows 185683 / 411781 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2467 passage 3
+Windows 201746 / 1314916 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 11141 passage 9
 
-Fossils and gravity-deposited near-horizontal strata match
+Both connect communications technology to an emerging global society, while training names McLuhan and evaluation details practical effects.
 
 Evaluation | Training
 ---|---
-আর্কোজ দ্বারা পূর্ণ থাকে। কিছু কিছু পাললিক শিলার ভেতরে ফসিল পাওয়া যায়। পাললিক শিলা গঠন হয় অভিকর্ষের প্রভাবে ও সাধারণত স্ট্রাটাম এর অনুভূমিক স্তরের কাছে জমাট বাঁধে। এদেরকে হয়ত এজন্যই কখনো কখনো স্ট্র‍্যাটিফাইড রক বলা হয়। | to the place of deposition by water, wind, ice, mass movement or glaciers (agents of denudation). Mud rocks comprise 65% (mudstone, shale and siltstone); sandstones 20 to 25% and carbonate rocks 10 to 15% (limestone and dolostone). About 7.9% of the crust by volume is composed of sedimentary rocks, with 82% of those being shales, while the remainder consist of limestone (6%), sandstone and arkoses (12%). Sedimentary rocks often contain fossils. Sedimentary rocks form under the influence of gravity and typically are deposited in horizontal or near horizontal layers or strata and may be referred to as stratified rocks. A small fraction of sedimentary rocks deposited on steep slopes will show cross bedding where one layer stops abruptly along an interface where another layer eroded the first as it was laid atop the first. Metamorphic Metamorphic rocks are formed by subjecting any rock type—sedimentary rock, igneous rock or another older metamorphic rock—to different temperature and pressure conditions than those in which the original rock was formed. This process is called
+বিশ্বগ্রাম: তথ্য ও যোগাযোগ প্রযুক্তির কল্যাণে সমগ্র পৃথিবীর মানুষ আজ একক সমাজে বাস করে। মুহূর্তের মধ্যেই একজন অন্যজনের খবর নিতে পারে, সাহায্য-সহযোগিতায় এগিয়ে আসতে পারে। সীমানা আজ যেন কোন বাধাই না। মানুষ এখন কোন একটি নির্দিষ্ট দেশের নাগরিক থেকে বিশ্বের নাগরিক হয়ে উঠছে। বিশ্বায়ন এর ফলেই এটা সম্ভব হয়ে উঠছে। | la lógica de las redes en todas las formas de organización. Resultado de dichos procesos ha sido la formación de un nuevo modelo de estructura social que tiende a generalizarse en todo el planeta. Atrás quedan intuiciones fantásticas como la que McLuhan imaginara en su Global Village. Lo que entonces era solamente un relato utópico, hoy pasa a ser un acontecimiento real, resultado de las tecnologías de la comunicación, que determinarán todavía más nuestro futuro.
 
-### test_query35 · negative_test_query35_00007 · PARTIAL
+### test_query1371 · negative_test_query1371_00004 · PARTIAL
 
-Windows 185682 / 411776 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2467 passage 0
+Windows 201746 / 1375100 · Qwen rank 5 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 27497 passage 4
 
-Weathering and ice wind water transport match
+Both describe rapid long-distance connection enabled by communications technology, while training lists devices and social caveats.
 
 Evaluation | Training
 ---|---
-পলি/পললসমূহ (সেডিমেন্ট) জমা হওয়ার পূর্বে, পলিসমূহ পাথরের ওয়েদারিং ও ভাঙ্গনের ফলে গঠিত হয় এবং পানি, বায়ু, বরফ, ও যথেষ্ট ঘনত্ববিশিষ্ট বরফ গ্ল্যাসিয়ার এর চলাচলের কারণে জমাট বাঁধার স্থানে গমন করে। আয়তনের দিক থেকে, ক্রাস্টের ৭.৯% তৈরি হয় পাললিক শিলা দ্বারা, ৮২% শতাংশ থাকে শ্লেটজাতীয় নরম শিলা এবং বাকি অংশ চুনাপাথর, বেলেপাথর ও এক প্রকার পাললিক শিলা আর্কোজ দ্বারা পূর্ণ থাকে। কিছু কিছু পাললিক শিলার ভেতরে ফসিল পাওয়া | culate matter then undergoes compaction and cementation during at moderate temperatures and pressures (diagenesis). Before being deposited, sediments are formed by weathering or earlier rocks by erosion in a source area, and then transported to the place of deposition by water, wind, ice, mass movement or glaciers (agents of denudation). Mud rocks comprise 65% (mudstone, shale and siltstone); sandstones 20 to 25% and carbonate rocks 10 to
+বিশ্বগ্রাম: তথ্য ও যোগাযোগ প্রযুক্তির কল্যাণে সমগ্র পৃথিবীর মানুষ আজ একক সমাজে বাস করে। মুহূর্তের মধ্যেই একজন অন্যজনের খবর নিতে পারে, সাহায্য-সহযোগিতায় এগিয়ে আসতে পারে। সীমানা আজ যেন কোন বাধাই না। মানুষ এখন কোন একটি নির্দিষ্ট দেশের নাগরিক থেকে বিশ্বের নাগরিক হয়ে উঠছে। বিশ্বায়ন এর ফলেই এটা সম্ভব হয়ে উঠছে। | Quando o blog faz aniversário, os autores e administradores sempre gostam de recompensar seus leitores… Estamos presenciando como nunca a conectividade com pessoas e informação. Esta é uma era onde a informação se espalha muito rápido, somente pelo simples fato de todas as tecnologias lançadas agora estarem conectadas a internet, sendo conhecida como geração das comunicações. Temos Smartphones, computadores desktops, notebooks, televisões, tablets, videogames, e as tecnologias mais novas como os relógios e óculos inteligentes. Praticamente tudo a nossa volta tem um meio de se conectar. Mas, o que isso tudo significa? Significa que agora todas essas informações estão circulando pela internet, havendo mais pessoas conectadas e no futuro, a tendência é que isso aumente cada vez mais. Desta forma, como isso nos impacta? Apesar da grande conectividade trazer grandes benefícios, como o de por exemplo, poder conversar com um amigo distante sem dificuldades, essa mesma conectividade pode nos impactar negativamente se não soubermos lidar com essa nova realidade. A
 
-### test_query35 · negative_test_query35_00007 · PARTIAL
+### test_query1373 · negative_test_query1373_00000 · PARTIAL
 
-Windows 185682 / 819462 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 3029 passage 14
+Windows 201766 / 859861 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 2484 passage 13
 
-Weathered sediments transported by matching natural agents
+Both describe forelimb-to-wing evolution and wingless moas, while training adds elephant birds, swimming and Darwin&#x27;s finches.
 
 Evaluation | Training
 ---|---
-পলি/পললসমূহ (সেডিমেন্ট) জমা হওয়ার পূর্বে, পলিসমূহ পাথরের ওয়েদারিং ও ভাঙ্গনের ফলে গঠিত হয় এবং পানি, বায়ু, বরফ, ও যথেষ্ট ঘনত্ববিশিষ্ট বরফ গ্ল্যাসিয়ার এর চলাচলের কারণে জমাট বাঁধার স্থানে গমন করে। আয়তনের দিক থেকে, ক্রাস্টের ৭.৯% তৈরি হয় পাললিক শিলা দ্বারা, ৮২% শতাংশ থাকে শ্লেটজাতীয় নরম শিলা এবং বাকি অংশ চুনাপাথর, বেলেপাথর ও এক প্রকার পাললিক শিলা আর্কোজ দ্বারা পূর্ণ থাকে। কিছু কিছু পাললিক শিলার ভেতরে ফসিল পাওয়া | Sedimentary rocks are types of rock that are formed by the deposition and subsequent cementation of that material at the Earth&#x27;s surface and within bodies of water. Sedimentation is the collective name for processes that cause mineral or organic particles (detritus) to settle in place. The particles that form a sedimentary rock by accumulating are called sediment. Before being deposited, the sediment was formed by weathering and erosion from the source area, and then transported to the place of deposition by water, wind, ice, mass movement or glaciers, which are called agents of denudation. Sedimentation may also occur as minerals precipitate from water solution or shells of aquatic creatures settle out of suspension.
+মাছ, উভচর, সরীসৃপ এবং স্তন্যপায়ীদের মত পাখিরাও মেরুদণ্ডী প্রাণী। আধুনিক যুগের পাখিদের প্রধান বৈশিষ্ট্য হচ্ছে- পালক, দন্তবিহীন চঞ্চু, শক্ত খোলকবিশিষ্ট ডিম যার সাহায্যে এরা এদের বংশধর রেখে যায়, চার প্রকোষ্ঠ বিশিষ্ট হৃৎপিণ্ড, উচ্চ কোষীয় জৈব-রাসায়নিক হার, হালকা কিন্তু মজবুত হাড় ইত্যাদি। সব পাখিরই ডানা আছে, একমাত্র ব্যতিক্রম অধুনালুপ্ত নিউজিল্যান্ডের মোয়া। সামনের উপাঙ্গ বিবর্তিত হয়ে আসলে ডানার রূপ লাভ | Birds have wings which are more or less developed depending on the species; the only known groups without wings are the extinct moas and elephant birds. Wings, which evolved from forelimbs, give most birds the ability to fly, although further speciation has led to some flightless birds, including ratites, penguins, and diverse endemic island species of birds. The digestive and respiratory systems of birds are also uniquely adapted for flight. Some bird species of aquatic environments, particularly the aforementioned flightless penguins, and also members of the duck family, have also evolved for swimming. Birds, specifically Darwin&#x27;s finches, played an important part in the inception of Darwin&#x27;s theory of evolution by natural selection.
 
-### test_query352 · negative_test_query352_00001 · SAME
+### test_query1373 · negative_test_query1373_00000 · PARTIAL
 
-Windows 189460 / 559859 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 14129 passage 7
+Windows 201767 / 859861 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 2484 passage 13
 
-Singel horseshoe, seaport, Venice comparison, islands and bridges
+Both cover bird wings, flightless descendants and penguins, while differing on anatomical systems and adding distinct context.
 
 Evaluation | Training
 ---|---
-মধ্যযুগের আমস্টারডাম একটি ঘাট দ্বারা বেষ্টিত ছিল, যা সিঙ্গেল নামে পরিচিত; বর্তমানে এই ঘাটটি শহরের ভিতরে একটি আংটি আকৃতির গঠন তৈরি করে এবং শহরেরে সিটি সেন্টারকে একটি অশ্বখুর আকৃতি প্রদান করে। এছাড়াও শহরে রয়েছে একটি সমুদ্র বন্দর। কোন কোন ভৌগোলিক এই শহরকে ভেনিসের সাথে তুলনা করেন শহর জুড়ে ছড়িয়ে থাকা ১২০০ সেতু দ্বারা যুক্ত হওয়া ৯০টি দ্বীপের কারণে | surrounded by a moat, called the Singel, which now forms the innermost ring in the city, and makes the city centre a horseshoe shape. The city is also served by a seaport. It has been compared with Venice, due to its division into approximately 90 islands, which are linked by more than 1,200 bridges. Climate Amsterdam has an oceanic climate (Köppen
+উজিল্যান্ডের মোয়া। সামনের উপাঙ্গ বিবর্তিত হয়ে আসলে ডানার রূপ লাভ করেছে। প্রায় সব পাখি উড়তে পারে এবং উড্ডয়নে অক্ষম পাখিগুলিও (যেমন উটপাখি, পেঙ্গুইন) উড়তে সক্ষম পূর্বপুরুষের বিবর্তনের ফসল। উড়তে অক্ষম পাখিদের বেশিরভাগই কতিপয় দ্বীপের স্থানিক বাসিন্দা। পাখিদের পরিপাক ও রেচন প্রক্রিয়া তাদের সহজভাবে ওড়ার জন্য অনুকূল এবং অন্য সব প্রাণীদের থেকে একেবারেই আলাদা। পাখিদের মধ্যে কয়েকটি প্রজাতি, বিশেষত কাক ও | Birds have wings which are more or less developed depending on the species; the only known groups without wings are the extinct moas and elephant birds. Wings, which evolved from forelimbs, give most birds the ability to fly, although further speciation has led to some flightless birds, including ratites, penguins, and diverse endemic island species of birds. The digestive and respiratory systems of birds are also uniquely adapted for flight. Some bird species of aquatic environments, particularly the aforementioned flightless penguins, and also members of the duck family, have also evolved for swimming. Birds, specifically Darwin&#x27;s finches, played an important part in the inception of Darwin&#x27;s theory of evolution by natural selection.
 
-### test_query352 · negative_test_query352_00001 · DIFFERENT
+### test_query1373 · negative_test_query1373_00000 · PARTIAL
 
-Windows 189460 / 559858 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14129 passage 7
+Windows 201768 / 399929 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2008 passage 15
 
-Singel and seaport amid wider Amsterdam geography
+Both describe corvid and parrot intelligence, tool use and shared knowledge, while training adds swimming and Darwin&#x27;s finches.
 
 Evaluation | Training
 ---|---
-মধ্যযুগের আমস্টারডাম একটি ঘাট দ্বারা বেষ্টিত ছিল, যা সিঙ্গেল নামে পরিচিত; বর্তমানে এই ঘাটটি শহরের ভিতরে একটি আংটি আকৃতির গঠন তৈরি করে এবং শহরেরে সিটি সেন্টারকে একটি অশ্বখুর আকৃতি প্রদান করে। এছাড়াও শহরে রয়েছে একটি সমুদ্র বন্দর। কোন কোন ভৌগোলিক এই শহরকে ভেনিসের সাথে তুলনা করেন শহর জুড়ে ছড়িয়ে থাকা ১২০০ সেতু দ্বারা যুক্ত হওয়া ৯০টি দ্বীপের কারণে | Geography Amsterdam is located in the western Netherlands, in the province of North Holland. The river Amstel terminates in the city centre and connects to a large number of canals that eventually terminate in the IJ. Amsterdam is situated 2 m below sea level. The surrounding land is flat as it is formed of large polders. A man made forest, Amsterdamse Bos, is situated southwest. Amsterdam is connected to the North Sea through the long North Sea Canal. Amsterdam is intensely urbanised, as is the Amsterdam Metropolitan Area surrounding the city. Comprising of land, the city proper has 4,457 inhabitants per km2 and 2,275 houses per km2. Parks and nature reserves make up 12% of Amsterdam&#x27;s land area. Canals Amsterdam is home to more than 100 km of canals, most of which are navigable by boat. The three main canals are Prinsengracht, Herengracht and Keizersgracht. In the Middle Ages, Amsterdam was surrounded by a moat, called the Singel, which now forms the innermost ring in the city, and makes the city centre a horseshoe shape. The city is also served by a seaport. It has
+ের থেকে একেবারেই আলাদা। পাখিদের মধ্যে কয়েকটি প্রজাতি, বিশেষত কাক ও টিয়ার কয়েকটি প্রজাতি, প্রাণিজগতে সর্বাপেক্ষা বুদ্ধিমান প্রাণীদের মধ্যে অন্যতম। কয়েক প্রজাতির পাখি ছোটখাটো হাতিয়ার বানানো ও তা ব্যবহারের কৌশল রপ্ত করেছে। কিছু কিছু সামাজিক পাখির মধ্যে প্রজন্মের পর প্রজন্ম তাদের জীবনধারণের জন্য প্রয়োজনীয় জ্ঞান সঞ্চালন করে যেতে দেখা যায়। | tory systems of birds are also uniquely adapted for flight. Some bird species of aquatic environments, particularly the aforementioned flightless penguins, and also members of the duck family, have also evolved for swimming. Birds, specifically Darwin&#x27;s finches, played an important part in the inception of Darwin&#x27;s theory of evolution by natural selection. Some birds, especially corvids and parrots, are among the most intelligent animals; several bird species make and use tools, and many social species pass on knowledge across generations, which is considered a form of culture. Many species annually migrate

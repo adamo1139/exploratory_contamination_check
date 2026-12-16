@@ -2,1502 +2,1502 @@
 
 [Review summary](README.md)
 
-### test_query83 · negative_test_query83_00003 · PARTIAL
+### test_query475 · negative_test_query475_00001 · PARTIAL
 
-Windows 186341 / 479432 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 710 passage 14
+Windows 191056 / 538133 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12691 passage 10
 
-Accidental discovery, Allied adoption and shared 1945 Nobel
+Hemoglobin transports oxygen, mature erythrocytes lack nuclei
 
 Evaluation | Training
 ---|---
-দ্বিতীয় বিশ্বযুদ্ধের সময় মিত্র বাহিনীর সৈন্যদের ক্ষত সারাতে প্রথম পেনিসিলিনের ব্যাপক চাহিদা সৃষ্টি হয়। ব্রিটেন, আমেরিকার বিজ্ঞানীদের সম্মিলিত প্রচেষ্টায়, ফ্লেমিং এর সেই ভুলের কারণে পাওয়া ছাতা এক &quot;যাদু ঔষধ&quot; তৈরে করতে থাকে যা অসংখ্য জীবন বাঁচায়। ১৯৪৫ সালে ফ্লেমিং, আর্নেস্ট চেইন, ও ফ্লোরে চিকিৎসাবিজ্ঞানে তাদের অবদানের জন্য নোবেল পুরস্কার (Nobel Prize) লাভ করেন। | Ernst Chain, Howard Florey and Edward Abraham succeeded in purifying the first penicillin, penicillin G, in 1942, but it did not become widely available outside the Allied military before 1945. Later, Norman Heatley developed the back extraction technique for efficiently purifying penicillin in bulk. The chemical structure of penicillin was first proposed by Abraham in 1942 and then later confirmed by Dorothy Crowfoot Hodgkin in 1945. Purified penicillin displayed potent antibacterial activity against a wide range of bacteria and had low toxicity in humans. Furthermore, its activity was not inhibited by biological constituents such as pus, unlike the synthetic sulfonamides. (see below) The development of penicillin led to renewed interest in the search for antibiotic compounds with similar efficacy and safety. For their successful development of penicillin, which Fleming had accidentally discovered but could not develop himself, as a therapeutic drug, Chain and Florey shared the 1945 Nobel Prize in Medicine with Fleming.
+৪৭ থেকে ৬১ লাখ (পুরুষ), ৪২ থেকে ৫৪ লাখ (মহিলা) লোহিত রক্তকণিকা: লোহিত রক্তকণিকায় হিমোগ্লোবিন থাকে যা অক্সিজেন পরিবহণের কাজ করে। স্তন্যপায়ীদের ক্ষেত্রে পরিপক্ক লোহিত রক্তকণিকায় নিউক্লিয়াস ও অঙ্গাণুসমূহ থাকে না। লোহিত রক্তকণিকাসমূহে ( অন্তর্ঝিল্লীয় বাহিকা কোষ ও অন্যান্য কোষসহ) বিশেষ ধরনের গ্লাইকোপ্রোটিন থাকে যা দ্বারা রক্তের গ্রুপ নির্ণীত হয়। রক্তের যে আনুপাতিক অংশ লোহিত রক্তকণিকা দখল করে থাকে তাকে | Red blood cells (RBCs), also called erythrocytes, are the most common type of blood cell and the vertebrate organism&#x27;s principal means of delivering oxygen (O2) to the body tissues—via blood flow through the circulatory system. RBCs take up oxygen in the lungs or gills and release it into tissues while squeezing through the body&#x27;s capillaries. The cytoplasm of erythrocytes is rich in hemoglobin, an iron-containing biomolecule that can bind oxygen and is responsible for the red color of the cells. The cell membrane is composed of proteins and lipids, and this structure provides properties essential for physiological cell function such as deformability and stability while traversing the circulatory system and specifically the capillary network. In humans, mature red blood cells are flexible and oval biconcave disks. They lack a cell nucleus and most organelles, in order to accommodate maximum space for hemoglobin; they can be viewed as sacks of hemoglobin, with a plasma membrane as the sack. Approximately 2.4 million new erythrocytes are produced per second in human adults. The
 
-### test_query83 · negative_test_query83_00003 · PARTIAL
+### test_query475 · negative_test_query475_00001 · PARTIAL
 
-Windows 186341 / 527543 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12026 passage 3
+Windows 191058 / 538135 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12691 passage 11
 
-Fleming accidental discovery and three 1945 Nobel recipients
+Red cell diameters, thickness, volume and female count
 
 Evaluation | Training
 ---|---
-দ্বিতীয় বিশ্বযুদ্ধের সময় মিত্র বাহিনীর সৈন্যদের ক্ষত সারাতে প্রথম পেনিসিলিনের ব্যাপক চাহিদা সৃষ্টি হয়। ব্রিটেন, আমেরিকার বিজ্ঞানীদের সম্মিলিত প্রচেষ্টায়, ফ্লেমিং এর সেই ভুলের কারণে পাওয়া ছাতা এক &quot;যাদু ঔষধ&quot; তৈরে করতে থাকে যা অসংখ্য জীবন বাঁচায়। ১৯৪৫ সালে ফ্লেমিং, আর্নেস্ট চেইন, ও ফ্লোরে চিকিৎসাবিজ্ঞানে তাদের অবদানের জন্য নোবেল পুরস্কার (Nobel Prize) লাভ করেন। | ntibiotic compounds with similar efficacy and safety. For their successful development of penicillin, which Fleming had accidentally discovered but could not develop himself, as a therapeutic drug, Ernst Chain and Howard Florey shared the 1945 Nobel Prize in Medicine with Fleming. Florey credited Dubos with pioneering the approach of deliberately and systematically searching for antibacterial compounds, which had led to the discovery of gramicidin and had revived Florey&#x27;s research in penicillin. Etymology The term antibiotic was first used in 1942 by Selman Waksman and his collaborators in journal articles to describe
+ভাবিক গড় ব্যাস ৭.৮ মাইক্রোমিটার এবং সবচেয়ে পুরু অংশে এর পুরুত্ব ২.৫ মাইক্রোমিটার ও কেন্দ্রে ১ মাইক্রোমিটার বা এর চেয়েও কম।লোহিত রক্তকণিকার গড় আয়তন ৯০ থেকে ৯৫ ঘন মাইক্রোমিটার। স্তন্যপায়ীদের ক্ষেত্রে সংবহনতন্ত্রে প্রবেশের পূর্বেই এদের নিউক্লিয়াস বিলুপ্ত হয়ে যায়। মানবদেহের সংবহনতন্ত্রে এরা গড়ে ১২০ দিন টিকে থাকে। পুরুষের ক্ষেত্রে গড়ে প্রতি মাইক্রোলিটার রক্তে ৫৪ লাখ ও মহিলাদের ক্ষেত্রে ৪৮ লাখ লোহিত | ux formation, and it occurs more often if the levels of certain serum proteins are elevated, as for instance during inflammation. The spleen acts as a reservoir of red blood cells, but this effect is somewhat limited in humans. In some other mammals such as dogs and horses, the spleen sequesters large numbers of red blood cells which are dumped into the blood during times of exertion stress, yielding a higher oxygen transport capacity. Human erythrocytes A typical human erythrocyte has a disk diameter of approximately 6.2–8.2 µm and a thickness at the thickest point of 2–2.5 µm and a minimum thickness in the centre of 0.8–1 µm, being much smaller than most other human cells. These cells have an average volume of about 90 fL with a surface of about 136 μm2, and can swell up to a sphere shape containing 150 fL, without membrane distension. Adult humans have roughly 20–30 × 1012 (20–30 trillion) red blood cells at any given time, comprising approximately 70% of the total human body cell number. Women have about 4 to 5 million erythrocytes per microliter (cubic
 
-### test_query83 · negative_test_query83_00003 · PARTIAL
+### test_query475 · negative_test_query475_00001 · PARTIAL
 
-Windows 186341 / 1580857 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 18323 passage 0
+Windows 191057 / 858728 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 2074 passage 12
 
-Fleming Chain Florey share 1945 Nobel for penicillin
+Hematocrit is erythrocyte volume fraction about 45%
 
 Evaluation | Training
 ---|---
-দ্বিতীয় বিশ্বযুদ্ধের সময় মিত্র বাহিনীর সৈন্যদের ক্ষত সারাতে প্রথম পেনিসিলিনের ব্যাপক চাহিদা সৃষ্টি হয়। ব্রিটেন, আমেরিকার বিজ্ঞানীদের সম্মিলিত প্রচেষ্টায়, ফ্লেমিং এর সেই ভুলের কারণে পাওয়া ছাতা এক &quot;যাদু ঔষধ&quot; তৈরে করতে থাকে যা অসংখ্য জীবন বাঁচায়। ১৯৪৫ সালে ফ্লেমিং, আর্নেস্ট চেইন, ও ফ্লোরে চিকিৎসাবিজ্ঞানে তাদের অবদানের জন্য নোবেল পুরস্কার (Nobel Prize) লাভ করেন। | Sir Alexander Fleming (6 August 1881 – 11 March 1955) was a Scottish physician and microbiologist, best known for discovering the world&#x27;s first broadly effective antibiotic substance, which he named penicillin. His discovery in 1928 of what was later named benzylpenicillin (or penicillin G) from the mould Penicillium rubens has been described as the &quot;single greatest victory ever achieved over disease&quot;. For this discovery, he shared the Nobel Prize in Physiology or Medicine in 1945 with Howard Florey and Ernst Boris Chain.
+র্ণীত হয়। রক্তের যে আনুপাতিক অংশ লোহিত রক্তকণিকা দখল করে থাকে তাকে হিমাটোক্রিট বা রক্ত বিকেন্দ্রক বলে এবং স্বাভাবিক অবস্থায় এটি প্রায় ৪৫%। মানব দেহের সমস্ত লোহিত রক্তকণিকার সমন্বিত উপরিতলের ক্ষেত্রফল দেহের বাহ্যিক ক্ষেত্রফলের চেয়ে প্রায় ২০০০ গুণ বেশি হবে।লোহিত রক্তকণিকা দেখতে দ্বি-অবতল চাকতির মতো যা অস্থি মজ্জাতে তৈরি হয়।এর স্বাভাবিক গড় ব্যাস ৭.৮ মাইক্রোমিটার এবং সবচেয়ে পুরু অংশে এর পুরুত্ব ২.৫ | Together, these three kinds of blood cells add up to a total 45% of the blood tissue by volume, with the remaining 55% of the volume composed of plasma, the liquid component of blood. The volume percentage of red blood cells in the blood (hematocrit) is measured by centrifuge or flow cytometry and is 45% of cells to total volume in males and 45% in females.
 
-### test_query83 · negative_test_query83_00004 · PARTIAL
+### test_query475 · negative_test_query475_00001 · PARTIAL
 
-Windows 186342 / 594752 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16563 passage 3
+Windows 191056 / 1042761 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 7417 passage 2
 
-Penicillin kills by blocking cell wall peptidoglycan synthesis
+Female count 4.2–5.4 million, hemoglobin carries oxygen
 
 Evaluation | Training
 ---|---
-ব্যাক্টেরিয়ার কোষপ্রাচীরের (Cell Wall) পেপ্টাইডোগ্লাইকেন (Peptidoglycan)সংশ্লেষণ বন্ধ করে দেয়: বিটা-ল্যাক্টাম (beta-lactam) অ্যান্টিবায়োটিক (যেমনঃ পেনিসিলিন) কোষ প্রাচীরের পেপ্টাইডোগ্লাইকেন সংশ্লেষন বন্ধ করে দেয়। দৃঢ়ঃ পেপ্টাইডোগ্লাইকেন স্তরের অভাবে কোষ সাধারণত পানি শোষনের মাধ্যমে মরে যায়। তাছাড়া ব্যাকটেরিয়ার কোষ প্রাচীর কিছু উৎসেচক (enzyme) ধারণ করে যারা পেপ্টাইডোগ্লাইকেনের স্তরকে ভাঙে, যার ফলে নতুন পেপ্টাইডোগ্লাইকেন | in older sources), which is made from polysaccharide chains cross-linked by peptides containing D-amino acids. Bacterial cell walls are different from the cell walls of plants and fungi, which are made of cellulose and chitin, respectively. The cell wall of bacteria is also distinct from that of Archaea, which do not contain peptidoglycan. The cell wall is essential to the survival of many bacteria, and the antibiotic penicillin is able to kill bacteria by inhibiting a step in the synthesis of peptidoglycan. There are broadly speaking two different types of cell wall in bacteria, a thick one in the gram-positives and a thinner one in the gram-negatives. The names originate from the reaction of cells to the Gram stain, a test long-employed for the classification of bacterial species. Gram-positive bacteria possess a thick cell wall containing many layers of peptidoglycan and teichoic acids. In contrast, gram-negative bacteria have a relatively thin cell wall consisting of a few layers of peptidoglycan surrounded by a second lipid membrane containing lipopolysaccharides and
+৪৭ থেকে ৬১ লাখ (পুরুষ), ৪২ থেকে ৫৪ লাখ (মহিলা) লোহিত রক্তকণিকা: লোহিত রক্তকণিকায় হিমোগ্লোবিন থাকে যা অক্সিজেন পরিবহণের কাজ করে। স্তন্যপায়ীদের ক্ষেত্রে পরিপক্ক লোহিত রক্তকণিকায় নিউক্লিয়াস ও অঙ্গাণুসমূহ থাকে না। লোহিত রক্তকণিকাসমূহে ( অন্তর্ঝিল্লীয় বাহিকা কোষ ও অন্যান্য কোষসহ) বিশেষ ধরনের গ্লাইকোপ্রোটিন থাকে যা দ্বারা রক্তের গ্রুপ নির্ণীত হয়। রক্তের যে আনুপাতিক অংশ লোহিত রক্তকণিকা দখল করে থাকে তাকে | W składzie krwi wyróżniamy krwinki czerwone i białe, płytki krwi oraz płynne osocze. Najwięcej jest erytrocytów (krwinki czerwone, czerwone ciałka krwi), które mają barwę uzależnioną od zawartej w nich hemoglobiny – substancji, która potrafi wiązać i oddawać tlen w odpowiednim momencie. Drugim ważnym elementem krwi są leukocyty (krwinki białe, białe ciałka krwi), które bronią przed bakteriami, wirusami, pierwotniakami itp. Trzecią ważną grupą są płytki krwi (trombocyty) – komórki, które potrafią we właściwym momencie łączyć się ze sobą i tworzyć skrzep uniemożliwiający wypływ krwi z uszkodzonego naczynia. Czerwone ciałka krwi (E, RBC) Norma dla kobiet: 4,2–5,4 mln/mikrolitr, w ciąży: 3,5–4,5 mln/mikrolitr Zwiększenie liczby erytrocytów zdarza się rzadko (występuje np. u osób przebywających wysoko w górach), zaś wynik poniżej normy może być spowodowany utratą krwi, niedoborem witaminy B12, kwa-su foliowego albo żelaza. Uwaga: obniżenie liczby czerwonych krwinek w czasie ciąży jest zjawiskiem fizjologicznym.
 
-### test_query83 · negative_test_query83_00004 · PARTIAL
+### test_query475 · negative_test_query475_00002 · PARTIAL
 
-Windows 186344 / 1560741 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 15034 passage 2
+Windows 191060 / 1555558 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 14232 passage 11
 
-Wall-less Mycoplasma intrinsically unaffected by penicillin
+Neutrophils are most abundant white blood granulocytes
 
 Evaluation | Training
 ---|---
-েপটিডোগ্লাইকেন স্তর ভাঙতে থাকে। যে সকল ব্যাক্টেরিয়ার কোষ প্রাচীর নেই, তাদের উপর এই জাতীয় আন্টিবায়োটিক কাজ করতে পারে না। মাইকোপ্লাজমা (Mycoplasma নামক ব্যাক্টেরিয়ার কোষ প্রাচীর পেপ্টাইডোগ্লাইকেন স্তর নেই, ফলে তা পেনিসিলিন-রোধী (Penicillin resistant-পেনিসিলিন রেজিস্ট্যান্ট)। | Mycoplasma agalactiae is a species of bacteria in the genus Mycoplasma. This genus of bacteria lacks a cell wall around their cell membrane. Without a cell wall, they are unaffected by many common antibiotics such as penicillin or other beta-lactam antibiotics that target cell wall synthesis. Mycoplasma are the smallest bacterial cells yet discovered, can survive without oxygen and are typically about 0.1–0.3 µm in diameter.
+৪,০০০–১১,০০০ শ্বেতকণিকা: এদের মধ্যে দানাদার কোষের (পলিমরফোনিউক্লিয়ার লিউকোসাইট বা বহুরূপী শ্বেতকণিকা) সংখ্যা সবচেয়ে বেশি। তরুণ দানাদার কোষের অশ্বখুরাকৃতির নিউক্লিয়াস রয়েছে এবং কোষগুলো বয়ঃপ্রাপ্ত হলে নিউক্লিয়াসটি বহুদলাবিশিষ্ট হয়ে যায়।এদের অধিকাংশই নিউট্রোফিলিক বা নিরাকর্ষী দানা (নিউট্রোফিল) ধারণ করে, কিন্তু কিছু কোষ এমন দানাদার পদার্থ ধারণ করে যা অম্লীয় রং দিয়ে রঞ্জিত হয় (ইওসিনোফিল), কিছু কোষে | Neutrophils (also known as neutrocytes, heterophils or polymorphonuclear leukocytes) are a type of white blood cell. More specifically, they form the most abundant type of granulocytes and make up 40% to 70% of all white blood cells in humans. They form an essential part of the innate immune system, with their functions varying in different animals.
 
-### test_query83 · negative_test_query83_00004 · PARTIAL
+### test_query475 · negative_test_query475_00002 · PARTIAL
 
-Windows 186342 / 1547855 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 13047 passage 1
+Windows 191061 / 1372484 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 26697 passage 0
 
-Beta-lactams target enzymes essential for wall synthesis
+Leukocyte types include basophils, eosinophils, lymphocytes and monocytes
 
 Evaluation | Training
 ---|---
-ব্যাক্টেরিয়ার কোষপ্রাচীরের (Cell Wall) পেপ্টাইডোগ্লাইকেন (Peptidoglycan)সংশ্লেষণ বন্ধ করে দেয়: বিটা-ল্যাক্টাম (beta-lactam) অ্যান্টিবায়োটিক (যেমনঃ পেনিসিলিন) কোষ প্রাচীরের পেপ্টাইডোগ্লাইকেন সংশ্লেষন বন্ধ করে দেয়। দৃঢ়ঃ পেপ্টাইডোগ্লাইকেন স্তরের অভাবে কোষ সাধারণত পানি শোষনের মাধ্যমে মরে যায়। তাছাড়া ব্যাকটেরিয়ার কোষ প্রাচীর কিছু উৎসেচক (enzyme) ধারণ করে যারা পেপ্টাইডোগ্লাইকেনের স্তরকে ভাঙে, যার ফলে নতুন পেপ্টাইডোগ্লাইকেন | Penicillin-binding proteins (PBPs) are a group of proteins that are characterized by their affinity for and binding of penicillin. They are a normal constituent of many bacteria; the name just reflects the way by which the protein was discovered. All β-lactam antibiotics (except for tabtoxinine-β-lactam, which inhibits glutamine synthetase) bind to PBPs, which are essential for bacterial cell wall synthesis. PBPs are members of a subgroup of enzymes called transpeptidases. Specifically, PBPs are DD-transpeptidases.
+পদার্থ ধারণ করে যা অম্লীয় রং দিয়ে রঞ্জিত হয় (ইওসিনোফিল), কিছু কোষে বেসোফিলিক বা ক্ষারাকর্ষী দানা বিদ্যমান (বেসোফিল)।অন্য যে দুই ধরনের কোষ স্বাভাবিকভাবে প্রান্তীয় রক্তে পাওয়া যায় তা হলো লিম্ফোসাইট, যার নিউক্লিয়াস বড়ো ও গোলাকার এবং অত্যল্প সাইটোপ্লাজম, এবং মনোসাইট, যার প্রচুর অদানাদার সাইটোপ্লাজম ও বৃক্ক-আকৃতির নিউক্লিয়াস রয়েছে। এই কোষগুলো একসাথে কাজ করে দেহকে অর্বুদ বা টিউমার ও ভাইরাস, ব্যাকটেরিয়া | ßen Blutkörperchen. Diese Zellen reagieren auf alle Arten von Infektionen, Viren, Krebs und anderen Bedrohungen für das Wohlbefinden Ihres Körpers. Weiße Blutkörperchen (auch Leukozyten genannt) gibt es in fünf Hauptsorten: - Basophile, die Histamin und andere Chemikalien freisetzen, um die Durchblutung eines Infektionsbereichs oder einer anderen Immunantwort zu fördern - Eosinophile, Zellen, die starke Chemikalien freisetzen, die dazu dienen, Asthma- und Allergieanfälle schnell zu vermitteln - Lymphozyten, die Antikörper produzieren, die Bakterien und Viren angreifen und sogar Krebszellen zerstören - Monozyten, eine Art riesige Killerzelle, die ihr Ziel verschlingt, es verdaut und dann alle verbleibenden Zelltrümmer beseitigt - Neutrophile, eine „Ersthelfer“-Zelle, die zu einer potenziellen Infektionsstelle gelangt und Bakterien abtötet, indem sie diese entweder verschlingt oder Chemikalien freisetzt, die sie zerstören 2. Eine „normale“WBC-Zahl variiert je nach Alter und Geschlecht Im Labor werden weiße Blutkörperchen anhand der Gesamtzahl pro Mikroliter
 
-### test_query83 · negative_test_query83_00004 · PARTIAL
+### test_query475 · negative_test_query475_00004 · PARTIAL
 
-Windows 186342 / 1081195 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 10462 passage 6
+Windows 191066 / 417727 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2735 passage 2
 
-Beta-lactams inhibit wall synthesis and activate autolytic enzymes
+Blood pH slightly basic, acidosis below 7.35
 
 Evaluation | Training
 ---|---
-ব্যাক্টেরিয়ার কোষপ্রাচীরের (Cell Wall) পেপ্টাইডোগ্লাইকেন (Peptidoglycan)সংশ্লেষণ বন্ধ করে দেয়: বিটা-ল্যাক্টাম (beta-lactam) অ্যান্টিবায়োটিক (যেমনঃ পেনিসিলিন) কোষ প্রাচীরের পেপ্টাইডোগ্লাইকেন সংশ্লেষন বন্ধ করে দেয়। দৃঢ়ঃ পেপ্টাইডোগ্লাইকেন স্তরের অভাবে কোষ সাধারণত পানি শোষনের মাধ্যমে মরে যায়। তাছাড়া ব্যাকটেরিয়ার কোষ প্রাচীর কিছু উৎসেচক (enzyme) ধারণ করে যারা পেপ্টাইডোগ্লাইকেনের স্তরকে ভাঙে, যার ফলে নতুন পেপ্টাইডোগ্লাইকেন | Penicyliny – kiedy są skuteczne? Penicyliny są dużą i szeroko stosowaną grupą antybiotyków β-laktamowych, czyli zawierających w swojej cząsteczce 4-członowy pierścień β-laktamowy. Odkrycie benzylopenicyliny z hodowli Penicillinum notatum przez szkockiego bakteriologa Alexandra Fleminga w 1928 roku dało początek antybiotykoterapii. Od lat 50. ubiegłego wieku uzyskiwane są także antybiotyki półsyntetyczne, co jest możliwe dzięki wyizolowaniu kwasu 6-aminopenicylinowego – podstawowego składnika budowy penicylin. Mechanizm działania tej grupy leków jest taki sam jak wszystkich β-laktamów – hamowanie syntezy ściany komórkowej bakterii przez blokowanie enzymów niezbędnych do tego procesu (głównie transpeptydazy) i aktywację enzymów autolitycznych. AKTYWNOŚĆ PRZECIWBAKTERYJNA Zakres działania przeciwbakteryjnego jest różny dla poszczególnych grup penicylin. Penicyliny naturalne cechują się dość wąskim spektrum działania, gdyż obejmuje ono przede wszystkim bakterie Gram-dodatnie. Jednak penicyliny należące do pozostałych grup mogą
+রক্তের pH কিছুটা ক্ষারীয় এবং খুব কঠোরভাবে ৭.৩৫ থেকে ৭.৪৫ সীমার মধ্যে নিয়ন্ত্রিত রাখা হয়। রক্তে বহিঃস্থ কোষীয় তরলের pH ৭.৩৫-এর নিচে হলে তা খুবই অম্লীয় এবং ৭.৪৫-এর উপরে উঠলে তা খুবই ক্ষারীয়। pH ৬.৯-এর নিচে নামলে বা ৭.৮-এর উপরে উঠলে তা সাধারণত প্রাণঘাতী। রক্তের pH, অক্সিজেনের আংশিক চাপ (pO2), কার্বন ডাই-অক্সাইডের আংশিক চাপ (pCO2) এবং বাইকার্বনেট (HCO3−) মাত্রা দেহের সাম্যাবস্থা কৌশলের মাধ্যমে খুব সতর্কতার সাথে নিয়ন্ত্রিত হয় এবং | pH: pHF = − log [H+]F pHT − log ( [H+]F + [HSO4−] ) − log [H+]T pHSWS − log ( [H+]F + [HSO4−] + [HF] ) − log [H+]SWS In practical terms, the three seawater pH scales differ in their values by up to 0.12 pH units, differences that are much larger than the accuracy of pH measurements typically required, in particular, in relation to the ocean&#x27;s carbonate system. Since it omits consideration of sulfate and fluoride ions, the free scale is significantly different from both the total and seawater scales. Because of the relative unimportance of the fluoride ion, the total and seawater scales differ only very slightly. Living systems The pH of different cellular compartments, body fluids, and organs is usually tightly regulated in a process called acid-base homeostasis. The most common disorder in acid-base homeostasis is acidosis, which means an acid overload in the body, generally defined by pH falling below 7.35. Alkalosis is the opposite condition, with blood pH being excessively high. The pH of blood is usually slightly basic with a value of pH 7.365. This
 
-### test_query831 · negative_test_query831_00000 · PARTIAL
+### test_query475 · negative_test_query475_00004 · PARTIAL
 
-Windows 195407 / 1548140 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 13096 passage 4
+Windows 191066 / 417728 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2735 passage 2
 
-Plant exudates inhibit other species&#x27; seed germination
+Slightly basic blood, acidosis and alkalosis thresholds
 
 Evaluation | Training
 ---|---
-উভক্ষতি () হচ্ছে কোনো গাছ বা গছের প্রজাতি থেকে এমন কিছু রসায়ন নির্গত হওয়া যার কারণে অন্য গাছ অঙ্কুরিত না হওয়া বা অঙ্কুরিত হলেও বাঁচতে না পারার প্রক্রিয়া।এই প্রক্রিয়াটাকে বলা হয়উভক্ষতি বা অ্যালিলোপ্যাথি যার অর্থ পারস্পরিক কষ্টভোগ বা মিচুয়াল সাফারিং। | Allelopathic effects of exudates from R. cathartica leaf litter, roots, bark, leaves and fruit may reduce germination of other plant species in the soil. Soils in buckthorn-dominated areas are higher in nitrogen and carbon than normal soils, which speeds up decomposition rates of leaf litter. This can result in bare patches of soil being formed and R. cathartica performs well in such disturbed habitats, so this may be adaptive for the setting of its seed.
+রক্তের pH কিছুটা ক্ষারীয় এবং খুব কঠোরভাবে ৭.৩৫ থেকে ৭.৪৫ সীমার মধ্যে নিয়ন্ত্রিত রাখা হয়। রক্তে বহিঃস্থ কোষীয় তরলের pH ৭.৩৫-এর নিচে হলে তা খুবই অম্লীয় এবং ৭.৪৫-এর উপরে উঠলে তা খুবই ক্ষারীয়। pH ৬.৯-এর নিচে নামলে বা ৭.৮-এর উপরে উঠলে তা সাধারণত প্রাণঘাতী। রক্তের pH, অক্সিজেনের আংশিক চাপ (pO2), কার্বন ডাই-অক্সাইডের আংশিক চাপ (pCO2) এবং বাইকার্বনেট (HCO3−) মাত্রা দেহের সাম্যাবস্থা কৌশলের মাধ্যমে খুব সতর্কতার সাথে নিয়ন্ত্রিত হয় এবং | ined by pH falling below 7.35. Alkalosis is the opposite condition, with blood pH being excessively high. The pH of blood is usually slightly basic with a value of pH 7.365. This value is often referred to as physiological pH in biology and medicine. Plaque can create a local acidic environment that can result in tooth decay by deminer
 
-### test_query831 · negative_test_query831_00003 · PARTIAL
+### test_query476 · negative_test_query476_00000 · PARTIAL
 
-Windows 195411 / 1054918 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8344 passage 4
+Windows 191071 / 599286 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16890 passage 6
 
-Eucalyptus competes for water, inhibits other plants
+Italy&#x27;s fragmented states unified through 1861 Risorgimento
 
 Evaluation | Training
 ---|---
-ইউক্যালিপটাস গাছের ক্ষতিকর দিক নিয়ে অনেক গবেষণা হয়েছে যদিও এ নিয়ে কিছু মতবিরোধও আছে। অনেকে মনে করতেন, এই গাছ শেকড় দিয়ে অতি অধিক মাত্রায় জল শোষণ করে এবং পুষ্টি আত্মসাৎ করে যে কারণে এর নিচে অন্য গাছ জন্মাতে পারে না। ভূমিকে অতিমাত্রায় শুষ্ক করে ফেলে এই গাছ দাবানলের ইন্ধন যোগায় বলেও মনে করা হয়েছে। | n desenraizar y caer, puesto que sus raíces son poco profundas, llegando a provocar accidentes muy serios. El Gobierno del entonces Distrito Federal reporta, en 2004, que además posee otras características como la de no permitir el crecimiento de otras especies a su alrededor debido a la competencia por recursos como el agua. Si bien es cierto que esta especie se introdujo a la ciudad para solucionar problemas que se tenían a finales del siglo XIX, tales como el &quot;saneamiento&quot; de la ciudad de las enfermedades palustres según lo relata Nina Hinke en La llegada del eucalipto a México, las experiencias y los conocimientos actuales permiten afirmar que no hubo una buena planeación a largo plazo. Hoy ya no hay duda de que los Eucaliptos no son una buena alternativa para reforestar ámbitos naturales en la Ciudad de México.
+রোমানোত্তর ইতিহাসে যদিও ইতালি অনেক রাজ্য ও নগরে বিভক্ত ছিলো - সারদিনিয়া রাজ্য, দুই সিসিলিয়া রাজ্য, ডাচি অব মিলান কিন্তু ১৮৬১ সালে একীভূত হয়, | til the abdication of Napoleon in 1814. Kingdom of Italy Between 1848 and 1861, a sequence of events led to the independence and unification of Italy (except for Venetia, Rome, Trento and Trieste, known as Italia irredenta, which were united with the rest of Italy in 1866, 1870, and 1918 respectively); this period of Italian history is known as the Risorgimento, or resurgence. During this period, the
 
-### test_query835 · negative_test_query835_00000 · PARTIAL
+### test_query476 · negative_test_query476_00000 · PARTIAL
 
-Windows 195446 / 839066 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 695 passage 3
+Windows 191071 / 1526601 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 9887 passage 2
 
-DNA and RNA bases, cytosine pairs with guanine
+Several states including Sardinia unified in 1861
 
 Evaluation | Training
 ---|---
-সাইটোসিন (/ˈsaɪtəˌsiːn, -ˌziːn, -ˌsɪn/; C) হলো ডিএনএ এবং আরএনএ-তে পাওয়া চারটি প্রধান ভিত্তির মধ্যে একটি, অন্য তিনটি হলো অ্যাডিনিন, গুয়ানিন এবং থাইমিন (আরএনএতে ইউরাসিল)। এটি পাইরিমিডিন ব্যুৎপন্ন, একটি হেটারোসাইক্লিক অ্যারোমেটিক বলয় এবং দুটি সাবস্টিটুয়েন্ট সংযুক্ত (৪ নম্বর অবস্থানে অ্যামিন মূলক এবং ২ নম্বর অবস্থানে একটি কিটো মূলক থাকে)। সাইটোসিনের নিউক্লিওসাইড হল সাইটিডাইন। ওয়াটসন-ক্রিক ভিত্তি জোড়ায় এটি গুয়ানিনের সাথে | In the biological sciences, nitrogenous bases are increasingly termed nucleobases because of their role in nucleic acids - their flat shape is particularly important when considering their roles as the building blocks of DNA and RNA. A set of five nitrogenous bases is used in the construction of nucleotides, which in turn build up nucleic acids like DNA and RNA. These nitrogenous bases are adenine (A), uracil (U), guanine (G), thymine (T), and cytosine (C). The nitrogenous bases form hydrogen bonds between opposing DNA strands to form the rungs of the ``twisted ladder &#x27;&#x27;or double helix of DNA or a biological catalyst that is found in the nucleotides. Adenine is always paired with thymine, and guanine is always paired with cytosine. These are known as base pairs. Uracil is only present in RNA, replacing thymine. Pyrimidines include thymine, cytosine, and uracil. They have a single ring structure. Purines include adenine and guanine. They have a double ring structure.
+রোমানোত্তর ইতিহাসে যদিও ইতালি অনেক রাজ্য ও নগরে বিভক্ত ছিলো - সারদিনিয়া রাজ্য, দুই সিসিলিয়া রাজ্য, ডাচি অব মিলান কিন্তু ১৮৬১ সালে একীভূত হয়, | The Kingdom of Italy (, ) was a state that existed from 17 March 1861, when Victor Emmanuel II of Sardinia was proclaimed King of Italy, until 2 June 1946, when civil discontent led to an institutional referendum to abandon the monarchy and form the modern Italian Republic. The kingdom was established through the unification of several states over a decades-long process, called the Risorgimento. That process was influenced by the Savoy-led Kingdom of Sardinia, which can be considered Italy&#x27;s legal predecessor state.
 
-### test_query835 · negative_test_query835_00004 · PARTIAL
+### test_query476 · negative_test_query476_00002 · PARTIAL
 
-Windows 195451 / 1582038 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 18538 passage 3
+Windows 191073 / 455042 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4652 passage 15
 
-Cytosine deaminates to uracil and undergoes repair
+Italian democracy, high development, Eurozone and memberships
 
 Evaluation | Training
 ---|---
-ডিএনএ এবং আরএনএতে সাইটোসিন গুয়ানিনের সাথে জোড় গঠন করে। যাইহোক এটি সহজাতভাবে অস্থির এবং এটি ইউরাসিল (স্বতঃস্ফূর্ত নির্গমন) এ পরিবর্তিত হতে পারে। ইউরাসিল গ্লাইকোসিলাস, যা ডিএনএতে একটি ইউরাসিলকে বিভক্ত করে এরকম ডিএনএ মেরামতকারী এনজাইম দ্বারা মেরামত না করা হলে এটি বিন্দু পরিবর্তন হতে পারে। | This underrepresentation is a consequence of the high mutation rate of methylated CpG sites: the spontaneously occurring deamination of a methylated cytosine results in a thymine, and the resulting G:T mismatched bases are often improperly resolved to A:T; whereas the deamination of unmethylated cytosine results in a uracil, which as a foreign base is quickly replaced by a cytosine by the base excision repair mechanism. The C to T transition rate at methylated CpG sites is ~10 fold higher than at unmethylated sites.
+বর্তমান ইতালি একটি গণপ্রজাতান্ত্রিক রাষ্ট্র। মানব উন্নয়ন সূচকে ইতালিকে বিশ্বের ২৩তম উন্নত দেশ হিসেবে গণ্য করা হয় ও জীবনের মান নির্দেশ বিচারে বিশ্বের সেরা দশে ইহার স্থান। ইতালীয়রা খুব উন্নত জীবন-যাপনে অভ্যস্ত এবং প্রতি কাপিটাতে আছে উচ্চ নমিনাল জিডিপি । ইতালি হচ্ছে ইউরোপিয়া ইউনিয়নের প্রতিষ্ঠাতা সদস্য। এটি ইউরোজোনেরও একটি অংশ। এছাড়াও এটির জি৮, জি২০ এবং ন্যাটোর সদস্যপদ রয়েছে। ইতালির রয়েছে বিশ্বের | ist dictatorship in 1922. The subsequent participation in World War II on the Axis side ended in military defeat, economic destruction, and a civil war following the rise of the Italian resistance movement. In the years that followed, Italy abolished the Italian monarchy, reinstated democracy, enjoyed a prolonged economic boom, and, despite periods of sociopolitical turmoil (e.g. Anni di piombo, Mani pulite, Second Mafia War and Maxi Trial), became one of the world&#x27;s most developed nations. Italy has the third largest economy in the Eurozone and eighth largest economy in the world. It has a very high level of human development and enjoys the highest life expectancy in the EU. Italy plays a prominent role in regional and global economic, military, cultural and diplomatic affairs, with a number of academics considering the country to be both a regional power and a great power. Italy is a founding and leading member of the European Union and the member of numerous international institutions, including the UN, NATO, the OECD, the OSCE, the WTO, the G7/G8, G20, the Union for the
 
-### test_query835 · negative_test_query835_00005 · PARTIAL
+### test_query476 · negative_test_query476_00002 · PARTIAL
 
-Windows 195452 / 1582035 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 18538 passage 0
+Windows 191074 / 455043 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4652 passage 15
 
-DNA methyltransferases turn cytosine into 5-methylcytosine
+UN, NATO, OECD, WTO, G8 and G20 membership
 
 Evaluation | Training
 ---|---
-সাইটোসিনকে ডিএনএ মিথাইলট্রান্সফেরাজ নামক এনজাইম দ্বারা ৫-মিথাইলসাইটোসিনে মিথাইলেটেড করা যায় বা ৫-হাইড্রোক্সিমিথাইলসাইটোসিন তৈরি করতে মিথাইলেটেড এবং হাইড্রোজাইলেটেড করা যায়। সাইটোসিন এবং ৫-মিথাইলসাইটোসিন (ইউরাসিল এবং থাইমিন থেকে) এর ডিঅ্যামিনেশন হারের পার্থক্য বাইসালফাইট অনুক্রমের ভিত্তি তৈরি করে। | Cytosines in CpG dinucleotides can be methylated to form 5-methylcytosines. Enzymes that add a methyl group are called DNA methyltransferases. In mammals, 70% to 80% of CpG cytosines are methylated. Methylating the cytosine within a gene can change its expression, a mechanism that is part of a larger field of science studying gene regulation that is called epigenetics. Methylated cytosines often mutate to thymines.
+াও এটির জি৮, জি২০ এবং ন্যাটোর সদস্যপদ রয়েছে। ইতালির রয়েছে বিশ্বের অষ্টম বৃহত্তম নমিনাল জিডিপি, দশম উচ্চতর জিডিপি (পিপিপি)) এবং ষষ্ঠ বৃহত্তম সরকারি বাজেট। এটি অরগানাইজেশন ফর ইকনোমিক কোঅপারেশন অ্যান্ড ওয়ার্ল্ড ট্রেড অর্গানাইজেশন, কাউন্সিল অব ইউরোপ, ওয়েস্টার্ন ইউরোপিয়ান ইউনিয়ন এবং ইউনাইটেড ন্যাশন্সের সদস্য। ইতালির রয়েছে বিশ্বের নবম বৃহত্তম ডিফেন্স বাজেট এবং ন্যাটো নিউক্লিয়ার সরঞ্জামের অংশীদারত্ব। | leading member of the European Union and the member of numerous international institutions, including the UN, NATO, the OECD, the OSCE, the WTO, the G7/G8, G20, the Union for the Mediterranean, the Council of Europe, Uniting for Consensus, and many more. As a reflection of its vast cultural wealth, Italy is home to 51 World Heritage Sites, the most in the world, and is one of the most visited countries. Etymology The assumptions on the etymology of the
 
-### test_query836 · negative_test_query836_00000 · PARTIAL
+### test_query476 · negative_test_query476_00002 · PARTIAL
 
-Windows 195455 / 1159613 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 7126 passage 8
+Windows 191073 / 455043 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4652 passage 15
 
-Northern Kashi meaning, Uttarakhand headquarters, temples and ashrams
+EU founder and NATO, G8 and G20 member
 
 Evaluation | Training
 ---|---
-উত্তরকাশী (হিন্দি: उत्तरकाशी) শব্দটির অর্থ হলো উত্তরের কাশী। এটি ভারতের উত্তরাখণ্ডের একটি জেলা শহর এবং এই জেলার সদর দপ্তর। সমুদ্রতল থেকে ১১৫৮ মি উচ্চতায় ভাগীরথী নদীর তীরে এই শহরের অবস্থান। এখানে অসংখ্য মন্দির এবং আশ্রমের দেখা পাওয়া যায়। এছাড়াও নেহরু ইনস্টিটিউট অফ মাউন্টেনিয়ারিং এই শহরেই অবস্থিত। কাশী (বারানসী) অর্থাৎ বারাণসী শহরের সঙ্গে এই শহরের নামের সাদৃশ্য লক্ষ্য করা যায়। বরুণ পর্বতের পাশে বরুণা | Uttarkashi, meaning Kashi of the north, is a town located in Uttarkashi district in Uttarakhand, India. Uttarkashi town is headquarters of the district. Uttarkashi is also known as Somya Kashi. Uttarkashi is a Hindu religious place for spiritual and adventurous tourism. Uttarkashi town is also called as Shivnagri. The town has number of temples and ashrams. Uttarkashi is known for its religious people, weather, education.
+বর্তমান ইতালি একটি গণপ্রজাতান্ত্রিক রাষ্ট্র। মানব উন্নয়ন সূচকে ইতালিকে বিশ্বের ২৩তম উন্নত দেশ হিসেবে গণ্য করা হয় ও জীবনের মান নির্দেশ বিচারে বিশ্বের সেরা দশে ইহার স্থান। ইতালীয়রা খুব উন্নত জীবন-যাপনে অভ্যস্ত এবং প্রতি কাপিটাতে আছে উচ্চ নমিনাল জিডিপি । ইতালি হচ্ছে ইউরোপিয়া ইউনিয়নের প্রতিষ্ঠাতা সদস্য। এটি ইউরোজোনেরও একটি অংশ। এছাড়াও এটির জি৮, জি২০ এবং ন্যাটোর সদস্যপদ রয়েছে। ইতালির রয়েছে বিশ্বের | leading member of the European Union and the member of numerous international institutions, including the UN, NATO, the OECD, the OSCE, the WTO, the G7/G8, G20, the Union for the Mediterranean, the Council of Europe, Uniting for Consensus, and many more. As a reflection of its vast cultural wealth, Italy is home to 51 World Heritage Sites, the most in the world, and is one of the most visited countries. Etymology The assumptions on the etymology of the
 
-### test_query836 · negative_test_query836_00001 · PARTIAL
+### test_query476 · negative_test_query476_00002 · PARTIAL
 
-Windows 195457 / 1159617 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 7126 passage 14
+Windows 191074 / 455042 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4652 passage 15
 
-Ancient sages meditated in Uttarkashi by Ganges
+Eighth-largest economy and membership in named institutions
 
 Evaluation | Training
 ---|---
-উত্তরকাশী হিমালয়ের একটি অত্যন্ত প্রাচীন তীর্থক্ষেত্র।অ সংখ্য সাধু সন্ত এখানে বিমুক্তকামী হয়ে সাধনা করেছিলেন। পবিত্র এই তীর্থক্ষেত্রকে অর্ধচন্দ্রাকারে বেষ্টন করে বয়ে চলেছে উত্তরবাহিনী গঙ্গা।এই উত্ত্ররকাশীতেই জ্যোতিরধামের রাজাকে উত্তরাখণ্ডে বৈদিক ধর্ম পুনস্থাপনের কাজে আত্মনিয়োগের করার উপদেশ দিয়ে বিদায় নিয়েছিলেন আচার্য শঙ্কর। | Since ancient times, Uttarkashi has been a meditational ground for many sages for Hindus. This has been mentioned in Skanda Purana that many sages have found solace here. Due to its serene and &quot;perfect&quot; location along the holy Ganges, Uttarkashi has always been the first choice for Yoga. Netala, a small scenic location around 7 km towards the source of Hinduism&#x27;s holy river Ganga (i.e., Gangotri Dham) is an emerging spot for Yoga Classes.
+াও এটির জি৮, জি২০ এবং ন্যাটোর সদস্যপদ রয়েছে। ইতালির রয়েছে বিশ্বের অষ্টম বৃহত্তম নমিনাল জিডিপি, দশম উচ্চতর জিডিপি (পিপিপি)) এবং ষষ্ঠ বৃহত্তম সরকারি বাজেট। এটি অরগানাইজেশন ফর ইকনোমিক কোঅপারেশন অ্যান্ড ওয়ার্ল্ড ট্রেড অর্গানাইজেশন, কাউন্সিল অব ইউরোপ, ওয়েস্টার্ন ইউরোপিয়ান ইউনিয়ন এবং ইউনাইটেড ন্যাশন্সের সদস্য। ইতালির রয়েছে বিশ্বের নবম বৃহত্তম ডিফেন্স বাজেট এবং ন্যাটো নিউক্লিয়ার সরঞ্জামের অংশীদারত্ব। | ist dictatorship in 1922. The subsequent participation in World War II on the Axis side ended in military defeat, economic destruction, and a civil war following the rise of the Italian resistance movement. In the years that followed, Italy abolished the Italian monarchy, reinstated democracy, enjoyed a prolonged economic boom, and, despite periods of sociopolitical turmoil (e.g. Anni di piombo, Mani pulite, Second Mafia War and Maxi Trial), became one of the world&#x27;s most developed nations. Italy has the third largest economy in the Eurozone and eighth largest economy in the world. It has a very high level of human development and enjoys the highest life expectancy in the EU. Italy plays a prominent role in regional and global economic, military, cultural and diplomatic affairs, with a number of academics considering the country to be both a regional power and a great power. Italy is a founding and leading member of the European Union and the member of numerous international institutions, including the UN, NATO, the OECD, the OSCE, the WTO, the G7/G8, G20, the Union for the
 
-### test_query838 · negative_test_query838_00007 · PARTIAL
+### test_query476 · negative_test_query476_00004 · PARTIAL
 
-Windows 195487 / 1075288 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 9975 passage 12
+Windows 191077 / 455025 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train2.jsonl` line 4652 passage 2
 
-FBI pressured companies and Microsoft joined surveillance discussions
+Italus naming tradition and original southern Italian scope
 
 Evaluation | Training
 ---|---
-ব্যাকডোর সরবরাহ করার উদ্দেশ্যে মাইক্রোসফটের সঙ্গে আলোচনার চেষ্টা চালায়, যদিও মাইক্রোসফটের একজন ডেভলপার নিয়ালস ফার্গুসন এবং অন্যান্য মুখপাত্ররা এ ইচ্ছা পূরণ করা হবে না বলে জানিয়েছেন। তাছাড়া মাইক্রোসফটের ইঞ্জিনিয়ারদের মতে এফবিআই এর প্রতিনিধিরাও একাধিক বৈঠকে ব্যাকডোর যুক্ত করার জন্য মাইক্রোসফটকে চাপ দিয়েছেন, যদিও কখনোই আনুষ্ঠানিক লিখিত অনুরোধ জানানো হয় নি। মাইক্রোসফটের ইঞ্জিনিয়াররা অবশেষে | O FBI exige o acesso ilimitado ao Facebook, ao Skype e às mensagens instantâneas que trocamos na web. O que pouca gente sabe é que o governo americano vem pressionando diversas empresas de internet nos últimos meses para forçarem as mesmas a apoiarem uma proposta que, basicamente, retalha a privacidade dos bilhões de internautas no mundo inteiro. De acordo com a CNET, empresas que estão no topo, como o Google e Yahoo, têm sido muito pressionadas pelo FBI para oferecer “backdoors” à vigilância do governo dos Estados Unidos. Recentemente a Microsoft, o Facebook e outras empresas se reuniram de forma discreta para discutirem uma proposta legislativa, elaborada evidentemente pelo FBI, a qual exigia que sites de redes sociais eVOIP, prestadores de mensagens instantâneas e e-mails alterassem, seu código para tornar seus produtos possíveis de serem legalmente monitoradas pelo governo. O FBI já se queixou várias vezes ao congresso sobre a dificuldade de fazer uma vigilância de escuta eficaz desde que as comunicações deixaram de usar serviços telefônicos tradicionais
+ায়ই শোনা যায়। গ্রিক ইতিহাসবিদ ডিওনিসিয়াস অব হালিকারনাসাস এর মতে, লোককাহিনীর বরাত দিয়ে তিনি ইতালিকে ইটালুস (Italus) আখ্যা দেন, এরিস্টটল ও থুসিদিদেসও (Thucydides) একই মত দেন। ইতালি নামটি প্রকৃত অর্থে বর্তমান দক্ষিণ ইতালির জন্য প্রযোজ্য যা এন্টিওচুস অব সাইরাকাস এর মতে, ব্রুত্তিউম উপদ্বীপের দক্ষিণভাগ (বর্তমান কালাব্রিয়া)। তার সময়ে ইতালি ও এনোট্রিয়া (Oenotria) সমার্থক ছিল। এটি লুকানিয়ার কিছু অঞ্চলের জন্যও ব্যবহৃত হত। যা | War. Greek historian Dionysius of Halicarnassus states this account together with the legend that Italy was named after Italus, mentioned also by Aristotle and Thucydides. The name Italia originally applied only to a part of what is now Southern Italy –
 
-### test_query839 · negative_test_query839_00000 · PARTIAL
+### test_query476 · negative_test_query476_00004 · PARTIAL
 
-Windows 195489 / 1252933 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 12501 passage 9
+Windows 191078 / 455038 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4652 passage 13
 
-Kahaani release, Ghosh credits, cast and missing-husband premise
+Oenotria synonym, Lucania coverage, Roman-era peninsula-wide usage
 
 Evaluation | Training
 ---|---
-কাহানি (; ) ২০১২ সালে মুক্তিপ্রাপ্ত হিন্দি-ভাষায় নির্মিত একটি ভারতীয় রহস্য থ্রিলার চলচ্চিত্র। ছবিটির সহ-কাহিনীকার, সহ-প্রযোজক এবং পরিচালক সুজয় ঘোষ। অভিনয়ে আছেন দুর্গাপূজার উৎসব চলাকালে কলকাতায় নিখোঁজ স্বামীর খোঁজে আসা এক গর্ভবতী মহিলা বিদ্যা বাগচীর ভূমিকায় বিদ্যা বালান। তাঁকে সহায়তায় ছিলেন সাত্যকি &quot;রানা&quot; সিনহা (পরমব্রত চ্যাটার্জী) এবং খান (নওয়াজউদ্দিন সিদ্দিকী)। | Kahaani( English) is a 2012 Indian Hindi- language mystery thriller film co-written, co-produced and directed by Sujoy Ghosh. It stars Vidya Balan as Vidya Bagchi, a pregnant woman searching for her missing husband in Kolkata during the festival of Durga Puja, assisted by Satyoki&quot; Rana&quot; Sinha( Parambrata Chatterjee) and Khan( Nawazuddin Siddiqui). Made on a shoestring budget of,&quot; Kahaani&quot; was conceived and developed by Ghosh, who co-wrote the film with Advaita Kala. The crew often employed guerrilla- filmmaking techniques on Kolkata&#x27;s city streets to avoid attracting attention. The film was noted for its deft portrayal of the city and for making use of many local crew and cast members. &quot; Kahaani&quot; explores themes of feminism and motherhood in male- dominated Indian society. The film also makes several allusions to Satyajit Ray&#x27;s films such as&quot; Charulata&quot;( 1964),&quot; Aranyer Din Ratri&quot;( 1970) and&quot; Joi Baba Felunath&quot;( 1979). &quot; Kahaani&quot; was released worldwide on 9 March 2012. Critics praised the screenplay, the cinematography and the performances of the lead actors. Following critical
+া (Oenotria) সমার্থক ছিল। এটি লুকানিয়ার কিছু অঞ্চলের জন্যও ব্যবহৃত হত। যা বৃহত্তর অঞ্চলের জন্য গ্রিকরা ইতালিয়াতে ধীরে ধীরে প্রচলন করেন কিন্তু পুরো উপদ্বীপ রোমানরা জয়লাভের আগ পর্যন্ত এর ব্যাপকতা ছিল না। | of Halicarnassus states this account together with the legend that Italy was named after Italus, mentioned also by Aristotle and Thucydides. The name Italia originally applied only to a part of what is now Southern Italy – according to Antiochus of Syracuse, the southern portion of the Bruttium peninsula (modern Calabria: province of Reggio, and part of the provinces of Catanzaro and Vibo Valentia). But by his time Oenotria and Italy had become synonymous, and the name also applied to most of Lucania as well. The Greeks gradually came to apply the name &quot;Italia&quot; to a larger region, but it was during the reign of Emperor Augustus (end of the 1st century BC) that the term was expanded to cover the entire peninsula until the Alps. History Prehistory and antiquity Excavations throughout Italy revealed a Neanderthal presence dating back to the Paleolithic period, some 200,000 years ago, modern Humans arrived about 40,000 years ago. The Ancient peoples of pre-Roman Italy – such as the Umbrians, the Latins (from which the Romans emerged), Volsci, Oscans, Samnites, Sabines,
 
-### test_query839 · negative_test_query839_00001 · PARTIAL
+### test_query476 · negative_test_query476_00004 · PARTIAL
 
-Windows 195490 / 1252933 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 12501 passage 9
+Windows 191076 / 455024 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4652 passage 2
 
-Low budget, guerrilla filming, local crew and feminist themes
+Oscan cattle etymology and Italic bull versus Roman wolf
 
 Evaluation | Training
 ---|---
-এর স্বল্প বাজেটের তৈরি কাহানীর মূল ভাবনা ঘোষের এবং কাহিনীর বিকাশ করেছিলেন সহ-রচয়িতা অদ্বৈত কালা। দৃষ্টি আকর্ষণ এড়াতে কলকাতা নগরীর রাস্তায় প্রায়ই গেরিলা-ফিল্মমেকিং কৌশল ব্যবহার করা হয়েছিল। এই চলচ্চিত্রে শহরের তাৎপর্যপূর্ণ অংশের চিত্রায়নের জন্য বহু স্থানীয় ক্রু এবং চরিত্র অভিনেতা সদস্যদের ব্যবহারের জন্য বিশেষ উল্লেখযোগ্য ছিল। পুরুষ-অধ্যুষিত ভারতীয় সমাজে নারীবাদ এবং মাতৃত্বের প্রতিপাদ্য | Kahaani( English) is a 2012 Indian Hindi- language mystery thriller film co-written, co-produced and directed by Sujoy Ghosh. It stars Vidya Balan as Vidya Bagchi, a pregnant woman searching for her missing husband in Kolkata during the festival of Durga Puja, assisted by Satyoki&quot; Rana&quot; Sinha( Parambrata Chatterjee) and Khan( Nawazuddin Siddiqui). Made on a shoestring budget of,&quot; Kahaani&quot; was conceived and developed by Ghosh, who co-wrote the film with Advaita Kala. The crew often employed guerrilla- filmmaking techniques on Kolkata&#x27;s city streets to avoid attracting attention. The film was noted for its deft portrayal of the city and for making use of many local crew and cast members. &quot; Kahaani&quot; explores themes of feminism and motherhood in male- dominated Indian society. The film also makes several allusions to Satyajit Ray&#x27;s films such as&quot; Charulata&quot;( 1964),&quot; Aranyer Din Ratri&quot;( 1970) and&quot; Joi Baba Felunath&quot;( 1979). &quot; Kahaani&quot; was released worldwide on 9 March 2012. Critics praised the screenplay, the cinematography and the performances of the lead actors. Following critical
+অনেকগুলো বর্ণনা থেকে অন্যতম ব্যাখ্যা হলো, ইতালিয়া শব্দটি ল্যাটিনঃ ইতালিয়া থেকে এসেছে,}}, যা গ্রিক শব্দ ওসকান (Oscan); Víteliú; যার অর্থ দাঁড়ায় “ছোট গবাদিপশুদের চারণভূমি” (land of young cattle) (cf. Lat vitulus &quot;calf&quot;, Umb vitlo &quot;calf&quot;); থেকে ধার করা হয়েছে।. ষাঁড় ছিলো একটি দক্ষিণ ইতালীয় উপজাতির প্রতীক এবং স্বাধীন ইতালির সামনিট যুদ্ধের সময় রোমান উদ্ধত নেকড়েকে রক্তাক্ত করে বলে প্রায়ই শোনা যায়। গ্রিক ইতিহাসবিদ ডিওনিসিয়াস অব হালিকারনাসাস এর মতে, | . As a reflection of its vast cultural wealth, Italy is home to 51 World Heritage Sites, the most in the world, and is one of the most visited countries. Etymology The assumptions on the etymology of the name &quot;Italia&quot; are very numerous and the corpus of the solutions proposed by historians and linguists is very wide.Alberto Manco, Italia. Disegno storico-linguistico, 2009, Napoli, L&#x27;Orientale, ISBN 978-88-95044-62-0 According to one of the more common explanations, the term Italia, from ,OLD, p. 974: &quot;first syll. naturally short (cf. Quint.Inst.1.5.18), and so scanned in Lucil.825, but in dactylic verse lengthened metri gratia.&quot; was borrowed through Greek from the Oscan Víteliú, meaning &quot;land of young cattle&quot; (cf. Lat vitulus &quot;calf&quot;, Umb vitlo &quot;calf&quot;). The bull was a symbol of the southern Italic tribes and was often depicted goring the Roman wolf as a defiant symbol of free Italy during the Social War. Greek historian Dionysius of Halicarnassus states this account together with the legend that Italy was named after Italus, mentioned also by Aristotle and Thucydides. The
 
-### test_query839 · negative_test_query839_00002 · SAME
+### test_query476 · negative_test_query476_00004 · PARTIAL
 
-Windows 195492 / 1252934 · Qwen rank 1 · Bison SAME · `final_mix/train/ctx_w2.jsonl` line 12501 passage 9
+Windows 191077 / 455038 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4652 passage 13
 
-2012 release, critical acclaim and National and Filmfare awards
+Italus legend, southern Calabria and Oenotria/Lucania usage
 
 Evaluation | Training
 ---|---
-কাহানি বিশ্বব্যাপী ৯ মার্চ ২০১২ সালে মুক্তি পায়। সমালোচকেরা চিত্রনাট্য, সিনেমাটোগ্রাফি এবং প্রধান অভিনেতাদের অভিনয়ের প্রশংসা করেছিলেন। সমালোচিত প্রশংসা এবং মৌখিক প্রচারের পরে চলচ্চিত্রটি ৫০ দিনের মধ্যে বিশ্বব্যাপী অর্জন করেছিল। তিনটি জাতীয় চলচ্চিত্র পুরস্কার এবং পাঁচটি ফিল্মফেয়ার অ্যাওয়ার্ডস সহ ফিল্মটি বেশ কয়েকটি পুরস্কার লাভ করে। পরবর্তীকালে সেরা পরিচালক (ঘোষ) এবং সেরা অভিনেত্রীর (বিদ্যা) | Felunath&quot;( 1979). &quot; Kahaani&quot; was released worldwide on 9 March 2012. Critics praised the screenplay, the cinematography and the performances of the lead actors. Following critical acclaim and word- of- mouth publicity, the film earned worldwide in 50 days. The film won several awards, including three National Film Awards and five Filmfare Awards. The latter included trophies for Best Director( Ghosh) and Best Actress( Vidya). A sequel, titled, was released on 2 December 2016.
+ায়ই শোনা যায়। গ্রিক ইতিহাসবিদ ডিওনিসিয়াস অব হালিকারনাসাস এর মতে, লোককাহিনীর বরাত দিয়ে তিনি ইতালিকে ইটালুস (Italus) আখ্যা দেন, এরিস্টটল ও থুসিদিদেসও (Thucydides) একই মত দেন। ইতালি নামটি প্রকৃত অর্থে বর্তমান দক্ষিণ ইতালির জন্য প্রযোজ্য যা এন্টিওচুস অব সাইরাকাস এর মতে, ব্রুত্তিউম উপদ্বীপের দক্ষিণভাগ (বর্তমান কালাব্রিয়া)। তার সময়ে ইতালি ও এনোট্রিয়া (Oenotria) সমার্থক ছিল। এটি লুকানিয়ার কিছু অঞ্চলের জন্যও ব্যবহৃত হত। যা | of Halicarnassus states this account together with the legend that Italy was named after Italus, mentioned also by Aristotle and Thucydides. The name Italia originally applied only to a part of what is now Southern Italy – according to Antiochus of Syracuse, the southern portion of the Bruttium peninsula (modern Calabria: province of Reggio, and part of the provinces of Catanzaro and Vibo Valentia). But by his time Oenotria and Italy had become synonymous, and the name also applied to most of Lucania as well. The Greeks gradually came to apply the name &quot;Italia&quot; to a larger region, but it was during the reign of Emperor Augustus (end of the 1st century BC) that the term was expanded to cover the entire peninsula until the Alps. History Prehistory and antiquity Excavations throughout Italy revealed a Neanderthal presence dating back to the Paleolithic period, some 200,000 years ago, modern Humans arrived about 40,000 years ago. The Ancient peoples of pre-Roman Italy – such as the Umbrians, the Latins (from which the Romans emerged), Volsci, Oscans, Samnites, Sabines,
 
-### test_query839 · negative_test_query839_00002 · PARTIAL
+### test_query476 · negative_test_query476_00004 · PARTIAL
 
-Windows 195493 / 772952 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 10494 passage 4
+Windows 191077 / 455024 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4652 passage 2
 
-Kahaani 2 released December 2, 2016
+Dionysius, Aristotle and Thucydides mention Italus naming legend
 
 Evaluation | Training
 ---|---
-লাভ করে। পরবর্তীকালে সেরা পরিচালক (ঘোষ) এবং সেরা অভিনেত্রীর (বিদ্যা) পুরস্কার অন্তর্ভুক্ত হয়। এই ছবির ভাবাত্মক উত্তরসূরি কাহানী ২: দুর্গা রানি সিংহ শীর্ষক চলচ্চিত্রটি ২ ডিসেম্বর ২০১৬ সালে মুক্তি পেয়েছিল। | Kahaani 2: Durga Rani Singh (or simply Kahaani 2, English: &quot;Story 2&quot;) is a 2016 Indian thriller film directed by Sujoy Ghosh and produced by Ghosh and Jayantilal Gada. A sequel to the 2012 film &quot;Kahaani&quot;, the film features Vidya Balan, Arjun Rampal in lead roles and Jugal Hansraj and Kharaj Mukherjee in supporting roles. Principal photography took place from March 2016 to May 2016. The film was released on 2 December 2016. Kahaani 2 is the story of Durga Rani Singh who is charged with kidnapping and murder. It was declared tax-free in Uttar Pradesh on 15 December 2016. At the 62nd Filmfare Awards, Balan received a Best Actress nomination for her performance.
+ায়ই শোনা যায়। গ্রিক ইতিহাসবিদ ডিওনিসিয়াস অব হালিকারনাসাস এর মতে, লোককাহিনীর বরাত দিয়ে তিনি ইতালিকে ইটালুস (Italus) আখ্যা দেন, এরিস্টটল ও থুসিদিদেসও (Thucydides) একই মত দেন। ইতালি নামটি প্রকৃত অর্থে বর্তমান দক্ষিণ ইতালির জন্য প্রযোজ্য যা এন্টিওচুস অব সাইরাকাস এর মতে, ব্রুত্তিউম উপদ্বীপের দক্ষিণভাগ (বর্তমান কালাব্রিয়া)। তার সময়ে ইতালি ও এনোট্রিয়া (Oenotria) সমার্থক ছিল। এটি লুকানিয়ার কিছু অঞ্চলের জন্যও ব্যবহৃত হত। যা | . As a reflection of its vast cultural wealth, Italy is home to 51 World Heritage Sites, the most in the world, and is one of the most visited countries. Etymology The assumptions on the etymology of the name &quot;Italia&quot; are very numerous and the corpus of the solutions proposed by historians and linguists is very wide.Alberto Manco, Italia. Disegno storico-linguistico, 2009, Napoli, L&#x27;Orientale, ISBN 978-88-95044-62-0 According to one of the more common explanations, the term Italia, from ,OLD, p. 974: &quot;first syll. naturally short (cf. Quint.Inst.1.5.18), and so scanned in Lucil.825, but in dactylic verse lengthened metri gratia.&quot; was borrowed through Greek from the Oscan Víteliú, meaning &quot;land of young cattle&quot; (cf. Lat vitulus &quot;calf&quot;, Umb vitlo &quot;calf&quot;). The bull was a symbol of the southern Italic tribes and was often depicted goring the Roman wolf as a defiant symbol of free Italy during the Social War. Greek historian Dionysius of Halicarnassus states this account together with the legend that Italy was named after Italus, mentioned also by Aristotle and Thucydides. The
 
-### test_query839 · negative_test_query839_00002 · PARTIAL
+### test_query476 · negative_test_query476_00005 · PARTIAL
 
-Windows 195493 / 1252934 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 12501 passage 9
+Windows 191079 / 455038 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4652 passage 13
 
-Ghosh and Vidya Awards, sequel&#x27;s 2016 release
+Paleolithic remains and several pre-Roman peoples
 
 Evaluation | Training
 ---|---
-লাভ করে। পরবর্তীকালে সেরা পরিচালক (ঘোষ) এবং সেরা অভিনেত্রীর (বিদ্যা) পুরস্কার অন্তর্ভুক্ত হয়। এই ছবির ভাবাত্মক উত্তরসূরি কাহানী ২: দুর্গা রানি সিংহ শীর্ষক চলচ্চিত্রটি ২ ডিসেম্বর ২০১৬ সালে মুক্তি পেয়েছিল। | Felunath&quot;( 1979). &quot; Kahaani&quot; was released worldwide on 9 March 2012. Critics praised the screenplay, the cinematography and the performances of the lead actors. Following critical acclaim and word- of- mouth publicity, the film earned worldwide in 50 days. The film won several awards, including three National Film Awards and five Filmfare Awards. The latter included trophies for Best Director( Ghosh) and Best Actress( Vidya). A sequel, titled, was released on 2 December 2016.
+দুই লক্ষ বছর আগের পিলিওলিথিক যুগেও (Paleolithic period) সমগ্র ইতালি জুড়ে আধুনিক সভ্য মানুষের অস্তিত্ব পাওয়া যায়। রোমান পূর্ববর্তী ইতালীয় জাতিসমূহ যেমন উম্ব্রিয়ান, ল্যাটিন (যারা রোমানদের কাছ থেকে আবির্ভূত হয়েছিলো), ভোস্কি, সামনিট, চেলটিক এবং লিগুইররা ছিলো ইতালির উত্তরাঞ্চলের বাসিন্দা, অনেকে ছিলো ইন্দো-ইউরোপীয় গোত্রের; তবে মূল ঐতিহাসিক মানুষগুলো ছিলো উত্তরাধিকার সূত্রে ইট্রুষ্কান, ইলিমিয়ান ও সিসিলীয় সিকানী এবং | of Halicarnassus states this account together with the legend that Italy was named after Italus, mentioned also by Aristotle and Thucydides. The name Italia originally applied only to a part of what is now Southern Italy – according to Antiochus of Syracuse, the southern portion of the Bruttium peninsula (modern Calabria: province of Reggio, and part of the provinces of Catanzaro and Vibo Valentia). But by his time Oenotria and Italy had become synonymous, and the name also applied to most of Lucania as well. The Greeks gradually came to apply the name &quot;Italia&quot; to a larger region, but it was during the reign of Emperor Augustus (end of the 1st century BC) that the term was expanded to cover the entire peninsula until the Alps. History Prehistory and antiquity Excavations throughout Italy revealed a Neanderthal presence dating back to the Paleolithic period, some 200,000 years ago, modern Humans arrived about 40,000 years ago. The Ancient peoples of pre-Roman Italy – such as the Umbrians, the Latins (from which the Romans emerged), Volsci, Oscans, Samnites, Sabines,
 
-### test_query839 · negative_test_query839_00003 · PARTIAL
+### test_query476 · negative_test_query476_00006 · PARTIAL
 
-Windows 195494 / 1252933 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 12501 passage 9
+Windows 191081 / 535021 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12504 passage 13
 
-Pregnant Vidya searches during Durga Puja with Rana
+Phoenicians and Greek settlers established Sicilian colonies
 
 Evaluation | Training
 ---|---
-কলকাতা মেট্রোর রেল বগিতে বিষ-গ্যাসের আক্রমণে বেশ কিছু যাত্রী নিহত হয়েছিল। এর দু&#x27;বছর পরে গর্ভবতী সফটওয়্যার ইঞ্জিনিয়ার বিদ্যা বাগচী তাঁর নিখোঁজ স্বামী অর্ণব বাগচীর সন্ধানে দুর্গাপূজা উৎসব চলাকালীন লন্ডন থেকে কলকাতায় আসেন। একজন পুলিশ কর্মকর্তা সাত্যকি &quot;রানা&quot; সিনহা সাহায্যের প্রস্তাব দেন। বিদ্যা দাবি করেছিলেন যে অর্ণব ন্যাশনাল ডেটা সেন্টার (এনডিসি) এর একটি অ্যাসাইনমেন্টে কলকাতায় গিয়েছিলেন। কিন্তু | Kahaani( English) is a 2012 Indian Hindi- language mystery thriller film co-written, co-produced and directed by Sujoy Ghosh. It stars Vidya Balan as Vidya Bagchi, a pregnant woman searching for her missing husband in Kolkata during the festival of Durga Puja, assisted by Satyoki&quot; Rana&quot; Sinha( Parambrata Chatterjee) and Khan( Nawazuddin Siddiqui). Made on a shoestring budget of,&quot; Kahaani&quot; was conceived and developed by Ghosh, who co-wrote the film with Advaita Kala. The crew often employed guerrilla- filmmaking techniques on Kolkata&#x27;s city streets to avoid attracting attention. The film was noted for its deft portrayal of the city and for making use of many local crew and cast members. &quot; Kahaani&quot; explores themes of feminism and motherhood in male- dominated Indian society. The film also makes several allusions to Satyajit Ray&#x27;s films such as&quot; Charulata&quot;( 1964),&quot; Aranyer Din Ratri&quot;( 1970) and&quot; Joi Baba Felunath&quot;( 1979). &quot; Kahaani&quot; was released worldwide on 9 March 2012. Critics praised the screenplay, the cinematography and the performances of the lead actors. Following critical
+খ্রিষ্টপূর্ব সপ্তাদশ থেকে একাদশ শতাব্দীর মধ্যবর্তী কোন এক সময়ে মাইসেনিয়ান গ্রিকরা ইতালির সাথে সম্পর্ক স্থাপন করে এবং খ্রিষ্টপূর্ব অষ্টম ও সপ্তম শতাব্দীতে গ্রিকরা সিসিলীয়ার উপকূলের পুরো জায়গা জুড়ে ও ইতালি উপদ্বীপের (Peninsula) দক্ষিণ অংশে মানিয়া গ্রেয়েসিয়া নামে উপনিবেশিক বসতি (Greek Colony) গড়ে তোলে। এদের সাথে ফোনেসিয়ানরাও (Phoenicians) সারদিনিয়া ও সিসিলিয় উপকূলে বসতি নিবাস স্থাপন করে। | cords reveal that peoples from various parts of the Mediterranean Basin mixed with the ancient inhabitants of Sicily, including Egyptians and Iberians. Phoenician, Carthaginian, Greek and Roman period The Phoenician settlements in the western part of the island predates the Greeks. From about 750 BC, the Greeks began to live in Sicily (Σικελία – Sikelia), establishing many important settlements. The most important colony was in Syracuse; others were located at Akragas, Selinunte
 
-### test_query84 · negative_test_query84_00000 · PARTIAL
+### test_query476 · negative_test_query476_00006 · PARTIAL
 
-Windows 186348 / 1389704 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 32189 passage 1
+Windows 191081 / 448752 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4317 passage 8
 
-Digestion creates assimilable small molecules distributed in blood
+Eighth-century Greeks settled south Italy and eastern Sicily
 
 Evaluation | Training
 ---|---
-পরিপাক () হচ্ছে একটা জৈবরাসায়নিক প্রক্রিয়া, এ প্রক্রিয়ায় জটিল খাদ্যবস্তু উৎসেচকের সহায়তায় ভেঙে জীব দেহের বিপাকক্রিয়ার ব্যবহারযোগ্য সরল, দ্রবণীয় ও শোষণযোগ্য অবস্থায় পরিবর্তিত করে। পরিপাকের দ্বারা খাদ্য বস্তু ভেঙ্গে ক্ষুদ্র ক্ষুদ্র খাদ্য বস্তুতে পরিনত হয় এবং তরল আকারে রক্ত ও প্লাজার মধ্যে শোষিত হতে পারে। কিছু প্রাণীর মধ্যে, এই ক্ষুদ্র পদার্থগুলি ছোট ছোট অণুর আকারে রক্ত প্রবাহে শোষিত হয়। পরিপাক | Digestión de nutrientes, procesos El ser humano, como todos los animales y en general como todos los seres vivos, debe tomar del medio exterior las sustancias necesarias para mantener sus estructuras y realizar sus funciones. Estas sustancias, incorporadas en los alimentos, reciben el nombre de nutrientes y el conjunto de procesos que llevan a cabo para obtenerlas y utilizarlas se llama nutrición. Los animales son seres heterótrofos, o sea, aquellos que necesitan alimentarse de materia orgánica ya elaborada (el alimento), producida por los seres autótrofos. Al tener que tomar sustancias orgánicas ya elaboradas, los animales deben incorporarlas a su organismo para poder utilizarlas. Surge así la necesidad de un aparato digestivo que transforme esta materia vegetal o animal, en pequeñas moléculas asimilables por las células del organismo. Si el organismo es complejo, como el del ser humano y de otros animales, para llevar el alimento a las células de su cuerpo necesita de un sistema de transporte: el aparato circulatorio. La utilización de los nutrientes por las células
+খ্রিষ্টপূর্ব সপ্তাদশ থেকে একাদশ শতাব্দীর মধ্যবর্তী কোন এক সময়ে মাইসেনিয়ান গ্রিকরা ইতালির সাথে সম্পর্ক স্থাপন করে এবং খ্রিষ্টপূর্ব অষ্টম ও সপ্তম শতাব্দীতে গ্রিকরা সিসিলীয়ার উপকূলের পুরো জায়গা জুড়ে ও ইতালি উপদ্বীপের (Peninsula) দক্ষিণ অংশে মানিয়া গ্রেয়েসিয়া নামে উপনিবেশিক বসতি (Greek Colony) গড়ে তোলে। এদের সাথে ফোনেসিয়ানরাও (Phoenicians) সারদিনিয়া ও সিসিলিয় উপকূলে বসতি নিবাস স্থাপন করে। | , and had colonies as far south as Lazio. Beginning in the 8th century BC Greeks arrived in Italy and founded cities along the coast of southern Italy and eastern Sicily, which became known as Magna Graecia (&quot;Greater Greece&quot;). The Greeks were frequently at war with the native Italic tribes, but nonetheless managed to Hellenize and assimilate a good portion of the indigenous Italian population located along the southern coasts and eastern Sicily. According to Beloch the number of Greek citizens in south Italy at its greatest extent reached only 80,000-90,000, while the local people subjected by the Greeks were between 400,000-600,000. By the 4th and 3rd century BC Greek power in Italy was challenged and began to decline, and many Greeks were pushed out of peninsular Italy by the native Oscan, Brutti and Lucani tribes. The Gauls crossed the Alps and invaded northern Italy in the 4th and 3rd centuries BC, settling in the area that became known as Cisalpine Gaul (&quot;Gaul on this side of the Alps&quot;). Although named after the Gauls, the region was mostly inhabited by indigenous
 
-### test_query84 · negative_test_query84_00000 · PARTIAL
+### test_query476 · negative_test_query476_00007 · PARTIAL
 
-Windows 186348 / 1416850 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 41684 passage 2
+Windows 191082 / 422169 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2954 passage 2
 
-Digestion breaks foods into absorbable nutrient particles
+Mediterranean Roman empire fused cultures and influenced West
 
 Evaluation | Training
 ---|---
-পরিপাক () হচ্ছে একটা জৈবরাসায়নিক প্রক্রিয়া, এ প্রক্রিয়ায় জটিল খাদ্যবস্তু উৎসেচকের সহায়তায় ভেঙে জীব দেহের বিপাকক্রিয়ার ব্যবহারযোগ্য সরল, দ্রবণীয় ও শোষণযোগ্য অবস্থায় পরিবর্তিত করে। পরিপাকের দ্বারা খাদ্য বস্তু ভেঙ্গে ক্ষুদ্র ক্ষুদ্র খাদ্য বস্তুতে পরিনত হয় এবং তরল আকারে রক্ত ও প্লাজার মধ্যে শোষিত হতে পারে। কিছু প্রাণীর মধ্যে, এই ক্ষুদ্র পদার্থগুলি ছোট ছোট অণুর আকারে রক্ত প্রবাহে শোষিত হয়। পরিপাক | transformés en nutriments, c’est-à-dire qu’ils sont découpés en fragments de plus en plus petits dans le système digestif, jusqu’à être suffisamment petits pour être absorbés par l’organisme. Les nutriments sont alors utilisés par celui-ci lors de la digestion pour fabriquer la matière organique qui constitue ses organes. Nutriment : Le mot nutriment désigne les substances procurées par l’alimentation une fois la digestion faite. Les nutriments regroupent les acides aminés, les glucides, les lipides, mais aussi les minéraux et les vitamines. Digestion : Le processus de découpage des aliments en nutriments est appelé la digestion. La production d’énergie La seconde raison pour laquelle les animaux ont besoin de se nourrir, est que les organes ont besoin d’énergie pour fonctionner. Ils fabriquent ainsi leur propre énergie de fonctionnement. Pour produire leur énergie, les organes ont besoin de deux éléments : du glucose et du dioxygène. L’alimentation fournit le glucose grâce à la digestion, et la respiration fournit le dioxygène ou .
+আনুমানিক খ্রিষ্টপূর্ব অষ্টম শতাব্দীতে প্রাচীন রোমে একটি ক্ষুদ্র কৃষি গোষ্ঠী গড়ে উঠেছিলো। পুরো শতাব্দী জুড়ে মেডিটারিয়ান সাগর বেষ্টিত কলোসাল সাম্রাজ্য, যেখানে আদি গ্রিক ও রোমান সংস্কৃতির সমন্বয়ে এক নতুন সভ্যতা গড়ে উঠেছিলো। এই সভ্যতার একটি অংশ বর্তমান আইন, প্রশাসন, দর্শন, এবং কলা&#x27;র মধ্যেই টিকে আছে পশ্চিমীয় সভ্যতার মূল ভিত্তি হিসেবে। | e course of centuries into a massive empire, stretching from Britain to the borders of Persia, and engulfing the whole Mediterranean basin, in which Greek and Roman and many other cultures merged into a unique civilisation. The Roman legacy has deeply influenced the Western civilisation, shaping most of the modern world. In a slow decline since the third century AD, the Empire split in two in 395 AD. The Western Empire, under the pressure of the barbarian
 
-### test_query84 · negative_test_query84_00001 · PARTIAL
+### test_query476 · negative_test_query476_00007 · PARTIAL
 
-Windows 186351 / 598995 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16864 passage 0
+Windows 191082 / 1501725 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 6366 passage 12
 
-Digestion begins orally with saliva containing amylase
+Eighth-century settlement grew into Mediterranean empire assimilating Greeks
 
 Evaluation | Training
 ---|---
-মানুষের পাচনতন্ত্রের মধ্যে, খাদ্য মুখের মাধ্যমে প্রবেশ করে এবং মুখবিবরে যান্ত্রিক পরিপাক শুরু হয় মুখবিবরে থাকা লালাগন্থীর লালার দ্বারা। স্যালিভারি লালা তরল আকারে নির্গত হয় স্যালিভারি গন্থি থেকে। এই লালায় স্যালিভারি আমাইলেজ থাকে যা খাবারে শর্করা পরিপাক শুরু করে; লালা এছাড়াও মিউকাস রয়েছে, যা খাদ্য পিচ্ছিল করে এবং হাইড্রোজেন কার্বোনেট, যা অ্যামাইলেজের কাজের জন্য আদর্শ পিএইচ (alkaline) অবস্থার প্রদান করে। দন্ত | The human digestive system consists of the gastrointestinal tract plus the accessory organs of digestion (the tongue, salivary glands, pancreas, liver, and gallbladder). In this system, the process of digestion has many stages, the first of which starts in the mouth (oral cavity). Digestion involves the breakdown of food into smaller and smaller components, until they can be absorbed and assimilated into the body. The secretion of saliva helps to produce a bolus which can be swallowed to pass down the oesophagus and into the stomach. Saliva also contains a catalytic enzyme called amylase which starts to act on food in the mouth. Another digestive enzyme called lingual lipase is secreted by some of the lingual papillae on the tongue and also from serous glands in the main salivary glands. Digestion is helped by the mastication of food by the teeth and also by the muscular actions of peristalsis and segmentation contractions. Gastric juice in the stomach is essential for the continuation of digestion as is the production of mucus in the stomach. Peristalsis is the rhythmic
+আনুমানিক খ্রিষ্টপূর্ব অষ্টম শতাব্দীতে প্রাচীন রোমে একটি ক্ষুদ্র কৃষি গোষ্ঠী গড়ে উঠেছিলো। পুরো শতাব্দী জুড়ে মেডিটারিয়ান সাগর বেষ্টিত কলোসাল সাম্রাজ্য, যেখানে আদি গ্রিক ও রোমান সংস্কৃতির সমন্বয়ে এক নতুন সভ্যতা গড়ে উঠেছিলো। এই সভ্যতার একটি অংশ বর্তমান আইন, প্রশাসন, দর্শন, এবং কলা&#x27;র মধ্যেই টিকে আছে পশ্চিমীয় সভ্যতার মূল ভিত্তি হিসেবে। | Ancient Rome began as an Italic settlement, traditionally dated to 753 BC, beside the River Tiber in the Italian Peninsula. The settlement grew into the city and polity of Rome, and came to control its neighbours through a combination of treaties and military strength. It eventually controlled the Italian Peninsula, assimilated the Greek culture of southern Italy (Magna Grecia) and the Etruscan culture, becoming a dominant power in the Mediterranean region and parts of Europe. It was among the largest empires in the ancient world, with an estimated 50 to 90 million inhabitants, roughly 20% of the world&#x27;s population at the time. It covered around at its height in AD 117.
 
-### test_query84 · negative_test_query84_00001 · PARTIAL
+### test_query477 · negative_test_query477_00001 · PARTIAL
 
-Windows 186352 / 598995 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16864 passage 0
+Windows 191084 / 579489 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15477 passage 1
 
-Mastication and amylase precede bolus passage into stomach
+Completed innings tie, rarity and time-expiration draw
 
 Evaluation | Training
 ---|---
-া অ্যামাইলেজের কাজের জন্য আদর্শ পিএইচ (alkaline) অবস্থার প্রদান করে। দন্ত দ্বারা খাদ্য চূর্ন এবং শর্করা পরিপাকের পর, খাদ্য দ্রব্য ছোট, গোলাকার বলের আকারে থাকবে যাকে বোলাস বলা হয়। এটি তারপর গ্রাসনালি দ্বারা পাকস্থলিতে পৌচ্ছায় পেরেস্টোলেসিসের দ্বারা। পাকস্থলির মধ্যে পাকরস প্রোটিনের পরিপাক শুরু করে। পাকরসে প্রধানত হাইড্রোক্লোরিক এসিড (HCL) এবং পেপসিন থাকে। যেহেতু এই দুই রাসায়নিকগুলি পাকস্থলির ত্বকে ক্ষতিগ্রস্ত | The human digestive system consists of the gastrointestinal tract plus the accessory organs of digestion (the tongue, salivary glands, pancreas, liver, and gallbladder). In this system, the process of digestion has many stages, the first of which starts in the mouth (oral cavity). Digestion involves the breakdown of food into smaller and smaller components, until they can be absorbed and assimilated into the body. The secretion of saliva helps to produce a bolus which can be swallowed to pass down the oesophagus and into the stomach. Saliva also contains a catalytic enzyme called amylase which starts to act on food in the mouth. Another digestive enzyme called lingual lipase is secreted by some of the lingual papillae on the tongue and also from serous glands in the main salivary glands. Digestion is helped by the mastication of food by the teeth and also by the muscular actions of peristalsis and segmentation contractions. Gastric juice in the stomach is essential for the continuation of digestion as is the production of mucus in the stomach. Peristalsis is the rhythmic
+যদি সব ব্যাটসম্যান আউট হওয়ার পর দুই দলের রান সমান হয় তাহলে টাই হয়। প্রতি দলে দুই ইনিংসের খেলাতে টাই প্রায় দেখাই যায় না। গতানুগতিক খেলাতে যদি বেঁধে দেয়া সময়ের মধ্যে কোন দল জিততে না পারে তবে খেলাটিকে ড্র হিসেবে ঘোষণা করা হয়। | number of runs scored by the teams). If the team that bats last scores enough runs to win, it is said to have &quot;won by n wickets&quot;, where n is the number of wickets left to fall. For instance a team that passes its opponents&#x27; score having only lost six wickets would have won &quot;by four wickets&quot;. In a two-innings-a-side match, one team&#x27;s combined first and second innings total may be less than the other side&#x27;s first innings total. The team with the greater score is then said to have won by an innings and n runs, and does not need to bat again: n is the difference between the two teams&#x27; aggregate scores. If the team batting last is all out, and both sides have scored the same number of runs, then the match is a tie; this result is quite rare in matches of two innings a side. In the traditional form of the game, if the time allotted for the match expires before either side can win, then the game is declared a draw. If the match has only a single innings per side, then a maximum number of deliveries for each innings is often imposed. Such a match is called a &quot;limited overs&quot; or &quot;one-day&quot;
 
-### test_query84 · negative_test_query84_00001 · PARTIAL
+### test_query477 · negative_test_query477_00001 · PARTIAL
 
-Windows 186353 / 598996 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16864 passage 0
+Windows 191084 / 453688 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4581 passage 1
 
-Gastric juice mucus and muscular peristalsis overlap
+Equal completed innings tie, time can produce draw
 
 Evaluation | Training
 ---|---
-সিন থাকে। যেহেতু এই দুই রাসায়নিকগুলি পাকস্থলির ত্বকে ক্ষতিগ্রস্ত করে, তবে ত্বকের দ্বারা শ্লেষ্মা ক্ষরিত হয়, যা একটি পাতলা স্তর প্রদান করে এবং রাসায়নিকের ক্ষতিকর প্রভাবগুলির বিরুদ্ধে একটি ঢাল হিসেবে কাজ করে। একই সময়ে প্রোটিন পরিপাক হয়, সঙ্গে যান্ত্রিক ভাবে খাদ্য দ্রব্য মিশ্রিত হয় যা পেরেস্টোলেসিসের দ্বারা ঘটে, এবং এই পেরেস্টোলেসিস ঘটে পেশী সংকোচনের দ্বারা। এটি খাদ্য কণাকে আরও পুষ্টিকর উৎসোচকের সাথে | segmentation contractions. Gastric juice in the stomach is essential for the continuation of digestion as is the production of mucus in the stomach. Peristalsis is the rhythmic contraction of muscles that begins in the oesophagus and continues along the wall of the stomach and the rest of the
+যদি সব ব্যাটসম্যান আউট হওয়ার পর দুই দলের রান সমান হয় তাহলে টাই হয়। প্রতি দলে দুই ইনিংসের খেলাতে টাই প্রায় দেখাই যায় না। গতানুগতিক খেলাতে যদি বেঁধে দেয়া সময়ের মধ্যে কোন দল জিততে না পারে তবে খেলাটিকে ড্র হিসেবে ঘোষণা করা হয়। | bad light or weather. But in many cases the match ends immediately when the first team to bat has played all of its innings, and the last team to bat has more runs. In four-innings games the last team may not even need to play its second innings: this team is said to win by an innings. If this winning team has not completed its last innings, and still has, for example, five batsmen who are not out or have not even batted, then they are said to &quot;win by five wickets&quot;. If the last team to bat is losing, is all out, and has 10 fewer runs than the other team, then the winning team &quot;wins by 10 runs&quot;. If the two teams both play all their innings and they have the same number of runs, then it is a tie. In four-innings matches there is also the possibility of a draw: the team with fewer runs still has batsmen on the field when the game ends. This has a major effect on strategy: a team will often declare an innings when they have accumulated enough runs, in the hope that they will have enough time left to dismiss the other team and thus avoid a draw, but risking a loss if the other team
 
-### test_query84 · negative_test_query84_00002 · PARTIAL
+### test_query477 · negative_test_query477_00002 · PARTIAL
 
-Windows 186355 / 599017 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16864 passage 11
+Windows 191085 / 579487 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15477 passage 0
 
-Chyme proceeds into duodenum and mixes with secretions
+Runs decide one-day match, weather invokes Duckworth–Lewis
 
 Evaluation | Training
 ---|---
-কিছু সময় পরে (সাধারণত মানুষের মধ্যে ১-২ ঘণ্টা, কুকুরের মধ্যে ৪-৬ ঘণ্টা, বাড়ির বিড়ালের ৩-৪ ঘণ্টার মধ্যে), পুরু তরলকে বলা হয় পাকমণ্ড। যখন পাইলোরিক স্ফিংটার ভালভ প্রর্দশিত হয়, তখন পাকমণ্ডটি ডিওডিনামে প্রবেশ করে যেখানে এটি যকৃতে থেকে পিত্তরস এবং অগ্ন্যাশয় থেকে অগ্ন্যাশয়রসের পাচক এনজাইমের সাথে মিশে যায় এবং তারপর ক্ষুদ্রান্তের মধ্য দিয়ে যায়, যেখানে পরিপাক চলতে থাকে। যখন খাদ্য দ্রব্য সম্পূর্ণভাবে পরিপাক হয়ে | (GI), includes the small intestine and all of the large intestine. The intestine is also called the bowel or the gut. The lower GI starts at the pyloric sphincter of the stomach and finishes at the anus. The small intestine is subdivided into the duodenum, the jejunum and the ileum. The caecum marks the division between the small and large intestine. The large intestine includes the rectum and anal canal. Small intestine Food starts to arrive in the small intestine one hour after it is eaten, and after two hours the stomach has emptied. Until this time the food is termed a bolus. It then becomes the partially digested semi-liquid termed chyme. In the small intestine, the pH becomes crucial; it needs to be finely balanced in order to activate digestive enzymes. The chyme is very acidic, with a low pH, having been released from the stomach and needs to be made much more alkaline. This is achieved in the duodenum by the addition of bile from the gall bladder combined with the bicarbonate secretions from the pancreatic duct and also from secretions of bicarbonate-rich mucus from
+যেসব খেলায় একটি দল কেবল একটি ইনিংস খেলে সেসব খেলাতে সাধারণত নির্দিষ্ট সংখ্যক ওভারের বাধ্যবাধকতা দেয়া থাকে। এগুলো সীমিত ওভারের অথবা একদিনের খেলা হিসেবে পরিচিত। এতে যে দল বেশি রান করে তারাই জিতে এবং এই খেলার ফলাফলে উইকেটের কোন মূল্য নেই বলে এসব খেলায় ড্র হয় না। যদি আবহাওয়ার কারণে এই খেলায় সাময়িক বিঘ্ণ ঘটে তাহলে ডাকওয়ার্থ-লুইস পদ্ধতি নামে একটি সূত্রের মাধ্যমে খেলার জেতার লক্ষ্যমাত্রা পুনঃনির্ধারিত হয়। | -day&quot; match, and the side scoring more runs wins regardless of the number of wickets lost, so that a draw cannot occur. If this kind of match is temporarily interrupted by bad weather, then a complex mathematical formula, known as the Duckworth-Lewis method after its developers, is often used to recalculate a new target score. A one-day match can also be declared a &quot;no-result&quot; if fewer than a previously agreed number of overs have been bowled by either team, in circumstances that make normal resumption of play impossible; for example, wet weather. Distinctive elements Individual focus For a team sport, cricket places individual players under unusual scrutiny and pressure. Bowler, batsman, and fielder all act essentially independently of each other. While team managements can signal bowler or batsman to pursue certain tactics, the execution of the play itself is a series of solitary acts. Cricket is more similar to baseball than many other team sports in this regard: while the individual focus in cricket is slightly mitigated by the importance of the batting partnership and the
 
-### test_query84 · negative_test_query84_00002 · PARTIAL
+### test_query477 · negative_test_query477_00002 · PARTIAL
 
-Windows 186356 / 598999 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16864 passage 2
+Windows 191085 / 579490 · Qwen rank 2 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 15477 passage 1
 
-Small intestinal digestion, colonic reabsorption and fecal elimination
+Single innings, limited overs, run total and no draw
 
 Evaluation | Training
 ---|---
-যেখানে পরিপাক চলতে থাকে। যখন খাদ্য দ্রব্য সম্পূর্ণভাবে পরিপাক হয়ে যায়, তখন এটি রক্তে শোষিত হয়। পুষ্টি রস শোষণের ৯৫% ক্ষুদ্রান্তের মধ্যে ঘটে থাকে। জল এবং খনিজ দ্রব্য কোলনে (বৃহৎ অন্ত্র) শোষিত হয়। কিছু ভিটামিন, যেমন বায়োটিন এবং ভিটামিন কে (K2MK7) কোলন ব্যাকটেরিয়া দ্বারা উৎপাদিত হয় এবং রক্তে শোষিত হয়। শেষে মলদ্বার থেকে বর্জ্য উপাদান বহিষ্কিত হয়। | for the continuation of digestion as is the production of mucus in the stomach. Peristalsis is the rhythmic contraction of muscles that begins in the oesophagus and continues along the wall of the stomach and the rest of the gastrointestinal tract. This initially results in the production of chyme which when fully broken down in the small intestine is absorbed as chyle into the lymphatic system. Most of the digestion of food takes place in the small intestine. Water and some minerals are reabsorbed back into the blood in the colon of the large intestine. The waste products of digestion (faeces) are defecated from the anus via the rectum. Components There are several organs and other components involved in the digestion of food. The organs known as the accessory digestive glands are the liver, gall bladder and pancreas. Other components include the mouth, teeth and epiglottis. The largest structure of the digestive system is the gastrointestinal tract (GI tract). This starts at the mouth and ends at the anus, covering a distance of about nine (9) metres. The largest part of the
+যেসব খেলায় একটি দল কেবল একটি ইনিংস খেলে সেসব খেলাতে সাধারণত নির্দিষ্ট সংখ্যক ওভারের বাধ্যবাধকতা দেয়া থাকে। এগুলো সীমিত ওভারের অথবা একদিনের খেলা হিসেবে পরিচিত। এতে যে দল বেশি রান করে তারাই জিতে এবং এই খেলার ফলাফলে উইকেটের কোন মূল্য নেই বলে এসব খেলায় ড্র হয় না। যদি আবহাওয়ার কারণে এই খেলায় সাময়িক বিঘ্ণ ঘটে তাহলে ডাকওয়ার্থ-লুইস পদ্ধতি নামে একটি সূত্রের মাধ্যমে খেলার জেতার লক্ষ্যমাত্রা পুনঃনির্ধারিত হয়। | raw. If the match has only a single innings per side, then a maximum number of deliveries for each innings is often imposed. Such a match is called a &quot;limited overs&quot; or &quot;one-day&quot; match, and the side scoring more runs wins regardless of the number of wickets lost, so that a draw cannot occur. If this kind of match is temporarily interrupted by bad weather, then a complex mathematical formula, known as the
 
-### test_query84 · negative_test_query84_00002 · PARTIAL
+### test_query477 · negative_test_query477_00002 · PARTIAL
 
-Windows 186355 / 599018 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16864 passage 11
+Windows 191086 / 579487 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15477 passage 0
 
-Duodenal bile and pancreatic secretions mix with chyme
+Weather-adjusted target and insufficient overs produce no result
 
 Evaluation | Training
 ---|---
-কিছু সময় পরে (সাধারণত মানুষের মধ্যে ১-২ ঘণ্টা, কুকুরের মধ্যে ৪-৬ ঘণ্টা, বাড়ির বিড়ালের ৩-৪ ঘণ্টার মধ্যে), পুরু তরলকে বলা হয় পাকমণ্ড। যখন পাইলোরিক স্ফিংটার ভালভ প্রর্দশিত হয়, তখন পাকমণ্ডটি ডিওডিনামে প্রবেশ করে যেখানে এটি যকৃতে থেকে পিত্তরস এবং অগ্ন্যাশয় থেকে অগ্ন্যাশয়রসের পাচক এনজাইমের সাথে মিশে যায় এবং তারপর ক্ষুদ্রান্তের মধ্য দিয়ে যায়, যেখানে পরিপাক চলতে থাকে। যখন খাদ্য দ্রব্য সম্পূর্ণভাবে পরিপাক হয়ে | he duodenum by the addition of bile from the gall bladder combined with the bicarbonate secretions from the pancreatic duct and also from secretions of bicarbonate-rich mucus from duodenal glands known as Brunner&#x27;s glands. The chyme arrives in the intestines having been released from the stomach through the opening of the pyloric sphincter. The resulting alkaline fluid mix neutralises the gastric acid which would damage the lining of the intestine. The mucus component lubric
+একটি সূত্রের মাধ্যমে খেলার জেতার লক্ষ্যমাত্রা পুনঃনির্ধারিত হয়। একদিনের খেলার ফলাফল অমীমাংসিত হতে পারে যদি কোন দলই একটি সর্বনিম্ন সংখ্যক ওভার খেলতে না পারে। আবহাওয়া খারাপ থাকার কারণেই সাধারণত এ ঘটনা ঘটে। | -day&quot; match, and the side scoring more runs wins regardless of the number of wickets lost, so that a draw cannot occur. If this kind of match is temporarily interrupted by bad weather, then a complex mathematical formula, known as the Duckworth-Lewis method after its developers, is often used to recalculate a new target score. A one-day match can also be declared a &quot;no-result&quot; if fewer than a previously agreed number of overs have been bowled by either team, in circumstances that make normal resumption of play impossible; for example, wet weather. Distinctive elements Individual focus For a team sport, cricket places individual players under unusual scrutiny and pressure. Bowler, batsman, and fielder all act essentially independently of each other. While team managements can signal bowler or batsman to pursue certain tactics, the execution of the play itself is a series of solitary acts. Cricket is more similar to baseball than many other team sports in this regard: while the individual focus in cricket is slightly mitigated by the importance of the batting partnership and the
 
-### test_query84 · negative_test_query84_00002 · PARTIAL
+### test_query477 · negative_test_query477_00002 · PARTIAL
 
-Windows 186356 / 1001135 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4497 passage 14
+Windows 191085 / 552912 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13666 passage 1
 
-Small bowel nutrient absorption and colonic bacteria
+Duckworth–Lewis resets target in weather-interrupted limited-overs match
 
 Evaluation | Training
 ---|---
-যেখানে পরিপাক চলতে থাকে। যখন খাদ্য দ্রব্য সম্পূর্ণভাবে পরিপাক হয়ে যায়, তখন এটি রক্তে শোষিত হয়। পুষ্টি রস শোষণের ৯৫% ক্ষুদ্রান্তের মধ্যে ঘটে থাকে। জল এবং খনিজ দ্রব্য কোলনে (বৃহৎ অন্ত্র) শোষিত হয়। কিছু ভিটামিন, যেমন বায়োটিন এবং ভিটামিন কে (K2MK7) কোলন ব্যাকটেরিয়া দ্বারা উৎপাদিত হয় এবং রক্তে শোষিত হয়। শেষে মলদ্বার থেকে বর্জ্য উপাদান বহিষ্কিত হয়। | Befsztyki, kotlety i zrazy potrafią czasami zalegać w żołądku długie godziny wywołując nieprzyjemne objawy. W przypadku niektórych osób stan taki powtarza się po każdym mięsnym posiłku. Włączenie do diety wyciągu enzymów papai usatysfakcjonuje więc każdego wielbiciela mięs. Po obróbce enzymatycznej, pokarmy z żołądka przesuwają się do jelita cienkiego. To tu następuje główny etap trawienia, a w dalszej części jelita wchłanianie już rozłożonych substancji. Powierzchnia jelita cienkiego dochodzi do 200 m2! Zakończona milionami mikrokosmków wchłania wodę, produkty rozkładu białek, tłuszczów i węglowodanów oraz witaminy i składniki mineralne. Niestrawione resztki pokarmów trafiają do jelita grubego. Ta część przewodu pokarmowego stwarza bardzo korzystne warunki do rozwoju flory bakteryjnej, zarówno tej pożytecznej, jak i chorobotwórczej. Tylko przewaga tych pierwszych może utrzymać w zdrowiu nasze jelita. Jednakże ich żywot w jelitach jest bardzo krótki (do 10 dni). Muszą być więc systematycznie dostarczane z zewnątrz z
+যেসব খেলায় একটি দল কেবল একটি ইনিংস খেলে সেসব খেলাতে সাধারণত নির্দিষ্ট সংখ্যক ওভারের বাধ্যবাধকতা দেয়া থাকে। এগুলো সীমিত ওভারের অথবা একদিনের খেলা হিসেবে পরিচিত। এতে যে দল বেশি রান করে তারাই জিতে এবং এই খেলার ফলাফলে উইকেটের কোন মূল্য নেই বলে এসব খেলায় ড্র হয় না। যদি আবহাওয়ার কারণে এই খেলায় সাময়িক বিঘ্ণ ঘটে তাহলে ডাকওয়ার্থ-লুইস পদ্ধতি নামে একটি সূত্রের মাধ্যমে খেলার জেতার লক্ষ্যমাত্রা পুনঃনির্ধারিত হয়। | The Duckworth–Lewis method (often written as D/L method) is a mathematical formulation designed to calculate the target score for the team batting second in a limited overs cricket match interrupted by weather or other circumstances. It is generally accepted to be the most accurate method of setting a target score. The D/L method was devised by two English statisticians, Frank Duckworth and Tony Lewis. The basic principle is that each team in a limited-overs match has two resources available with which to score runs: wickets remaining, and overs to play. Where overs are lost, setting an adjusted target for the team batting second is not as simple as reducing the run target proportionally to the loss in overs, because a team with ten wickets in hand and 25 overs to bat can be expected to play more aggressively than if they had ten wickets and a full 50 overs, for example, and can consequently achieve a higher run rate. The Duckworth–Lewis method is an attempt to set a statistically fair target for the second team&#x27;s innings, based on the score achieved by the first team, taking
 
-### test_query84 · negative_test_query84_00002 · PARTIAL
+### test_query477 · negative_test_query477_00005 · PARTIAL
 
-Windows 186355 / 1389703 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 32189 passage 0
+Windows 191090 / 579493 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15477 passage 8
 
-Small intestinal digestion aided by liver pancreas secretions
+Two umpires at bowler&#x27;s wicket and square leg
 
 Evaluation | Training
 ---|---
-কিছু সময় পরে (সাধারণত মানুষের মধ্যে ১-২ ঘণ্টা, কুকুরের মধ্যে ৪-৬ ঘণ্টা, বাড়ির বিড়ালের ৩-৪ ঘণ্টার মধ্যে), পুরু তরলকে বলা হয় পাকমণ্ড। যখন পাইলোরিক স্ফিংটার ভালভ প্রর্দশিত হয়, তখন পাকমণ্ডটি ডিওডিনামে প্রবেশ করে যেখানে এটি যকৃতে থেকে পিত্তরস এবং অগ্ন্যাশয় থেকে অগ্ন্যাশয়রসের পাচক এনজাইমের সাথে মিশে যায় এবং তারপর ক্ষুদ্রান্তের মধ্য দিয়ে যায়, যেখানে পরিপাক চলতে থাকে। যখন খাদ্য দ্রব্য সম্পূর্ণভাবে পরিপাক হয়ে | por donde entrar los alimentos que son ya triturados y envueltos por la saliva producida en las glándulas salivares. En la boca existen piezas y estructuras diferentes según los animales y el tipo de alimentación que posean. En el caso de los vertebrados existen dientes duros que cortan, machacan y trituran el alimento. 2º.- El alimento triturado y envuelto en saliva pasa por la faringe, esófago y llega al estómago, donde se almacena y es parcialmente digerido con los jugos gástricos que produce la pared del estómago. Se digiere el alimento física y químicamente. 3º.- Del estómago pasa al intestino delgado que completa la digestión gracias a sus jugos y al aporte de jugos producidos por el hígado y el páncreas que vierten su contenido en él. 4º.- Al final, el alimento está totalmente digerido y es absorbido por la sangre. La sangre se lo lleva a todas las células del cuerpo.
+প্রতি খেলায় মাঠে দুইজন আম্পায়ার থাকেন যারা খেলা পরিচালনা করেন। একজন আম্পায়ার (ফিল্ড আম্পায়ার) বোলার যে প্রান্ত থেকে বল করেন সেই প্রান্তে উইকেটের পিছনে অবস্থান করেন। মাঠে তিনিই অধিকাংশ সিদ্ধান্ত গ্রহণ করেন। অন্য আম্পায়ার (স্কয়ার লেগ আম্পায়ার) মাঠে স্কয়ার লেগ অবস্থানে থাকেন, যাতে তিনি ব্যাটসম্যানকে পাশ থেকে দেখতে পারেন এবং তিনি যেসব সিদ্ধান্ত গ্রহণে ফিল্ড আম্পায়ারকে সাহায্য করেন। পেশাদার খেলায় | less predictable manner. During cricket matches, the quality of the ball changes to a point where it is no longer usable, and during this decline its properties alter and thus influence the match. Players will therefore attempt to changes the properties of the ball in order to influence its flight. Polishing the ball and wetting it with sweat or saliva is legal, even when the polishing is deliberately done on one side only to increase the ball&#x27;s swing, while rubbing other substances into the ball, scratching the surface or picking at the seam is illegal ball tampering. Umpires and scorers The game on the field is regulated by two umpires, one of whom stands behind the wicket at the bowler&#x27;s end, the other in a position called &quot;square leg&quot;, a position 15–20 metres to the side of the &quot;on strike&quot; batsman. The main role of the umpires is to adjudicate on whether a ball is correctly bowled (not a no ball or a wide), when a run is scored, and whether a batsman is out (the fielding side must appeal to the umpire, usually with the phrase How&#x27;s That?). Umpires also determine when
 
-### test_query84 · negative_test_query84_00003 · PARTIAL
+### test_query477 · negative_test_query477_00005 · PARTIAL
 
-Windows 186357 / 1113023 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 2299 passage 10
+Windows 191091 / 453696 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4581 passage 5
 
-Digestive tract and accessory organs digest and absorb
+Third umpire uses video, match referee enforces Laws
 
 Evaluation | Training
 ---|---
-যে তন্ত্রের মাধ্যমে পরিপাক ও শোষণ ক্রিয়া সম্পন্ন হয়, তাকে পৌষ্টিক তন্ত্র বলে। মানব দেহের পৌষ্টিক তন্ত্র পৌষ্টিকনালী ও সংশ্লিষ্ট পৌষ্টিক গ্রন্থিগুলো নিয়ে গঠিত। | Sistema difgestivo O sistema digestório (antes sistema digestivo ou aparelho digestivo ) é formado por um conjunto de órgãos cuja função é transformar os alimentos, por. Sistema digestivo digestão dos alimentos absorção de nutrientes alimentos materiais que contêm uma mistura de substâncias orgânicas (glícidos, lípidos e. • identificar os principais componentes do sistema digestório e citar as principais funções de cada um • descrever a anatomia dos componentes do sistema. Pesquisas relacionadas a sistema digestivo sistema digestivo - exercícios para imprimir exercicios de sistema digestório com gabarito. Digestão o processo digestivo compreende processos mecânicos e químicos processos mecânicos: trata-se do ato de mastigar, fragmentar, misturar à saliva e. Sistema digestivo: uma animação mostrando as etapas da digestão dos alimentos deste a mastigação até a eliminação pelo anus por exemplo, a. Sistema digestivo x-tudo o sistema digestivo é composto por um conjunto de órgãos ligados entre si, da boca até o ânus, e outros órgãos que ajudam
+ব সিদ্ধান্ত গ্রহণে ফিল্ড আম্পায়ারকে সাহায্য করেন। পেশাদার খেলায় মাঠের বাইরে একজন অতিরিক্ত আম্পায়ার থাকেন যিনি তৃতীয় আম্পায়ার বা থার্ড আম্পায়ার নামে পরিচিত। মাঠের আম্পায়ারেরা কোন সিদ্ধান্ত গ্রহণে প্রয়োজনবোধে তৃতীয় আম্পায়ারের সাহায্য নিতে পারেন যিনি টেলিভিশনে পুণঃপ্রচার দেখে সিদ্ধান্ত নেন। আন্তর্জাতিক খেলাগুলোতে মাঠের বাইরে একজন ম্যাচ রেফারি থাকেন, যিনি খেলাটি ক্রিকেটের আইনানুযায়ী হচ্ছে | interrupt or even abandon the match due to circumstances likely to endanger the players, such as a damp pitch or deterioration of the light. Off the field and in televised matches, there is often a third umpire who can make decisions on certain incidents with the aid of video evidence. The third umpire is mandatory under the playing conditions for Test matches and limited overs internationals played between two ICC full members. These matches also have a match referee whose job is to ensure that play is within the Laws of cricket and the spirit of the game. The match details, including runs and dismissals, are recorded by two official scorers, one representing each team. The scorers are directed by the hand signals of an umpire. For example, the umpire raises a forefinger to signal that the batsman is out (has been dismissed); he raises both arms above his head if the batsman has hit the ball for six runs. The scorers are required by the Laws of cricket to record all runs scored, wickets taken and overs bowled; in practice, they also note significant amounts of additional data
 
-### test_query840 · negative_test_query840_00002 · PARTIAL
+### test_query477 · negative_test_query477_00005 · PARTIAL
 
-Windows 195512 / 577946 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15370 passage 15
+Windows 191091 / 453705 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4581 passage 9
 
-Ikshvaku founded Solar dynasty, Manu descended from Surya
+Third umpire reviews decisions using TV replays
 
 Evaluation | Training
 ---|---
-ক্ষ্বাকু, যিনি সৌর রাজবংশের প্রতিষ্ঠাতা ছিলেন। মনুর পুত্র হিসেবে ইল সূর্যের নাতি। বায়ু পুরাণ এবং ব্রহ্মাণ্ড পুরাণে পাওয়া অন্য একটি বিবরণ অনুসারে, ইলা নারী হয়ে জন্মগ্রহণ করেছিলেন এবং নারীই ছিলেন। | the Vedas, which details the moral code of conduct, of living and the division of society according to the caste system. House of Ikshvaku Ikshvaku was the son of Manu, the first mortal man and son of Surya, and founder of the Suryavansha (Solar dynasty). Great kings like Harishchandra the Truthful and Rama were born in this house. Bharatavarsha The first king to conquer all of the world was Bharata, son of Dushyanta and Shakuntala. All of this world, Vishwa, is named Bharatavarsha, or The Land of Bharata, or The Cherished Land. The Pandavas and the Kauravas were born in this dynasty.
+ব সিদ্ধান্ত গ্রহণে ফিল্ড আম্পায়ারকে সাহায্য করেন। পেশাদার খেলায় মাঠের বাইরে একজন অতিরিক্ত আম্পায়ার থাকেন যিনি তৃতীয় আম্পায়ার বা থার্ড আম্পায়ার নামে পরিচিত। মাঠের আম্পায়ারেরা কোন সিদ্ধান্ত গ্রহণে প্রয়োজনবোধে তৃতীয় আম্পায়ারের সাহায্য নিতে পারেন যিনি টেলিভিশনে পুণঃপ্রচার দেখে সিদ্ধান্ত নেন। আন্তর্জাতিক খেলাগুলোতে মাঠের বাইরে একজন ম্যাচ রেফারি থাকেন, যিনি খেলাটি ক্রিকেটের আইনানুযায়ী হচ্ছে | (or &quot;Howzat&quot;). In some matches, particularly test matches, either team may request a review by a third umpire who can use a decision review system (DRS), which includes TV replays and other electronic equipment such as Hawk-Eye, Hot Spot and the Snickometer. After a bowler has bowled six times (an over), another member of the fielding team is designated as the new bowler, the old bowler taking up a fielding position. The bats
 
-### test_query841 · negative_test_query841_00001 · PARTIAL
+### test_query477 · negative_test_query477_00006 · PARTIAL
 
-Windows 195523 / 549028 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13404 passage 10
+Windows 191093 / 453697 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4581 passage 5
 
-Kleptomania from Greek terms for stealing and mania
+Cricket scorers log runs, wickets, overs and extra data
 
 Evaluation | Training
 ---|---
-চৌর্যোন্মাদ শব্দের ইংরেজি শব্দ ক্লেপটোম্যানিয়া গ্রিক ভাষার κλέπτω (ক্লেপটো) এবং μανία (ম্যানিয়া) শব্দ থেকে এসেছে যার অর্থ যথাক্রমে &quot;চুরি করা&quot; ও &quot; পাগলের মতো তীব্র আকাঙ্ক্ষা&quot; থেকে এসেছে। এর অর্থ দাঁড়ায় &quot;চুরির প্রতি বাধ্যবাধকতা&quot;। | ly a female activity, and doctors began to redefine some shoplifting as what Swiss doctor André Matthey had then newly christened &quot;klopemania&quot; (kleptomania), from the Greek words &quot;kleptein&quot; (stealing) and &quot;mania&quot; (insanity). Kleptomania was primarily attributed to wealthy and middle-class women, and in 1896 was criticized by anarchist Emma Goldman as a way for the rich to excuse their own class from punishment, while continuing to punish the poor for the same acts. In the 1960
+সাধারণত প্রতিটি দল একজন করে দুইজন স্কোরার নিয়োগ করে থাকে। ক্রিকেটের আইন অনুসারে অফিসিয়াল স্কোরার কত রান হয়েছে, কত উইকেট পড়েছে, এবং কত ওভার খেলা হয়েছে তা লিপিবদ্ধ করে রাখে। তারা আম্পায়ারের সংকেত দেখে এবং খেলার বিরতিতে আম্পায়ারের সাথে স্কোর মিলিয়ে দেখে তা ঠিক আছে কিনা। বাস্তবে স্কোরাররা আরো অনেক ব্যাপার লিপিবদ্ধ করে, যেমনঃ বোলারের বোলিং পরিসংখ্যান, কোন দল কি হারে বোলিং করেছে এবং দলগুলোর বিভিন্ন গড় ও | runs. The scorers are required by the Laws of cricket to record all runs scored, wickets taken and overs bowled; in practice, they also note significant amounts of additional data relating to the game. Innings The innings (ending with &#x27;s&#x27; in both singular and plural form) is the term used for the collective performance of the batting side. In theory, all eleven members of the batting side take a turn to bat but, for various reasons, an innings can end before they all do so. Depending on the type of match being played, each team
 
-### test_query843 · negative_test_query843_00005 · PARTIAL
+### test_query477 · negative_test_query477_00006 · PARTIAL
 
-Windows 195556 / 1289860 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 5166 passage 8
+Windows 191093 / 453696 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4581 passage 5
 
-ASUS fast startup, excellent speakers and SSD
+Opposing scorers record runs, wickets and overs from signals
 
 Evaluation | Training
 ---|---
-্রাবুকের সাথে তুলনায় করা হয় এবং সিনেট একে চমৎকার প্রতিদ্বন্ধি বলে মন্তব্য করে। অন্য যেসকল বৈশিষ্ট্য নিরীক্ষকরা প্রছন্দ করে সেগুলো হল ব্যাং এন্ড ওউলফসেন স্পীকার, দ্রুত বুট সময় (এসুস বাইওস নকশার কারণে) এবং সাধারণ কাজের দ্রুততা (এসএসডি ও স্যান্ডি ব্রিজ প্রসেসর ব্যবহারের ফলে)। যদিও পর্দার কন্ট্রাস্ট রেশিও, রংয়ের সামঞ্জস্য এবং পর্দার কৌনিক দৃষ্টি ও তীক্ষ্ণতা নিয়ে সমালোচনার মুখে পড়ে এসুস। তাছাড়া অগভীর ধাতুর | I am not sure why this laptop has a mini-VGA instead of a mini-DisplayPort connector. The future is in high-resolution monitors.Read more › I. First Impressions I&#x27;m a big fan of presentation, and ASUS didn&#x27;t disappoint. The unboxing experience is satisfying, and as a gadget lover this is one of the best parts of getting a new &quot;toy.&quot; Attractive packaging and creative boxing. Bootup times are crisp and smart: 5-7 seconds when plugged in, with a couple of seconds extra on battery power.Read more › The sound is amazing, one of the best in speaker quality I have heard. The display is top notch. The GPU is what I was looking for, a game worthy card. Having that on an i7 with 8GB of RAM, and an SSD, with three USB 3 ports, this doesn&#x27;t lack for anything on my list. I understand the price is high, but anything in the 1000-1500 range comes with serious compromise--only 4GB of RAM, a spinning HDD, an Intel HD 4000 onboard card. I wouldn&#x27;t have any of that at this stage, and could not find anything with those specs in a light (sub 3 lbs), thin &quot;ultrabook&quot;. When you need those specs in a
+সাধারণত প্রতিটি দল একজন করে দুইজন স্কোরার নিয়োগ করে থাকে। ক্রিকেটের আইন অনুসারে অফিসিয়াল স্কোরার কত রান হয়েছে, কত উইকেট পড়েছে, এবং কত ওভার খেলা হয়েছে তা লিপিবদ্ধ করে রাখে। তারা আম্পায়ারের সংকেত দেখে এবং খেলার বিরতিতে আম্পায়ারের সাথে স্কোর মিলিয়ে দেখে তা ঠিক আছে কিনা। বাস্তবে স্কোরাররা আরো অনেক ব্যাপার লিপিবদ্ধ করে, যেমনঃ বোলারের বোলিং পরিসংখ্যান, কোন দল কি হারে বোলিং করেছে এবং দলগুলোর বিভিন্ন গড় ও | interrupt or even abandon the match due to circumstances likely to endanger the players, such as a damp pitch or deterioration of the light. Off the field and in televised matches, there is often a third umpire who can make decisions on certain incidents with the aid of video evidence. The third umpire is mandatory under the playing conditions for Test matches and limited overs internationals played between two ICC full members. These matches also have a match referee whose job is to ensure that play is within the Laws of cricket and the spirit of the game. The match details, including runs and dismissals, are recorded by two official scorers, one representing each team. The scorers are directed by the hand signals of an umpire. For example, the umpire raises a forefinger to signal that the batsman is out (has been dismissed); he raises both arms above his head if the batsman has hit the ball for six runs. The scorers are required by the Laws of cricket to record all runs scored, wickets taken and overs bowled; in practice, they also note significant amounts of additional data
 
-### test_query844 · negative_test_query844_00000 · PARTIAL
+### test_query477 · negative_test_query477_00007 · PARTIAL
 
-Windows 195564 / 640936 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 2847 passage 15
+Windows 191095 / 453586 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4576 passage 1
 
-IP address divides into network and host portions
+Oval or round cricket field and rope boundary
 
 Evaluation | Training
 ---|---
-একই সাবনেটের অধীনে থাকা কম্পিউটারগুলোকে শনাক্তকরণের ক্ষেত্রে এদের আইপি ঠিকানায় অভিন্ন মোস্ট-সিগনিফিকেন্ট-বিটের একটি গ্রুপকে অন্তর্ভুক্ত করা হয়। এর ফলে একটি আইপি ঠিকানার দুটি অংশে যৌক্তিক বিভাজন ঘটে: প্রথম অংশটি নেটওয়ার্ক নাম্বার বা রাউটিং প্রিফিক্স এবং শেষ অংশটি হোস্ট আইডেন্টিফায়ার যা বিশেষ একটি হোস্ট বা নেটওয়ার্ক ইন্টারফেসকে নির্দেশ করে। | Assistant: Common characteristics of an IP address include: 1. Unique identifier: Every device connected to a network has a unique IP address, which distinguishes it from all other devices on the network. 2. Numeric format: An IP address is typically represented as a series of four numbers (IPv4) or eight groups of four hexadecimal digits (IPv6), both separated by periods or colons, respectively. 3. Hierarchical structure: IP addresses are structured in a hierarchical manner, where different portions of the address denote specific network and host information. 4. Divided into network and host portions: IP addresses have a network portion that identifies the network to which the device belongs and a host portion that identifies the specific device within that network. 5. Provides location information: The network portion of an IP address can provide some information about the geographic location of the device or the network to which it is connected. 6. …
+ক্রিকেট মাঠ একটি বিশাল বিশাল বৃত্তাকার অথবা ডিম্বাকার ঘাসবহুল জমিনের উপর নির্মিত হয়। যদিও মাঠের আকারের বেলায় সুনির্দিষ্ট কোন নিয়ম নেই তবে এটির ব্যাস সাধারণত ৪৫০ ফুট (১৩৭ মি) থেকে ৫০০ ফুট (১৫০ মি) এর মধ্যে হয়ে থাকে। অধিকাংশ মাঠেই দড়ি দিয়ে মাঠের পরিসীমা ঘেরা দেয়া থাকে যা সীমানা নামে পরিচিত। | the winner decides whether to bat or field first. The cricket field is usually circular or oval in shape, with a rectangular pitch at the center. The edge of the playing field is marked with a boundary, which could be a fence, part of the stands, a rope or a painted line. At each end of the pitch is a wooden target called a wicket, placed 22 yards apart. The pitch is marked with painted lines: a bowling crease in line with the wicket, and a batting or popping crease four
 
-### test_query844 · negative_test_query844_00001 · PARTIAL
+### test_query477 · negative_test_query477_00007 · PARTIAL
 
-Windows 195565 / 1270713 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 923 passage 14
+Windows 191095 / 453689 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4581 passage 1
 
-IP assigns device addresses and has IPv4/IPv6 versions
+Grassy, usually oval field without prescribed dimensions
 
 Evaluation | Training
 ---|---
-ইন্টারনেটের সাথে যুক্ত প্রতিটি কম্পিউটারের একটি ঠিকানা থাকে; যাকে আমরা আইপি ঠিকানা বলে জানি। এই আইপি ঠিকানার দুটি ভার্সন আছে। যেটি আইপি ভার্সন ৪ এবং আইপি ভার্সন ৬ নামে পরিচিত। | La comunicación entre todos los dispositivos conectados a Internet (ordenadores, tabletas, smartphones, objetos del Internet de las cosas, routers, etc.) es posible técnicamente gracias a un conjunto de reglas y estándares, los llamados protocolos de Internet. Estos protocolos, que se usan de forma pública, libre y gratuita, nacieron por la autorregulación y son antiguos: fueron redactados entre 1975 y 1981, y se remontan a una época en la que los primeros ordenadores personales acababan de salir al mercado; evidentemente tampoco existía la web o los buscadores, y mucho menos la banda ancha o los teléfonos inteligentes. Existe una nueva versión de la Red, la 6 o IPv6, escrita en 1998 para superar el agotamiento del espacio de direcciones, que se limita a unos 4.000 millones de direcciones únicas. Pero el número de internautas en todo el mundo ya supera esa cifra” Entre tales protocolos está el protocolo IP (o Internet Protocol en inglés), cuya versión actual en uso en todo Internet es la 4, o IPv4. Su función principal es asignar a cada máquina conectada a la Red
+ক্রিকেট মাঠ একটি বিশাল বিশাল বৃত্তাকার অথবা ডিম্বাকার ঘাসবহুল জমিনের উপর নির্মিত হয়। যদিও মাঠের আকারের বেলায় সুনির্দিষ্ট কোন নিয়ম নেই তবে এটির ব্যাস সাধারণত ৪৫০ ফুট (১৩৭ মি) থেকে ৫০০ ফুট (১৫০ মি) এর মধ্যে হয়ে থাকে। অধিকাংশ মাঠেই দড়ি দিয়ে মাঠের পরিসীমা ঘেরা দেয়া থাকে যা সীমানা নামে পরিচিত। | ings when they have accumulated enough runs, in the hope that they will have enough time left to dismiss the other team and thus avoid a draw, but risking a loss if the other team scores enough runs. Pitch, wickets and creases Playing surface Cricket is played on a grassy field. The Laws of Cricket do not specify the size or shape of the field, but it is often oval. In the centre
 
-### test_query845 · negative_test_query845_00002 · PARTIAL
+### test_query478 · negative_test_query478_00000 · PARTIAL
 
-Windows 195576 / 738230 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 5907 passage 7
+Windows 191096 / 456305 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4720 passage 14
 
-Flora denotes plant life of place or time
+Luna 1 flyby, Luna 2 impact, Luna 3 photos
 
 Evaluation | Training
 ---|---
-উদ্ভিদ প্রজাতির সংস্থানের প্যাটার্ন উল্লেখযোগ্য। জীববৈচিত্র্যের প্যাটার্নগুলো তেমনভাবে প্রকাশ করা হয় না। একটি ফ্লোরা বা উদ্ভিদকুল হল একটি নির্দিষ্ট স্থান বা নির্দিষ্ট সময়কালে সমস্ত উদ্ভিদ প্রজাতির একটি সম্মিলিত গোষ্ঠী, যেখানে প্রতিটি প্রজাতি ব্যাপকভাবে অন্যান্য প্রজাতির সাথে সম্পর্কযুক্ত। এই গোষ্ঠী তথা ফ্লোরা সাধারণ বৈশিষ্ট্যগুলির ভিত্তিতে যেমন উদ্ভিদের উপাদান অনুসারে তৈরি হতে পারে। সেই উপাদানটি | Flora is the plant life occurring in a particular region or time, generally the naturally occurring or indigenous—native plant life. The corresponding term for animal life is fauna. &quot;Flora&quot;, &quot;fauna&quot; and other forms of life such as fungi are collectively referred to as biota. Sometimes bacteria and fungi are also referred to as flora, as in the terms gut flora or skin flora.
+চাঁদই একমাত্র জ্যোতির্বৈজ্ঞানিক বস্তু যাতে মানুষ ভ্রমণ করেছে এবং যার পৃষ্ঠতলে মানুষ অবতরণ করেছে। প্রথম যে কৃত্রিম বস্তুটি পৃথিবীর অভিকর্ষ অতিক্রম করেছিল এবং চাঁদের কাছ দিয়ে উড়ে যেতে সক্ষম হয়েছিল তা হল সোভিয়েত ইউনিয়নের লুনা ১। লুনা ২ প্রথবারের মত চাঁদের পৃষ্ঠতলকে প্রভাবান্বিত করেছিল। চাঁদের দূরবর্তী যে অংশটা স্বাভাবিকভাবে লুকায়িত থাকে তার প্রথম সাধারণ ছবি তুলেছিল লুনা ৩। এই তিনটি ঘটনাই সোভিয়েত | acceleration of interest in exploration of the Moon. Once launchers had the necessary capabilities, these nations sent unmanned probes on both flyby and impact/lander missions. Spacecraft from the Soviet Union&#x27;s Luna program were the first to accomplish a number of goals: following three unnamed, failed missions in 1958, the first human-made object to escape Earth&#x27;s gravity and pass near the Moon was Luna 1; the first human-made object to impact the lunar surface was Luna 2, and the first photographs of the normally occluded far side of the Moon were made by Luna 3, all in 1959. The first spacecraft to perform a successful lunar soft landing was Luna 9 and the first unmanned vehicle to orbit the Moon was Luna 10, both in 1966. Rock and soil samples were brought back to Earth by three Luna sample return missions (Luna 16 in 1970, Luna 20 in 1972, and Luna 24 in 1976), which returned 0.3 kg total. Two pioneering robotic rovers landed on the Moon in 1970 and 1973 as a part of Soviet Lunokhod programme. United States missions The United States launched unmanned probes to develop
 
-### test_query847 · negative_test_query847_00001 · PARTIAL
+### test_query478 · negative_test_query478_00000 · PARTIAL
 
-Windows 195600 / 1324976 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 13761 passage 7
+Windows 191097 / 456305 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4720 passage 14
 
-Athena protected Greek cities, especially Athens
+Soviet 1959 far-side photos and 1966 firsts
 
 Evaluation | Training
 ---|---
-অ্যাথেনাকে গ্রিক নগর সমূহের বিশেষ করে এথেন্সের প্রধান রক্ষক বলা হতো। তার নাম অনূসারেই এথেন্সের নামকরণ করা হয়। দেবীদের মধ্যে একমাত্র তিনিই কঠোরভাবে সতীত্ব রক্ষা করতেন। | Athena or Athene, often given the epithet Pallas, is an ancient Greek goddess associated with wisdom, warfare, and handicraft who was later syncretized with the Roman goddess Minerva. Athena was regarded as the patron and protectress of various cities across Greece, particularly the city of Athens, from which she most likely received her name. The Parthenon on the Acropolis of Athens is dedicated to her. Her major symbols include owls, olive trees, snakes, and the Gorgoneion. In art, she is generally depicted wearing a helmet and holding a spear.
+িত থাকে তার প্রথম সাধারণ ছবি তুলেছিল লুনা ৩। এই তিনটি ঘটনাই সোভিয়েত ইউনিয়নের পরিচালনায় ১৯৫৯ সালে সংঘটিত হয়। ১৯৬৬ সালে লুনা ৯ প্রথমবারের মত চন্দ্রপৃষ্ঠে অবতরণ করে এবং লুনা ১০ প্রথমবারের মতো চাঁদের কক্ষপথ পরিক্রমণ করতে সমর্থ হয়। যুক্তরাষ্ট্র এদিকে সোভিয়েত ইউনিয়নের সাথে পাল্লা দিতে অ্যাপোলো প্রকল্প শুরু করে। পরে ১৯৬৯ সালে, অ্যাপোলো-১১ অভিযান প্রথমবারের মতো চাঁদে মনুষ্যবাহী নভোযান অবতরণ করাতে সমর্থ হয়। | acceleration of interest in exploration of the Moon. Once launchers had the necessary capabilities, these nations sent unmanned probes on both flyby and impact/lander missions. Spacecraft from the Soviet Union&#x27;s Luna program were the first to accomplish a number of goals: following three unnamed, failed missions in 1958, the first human-made object to escape Earth&#x27;s gravity and pass near the Moon was Luna 1; the first human-made object to impact the lunar surface was Luna 2, and the first photographs of the normally occluded far side of the Moon were made by Luna 3, all in 1959. The first spacecraft to perform a successful lunar soft landing was Luna 9 and the first unmanned vehicle to orbit the Moon was Luna 10, both in 1966. Rock and soil samples were brought back to Earth by three Luna sample return missions (Luna 16 in 1970, Luna 20 in 1972, and Luna 24 in 1976), which returned 0.3 kg total. Two pioneering robotic rovers landed on the Moon in 1970 and 1973 as a part of Soviet Lunokhod programme. United States missions The United States launched unmanned probes to develop
 
-### test_query847 · negative_test_query847_00001 · PARTIAL
+### test_query478 · negative_test_query478_00000 · PARTIAL
 
-Windows 195600 / 442478 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4003 passage 6
+Windows 191098 / 388231 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 383 passage 7
 
-Athena virgin protectress of namesake Athens
+Apollo 11 first, six landings during 1969–1972
 
 Evaluation | Training
 ---|---
-অ্যাথেনাকে গ্রিক নগর সমূহের বিশেষ করে এথেন্সের প্রধান রক্ষক বলা হতো। তার নাম অনূসারেই এথেন্সের নামকরণ করা হয়। দেবীদের মধ্যে একমাত্র তিনিই কঠোরভাবে সতীত্ব রক্ষা করতেন। | Athena (; Attic Greek: , Athēnā, or , Athēnaia; Epic: , Athēnaiē; Doric: , Athānā) or Athene (; Ionic: , Athēnē), often given the epithet Pallas (; ), is the goddess of wisdom, courage, inspiration, civilization, law and justice, mathematics, strength, war strategy, the arts, crafts, and skill in ancient Greek religion and mythology. Minerva is the Roman goddess identified with Athena. Athena is known for her calm temperament, as she moves slowly to anger. She is noted to have only fought for just reasons, and would not fight without a purpose. Athena is portrayed as a shrewd companion of heroes and is the patron goddess of heroic endeavour. She is the virgin patroness of Athens. The Athenians founded the Parthenon on the Acropolis of her namesake city, Athens (Athena Parthenos), in her honour. Veneration of Athena was so persistent that archaic myths about her were recast to adapt to cultural changes. In her role as a protector of the city (polis), many people throughout the Greek world worshipped Athena as Athen
+িযান প্রথমবারের মতো চাঁদে মনুষ্যবাহী নভোযান অবতরণ করাতে সমর্থ হয়। নিল আর্মস্ট্রং এবং বাজ অলড্রিন ছিলেন প্রথম মানুষ যাঁরা চাঁদে হেঁটেছেন । পরে আরও ১০ মানুষ কেবল চাঁদে হেঁটেছিল। ১৯৬৯ থেকে ১৯৭২ সালের মধ্যে ছয়টি নভোযান চন্দ্রপৃষ্ঠে অবতরণ করে। অ্যাপোলো অভিযানের পর জ্যোতির্বিজ্ঞানীরা চাঁদে মানুষ পাঠানোর সকল পরিকল্পনা ত্যাগ করে। ২০০৯ সালে প্রথম দিকে ভারত, চন্দ্রযান নামে একটি মহাকাশযান চাঁদে পাঠায়। কিন্তু | The United States&#x27; Apollo 11 was the first manned mission to land on the Moon, on 20 July 1969. There have been six manned U.S. landings (between 1969 and 1972) and numerous unmanned landings, with no soft landings happening from 22 August 1976 until 14 December 2013.
 
-### test_query847 · negative_test_query847_00003 · PARTIAL
+### test_query478 · negative_test_query478_00000 · PARTIAL
 
-Windows 195602 / 442483 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4003 passage 9
+Windows 191097 / 388233 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 383 passage 10
 
-Athena kills childhood friend and adopts Pallas name
+Apollo 11 first crewed landing in 1969
 
 Evaluation | Training
 ---|---
-প্যালাস নিহত হয়। শোকার্ত অ্যাথিনা নিহত শখীর স্মরণে নিজের নামের সাথে প্যালাস যুক্ত করে নেন। অন্য কাহীনিতে আছে, প্যালাস নামে এক টাইটানকে হত্যা | invoked as Athena&#x27;s father, sister, foster sister, companion, or opponent in battle. One of these is Pallas, a daughter of Triton (a sea god), and a childhood friend of Athena. In every case, Athena kills Pallas, accidentally, and thereby gains the name for herself. In one telling, they practice the arts of war together until one day they have a falling out. As Pallas is about to strike Athena, Zeus intervenes. With Pallas stunned by a blow from Zeus, Athena takes advantage and kills her. Distraught over what she has done, Athena takes the name Pallas for herself. When Pallas is Athena&#x27;s father, the events, including her birth, are located near a body of water named Triton or Tritonis. When Pallas is Athena&#x27;s sister or foster-sister, Athena&#x27;s father or foster-father is Triton, the son and herald of Poseidon. But Athena may be called the daughter of Poseidon and a nymph named Tritonis, without involving Pallas. Likewise, Pallas may be Athena&#x27;s father or opponent, without involving Triton. On this topic, Walter Burkert says &quot;she is the Pallas of Athens, Pallas Athenaie, just as
+িত থাকে তার প্রথম সাধারণ ছবি তুলেছিল লুনা ৩। এই তিনটি ঘটনাই সোভিয়েত ইউনিয়নের পরিচালনায় ১৯৫৯ সালে সংঘটিত হয়। ১৯৬৬ সালে লুনা ৯ প্রথমবারের মত চন্দ্রপৃষ্ঠে অবতরণ করে এবং লুনা ১০ প্রথমবারের মতো চাঁদের কক্ষপথ পরিক্রমণ করতে সমর্থ হয়। যুক্তরাষ্ট্র এদিকে সোভিয়েত ইউনিয়নের সাথে পাল্লা দিতে অ্যাপোলো প্রকল্প শুরু করে। পরে ১৯৬৯ সালে, অ্যাপোলো-১১ অভিযান প্রথমবারের মতো চাঁদে মনুষ্যবাহী নভোযান অবতরণ করাতে সমর্থ হয়। | The Moon was first reached in September 1959 by the Soviet Union&#x27;s Luna 2, an unmanned spacecraft. The United States&#x27; NASA Apollo program achieved the only manned lunar missions to date, beginning with the first manned orbital mission by Apollo 8 in 1968, and six manned landings between 1969 and 1972, with the first being Apollo 11 in July 1969. These missions returned lunar rocks which have been used to develop a geological understanding of the Moon&#x27;s origin, internal structure, and the Moon&#x27;s later history. Since the 1972 Apollo 17 mission the Moon has been visited only by unmanned spacecraft.
 
-### test_query848 · negative_test_query848_00005 · PARTIAL
+### test_query478 · negative_test_query478_00000 · PARTIAL
 
-Windows 195614 / 1608424 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 23003 passage 5
+Windows 191098 / 445213 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4138 passage 0
 
-IUCN lists the animal as least concern
+First moonwalkers Armstrong and Aldrin, twelve across six missions
 
 Evaluation | Training
 ---|---
-ওয়ার্ল্ড কনজারভেশন ইউনিয়ন (আইইউসিএন) এর তালিকায় ভরালকে ন্যূনতম বিপদগ্রস্ত প্রাণীদের শ্রেণীতে অন্তর্ভুক্ত করা হয়েছে। | It is listed as being of least concern by the International Union for Conservation of Nature (IUCN) on the IUCN Red List due to its sufficiently large range and a lack of significant population decline, but is threatened by habitat destruction.
+িযান প্রথমবারের মতো চাঁদে মনুষ্যবাহী নভোযান অবতরণ করাতে সমর্থ হয়। নিল আর্মস্ট্রং এবং বাজ অলড্রিন ছিলেন প্রথম মানুষ যাঁরা চাঁদে হেঁটেছেন । পরে আরও ১০ মানুষ কেবল চাঁদে হেঁটেছিল। ১৯৬৯ থেকে ১৯৭২ সালের মধ্যে ছয়টি নভোযান চন্দ্রপৃষ্ঠে অবতরণ করে। অ্যাপোলো অভিযানের পর জ্যোতির্বিজ্ঞানীরা চাঁদে মানুষ পাঠানোর সকল পরিকল্পনা ত্যাগ করে। ২০০৯ সালে প্রথম দিকে ভারত, চন্দ্রযান নামে একটি মহাকাশযান চাঁদে পাঠায়। কিন্তু | an unmanned spacecraft around the Moon. On the next two missions docking maneuvers that were needed for the Moon landing were practiced and then finally the Moon landing was made on the Apollo 11 mission in July 1969. The first person to stand on the Moon was Neil Armstrong, who was followed by Buzz Aldrin, while Michael Collins orbited above. Five subsequent Apollo missions also landed astronauts on the Moon, the last in December 1972. Throughout these six Apollo spaceflights, twelve men walked on the Moon. These missions returned a wealth of scientific data and of lunar samples. Topics covered by experiments performed included soil mechanics, meteoroids, seismology, heat flow, lunar ranging, magnetic fields, and solar wind. The Moon landing marked the end of the space race; and as a gesture, Armstrong mentioned mankind when he stepped down on the Moon. Apollo set major milestones in human spaceflight. It stands alone in sending manned missions beyond low Earth orbit, and landing humans on another celestial body. Apollo 8 was the first manned spacecraft to orbit another
 
-### test_query849 · negative_test_query849_00005 · PARTIAL
+### test_query478 · negative_test_query478_00000 · PARTIAL
 
-Windows 195623 / 481722 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 1839 passage 12
+Windows 191096 / 1470614 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2364 passage 14
 
-US military created Greater Hesse after war
+Soviet Luna 1 first escaped Earth near Moon
 
 Evaluation | Training
 ---|---
-দ্বিতীয় বিশ্বযুদ্ধের পরে হেসেন অঞ্চলের একটা অংশ আবার ফ্রান্স দখল করে। অবশিষ্ট অংশ মার্কিন শাসন-বেষ্টিত পশ্চিম জার্মানির অধীনে ছিল। ফ্রান্স তাদের দখলকৃত অংশ জার্মানি থেকে পৃথক করে এবং নতুন প্রতিষ্ঠিত রিনেল্যান্ড-প্যালাটিনাটা রাজ্যের অন্তর্গত করে। অপরপক্ষে মার্কিন যুক্তরাষ্ট্র সাবেক প্রুশিয়ান প্রদেশ হেসেন-নাসাউ-এর অধিকাংশ অংশ এবং হেসেন-ডার্মস্টাট সমন্বয়ে নতুন রাজ্য গ্রেটার হেসেন বা বৃহত্তর হেসেন | Greater Hesse () was the provisional name given for a section of German territory created by the US military administration in at the end of World War II. It was formed by the Allied Control Council on 19 September 1945 and became the modern German state of Hesse on 1 December 1946.
+চাঁদই একমাত্র জ্যোতির্বৈজ্ঞানিক বস্তু যাতে মানুষ ভ্রমণ করেছে এবং যার পৃষ্ঠতলে মানুষ অবতরণ করেছে। প্রথম যে কৃত্রিম বস্তুটি পৃথিবীর অভিকর্ষ অতিক্রম করেছিল এবং চাঁদের কাছ দিয়ে উড়ে যেতে সক্ষম হয়েছিল তা হল সোভিয়েত ইউনিয়নের লুনা ১। লুনা ২ প্রথবারের মত চাঁদের পৃষ্ঠতলকে প্রভাবান্বিত করেছিল। চাঁদের দূরবর্তী যে অংশটা স্বাভাবিকভাবে লুকায়িত থাকে তার প্রথম সাধারণ ছবি তুলেছিল লুনা ৩। এই তিনটি ঘটনাই সোভিয়েত | Luna 1, also known as Mechta ( , lit.: Dream), E-1 No.4 and First Lunar Rover, was the first spacecraft to reach the vicinity of Earth&#x27;s Moon, the first spacecraft to leave Earth&#x27;s orbit, and the first to be placed in heliocentric orbit. Intended as a Moon impactor, Luna 1 was launched as part of the Soviet Luna programme in 1959.
 
-### test_query849 · negative_test_query849_00005 · PARTIAL
+### test_query478 · negative_test_query478_00000 · PARTIAL
 
-Windows 195624 / 481722 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 1839 passage 12
+Windows 191098 / 388233 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 383 passage 10
 
-Greater Hesse became Hesse in December 1946
+1969 first crewed landing, six by 1972
 
 Evaluation | Training
 ---|---
-েসেন-ডার্মস্টাট সমন্বয়ে নতুন রাজ্য গ্রেটার হেসেন বা বৃহত্তর হেসেন (জার্মান ভাষায় Groß-Hessen) প্রতিষ্ঠা করে। ১৯৪৬ সালের ডিসেম্বরে এই বৃহত্তর হেসেন-কে আনুষ্ঠানিকভাবে হেসেন নামকরণ করা হয়। | Greater Hesse () was the provisional name given for a section of German territory created by the US military administration in at the end of World War II. It was formed by the Allied Control Council on 19 September 1945 and became the modern German state of Hesse on 1 December 1946.
+িযান প্রথমবারের মতো চাঁদে মনুষ্যবাহী নভোযান অবতরণ করাতে সমর্থ হয়। নিল আর্মস্ট্রং এবং বাজ অলড্রিন ছিলেন প্রথম মানুষ যাঁরা চাঁদে হেঁটেছেন । পরে আরও ১০ মানুষ কেবল চাঁদে হেঁটেছিল। ১৯৬৯ থেকে ১৯৭২ সালের মধ্যে ছয়টি নভোযান চন্দ্রপৃষ্ঠে অবতরণ করে। অ্যাপোলো অভিযানের পর জ্যোতির্বিজ্ঞানীরা চাঁদে মানুষ পাঠানোর সকল পরিকল্পনা ত্যাগ করে। ২০০৯ সালে প্রথম দিকে ভারত, চন্দ্রযান নামে একটি মহাকাশযান চাঁদে পাঠায়। কিন্তু | The Moon was first reached in September 1959 by the Soviet Union&#x27;s Luna 2, an unmanned spacecraft. The United States&#x27; NASA Apollo program achieved the only manned lunar missions to date, beginning with the first manned orbital mission by Apollo 8 in 1968, and six manned landings between 1969 and 1972, with the first being Apollo 11 in July 1969. These missions returned lunar rocks which have been used to develop a geological understanding of the Moon&#x27;s origin, internal structure, and the Moon&#x27;s later history. Since the 1972 Apollo 17 mission the Moon has been visited only by unmanned spacecraft.
 
-### test_query849 · negative_test_query849_00005 · PARTIAL
+### test_query478 · negative_test_query478_00000 · PARTIAL
 
-Windows 195624 / 714660 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 3008 passage 9
+Windows 191098 / 388228 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 383 passage 4
 
-Greater Hesse formed from Prussian provinces and renamed
+Armstrong and Aldrin first of twelve across six landings
 
 Evaluation | Training
 ---|---
-েসেন-ডার্মস্টাট সমন্বয়ে নতুন রাজ্য গ্রেটার হেসেন বা বৃহত্তর হেসেন (জার্মান ভাষায় Groß-Hessen) প্রতিষ্ঠা করে। ১৯৪৬ সালের ডিসেম্বরে এই বৃহত্তর হেসেন-কে আনুষ্ঠানিকভাবে হেসেন নামকরণ করা হয়। | The Minister-President of Hesse (German: &quot;Ministerpräsident des Landes Hesse&quot; ), also referred to as the Premier or Minister President (also translated into English as the Prime minister of Hessen), is the head of government of the German state of Hesse. The position in its current form was created in 1946, when the provisional state of Greater Hesse was renamed. Greater Hesse had been formed in 1945 after the Second World War from the Prussian Provinces of Kurhessen and Nassau (formed from the Prussian Province of Hesse-Nassau in 1944) and the People&#x27;s State of Hesse. The current Minister-President is Volker Bouffier, heading a coalition government between the Christian Democrats and the Greens. Bouffier succeeded Roland Koch following his departure from active politics.
+িযান প্রথমবারের মতো চাঁদে মনুষ্যবাহী নভোযান অবতরণ করাতে সমর্থ হয়। নিল আর্মস্ট্রং এবং বাজ অলড্রিন ছিলেন প্রথম মানুষ যাঁরা চাঁদে হেঁটেছেন । পরে আরও ১০ মানুষ কেবল চাঁদে হেঁটেছিল। ১৯৬৯ থেকে ১৯৭২ সালের মধ্যে ছয়টি নভোযান চন্দ্রপৃষ্ঠে অবতরণ করে। অ্যাপোলো অভিযানের পর জ্যোতির্বিজ্ঞানীরা চাঁদে মানুষ পাঠানোর সকল পরিকল্পনা ত্যাগ করে। ২০০৯ সালে প্রথম দিকে ভারত, চন্দ্রযান নামে একটি মহাকাশযান চাঁদে পাঠায়। কিন্তু | A total of twelve men have landed on the Moon. This was accomplished with two US pilot - astronauts flying a Lunar Module on each of six NASA missions across a 41 - month period starting on 20 July 1969 UTC, with Neil Armstrong and Buzz Aldrin on Apollo 11, and ending on 14 December 1972 UTC with Gene Cernan and Jack Schmitt on Apollo 17. Cernan was the last to step off the lunar surface.
 
-### test_query849 · negative_test_query849_00005 · PARTIAL
+### test_query478 · negative_test_query478_00001 · PARTIAL
 
-Windows 195623 / 714659 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 3008 passage 8
+Windows 191100 / 423908 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 188 passage 6
 
-Postwar partition left Rhenish Hesse in Rhineland-Palatinate
+Moon orbits prograde, 27.32 and 29.53 days
 
 Evaluation | Training
 ---|---
-দ্বিতীয় বিশ্বযুদ্ধের পরে হেসেন অঞ্চলের একটা অংশ আবার ফ্রান্স দখল করে। অবশিষ্ট অংশ মার্কিন শাসন-বেষ্টিত পশ্চিম জার্মানির অধীনে ছিল। ফ্রান্স তাদের দখলকৃত অংশ জার্মানি থেকে পৃথক করে এবং নতুন প্রতিষ্ঠিত রিনেল্যান্ড-প্যালাটিনাটা রাজ্যের অন্তর্গত করে। অপরপক্ষে মার্কিন যুক্তরাষ্ট্র সাবেক প্রুশিয়ান প্রদেশ হেসেন-নাসাউ-এর অধিকাংশ অংশ এবং হেসেন-ডার্মস্টাট সমন্বয়ে নতুন রাজ্য গ্রেটার হেসেন বা বৃহত্তর হেসেন | Hesse ( or ) or Hessia (German: &quot;Hessen&quot; ] , Hessian dialect: &quot;Hesse&quot; ] ) is a federal state (&quot;Land&quot;) of the Federal Republic of Germany, with just over six million inhabitants. The state capital is Wiesbaden; the largest city is Frankfurt am Main. Until the unification of Germany, the territory of Hesse was occupied by the Grand Duchy of Hesse, the Duchy of Nassau, the free city of Frankfurt and the Electorate of Hesse, known also as Hesse-Cassel. Due to divisions after World War II, the modern federal state does not cover the entire cultural region of Hesse, which includes both the State of Hesse and the area known as Rhenish Hesse (Rheinhessen) in the neighbouring state of Rhineland-Palatinate.
+চাঁদের আবর্তনের পর্যায়কাল এবং তার কক্ষপথের পর্যায়কাল একই হওয়ায় আমরা পৃথিবী থেকে চাঁদের একই পৃষ্ঠ সবসময় দেখতে পাই। চাঁদ পৃথিবীকে প্রদক্ষিণ করতে ২৭ দিন ৭ ঘণ্টা ৪৩ মিনিট ১১ সেকেন্ড সময় নেয়। কিন্তু সমসাময়িক আবর্তনের ফলে পৃথিবীর পর্যবেক্ষকরা প্রায় ২৯.৫ দিন হিসেবে গণনা করে। একটি ঘণ্টা আবর্তনের পর্যায়কাল অর্ধেক ডিগ্রি দূরত্ব অতিক্রম করে। চাঁদ পৃথিবীকে যে অক্ষরেখায় পশ্চিম থেকে পূর্ব দিকে আবর্তন করছে, সে | The Moon orbits Earth in the prograde direction and completes one revolution relative to the stars in about 27.32 days (a sidereal month) and one revolution relative to the Sun in about 29.53 days (a synodic month). Earth and the Moon orbit about their barycenter (common center of mass), which lies about 4,600 km (2,900 mi) from Earth&#x27;s center (about 3 / 4 of the radius of Earth). On average, the distance to the Moon is about 385,000 km (239,000 mi) from Earth&#x27;s center, which corresponds to about 60 Earth radii.
 
-### test_query85 · negative_test_query85_00000 · PARTIAL
+### test_query478 · negative_test_query478_00001 · PARTIAL
 
-Windows 186363 / 585849 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15919 passage 7
+Windows 191100 / 399949 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2009 passage 12
 
-Identical statue dates and Ganesha&#x27;s iconographic attributes
+Lunar sidereal and synodic periods approximately match
 
 Evaluation | Training
 ---|---
-াস্কর্য বৈশিষ্ট্য এক্ষেত্রে বিশেষ উল্লেখযোগ্য। পল মার্টিন-ডাবোস্ট খ্রিস্টীয় ৯৭৩ থেকে ১২০০ অব্দের মধ্যবর্তী সময়ের একটি প্রায় অনুরূপ মূর্তির কথা উল্লেখ করেছেন। প্রতাপাদিত্য পালও খ্রিস্টীয় ১২শ শতাব্দীর আর একটি অনুরূপ মূর্তির কথা উল্লেখ করেছেন। গণেশের মাথাটি হাতির এবং তার উদরটি স্ফীত। এই মূর্তিতে গণেশের চারটি হাত দেখা যায়। গণেশের চতুর্ভূজ মূর্তিই সর্বাধিক পরিচিত। নিচের ডান হাতে তিনি নিজের একটি ভাঙা | , after Ganesha had been well-established as an independent deity with his own sect. This example features some of Ganesha&#x27;s common iconographic elements. A virtually identical statue has been dated between 973–1200 by Paul Martin-Dubost, and another similar statue is dated c. 12th century by Pratapaditya Pal. Ganesha has the head of an elephant and a big belly. This statue has four arms, which is common in depictions of Ganesha. He holds his own broken tusk in his lower-right hand and holds a delicacy, which he samples with his trunk, in his lower-left hand. The motif of Ganesha turning his trunk sharply to his left to taste a sweet in his lower-left hand is a particularly archaic feature. A more primitive statue in one of the Ellora Caves with this general form has been dated to the 7th century. Details of the other hands are difficult to make out on the statue shown. In the standard configuration, Ganesha typically holds an axe or a goad in one upper arm and a pasha (noose) in the other upper arm. In rare instances, he may be depicted with a human head. The influence of
+চাঁদের আবর্তনের পর্যায়কাল এবং তার কক্ষপথের পর্যায়কাল একই হওয়ায় আমরা পৃথিবী থেকে চাঁদের একই পৃষ্ঠ সবসময় দেখতে পাই। চাঁদ পৃথিবীকে প্রদক্ষিণ করতে ২৭ দিন ৭ ঘণ্টা ৪৩ মিনিট ১১ সেকেন্ড সময় নেয়। কিন্তু সমসাময়িক আবর্তনের ফলে পৃথিবীর পর্যবেক্ষকরা প্রায় ২৯.৫ দিন হিসেবে গণনা করে। একটি ঘণ্টা আবর্তনের পর্যায়কাল অর্ধেক ডিগ্রি দূরত্ব অতিক্রম করে। চাঁদ পৃথিবীকে যে অক্ষরেখায় পশ্চিম থেকে পূর্ব দিকে আবর্তন করছে, সে | The Moon and Earth orbit a common barycenter every 27.32 days relative to the background stars. When combined with the Earth–Moon system&#x27;s common orbit around the Sun, the period of the synodic month, from new moon to new moon, is 29.53 days. Viewed from the celestial north pole, the motion of Earth, the Moon, and their axial rotations are all counterclockwise. Viewed from a vantage point above the north poles of both the Sun and Earth, Earth orbits in a counterclockwise direction about the Sun. The orbital and axial planes are not precisely aligned: Earth&#x27;s axis is tilted some 23.4 degrees from the perpendicular to the Earth–Sun plane (the ecliptic), and the Earth–Moon plane is tilted up to ±5.1 degrees against the Earth–Sun plane. Without this tilt, there would be an eclipse every two weeks, alternating between lunar eclipses and solar eclipses. The Hill sphere, or gravitational sphere of influence, of Earth is about in radius. This is the maximum distance at which the Earth&#x27;s gravitational influence is stronger than the more distant Sun and planets. Objects must
 
-### test_query85 · negative_test_query85_00000 · PARTIAL
+### test_query478 · negative_test_query478_00001 · PARTIAL
 
-Windows 186364 / 585849 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15919 passage 7
+Windows 191100 / 449882 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4375 passage 5
 
-Broken tusk, sweet, leftward trunk and Ellora depiction
+Tidally locked Moon always shows same face
 
 Evaluation | Training
 ---|---
-ুর্ভূজ মূর্তিই সর্বাধিক পরিচিত। নিচের ডান হাতে তিনি নিজের একটি ভাঙা দাঁত (তার হস্তীমুণ্ডের বাইরের দাঁত) ধরে থাকেন। নিচের বাঁ হাতে থাকে একটি মিষ্টান্ন। এটি তিনি নিজের শুঁড় দিয়ে স্পর্শ করে থাকেন। গণেশের প্রাচীন মূর্তিগুলির একটি প্রধান বৈশিষ্ট্য হল, শুঁড়টি বাঁ দিকে বাঁকানো থাকে, যাতে গণেশ তার নিচের বাঁ হাতের মিষ্টান্নটি আস্বাদন করছেন, সেটি বোঝা যায়। ইলোরা গুহাসমূহে খ্রিস্টীয় ৭ম শতাব্দীর একটি প্রাচীনতর | , after Ganesha had been well-established as an independent deity with his own sect. This example features some of Ganesha&#x27;s common iconographic elements. A virtually identical statue has been dated between 973–1200 by Paul Martin-Dubost, and another similar statue is dated c. 12th century by Pratapaditya Pal. Ganesha has the head of an elephant and a big belly. This statue has four arms, which is common in depictions of Ganesha. He holds his own broken tusk in his lower-right hand and holds a delicacy, which he samples with his trunk, in his lower-left hand. The motif of Ganesha turning his trunk sharply to his left to taste a sweet in his lower-left hand is a particularly archaic feature. A more primitive statue in one of the Ellora Caves with this general form has been dated to the 7th century. Details of the other hands are difficult to make out on the statue shown. In the standard configuration, Ganesha typically holds an axe or a goad in one upper arm and a pasha (noose) in the other upper arm. In rare instances, he may be depicted with a human head. The influence of
+চাঁদের আবর্তনের পর্যায়কাল এবং তার কক্ষপথের পর্যায়কাল একই হওয়ায় আমরা পৃথিবী থেকে চাঁদের একই পৃষ্ঠ সবসময় দেখতে পাই। চাঁদ পৃথিবীকে প্রদক্ষিণ করতে ২৭ দিন ৭ ঘণ্টা ৪৩ মিনিট ১১ সেকেন্ড সময় নেয়। কিন্তু সমসাময়িক আবর্তনের ফলে পৃথিবীর পর্যবেক্ষকরা প্রায় ২৯.৫ দিন হিসেবে গণনা করে। একটি ঘণ্টা আবর্তনের পর্যায়কাল অর্ধেক ডিগ্রি দূরত্ব অতিক্রম করে। চাঁদ পৃথিবীকে যে অক্ষরেখায় পশ্চিম থেকে পূর্ব দিকে আবর্তন করছে, সে | The lunar phase or phase of the moon is the shape of the illuminated (sunlit) portion of the Moon as seen by an observer on Earth. The lunar phases change cyclically as the Moon orbits the Earth, according to the changing positions of the Moon and Sun relative to the Earth. The Moon&#x27;s rotation is tidally locked by the Earth&#x27;s gravity, therefore the same lunar surface always faces Earth. This face is variously sunlit depending on the position of the Moon in its orbit. Therefore, the portion of this hemisphere that is visible to an observer on Earth can vary from about 100% (full moon) to 0% (new moon). The lunar terminator is the boundary between the illuminated and darkened hemispheres. Each of the four &quot;intermediate&quot; lunar phases (see below) is roughly seven days (~7.4 days) but this varies slightly due to the elliptical shape of the Moon&#x27;s orbit. Aside from some craters near the lunar poles such as Shoemaker, all parts of the Moon see around 14.77 days of sunlight, followed by 14.77 days of &quot;night&quot;. (The side of the Moon facing away from the Earth is sometimes called the &quot;dark
 
-### test_query85 · negative_test_query85_00000 · PARTIAL
+### test_query478 · negative_test_query478_00002 · PARTIAL
 
-Windows 186365 / 585850 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15919 passage 7
+Windows 191103 / 449889 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4375 passage 9
 
-Upper implements axe goad and noose match
+Lunar orbit tilted about five degrees to ecliptic
 
 Evaluation | Training
 ---|---
-ি বোঝা যায়। ইলোরা গুহাসমূহে খ্রিস্টীয় ৭ম শতাব্দীর একটি প্রাচীনতর মূর্তি পাওয়া গিয়েছে। এই মূর্তিতে গণেশের উপরিউক্ত রূপটি চিত্রিত হয়েছে। তবে এই মূর্তিতে তার অন্য দুটি হাতের চিত্রণ অস্পষ্ট। সাধারণ মূর্তিগুলিতে দেখা যায়, গণেশ উপরের একটি হাতে একটি কুঠার বা অঙ্কুশ ধরে আছেন এবং অপর হাতে ধরে আছেন একটি পাশ (ফাঁস)। অল্প কয়েকটি মূর্তিতে দেখা যায়, তার হাতে রয়েছে একটি নরমুণ্ড। | , Ganesha typically holds an axe or a goad in one upper arm and a pasha (noose) in the other upper arm. In rare instances, he may be depicted with a human head. The influence of this old constellation of iconographic elements can still be seen in contemporary representations of Ganesha. In one modern form, the only variation from these old elements is that the lower-right hand does not hold the
+সূর্য ও পৃথিবীর কক্ষপথের সাথে চাঁদ ও পৃথিবীর কক্ষপথ প্রায় ৫ ডিগ্রি হেলে থাকে। ফলে রাতের বেলাতেও সূর্যের আলো চাঁদে প্রতিফলিত হয়ে পৃথিবীতে আসে। | appen every month. Nor is it true that during every full moon, the Earth&#x27;s shadow falls on the Moon, causing a lunar eclipse. Solar and lunar eclipses are not observed every month because the plane of the Moon&#x27;s orbit around the Earth is tilted by about five degrees with respect to the plane of Earth&#x27;s orbit around the Sun (the plane of the ecliptic). Thus, when new and full moons occur, the Moon usually lies to the north or south of a direct line through the Earth and Sun. Although an eclipse can only occur
 
-### test_query85 · negative_test_query85_00001 · PARTIAL
+### test_query478 · negative_test_query478_00002 · PARTIAL
 
-Windows 186366 / 585845 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15919 passage 5
+Windows 191103 / 842980 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 4293 passage 19
 
-Modern abhaya hand and dancing statue retain attributes
+Moonlight is sunlight reflected from lunar surface
 
 Evaluation | Training
 ---|---
-এই প্রাচীন মূর্তিতত্ত্বগত উপাদানগুলির প্রভাব গণেশের আধুনিক মূর্তিগুলির মধ্যেও দেখা যায়। একটি আধুনিক মূর্তিতে শুধু দেখা যায়, গণেশের নিচের ডান হাতটিতে ভাঙা দাঁত নেই। বরং সেটি দর্শক বা ভক্তের উদ্দেশ্যে অভয়দানকারী ভঙ্গিতে (অভয় মুদ্রা) প্রদর্শিত হচ্ছে। গণেশের নৃত্যরত মূর্তিটিও বেশ জনপ্রিয়। এই মূর্তিতেও তার হাতগুলির অবস্থান ও অন্যান্য গুণাবলি অনুরূপ। | head. The influence of this old constellation of iconographic elements can still be seen in contemporary representations of Ganesha. In one modern form, the only variation from these old elements is that the lower-right hand does not hold the broken tusk but is turned towards the viewer in a gesture of protection or fearlessness (abhaya mudra). The same combination of four arms and attributes occurs in statues of Ganesha dancing, which is a very popular theme. Common attributes Ganesha has been represented with the head of an elephant since the early stages of his appearance in Indian art. Puranic myths provide many explanations for how he got his elephant head. One of his popular forms, Heramba-Ganapati, has five elephant heads, and other less-common variations in the number of heads are known. While some texts say that Ganesha was born with an elephant head, he acquires the head later in most stories. The most recurrent motif in these stories is that Ganesha was created by Parvati using clay to protect her and Shiva beheaded him when Ganesha came between Shiva and
+সূর্য ও পৃথিবীর কক্ষপথের সাথে চাঁদ ও পৃথিবীর কক্ষপথ প্রায় ৫ ডিগ্রি হেলে থাকে। ফলে রাতের বেলাতেও সূর্যের আলো চাঁদে প্রতিফলিত হয়ে পৃথিবীতে আসে। | Moonlight consists of mostly sunlight (with little earthlight) reflected from the parts of the Moon&#x27;s surface where the Sun&#x27;s light strikes.
 
-### test_query85 · negative_test_query85_00001 · PARTIAL
+### test_query478 · negative_test_query478_00004 · PARTIAL
 
-Windows 186366 / 585850 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15919 passage 7
+Windows 191105 / 549073 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13408 passage 11
 
-Older iconography persists with modified lower-right hand
+Lunar gravity gradient primarily generates Earth&#x27;s tides
 
 Evaluation | Training
 ---|---
-এই প্রাচীন মূর্তিতত্ত্বগত উপাদানগুলির প্রভাব গণেশের আধুনিক মূর্তিগুলির মধ্যেও দেখা যায়। একটি আধুনিক মূর্তিতে শুধু দেখা যায়, গণেশের নিচের ডান হাতটিতে ভাঙা দাঁত নেই। বরং সেটি দর্শক বা ভক্তের উদ্দেশ্যে অভয়দানকারী ভঙ্গিতে (অভয় মুদ্রা) প্রদর্শিত হচ্ছে। গণেশের নৃত্যরত মূর্তিটিও বেশ জনপ্রিয়। এই মূর্তিতেও তার হাতগুলির অবস্থান ও অন্যান্য গুণাবলি অনুরূপ। | , Ganesha typically holds an axe or a goad in one upper arm and a pasha (noose) in the other upper arm. In rare instances, he may be depicted with a human head. The influence of this old constellation of iconographic elements can still be seen in contemporary representations of Ganesha. In one modern form, the only variation from these old elements is that the lower-right hand does not hold the
+পৃথিবীর সাথে চাঁদের গভীর সম্পর্ক রয়েছে। জ্যোতির্বৈজ্ঞানিক দূরত্বের দিক থেকে চিন্তা করলে এরা একে-অপরের বেশ নিকটে অবস্থিত, আর তাই মহাকর্ষীয় আকর্ষণজনিত প্রভাবও বেশি। এই প্রভাবের প্রধানতম অবদান হচ্ছে জোয়ার-ভাটা। | ree of illumination) is given by \frac{1}{2}(1-\cos e), where e is the elongation (i.e. the angle between Moon, the observer (on Earth) and the Sun). Tidal effects The tides on Earth are mostly generated by the gradient in intensity of the Moon&#x27;s gravitational pull from one side of Earth to the other, the tidal forces. This forms two tidal bulges on Earth, which are most clearly seen in elevated sea level as ocean tides. Because Earth spins about 27 times faster than the Moon moves around it,
 
-### test_query85 · negative_test_query85_00002 · PARTIAL
+### test_query478 · negative_test_query478_00004 · PARTIAL
 
-Windows 186367 / 585848 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 15919 passage 6
+Windows 191105 / 779307 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 11387 passage 7
 
-Rigvedic Brahmanaspati epithet later used for Ganesha
+Moon&#x27;s differential gravitational attraction causes ocean tides
 
 Evaluation | Training
 ---|---
-‘গণপতি’র প্রথম উল্লেখ পাওয়া যায় প্রাচীনতম হিন্দু ধর্মগ্রন্থ ঋগ্বেদে। দুটি ঋক মন্ত্রে ‘গণানাম গণপতিম হবামহে...’ ও ‘বিষু সীদা গণপতে...’ বাক্যবন্ধগুলি বৈদিক গণপতির একটি ধারণা দেয়। যদিও এই গণপতি ও বর্তমান কালে পূজ্য পৌরাণিক গণপতি এক নয়। তবে একথা অনেকেই স্বীকার করেন বেদোত্তর যুগে ঋগ্বেদের ‘গণপতি-ব্রহ্মণস্পতি’ থেকেই পৌরাণিক ‘গজবদন-গণেশ-বিঘ্নেশ্বর’-এর ধারণাটি বিবর্তিত হয়েছে। | in the Rig Veda, but in neither case does it refer to the modern Ganesha. The term appears in RV 2.23.1 as a title for Brahmanaspati, according to commentators. While this verse doubtless refers to Brahmanaspati, it was later adopted for worship of Ganesha and is still used today.
+পৃথিবীর সাথে চাঁদের গভীর সম্পর্ক রয়েছে। জ্যোতির্বৈজ্ঞানিক দূরত্বের দিক থেকে চিন্তা করলে এরা একে-অপরের বেশ নিকটে অবস্থিত, আর তাই মহাকর্ষীয় আকর্ষণজনিত প্রভাবও বেশি। এই প্রভাবের প্রধানতম অবদান হচ্ছে জোয়ার-ভাটা। | The tidal force is a force that is the secondary effect of the force of gravity; it is responsible for the phenomenon of tides. It arises because the gravitational force exerted by one body on another is not constant across it: the nearest side is attracted more strongly than the farthest side. Thus, the tidal force is differential. Consider the gravitational attraction of the Moon on the oceans nearest to the Moon, the solid Earth and the oceans farthest from the Moon. There is a mutual attraction between the Moon and the solid Earth, which can be considered to act on its centre of mass. However, the near oceans are more strongly attracted and, especially since they are fluid, they approach the Moon slightly, causing a high tide. The far oceans are attracted less. The attraction on the far-side oceans could be expected to cause a low tide, but since the solid Earth is attracted (accelerated) more strongly towards the moon, there is a &quot;relative&quot; acceleration of those waters in the outwards direction. Viewing the Earth as a whole, we see that all its mass experiences a mutual
 
-### test_query85 · negative_test_query85_00002 · PARTIAL
+### test_query478 · negative_test_query478_00005 · PARTIAL
 
-Windows 186367 / 585857 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15919 passage 11
+Windows 191107 / 459316 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4884 passage 0
 
-First Rigvedic Ganapati reference and uncertain identification
+Two tidal bulges rotate around Earth daily
 
 Evaluation | Training
 ---|---
-‘গণপতি’র প্রথম উল্লেখ পাওয়া যায় প্রাচীনতম হিন্দু ধর্মগ্রন্থ ঋগ্বেদে। দুটি ঋক মন্ত্রে ‘গণানাম গণপতিম হবামহে...’ ও ‘বিষু সীদা গণপতে...’ বাক্যবন্ধগুলি বৈদিক গণপতির একটি ধারণা দেয়। যদিও এই গণপতি ও বর্তমান কালে পূজ্য পৌরাণিক গণপতি এক নয়। তবে একথা অনেকেই স্বীকার করেন বেদোত্তর যুগে ঋগ্বেদের ‘গণপতি-ব্রহ্মণস্পতি’ থেকেই পৌরাণিক ‘গজবদন-গণেশ-বিঘ্নেশ্বর’-এর ধারণাটি বিবর্তিত হয়েছে। | often taken to refer to the gaņas, a troop of semi-divine beings that form part of the retinue of Shiva, Ganesha&#x27;s father. The term more generally means a category, class, community, association, or corporation. Some commentators interpret the name &quot;Lord of the &quot; to mean &quot;Lord of Hosts&quot; or &quot;Lord of created categories&quot;, such as the elements. Ganapati (; ), a synonym for Ganesha, is a compound composed of &#x27;, meaning &quot;group&quot;, and &#x27;, meaning &quot;ruler&quot; or &quot;lord&quot;. Though the earliest mention of the word Ganapati is found in hymn 2.23.1 of the 2nd-millennium BCE Rigveda, it is however uncertain that the Vedic term referred specifically to Ganesha. The Amarakosha, an early Sanskrit lexicon, lists eight synonyms of Ganesha: Vinayaka, &#x27; (equivalent to Vighnesha), &#x27; (one who has two mothers), &#x27; (equivalent to Ganapati and Ganesha), Ekadanta (one who has one tusk), Heramba, Lambodara (one who has a pot belly, or, literally, one who has a hanging belly), and Gajanana (&#x27;); having the face of an elephant. Vinayaka (; &#x27;) is a common name for Ganesha that appears in the s and in Buddhist
+জোরে আকৃষ্ট হয়। কারণ এই মাটি জল অপেক্ষা চাঁদের বেশি নিকটবর্তী। ফলে সেখানকার জল মাটি থেকে দূরে সরে যায় অর্থাৎ ছাপিয়ে উঠে। এক্ষেত্রে ফুলে উঠার কাহিনীটিই ঘটে। পৃথিবী যে সময়ের মধ্যে নিজ অক্ষের চারদিকে একবার আবর্তন করে (এক দিনে) সে সময়ের মধ্যে পৃথিবীর যে-কোন অংশ একবার চাঁদের দিকে থাকে এবং একবার চাঁদের বিপরীত দিকে থাকে। এ কারণে পৃথিবীর যে-কোন স্থানে দুইবার জোয়ার এবং দুইবার ভাটা হয়। | one side of Earth to the other, the tidal forces. This forms two tidal bulges on Earth, which are most clearly seen in elevated sea level as ocean tides. Because Earth spins about 27 times faster than the Moon moves around it, the bulges are dragged along with Earth&#x27;s surface faster than the Moon moves, rotating around Earth once a day as it spins on its axis. The ocean tides are magnified by other effects: frictional coupling of water to Earth&#x27;s rotation through the ocean floors, the inertia of water&#x27;s movement, ocean basins that get shallower near land, and oscillations between different ocean basins. The tidal effect of the Sun on Earth&#x27;s oceans is almost half that of the Moon, and their gravitational interplay is responsible for spring and neap tides. Gravitational coupling between the Moon and the bulge nearest the Moon acts as a torque on Earth&#x27;s rotation, draining angular momentum and rotational kinetic energy from Earth&#x27;s spin. In turn, angular momentum is added to the Moon&#x27;s orbit in a process confusingly known as tidal acceleration, which lifts the Moon into a higher
 
-### test_query85 · negative_test_query85_00002 · PARTIAL
+### test_query478 · negative_test_query478_00005 · PARTIAL
 
-Windows 186367 / 585847 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15919 passage 6
+Windows 191106 / 459316 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4884 passage 0
 
-Rigveda twice uses epithet distinct from modern Ganesha
+Tidal gravity produces two bulges and lunar orbital change
 
 Evaluation | Training
 ---|---
-‘গণপতি’র প্রথম উল্লেখ পাওয়া যায় প্রাচীনতম হিন্দু ধর্মগ্রন্থ ঋগ্বেদে। দুটি ঋক মন্ত্রে ‘গণানাম গণপতিম হবামহে...’ ও ‘বিষু সীদা গণপতে...’ বাক্যবন্ধগুলি বৈদিক গণপতির একটি ধারণা দেয়। যদিও এই গণপতি ও বর্তমান কালে পূজ্য পৌরাণিক গণপতি এক নয়। তবে একথা অনেকেই স্বীকার করেন বেদোত্তর যুগে ঋগ্বেদের ‘গণপতি-ব্রহ্মণস্পতি’ থেকেই পৌরাণিক ‘গজবদন-গণেশ-বিঘ্নেশ্বর’-এর ধারণাটি বিবর্তিত হয়েছে। | in connection with the four Vinayakas (). In Hindu mythology, the were a group of four troublesome demons who created obstacles and difficulties but who were easily propitiated. The name Vināyaka is a common name for Ganesha both in the and in Buddhist Tantras. Krishan is one of the academics who accepts this view, stating flatly of Ganesha, &quot;He is a non-vedic god. His origin is to be traced to the four Vināyakas, evil spirits, of the Mānavag��hyasūtra (7th–4th century BCE) who cause various types of evil and suffering&quot;. Depictions of elephant-headed human figures, which some identify with Ganesha, appear in Indian art and coinage as early as the 2nd century. According to Ellawala, the elephant-headed Ganesha as lord of the Ganas was known to the people of Sri Lanka in the early pre-Christian era. Vedic and epic literature The title &quot;Leader of the group&quot; (Sanskrit: &#x27;) occurs twice in the Rig Veda, but in neither case does it refer to the modern Ganesha. The term appears in RV 2.23.1 as a title for Brahmanaspati, according to commentators. While this verse
+পৃথিবী-চন্দ্র সমাহারের অবিরত পরিবর্তন হচ্ছে। জোয়ার-ভাটার সাথে এর সম্পর্ক রয়েছে। চাঁদের আকর্ষণে চাঁদের দিকে অবস্থিত সমুদ্রের জল তার নিচের মাটি অপেক্ষা বেশি জোরে আকৃষ্ট হয়। এ কারণে চাঁদের দিকে অবস্থিত জল বেশি ফুলে উঠে। আবার পৃথিবীর যে অংশে অবস্থিত জল চাঁদের বিপরীত দিকে থাকে, সেদিকের সমুদ্রের নিচের মাটি তার উপরের জল অপেক্ষা চাঁদ কর্তৃক অধিক জোরে আকৃষ্ট হয়। কারণ এই মাটি জল অপেক্ষা চাঁদের বেশি নিকটবর্তী। ফলে | one side of Earth to the other, the tidal forces. This forms two tidal bulges on Earth, which are most clearly seen in elevated sea level as ocean tides. Because Earth spins about 27 times faster than the Moon moves around it, the bulges are dragged along with Earth&#x27;s surface faster than the Moon moves, rotating around Earth once a day as it spins on its axis. The ocean tides are magnified by other effects: frictional coupling of water to Earth&#x27;s rotation through the ocean floors, the inertia of water&#x27;s movement, ocean basins that get shallower near land, and oscillations between different ocean basins. The tidal effect of the Sun on Earth&#x27;s oceans is almost half that of the Moon, and their gravitational interplay is responsible for spring and neap tides. Gravitational coupling between the Moon and the bulge nearest the Moon acts as a torque on Earth&#x27;s rotation, draining angular momentum and rotational kinetic energy from Earth&#x27;s spin. In turn, angular momentum is added to the Moon&#x27;s orbit in a process confusingly known as tidal acceleration, which lifts the Moon into a higher
 
-### test_query85 · negative_test_query85_00004 · PARTIAL
+### test_query478 · negative_test_query478_00005 · PARTIAL
 
-Windows 186369 / 585847 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15919 passage 6
+Windows 191107 / 779308 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 11387 passage 7
 
-Troublesome Vinayakas linked to origin of Ganesha
+Far ocean water accelerates relatively outward
 
 Evaluation | Training
 ---|---
-&#x27;মানবগৃহ্যসূত্র&#x27; ও &#x27;যাজ্ঞবল্ক্য স্মৃতি&#x27;-তে শাল, কটঙ্কট, উষ্মিত, কুষ্মাণ্ড রাজপুত্র ও দেবযজন ইত্যাদিকেও বিনায়ক বলে উল্লেখ করা হয়েছে। মহাভারতে এঁরাই বিনায়ক। এঁদের কাজ বিঘ্ন উৎপাদন করা। এই সব বিনায়ক মিলে পরে বিঘ্নরাজ গণপতির রূপ নেয়। যাজ্ঞবল্ক্য স্মৃতি অনুসারে একজন বিনায়ক অম্বিকার পুত্র। এখানেই গণেশকে প্রথমবার দুর্গার সন্তান বলে উল্লেখ করা হয়। বহু পুরাণে তাকে স্বয়ম্ভূ বলা হয়েছে। আবার স্কন্দের গণ বা | in connection with the four Vinayakas (). In Hindu mythology, the were a group of four troublesome demons who created obstacles and difficulties but who were easily propitiated. The name Vināyaka is a common name for Ganesha both in the and in Buddhist Tantras. Krishan is one of the academics who accepts this view, stating flatly of Ganesha, &quot;He is a non-vedic god. His origin is to be traced to the four Vināyakas, evil spirits, of the Mānavag��hyasūtra (7th–4th century BCE) who cause various types of evil and suffering&quot;. Depictions of elephant-headed human figures, which some identify with Ganesha, appear in Indian art and coinage as early as the 2nd century. According to Ellawala, the elephant-headed Ganesha as lord of the Ganas was known to the people of Sri Lanka in the early pre-Christian era. Vedic and epic literature The title &quot;Leader of the group&quot; (Sanskrit: &#x27;) occurs twice in the Rig Veda, but in neither case does it refer to the modern Ganesha. The term appears in RV 2.23.1 as a title for Brahmanaspati, according to commentators. While this verse
+জোরে আকৃষ্ট হয়। কারণ এই মাটি জল অপেক্ষা চাঁদের বেশি নিকটবর্তী। ফলে সেখানকার জল মাটি থেকে দূরে সরে যায় অর্থাৎ ছাপিয়ে উঠে। এক্ষেত্রে ফুলে উঠার কাহিনীটিই ঘটে। পৃথিবী যে সময়ের মধ্যে নিজ অক্ষের চারদিকে একবার আবর্তন করে (এক দিনে) সে সময়ের মধ্যে পৃথিবীর যে-কোন অংশ একবার চাঁদের দিকে থাকে এবং একবার চাঁদের বিপরীত দিকে থাকে। এ কারণে পৃথিবীর যে-কোন স্থানে দুইবার জোয়ার এবং দুইবার ভাটা হয়। | trongly towards the moon, there is a &quot;relative&quot; acceleration of those waters in the outwards direction. Viewing the Earth as a whole, we see that all its mass experiences a mutual attraction with that of the Moon, but the near oceans more so than the far oceans, leading to a separation of the two.
 
-### test_query85 · negative_test_query85_00007 · PARTIAL
+### test_query478 · negative_test_query478_00005 · PARTIAL
 
-Windows 186376 / 585846 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15919 passage 5
+Windows 191106 / 549073 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13408 passage 11
 
-Shiva decapitates Ganesha and attaches elephant head
+Differential lunar pull produces near and far bulges
 
 Evaluation | Training
 ---|---
-ন করেন ও শিব শূলের দ্বারা তার মস্তক ছিন্ন করেন। এই সংবাদ শুনে পার্বতী ক্রুদ্ধ হয়ে বিশ্বসৃষ্টি বিনষ্ট করতে উদ্যোগী হন। নারদ ও দেবগণ তাকে শান্ত করেন। পার্বতী তার পুত্রের পুনর্জীবন দাবি করেন ও ইচ্ছা প্রকাশ করেন যেন এই পুত্র সকলের পূজ্য হয়। কিন্তু কুমারের মুণ্ডটি তখন আর পাওয়া যায় না। শিব তখন প্রমথগণকে উত্তরমুখে প্রেরণ করেন এবং যাকে প্রথমে দেখা যাবে তারই মস্তক নিয়ে আসতে বলেন। তারা একটি একদন্ত হস্তিমুণ্ড নিয়ে | ost stories. The most recurrent motif in these stories is that Ganesha was created by Parvati using clay to protect her and Shiva beheaded him when Ganesha came between Shiva and Parvati. Shiva then replaced Ganesha&#x27;s original head with that of an elephant. Details of the battle and where the replacement head came from vary from source to source. Another story says that Ganesha was created directly by Shiva&#x27;s laughter. Because Shiva considered Ganesha too
+পৃথিবী-চন্দ্র সমাহারের অবিরত পরিবর্তন হচ্ছে। জোয়ার-ভাটার সাথে এর সম্পর্ক রয়েছে। চাঁদের আকর্ষণে চাঁদের দিকে অবস্থিত সমুদ্রের জল তার নিচের মাটি অপেক্ষা বেশি জোরে আকৃষ্ট হয়। এ কারণে চাঁদের দিকে অবস্থিত জল বেশি ফুলে উঠে। আবার পৃথিবীর যে অংশে অবস্থিত জল চাঁদের বিপরীত দিকে থাকে, সেদিকের সমুদ্রের নিচের মাটি তার উপরের জল অপেক্ষা চাঁদ কর্তৃক অধিক জোরে আকৃষ্ট হয়। কারণ এই মাটি জল অপেক্ষা চাঁদের বেশি নিকটবর্তী। ফলে | ree of illumination) is given by \frac{1}{2}(1-\cos e), where e is the elongation (i.e. the angle between Moon, the observer (on Earth) and the Sun). Tidal effects The tides on Earth are mostly generated by the gradient in intensity of the Moon&#x27;s gravitational pull from one side of Earth to the other, the tidal forces. This forms two tidal bulges on Earth, which are most clearly seen in elevated sea level as ocean tides. Because Earth spins about 27 times faster than the Moon moves around it,
 
-### test_query852 · negative_test_query852_00001 · PARTIAL
+### test_query478 · negative_test_query478_00005 · PARTIAL
 
-Windows 195645 / 542417 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12960 passage 13
+Windows 191107 / 779307 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 11387 passage 7
 
-Benzodiazepines treat anxiety and can cause dependence
+Solid Earth pulled more strongly than far oceans
 
 Evaluation | Training
 ---|---
-বেঞ্জোডায়াজেপিনগুলি কখনও কখনও তীব্র উদ্বেগের চিকিত্সায় ব্যবহৃত হয়, কারণ তারা বেশিরভাগ ব্যক্তিদের মধ্যে লক্ষণগুলির দ্রুত এবং চিহ্নিত বা মাঝারি উপশম নিয়ে আসে; তবে, সহনশীলতা, দীর্ঘমেয়াদী ক্ষেত্রগুলিতে কার্যকারিতার অভাব এবং নির্ভরতা সৃষ্টির ঝুঁকির কারণে তাদের ২ থেকে ৪ সপ্তাহের বেশি ব্যবহারের পরামর্শ দেওয়া হয় না। | axation techniques are often useful skills for the agoraphobic to develop, as they can be used to stop or prevent symptoms of anxiety and panic. Medications Antidepressant medications most commonly used to treat anxiety disorders are mainly selective serotonin reuptake inhibitors. Benzodiazepines, MAO inhibitors, and tricyclic antidepressants are also sometimes prescribed for treatment of agoraphobia. Antidepressants are important because some have antipanic effects. Antidepressants should be used in conjunction with exposure as a form of self-help or with cognitive behaviour therapy. A combination of medication and cognitive behaviour therapy is sometimes the most effective treatment for agoraphobia. Benzodiazepines, antianxiety medications such as alprazolam and clonazepam, are used to treat anxiety and can also help control the symptoms of a panic attack. If taken in doses larger than those prescribed, or for too long, they can cause dependence. Side effects may include confusion, drowsiness, light-headedness, loss of balance, and memory loss. Alternative treatments Eye
+জোরে আকৃষ্ট হয়। কারণ এই মাটি জল অপেক্ষা চাঁদের বেশি নিকটবর্তী। ফলে সেখানকার জল মাটি থেকে দূরে সরে যায় অর্থাৎ ছাপিয়ে উঠে। এক্ষেত্রে ফুলে উঠার কাহিনীটিই ঘটে। পৃথিবী যে সময়ের মধ্যে নিজ অক্ষের চারদিকে একবার আবর্তন করে (এক দিনে) সে সময়ের মধ্যে পৃথিবীর যে-কোন অংশ একবার চাঁদের দিকে থাকে এবং একবার চাঁদের বিপরীত দিকে থাকে। এ কারণে পৃথিবীর যে-কোন স্থানে দুইবার জোয়ার এবং দুইবার ভাটা হয়। | The tidal force is a force that is the secondary effect of the force of gravity; it is responsible for the phenomenon of tides. It arises because the gravitational force exerted by one body on another is not constant across it: the nearest side is attracted more strongly than the farthest side. Thus, the tidal force is differential. Consider the gravitational attraction of the Moon on the oceans nearest to the Moon, the solid Earth and the oceans farthest from the Moon. There is a mutual attraction between the Moon and the solid Earth, which can be considered to act on its centre of mass. However, the near oceans are more strongly attracted and, especially since they are fluid, they approach the Moon slightly, causing a high tide. The far oceans are attracted less. The attraction on the far-side oceans could be expected to cause a low tide, but since the solid Earth is attracted (accelerated) more strongly towards the moon, there is a &quot;relative&quot; acceleration of those waters in the outwards direction. Viewing the Earth as a whole, we see that all its mass experiences a mutual
 
-### test_query853 · negative_test_query853_00003 · DIFFERENT
+### test_query478 · negative_test_query478_00005 · PARTIAL
 
-Windows 195656 / 1616299 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 24364 passage 8
+Windows 191106 / 616670 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 283 passage 15
 
-Tuber division differs from succulent stem fragmentation
+Gravity varies across Earth and affects oceans
 
 Evaluation | Training
 ---|---
-এই উদ্ভিদটি বীজের মাধ্যমে পুনরুৎপাদন করে এবং এর মাংসল (অর্থাৎ রসালো) কান্ডের টুকরো (অর্থাৎ কান্ডের অংশগুলি বিচ্ছিন্ন হয়ে নতুন উদ্ভিদে বিকশিত হতে পারে) মাধ্যমে প্রজনন করে। | The tubers of the plant will form stolons and new roots during the development of the plant. The tubers can form new stems and grow as a separate plant. Division of tubers is possible when the plant is dormant in autumn. Vegetative propagation of L. tuberosus is very successful and sexual reproduction might only take place for genetic diversification or to colonize different habitats.
+পৃথিবী-চন্দ্র সমাহারের অবিরত পরিবর্তন হচ্ছে। জোয়ার-ভাটার সাথে এর সম্পর্ক রয়েছে। চাঁদের আকর্ষণে চাঁদের দিকে অবস্থিত সমুদ্রের জল তার নিচের মাটি অপেক্ষা বেশি জোরে আকৃষ্ট হয়। এ কারণে চাঁদের দিকে অবস্থিত জল বেশি ফুলে উঠে। আবার পৃথিবীর যে অংশে অবস্থিত জল চাঁদের বিপরীত দিকে থাকে, সেদিকের সমুদ্রের নিচের মাটি তার উপরের জল অপেক্ষা চাঁদ কর্তৃক অধিক জোরে আকৃষ্ট হয়। কারণ এই মাটি জল অপেক্ষা চাঁদের বেশি নিকটবর্তী। ফলে | Assistant: V=0 How do tidal forces work? Tidal forces are caused by the gravitational pull of one object varying across the body of another, such as the Moon&#x27;s gravity affecting Earth&#x27;s oceans.
 
-### test_query854 · negative_test_query854_00004 · PARTIAL
+### test_query478 · negative_test_query478_00006 · PARTIAL
 
-Windows 195665 / 714910 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 3039 passage 3
+Windows 191108 / 459316 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4884 passage 0
 
-1979 revolution overthrew Mohammad Reza Shah Pahlavi
+Weaker solar influence combines with Moon for spring tides
 
 Evaluation | Training
 ---|---
-ছয় দিনের যুদ্ধে আরব সেনাবাহিনীর পরাজয়ের পর ইসলামবাদ ও প্যান আরববাদ তাদের অবস্থান থেকে বিপরীত দিকে আসতে শুরু করে। ১৯৭৯ সালে ইরানি বিপ্লব সংঘটিত হয়। বিপ্লবে শাহ মুহাম্মদ রেজা পাহলভি ক্ষমতাচ্যুত হন। এর দশ বছর পর আফগান মুজাহিদিনরা যুক্তরাষ্ট্রের সমর্থনে আফগানিস্তানে সোভিয়েত ইউনিয়নকে পরাজিত করে। মওদূদী এবং মুসলিম ব্রাদারহুডের মতো প্যান-ইসলামিক সুন্নি মুসলমানরা কমপক্ষে দীর্ঘমেয়াদী প্রকল্প হিসাবে নতুন | The Iranian Revolution (Persian: انقلاب ایران‎ , &quot;Enqelāb-e Iran &quot; ‎ ; also known as the Islamic Revolution or the 1979 Revolution;) refers to events involving the overthrow of the Pahlavi dynasty under Mohammad Reza Shah Pahlavi, who was supported by the United States, and eventual replacement of 2500 years of Iranian monarchy with an Islamic Republic regime under the Grand Ayatollah Ruhollah Khomeini, the leader of the revolution, supported by various leftist and Islamist organizations and student movements.
+তবে জোয়ার-ভাটার জন্য সূর্যের আকর্ষণও অনেকাংশে দায়ী। তবে অনেক দূরে থাকায় সূর্যের আকর্ষণ চাঁদের আকর্ষণের থেকে কম কার্যকর। সূর্য এবং চাঁদ যখন সমসূত্রে পৃথিবীর একই দিকে বা বিপরীত দিকে অবস্থান করে তখন উভয়ের আকর্ষণে সর্বাপেক্ষা উঁচু জোয়ার হয়, জোয়ারের জল বেশি ছাপিয়ে পড়ে। এই অবস্থাকে ভরা কাটাল বা উঁচু জোয়ার বলা হয়। আর পৃথিবীকে কেন্দ্র করে সূর্য এবং চাঁদের মধ্য কৌণিক দূরত্ব যখন এক সমকোণ পরিমাণ হয় তখন একের | one side of Earth to the other, the tidal forces. This forms two tidal bulges on Earth, which are most clearly seen in elevated sea level as ocean tides. Because Earth spins about 27 times faster than the Moon moves around it, the bulges are dragged along with Earth&#x27;s surface faster than the Moon moves, rotating around Earth once a day as it spins on its axis. The ocean tides are magnified by other effects: frictional coupling of water to Earth&#x27;s rotation through the ocean floors, the inertia of water&#x27;s movement, ocean basins that get shallower near land, and oscillations between different ocean basins. The tidal effect of the Sun on Earth&#x27;s oceans is almost half that of the Moon, and their gravitational interplay is responsible for spring and neap tides. Gravitational coupling between the Moon and the bulge nearest the Moon acts as a torque on Earth&#x27;s rotation, draining angular momentum and rotational kinetic energy from Earth&#x27;s spin. In turn, angular momentum is added to the Moon&#x27;s orbit in a process confusingly known as tidal acceleration, which lifts the Moon into a higher
 
-### test_query854 · negative_test_query854_00004 · PARTIAL
+### test_query479 · negative_test_query479_00001 · PARTIAL
 
-Windows 195665 / 1284627 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 3936 passage 8
+Windows 191113 / 1356387 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 21812 passage 6
 
-Shah Pahlavi overthrown in Iran&#x27;s 1979 revolution
+Arabic Allah cognate with Hebrew El and Elohim
 
 Evaluation | Training
 ---|---
-ছয় দিনের যুদ্ধে আরব সেনাবাহিনীর পরাজয়ের পর ইসলামবাদ ও প্যান আরববাদ তাদের অবস্থান থেকে বিপরীত দিকে আসতে শুরু করে। ১৯৭৯ সালে ইরানি বিপ্লব সংঘটিত হয়। বিপ্লবে শাহ মুহাম্মদ রেজা পাহলভি ক্ষমতাচ্যুত হন। এর দশ বছর পর আফগান মুজাহিদিনরা যুক্তরাষ্ট্রের সমর্থনে আফগানিস্তানে সোভিয়েত ইউনিয়নকে পরাজিত করে। মওদূদী এবং মুসলিম ব্রাদারহুডের মতো প্যান-ইসলামিক সুন্নি মুসলমানরা কমপক্ষে দীর্ঘমেয়াদী প্রকল্প হিসাবে নতুন | The Iranian Revolution (, ), or the Islamic Revolution (, ), was a series of events that culminated in the overthrow of the Pahlavi dynasty in 1979. The revolution also led to the replacement of the Imperial State of Iran by the present-day Islamic Republic of Iran, as the monarchical government of Mohammad Reza Pahlavi was superseded by the theocratic government of Ayatollah Ruhollah Khomeini, a religious cleric who had headed one of the rebel factions. The ousting of Pahlavi, the last Shah of Iran, formally marked the end of Iran&#x27;s historical monarchy.
+যেহেতু আরবি এবং হিব্রু খুবই ঘনিষ্ঠ সম্পর্কযুক্ত সেমিটিক ভাষা, এটি বহুল প্রচলিত মতামত যে, আল্লাহ(আরবি শব্দমূল: ইলাহ) এবং বাইবেলে বর্ণিত ইলোহিম এর আদিশব্দ একই। ইহুদি ধর্মগ্রন্থে, ইলোহিম শব্দকে ঈশ্বরের (ইহুদি মতানুযায়ী যাকে ইয়াওহে বা জেহোবা&#x27;&#x27; বলা হয়) একটি বর্ণনামূলক নাম হিসেবে ব্যবহার করা হয়েছে। আবার একই সাথে শব্দটিকে সময়ের বিবর্তনে এক সময়ে পৌত্তলিকদের দেবতাদের ক্ষেত্রেও ব্যবহার করা হয়েছে। | Allah (; , , ) is the common Arabic word for God. In the English language, the word generally refers to God in Islam. The word is thought to be derived by contraction from al-ilāh, which means &quot;the god&quot;, and is linguistically related to the Aramaic words Elah and Syriac (ʼAlāhā) and the Hebrew word El (Elohim) for God.
 
-### test_query856 · negative_test_query856_00004 · PARTIAL
+### test_query479 · negative_test_query479_00001 · PARTIAL
 
-Windows 195700 / 557204 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13945 passage 4
+Windows 191113 / 408671 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2341 passage 1
 
-Bayer process produces soluble sodium aluminate intermediate
+Hebrew Elohim denotes God and plural gods
 
 Evaluation | Training
 ---|---
-এক্ষেত্রে বক্সাইটের আকরিককে সোডিয়াম হাইড্রক্সাইডের সাথে একটি পাত্রে তাপমাত্রায় তাপ দেয়া হয়। এই তাপমাত্রায় অ্যালুমিনিয়াম, সোডিয়াম অ্যালুমিনেট হিসেবে দ্রবীভূত হয়। এটাকে বলা হয় বেয়ার প্রসেস। বক্সাইটে অ্যালুমিনিয়ামের খনিজ হিসেবে থাকে গিবসাইট (Al(OH)3), বোহেমাইট (AlOOH) অথবা ডিয়াস্পোর (AlOOH)। ভিবিন্ন পাতন প্রক্রিয়ার মাধ্যমে এদের থেকে অ্যালুমিনিয়ামকে আলাদা করা হয়। আলাদা করার পর উপজাত পদার্থ হিসেবে থাকে | Bauxite is converted to aluminium oxide (Al2O3) by the Bayer process. Relevant chemical equations are: Al2O3 + 2 NaOH → 2 NaAlO2 + H2O 2 H2O + NaAlO2 → Al(OH)3 + NaOH The intermediate, sodium aluminate, with the simplified formula NaAlO2, is soluble in strongly alkaline water, and the other components of the ore are not. Depending on the quality of the bauxite ore, twice as much waste (&quot;Bauxite tailings&quot;) as alumina is generated. The conversion of alumina to aluminium metal is achieved by the Hall–Héroult process. In this energy-intensive process, a solution of alumina in a molten (950 and) mixture of cryolite (Na3AlF6) with calcium fluoride is electrolyzed to produce metallic aluminium: Al3+ + 3 e− → Al The liquid aluminium metal sinks to the bottom of the solution and is tapped off, and usually cast into large blocks called aluminium billets for further processing. Oxygen is produced at the anode: 2 O2− + C → CO2 + 4 e− The carbon anode is consumed by reaction with oxygen to form carbon dioxide gas, with a small quantity of
+যেহেতু আরবি এবং হিব্রু খুবই ঘনিষ্ঠ সম্পর্কযুক্ত সেমিটিক ভাষা, এটি বহুল প্রচলিত মতামত যে, আল্লাহ(আরবি শব্দমূল: ইলাহ) এবং বাইবেলে বর্ণিত ইলোহিম এর আদিশব্দ একই। ইহুদি ধর্মগ্রন্থে, ইলোহিম শব্দকে ঈশ্বরের (ইহুদি মতানুযায়ী যাকে ইয়াওহে বা জেহোবা&#x27;&#x27; বলা হয়) একটি বর্ণনামূলক নাম হিসেবে ব্যবহার করা হয়েছে। আবার একই সাথে শব্দটিকে সময়ের বিবর্তনে এক সময়ে পৌত্তলিকদের দেবতাদের ক্ষেত্রেও ব্যবহার করা হয়েছে। | but it is not clear whether these &quot;el&quot;s refer to deity in general or to the god El in particular. Elohim A common name of God in the Hebrew Bible is Elohim (). Despite the -im ending common to many plural nouns in Hebrew, the word Elohim when referring to God is grammatically singular, and takes a singular verb in the Hebrew Bible. The word is identical to the usual plural of el meaning gods or magistrates, and is cognate to the lhm found in Ugaritic, where it is used for the pantheon of Canaanite gods, the children of El and conventionally vocalized as &quot;Elohim&quot; although the original Ugaritic vowels are unknown. When the Hebrew Bible uses elohim not in reference to God, it is plural (for example, Exodus 20:2). There are a few other such uses in Hebrew, for example Behemoth. In Modern Hebrew, the singular word ba&#x27;alim (&quot;owner&quot;, &quot;lord&quot;, or &quot;husband&quot;) looks plural, but likewise takes a singular verb. A number of scholars have traced the etymology to the Semitic root &#42;yl, &quot;to be first, powerful&quot;, despite some difficulties with this view. Elohim is thus the plural construct
 
-### test_query856 · negative_test_query856_00004 · PARTIAL
+### test_query479 · negative_test_query479_00001 · PARTIAL
 
-Windows 195700 / 557199 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13945 passage 1
+Windows 191113 / 402110 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2082 passage 11
 
-Bayer process uses sodium hydroxide on bauxite
+Elah related to Allah, used for multiple deities
 
 Evaluation | Training
 ---|---
-এক্ষেত্রে বক্সাইটের আকরিককে সোডিয়াম হাইড্রক্সাইডের সাথে একটি পাত্রে তাপমাত্রায় তাপ দেয়া হয়। এই তাপমাত্রায় অ্যালুমিনিয়াম, সোডিয়াম অ্যালুমিনেট হিসেবে দ্রবীভূত হয়। এটাকে বলা হয় বেয়ার প্রসেস। বক্সাইটে অ্যালুমিনিয়ামের খনিজ হিসেবে থাকে গিবসাইট (Al(OH)3), বোহেমাইট (AlOOH) অথবা ডিয়াস্পোর (AlOOH)। ভিবিন্ন পাতন প্রক্রিয়ার মাধ্যমে এদের থেকে অ্যালুমিনিয়ামকে আলাদা করা হয়। আলাদা করার পর উপজাত পদার্থ হিসেবে থাকে | Jamaica; it is also mined from lesser deposits in China, India, Indonesia, Russia, and Suriname. Production and refinement Bayer process and Hall–Héroult processes Bauxite is converted to aluminium oxide (Al2O3) by the Bayer process. Relevant chemical equations are: Al2O3 + 2 NaOH → 2 NaAlO2 + H2
+যেহেতু আরবি এবং হিব্রু খুবই ঘনিষ্ঠ সম্পর্কযুক্ত সেমিটিক ভাষা, এটি বহুল প্রচলিত মতামত যে, আল্লাহ(আরবি শব্দমূল: ইলাহ) এবং বাইবেলে বর্ণিত ইলোহিম এর আদিশব্দ একই। ইহুদি ধর্মগ্রন্থে, ইলোহিম শব্দকে ঈশ্বরের (ইহুদি মতানুযায়ী যাকে ইয়াওহে বা জেহোবা&#x27;&#x27; বলা হয়) একটি বর্ণনামূলক নাম হিসেবে ব্যবহার করা হয়েছে। আবার একই সাথে শব্দটিকে সময়ের বিবর্তনে এক সময়ে পৌত্তলিকদের দেবতাদের ক্ষেত্রেও ব্যবহার করা হয়েছে। | maic.) Elah is used to describe both pagan gods and the Jews&#x27; God. The word &#x27;Elah - إله&#x27; is also an Arabic word which means god. The name is etymologically related to Allah الله used by Muslims . &#42; Elah-avahati, God of my fathers, (Daniel 2:23) &#42; Elah Elahin, God of gods (Daniel 2:47) &#42; Elah Yerushelem, God of Jerusalem (Ezra 7:19) &#42; Elah Yisrael, God of Israel (Ezra 5:1) &#42; Elah Shemaya, God of Heaven (Ezra 7:23) El Roi In the Book of Genesis, Hagar is said to call the name of Yahweh who spoke to her through his angel. In Hebrew, her phrase &quot;El Roi&quot; is taken as an epithet of God (&quot;God of Seeing&quot;) although the King James Version translates it as a statement: &quot;Thou God seest me.&quot; Elyon The name Elyon (Hebrew: עליון) occurs in combination with El, YHWH, Elohim and alone. It appears chiefly in poetic and later Biblical passages. The modern Hebrew adjective &quot;`Elyon&quot; means &quot;supreme&quot; (as in &quot;Supreme Court&quot;) or &quot;Most High&quot;. El Elyon has been traditionally translated into English as &#x27;
 
-### test_query857 · negative_test_query857_00003 · PARTIAL
+### test_query479 · negative_test_query479_00004 · PARTIAL
 
-Windows 195709 / 1408145 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 38506 passage 6
+Windows 191117 / 1356390 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 21812 passage 10
 
-Sickle, chain and terminal weight form kusarigama
+Indonesian and Malaysian Christians use Allah for God
 
 Evaluation | Training
 ---|---
-একটি কাস্তে&#x27;র সাথে শেকল যুক্ত করে, শেষ প্রান্তে ছোট করে লোহা অথবা পাথরের একটি ভর দেওয়া হয়। এটি ব্যবহার করা অনেকটাই কঠিন। তবে সঠিকভাবে ব্যবহার করতে পারলে, এর থেকে অনেক ভাল ফলাফল পাওয়া সম্ভব। বিশেষ করে শেকলের একটি কৌশল আছে, যা দিয়ে প্রতিদ্বন্দ্বীকে সহজেই আহত করা যায়। | Kusarigamajutsu is featured in several separate martial arts such as Tendō-ryū, Suiō-ryū and Shintō Musō-ryū. The kusarigama is made up of three parts: the kama (a wooden handle with a curved blade (traditionally straight) protruding at a right-angle on one end, and a small loop at the other), and the kusari (a chain attached to the kama) and a weight at the end of the chain. In a confrontation the kusari is swung in wide sweeping arcs to distract and entangle the opponent and the kama is used to deliver a fatal strike.
+মালয়েশিয়া ও ইন্দোনেশিয়ার খ্রিস্টানগণ মালয়েশীয় ও ইন্দোনেশীয় ভাষায় ঈশ্বরকে বোঝাতে &quot;আল্লাহ&quot; শব্দটি ব্যবহার করে (ভাষা দুটি মালয় ভাষার প্রমিত রূপ)। এই দুই ভাষায় প্রচলিত বাইবেল অনুবাদগুলোতে হিব্রু &quot;এলোহিম&quot; শব্দের অনুবাদ হিসেবে &quot;আল্লাহ&quot; শব্দটি ব্যবহৃত হয় (ইংরেজি বাইবেলে &quot;গড&quot; হিসেবে অনুবাদ করা হয়)। এই শব্দটি ষোড়শ শতাব্দীতে ফ্রান্সিস জেভিয়ারের প্রাথমিক অনুবাদ থেকে বিদ্যমান। ১৬৫০ সালে আলবার্ট কর্নেলিয়াস | The word Allah has been used by Arabic people of different religions since pre-Islamic times. The pre-Islamic Arabs worshipped a supreme deity whom they called Allah, alongside other lesser deities. Muhammad used the word Allah to indicate the Islamic conception of God. Allah has been used as a term for God by Muslims (both Arab and non-Arab), Judaeo-Arabic-speaking Jews, and Arab Christians after the term &quot;al-ilāh&quot; and &quot;Allah&quot; were used interchangeably in Classical Arabic by the majority of Arabs who had become Muslims. It is also often, albeit not exclusively, used in this way by Bábists, Baháʼís, Mandaeans, Indonesian and Maltese Christians, and Sephardi Jews, as well as by the Gagauz people. Similar usage by Christians and Sikhs in Peninsular Malaysia has recently led to political and legal controversies.
 
-### test_query859 · negative_test_query859_00006 · PARTIAL
+### test_query480 · negative_test_query480_00000 · PARTIAL
 
-Windows 195737 / 1026595 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 6204 passage 9
+Windows 191125 / 1392693 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 33210 passage 4
 
-Required online training comprises multiple modules
+Treponema transmission through sex, kissing and placenta
 
 Evaluation | Training
 ---|---
-ির জন্য ডিজাইন করা একাধিক মডিউল সমন্বিত একটি অনলাইন প্রশিক্ষণ কোর্স সম্পূর্ণ করতে হবে। | Step 2: Online Training Course - Go to https://safegatherings.com/app/login and log in. - This will bring you to your application status page. At the bottom there is a blue button that says “Click here for Training Course”. Click! - This will bring you to the online, at your own pace, training pages. There are 12 &quot;modules&quot; and each module has a certain number of “pages” or slides. You must read or listen through each page of the training course because quiz questions are sprinkled throughout to make sure you’re still reading/listening. - After you have finished all the modules, click on the “Test for Review” at the end. After the test you are finished with this step.
+Treponema Pellidum এ রোগের জীবাণু, ইহা যৌনসংগমের মাধ্যমে ছড়িয়ে পড়ে। যৌনসঙ্গমের দরুন যৌন অঙ্গের চামড়ায় সামান্য ক্ষত হলে ঐ স্থানে জীবাণু কর্তৃক আক্রান্ত হতে পারে। কারো কারো বংশে থাকলে তার সন্তানের হতে পারে।শরীরের যে কোন স্থানের ক্ষত জায়গা দিয়েও এই জীবাণু ঢুকে রোগ সৃষ্টি করে। চুম্বনের মাধ্যমে এ রোগ ছড়ায়। যে সকল পতিতা বা মহিলার মধ্যে এ জীবাণু আছে তাদের সাথে মুক্তভাবে সহবাস করলে এ রোগ হয়। সেবিকা, দাই, দন্ত চিকিৎসকের | 梅毒とは 昔から有名な性感染症（性病）のひとつに、梅毒があります。梅毒は「梅毒トレポネーマ」と呼ばれる病原体が原因で発症する病気です。治療は主にペニシリン等の抗生物質が使用されますが、ペニシリンができるまでは不治の病と考えられており、恐れられていました。現在では、早期治療することで完治します。梅毒は、感染者の粘膜または皮膚との接触で感染するため、性行為のみならず、性器に病変部がある人とのオーラルセックスや、キスなどでも感染することがあります。 また、梅毒の感染率は、１回の性行為で20%以上と考えられており、感染力が高いという特徴があります。妊娠中に感染すると、胎盤を通じて胎児に感染し、先天性梅毒を発症する可能性があります。コンドームの着用で感染は予防できますが、性器以外に病変部が見られる場合には、コンドームの着用だけでは感染を防げ
 
-### test_query86 · negative_test_query86_00000 · DIFFERENT
+### test_query480 · negative_test_query480_00000 · PARTIAL
 
-Windows 186378 / 1439080 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 50397 passage 8
+Windows 191126 / 1067875 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 9368 passage 10
 
-Generic inward spirituality lacks Nanak or Akal connection
+Sexual, blood and maternal routes of infection
 
 Evaluation | Training
 ---|---
-নানক আরও লিখেছেন যে, ‘অকাল’কে বোঝা মানুষের অসাধ্য। তবে একই সময়ে এটি সম্পূর্ণ অজ্ঞাতও নয়। ‘অকাল’ সকল সৃষ্টিতে সর্বব্যাপী (‘সর্ব ব্যাপক’) এবং আধ্যাত্মিকভাবে যাঁরা জাগরিত হন তারা তাকে সর্বত্র দেখতে পান। ঈশ্বরকে ‘অন্তর্দৃষ্টি’ বা ‘হৃদয়ে’র দ্বারা দেখার উপর নানক জোর দিয়েছেন। স্বর্গীয় জীবনে জাগরিত হওয়ার জন্য ভক্তেরা ধ্যান করবে – এমন বিধান ছিল তাঁর। গুরু নানক ধ্যানের মাধ্যমে সত্যের প্রকাশের উপর গুরুত্ব আরোপ | nfusión. La capacidad de apreciar la creación de Dios viene cuando su conciencia se centra más en tu interior, en la conciencia de la presencia de Dios. Si está atrapado en la inquietud o la crítica o la negación, o por la ocupación con las necesidades del cuerpo y sus males, que en realidad nunca te das la oportunidad de conocer a Dios en el templo interior divina. Pero cuanto más lo buscas dentro y practicar Su presencia, más usted será capaz de comprender las maravillas de este mundo que Él ha creado. usted puede separar los problemas de la humanidad de todo lo que es bueno en esta tierra. con sus esplendores innumerables, sus imponentes montañas y bosques majestuosos. Usted encontrará belleza intoxicante, incluso en el más pequeño de la flor del desierto. Rastreo
+াদের সাথে মুক্তভাবে সহবাস করলে এ রোগ হয়। সেবিকা, দাই, দন্ত চিকিৎসকের হাতের আঙ্গুলের দ্বারাও এ রোগ হয়ে থাকে। রক্ত আদান প্রদানের মাধ্যমে এ রোগ হয়ে থাকে। আক্রান্ত মায়ের গর্ভের শিশুর ও এ রোগ হয়ে থাকে। | ações sexuais (oral, anal e vaginal) é o método mais eficaz para a redução do risco de transmissão das DSTs, em especial do vírus da AIDS, o HIV. Outra forma de infecção pode ocorrer pela transfusão de sangue contaminado ou pelo compartilhamento de seringas e agulhas, principalmente no uso de drogas injetáveis. A AIDS e a sífilis também podem ser transmitidas da mãe infectada, sem tratamento, para o bebê durante a gravidez, o parto. E, no caso da AIDS, também na amamentação. O tratamento das DSTs melhora a qualidade de vida do paciente e o seu controle não se dá somente com o tratamento de quem busca ajuda nos serviços de saúde. Para interromper a transmissão dessas doenças e evitar a reinfecção, é fundamental que os parceiros sejam testados e tratados com orientações de um profissional de saúde.
 
-### test_query86 · negative_test_query86_00005 · PARTIAL
+### test_query480 · negative_test_query480_00000 · PARTIAL
 
-Windows 186388 / 1572322 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 16894 passage 0
+Windows 191125 / 1019893 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 5724 passage 2
 
-Jaap and Japji are Sikh prayers within Nitnem
+Syphilis spreads sexually and from mother to child
 
 Evaluation | Training
 ---|---
-গুরু নানক। ধ্যানের সময় কীর্তন শোনা এবং ভক্তিপূর্ণ চিত্তে সর্বোচ্চ সময়াতীত ঈশ্বরের মাহাত্ম্য কীর্তন করাকে তিনি ঈশ্বরের সঙ্গে যুক্ত হওয়ার সবচেয়ে কার্যকর উপায় মনে করতেন। শিখদের তিনটি প্রভাতী প্রার্থনা হল জপজি সাহিব, জাপ সাহিব ও তব-প্রসাদ সাভাইয়ে। দীক্ষিত শিখেরা খুব ভোরে উঠে ধ্যান করেন এবং তারপর প্রাতঃরাশের পূর্বে নিতনেমের পঞ্চ বাণীর সবগুলি আবৃত্তি করেন। | Jaap Sahib (or Japu Sahib; , pronunciation: ) is the morning prayer of the Sikhs. The beaded prayers were composed by the Tenth Sikh Guru, Guru Gobind Singh and is found at the start of the Sikh scripture Dasam Granth. This Bani is an important Sikh prayer, and is recited by the Panj Pyare while preparing Amrit on the occasion of Amrit Sanchar (initiation), a ceremony held to Amrit initiates into the Khalsa and it is a part of a Sikh&#x27;s Nitnem (daily meditation). The Jaap Sahib is reminiscent of Japji Sahib composed by Guru Nanak, and both praise God.
+Treponema Pellidum এ রোগের জীবাণু, ইহা যৌনসংগমের মাধ্যমে ছড়িয়ে পড়ে। যৌনসঙ্গমের দরুন যৌন অঙ্গের চামড়ায় সামান্য ক্ষত হলে ঐ স্থানে জীবাণু কর্তৃক আক্রান্ত হতে পারে। কারো কারো বংশে থাকলে তার সন্তানের হতে পারে।শরীরের যে কোন স্থানের ক্ষত জায়গা দিয়েও এই জীবাণু ঢুকে রোগ সৃষ্টি করে। চুম্বনের মাধ্যমে এ রোগ ছড়ায়। যে সকল পতিতা বা মহিলার মধ্যে এ জীবাণু আছে তাদের সাথে মুক্তভাবে সহবাস করলে এ রোগ হয়। সেবিকা, দাই, দন্ত চিকিৎসকের | here were nearly 75,000 new syphilis infections reported – a 17.7% increase over 2014. Syphilis is a bacterial infection that is primarily spread through sexual contact, but the disease can also be transmitted from mother to child during pregnancy. Any sexually active person can acquire syphilis, but men who have sex with men (MSM) and women of childbearing age are especially impacted. While treatable, syphilis infections that remain undiagnosed or untreated can cause neurological damage including permanent blindness and dementia, fetal death or developmental delays, and skin sores that can increase the risk of transmitting and acquiring HIV infection.
 
-### test_query86 · negative_test_query86_00007 · PARTIAL
+### test_query480 · negative_test_query480_00002 · PARTIAL
 
-Windows 186392 / 1620022 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 25005 passage 14
+Windows 191129 / 1107161 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 1731 passage 10
 
-Charhdi Kala urges Sikhs to maintain optimism
+Secondary syphilis timing, spread, fever and headaches
 
 Evaluation | Training
 ---|---
-যে সামঞ্জস্য সাধন এবং সব মানুষের অধিকার রক্ষা করা। চড়দি কলা বা জীবন সম্পর্কে আশাবাদী ও সরল ধারণা গ্রহণের জন্য শিখদের উৎসাহ দেওয়া হয়। শিখধর্মে ভাণ্ড চক্কো ভাগ করে নেওয়ার ধারণার উপরও গুরুত্ব আরোপ করা হয়। এর মাধ্যমে শিখ গুরদ্বারাগুলিতে খাবার বণ্টন করা হয় (লঙ্গর), দান করা হয়, সমাজ সেবামূলক কাজ ও অন্যান্য সেবামূলক কাজ করা হয়। | In Sikhism, (Gurmukhi: ਚੜ੍ਹਦੀ ਕਲਾ caṛhadī kalā) or Charhdi Kala, is the Punjabi term for aspiring to maintain a mental state of eternal resilience, optimism and joy; an acceptance that life ebbs and flows with hardship and to rise above that adversity. Sikhs are ideally expected to be in this positive state of mind as a sign of their contentment with the will of God (), even during times of suffering.
+২য় অবস্থা, প্রাথমিক ক্ষত প্রকাশের ২/৩ বা ৪ মাসের পর ২য় অবস্থা শুরু হয়। দুর্বল রোগীর ক্ষেত্রে অল্প দিনে এবং বলবান রোগীর ক্ষেত্রে দেরীতে প্রকাশ পায়। এ অবস্থায় রোগীদের নানা রকম রোগ হয়। চর্ম শ্লৈষ্মিক ঝিল্লী, চক্ষু, স্নায়ুমন্ডলী এবং দেহের অন্যান্য অংশে এ রোগের জীবাণু সঞ্চিত হয়। এ সময় রোগীর সামান্য জ্বর, গলায় ব্যথা, নিস্তেজ ভাব, হাত ও পায়ে বেদনা, রক্তসল্পতা, শিরঃপীড়া ও ওজন হ্রাস পায়। চর্মে যে সমস্ত পিড়কা | Des semaines ou des mois après l’infection primaire, environ un quart des patients non traités peuvent développer une syphilis secondaire. La syphilis secondaire commence 4 à 10 semaines après l’apparition du cancer. La bactérie se propage dans tout l’organisme, provoquant des symptômes généraux, tels qu’ un malaise, une fièvre, une perte d’appétit, des nausées, des maux de tête, une fatigue, des blessures et plaies rougeâtres qui ne grattent pas les paumes des mains et la plante des pieds et d’autres parties du corps. Il est fréquent que les symptômes soient confondus avec ceux d’autres maladies, ce qui rend le diagnostic difficile. D’autres symptômes peuvent apparaître dans la syphilis secondaire, notamment des douleurs musculaires, la perte des cheveux et des sourcils, des modifications de l’intestin, du foie, des reins et même du SNC (système nerveux central). – Symptômes de la phase latente : La syphilis latente est la prochaine étape de l’infection, dans laquelle la bactérie continue à se développer dans le corps. La plupart des
 
-### test_query862 · negative_test_query862_00003 · PARTIAL
+### test_query480 · negative_test_query480_00004 · PARTIAL
 
-Windows 195769 / 989053 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3742 passage 0
+Windows 191134 / 1107161 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 1731 passage 10
 
-Money measures value and facilitates price comparison
+Secondary syphilis timing, fever, headache, palm and sole rash
 
 Evaluation | Training
 ---|---
-একটি আর্থিক অর্থনীতিতে, অর্থ সমস্ত পণ্যের মূল্যের পরিমাপের ভূমিকা পালন করে, তাই তাদের মূল্য একে অপরের বিরুদ্ধে মূল্যায়ন করা যেতে পারে; এই ভূমিকা একটি বিনিময় অর্থনীতিতে অনুপস্থিত হতে পারে‌। | 以实现交换媒介功能为前提的。货币的发展经历了两个阶段：金属货币和信用货币。信用货币的发展也经历了两大阶段：现钞货币和电子货币。货币产生后，一方面降低了支付媒介的储藏和运输成本，更重要的一方面是将交易分化成了由支付媒介承载的价值转移和由交易标的承载的使用价值转移两部分。这使得交易媒介具有了价值尺度的作用，从而极大地降低了价格比较和交易撮合的成本。
+২য় অবস্থা সাধারণত প্রাথমিক Chancre এর ৬-৮ সপ্তাহ পর শুরু হয়। সেক্ষেত্রে সাধারণ রোগ সমূহ যেমন-মাথাব্যথা সঙ্গে সামান্য জ্বর থাকে এবং অসস্তি বোধ হয়। সাধারণত ৪টি মৌলিক চিহ্ন দেখা যায়- Syphilistic Rash, সমস্ত শরীর হাত ও পায়ের তালু। এটা সাধারণত ফুসকুড়ির মত হয়। অনেক সময় ফুসকুড়িতে জল হয়। Condylomata Lata, আর্দ্র জায়গায় ফুসকুড়ি ওঠে। সাধারণত মলদ্বারের পাশে। Generalized Lymphadenopathy, সাধারণত লসিকা গ্রন্থি ফুলে যাবে। Mucous Patches, মুখ, গলা ও যৌনাঙ্গের | Des semaines ou des mois après l’infection primaire, environ un quart des patients non traités peuvent développer une syphilis secondaire. La syphilis secondaire commence 4 à 10 semaines après l’apparition du cancer. La bactérie se propage dans tout l’organisme, provoquant des symptômes généraux, tels qu’ un malaise, une fièvre, une perte d’appétit, des nausées, des maux de tête, une fatigue, des blessures et plaies rougeâtres qui ne grattent pas les paumes des mains et la plante des pieds et d’autres parties du corps. Il est fréquent que les symptômes soient confondus avec ceux d’autres maladies, ce qui rend le diagnostic difficile. D’autres symptômes peuvent apparaître dans la syphilis secondaire, notamment des douleurs musculaires, la perte des cheveux et des sourcils, des modifications de l’intestin, du foie, des reins et même du SNC (système nerveux central). – Symptômes de la phase latente : La syphilis latente est la prochaine étape de l’infection, dans laquelle la bactérie continue à se développer dans le corps. La plupart des
 
-### test_query863 · negative_test_query863_00005 · PARTIAL
+### test_query480 · negative_test_query480_00007 · DIFFERENT
 
-Windows 195782 / 930831 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 699 passage 11
+Windows 191138 / 579409 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15472 passage 8
 
-Soft brushes recommended, hard bristles damage enamel and gums
+Congenital rubella versus congenital syphilis
 
 Evaluation | Training
 ---|---
-অধিকাংশ দন্তবিশারদ বা ডেন্টিস্টগণ শক্ত প্রকৃতির টুথব্রাশের পরিবর্তে নরম ও নমনীয় প্রকৃতির টুথব্রাশ ব্যবহারের জন্য পরামর্শ দিয়ে থাকেন। কেননা, শক্ত ক্ষুদ্র বা কুঁচি প্রকৃতির তন্তু দিয়ে তৈরী টুথব্রাশের ঘর্ষণে দাঁতের এনামেল নষ্ট হয়ে যায় এবং দাঁতের মাড়িকে ক্ষতিগ্রস্ত করে। এর ফলে ব্যক্তির মনে যন্ত্রণাদায়ক, অসস্তিকর কিংবা বিরক্তিকর অনুভূতির সৃষ্টি হয়। | w może niszczyć szkliwo – naturalną barierę ochronną zęba. Rekomendowane są szczoteczki średnie lub miękkie. Nie jest prawdą, że szczoteczka z twardym włosiem lepiej myje zęby. Takimi szczoteczkami można podrażnić lub uszkodzić dziąsła. Należy pamiętać, aby nie dociskać zbyt mocno szczoteczki podczas mycia zębów, włosie nie powinno być odkształcone i odgięte na boki. Również technika mycia zębów jest bardzo ważna Najlepiej wykonywać ruchy naciągające dziąsła na zęby lub wymiatające, unikajmy poziomego szorowania powierzchni policzkowych i wargowych. Negatywny wpływ na szkliwo zębów mają kwaśne pokarmy i napoje, np. napoje gazowane, soki owocowe czy cytrusy. Nie należy myć zębów bezpośrednio po wypiciu/zjedzeniu wyżej wymienionych produktów, ponieważ szkliwo pod wpływem kwasów jest bardziej podatne na wszelkie uszkodzenia. Najlepiej jest wypłukać jamę ustną wodą lub płukanką z fluorem, a dopiero po upływie godziny można wyszczotkować zęby. Zaleca się mycie 3 razy dziennie po 2 minuty, z taką siłą, aby nie
+বংশগত ফিরঙ্গের জটিলতা হচ্ছে আক্রান্ত মায়ের শিশুর অল্প ওজন হয় এবং জন্মের সাথে সাথে মৃত্যুবরণ করতে পারে এবং আক্রান্ত মায়ের অকাল প্রসব অথবা গর্ভপাত হতে পারে। | pneumonia, either direct viral pneumonia or secondary bacterial pneumonia, and bronchitis (either viral bronchitis or secondary bacterial bronchitis). Congenital rubella syndrome Rubella can cause congenital rubella syndrome in the newborn. The syndrome (CRS) follows intrauterine infection by the rubella virus and comprises cardiac, cerebral, ophthalmic and auditory defects. It may also cause prematurity, low birth weight, and neonatal thrombocytopenia, anemia and hepatitis. The risk of major defects or organogenesis is highest for infection in the first trimester. CRS is the main reason a vaccine for rubella was developed. Many mothers who contract rubella within the first critical trimester either have a miscarriage or a still born baby. If the baby survives the infection, it can be born with severe heart disorders (Patent ductus arteriosus being the most common), blindness, deafness, or other life-threatening organ disorders. The skin manifestations are called &quot;blueberry muffin lesions&quot;. For these reasons, rubella is included on the TORCH complex of perinatal infections.
 
-### test_query863 · negative_test_query863_00005 · PARTIAL
+### test_query482 · negative_test_query482_00000 · PARTIAL
 
-Windows 195782 / 978517 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3150 passage 10
+Windows 191147 / 542089 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12942 passage 13
 
-Choose soft toothbrush to protect tooth enamel
+Milošević accepted June peace plan, resolution and KFOR
 
 Evaluation | Training
 ---|---
-অধিকাংশ দন্তবিশারদ বা ডেন্টিস্টগণ শক্ত প্রকৃতির টুথব্রাশের পরিবর্তে নরম ও নমনীয় প্রকৃতির টুথব্রাশ ব্যবহারের জন্য পরামর্শ দিয়ে থাকেন। কেননা, শক্ত ক্ষুদ্র বা কুঁচি প্রকৃতির তন্তু দিয়ে তৈরী টুথব্রাশের ঘর্ষণে দাঁতের এনামেল নষ্ট হয়ে যায় এবং দাঁতের মাড়িকে ক্ষতিগ্রস্ত করে। এর ফলে ব্যক্তির মনে যন্ত্রণাদায়ক, অসস্তিকর কিংবা বিরক্তিকর অনুভূতির সৃষ্টি হয়। | dos dentes, diminuindo também a sensibilidade. A melhor maneira de evitar qualquer tipo de doença dentária ou localizada na gengiva, é de sempre escovar os dentes e usar o fio dental constantemente. É preciso atenção na hora de escolher a escova de dente, opte por aquela macia e que melhor se adapte na sua boca, pois ela pode ser também responsável pela destruição do esmalte dentário e outras coisas. Por isso, converse sempre com seu dentista de confiança e peça as devidas instruções de como manter sua saúde bucal sempre em ordem, afinal, o sorriso é o cartão de visitas de qualquer pessoa, a primeira coisa que você irá mostrar para alguém é o seu sorriso e por detrás dele, suas intenções.
+যদিও বেলগ্রেডে চীনা দূতাবাসে বোমা হামলা সহ উচ্চ বেসামরিক হতাহতের জন্য প্রচারণার সমালোচনা করা হয়েছিল, মিলোশেভিচ অবশেষে ৩ জুন ১৯৯৯-এ কসোভো যুদ্ধের সমাপ্তি ঘটিয়ে একটি আন্তর্জাতিক শান্তি পরিকল্পনার শর্তাদি মেনে নেন। ১১ জুন, মিলোশেভিচ জাতিসংঘের প্রস্তাব ১২৪৪ কে আরও গ্রহণ করেন, যার আদেশের অধীনে ন্যাটো তখন কেএফআর শান্তিরক্ষা বাহিনী প্রতিষ্ঠায় সহায়তা করেছিল। প্রায় এক মিলিয়ন উদ্বাস্তু কসোভো থেকে পালিয়ে | , Milošević finally accepted the terms of an international peace plan on 3 June 1999, ending the Kosovo War. On 11 June, Milošević further accepted UN resolution 1244, under the mandate of which NATO then helped establish the KFOR peacekeeping force. Nearly one million refugees had fled Kosovo, and part of KFOR&#x27;s mandate was to protect the humanitarian missions, in addition to deterring violence. In August–September 2001, the alliance also mounted Operation Essential Harvest, a mission disarming ethnic Albanian militias in the Republic of Macedonia. , 4,882 KFOR soldiers, representing 31 countries, continue to operate in the area. The US, the UK, and most other NATO countries opposed efforts to require the U.N. Security Council to approve NATO military strikes, such as the action against Serbia in 1999, while France and some others claimed that the alliance needed UN approval. The US/UK side claimed that this would undermine the authority of the alliance, and they noted that Russia and China would have exercised their Security Council vetoes to block the strike on
 
-### test_query863 · negative_test_query863_00007 · PARTIAL
+### test_query482 · negative_test_query482_00000 · PARTIAL
 
-Windows 195784 / 1072256 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 9735 passage 8
+Windows 191148 / 542089 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12942 passage 13
 
-Twice-daily post-meal brushing strengthens teeth and prevents cavities
+KFOR mandate, refugee total, Essential Harvest and troop count
 
 Evaluation | Training
 ---|---
-প্রতিদিন খাদ্য গ্রহণের পর সকালে কিংবা রাতে দু&#x27;বার নিয়মিতভাবে দাঁত ব্রাশ করতে হবে। এর ফলে দাঁতের গঠন সুন্দর ও মজবুত হবে এবং ক্ষতিকর ব্যাকটেরিয়ার হাত থেকে দাঁতের ক্ষয়রোধ করবে। | - Brossez-vous les dents deux fois par jour avec un dentifrice qui protège et renforce l’émail dentaire, tel que le dentifrice Expert Regenerate&#42;. Un émail en meilleure santé signifie des dents plus solides, une protection contre les caries et des dents qui restent blanches pour longtemps. Pensez à attendre environ 30 minutes après avoir bu ou mangé pour vous brosser les dents, pour réduire le risque d’érosion. - Utilisez du fil dentaire une fois par jour. Le fil dentaire vous permet d’atteindre les zones difficiles d’accès et contribue à la bonne santé de vos gencives. - Utilisez un bain de bouche après le brossage, tel que le bain de bouche Expert Regenerate. Rincer votre bouche pendant 30 secondes après le brossage aidera à éliminer tous les résidus et vous donnera une haleine fraîche et agréable : un triplé gagnant ! Vous savez désormais comment avoir des dents blanches avec une bonne hygiène bucco-dentaire. Changer votre façon de voir vos dents peut faire toute la différence : faites de votre hygiène dentaire la clé de voûte de votre routine
+ায় সহায়তা করেছিল। প্রায় এক মিলিয়ন উদ্বাস্তু কসোভো থেকে পালিয়ে গিয়েছিল, এবং KFOR-এর আদেশের অংশ ছিল সহিংসতা রোধ করার পাশাপাশি মানবিক মিশনগুলিকে রক্ষা করা। আগস্ট-সেপ্টেম্বর ২০০১ সালে, জোটটি অপারেশন এসেনশিয়াল হারভেস্টও মাউন্ট করেছিল, একটি মিশন যা মেসিডোনিয়া প্রজাতন্ত্রে জাতিগত আলবেনিয়ান মিলিশিয়াদের নিরস্ত্রীকরণ করে। ৪,৮৮২টি KFOR সৈন্য, প্রতিনিধিত্ব ৩১ দেশগুলো, এলাকায় কাজ চালিয়ে যাচ্ছে। [ অ-প্রাথমিক | , Milošević finally accepted the terms of an international peace plan on 3 June 1999, ending the Kosovo War. On 11 June, Milošević further accepted UN resolution 1244, under the mandate of which NATO then helped establish the KFOR peacekeeping force. Nearly one million refugees had fled Kosovo, and part of KFOR&#x27;s mandate was to protect the humanitarian missions, in addition to deterring violence. In August–September 2001, the alliance also mounted Operation Essential Harvest, a mission disarming ethnic Albanian militias in the Republic of Macedonia. , 4,882 KFOR soldiers, representing 31 countries, continue to operate in the area. The US, the UK, and most other NATO countries opposed efforts to require the U.N. Security Council to approve NATO military strikes, such as the action against Serbia in 1999, while France and some others claimed that the alliance needed UN approval. The US/UK side claimed that this would undermine the authority of the alliance, and they noted that Russia and China would have exercised their Security Council vetoes to block the strike on
 
-### test_query863 · negative_test_query863_00007 · PARTIAL
+### test_query482 · negative_test_query482_00001 · PARTIAL
 
-Windows 195784 / 1072252 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 9735 passage 5
+Windows 191150 / 542089 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12942 passage 13
 
-Twice-daily brushing removes bacteria and prevents decay
+NATO members divided over UN authorization and vetoes
 
 Evaluation | Training
 ---|---
-প্রতিদিন খাদ্য গ্রহণের পর সকালে কিংবা রাতে দু&#x27;বার নিয়মিতভাবে দাঁত ব্রাশ করতে হবে। এর ফলে দাঁতের গঠন সুন্দর ও মজবুত হবে এবং ক্ষতিকর ব্যাকটেরিয়ার হাত থেকে দাঁতের ক্ষয়রোধ করবে। | Prévenir les caries : c’est possible ! Il existe différents moyens de savoir préserver une bonne hygiène dentaire. Pour cela, il suffit d’instaurer de nouvelles habitudes quotidiennes permettant de minimiser les risques de caries et surtout de les connaître. Voici les gestes simples à faire au quotidien afin d’éviter les caries : - Manger les bons aliments : l’alimentation a un grand impact sur votre hygiène bucco-dentaire. Certains aliments sont à privilégier comme les noix, les graines ainsi que les fruits et légumes. Ces derniers contiennent des minéraux et des vitamines permettant de préserver la santé de vos dents. - Ne pas sous-estimer le brossage des dents : beaucoup de personnes ont tendance à négliger le brossage des dents en le reportant au jour d’après, souvent par paresse ou manque de temps. Or, le brossage permet d’enlever les bactéries accumulées tout au long de la journée. Les experts conseillent de se brosser les dents entre 2 et 3 fois par jour, en utilisant un dentifrice fluoré. - Penser à mâcher des chewing-gums de temps en temps
+মার্কিন যুক্তরাষ্ট্র, যুক্তরাজ্য এবং অন্যান্য ন্যাটো দেশগুলি ১৯৯৯ সালে সার্বিয়ার বিরুদ্ধে পদক্ষেপের মতো ন্যাটো সামরিক হামলার অনুমোদনের জন্য জাতিসংঘের নিরাপত্তা পরিষদের প্রয়োজনের প্রচেষ্টার বিরোধিতা করেছিল, যখন ফ্রান্স এবং অন্য কিছু দাবি করেছিল যে জোটটির জাতিসংঘের অনুমোদন প্রয়োজন। ইউএস/ইউকে পক্ষ দাবি করেছে যে এটি জোটের কর্তৃত্বকে ক্ষুণ্ন করবে, এবং তারা উল্লেখ করেছে যে রাশিয়া এবং চীন যুগোস্লাভিয়ার | , Milošević finally accepted the terms of an international peace plan on 3 June 1999, ending the Kosovo War. On 11 June, Milošević further accepted UN resolution 1244, under the mandate of which NATO then helped establish the KFOR peacekeeping force. Nearly one million refugees had fled Kosovo, and part of KFOR&#x27;s mandate was to protect the humanitarian missions, in addition to deterring violence. In August–September 2001, the alliance also mounted Operation Essential Harvest, a mission disarming ethnic Albanian militias in the Republic of Macedonia. , 4,882 KFOR soldiers, representing 31 countries, continue to operate in the area. The US, the UK, and most other NATO countries opposed efforts to require the U.N. Security Council to approve NATO military strikes, such as the action against Serbia in 1999, while France and some others claimed that the alliance needed UN approval. The US/UK side claimed that this would undermine the authority of the alliance, and they noted that Russia and China would have exercised their Security Council vetoes to block the strike on
 
-### test_query864 · negative_test_query864_00001 · PARTIAL
+### test_query482 · negative_test_query482_00001 · PARTIAL
 
-Windows 195787 / 447599 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4254 passage 7
+Windows 191151 / 542090 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 12942 passage 13
 
-Napoleonic decline, 1813 steam presses and wallpaper boom
+Russian and Chinese veto concern, April Strategic Concept
 
 Evaluation | Training
 ---|---
-নেপোলীয় যুদ্ধের সময়, ইউরোপ এবং ব্রিটেন জুড়ে ওয়ালপেপারের ব্যবসা বন্ধ হয়ে যায়। যাইহোক, যুদ্ধের পর এই ওয়ালপেপারের চাহিদা বেড়ে যায়। ১৮১৩ সাল থেকে বাষ্পীয় প্রিন্টিং প্রেসের মাধ্যমে ওয়ালপেপার প্রকাশের চল শুরু হয়; দামে সস্তা হওয়ায় মধ্যবিত্ত শ্রেণিও এটি লাগানো শুরু করে। ওয়ালপেপার ১৯ শতকে প্রচুর জনপ্রিয়তা অর্জন করে। কারণ এটা একদিকে সস্তা এবং বিশেষ করে অন্ধকার রুমগুলোতে এক ধরনের ঔজ্জ্বল্য তৈরী করে। | . Harwood, R. Prince in New York. England During the Napoleonic Wars, trade between Europe and Britain evaporated, resulting in the gradual decline of the wallpaper industry in Britain. However, the end of the war saw a massive demand in Europe for British goods which had been inaccessible during the wars, including cheap, colourful wallpaper. The development of steam-powered printing presses in Britain in 1813 allowed manufacturers to mass-produce wallpaper, reducing its price and so making it affordable to working-class people. Wallpaper enjoyed a huge boom in popularity in the nineteenth century, seen as a cheap and very effective way of brightening up cramped and dark rooms in working-class areas. It became almost the norm in most areas of middle-class homes, but remained relatively little used in public buildings and offices, with patterns generally being avoided in such locations. In the latter half of the century Lincrusta and Anaglypta, not strictly wallpapers, became popular competitors, especially below a dado rail. They could be painted and washed, and were a good deal
+ষুণ্ন করবে, এবং তারা উল্লেখ করেছে যে রাশিয়া এবং চীন যুগোস্লাভিয়ার উপর ধর্মঘট রোধ করতে তাদের নিরাপত্তা পরিষদের ভেটো ব্যবহার করবে এবং ভবিষ্যতে যেখানে ন্যাটো হস্তক্ষেপের প্রয়োজন ছিল সেখানেও একই কাজ করতে পারে।, এইভাবে সংগঠনের সমগ্র ক্ষমতা এবং উদ্দেশ্য বাতিল করে দেয়। শীতল যুদ্ধ-পরবর্তী সামরিক পরিবেশকে স্বীকৃতি দিয়ে, ন্যাটো ১৯৯৯ সালের এপ্রিলে ওয়াশিংটন সম্মেলনের সময় জোট কৌশলগত ধারণা গ্রহণ করে যা সংঘাত | ide claimed that this would undermine the authority of the alliance, and they noted that Russia and China would have exercised their Security Council vetoes to block the strike on Yugoslavia, and could do the same in future conflicts where NATO intervention was required, thus nullifying the entire potency and purpose of the organization. Recognizing the post-Cold War military environment, NATO adopted the Alliance Strategic Concept during its Washington summit in April 1999 that emphasized conflict prevention and crisis management. Afghanistan War The September 11
 
-### test_query864 · negative_test_query864_00007 · PARTIAL
+### test_query483 · negative_test_query483_00000 · PARTIAL
 
-Windows 195795 / 447587 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4254 passage 1
+Windows 191166 / 1506520 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 7000 passage 10
 
-Vinyl backings, foil paper, textile materials and acoustics
+Egyptian Arabic varieties and predominantly Sunni population
 
 Evaluation | Training
 ---|---
-কাপড় দ্বারা আছাদিত ওয়ালপেপারের উপরের স্তরে থাকে ভিনাইল এবং পিছনের স্তর কাপড় দ্বারা বোনা থাকে। এটি বর্তমানে অনেক প্রচলিত এবং টেকসই। পাতলা ভিনাইলকে ঝুলানো অপেক্ষাকৃত সহজ। কাগজ আচ্ছাদিত ভিনাইলের অনেক মুল্য হয় এবং তা ঝুলানোও কষ্টসাধ্য। ফয়েল ওয়ালপেপারের পিছনের অংশে কাগজ থাকে। টেক্সটাইল ওয়ালপেপারে সিল্ক, শণজাত কাপড়, ঘাসীয় কাপড়, বেত এবং পাতার ন্যায় কিছু উপাদান থাকে। কিছু ধ্বনিতাত্ত্বিক ওয়ালপেপার আছে; | wall covering for residential use and generally the most economical is prepasted vinyl coated paper, commonly called &quot;strippable&quot; which can be misleading. Cloth backed vinyl is fairly common and durable. Lighter vinyls are easier to handle and hang. Paper backed vinyls are generally more expensive, significantly more difficult to hang, and can be found in wider untrimmed widths. Foil wallpaper generally has paper backing and can (exceptionally) be up to 36 inches wide, and be very difficult to handle and hang. Textile wallpapers include silks, linens, grass cloths, strings, rattan, and actual impressed leaves. There are acoustical wall carpets to reduce sound. Customized wallcoverings are available at high prices and most often have minimum roll orders. Solid vinyl with a cloth backing is the most common commercial wallcovering and comes from the factory as untrimmed at 54 inches approximately, to be overlapped and double cut by the installer. This same type can be pre-trimmed at the factory to 27 inches approximately. Furthermore, wallpaper comes in the form of borders,
+মিশরের ৯৯% অধিবাসী প্রাচীন মিশরের হামীয় জাতি এবং মধ্যযুগ থেকে অভিবাসনের মাধ্যমে আগত আরব জাতির লোকদের মধ্যে বহু প্রজন্মের আন্তঃবিবাহের ফলশ্রুতিতে উদ্ভূত এক ধরনের মিশ্র বংশধর জাতি। অন্যান্য জাতিগোষ্ঠীর মধ্যে নুবীয়, ভারতীয় বেদে বা জিপসি, আর্মেনীয় ও গ্রিক জাতির নাম প্রণিধানযোগ্য। আরবি মিশরের সরকারী ভাষা; এছাড়া ফরাসি, ইংরেজি ও বার্বার ভাষাগুলিও প্রচলিত। ইসলাম এখানকার সরকারী ধর্ম; জনগণের ৯০%ই সুন্নি | The daily language of the Egyptians is a continuum of the local varieties of Arabic; the most famous dialect is known as Egyptian Arabic or Masri. Additionally, a sizable minority of Egyptians living in Upper Egypt speak Sa&#x27;idi Arabic. Egyptians are predominantly adherents of Sunni Islam with a Shia minority and a significant proportion who follow native Sufi orders. A considerable percentage of Egyptians are Coptic Christians who belong to the Coptic Orthodox Church, whose liturgical language, Coptic, is the most recent stage of the ancient Egyptian language and is still used in prayers along with Egyptian Arabic.
 
-### test_query864 · negative_test_query864_00007 · PARTIAL
+### test_query483 · negative_test_query483_00000 · PARTIAL
 
-Windows 195795 / 447586 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4254 passage 0
+Windows 191167 / 1506520 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 7000 passage 10
 
-Cloth-backed vinyl durable, lighter vinyl easier to hang
+Sunni majority and Coptic Orthodox Christian minority
 
 Evaluation | Training
 ---|---
-কাপড় দ্বারা আছাদিত ওয়ালপেপারের উপরের স্তরে থাকে ভিনাইল এবং পিছনের স্তর কাপড় দ্বারা বোনা থাকে। এটি বর্তমানে অনেক প্রচলিত এবং টেকসই। পাতলা ভিনাইলকে ঝুলানো অপেক্ষাকৃত সহজ। কাগজ আচ্ছাদিত ভিনাইলের অনেক মুল্য হয় এবং তা ঝুলানোও কষ্টসাধ্য। ফয়েল ওয়ালপেপারের পিছনের অংশে কাগজ থাকে। টেক্সটাইল ওয়ালপেপারে সিল্ক, শণজাত কাপড়, ঘাসীয় কাপড়, বেত এবং পাতার ন্যায় কিছু উপাদান থাকে। কিছু ধ্বনিতাত্ত্বিক ওয়ালপেপার আছে; | th a wide range of widths therefore square footage is not applicable. Although some may require trimming. The most common wall covering for residential use and generally the most economical is prepasted vinyl coated paper, commonly called &quot;strippable&quot; which can be misleading. Cloth backed vinyl is fairly common and durable. Lighter vinyls are easier to handle and hang.
+ার ভাষাগুলিও প্রচলিত। ইসলাম এখানকার সরকারী ধর্ম; জনগণের ৯০%ই সুন্নি মতাবলম্বী মুসলমান। তবে প্রায় ১০% মিশরীয় নাগরিক খ্রিস্ট ধর্মাবলম্বী; এদের সিংহভাগই রোমান আমল থেকে কপ্টীয় মূলধারার মন্ডলীর অনুসারী। বাণিজ্য ও প্রশাসনে কপ্টীয় খ্রিস্টানদের গুরত্বপূর্ণ প্রভাব আছে। এছাড়া মিশরে একটি ক্ষুদ্র ইহুদী সম্প্রদায়ও বাস করে। মিশরের সিংহভাগ জনগণ নীল নদের উপত্যকা ও ব-দ্বীপে বাস করে। অর্ধেকেরও বেশি লোক গ্রামাঞ্চলে | The daily language of the Egyptians is a continuum of the local varieties of Arabic; the most famous dialect is known as Egyptian Arabic or Masri. Additionally, a sizable minority of Egyptians living in Upper Egypt speak Sa&#x27;idi Arabic. Egyptians are predominantly adherents of Sunni Islam with a Shia minority and a significant proportion who follow native Sufi orders. A considerable percentage of Egyptians are Coptic Christians who belong to the Coptic Orthodox Church, whose liturgical language, Coptic, is the most recent stage of the ancient Egyptian language and is still used in prayers along with Egyptian Arabic.
 
-### test_query865 · negative_test_query865_00006 · PARTIAL
+### test_query483 · negative_test_query483_00000 · DIFFERENT
 
-Windows 195806 / 1552558 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 13753 passage 12
+Windows 191168 / 1622373 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 25430 passage 4
 
-Tatarstan governed under federal and republic constitutions
+Whole Nile basin rural population versus Egypt
 
 Evaluation | Training
 ---|---
-&quot;তাতারস্তান প্রজাতন্ত্র একটি সাংবিধানিক ভাবে গনতান্ত্রিক রাজ্য যা রাশিয়ান ফেডারেশনের সাথে রাশিয়ান ফেডারেশনের সংবিধান, তাতারস্তান প্রজাতন্ত্রের সংবিধান, তাতারস্তান প্রজাতন্ত্র ও রাশিয়ান ফেডারেশনের মধ্যকার চুক্তি &quot;On Delimitation of Jurisdictional Subjects and Mutual Delegation of Powers between the State Bodies of the Russian Federation and the State Bodies of the Republic of Tatarstan&quot; দ্বারা যুক্ত এবং রাশিয়ান ফেডারেশনের একটি অংশ।তাতারস্তান প্রজাতন্ত্রের সার্বভৌমত্বের মধ্যে রাজ্য কর্তৃপক্ষের পূর্ণ | The Government of the Republic of Tatarstan () under the purview of the Government of Russia exercises executive power and administrative control over Tatarstan. Members of government are Head (Rais) of the Republic of Tatarstan, Chairman of the Republic of Tatarstan and Cabinet Ministers. Its legal framework is governed both by the Constitution of the Republic of Tatarstan signed on April 19, 2002 and the Constitution of the Russian Federation.
+নীল নদের উপত্যকা ও ব-দ্বীপে বাস করে। অর্ধেকেরও বেশি লোক গ্রামাঞ্চলে বাস করে। | The main water supplier for the basin is Lake Victoria, located in the Great Rift Valley. About 238 million people live within the Nile basin, 172 million of those inhabit rural localities.
 
-### test_query865 · negative_test_query865_00006 · PARTIAL
+### test_query483 · negative_test_query483_00000 · PARTIAL
 
-Windows 195806 / 1423715 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 44211 passage 1
+Windows 191167 / 1175066 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 8810 passage 4
 
-Republic of Tatarstan part of Russian Federation
+Islam official and Egyptians concentrated near Nile
 
 Evaluation | Training
 ---|---
-&quot;তাতারস্তান প্রজাতন্ত্র একটি সাংবিধানিক ভাবে গনতান্ত্রিক রাজ্য যা রাশিয়ান ফেডারেশনের সাথে রাশিয়ান ফেডারেশনের সংবিধান, তাতারস্তান প্রজাতন্ত্রের সংবিধান, তাতারস্তান প্রজাতন্ত্র ও রাশিয়ান ফেডারেশনের মধ্যকার চুক্তি &quot;On Delimitation of Jurisdictional Subjects and Mutual Delegation of Powers between the State Bodies of the Russian Federation and the State Bodies of the Republic of Tatarstan&quot; দ্বারা যুক্ত এবং রাশিয়ান ফেডারেশনের একটি অংশ।তাতারস্তান প্রজাতন্ত্রের সার্বভৌমত্বের মধ্যে রাজ্য কর্তৃপক্ষের পূর্ণ | Tatarstan (; ), officially the Republic of Tatarstan, sometimes also called Tataria, is a republic of the Russian Federation, located in Eastern Europe. It is a part of the Volga Federal District; and its capital and largest city is Kazan, an important cultural centre in Russia. The region&#x27;s main source of wealth is oil with a strong petrochemical industry.
+ার ভাষাগুলিও প্রচলিত। ইসলাম এখানকার সরকারী ধর্ম; জনগণের ৯০%ই সুন্নি মতাবলম্বী মুসলমান। তবে প্রায় ১০% মিশরীয় নাগরিক খ্রিস্ট ধর্মাবলম্বী; এদের সিংহভাগই রোমান আমল থেকে কপ্টীয় মূলধারার মন্ডলীর অনুসারী। বাণিজ্য ও প্রশাসনে কপ্টীয় খ্রিস্টানদের গুরত্বপূর্ণ প্রভাব আছে। এছাড়া মিশরে একটি ক্ষুদ্র ইহুদী সম্প্রদায়ও বাস করে। মিশরের সিংহভাগ জনগণ নীল নদের উপত্যকা ও ব-দ্বীপে বাস করে। অর্ধেকেরও বেশি লোক গ্রামাঞ্চলে | Egypt&#x27;s current government, a semi-presidential republic led by Abdel Fattah el-Sisi since 2014, has been described by a number of watchdogs as authoritarian and responsible for perpetuating the country&#x27;s poor human rights record. Islam is the official religion of Egypt and Arabic is its official language. The great majority of its people live near the banks of the Nile River, an area of about , where the only arable land is found. The large regions of the Sahara desert, which constitute most of Egypt&#x27;s territory, are sparsely inhabited. About 43% of Egypt&#x27;s residents live across the country&#x27;s urban areas, with most spread across the densely populated centres of greater Cairo, Alexandria and other major cities in the Nile Delta.
 
-### test_query867 · negative_test_query867_00002 · PARTIAL
+### test_query483 · negative_test_query483_00001 · PARTIAL
 
-Windows 195821 / 846305 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 9027 passage 3
+Windows 191171 / 1175065 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 8810 passage 0
 
-Gas molecules translate, rotate and vibrate
+Egyptian tourism economically crucial, almost fifteen million visitors
 
 Evaluation | Training
 ---|---
-কোন বাষ্পের উপাদান অণুসমূহের মধ্যে স্পন্দন, ঘূর্ণন এবং স্থানান্তর (translational) গতি বিদ্যমান থাকে। গ্যাসের গতিতত্ত্বে এই গতিসমূহের প্রভাব বিবেচনা করা হয়। | In three - dimensional space, three degrees of freedom are associated with the movement of a particle. A diatomic gas molecule has 5 degrees of freedom. This set may be decomposed in terms of translations, rotations, and vibrations of the molecule. The center of mass motion of the entire molecule accounts for 3 degrees of freedom. In addition, the molecule has two rotational degrees of motion and one vibrational mode. The rotations occur around the two axes perpendicular to the line between the two atoms. The rotation around the atom -- atom bond is not a physical rotation. This yields, for a diatomic molecule, a decomposition of:
+়। সুয়েজ খাল দিয়ে গমনকারী বাৎসরিক ১৪ হাজারেরও বেশি জাহাজগুলি থেকে মাশুল আদায় করেও মিশর বিপুল পরিমাণ অর্থ আয় করে। এর বাইরে পর্যটন খাতটিও মিশরের অর্থনীতির জন্য খুবই গুরুত্বপূর্ণ। প্রতি বছর প্রায় দেড় কোটি পর্যটক গিজা শহরের কাছে অবস্থিত স্ফিংক্স, মহা পিরামিডগুলি ও অন্যান্য প্রাচীন স্মৃতিস্তম্ভগুলি পরিদর্শন করতে মিশরে আগমন করে। সাম্প্রতিককালে সন্ত্রাসবাদী হামলা ও রাজনৈতিক অস্থিরতার কারণে পর্যটন ও | Tourism is one of the leading sources of income, crucial to Egypt&#x27;s economy. At its peak in 2010, the sector employed about 12% of workforce of Egypt, serving approximately 14.7 million visitors to Egypt, and providing revenues of nearly $12.5 billion as well as contributing more than 11% of GDP and 14.4% of foreign currency revenues.
 
-### test_query867 · negative_test_query867_00004 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195823 / 854476 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 813 passage 0
+Windows 191174 / 510763 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9333 passage 2
 
-Raoult partial pressure equals pure pressure times mole fraction
+Upper and Lower unification and three stable kingdoms
 
 Evaluation | Training
 ---|---
-দ্বৈত দশা ব্যবস্থার ক্ষেত্রে (যেমন- দুটি তরল দশা), প্রতিটি স্বতন্ত্র দশার বাষ্পচাপ সমান থাকে। সদৃশ কিংবা বিসদৃশ অণুসমূহের মধ্যকার শক্তিশালী আন্তঃপ্রজাতিক আকর্ষণ বল অনুপস্থিত থাকলে, বাষ্প চাপ রাউলের সূত্র (Roult&#x27;s law) অনুসরণ করে। এই সূত্রানুসারে, প্রতিটি উপাদানের আংশিক চাপ হচ্ছে বিশুদ্ধ উপাদানের বাষ্পচাপ এবং ঐ মিশ্রণে তার মোল ভগ্নাশের গুণফলের সমান। মোট বাষ্পচাপ হচ্ছে প্রতিটি উপাদানের আংশিক চাপের সমষ্টির সমান। | Raoult&#x27;s law ( law) is a law of thermodynamics established by French chemist François-Marie Raoult in 1887. It states that the partial pressure of each component of an ideal mixture of &quot;liquids&quot; is equal to the vapour pressure of the pure component multiplied by its mole fraction in the mixture. In consequence, the relative lowering of vapour pressure of a dilute solution of nonvolatile solute is equal to the mole fraction of solute in the solution.
+মিশরে বিশ্বের ইতিহাসের সবচেয়ে দীর্ঘমেয়াদী ধারাবাহিক সভ্যতাটি অবস্থিত। আনুমানিক ৩০০০ খ্রিস্টপূর্বাব্দে ঊর্ধ্ব ও নিম্ন মিশর অঞ্চলটি একীভূত হয়ে মিশরে জন্ম হয়। মিশরের ইতিহাসের প্রথম ২৫০০ বছরের প্রায় পুরোটা জুড়েই (২৯২৫ খ্রিস্টপূর্বাব্দ থেকে ৩৩২ খ্রিস্টপূর্বাব্দ পর্যন্ত) স্থানীয় রাজা ও রাণীরা দেশটি শাসন করেন। মিশরের প্রাচীন ইতিহাসকে পুরাতন, মধ্য ও নতুন রাজ্য এই তিন পর্বে ভাগ করা হয়েছে এবং এগুলিকে | Ancient Egypt was a civilization of ancient Northeastern Africa, concentrated along the lower reaches of the Nile River in the place that is now the country Egypt. It is one of six historic civilizations to arise independently. Egyptian civilization followed prehistoric Egypt and coalesced around 3150 BC (according to conventional Egyptian chronology) with the political unification of Upper and Lower Egypt under Menes (often identified with Narmer). The history of ancient Egypt occurred as a series of stable kingdoms, separated by periods of relative instability known as Intermediate Periods: the Old Kingdom of the Early Bronze Age, the Middle Kingdom of the Middle Bronze Age and the New Kingdom of the Late Bronze Age.
 
-### test_query867 · negative_test_query867_00006 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195825 / 1570677 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 16621 passage 4
+Windows 191176 / 424574 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 348 passage 3
 
-Atmospheric water vapor condenses and produces fog
+Alexander conquered Egypt, Ptolemies succeeded, Rome annexed
 
 Evaluation | Training
 ---|---
-ভূ-পৃষ্ঠের কাছাকাছি বায়ুমণ্ডলীয় জলীয় বাষ্প পাওয়া যায়, এবং তা ক্ষুদ্র তরল ফোঁটা হিসেবে ঘনীভূত হয়ে কুয়াশা কিংবা ধোঁয়াশা&#x27;র মত ঘটনার কারণ হতে পারে। | Water vapor, water vapour or aqueous vapor is the gaseous phase of water. It is one state of water within the hydrosphere. Water vapor can be produced from the evaporation or boiling of liquid water or from the sublimation of ice. Water vapor is transparent, like most constituents of the atmosphere. Under typical atmospheric conditions, water vapor is continuously generated by evaporation and removed by condensation. It is less dense than most of the other constituents of air and triggers convection currents that can lead to clouds and fog.
+ক ম্যাসিডোনিয়া রাজ্যের রাজা মহামতি আলেকজান্ডার মিশর আক্রমণ করেন। ম্যাসিডোনীয় জাতির লোকেরা এরপর প্রায় ৩০০ বছর ধরে ৩০ খ্রিস্টপূর্বাব্দ পর্যন্ত দেশটি শাসন করে, যাকে টলেমীয় পর্ব বলা হয়। এরপরে রোমানরা দেশটি দখলে নেয় এবং ৩৯৫ খ্রিস্টাব্দ পর্যন্ত এটিকে শাসন করে। পরবর্তীতে এটি বাইজেন্টীয় সাম্রাজ্যের অংশে পরিণত হয়। ৩১৩ সালে রোমান সম্রাট কোনস্তানতিন খ্রিস্টানদেরকে ধর্মপালনের অনুমতি দিলে মিশরে কপ্টীয় | In 332 BC, Macedonian ruler Alexander the Great conquered Egypt as he toppled the Achaemenids and established the Hellenistic Ptolemaic Kingdom, whose first ruler was one of Alexander&#x27;s former generals, Ptolemy I Soter. The Ptolemies had to fight native rebellions and were involved in foreign and civil wars that led to the decline of the kingdom and its final annexation by Rome. The death of Cleopatra ended the nominal independence of Egypt resulting in Egypt becoming one of the provinces of the Roman Empire.
 
-### test_query867 · negative_test_query867_00006 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195825 / 687047 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 7668 passage 6
+Windows 191177 / 1607851 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22896 passage 3
 
-Fog forms from droplets condensing near ground
+Islam replaced Christianity gradually after Arab conquest
 
 Evaluation | Training
 ---|---
-ভূ-পৃষ্ঠের কাছাকাছি বায়ুমণ্ডলীয় জলীয় বাষ্প পাওয়া যায়, এবং তা ক্ষুদ্র তরল ফোঁটা হিসেবে ঘনীভূত হয়ে কুয়াশা কিংবা ধোঁয়াশা&#x27;র মত ঘটনার কারণ হতে পারে। | Assistant: Heavy fog, also known as thick fog, refers to a dense and opaque cloud of water droplets that reduces visibility to a significant extent. It occurs when moisture in the air condenses close to the ground, creating a mist-like effect. Heavy fog often occurs when warm, moist air comes into contact with cooler surfaces or when there is a significant difference in temperature between the air and the ground. It can be particularly hazardous for drivers, as it reduces visibility and makes it difficult to see objects or hazards on the road. Heavy fog can also disrupt air travel, lead to flight delays or cancellations, and impact other outdoor activities.
+ট কোনস্তানতিন খ্রিস্টানদেরকে ধর্মপালনের অনুমতি দিলে মিশরে কপ্টীয় খ্রিস্টাব মন্ডলীর উদ্ভব ঘটে। এর পরে ৬৪২ খ্রিস্টাব্দে এসে আরব মুসলমানেরা মিশর বিজয় করে। এর কয়েক শতাব্দীর মধ্যেই মিশর একটি আরব রাষ্ট্রে রূপান্তরিত হয়। মিশরের অধিবাসীরা ধীরে ধীরে খ্রিস্টধর্ম থেকে ইসলাম ধর্মে ধর্মান্তরিত হয়। এসময় মিশর উমায়িদ ও আব্বাসিদ রাজবংশের অধীনে ছিল। ১৫১৭ খ্রিস্টাব্দে তুর্কি উসমানীয় সাম্রাজ্য মিশরের নিয়ন্ত্রণ | rity to Arabic after the Muslim conquest. Islam became the dominant religion centuries after the Muslim conquest in Egypt. This is due to centuries of conversion from Christianity to Islam. The modern term then became exclusively associated with Egyptian Christianity and Coptic Christians who are members of the Coptic Orthodox Church or Coptic Catholic Church. References to native Muslims as Copts are attested until the Mamluk period. Masryeen (), the modern Egyptian Arabic name, which comes from the ancient Semitic name for Egypt. The term originally connoted &quot;Civilization&quot; or &quot;Metropolis&quot;. Classical Arabi
 
-### test_query868 · negative_test_query868_00003 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195830 / 1365299 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 24578 passage 1
+Windows 191178 / 516006 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 10175 passage 7
 
-Both discuss viral and cellular apoptosis inhibition
+Ottoman province, Napoleon invasion and Ali&#x27;s 1805 governorship
 
 Evaluation | Training
 ---|---
-অনেক ভাইরাস প্রোটিনকে সংকেতায়িত করে যা কোষপতনকে বাধা দিতে পারে। বেশ কয়েকটি ভাইরাস বিসিএল-২ এর ভাইরাল হোমোলজগুলি এনকোড করে। এই হোমোলজগুলি বাকস এবং বাক এর মতো প্রোপোপটোটিক প্রোটিনকে বাধা দিতে পারে যা কোষপতন সক্রিয়করণের জন্য প্রয়োজনীয়। ভাইরাল বিসিএল-২ প্রোটিনের উদাহরণগুলির মধ্যে রয়েছে এপস্টাইন-বার ভাইরাস বিএইচআরএফ ১ প্রোটিন এবং অ্যাডেনোভাইরাস ই১ বি১৯ কে প্রোটিন। কিছু ভাইরাস ক্যাসপেজ বাধাদানকারীদের | Inhibitors of apoptosis are a group of proteins that mainly act on the intrinsic pathway that block programmed cell death, which can frequently lead to cancer or other effects for the cell if mutated or improperly regulated. Many of these inhibitors act to block caspases, a family of cysteine proteases that play an integral role in apoptosis. Some of these inhibitors include the Bcl-2 family, viral inhibitor crmA, and IAP&#x27;s.
+িল। ১৫১৭ খ্রিস্টাব্দে তুর্কি উসমানীয় সাম্রাজ্য মিশরের নিয়ন্ত্রণ হাতে নেয়। এসময় মিশরের সাংস্কৃতিক ও অর্থনৈতিক অবনমন ঘটে। ১৭৯৮ সালে ফ্রান্সের সেনাপতি নেপোলিয়ন মিশর আক্রমণ করেন, কিন্তু উসমানীয় সাম্রাজ্য দ্রুত ক্ষমতা ফিরে পেতে সক্ষম হয়। উসমানীয় সেনাবাহিনীর একজন কর্মকর্তা মুহাম্মাদ আলিকে ১৮০৫ খ্রিস্টাব্দে মিশরের প্রশাসক বানানো হয়। তিনি দেশটির আধুনিকীকরণের লক্ষ্যে বেশ কিছু সংস্কার সাধন করেন। আলির | Monarchs of the Muhammad Ali dynasty reigned over Egypt from 1805 to 1953. Their rule also extended to Sudan throughout much of this period, as well as to the Levant, and Hejaz during the first half of the 19th century. The Muhammad Ali dynasty was founded by Muhammad Ali Pasha, an Albanian commander in the expeditionary force sent by the Ottoman Empire in 1801 to dislodge the French occupation of Egypt led by Napoleon Bonaparte. The defeat and departure of the French left a power vacuum in Egypt, which had been an Ottoman province since the 16th century, but in which the pre-Ottoman Mamluk military caste maintained considerable power. After a three-year civil war, Muhammad Ali managed to consolidate his control over Egypt, and declared himself Khedive of the country. The Ottoman Porte refused to acknowledge this title, instead recognizing Muhammad Ali by the more junior title of &quot;Wāli&quot; (meaning governor or viceroy) on 18 June 1805, making Muhammad Ali the successor to Ahmad Khurshid Pasha in that position. In the years following his consolidation of power, Muhammad Ali extended
 
-### test_query868 · negative_test_query868_00007 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195839 / 1365303 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 24578 passage 4
+Windows 191180 / 475561 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5862 passage 9
 
-Apoptosis triggered by internal and external signaling pathways
+1922 independence followed protectorate with British troops remaining
 
 Evaluation | Training
 ---|---
-The Mechanisms of Apoptosis Kimball&#x27;s Biology Pages. Simple explanation of the mechanisms of apoptosis triggered by internal signals (bcl-2), along the caspase-9, caspase-3 and caspase-7 pathway; and by external signals (FAS and TNF), along the caspase 8 pathway. Accessed 25 March 2007. | Apoptosis, or programmed cell death, is a highly regulated process used by many multicellular organisms. Like any regulated process, apoptosis is subject to either activation or inhibition by a variety of chemical factors. Apoptosis can be triggered through two main pathways; extrinsic and intrinsic pathways. The extrinsic pathway mostly involves extracellular signals triggering intracellular apoptosis mechanisms by binding to receptors in the cell membrane and sending signals from the outside of the cell. Intrinsic pathways involved internal cell signaling primarily through the mitochondria.
+ক্তরাজ্যের উপর নির্ভরশীল একটি অঞ্চলের মর্যাদা দেয়। ১৯২২ সালে মিশর নামমাত্র স্বাধীনতা লাভ করে এবং এটিকে একটি সংবিধানিক রাজতন্ত্রে পরিণত করা হয়। কিন্তু এতে ব্রিটিশ সেনা উপস্থিতি অব্যাহত থাকে। ১৯৪০-এর দশকে দেশটি আরব লিগ নামের একটি সংস্থা প্রতিষ্ঠা করতে সাহায্য করে, যাতে একাধিক আরব রাষ্ট্র সহযোগিতার উদ্দেশ্যে একত্রিত হয়। আরব লিগ মিশরের প্রতিবেশী অঞ্চল ফিলিস্তিনের স্থানীয় আরব জনগণ ও সম্প্রতি ইউরোপ থেকে | ontinued to simmer for the next 25 years. In 1922, Egypt, which had been declared a British protectorate at the outbreak of the First World War, was granted formal independence, though it continued to be a British client state until 1954. British troops remained stationed in Egypt until the signing of the Anglo-Egyptian Treaty in 1936, under which it was agreed that the troops would withdraw but continue to occupy and defend the Suez Canal zone. In return, Egypt was assisted to join the League of Nations. Iraq, a British mandate since 19
 
-### test_query869 · negative_test_query869_00000 · SAME
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195840 / 1455316 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 565 passage 9
+Windows 191182 / 419750 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2831 passage 15
 
-Taipei capital and enclave, southwest of Keelung, ancient basin
+British departure, Nasser and 1958–61 Syrian union
 
 Evaluation | Training
 ---|---
-তাইপে (; ম্যান্ডারিন চীনা ভাষায়: ; Hokkien POJ: ) তাইওয়ানের রাজধানী, বিশেষায়িত পৌরএলাকা ও প্রধান শহর, যা দাপ্তরিকভাবে তাইপেই সিটি নামে পরিচিত। তাইপেই শহরটি তাইওয়ান দ্বীপের উত্তরের অংশে অবস্থিত নিউ তাইপেই সিটি পৌরসভার একটি ছিটমহল, যা উত্তর বন্দর নগরী কেলুংয়ের দক্ষিণ-পশ্চিমে প্রায় ২৫ কিমি দুরে অবস্থিত। শহরটির অধিকাংশ অংশ তাইপেই অববাহিকায় অবস্থিত, এটি একটি প্রাচীন হ্রদভূমি। অববাহিকাটি কেলুং এবং জিন্দিয়ান নদীর | Taipei (臺北 ), officially Taipei City, is the capital and a special municipality of Taiwan. Located in Northern Taiwan, Taipei City is an enclave of the municipality of New Taipei City that sits about southwest of the northern port city of Keelung. Most of the city rests on the Taipei Basin, an ancient lakebed. The basin is bounded by the relatively narrow valleys of the Keelung and Xindian rivers, which join to form the Tamsui River along the city&#x27;s western border.
+কে ক্ষমতা থেকে উৎখাত করে নির্বাসনে পাঠায়, ব্রিটিশ সেনাদের দেশ থেকে উৎখাত করে এবং তাদের নেতা জামাল আবদেল নাসের প্রায় ২০০০ বছর পরে প্রথম স্থানীয় মিশরীয় হিসেবে দেশটির শাসনক্ষমতার অধিকারী হন। ১৯৫৩ খ্রিস্টাব্দে মিশর একটি প্রজাতান্ত্রিক রাষ্ট্রে পরিণত হয়। নাসের মিশরকে আরব বিশ্বের নেতৃস্থানীয় রাষ্ট্র হিসেবে দেখতে চেয়েছিলেন। ১৯৫৮ থেকে ১৯৬১ সালে মিশর ও সিরিয়া একত্রে মিলে একীভূত আরব প্রজাতন্ত্র নামের একটি | the first President of the Republic. Reign of president Nasser (1956–1970) Naguib was forced to resign in 1954 by Gamal Abdel Nasser - the real architect of the 1952 movement - and was later put under house arrest. Nasser assumed power as President in June 1956. British forces completed their withdrawal from the occupied Suez Canal Zone on 13 June 1956. He nationalised the Suez Canal on 26 July 1956, prompting the 1956 Suez Crisis. In 1958, Egypt and Syria formed a sovereign union known as the United Arab Republic. The union was short-lived, ending in 1961 when Syria seceded, thus ending the union. During most of its existence, the United Arab Republic was also in a loose confederation with North Yemen (or the Mutawakkilite Kingdom of Yemen), known as the United Arab States. In 1959, the All-Palestine Government of the Gaza Strip, an Egyptian client state, was absorbed into the United Arab Republic under the pretext of Arab union, and was never restored. In the early 1960s, Egypt became fully involved in the North Yemen Civil War. The Egyptian President, Gamal Abdel Nasser,
 
-### test_query869 · negative_test_query869_00001 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195842 / 1455313 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 565 passage 4
+Windows 191183 / 419750 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2831 passage 15
 
-Greater Taipei components, world rank and dual name
+Suez nationalization and short-lived Syrian union match
 
 Evaluation | Training
 ---|---
-তাইপে শহরের জনসংখ্যা প্রায় ২,৭০৪,৮১০ জন। নিউ তাইপেই এবং কেলুংয়ের নিকটবর্তী শহরগুলি নিয়ে তাইপেই-কেলুং মেট্রোপলিটন এলাকা গঠিত হয়েছে, যাতে ৭,৪৭,৫৫৯ জন বসবাস করে। এটি বিশ্বের ৪০ তম সর্বাধিক জনবহুল নগর অঞ্চল। যেখানে প্রায় এক তৃতীয়াংশ তাইওয়ানীয় নাগরিক মেট্রো জেলায় বাস করেন। &quot;তাইপেই&quot; নামটি পুরো মেট্রোপলিটন অঞ্চল বা শহরটিকে যথাযথভাবে বোঝাতে ব্যবহৃত হয়। | The municipality of Taipei is home to an estimated population of 2,494,813 (March 2023), forming the core part of the Taipei–Keelung metropolitan area, also known as &quot;Greater Taipei&quot;, which includes the nearby cities of New Taipei and Keelung with a population of 7,047,559, the 40th most-populous urban area in the world—roughly one-third of Taiwanese citizens live in the metro areas. The name &quot;Taipei&quot; can refer either to the whole metropolitan area or just the municipality alone. Taipei has been the political center of the island since 1887, when it first became the seat of Taiwan Province by the Qing dynasty until 1895 and again from 1945 to 1956 by the ROC government, with an interregnum from 1895 to 1945 as the seat of the Government-General of Taiwan during the Japanese rule. The city has been the national seat of the ROC central government since 1949, it became the nation&#x27;s special municipality (then known as Yuan-controlled municipality) on 1 July 1967 from provincial city status.
+১ সালে মিশর ও সিরিয়া একত্রে মিলে একীভূত আরব প্রজাতন্ত্র নামের একটি রাষ্ট্র গঠন করেছিল, কিন্তু সেটি টেকেনি। নাসের আরব সমাজতন্ত্রের প্রবক্তা ছিলেন। তিনি ব্রিটিশদের কাছ থেকে অনেক শিল্প কারখানা ও সুয়েজ খালের রাষ্ট্রায়ত্তকরণ সম্পন্ন করেন। তাঁর শাসনামলে মিশর ও ইসরায়েলের মধ্যে আরও দুইবার (১৯৫৬ ও ১৯৬৭ সালে) যুদ্ধ হয়। ১৯৭০ সালে আনওয়ার এল-সাদাত মিশরের রাষ্ট্রপতি হন। ১৯৭৩ সালে মিশর ইসরায়েলের সাথে আরেকটি | the first President of the Republic. Reign of president Nasser (1956–1970) Naguib was forced to resign in 1954 by Gamal Abdel Nasser - the real architect of the 1952 movement - and was later put under house arrest. Nasser assumed power as President in June 1956. British forces completed their withdrawal from the occupied Suez Canal Zone on 13 June 1956. He nationalised the Suez Canal on 26 July 1956, prompting the 1956 Suez Crisis. In 1958, Egypt and Syria formed a sovereign union known as the United Arab Republic. The union was short-lived, ending in 1961 when Syria seceded, thus ending the union. During most of its existence, the United Arab Republic was also in a loose confederation with North Yemen (or the Mutawakkilite Kingdom of Yemen), known as the United Arab States. In 1959, the All-Palestine Government of the Gaza Strip, an Egyptian client state, was absorbed into the United Arab Republic under the pretext of Arab union, and was never restored. In the early 1960s, Egypt became fully involved in the North Yemen Civil War. The Egyptian President, Gamal Abdel Nasser,
 
-### test_query869 · negative_test_query869_00003 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195844 / 1455316 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 565 passage 9
+Windows 191184 / 1579187 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 18033 passage 1
 
-Northern Taipei Basin and western Tamsui boundary
+1978 accords preceded 1979 peace under Carter mediation
 
 Evaluation | Training
 ---|---
-তাইপেই সিটি উত্তর তাইওয়ানের তাইপেই অববাহিকায় অবস্থিত। এটি দক্ষিণে জিন্ডিয়ান নদী এবং পশ্চিমে তামসুই নদী দ্বারা সীমানা চিহ্নিত করেছে। পৌরসভার কেন্দ্রীয় অঞ্চল থেকে পূর্ব এবং দক্ষিণাঞ্চলসমূহ সাভাবিকভাবেই নিম্ন ভূমি, বিশেষ করে উত্তরদিকে অনেকটাই উচু, যেখানে কিজিং পর্বতের উচ্চতা ১,১২০ মিটার এবং ইয়াংমিংশান জাতীয় উদ্যান তাইপের সর্বোচ্চ আগ্নেগিরি (বর্তমান নিষ্ক্রিয়)। উত্তরে জেলা শিলিন ও বেইটু উত্তর দিকে | Taipei (臺北 ), officially Taipei City, is the capital and a special municipality of Taiwan. Located in Northern Taiwan, Taipei City is an enclave of the municipality of New Taipei City that sits about southwest of the northern port city of Keelung. Most of the city rests on the Taipei Basin, an ancient lakebed. The basin is bounded by the relatively narrow valleys of the Keelung and Xindian rivers, which join to form the Tamsui River along the city&#x27;s western border.
+ল-সাদাত মিশরের রাষ্ট্রপতি হন। ১৯৭৩ সালে মিশর ইসরায়েলের সাথে আরেকটি স্বল্পমেয়াদী যুদ্ধে অংশগ্রহণ করে। ১৯৭৮ সালে রাষ্ট্রপতি সাদাত মার্কিন যুক্তরাষ্ট্রের মধ্যস্থতায় তৎকালীন ইসরায়েলি প্রধানমন্ত্রী মেনাকেম বেগিনের সাথে বৈঠক করেন। এই বৈঠকের সূত্র ধরে ১৯৭৯ সালে মিশর ও ইসরায়েলের মধ্যে এক ঐতিহাসিক শান্তিচুক্তি (ক্যাম্প ডেভিড চুক্তি) সম্পাদিত হয়। মিশর গাজা উপত্যকা থেকে সেনা প্রত্যাহার করে নেয় ও ইসরায়েলকে | The Egypt–Israel peace treaty (; , Heskem HaShalom Bein Yisrael LeMitzrayim) was signed in Washington, D.C., United States, on 26 March 1979, following the 1978 Camp David Accords. The Egypt–Israel treaty was signed by Anwar Sadat, President of Egypt, and Menachem Begin, Prime Minister of Israel, and witnessed by Jimmy Carter, President of the United States.
 
-### test_query869 · negative_test_query869_00003 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195844 / 833469 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 10747 passage 1
+Windows 191185 / 545448 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13165 passage 10
 
-Qixing reaches 1,120 meters at Yangmingshan
+Mubarak succession, Arab League return and Gulf War coalition
 
 Evaluation | Training
 ---|---
-তাইপেই সিটি উত্তর তাইওয়ানের তাইপেই অববাহিকায় অবস্থিত। এটি দক্ষিণে জিন্ডিয়ান নদী এবং পশ্চিমে তামসুই নদী দ্বারা সীমানা চিহ্নিত করেছে। পৌরসভার কেন্দ্রীয় অঞ্চল থেকে পূর্ব এবং দক্ষিণাঞ্চলসমূহ সাভাবিকভাবেই নিম্ন ভূমি, বিশেষ করে উত্তরদিকে অনেকটাই উচু, যেখানে কিজিং পর্বতের উচ্চতা ১,১২০ মিটার এবং ইয়াংমিংশান জাতীয় উদ্যান তাইপের সর্বোচ্চ আগ্নেগিরি (বর্তমান নিষ্ক্রিয়)। উত্তরে জেলা শিলিন ও বেইটু উত্তর দিকে | Two peaks, Qixing Mountain and Mt. Datun, rise to the northeast of the city. Qixing Mountain is located on the Tatun Volcano Group and the tallest mountain at the rim of the Taipei Basin, with its main peak at 1,120 metres (3,670 ft). Mt. Datun&#x27;s main peak is 1,092 metres (3,583 ft). These former volcanoes make up the western section of Yangmingshan National Park, extending from Mt. Datun northward to Mt. Caigongkeng (菜公坑山). Located on a broad saddle between two mountains, the area also contains the marshy Datun Pond.
+ত হয়। মিশর গাজা উপত্যকা থেকে সেনা প্রত্যাহার করে নেয় ও ইসরায়েলকে আনুষ্ঠানিক স্বীকৃতি দেয়। বেশির ভাগ আরব রাষ্ট্রই এই চুক্তির ব্যাপারে নারাজ ছিল। ১৯৮১ সালে মুসলমান চরমপন্থীরা সাদাতকে হত্যা করে। নতুন রাষ্ট্রপতি হোসনি মুবারকের নেতৃত্বে মিশরের সাথে অন্যান্য আরব রাষ্ট্রের সম্পর্কের উন্নতি ঘটে। তবে মিশর ১৯৯১ সালে ইরাকের বিরুদ্ধে সম্মিলিত জোটের অংশ হিসেবে ১ম পারস্য উপসাগরীয় যুদ্ধে অংশগ্রহণ করে। &quot;আরব বসন্ত&quot; | k was injured during the assassination of President Sadat in October 1981 by soldiers led by Lieutenant Khalid Islambouli. Following Sadat&#x27;s death, Mubarak became the fourth president of Egypt and the chairman of the National Democratic Party (NDP). Egypt&#x27;s return to the Arab League Until Libya&#x27;s suspension from the Arab League at the beginning of the Libyan Civil War, Egypt was the only state in the history of the organization to have had its membership suspended, because of President Sadat&#x27;s peace treaty with Israel. In 1989, Egypt was re-admitted as a full member and the League&#x27;s headquarters were moved to their original location in Cairo. Gulf War of 1991 Egypt was a member of the allied coalition during the 1991 Gulf War; Egyptian infantry were some of the first to land in Saudi Arabia to remove Iraqi forces from Kuwait. Egypt&#x27;s participation in the war solidified its central role in the Arab World and brought financial benefits for the Egyptian government. Reports that sums of up to per soldier were paid or debt forgiven were published in the news media. According to The
 
-### test_query87 · negative_test_query87_00004 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 186400 / 1502997 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 6524 passage 0
+Windows 191186 / 851372 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 122 passage 16
 
-Same 2013 film reunites Razzak Rana Alamgir
+Brotherhood achieved electoral power; Morsi subsequently deposed
 
 Evaluation | Training
 ---|---
-রাজ্জাক এই দশকের শুরুতে অনন্ত জলিল-বর্ষা অভিনীত হৃদয় ভাঙ্গা ঢেউ (২০১১) এবং মোস্ট ওয়েলকাম (২০১২) ছবিতে অভিনয় করেন। পরের বছরগুলোতে রাজ্জাক পরিচালক জুটি শাহীন-সুমন পরিচালিত এবং মাহিয়া মাহি ও বাপ্পি চৌধুরী জুটির ভালোবাসার রঙ (২০১২) ছবিতে শামসুদ্দীন চৌধুরী চরিত্রে এবং অন্যরকম ভালোবাসা (২০১৩) ছবিতে অভিনয় করেন। ২০১৩ সালে দীর্ঘ ৩৫ বছর পর রাজ্জাক, সোহেল রানা ও আলমগীরকে একসাথে দেখা যায় জজ ব্যারিস্টার পুলিশ কমিশনার | Judge Barrister Police Commissioner () is a Dhallywood Bengali film directed and produced by F I Manik. The film features an ensemble cast of Shakib Khan, Razzak, Alamgir, Sohel Rana and Purnima in the lead roles. The film released on 10 May 2013.The film had background music from Hindi Movies Krrish and Veer Zaara.
+োটের অংশ হিসেবে ১ম পারস্য উপসাগরীয় যুদ্ধে অংশগ্রহণ করে। &quot;আরব বসন্ত&quot; পর্বে এসে একটি গণঅভ্যুত্থানের বদৌলতে মুবারকের সেনা-সমর্থিত শাসনের অবসান ঘটে এবং নির্বাচনে মুসলমান ভ্রাতৃত্ব নামক ধর্মভিত্তিক রাজনৈতিক দলের জয় হয়, কিন্তু তাদেরকেও কিছুদিন পরে ক্ষমতাচ্যুত করা হয়। বর্তমানে মিশরে ইসলামী উগ্রবাদের উত্থান ঘটেছে এবং এতে স্থানীয় মুসলমান ও খ্রিস্টান সম্প্রদায়ের মধ্যে বহু শতাব্দী যাবৎ বিদ্যমান সৌহার্দ্যমূলক | Despite periodic repression, the Brotherhood has become one of the most influential movements in the Islamic world, particularly in the Arab world. For many years it was described as &quot;semi-legal&quot; and was the only opposition group in Egypt able to field candidates during elections. In the Egyptian parliamentary election, 2011–2012, the political parties identified as &quot;Islamist&quot; (the Brotherhood&#x27;s Freedom and Justice Party, Salafi Al-Nour Party and liberal Islamist Al-Wasat Party) won 75% of the total seats. Mohamed Morsi, an Islamist democrat of Muslim Brotherhood, was the first democratically elected president of Egypt. He was deposed during the 2013 Egyptian coup d&#x27;état.
 
-### test_query87 · negative_test_query87_00004 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 186401 / 1502997 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 6524 passage 0
+Windows 191188 / 1354872 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 21421 passage 8
 
-Same film director and three featured actors
+Regional power and five founding memberships match
 
 Evaluation | Training
 ---|---
-সোহেল রানা ও আলমগীরকে একসাথে দেখা যায় জজ ব্যারিস্টার পুলিশ কমিশনার চলচ্চিত্রে। এফ আই মানিক পরিচালিত এই চলচ্চিত্রে রাজ্জাককে জজের ভূমিকায় দেখা যায়। একই বছর তিনি তার পুত্র সম্রাটকে নিয়ে নির্মাণ করেন আয়না কাহিনী। ইমদাদুল হক মিলন রচিত কাহিনী অবলম্বনে ছবিটির চিত্রনাট্য ও সংলাপ রচনা করেছেন রাজ্জাক নিজেই। এটি তার পরিচালিত সর্বশেষ চলচ্চিত্র। ছবিতে সামাজিক ব্যধি হিসেবে যৌতুক প্রথার বিভিন্ন দিক তুলে ধরা | Judge Barrister Police Commissioner () is a Dhallywood Bengali film directed and produced by F I Manik. The film features an ensemble cast of Shakib Khan, Razzak, Alamgir, Sohel Rana and Purnima in the lead roles. The film released on 10 May 2013.The film had background music from Hindi Movies Krrish and Veer Zaara.
+েছে। দেশটির বর্তমান রাষ্ট্রপতি আবদেল ফাত্তাহ আল সিসি। মিশরকে উত্তর আফ্রিকা, মধ্যপ্রাচ্য ও ইসলামী বিশ্বের একটি আঞ্চলিক শক্তি, এবং বিশ্বমঞ্চে একটি মধ্যম শক্তি হিসেবে গণ্য করা হয়। দেশটি জাতিসংঘ, আরব লিগ, জোট-নিরপেক্ষ আন্দোলন, আফ্রিকান ঐক্য এবং ইসলামী সহযোগিতা সংস্থার প্রতিষ্ঠাতা সদস্য। | Egypt is considered to be a regional power in North Africa, the Middle East and the Muslim world, and a middle power worldwide. It is a developing country having a diversified economy, which is the third-largest in Africa, the 38th-largest economy by nominal GDP and 127th by nominal GDP per capita. Egypt is a founding member of the United Nations, the Non-Aligned Movement, the Arab League, the African Union, Organisation of Islamic Cooperation and the World Youth Forum.
 
-### test_query871 · negative_test_query871_00000 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195866 / 807153 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 426 passage 14
+Windows 191174 / 485646 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 4044 passage 13
 
-Buddhist texts cover both earlier and Buddhist meditation
+Upper and Lower Egypt unified, three named kingdoms
 
 Evaluation | Training
 ---|---
-বৌদ্ধ ধর্মগ্রন্থগুলিই সম্ভবত প্রথম গ্রন্থ যেগুলিতে ধ্যানের পদ্ধতি বর্ণিত হয়। এই সকল গ্রন্থে বুদ্ধের আবির্ভাবের পূর্বে বিদ্যমান এবং বৌদ্ধধর্মের মধ্যে উদ্ভূত – এই উভয় প্রকার ধ্যানপ্রণালীরই বর্ণনা পাওয়া যায়। হিন্দু সাহিত্যে &quot;যোগ&quot; শব্দটি প্রথম উল্লিখিত হয়েছে কঠোপনিষদে। উক্ত গ্রন্থে &quot;যোগ&quot; শব্দটির অর্থ ইন্দ্রিয় সংযোগ ও মানসিক প্রবৃত্তিগুলির উপর নিয়ন্ত্রণ স্থাপনের মাধ্যমে চেতনার সর্বোচ্চ স্তরে উন্নীত | The Buddhist texts are probably the earliest describing meditation techniques. They describe meditative practices and states that existed before the Buddha as well as those first developed within Buddhism. Two Upanishads written after the rise of Buddhism do contain full-fledged descriptions of yoga as a means to liberation.
+মিশরে বিশ্বের ইতিহাসের সবচেয়ে দীর্ঘমেয়াদী ধারাবাহিক সভ্যতাটি অবস্থিত। আনুমানিক ৩০০০ খ্রিস্টপূর্বাব্দে ঊর্ধ্ব ও নিম্ন মিশর অঞ্চলটি একীভূত হয়ে মিশরে জন্ম হয়। মিশরের ইতিহাসের প্রথম ২৫০০ বছরের প্রায় পুরোটা জুড়েই (২৯২৫ খ্রিস্টপূর্বাব্দ থেকে ৩৩২ খ্রিস্টপূর্বাব্দ পর্যন্ত) স্থানীয় রাজা ও রাণীরা দেশটি শাসন করেন। মিশরের প্রাচীন ইতিহাসকে পুরাতন, মধ্য ও নতুন রাজ্য এই তিন পর্বে ভাগ করা হয়েছে এবং এগুলিকে | Ancient Egypt was a civilization of ancient Northeastern Africa, concentrated along the lower reaches of the Nile River in the place that is now the country Egypt. Egyptian civilization followed prehistoric Egypt and coalesced around 3100 BC (according to conventional Egyptian chronology) with the political unification of Upper and Lower Egypt under Menes (often identified with Narmer). The history of ancient Egypt occurred as a series of stable kingdoms, separated by periods of relative instability known as Intermediate Periods: the Old Kingdom of the Early Bronze Age, the Middle Kingdom of the Middle Bronze Age and the New Kingdom of the Late Bronze Age.
 
-### test_query871 · negative_test_query871_00000 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195866 / 562271 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14298 passage 14
+Windows 191177 / 486903 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 4805 passage 5
 
-Buddhist methods are early and incorporate pre-Buddha traditions
+Egypt gradually shifted from Christian to Muslim majority
 
 Evaluation | Training
 ---|---
-বৌদ্ধ ধর্মগ্রন্থগুলিই সম্ভবত প্রথম গ্রন্থ যেগুলিতে ধ্যানের পদ্ধতি বর্ণিত হয়। এই সকল গ্রন্থে বুদ্ধের আবির্ভাবের পূর্বে বিদ্যমান এবং বৌদ্ধধর্মের মধ্যে উদ্ভূত – এই উভয় প্রকার ধ্যানপ্রণালীরই বর্ণনা পাওয়া যায়। হিন্দু সাহিত্যে &quot;যোগ&quot; শব্দটি প্রথম উল্লিখিত হয়েছে কঠোপনিষদে। উক্ত গ্রন্থে &quot;যোগ&quot; শব্দটির অর্থ ইন্দ্রিয় সংযোগ ও মানসিক প্রবৃত্তিগুলির উপর নিয়ন্ত্রণ স্থাপনের মাধ্যমে চেতনার সর্বোচ্চ স্তরে উন্নীত | gins The earliest evidence of yogis and their meditative tradition, states Karel Werner, is found in the Keśin hymn 10.136 of the Rigveda. While evidence suggests meditation was practiced in the centuries preceding the Buddha, the meditative methodologies described in the Buddhist texts are some of the earliest among texts that have survived into the modern era. These methodologies likely incorporate what existed before the Buddha as well as those first
+ট কোনস্তানতিন খ্রিস্টানদেরকে ধর্মপালনের অনুমতি দিলে মিশরে কপ্টীয় খ্রিস্টাব মন্ডলীর উদ্ভব ঘটে। এর পরে ৬৪২ খ্রিস্টাব্দে এসে আরব মুসলমানেরা মিশর বিজয় করে। এর কয়েক শতাব্দীর মধ্যেই মিশর একটি আরব রাষ্ট্রে রূপান্তরিত হয়। মিশরের অধিবাসীরা ধীরে ধীরে খ্রিস্টধর্ম থেকে ইসলাম ধর্মে ধর্মান্তরিত হয়। এসময় মিশর উমায়িদ ও আব্বাসিদ রাজবংশের অধীনে ছিল। ১৫১৭ খ্রিস্টাব্দে তুর্কি উসমানীয় সাম্রাজ্য মিশরের নিয়ন্ত্রণ | Although Egypt was a majority Christian country before the 7th Century, after Islam arrived, the country was slowly Islamified to become a majority Muslim country. Egypt emerged as a centre of politics and culture in the Muslim world. Under Anwar Sadat, Islam became the official state religion and Sharia the main source of law. It is estimated that 15 million Egyptians follow Native Sufi orders, with the Sufi leadership asserting that the numbers are much greater as many Egyptian Sufis are not officially registered with a Sufi order.
 
-### test_query871 · negative_test_query871_00000 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195866 / 443278 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4043 passage 11
+Windows 191182 / 1214505 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 3723 passage 4
 
-Earliest Buddhist meditation texts preserve prior practices
+Nasser overthrew monarchy and led pan-Arab union with Syria
 
 Evaluation | Training
 ---|---
-বৌদ্ধ ধর্মগ্রন্থগুলিই সম্ভবত প্রথম গ্রন্থ যেগুলিতে ধ্যানের পদ্ধতি বর্ণিত হয়। এই সকল গ্রন্থে বুদ্ধের আবির্ভাবের পূর্বে বিদ্যমান এবং বৌদ্ধধর্মের মধ্যে উদ্ভূত – এই উভয় প্রকার ধ্যানপ্রণালীরই বর্ণনা পাওয়া যায়। হিন্দু সাহিত্যে &quot;যোগ&quot; শব্দটি প্রথম উল্লিখিত হয়েছে কঠোপনিষদে। উক্ত গ্রন্থে &quot;যোগ&quot; শব্দটির অর্থ ইন্দ্রিয় সংযোগ ও মানসিক প্রবৃত্তিগুলির উপর নিয়ন্ত্রণ স্থাপনের মাধ্যমে চেতনার সর্বোচ্চ স্তরে উন্নীত | suggests meditation was practiced in the centuries preceding the Buddha, the meditative methodologies described in the Buddhist texts are some of the earliest among texts that have survived into the modern era. These methodologies likely incorporate what existed before the Buddha as well as those first developed within Buddhism. According to Bronkhorst, the Four Dhyanas was a Buddhist invention. Bronkhorst notes that the Buddhist canon has a mass of contradictory statements, little is known about their relative chronology, and &quot;there can be no doubt that the canon – including the older parts, the Sutra and Vinaya Pitaka – was composed over a long period of time&quot;. Meditative practices were incorporated from other sramanic movements; the Buddhist texts describe Buddha learnt the practice of the formless dhyana from Brahmanical practices, in the Nikayas ascribed to Alara Kalama and Uddaka Ramaputta. The Buddhist canon also describes and criticizes alternative dhyana practices, which likely mean the pre-existing mainstream meditation practices of Jainism and Hinduism. Buddha
+কে ক্ষমতা থেকে উৎখাত করে নির্বাসনে পাঠায়, ব্রিটিশ সেনাদের দেশ থেকে উৎখাত করে এবং তাদের নেতা জামাল আবদেল নাসের প্রায় ২০০০ বছর পরে প্রথম স্থানীয় মিশরীয় হিসেবে দেশটির শাসনক্ষমতার অধিকারী হন। ১৯৫৩ খ্রিস্টাব্দে মিশর একটি প্রজাতান্ত্রিক রাষ্ট্রে পরিণত হয়। নাসের মিশরকে আরব বিশ্বের নেতৃস্থানীয় রাষ্ট্র হিসেবে দেখতে চেয়েছিলেন। ১৯৫৮ থেকে ১৯৬১ সালে মিশর ও সিরিয়া একত্রে মিলে একীভূত আরব প্রজাতন্ত্র নামের একটি | Gamal Abdel Nasser Hussein (15 January 1918 – 28 September 1970) was the second President of Egypt, serving from 1954 until his death in 1970. Nasser led the 1952 overthrow of the monarchy and introduced far-reaching land reforms the following year. Following a 1954 attempt on his life by a Muslim Brotherhood member, he cracked down on the organization, put President Mohamed Naguib under house arrest and assumed executive office. He was formally elected president in June 1956. Nasser&#x27;s popularity in Egypt and the Arab world skyrocketed after his nationalization of the Suez Canal and his political victory in the subsequent Suez Crisis. Calls for pan-Arab unity under his leadership increased, culminating with the formation of the United Arab Republic with Syria from 1958 to 1961. In 1962, Nasser began a series of major socialist measures and modernization reforms in Egypt. Despite setbacks to his pan-Arabist cause, by 1963 Nasser&#x27;s supporters gained power in several Arab countries, but he became embroiled in the North Yemen Civil War and eventually the much larger Arab Cold War. He
 
-### test_query871 · negative_test_query871_00001 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195868 / 815288 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 1960 passage 5
+Windows 191183 / 1214505 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 3723 passage 4
 
-Yoga one of six schools, closely related to Samkhya
+Suez nationalization, pan-Arab union and socialist reform
 
 Evaluation | Training
 ---|---
-হিন্দু দর্শনে যোগদর্শন ছয়টি মূল দার্শনিক শাখার একটি। যোগ শাখাটি সাংখ্য শাখাটির সঙ্গে ওতোপ্রতোভাবে জড়িত। পতঞ্জলি বর্ণিত যোগদর্শন সাংখ্য দর্শনের মনস্তত্ত্ব ও সৃষ্টি ও জ্ঞান-সংক্রান্ত দর্শন তত্ত্বকে গ্রহণ করলেও, সাংখ্য দর্শনের তুলনায় পতঞ্জলির যোগদর্শন অনেক বেশি ঈশ্বরমুখী। অবশ্য যোগ ও সাংখ্যের সমান্তরাল ধারাদুটি পরস্পরের খুব কাছ দিয়ে প্রবাহিত হয়। ম্যাক্স মুলারের মতে, &quot;the two philosophies were in popular parlance distinguished from each other as Samkhya with and | aditions, however, is more than physical exercise; it has a meditative and spiritual core. One of the six major orthodox schools of Hinduism is also called Yoga, which has its own epistemology and metaphysics, and is closely related to Hindu Samkhya philosophy.Many studies have tried to determine the effectiveness of modern yoga as a complementary intervention for cancer, schizophrenia, asthma, and heart disease. The results of these studies have been mixed and inconclusive. On December 1, 2016, yoga was listed by UNESCO as an intangible cultural heritage.
+১ সালে মিশর ও সিরিয়া একত্রে মিলে একীভূত আরব প্রজাতন্ত্র নামের একটি রাষ্ট্র গঠন করেছিল, কিন্তু সেটি টেকেনি। নাসের আরব সমাজতন্ত্রের প্রবক্তা ছিলেন। তিনি ব্রিটিশদের কাছ থেকে অনেক শিল্প কারখানা ও সুয়েজ খালের রাষ্ট্রায়ত্তকরণ সম্পন্ন করেন। তাঁর শাসনামলে মিশর ও ইসরায়েলের মধ্যে আরও দুইবার (১৯৫৬ ও ১৯৬৭ সালে) যুদ্ধ হয়। ১৯৭০ সালে আনওয়ার এল-সাদাত মিশরের রাষ্ট্রপতি হন। ১৯৭৩ সালে মিশর ইসরায়েলের সাথে আরেকটি | Gamal Abdel Nasser Hussein (15 January 1918 – 28 September 1970) was the second President of Egypt, serving from 1954 until his death in 1970. Nasser led the 1952 overthrow of the monarchy and introduced far-reaching land reforms the following year. Following a 1954 attempt on his life by a Muslim Brotherhood member, he cracked down on the organization, put President Mohamed Naguib under house arrest and assumed executive office. He was formally elected president in June 1956. Nasser&#x27;s popularity in Egypt and the Arab world skyrocketed after his nationalization of the Suez Canal and his political victory in the subsequent Suez Crisis. Calls for pan-Arab unity under his leadership increased, culminating with the formation of the United Arab Republic with Syria from 1958 to 1961. In 1962, Nasser began a series of major socialist measures and modernization reforms in Egypt. Despite setbacks to his pan-Arabist cause, by 1963 Nasser&#x27;s supporters gained power in several Arab countries, but he became embroiled in the North Yemen Civil War and eventually the much larger Arab Cold War. He
 
-### test_query872 · negative_test_query872_00006 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195891 / 561313 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14227 passage 0
+Windows 191184 / 460266 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4940 passage 7
 
-Raktabija multiplied when drops struck the ground
+Carter-mediated Camp David produced 1979 Sadat–Begin treaty
 
 Evaluation | Training
 ---|---
-ারে, যখনই রক্তের একটি ফোঁটা মাটিতে পৌঁছেছিল তখনই নিজেকে বৃদ্ধি করার ক্ষমতাসম্পন্ন একটি রাক্ষস রক্তবীজকে পরাজিত করার জন্য মাতৃকারা আবার আবির্ভূত হয়েছিল। এই যুদ্ধে পরম দেবীর বিভিন্ন অংশ থেকে মাতৃকাদের আবির্ভাব ঘটে। | attle, the demon Raktabija is undefeated because of his ability to reproduce himself from every drop of his blood that reaches the ground. Countless Raktabija clones appear on the battlefield. Kali eventually defeats him by sucking his blood before it can reach the ground, and eating the numerous clones. Kinsley writes that Kali represents &quot;Durga&#x27;s personified wrath, her embodied fury.&quot; Other origin stories involve Parvati
+ল-সাদাত মিশরের রাষ্ট্রপতি হন। ১৯৭৩ সালে মিশর ইসরায়েলের সাথে আরেকটি স্বল্পমেয়াদী যুদ্ধে অংশগ্রহণ করে। ১৯৭৮ সালে রাষ্ট্রপতি সাদাত মার্কিন যুক্তরাষ্ট্রের মধ্যস্থতায় তৎকালীন ইসরায়েলি প্রধানমন্ত্রী মেনাকেম বেগিনের সাথে বৈঠক করেন। এই বৈঠকের সূত্র ধরে ১৯৭৯ সালে মিশর ও ইসরায়েলের মধ্যে এক ঐতিহাসিক শান্তিচুক্তি (ক্যাম্প ডেভিড চুক্তি) সম্পাদিত হয়। মিশর গাজা উপত্যকা থেকে সেনা প্রত্যাহার করে নেয় ও ইসরায়েলকে | at decided to take more progressive stance towards building a comprehensive peace agreement with Israel. On 19 November 1977, Sadat became the first Arab leader to visit Israel officially when he met with Israeli Prime Minister Menachem Begin, and spoke before the Knesset in Jerusalem about his views on how to achieve a comprehensive peace to the Arab–Israeli conflict, which included the full implementation of UN Resolutions 242 and 338. He said during his visit that he hopes &quot;that we can keep the momentum in Geneva, and may God guide the steps of Premier Begin and Knesset, because there is a great need for hard and drastic decision&quot;. The Peace treaty was finally signed by Anwar Sadat and Israeli Prime Minister Menachem Begin in Washington, D.C., United States, on 26 March 1979, following the Camp David Accords (1978), a series of meetings between Egypt and Israel facilitated by US President Jimmy Carter. Both Sadat and Begin were awarded the Nobel Peace Prize for creating the treaty. In his acceptance speech, Sadat referred to the long-awaited peace desired by both Arabs and
 
-### test_query873 · negative_test_query873_00000 · DIFFERENT
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195895 / 1568003 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 16179 passage 1
+Windows 191185 / 419732 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2831 passage 6
 
-Similar eye and bill colors across different birds
+Arab backlash, Sadat&#x27;s assassination and Mubarak&#x27;s improved ties
 
 Evaluation | Training
 ---|---
-র বড় পালক-ঢাকনি রূপালি-ধূসর রঙে পরিবর্তিত হয়। লেজ কালো। পেট ও ডানার পালকতল-ঢাকনি ফিকে মলিন সাদা। চোখ হলদে। লম্বা পা ও পায়ের পাতা লালচে হলেও বর্জ্য লেগে থাকাতে ফিকে ধূসর দেখায়। বিশাল ঠোঁট ত্রিকোণাকৃতির। হলদে-সবুজাভ ঠোঁটের গোড়া কালচে। স্ত্রী ও পুরুষ পাখি দেখতে একই রকম। অপ্রাপ্তবয়স্ক পাখির মাথা ও ঘাড়ে বিক্ষিপ্ত পালক থাকে। দেহ অনেকটা কালচে ধূসর-বাদামি। অপ্রাপ্তবয়স্কদের চোখের তারা বাদামি। | Adults are in overall length and are gray, brownish-gray or rufous in colour. This owl has a round white-spotted head, weakly defined facial disc, and dark upper breast, wings and tail, the latter quite long compared to other owls. The eyes are yellow and the bill is yellowish-green. The bird has two black nape spots outlined in white on the back of its head, which look like eyes. The mid to lower breast is white with darker vertical streaking. Legs are feathered down to the four well-armed toes on each foot.
+ত হয়। মিশর গাজা উপত্যকা থেকে সেনা প্রত্যাহার করে নেয় ও ইসরায়েলকে আনুষ্ঠানিক স্বীকৃতি দেয়। বেশির ভাগ আরব রাষ্ট্রই এই চুক্তির ব্যাপারে নারাজ ছিল। ১৯৮১ সালে মুসলমান চরমপন্থীরা সাদাতকে হত্যা করে। নতুন রাষ্ট্রপতি হোসনি মুবারকের নেতৃত্বে মিশরের সাথে অন্যান্য আরব রাষ্ট্রের সম্পর্কের উন্নতি ঘটে। তবে মিশর ১৯৯১ সালে ইরাকের বিরুদ্ধে সম্মিলিত জোটের অংশ হিসেবে ১ম পারস্য উপসাগরীয় যুদ্ধে অংশগ্রহণ করে। &quot;আরব বসন্ত&quot; | led to the 1979 peace treaty in exchange for Israeli withdrawal from Sinai. Sadat&#x27;s initiative sparked enormous controversy in the Arab world and led to Egypt&#x27;s expulsion from the Arab League, but it was supported by most Egyptians. Sadat was assassinated by an Islamic extremist in October 1981. Reign of president Mubarak (1981–2011) Hosni Mubarak came to power after the assassination of Sadat in a referendum in which he was the only candidate. Hosni Mubarak reaffirmed Egypt&#x27;s relationship with Israel yet eased the tensions with Egypt&#x27;s Arab neighbours. Domestically, Mubarak faced serious problems. Even though farm and industry output expanded, the economy could not keep pace with the population boom. Mass poverty and unemployment led rural families to stream into cities like Cairo where they ended up in crowded slums, barely managing to survive. In the 1980s, 1990s, and 2000s, terrorist attacks in Egypt became numerous and severe, and began to target Christian Copts, foreign tourists and government officials. In the 1990s an Islamist group, Al-Gama&#x27;a al-Islamiyya, engaged
 
-### test_query878 · negative_test_query878_00000 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195948 / 482346 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 2166 passage 4
+Windows 191186 / 1173050 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 8570 passage 0
 
-Newton motion and gravity, Faraday and Maxwell electromagnetism
+Mubarak ousted by protests; Brotherhood elected then deposed
 
 Evaluation | Training
 ---|---
-গ্যালিলেই ও ইয়োহানেস কেপলারের মাধ্যমে ইউরোপে বৈজ্ঞানিক বিপ্লবের সময় আধুনিক পদার্থবিজ্ঞানের সূচনা হয়। নিউটনের গতিসূত্র এবং নিউটনের মহাকর্ষ সূত্র ১৭শ শতাব্দীতে প্রণীত হয়েছিল। ফ্যারাডের পরীক্ষামূলক আবিষ্কার এবং ম্যাক্সওয়েলের সমীকরণ উনিশ শতকে বিকশিত হয়। ২০ শতকের পদার্থবিদগণ কোয়ান্টাম বলবিজ্ঞানের বিকাশে অবদান রেখেছিলেন। একবিংশ শতাব্দীর শুরুর দিকে ভৌত বিশ্বতত্ত্ব সম্পর্কে জ্ঞানের ব্যাপক বিস্তার | In 1687, Isaac Newton published the Principia Mathematica, detailing two comprehensive and successful physical theories: Newton&#x27;s laws of motion, which led to classical mechanics; and Newton&#x27;s Law of Gravitation, which describes the fundamental force of gravity. The behavior of electricity and magnetism was studied by Faraday, Ohm, and others during the early 19th century. These studies led to the unification of the two phenomena into a single theory of electromagnetism, by James Clerk Maxwell (known as Maxwell&#x27;s equations).
+োটের অংশ হিসেবে ১ম পারস্য উপসাগরীয় যুদ্ধে অংশগ্রহণ করে। &quot;আরব বসন্ত&quot; পর্বে এসে একটি গণঅভ্যুত্থানের বদৌলতে মুবারকের সেনা-সমর্থিত শাসনের অবসান ঘটে এবং নির্বাচনে মুসলমান ভ্রাতৃত্ব নামক ধর্মভিত্তিক রাজনৈতিক দলের জয় হয়, কিন্তু তাদেরকেও কিছুদিন পরে ক্ষমতাচ্যুত করা হয়। বর্তমানে মিশরে ইসলামী উগ্রবাদের উত্থান ঘটেছে এবং এতে স্থানীয় মুসলমান ও খ্রিস্টান সম্প্রদায়ের মধ্যে বহু শতাব্দী যাবৎ বিদ্যমান সৌহার্দ্যমূলক | In 2011, hundreds of thousands of Egyptians took to the streets in an ideologically and socially diverse mass protest movement that ultimately ousted longtime president Hosni Mubarak. A protracted political crisis ensued, with the Supreme Council of the Armed Forces taking control of the country until the 2012 presidential election brought Mohamed Morsi, the former Muslim Brotherhood leader, into power as the first democratically elected President of Egypt. However, ongoing disputes between the Muslim Brotherhood and secularists led to anti-government protests and ultimately culminated in the 3 July 2013 coup d&#x27;état against Morsi, led by chief General Abdel Fattah el-Sisi. The military move deepened the political schism and led to a crackdown by security forces, resulting in the killing of over a thousand of Morsi-supporters. In 2014, Abdel Fattah el-Sisi eventually won the presidential election in a landslide victory, criticized by international observers as lacking democratic standards.
 
-### test_query878 · negative_test_query878_00000 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195947 / 428962 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 1770 passage 7
+Windows 191188 / 385392 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 48 passage 14
 
-Ibn al-Haytham methods and European scientific revolution
+Same regional and worldwide middle-power assessments
 
 Evaluation | Training
 ---|---
-র মাধ্যমেই বর্তমান পদার্থবিজ্ঞানের ভিত্তি স্থাপিত হয়েছে। প্রাচীন এশিয়ায় পদার্থবিজ্ঞান গবেষণার দৃষ্টান্ত পাওয়া যায় ভারত ও চীনে এবং বিশেষত, ইসলামি মধ্যযুগেও পদার্থবিজ্ঞানের উত্থান ঘটেছিল। একাদশ শতাব্দীতে হাসান ইবনে আল-হাইসামসহ অন্যান্য বিজ্ঞানীদের মাধ্যমে পরীক্ষার উপর জোর দিয়ে বৈজ্ঞানিক পদ্ধতির বিকাশ ঘটেছিল। ১৬০০ এর দশকে গ্যালিলিও গ্যালিলেই ও ইয়োহানেস কেপলারের মাধ্যমে ইউরোপে বৈজ্ঞানিক বিপ্লবের | The English word scientist is relatively recent—first coined by William Whewell in the 19th century. Previously, people investigating nature called themselves natural philosophers. While empirical investigations of the natural world have been described since classical antiquity (for example, by Thales, Aristotle, and others), and scientific methods have been employed since the Middle Ages (for example, by Ibn al-Haytham, and Roger Bacon), the dawn of modern science is often traced back to the early modern period and in particular to the scientific revolution that took place in 16th- and 17th-century Europe. Scientific methods are considered to be so fundamental to modern science that some consider earlier inquiries into nature to be pre-scientific. Traditionally, historians of science have defined science sufficiently broadly to include those inquiries.
+েছে। দেশটির বর্তমান রাষ্ট্রপতি আবদেল ফাত্তাহ আল সিসি। মিশরকে উত্তর আফ্রিকা, মধ্যপ্রাচ্য ও ইসলামী বিশ্বের একটি আঞ্চলিক শক্তি, এবং বিশ্বমঞ্চে একটি মধ্যম শক্তি হিসেবে গণ্য করা হয়। দেশটি জাতিসংঘ, আরব লিগ, জোট-নিরপেক্ষ আন্দোলন, আফ্রিকান ঐক্য এবং ইসলামী সহযোগিতা সংস্থার প্রতিষ্ঠাতা সদস্য। | Modern Egypt is considered to be a regional and middle power, with significant cultural, political, and military influence in North Africa, the Middle East and the Muslim world. Its economy is one of the largest and most diversified in the Middle East, with sectors such as tourism, agriculture, industry and services at almost equal production levels. In 2011, longtime President Hosni Mubarak stepped down amid mass protests. Later elections saw the rise of the Muslim Brotherhood, which was ousted by the army a year later amid mass protests.
 
-### test_query878 · negative_test_query878_00001 · DIFFERENT
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195950 / 428962 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 1770 passage 7
+Windows 191174 / 1565115 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 15726 passage 12
 
-Whewell coined scientist here, evaluation concerns physicist
+Egyptian unification circa 3100 BCE, three kingdoms
 
 Evaluation | Training
 ---|---
-১৯ শতকে যখন &quot;বিজ্ঞান&quot; এর ধারণা আধুনিক রূপ লাভ করলে প্রকৃতি ও প্রাকৃতিক দর্শনের অধ্যয়ন বেশ কয়েকটি ক্ষেত্রে বিভক্ত হয়ে পড়ে। তখন &quot;জীববিজ্ঞান&quot; এবং &quot;জীববিজ্ঞানী&quot;, &quot;পদার্থবিজ্ঞান&quot; এবং &quot;পদার্থবিজ্ঞানী&quot;, &quot;রসায়ন&quot; এবং &quot;রসায়নবিদ&quot; এর মতো শব্দগুলো উদ্ভূত হয়েছিল। ১৮৪০ সালের দ্য ফিলোসফি অফ দ্য ইনডাকটিভ সায়েন্স বইয়ে উইলিয়াম ওয়েওয়েল physicist বা পদার্থবিজ্ঞানী শব্দটির প্রবর্তন করেন। | The English word scientist is relatively recent—first coined by William Whewell in the 19th century. Previously, people investigating nature called themselves natural philosophers. While empirical investigations of the natural world have been described since classical antiquity (for example, by Thales, Aristotle, and others), and scientific methods have been employed since the Middle Ages (for example, by Ibn al-Haytham, and Roger Bacon), the dawn of modern science is often traced back to the early modern period and in particular to the scientific revolution that took place in 16th- and 17th-century Europe. Scientific methods are considered to be so fundamental to modern science that some consider earlier inquiries into nature to be pre-scientific. Traditionally, historians of science have defined science sufficiently broadly to include those inquiries.
+মিশরে বিশ্বের ইতিহাসের সবচেয়ে দীর্ঘমেয়াদী ধারাবাহিক সভ্যতাটি অবস্থিত। আনুমানিক ৩০০০ খ্রিস্টপূর্বাব্দে ঊর্ধ্ব ও নিম্ন মিশর অঞ্চলটি একীভূত হয়ে মিশরে জন্ম হয়। মিশরের ইতিহাসের প্রথম ২৫০০ বছরের প্রায় পুরোটা জুড়েই (২৯২৫ খ্রিস্টপূর্বাব্দ থেকে ৩৩২ খ্রিস্টপূর্বাব্দ পর্যন্ত) স্থানীয় রাজা ও রাণীরা দেশটি শাসন করেন। মিশরের প্রাচীন ইতিহাসকে পুরাতন, মধ্য ও নতুন রাজ্য এই তিন পর্বে ভাগ করা হয়েছে এবং এগুলিকে | Ancient Egypt was a civilization in Northeast Africa situated in the Nile Valley. Ancient Egyptian civilization followed prehistoric Egypt and coalesced around 3100BC (according to conventional Egyptian chronology) with the political unification of Upper and Lower Egypt under Menes (often identified with Narmer). The history of ancient Egypt occurred as a series of stable kingdoms, separated by periods of relative instability known as Intermediate Periods: the Old Kingdom of the Early Bronze Age, the Middle Kingdom of the Middle Bronze Age and the New Kingdom of the Late Bronze Age.
 
-### test_query878 · negative_test_query878_00004 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195953 / 1478614 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 3357 passage 15
+Windows 191176 / 1565116 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 15726 passage 13
 
-Physics Nobel awarded by Swedish Academy since 1901
+Alexander&#x27;s conquest preceded Ptolemies and Roman annexation
 
 Evaluation | Training
 ---|---
-পদার্থবিজ্ঞানীদের দেওয়া সর্বোচ্চ সম্মাননা হলো পদার্থবিজ্ঞানে নোবেল পুরস্কার যেটি রয়্যাল সুইডিশ একাডেমি অফ সায়েন্সেস ১৯০১ সাল থেকে দিয়ে আসছে। তাছাড়াও বিভিন্ন জাতীয় পদার্থবিজ্ঞান সমিতি পদার্থবিজ্ঞানীদের স্বীকৃতির জন্য অনেক পুরস্কার দিয়ে থাকে। আমেরিকান ফিজিক্যাল সোসাইটির ক্ষেত্রে, পদার্থবিজ্ঞানে অবদানকারীদের ক্ষেত্রে ৩৩টি পৃথক পুরস্কার এবং ৩৮টি পৃথক পদক রয়েছে। | The Nobel Prize in Physics () is a yearly award given by the Royal Swedish Academy of Sciences for those who have made the most outstanding contributions for humankind in the field of physics. It is one of the five Nobel Prizes established by the will of Alfred Nobel in 1895 and awarded since 1901, the others being the Nobel Prize in Chemistry, Nobel Prize in Literature, Nobel Peace Prize, and Nobel Prize in Physiology or Medicine. Physics is traditionally the first award presented in the Nobel Prize ceremony.
+ক ম্যাসিডোনিয়া রাজ্যের রাজা মহামতি আলেকজান্ডার মিশর আক্রমণ করেন। ম্যাসিডোনীয় জাতির লোকেরা এরপর প্রায় ৩০০ বছর ধরে ৩০ খ্রিস্টপূর্বাব্দ পর্যন্ত দেশটি শাসন করে, যাকে টলেমীয় পর্ব বলা হয়। এরপরে রোমানরা দেশটি দখলে নেয় এবং ৩৯৫ খ্রিস্টাব্দ পর্যন্ত এটিকে শাসন করে। পরবর্তীতে এটি বাইজেন্টীয় সাম্রাজ্যের অংশে পরিণত হয়। ৩১৩ সালে রোমান সম্রাট কোনস্তানতিন খ্রিস্টানদেরকে ধর্মপালনের অনুমতি দিলে মিশরে কপ্টীয় | Egypt reached the pinnacle of its power in the New Kingdom, ruling much of Nubia and a sizable portion of the Levant, after which it entered a period of slow decline. During the course of its history, Egypt was invaded or conquered by a number of foreign powers, including the Hyksos, the Nubians, the Assyrians, the Achaemenid Persians, and the Macedonians under Alexander the Great. The Greek Ptolemaic Kingdom, formed in the aftermath of Alexander&#x27;s death, ruled Egypt until 30BC, when, under Cleopatra, it fell to the Roman Empire and became a Roman province.
 
-### test_query878 · negative_test_query878_00004 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195953 / 397352 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 1706 passage 6
+Windows 191177 / 1607850 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22896 passage 3
 
-Swedish Academy awards Physics Nobel since 1901
+Muslim conquest followed by gradual Islamization and Arabization
 
 Evaluation | Training
 ---|---
-পদার্থবিজ্ঞানীদের দেওয়া সর্বোচ্চ সম্মাননা হলো পদার্থবিজ্ঞানে নোবেল পুরস্কার যেটি রয়্যাল সুইডিশ একাডেমি অফ সায়েন্সেস ১৯০১ সাল থেকে দিয়ে আসছে। তাছাড়াও বিভিন্ন জাতীয় পদার্থবিজ্ঞান সমিতি পদার্থবিজ্ঞানীদের স্বীকৃতির জন্য অনেক পুরস্কার দিয়ে থাকে। আমেরিকান ফিজিক্যাল সোসাইটির ক্ষেত্রে, পদার্থবিজ্ঞানে অবদানকারীদের ক্ষেত্রে ৩৩টি পৃথক পুরস্কার এবং ৩৮টি পৃথক পদক রয়েছে। | The Nobel Prize in Physics (Swedish: &quot;Nobelpriset i fysik&quot; ) is a yearly award given by the Royal Swedish Academy of Sciences for those who conferred the most outstanding contributions for mankind in the field of physics. It is one of the five Nobel Prizes established by the will of Alfred Nobel in 1895 and awarded since 1901; the others being the Nobel Prize in Chemistry, Nobel Prize in Literature, Nobel Peace Prize, and Nobel Prize in Physiology or Medicine.
+ট কোনস্তানতিন খ্রিস্টানদেরকে ধর্মপালনের অনুমতি দিলে মিশরে কপ্টীয় খ্রিস্টাব মন্ডলীর উদ্ভব ঘটে। এর পরে ৬৪২ খ্রিস্টাব্দে এসে আরব মুসলমানেরা মিশর বিজয় করে। এর কয়েক শতাব্দীর মধ্যেই মিশর একটি আরব রাষ্ট্রে রূপান্তরিত হয়। মিশরের অধিবাসীরা ধীরে ধীরে খ্রিস্টধর্ম থেকে ইসলাম ধর্মে ধর্মান্তরিত হয়। এসময় মিশর উমায়িদ ও আব্বাসিদ রাজবংশের অধীনে ছিল। ১৫১৭ খ্রিস্টাব্দে তুর্কি উসমানীয় সাম্রাজ্য মিশরের নিয়ন্ত্রণ | 𓂋𓍿𓀂𓁐𓏥𓈖𓆎𓅓𓏏𓊖 rmṯ n Km.t, the native Egyptian name and description of the Black Soil of the Nile Valley. In antiquity The name is vocalized as &quot;&quot; in the late (Bohairic) Coptic stage of the language during the Greco-Roman era. (&quot;&quot; with the plural definite article, &quot;Black Lands&quot;). Egyptians, from Greek &quot;&quot;, , from &quot;&quot;, &quot;&quot;. Prominent Ancient Greek Geographer, Strabo, provided a folk etymology stating that &quot;&quot; had evolved as a compound from &quot;&quot; , meaning &quot;Below the Aegean&quot;. In English, the noun &quot;Egyptians&quot; appears in the 14th century, in Wycliff&#x27;s Bible, as Egipcions. Copts (قبط, ), also a derivative of the Greek word , Aiguptios (&quot;Egypt, Egyptian&quot;), that appeared under Muslim rule when it overtook Roman rule in Egypt. The term referred to the Egyptian locals, to distinguish them from the Arab rulers. Coptic was the language of the Christian church and people, but lost its popularity to Arabic after the Muslim conquest. Islam became the dominant religion centuries after the Muslim conquest in Egypt. This is due to centuries of conversion from Christianity
 
-### test_query878 · negative_test_query878_00004 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195953 / 835467 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 11808 passage 10
+Windows 191179 / 863279 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 3856 passage 9
 
-Physics Nobel awarded by Royal Swedish Academy
+Suez Canal opened in 1869; British occupied in 1882
 
 Evaluation | Training
 ---|---
-পদার্থবিজ্ঞানীদের দেওয়া সর্বোচ্চ সম্মাননা হলো পদার্থবিজ্ঞানে নোবেল পুরস্কার যেটি রয়্যাল সুইডিশ একাডেমি অফ সায়েন্সেস ১৯০১ সাল থেকে দিয়ে আসছে। তাছাড়াও বিভিন্ন জাতীয় পদার্থবিজ্ঞান সমিতি পদার্থবিজ্ঞানীদের স্বীকৃতির জন্য অনেক পুরস্কার দিয়ে থাকে। আমেরিকান ফিজিক্যাল সোসাইটির ক্ষেত্রে, পদার্থবিজ্ঞানে অবদানকারীদের ক্ষেত্রে ৩৩টি পৃথক পুরস্কার এবং ৩৮টি পৃথক পদক রয়েছে। | The Nobel Prize in Physics (Swedish: Nobelpriset i fysik) is awarded annually by the Royal Swedish Academy of Sciences to scientists in the various fields of physics. It is one of the five Nobel Prizes established by the 1895 will of Alfred Nobel (who died in 1896), awarded for outstanding contributions in physics. As dictated by Nobel&#x27;s will, the award is administered by the Nobel Foundation and awarded by the Royal Swedish Academy of Sciences. The award is presented in Stockholm at an annual ceremony on 10 December, the anniversary of Nobel&#x27;s death. Each recipient receives a medal, a diploma and a monetary award prize that has varied throughout the years.
+। তিনি দেশটির আধুনিকীকরণের লক্ষ্যে বেশ কিছু সংস্কার সাধন করেন। আলির মৃত্যুর পরে তার পরিবারের সদস্যরা প্রায় ১০০ বছর ধরে মিশরের শাসনভার নিজেদের হাতে রেখে দেন। ১৮৫৯ থেকে ১৮৬৯ খ্রিস্টাব্দ সময়কালে একটি ফরাসি নির্মাণ প্রতিষ্ঠানকে সুয়েজ খাল তৈরি করার অনুমতি দেওয়া হয়। ১৮৮২ সালে ব্রিটিশ সেনারা মিশর দখলে নিয়ে নেয় এবং ১৯১৪ সালে দেশটিকে যুক্তরাজ্যের উপর নির্ভরশীল একটি অঞ্চলের মর্যাদা দেয়। ১৯২২ সালে মিশর | In 1869 the Suez Canal opened under Napoleon III, linking the Mediterranean with the Indian Ocean. Initially the Canal was opposed by the British; but once opened, its strategic value was quickly recognised and became the &quot;jugular vein of the Empire&quot;. In 1875, the Conservative government of Benjamin Disraeli bought the indebted Egyptian ruler Isma&#x27;il Pasha&#x27;s 44 percent shareholding in the Suez Canal for £4 million (£340 million in 2013). Although this did not grant outright control of the strategic waterway, it did give Britain leverage. Joint Anglo-French financial control over Egypt ended in outright British occupation in 1882. The French were still majority shareholders and attempted to weaken the British position, but a compromise was reached with the 1888 Convention of Constantinople, which made the Canal officially neutral territory.
 
-### test_query878 · negative_test_query878_00004 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195953 / 734557 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 5437 passage 3
+Windows 191182 / 419727 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2831 passage 3
 
-Swedish Academy awards outstanding physics contributions
+1952 military takeover, 1953 republic and Nasser&#x27;s role
 
 Evaluation | Training
 ---|---
-পদার্থবিজ্ঞানীদের দেওয়া সর্বোচ্চ সম্মাননা হলো পদার্থবিজ্ঞানে নোবেল পুরস্কার যেটি রয়্যাল সুইডিশ একাডেমি অফ সায়েন্সেস ১৯০১ সাল থেকে দিয়ে আসছে। তাছাড়াও বিভিন্ন জাতীয় পদার্থবিজ্ঞান সমিতি পদার্থবিজ্ঞানীদের স্বীকৃতির জন্য অনেক পুরস্কার দিয়ে থাকে। আমেরিকান ফিজিক্যাল সোসাইটির ক্ষেত্রে, পদার্থবিজ্ঞানে অবদানকারীদের ক্ষেত্রে ৩৩টি পৃথক পুরস্কার এবং ৩৮টি পৃথক পদক রয়েছে। | The Nobel Prize in Physics (Swedish: &quot;Nobelpriset i fysik&quot; ) is awarded annually by the Royal Swedish Academy of Sciences to scientists in the various fields of physics. It is one of the five Nobel Prizes established by the 1895 will of Alfred Nobel (who died in 1896), awarded for outstanding contributions in physics. As dictated by Nobel&#x27;s will, the award is administered by the Nobel Foundation and awarded by a committee that consists of five members elected by the Royal Swedish Academy of Sciences. The award is presented in Stockholm at an annual ceremony on December 10, the anniversary of Nobel&#x27;s death. Each recipient receives a medal, a diploma and a monetary award prize that has varied throughout the years.
+কে ক্ষমতা থেকে উৎখাত করে নির্বাসনে পাঠায়, ব্রিটিশ সেনাদের দেশ থেকে উৎখাত করে এবং তাদের নেতা জামাল আবদেল নাসের প্রায় ২০০০ বছর পরে প্রথম স্থানীয় মিশরীয় হিসেবে দেশটির শাসনক্ষমতার অধিকারী হন। ১৯৫৩ খ্রিস্টাব্দে মিশর একটি প্রজাতান্ত্রিক রাষ্ট্রে পরিণত হয়। নাসের মিশরকে আরব বিশ্বের নেতৃস্থানীয় রাষ্ট্র হিসেবে দেখতে চেয়েছিলেন। ১৯৫৮ থেকে ১৯৬১ সালে মিশর ও সিরিয়া একত্রে মিলে একীভূত আরব প্রজাতন্ত্র নামের একটি | f his son Fuad. British military presence in Egypt lasted until 1954. Republic (1953–) Following the 1952 Revolution by the Free Officers Movement, the rule of Egypt passed to military hands. On 18 June 1953, the Egyptian Republic was declared, with General Muhammad Naguib as the first President of the Republic. Reign of president Nasser (1956–1970) Naguib was forced to resign in 1954 by Gamal Abdel Nasser - the real architect of the 1952 movement - and was
 
-### test_query879 · negative_test_query879_00000 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195959 / 561558 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14243 passage 1
+Windows 191183 / 424513 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 333 passage 2
 
-Roman Gaul&#x27;s Provincia Nostra means Our Province
+Nasser&#x27;s nationalization, socialist measures, Syrian union and 1967 war
 
 Evaluation | Training
 ---|---
-একটি ছিল দক্ষিণ-পূর্বে রোমান-শাসিত প্রোভিঙ্কিয়া নোস্ত্রা (Provincia Nostra &quot;আমাদের প্রদেশ&quot;), বা সংক্ষেপে কেবল প্রোভিঙ্কিয়া (Provincia)। | formal peace treaty with Rome. But the Romans and the Gauls would remain adversaries for the next several centuries, and the Gauls would continue to be a threat in Italia. Around 125 BC, the south of Gaul was conquered by the Romans, who called this region Provincia Nostra (&quot;Our Province&quot;), which over time evolved into the name Provence in French. Julius Caesar conquered the remainder of Gaul and overcame a revolt carried out by the Gallic chieftain Vercingetorix in
+১ সালে মিশর ও সিরিয়া একত্রে মিলে একীভূত আরব প্রজাতন্ত্র নামের একটি রাষ্ট্র গঠন করেছিল, কিন্তু সেটি টেকেনি। নাসের আরব সমাজতন্ত্রের প্রবক্তা ছিলেন। তিনি ব্রিটিশদের কাছ থেকে অনেক শিল্প কারখানা ও সুয়েজ খালের রাষ্ট্রায়ত্তকরণ সম্পন্ন করেন। তাঁর শাসনামলে মিশর ও ইসরায়েলের মধ্যে আরও দুইবার (১৯৫৬ ও ১৯৬৭ সালে) যুদ্ধ হয়। ১৯৭০ সালে আনওয়ার এল-সাদাত মিশরের রাষ্ট্রপতি হন। ১৯৭৩ সালে মিশর ইসরায়েলের সাথে আরেকটি | Nasser&#x27;s nationalization of the Suez Canal and his emergence as the political victor from the subsequent Suez Crisis substantially elevated his popularity in Egypt and the Arab world. Calls for pan-Arab unity under his leadership increased, culminating with the formation of the United Arab Republic with Syria (1958–1961). In 1962, Nasser began a series of major socialist measures and modernization reforms in Egypt. Despite setbacks to his pan-Arabist cause, by 1963 Nasser&#x27;s supporters gained power in several Arab countries and he became embroiled in the North Yemen Civil War. He began his second presidential term in March 1965 after his political opponents were banned from running. Following Egypt&#x27;s defeat by Israel in the 1967 Six-Day War, Nasser resigned, but he returned to office after popular demonstrations called for his reinstatement. By 1968, Nasser had appointed himself prime minister, launched the War of Attrition to regain lost territory, began a process of depoliticizing the military, and issued a set of political liberalization reforms. After the conclusion of the 1970
 
-### test_query879 · negative_test_query879_00002 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195962 / 510911 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9354 passage 1
+Windows 191184 / 387972 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 347 passage 7
 
-Caesar defeated Vercingetorix of Arverni at Alesia
+US-mediated 1978 Sadat–Begin talks led to 1979 treaty
 
 Evaluation | Training
 ---|---
-৫৮ খ্রিস্টপূর্বাব্দে জুলিয়াস সিজার সমগ্র গল অঞ্চলটি দখলের জন্য অভিযান শুরু করেন। এ ব্যাপারে তিনি স্থানীয় কিছু গলীয় গোষ্ঠীর সহায়তা পান এবং প্রায় সমগ্র গল অঞ্চল দখল করে ফেলেন। কিন্তু আর্ভের্নি গোত্রের লোকেরা রোমানদেরকে প্রতিহত করতে থাকে। ৫২ খ্রিস্টপূর্বাব্দে আলেজিয়াতে আর্ভের্নিদের শেষ নেতা ভেরসাঁজেতোরিক্সের পতন ঘটে। ৫১ খ্রিস্টপূর্বাব্দে সমগ্র গল রোমানদের অধীনে আসে। | The Battle of Alesia or Siege of Alesia was a military engagement in the Gallic Wars that took place in September, 52 BC, around the Gallic &quot;oppidum&quot; (fortified settlement) of Alesia, a major centre of the Mandubii tribe. It was fought by the army of Julius Caesar against a confederation of Gallic tribes united under the leadership of Vercingetorix of the Arverni. It was the last major engagement between Gauls and Romans, and is considered one of Caesar&#x27;s greatest military achievements and a classic example of siege warfare and investment. The battle of Alesia marked the end of Gallic independence in France and Belgium.
+ল-সাদাত মিশরের রাষ্ট্রপতি হন। ১৯৭৩ সালে মিশর ইসরায়েলের সাথে আরেকটি স্বল্পমেয়াদী যুদ্ধে অংশগ্রহণ করে। ১৯৭৮ সালে রাষ্ট্রপতি সাদাত মার্কিন যুক্তরাষ্ট্রের মধ্যস্থতায় তৎকালীন ইসরায়েলি প্রধানমন্ত্রী মেনাকেম বেগিনের সাথে বৈঠক করেন। এই বৈঠকের সূত্র ধরে ১৯৭৯ সালে মিশর ও ইসরায়েলের মধ্যে এক ঐতিহাসিক শান্তিচুক্তি (ক্যাম্প ডেভিড চুক্তি) সম্পাদিত হয়। মিশর গাজা উপত্যকা থেকে সেনা প্রত্যাহার করে নেয় ও ইসরায়েলকে | The Camp David Accords were signed by Egyptian President Anwar El Sadat and Israeli Prime Minister Menachem Begin on 17 September 1978, following twelve days of secret negotiations at Camp David. The two framework agreements were signed at the White House, and were witnessed by United States President Jimmy Carter. The second of these frameworks (A Framework for the Conclusion of a Peace Treaty between Egypt and Israel) led directly to the 1979 Egypt -- Israel Peace Treaty. Due to the agreement, Sadat and Begin received the shared 1978 Nobel Peace Prize. The first framework (A Framework for Peace in the Middle East), which dealt with the Palestinian territories, was written without participation of the Palestinians and was condemned by the United Nations.
 
-### test_query879 · negative_test_query879_00002 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195962 / 411843 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2470 passage 0
+Windows 191186 / 772234 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 10391 passage 1
 
-Alesia surrender in 52 BCE, Gaul effectively conquered
+Mubarak ousted, Brotherhood elected and Morsi overthrown
 
 Evaluation | Training
 ---|---
-৫৮ খ্রিস্টপূর্বাব্দে জুলিয়াস সিজার সমগ্র গল অঞ্চলটি দখলের জন্য অভিযান শুরু করেন। এ ব্যাপারে তিনি স্থানীয় কিছু গলীয় গোষ্ঠীর সহায়তা পান এবং প্রায় সমগ্র গল অঞ্চল দখল করে ফেলেন। কিন্তু আর্ভের্নি গোত্রের লোকেরা রোমানদেরকে প্রতিহত করতে থাকে। ৫২ খ্রিস্টপূর্বাব্দে আলেজিয়াতে আর্ভের্নিদের শেষ নেতা ভেরসাঁজেতোরিক্সের পতন ঘটে। ৫১ খ্রিস্টপূর্বাব্দে সমগ্র গল রোমানদের অধীনে আসে। | attempt in 52 BC to unite them against Roman invasion came too late. He proved an astute commander, defeating Caesar in several engagements, but Caesar&#x27;s elaborate siege-works at the Battle of Alesia finally forced his surrender. Despite scattered outbreaks of warfare the following year, Gaul was effectively conquered. Plutarch claimed that during the Gallic Wars the army had fought against three million men (of whom one million died, and another million were enslaved), subjugated 300 tribes, and destroyed 800 cities. Civil war In 50 BC, the Senate, led by Pompey, ordered Caesar to disband his army and return to Rome because his term as governor had finished.Suetonius, Julius [http://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Julius&#42;.html#28 28] Caesar thought he would be prosecuted if he entered Rome without the immunity enjoyed by a magistrate. Pompey accused Caesar of insubordination and treason. In January 49 BC, Caesar crossed the Rubicon river (the frontier boundary of Italy) with only one legion and ignited civil war. Upon crossing the Rubicon,
+োটের অংশ হিসেবে ১ম পারস্য উপসাগরীয় যুদ্ধে অংশগ্রহণ করে। &quot;আরব বসন্ত&quot; পর্বে এসে একটি গণঅভ্যুত্থানের বদৌলতে মুবারকের সেনা-সমর্থিত শাসনের অবসান ঘটে এবং নির্বাচনে মুসলমান ভ্রাতৃত্ব নামক ধর্মভিত্তিক রাজনৈতিক দলের জয় হয়, কিন্তু তাদেরকেও কিছুদিন পরে ক্ষমতাচ্যুত করা হয়। বর্তমানে মিশরে ইসলামী উগ্রবাদের উত্থান ঘটেছে এবং এতে স্থানীয় মুসলমান ও খ্রিস্টান সম্প্রদায়ের মধ্যে বহু শতাব্দী যাবৎ বিদ্যমান সৌহার্দ্যমূলক | The Egyptian crisis began with the Egyptian revolution of 2011, when hundreds of thousands of Egyptians took to the streets in an ideologically and socially diverse mass protest movement that ultimately forced longtime president Hosni Mubarak from office. A protracted political crisis ensued, with the Supreme Council of the Armed Forces taking control of the country until a series of popular elections brought the Muslim Brotherhood to power. However, disputes between elected Islamist president Mohamed Morsi and secularists continued until the anti-government protests in June 2013 that lead to the overthrow of Morsi in 2013, in what has been variably described as a coup d&#x27;état or as an ending to the second revolution, or both. Abdel Fattah el-Sisi, who announced the overthrow of Morsi, then became the leader of Egypt the following year, winning election to the presidency in a landslide victory described by EU observers as free but not necessarily fair. Nonetheless, Sisi&#x27;s election was widely recognized, and the political situation has largely stabilized since he officially took
 
-### test_query879 · negative_test_query879_00004 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195965 / 546429 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13230 passage 12
+Windows 191174 / 510762 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9333 passage 1
 
-Gauls adopted Roman culture, cities retained Roman theaters
+Unification near 3150 BCE and sequence of kingdoms
 
 Evaluation | Training
 ---|---
-যবস্থার বিলুপ্তি ঘটে। গলের অধিবাসীরা রোমানদের সভ্যতা, আচার ও কৃষ্টি পুরোদমে গ্রহণ শুরু করে। এখনও ফ্রান্সের বিভিন্ন স্থানে প্রাচীন রণক্ষেত্র, সেতু, বাসভবন, থিয়েটার, ইত্যাদিতে রোমানদের সভ্যতার এই প্রভাব দেখতে পাওয়া যায়। | region Provincia Nostra (&quot;Our Province&quot;), which over time evolved into the name Provence in French. Julius Caesar conquered the remainder of Gaul and overcame a revolt carried out by the Gallic chieftain Vercingetorix in 52 BC. Gaul was divided by Augustus into Roman provinces.Carpentier et al. 2000, pp. 53–55 Many cities were founded during the Gallo-Roman period, including Lugdunum (present-day Lyon), which is considered the capital of the Gauls. These cities were built in traditional Roman style, with a forum, a theatre, a circus, an amphitheatre and thermal baths. The Gauls mixed with Roman settlers and eventually adopted Roman culture and Roman speech (Latin, from which the French language evolved). The Roman polytheism merged with the Gallic paganism into the same syncretism. From the 250s to the 280s AD, Roman Gaul suffered a serious crisis with its fortified borders being attacked on several occasions by barbarians.Carpentier et al. 2000, pp. 76–77 Nevertheless, the situation improved in the first half of the 4th century, which was a period of revival and prosperity
+মিশরে বিশ্বের ইতিহাসের সবচেয়ে দীর্ঘমেয়াদী ধারাবাহিক সভ্যতাটি অবস্থিত। আনুমানিক ৩০০০ খ্রিস্টপূর্বাব্দে ঊর্ধ্ব ও নিম্ন মিশর অঞ্চলটি একীভূত হয়ে মিশরে জন্ম হয়। মিশরের ইতিহাসের প্রথম ২৫০০ বছরের প্রায় পুরোটা জুড়েই (২৯২৫ খ্রিস্টপূর্বাব্দ থেকে ৩৩২ খ্রিস্টপূর্বাব্দ পর্যন্ত) স্থানীয় রাজা ও রাণীরা দেশটি শাসন করেন। মিশরের প্রাচীন ইতিহাসকে পুরাতন, মধ্য ও নতুন রাজ্য এই তিন পর্বে ভাগ করা হয়েছে এবং এগুলিকে | Ancient Egypt was an ancient civilization of eastern North Africa, concentrated along the northern reaches of the Nile River in Egypt. The civilization coalesced around 3150 BC with the political unification of Upper and Lower Egypt under the first pharaoh, and it developed over the next three millennia. Its history occurred in a series of stable &quot;kingdoms&quot;, separated by periods of relative instability known as &quot;intermediate periods&quot;. Ancient Egypt reached its pinnacle during the New Kingdom, after which it entered a period of slow decline. Egypt was conquered by a succession of foreign powers in this late period, and the rule of the pharaohs officially ended in 31 BC when the early Roman Empire conquered Egypt and made it a province. Although the Egyptian military forces in the Old and Middle kingdoms were well maintained, the new form that emerged in the New Kingdom showed the state becoming more organized to serve its needs.
 
-### test_query879 · negative_test_query879_00005 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195966 / 1230572 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 7104 passage 1
+Windows 191181 / 536113 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12569 passage 1
 
-Clovis united Franks, founded Merovingians and first French kingdom
+Israel declared in 1948 and neighboring armies invaded
 
 Evaluation | Training
 ---|---
-খ্রিস্টীয় ৩য় শতকে জার্মান জাতিগুলি রোমান গল অঞ্চলে আক্রমণ করা শুরু করে। ৪৮১-৫১১ খ্রিষ্টাব্দের সময় জার্মানীয় ফ্রাংক জাতির রাজা ক্লোভিস সর্বশেষ রোমান কর্মকর্তা সিয়াগ্রিউসকে পরাজিত করে সমগ্র গল অঞ্চলটি বিজয় করেন এবং পুরো গলের ভৌগোলিক সীমানা জুড়ে একতা প্রতিষ্ঠা করেন। ক্লোভিসকে ফ্রান্সের প্রথম রাজা বলা হয়। তিনি যে রাজবংশের প্রতিষ্ঠা করেন, তার নাম ছিল মেরোভিঙ্গীয় রাজবংশ (ক্লোভিসের পিতামহের নামে)। | Clovis (reconstructed Frankish: &quot; &#42;Hlōdowig&quot;; 466 – 27 November 511) was the first king of the Franks to unite all of the Frankish tribes under one ruler, changing the form of leadership from a group of royal chieftains to rule by a single king and ensuring that the kingship was passed down to his heirs. He is considered to have been the founder of the Merovingian dynasty, which ruled the Frankish kingdom for the next two centuries. Clovis succeeding his father, Childeric I, as king of the Salian Franks in 481, ruling in an area extending from what is now the southern Netherlands to northern France, then Gallia Belgica (northern Gaul). He took control of a rump state of the Western Roman Empire controlled at the Battle of Soissons (486), and by the time of his death in either 511 or 513, he had also conquered smaller Frankish kingdoms towards the northeast, the Alemanni to the east, and Visigothic kingdom of Aquitania to the south. Clovis is important in the historiography of France as &quot;the first king of what would become France&quot;. Clovis is also significant due to his conversion
+্রতিবেশী অঞ্চল ফিলিস্তিনের স্থানীয় আরব জনগণ ও সম্প্রতি ইউরোপ থেকে বহিরাগত ইহুদীদের মধ্যবর্তী ক্রমবর্ধমান দ্বন্দ্বের মধ্যে জড়িয়ে পড়ে। ১৯৪৮ সালে ইহুদীরা ফিলিস্তিনের একটি অংশকে ইসরায়েল রাষ্ট্র হিসেবে ঘোষণা করলে মিশর ও তার আরব মিত্ররাষ্ট্রগুলি ইসরায়েলকে আক্রমণ করে কিন্তু পরাজিত হয়। ১৯৫২ খ্রিস্টাব্দে একটি সামরিক দল মিশরের রাজা ফারুককে ক্ষমতা থেকে উৎখাত করে নির্বাসনে পাঠায়, ব্রিটিশ সেনাদের দেশ থেকে | negotiations between Israel and the Palestinian Authority (see [http://www.pij.org/details.php?id 460 &quot;Negotiating Jerusalem,&quot; Palestine–Israel Journal]). See Positions on Jerusalem for more information. On 29 November 1947, the United Nations General Assembly adopted a Partition Plan for Mandatory Palestine. This specified borders for new Arab and Jewish states and an area of Jerusalem which was to be administered by the UN under an international regime. The end of the British Mandate for Palestine was set for midnight on 14 May 1948. That day, David Ben-Gurion, the executive head of the Zionist Organization and president of the Jewish Agency for Palestine, declared &quot;the establishment of a Jewish state in Eretz Israel, to be known as the State of Israel&quot;, which would start to function from the termination of the mandate. The borders of the new state were not specified in the declaration. Neighboring Arab armies invaded the former British mandate on the next day and fought the Israeli forces. Israel has since fought several wars with neighboring Arab states, in the
 
-### test_query879 · negative_test_query879_00005 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195966 / 561560 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14243 passage 2
+Windows 191184 / 1242884 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 10006 passage 1
 
-Frankish Clovis conquered much of Gaul
+Sadat and Begin&#x27;s 1978 accords led to 1979 treaty
 
 Evaluation | Training
 ---|---
-খ্রিস্টীয় ৩য় শতকে জার্মান জাতিগুলি রোমান গল অঞ্চলে আক্রমণ করা শুরু করে। ৪৮১-৫১১ খ্রিষ্টাব্দের সময় জার্মানীয় ফ্রাংক জাতির রাজা ক্লোভিস সর্বশেষ রোমান কর্মকর্তা সিয়াগ্রিউসকে পরাজিত করে সমগ্র গল অঞ্চলটি বিজয় করেন এবং পুরো গলের ভৌগোলিক সীমানা জুড়ে একতা প্রতিষ্ঠা করেন। ক্লোভিসকে ফ্রান্সের প্রথম রাজা বলা হয়। তিনি যে রাজবংশের প্রতিষ্ঠা করেন, তার নাম ছিল মেরোভিঙ্গীয় রাজবংশ (ক্লোভিসের পিতামহের নামে)। | ame of &quot;Francie&quot; was derived, originally settled the north part of Gaul, but under Clovis I conquered most of the other kingdoms in northern and central Gaul. In 498, Clovis I was the first Germanic conqueror after the fall of the Roman Empire to convert to Catholic Christianity, rather than Arianism; thus France was given the title &quot;Eldest daughter of the Church&quot; (&#x27;) by the papacy, and
+ল-সাদাত মিশরের রাষ্ট্রপতি হন। ১৯৭৩ সালে মিশর ইসরায়েলের সাথে আরেকটি স্বল্পমেয়াদী যুদ্ধে অংশগ্রহণ করে। ১৯৭৮ সালে রাষ্ট্রপতি সাদাত মার্কিন যুক্তরাষ্ট্রের মধ্যস্থতায় তৎকালীন ইসরায়েলি প্রধানমন্ত্রী মেনাকেম বেগিনের সাথে বৈঠক করেন। এই বৈঠকের সূত্র ধরে ১৯৭৯ সালে মিশর ও ইসরায়েলের মধ্যে এক ঐতিহাসিক শান্তিচুক্তি (ক্যাম্প ডেভিড চুক্তি) সম্পাদিত হয়। মিশর গাজা উপত্যকা থেকে সেনা প্রত্যাহার করে নেয় ও ইসরায়েলকে | The Camp David Accords were signed by Egyptian President Anwar Sadat and Israeli Prime Minister Menachem Begin on 17 September 1978, following twelve days of secret negotiations at Camp David. The two framework agreements were signed at the White House, and were witnessed by President Jimmy Carter. The second of these frameworks(&quot; A Framework for the Conclusion of a Peace Treaty between Egypt and Israel&quot;) led directly to the 1979 Egypt – Israel Peace Treaty. Due to the agreement, Sadat and Begin received the shared 1978 Nobel Peace Prize. The first framework(&quot; A Framework for Peace in the Middle East&quot;), which dealt with the Palestinian territories, was written without participation of the Palestinians and was condemned by the United Nations. Historian Jørgen Jensehaugen argues that by the time Carter left office in January 1981, he:
 
-### test_query879 · negative_test_query879_00006 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195968 / 561567 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14243 passage 13
+Windows 191186 / 385392 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 48 passage 14
 
-Verdun divided Frankish empire three ways in 843
+Mass protests ousted Mubarak; Brotherhood elected then removed
 
 Evaluation | Training
 ---|---
-৮৪৩ সালে ভের্দুন-এর চুক্তিতে ফ্রাঙ্কীয় সাম্রাজ্যকে প্রথমে তিন ভাগে এবং শেষ পর্যন্ত দুই ভাগে ভাগ করে দেয়া হয়। এগুলির নাম ছিল পশ্চিম ফ্রাংকরাজ্য (Francia Occidentalis) ও পূর্ব ফ্রাংকরাজ্য (Francia Orientalis)। পূর্ব ফ্রাংকরাজ্যের শাসকেরা ফ্রাংকীয় সাম্রাজ্য পুনর্গঠন করতে চাইছিলেন। তারা পূর্ব ফ্রাংকরাজ্য নাম বর্জন করেন এবং তাদের রাজ্যের নাম দেন পবিত্র রোমান সাম্রাজ্য। কিন্তু পশ্চিম ফ্রাংকরাজ্যের শাসকেরা এটা মেনে নেননি এবং পশ্চিম | ia from the weakened Merovingians and founded the Carolingian dynasty. Pepin&#x27;s son, Charlemagne, reunited the Frankish kingdoms and built a vast empire across Western and Central Europe. Proclaimed Holy Roman Emperor by Pope Leo III and thus establishing in earnest the French government&#x27;s longtime historical association with the Catholic Church, Charlemagne tried to revive the Western Roman Empire and its cultural grandeur. Charlemagne&#x27;s son, Louis I (emperor 814–840), kept the empire united; however, this Carolingian Empire would not survive his death. In 843, under the Treaty of Verdun, the empire was divided between Louis&#x27; three sons, with East Francia going to Louis the German, Middle Francia to Lothair I, and West Francia to Charles the Bald. West Francia approximated the area occupied by, and was the precursor, to modern France. During the 9th and 10th centuries, continually threatened by Viking invasions, France became a very decentralised state: the nobility&#x27;s titles and lands became hereditary, and the authority of the king became more religious than secular and thus
+োটের অংশ হিসেবে ১ম পারস্য উপসাগরীয় যুদ্ধে অংশগ্রহণ করে। &quot;আরব বসন্ত&quot; পর্বে এসে একটি গণঅভ্যুত্থানের বদৌলতে মুবারকের সেনা-সমর্থিত শাসনের অবসান ঘটে এবং নির্বাচনে মুসলমান ভ্রাতৃত্ব নামক ধর্মভিত্তিক রাজনৈতিক দলের জয় হয়, কিন্তু তাদেরকেও কিছুদিন পরে ক্ষমতাচ্যুত করা হয়। বর্তমানে মিশরে ইসলামী উগ্রবাদের উত্থান ঘটেছে এবং এতে স্থানীয় মুসলমান ও খ্রিস্টান সম্প্রদায়ের মধ্যে বহু শতাব্দী যাবৎ বিদ্যমান সৌহার্দ্যমূলক | Modern Egypt is considered to be a regional and middle power, with significant cultural, political, and military influence in North Africa, the Middle East and the Muslim world. Its economy is one of the largest and most diversified in the Middle East, with sectors such as tourism, agriculture, industry and services at almost equal production levels. In 2011, longtime President Hosni Mubarak stepped down amid mass protests. Later elections saw the rise of the Muslim Brotherhood, which was ousted by the army a year later amid mass protests.
 
-### test_query879 · negative_test_query879_00006 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195968 / 496341 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 7114 passage 3
+Windows 191174 / 510761 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9333 passage 0
 
-Treaty of Verdun established East and West Francia
+Upper and Lower Egypt united, Macedonian rule in 332 BCE
 
 Evaluation | Training
 ---|---
-৮৪৩ সালে ভের্দুন-এর চুক্তিতে ফ্রাঙ্কীয় সাম্রাজ্যকে প্রথমে তিন ভাগে এবং শেষ পর্যন্ত দুই ভাগে ভাগ করে দেয়া হয়। এগুলির নাম ছিল পশ্চিম ফ্রাংকরাজ্য (Francia Occidentalis) ও পূর্ব ফ্রাংকরাজ্য (Francia Orientalis)। পূর্ব ফ্রাংকরাজ্যের শাসকেরা ফ্রাংকীয় সাম্রাজ্য পুনর্গঠন করতে চাইছিলেন। তারা পূর্ব ফ্রাংকরাজ্য নাম বর্জন করেন এবং তাদের রাজ্যের নাম দেন পবিত্র রোমান সাম্রাজ্য। কিন্তু পশ্চিম ফ্রাংকরাজ্যের শাসকেরা এটা মেনে নেননি এবং পশ্চিম | In medieval historiography, West Francia (Latin: &quot;Francia occidentalis&quot;) or the Kingdom of the West Franks (&quot;regnum Francorum occidentalium&quot;) was the western part of Charlemagne&#x27;s Empire, inhabited and ruled by the Germanic Franks that forms the earliest stage of the Kingdom of France, lasting from about 840 until 987. West Francia was formed out of the division of the Carolingian Empire in 843 under the Treaty of Verdun after the death of Emperor Louis the Pious and the east–west division which &quot;gradually hardened into the establishment of separate kingdoms (...) of what we can begin to call Germany and France.&quot;
+মিশরে বিশ্বের ইতিহাসের সবচেয়ে দীর্ঘমেয়াদী ধারাবাহিক সভ্যতাটি অবস্থিত। আনুমানিক ৩০০০ খ্রিস্টপূর্বাব্দে ঊর্ধ্ব ও নিম্ন মিশর অঞ্চলটি একীভূত হয়ে মিশরে জন্ম হয়। মিশরের ইতিহাসের প্রথম ২৫০০ বছরের প্রায় পুরোটা জুড়েই (২৯২৫ খ্রিস্টপূর্বাব্দ থেকে ৩৩২ খ্রিস্টপূর্বাব্দ পর্যন্ত) স্থানীয় রাজা ও রাণীরা দেশটি শাসন করেন। মিশরের প্রাচীন ইতিহাসকে পুরাতন, মধ্য ও নতুন রাজ্য এই তিন পর্বে ভাগ করা হয়েছে এবং এগুলিকে | The history of ancient Egypt spans the period from the early prehistoric settlements of the northern Nile valley to the Roman conquest, in 30 BC. The Pharaonic Period is dated from the 32nd century BC, when Upper and Lower Egypt were unified, until the country fell under Macedonian rule, in 332 BC.
 
-### test_query879 · negative_test_query879_00006 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195968 / 804886 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 107 passage 9
+Windows 191176 / 1628470 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 26542 passage 7
 
-Verdun&#x27;s three kingdoms included Eastern and Western Frankish lands
+Macedonian Ptolemies ruled Egypt nearly three centuries
 
 Evaluation | Training
 ---|---
-৮৪৩ সালে ভের্দুন-এর চুক্তিতে ফ্রাঙ্কীয় সাম্রাজ্যকে প্রথমে তিন ভাগে এবং শেষ পর্যন্ত দুই ভাগে ভাগ করে দেয়া হয়। এগুলির নাম ছিল পশ্চিম ফ্রাংকরাজ্য (Francia Occidentalis) ও পূর্ব ফ্রাংকরাজ্য (Francia Orientalis)। পূর্ব ফ্রাংকরাজ্যের শাসকেরা ফ্রাংকীয় সাম্রাজ্য পুনর্গঠন করতে চাইছিলেন। তারা পূর্ব ফ্রাংকরাজ্য নাম বর্জন করেন এবং তাদের রাজ্যের নাম দেন পবিত্র রোমান সাম্রাজ্য। কিন্তু পশ্চিম ফ্রাংকরাজ্যের শাসকেরা এটা মেনে নেননি এবং পশ্চিম | A three-year civil war followed his death. By the Treaty of Verdun (843), a kingdom between the Rhine and Rhone rivers was created for Lothair to go with his lands in Italy, and his imperial title was recognised. Louis the German was in control of Bavaria and the eastern lands in modern-day Germany. Charles the Bald received the western Frankish lands, comprising most of modern-day France. Charlemagne&#x27;s grandsons and great-grandsons divided their kingdoms between their descendants, eventually causing all internal cohesion to be lost.[N] In 987 the Carolingian dynasty was replaced in the western lands, with the crowning of Hugh Capet (r. 987–996) as king.[O][P] In the eastern lands the dynasty had died out earlier, in 911, with the death of Louis the Child, and the selection of the unrelated Conrad I (r. 911–918) as king.
+ক ম্যাসিডোনিয়া রাজ্যের রাজা মহামতি আলেকজান্ডার মিশর আক্রমণ করেন। ম্যাসিডোনীয় জাতির লোকেরা এরপর প্রায় ৩০০ বছর ধরে ৩০ খ্রিস্টপূর্বাব্দ পর্যন্ত দেশটি শাসন করে, যাকে টলেমীয় পর্ব বলা হয়। এরপরে রোমানরা দেশটি দখলে নেয় এবং ৩৯৫ খ্রিস্টাব্দ পর্যন্ত এটিকে শাসন করে। পরবর্তীতে এটি বাইজেন্টীয় সাম্রাজ্যের অংশে পরিণত হয়। ৩১৩ সালে রোমান সম্রাট কোনস্তানতিন খ্রিস্টানদেরকে ধর্মপালনের অনুমতি দিলে মিশরে কপ্টীয় | The Ptolemaic Kingdom (; ) or Ptolemaic Empire was an Ancient Greek state based in Egypt during the Hellenistic period. It was founded in 305 BC by the Macedonian general Ptolemy I Soter, a companion of Alexander the Great, and ruled by the Ptolemaic dynasty until the death of Cleopatra VII in 30 BC. Reigning for nearly three centuries, the Ptolemies were the longest and final dynasty of ancient Egypt heralding a distinctly new era for religious syncretism and the blending of a new Greco-Egyptian culture.
 
-### test_query879 · negative_test_query879_00006 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195968 / 459774 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4908 passage 5
+Windows 191181 / 1005220 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4775 passage 11
 
-Frankish empire partitioned in 843, Holy Roman eastern successor
+Jewish-Arab conflict preceded Israel&#x27;s 1948 declaration
 
 Evaluation | Training
 ---|---
-৮৪৩ সালে ভের্দুন-এর চুক্তিতে ফ্রাঙ্কীয় সাম্রাজ্যকে প্রথমে তিন ভাগে এবং শেষ পর্যন্ত দুই ভাগে ভাগ করে দেয়া হয়। এগুলির নাম ছিল পশ্চিম ফ্রাংকরাজ্য (Francia Occidentalis) ও পূর্ব ফ্রাংকরাজ্য (Francia Orientalis)। পূর্ব ফ্রাংকরাজ্যের শাসকেরা ফ্রাংকীয় সাম্রাজ্য পুনর্গঠন করতে চাইছিলেন। তারা পূর্ব ফ্রাংকরাজ্য নাম বর্জন করেন এবং তাদের রাজ্যের নাম দেন পবিত্র রোমান সাম্রাজ্য। কিন্তু পশ্চিম ফ্রাংকরাজ্যের শাসকেরা এটা মেনে নেননি এবং পশ্চিম | , Frisii, Sicambri, and Thuringii. Around 260, the Germanic peoples broke into Roman-controlled lands. After the invasion of the Huns in 375, and with the decline of Rome from 395, Germanic tribes moved further south-west. Simultaneously several large tribes formed in what is now Germany and displaced or absorbed smaller Germanic tribes. Large areas known since the Merovingian period as Austrasia, Neustria, and Aquitaine were conquered by the Franks who established the Frankish Kingdom, and pushed further east to subjugate Saxony and Bavaria. Areas of what is today the eastern part of Germany were inhabited by Western Slavic tribes of Sorbs, Veleti and the Obotritic confederation. East Francia and Holy Roman Empire In 800, the Frankish king Charlemagne was crowned emperor and founded the Carolingian Empire, which was later divided in 843 among his heirs. Following the break up of the Frankish Realm, for 900 years, the history of Germany was intertwined with the history of the Holy Roman Empire, which subsequently emerged from the eastern portion of Charlemagne&#x27;s original
+্রতিবেশী অঞ্চল ফিলিস্তিনের স্থানীয় আরব জনগণ ও সম্প্রতি ইউরোপ থেকে বহিরাগত ইহুদীদের মধ্যবর্তী ক্রমবর্ধমান দ্বন্দ্বের মধ্যে জড়িয়ে পড়ে। ১৯৪৮ সালে ইহুদীরা ফিলিস্তিনের একটি অংশকে ইসরায়েল রাষ্ট্র হিসেবে ঘোষণা করলে মিশর ও তার আরব মিত্ররাষ্ট্রগুলি ইসরায়েলকে আক্রমণ করে কিন্তু পরাজিত হয়। ১৯৫২ খ্রিস্টাব্দে একটি সামরিক দল মিশরের রাজা ফারুককে ক্ষমতা থেকে উৎখাত করে নির্বাসনে পাঠায়, ব্রিটিশ সেনাদের দেশ থেকে | ensions between Jews and the Arab majority population. The UN-approved 1947 partition plan subsequently triggered a civil war between these two peoples. The British terminated the Mandate on 14 May 1948, and Israel declared independence on the same day.
 
-### test_query879 · negative_test_query879_00007 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 195970 / 496341 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 7114 passage 3
+Windows 191183 / 460258 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4940 passage 2
 
-West Francia split off in 843 and became France
+Sadat succeeded Nasser in 1970 and led 1973 war
 
 Evaluation | Training
 ---|---
-যেহেতু পূর্ব ফ্রাংকরাজ্য বলে আর কোন কিছুর অস্তিত্ব ছিল না, সেকারণে পশ্চিম ফ্রাঙ্করাজ্যের অধিবাসীরা নিজেদের দেশকে কেবল &quot;ফ্রান্সিয়া&quot; বলে ডাকা শুরু করে। বর্তমান ফ্রান্স রাষ্ট্রটি তাই পশ্চিম ফ্রাংকরাজ্য হিসেবেই ৮৪৩ সালে যাত্রা শুরু করেছিল। | In medieval historiography, West Francia (Latin: &quot;Francia occidentalis&quot;) or the Kingdom of the West Franks (&quot;regnum Francorum occidentalium&quot;) was the western part of Charlemagne&#x27;s Empire, inhabited and ruled by the Germanic Franks that forms the earliest stage of the Kingdom of France, lasting from about 840 until 987. West Francia was formed out of the division of the Carolingian Empire in 843 under the Treaty of Verdun after the death of Emperor Louis the Pious and the east–west division which &quot;gradually hardened into the establishment of separate kingdoms (...) of what we can begin to call Germany and France.&quot;
+১ সালে মিশর ও সিরিয়া একত্রে মিলে একীভূত আরব প্রজাতন্ত্র নামের একটি রাষ্ট্র গঠন করেছিল, কিন্তু সেটি টেকেনি। নাসের আরব সমাজতন্ত্রের প্রবক্তা ছিলেন। তিনি ব্রিটিশদের কাছ থেকে অনেক শিল্প কারখানা ও সুয়েজ খালের রাষ্ট্রায়ত্তকরণ সম্পন্ন করেন। তাঁর শাসনামলে মিশর ও ইসরায়েলের মধ্যে আরও দুইবার (১৯৫৬ ও ১৯৬৭ সালে) যুদ্ধ হয়। ১৯৭০ সালে আনওয়ার এল-সাদাত মিশরের রাষ্ট্রপতি হন। ১৯৭৩ সালে মিশর ইসরায়েলের সাথে আরেকটি | Muhammad Anwar el-Sadat ( &#x27; Egyptian; 25 December 1918 – 6 October 1981) was the third President of Egypt, serving from 15 October 1970 until his assassination by fundamentalist army officers on 6 October 1981. Sadat was a senior member of the Free Officers who overthrew King Farouk in the Egyptian Revolution of 1952, and a close confidant of President Gamal Abdel Nasser, under whom he served as Vice President twice and whom he succeeded as President in 1970. In his eleven years as president, he changed Egypt&#x27;s trajectory, departing from many of the political and economic tenets of Nasserism, re-instituting a multi-party system, and launching the Infitah economic policy. As President, he led Egypt in the Yom Kippur War of 1973 to regain Egypt&#x27;s Sinai Peninsula, which Israel had occupied since the Six-Day War of 1967, making him a hero in Egypt and, for a time, the wider Arab World. Afterwards, he engaged in negotiations with Israel, culminating in the Egypt–Israel Peace Treaty; this won him and Israeli Prime Minister Menachem Begin the Nobel Peace Prize, making Sadat the first
 
-### test_query88 · negative_test_query88_00006 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 186419 / 1006690 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4872 passage 10
+Windows 191184 / 460258 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4940 passage 2
 
-Vedanta schools founded on same three texts
+Sadat led 1973 war and negotiated Israeli peace
 
 Evaluation | Training
 ---|---
-বেদান্তের সকল শাখাসম্প্রদায়েরই উৎস তিনটি ধর্মগ্রন্থ–উপনিষদ্‌, ভগবদ্গীতা ও ব্রহ্মসূত্র। উপনিষদে অদ্বৈত ব্রহ্ম-আত্মার দুটি ধরনের কথা পাওয়া যায়: | Vedanta (; , ), also known as Uttara Mīmāṃsā, is one of the six orthodox (āstika) schools of Hindu philosophy. The word &quot;Vedanta&quot; means &quot;conclusion of the Vedas&quot;, and encompasses the ideas that emerged from, or were aligned with, the speculations and enumerations contained in the Upanishads, with a focus on knowledge and liberation. Vedanta developed into many schools, all of which base their ideas on the authority of a common group of texts called the Prasthānatrayī , translated as &quot;the three sources&quot;: the Upanishads, the Brahma Sutras and the Bhagavad Gita.
+ল-সাদাত মিশরের রাষ্ট্রপতি হন। ১৯৭৩ সালে মিশর ইসরায়েলের সাথে আরেকটি স্বল্পমেয়াদী যুদ্ধে অংশগ্রহণ করে। ১৯৭৮ সালে রাষ্ট্রপতি সাদাত মার্কিন যুক্তরাষ্ট্রের মধ্যস্থতায় তৎকালীন ইসরায়েলি প্রধানমন্ত্রী মেনাকেম বেগিনের সাথে বৈঠক করেন। এই বৈঠকের সূত্র ধরে ১৯৭৯ সালে মিশর ও ইসরায়েলের মধ্যে এক ঐতিহাসিক শান্তিচুক্তি (ক্যাম্প ডেভিড চুক্তি) সম্পাদিত হয়। মিশর গাজা উপত্যকা থেকে সেনা প্রত্যাহার করে নেয় ও ইসরায়েলকে | Muhammad Anwar el-Sadat ( &#x27; Egyptian; 25 December 1918 – 6 October 1981) was the third President of Egypt, serving from 15 October 1970 until his assassination by fundamentalist army officers on 6 October 1981. Sadat was a senior member of the Free Officers who overthrew King Farouk in the Egyptian Revolution of 1952, and a close confidant of President Gamal Abdel Nasser, under whom he served as Vice President twice and whom he succeeded as President in 1970. In his eleven years as president, he changed Egypt&#x27;s trajectory, departing from many of the political and economic tenets of Nasserism, re-instituting a multi-party system, and launching the Infitah economic policy. As President, he led Egypt in the Yom Kippur War of 1973 to regain Egypt&#x27;s Sinai Peninsula, which Israel had occupied since the Six-Day War of 1967, making him a hero in Egypt and, for a time, the wider Arab World. Afterwards, he engaged in negotiations with Israel, culminating in the Egypt–Israel Peace Treaty; this won him and Israeli Prime Minister Menachem Begin the Nobel Peace Prize, making Sadat the first
 
-### test_query88 · negative_test_query88_00007 · PARTIAL
+### test_query483 · negative_test_query483_00002 · PARTIAL
 
-Windows 186420 / 1600435 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 21643 passage 2
+Windows 191185 / 1056377 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8467 passage 11
 
-Dvaita Advaita Vishishtadvaita are major Vedanta schools
+Gaza withdrawal and recognition of Israel followed Camp David
 
 Evaluation | Training
 ---|---
-বেদান্তের পরবর্তীকালের ভক্তিপন্থী দ্বৈতবাদ ও বিশিষ্টাদ্বৈতবাদ এবং ব্রহ্মবাদী অদ্বৈত বেদান্তের জন্ম এই দুটি ধারণার পার্থক্যের জন্যই সম্ভব হয়েছে। বেদান্তের তিনটি প্রধান শাখা সম্প্রদায় হল অদ্বৈত, দ্বৈত ও বিশিষ্টাদ্বৈত। বেদান্তের অন্যান্য উপনিষদ্‌-কেন্দ্রিক শাখাসম্প্রদায়গুলো হল নিম্বার্কের দ্বৈতাদ্বৈত, বল্লভের শুদ্ধাদ্বৈত, চৈতন্যের অচিন্ত্যভেদাভেদ। আদি শঙ্কর ১১টি মুখ্য উপনিষদের ভাষ্য রচনা করেন। | The Dvaita school contrasts with the other two major sub-schools of Vedanta, the Advaita Vedanta of Adi Shankara which posits nondualism—that ultimate reality (Brahman) and human soul (Ātman) are identical and all reality is interconnected oneness, and Vishishtadvaita of Ramanuja which posits qualified nondualism—that ultimate reality (Brahman) and human soul are different but with the potential to be identical. Sanyasi&#x27;s of the Dvaita Vedanta tradition belong to the ēkadaṇḍi order.
+ত হয়। মিশর গাজা উপত্যকা থেকে সেনা প্রত্যাহার করে নেয় ও ইসরায়েলকে আনুষ্ঠানিক স্বীকৃতি দেয়। বেশির ভাগ আরব রাষ্ট্রই এই চুক্তির ব্যাপারে নারাজ ছিল। ১৯৮১ সালে মুসলমান চরমপন্থীরা সাদাতকে হত্যা করে। নতুন রাষ্ট্রপতি হোসনি মুবারকের নেতৃত্বে মিশরের সাথে অন্যান্য আরব রাষ্ট্রের সম্পর্কের উন্নতি ঘটে। তবে মিশর ১৯৯১ সালে ইরাকের বিরুদ্ধে সম্মিলিত জোটের অংশ হিসেবে ১ম পারস্য উপসাগরীয় যুদ্ধে অংশগ্রহণ করে। &quot;আরব বসন্ত&quot; | ntury, Egypt endured social and religious strife and political instability, fighting several armed conflicts with Israel in 1948, 1956, 1967 and 1973, and occupying the Gaza Strip intermittently until 1967. In 1978, Egypt signed the Camp David Accords, officially withdrawing from the Gaza Strip and recognising Israel. After the Arab Spring, which led to the 2011 Egyptian revolution and overthrow of Hosni Mubarak, the country faced a protracted period of political unrest.
 
-### test_query880 · negative_test_query880_00003 · PARTIAL
+### test_query483 · negative_test_query483_00004 · PARTIAL
 
-Windows 195974 / 650895 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 3865 passage 3
+Windows 191192 / 852005 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 239 passage 0
 
-Shallow magmatic intrusion deforms surrounding and overlying rock
+Egypt retained ancient and Greek-Roman influences through Islamization
 
 Evaluation | Training
 ---|---
-আগ্নেয়শিলার অনুপ্রবেশের ফলে পার্শ্ববর্তী স্থানীয় শিলার বিকৃত হওয়ার প্রবণতা থাকে। উচ্চ স্তরের অনুপ্রবেশের ক্ষেত্রে, ভূ-পৃষ্ঠের নিকটে এই বিকৃতিটি অনুপ্রবেশের উপরে কেন্দ্রীভূত হয় এবং ল্যাকোলিথের উপরের পৃষ্ঠের মতো প্রায়শই ভাঁজ হয়ে যায়। | Assistant: Magma intrusion in shallow strata of sedimentary basins brings about physical and chemical modifications to the surrounding reservoirs through processes such as extrusion, heat conduction, and thermal convection. The mechanical penetration and expansion of high-temperature magmatic fluids result in extrusion and deformation of the surrounding rocks. This can lead to plastic deformation, brittle rupture, the formation of secondary fractures, and the fragmentation of clastic particles, known as piezolysis. In eastern China, clastic reservoirs in terrestrial basins commonly deform and create traps that facilitate oil and gas accumulation [14]-[16]. For example, in the Gaoyou depression in the northern Jiangsu basin, diabase intrusion exhibits a thick top and thin flank bed pattern, leading to extrusion and deformation of the overlying rocks, forming a back-slope structure [15]. The initial stage of magma intrusion creates extrusion stress, the middle stage involves thermal expansion forces and high anomalous formation fluid pressure, and the late stage …
+বাণিজ্যিক অবস্থান এবং দীর্ঘমেয়াদী রাজনৈতিক ঐক‍্যের ফলস্বরূপ এখনও পুরনো ঐতিহ্য ও রীতিনীতিগুলি হারিয়ে যায়নি। বর্তমান মিশর আরবিভাষী মুসলিম রাষ্ট্র হলেও এটি অতীতের খ্রিস্টান, গ্রীক-রোমান ও প্রাচীন আদিবাসী ঐতিহ্যের গুরুত্বপূর্ণ দিকগুলি এখনও ধরে রেখেছে। | Egypt has one of the longest histories of any modern country, arising in the tenth millennium BC as one of the world&#x27;s first nation states. Considered a cradle of civilisation, Ancient Egypt experienced some of the earliest developments of writing, agriculture, urbanisation, organised religion and central government. Iconic monuments such as the Giza Necropolis and its Great Sphinx, as well the ruins of Memphis, Thebes, Karnak, and the Valley of the Kings, reflect this legacy and remain a significant focus of archaeological study and popular interest worldwide. Egypt&#x27;s rich cultural heritage is an integral part of its national identity, having endured, and at times assimilated, various foreign influences, including Greek, Persian, Roman, Arab, Ottoman, and European. Although Christianised in the first century of the Common Era, it was subsequently Islamised due to the Islamic conquests of the seventh century.
 
-### test_query880 · negative_test_query880_00003 · PARTIAL
+### test_query483 · negative_test_query483_00005 · PARTIAL
 
-Windows 195974 / 650896 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 3865 passage 4
+Windows 191193 / 1056376 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8467 passage 11
 
-Shallow intrusion causes deformation of adjacent rock
+Seventh-century Islamization and 1922 independence as monarchy
 
 Evaluation | Training
 ---|---
-আগ্নেয়শিলার অনুপ্রবেশের ফলে পার্শ্ববর্তী স্থানীয় শিলার বিকৃত হওয়ার প্রবণতা থাকে। উচ্চ স্তরের অনুপ্রবেশের ক্ষেত্রে, ভূ-পৃষ্ঠের নিকটে এই বিকৃতিটি অনুপ্রবেশের উপরে কেন্দ্রীভূত হয় এবং ল্যাকোলিথের উপরের পৃষ্ঠের মতো প্রায়শই ভাঁজ হয়ে যায়। | User: Magma intrusion into the shallow strata of sedimentary basins physically and chemically modifies the enclosing reservoirs through various mechanisms of action such as extrusion, heat conduction and thermal convection. The mechanical penetration of magma and the expansion of high-temperature magmatic fluids cause extrusion and deformation of the surrounding rocks, resulting in plastic deformation or brittle rupture, formation of secondary fractures or fracture of clastic particles and piezolysis. In eastern China, it is common for clastic reservoirs in terrestrial basins to deform and form traps conducive to oil and gas accumulation [14]-[16] , for example, the diabase intrusion in the Gaoyou depression in the northern Jiangsu basin has a thick top and thin flank bed pattern, which causes extrusion and deformation …
+৬৪১ সালে আরব মুসলিমরা মিশরে আসলে মিশরের মানুষ দলে দলে ইসলাম ধর্ম গ্রহণ করে। তখন থেকেই মিশর মুসলিম ও আরব বিশ্বের একটি অংশ। আধুনিক মিশরের প্রতিষ্ঠাতা মোহাম্মদ আলী। দেশটি যখন উসমানীয় সাম্রাজ্যের একটি অংশ ছিল, তখন ১৮০৫ থেকে ১৮৪৯ সাল পর্যন্ত তিনি দেশটির বড়লাট ছিলেন। ১৮৮২ সালে ব্রিটিশ সেনারা মিশর দখল করে। এরপর প্রায় ৪০ বছর মিশর ব্রিটিশ উপনিবেশ ছিল। ১৯২২ সালে দেশটি একটি রাজতন্ত্র হিসেবে স্বাধীনতা অর্জন করলেও | Egypt has one of the longest histories of any country, tracing its heritage along the Nile Delta back to the 6th–4th millennia BCE. Considered a cradle of civilisation, Ancient Egypt saw some of the earliest developments of writing, agriculture, urbanisation, organised religion and central government. Egypt&#x27;s long and rich cultural heritage is an integral part of its national identity, which reflects its unique transcontinental location being simultaneously Mediterranean, Middle Eastern and North African. Egypt was an early and important centre of Christianity, but was largely Islamised in the seventh century. Modern Egypt dates back to 1922, when it gained independence from the British Empire as a monarchy. Following the 1952 revolution, Egypt declared itself a republic, and in 1958 it merged with Syria to form the United Arab Republic, which dissolved in 1961. Throughout the second half of the 20th century, Egypt endured social and religious strife and political instability, fighting several armed conflicts with Israel in 1948, 1956, 1967 and 1973, and occupying the Gaza Strip
 
-### test_query881 · negative_test_query881_00000 · PARTIAL
+### test_query483 · negative_test_query483_00005 · PARTIAL
 
-Windows 195981 / 867117 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 5633 passage 0
+Windows 191194 / 419727 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2831 passage 3
 
-Temporary afterlife, rebirth cycle and unchanging Brahman
+Nasser&#x27;s 1952 officers established republic; British presence ended
 
 Evaluation | Training
 ---|---
-লি বলেছিল যে মানুষের অস্তিত্বের প্রকৃতিতে দুটি বাস্তবতা জড়িত, একটি অপরিবর্তনীয় পরমাত্মা, যা এক রকম চূড়ান্ত অপরিবর্তনীয় অমর বাস্তবতা ও ব্রহ্ম নামক সুখের সাথে যুক্ত, এবং অন্যটি অভূতপূর্ব জগতে (মায়া) সর্বদা পরিবর্তনশীল বিষয় (শরীর)। পুনর্মৃত্যু, বৈদিক তাত্ত্বিক অনুমানগুলিতে, &quot;স্বর্গ বা স্বর্গে অতিবাহিত আনন্দময় বছর&quot; এর সমাপ্তিকে প্রতিফলিত করেছে, এবং এর পর অসাধারণ জগতে পুনর্জন্ম হয়। সংসার অস্তিত্বের | There is no permanent heaven or hell in Hinduism. In the afterlife, based on one&#x27;s karma, the soul is reborn as another being in heaven, hell, or a living being on earth (human, animal). Gods too die once their past karmic merit runs out, as do those in hell, and they return getting another chance on earth. This reincarnation continues, endlessly in cycles, until one embarks on a spiritual pursuit, realizes self - knowledge, and thereby gains mokṣa, the final release out of the reincarnation cycles. This release is believed to be a state of utter bliss, which Hindu traditions believe is either related or identical to Brahman, the unchanging reality that existed before the creation of universe, continues to exist, and shall exist after the universe ends.
+েশ ছিল। ১৯২২ সালে দেশটি একটি রাজতন্ত্র হিসেবে স্বাধীনতা অর্জন করলেও ব্রিটিশ সেনারা মিশরে থেকে যায়। ১৯৫২ সালে জামাল আব্দেল নাসের-এর নেতৃত্বে একদল সামরিক অফিসার রাজতন্ত্র উৎখাত করে এবং একটি প্রজাতন্ত্র হিসেবে মিশর প্রতিষ্ঠা করে। নাসের ১৯৫৬ সালের মধ্যে মিশর থেকে সমস্ত ব্রিটিশ সেনাকে সরিয়ে দেন। ১৯৭৯ সালে রাষ্ট্রপতি আনোয়ার আল-সাদাতের নেতৃত্বে মিশর প্রথম জাতি হিসেবে ইহুদি রাষ্ট্র ইসরায়েলের সাথে একটি | f his son Fuad. British military presence in Egypt lasted until 1954. Republic (1953–) Following the 1952 Revolution by the Free Officers Movement, the rule of Egypt passed to military hands. On 18 June 1953, the Egyptian Republic was declared, with General Muhammad Naguib as the first President of the Republic. Reign of president Nasser (1956–1970) Naguib was forced to resign in 1954 by Gamal Abdel Nasser - the real architect of the 1952 movement - and was
 
-### test_query881 · negative_test_query881_00000 · PARTIAL
+### test_query483 · negative_test_query483_00005 · PARTIAL
 
-Windows 195981 / 601729 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17067 passage 7
+Windows 191194 / 419726 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2831 passage 3
 
-Unchanging metaphysical reality, changing empirical cycle
+Independence in 1922, lingering British presence and 1952 coup
 
 Evaluation | Training
 ---|---
-লি বলেছিল যে মানুষের অস্তিত্বের প্রকৃতিতে দুটি বাস্তবতা জড়িত, একটি অপরিবর্তনীয় পরমাত্মা, যা এক রকম চূড়ান্ত অপরিবর্তনীয় অমর বাস্তবতা ও ব্রহ্ম নামক সুখের সাথে যুক্ত, এবং অন্যটি অভূতপূর্ব জগতে (মায়া) সর্বদা পরিবর্তনশীল বিষয় (শরীর)। পুনর্মৃত্যু, বৈদিক তাত্ত্বিক অনুমানগুলিতে, &quot;স্বর্গ বা স্বর্গে অতিবাহিত আনন্দময় বছর&quot; এর সমাপ্তিকে প্রতিফলিত করেছে, এবং এর পর অসাধারণ জগতে পুনর্জন্ম হয়। সংসার অস্তিত্বের | e Indian thought that there are two levels of reality, one primary that is unchanging (metaphysical) and other secondary that is always changing (empirical), and that all observed reality of the latter is in an endless repeating cycle of existence, that cosmos and life we experience is continually created, evolved, dissolved and then re-created.Tracy Pintc
+েশ ছিল। ১৯২২ সালে দেশটি একটি রাজতন্ত্র হিসেবে স্বাধীনতা অর্জন করলেও ব্রিটিশ সেনারা মিশরে থেকে যায়। ১৯৫২ সালে জামাল আব্দেল নাসের-এর নেতৃত্বে একদল সামরিক অফিসার রাজতন্ত্র উৎখাত করে এবং একটি প্রজাতন্ত্র হিসেবে মিশর প্রতিষ্ঠা করে। নাসের ১৯৫৬ সালের মধ্যে মিশর থেকে সমস্ত ব্রিটিশ সেনাকে সরিয়ে দেন। ১৯৭৯ সালে রাষ্ট্রপতি আনোয়ার আল-সাদাতের নেতৃত্বে মিশর প্রথম জাতি হিসেবে ইহুদি রাষ্ট্র ইসরায়েলের সাথে একটি | his uncle, Hussein Kamel, as sultan. After World War I, Saad Zaghlul and the Wafd Party led the Egyptian nationalist movement to a majority at the local Legislative Assembly. When the British exiled Zaghlul and his associates to Malta on 8 March 1919, the country arose in its first modern revolution. The revolt led the UK government to issue a unilateral declaration of Egypt&#x27;s independence on 22 February 1922. The new government drafted and implemented a constitution in 1923 based on a parliamentary system. Saad Zaghlul was popularly elected as Prime Minister of Egypt in 1924. In 1936, the Anglo-Egyptian Treaty was concluded. Continued instability due to remaining British influence and increasing political involvement by the king led to the dissolution of the parliament in a military coup d&#x27;état known as the 1952 Revolution. The Free Officers Movement forced King Farouk to abdicate in support of his son Fuad. British military presence in Egypt lasted until 1954. Republic (1953–) Following the 1952 Revolution by the Free Officers Movement, the rule of Egypt passed to
 
-### test_query881 · negative_test_query881_00001 · PARTIAL
+### test_query483 · negative_test_query483_00005 · PARTIAL
 
-Windows 195983 / 601406 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17044 passage 11
+Windows 191194 / 573000 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15039 passage 12
 
-Moksha frees people from samsara, traditions interpret differently
+Egyptian Free Officers deposed monarchy in 1952
 
 Evaluation | Training
 ---|---
-জন বাউকার মতে, মানুষের পুনর্জন্ম চক্র হতে মুক্তির উপায় হচ্ছে মোক্ষ অর্জন। প্রতিটি ভারতীয় আধ্যাত্মিক ঐতিহ্য এই আধ্যাত্মিক মুক্তির জন্য নিজস্ব অনুমান এবং পথ (মার্গ বা যোগ) তৈরি করেছে, কিছু জীবনমুক্তি (এই জীবনে মুক্তি ও স্বাধীনতা), অন্যদের বিদেহমুক্তি (পরবর্তী জীবনে মুক্তি ও স্বাধীনতা)। | life, or a person&#x27;s future lives. This cycle of birth, life, death and rebirth is called samsara. Libration from samsara through moksha is believed to ensure lasting happiness and peace. Hindu scriptures teach that the future is both a function of current human effort derived from free will and past human actions that set the circumstances. Moksha The ultimate goal of life, referred to as moksha, nirvana or samadhi, is understood in several different ways: as the realization of one&#x27;s union with God; as the realization of one&#x27;s eternal relationship with God; realization of the unity of all existence; perfect unselfishness and knowledge of the Self; as the attainment of perfect mental peace; and as detachment from worldly desires. Such realization liberates one from samsara, thereby ending the cycle of rebirth, sorrow and suffering. Due to belief in the indestructibility of the soul, death is deemed insignificant with respect to the cosmic self. The meaning of moksha differs among the various Hindu schools of thought. For example, Advaita Vedanta holds that after attaining
+েশ ছিল। ১৯২২ সালে দেশটি একটি রাজতন্ত্র হিসেবে স্বাধীনতা অর্জন করলেও ব্রিটিশ সেনারা মিশরে থেকে যায়। ১৯৫২ সালে জামাল আব্দেল নাসের-এর নেতৃত্বে একদল সামরিক অফিসার রাজতন্ত্র উৎখাত করে এবং একটি প্রজাতন্ত্র হিসেবে মিশর প্রতিষ্ঠা করে। নাসের ১৯৫৬ সালের মধ্যে মিশর থেকে সমস্ত ব্রিটিশ সেনাকে সরিয়ে দেন। ১৯৭৯ সালে রাষ্ট্রপতি আনোয়ার আল-সাদাতের নেতৃত্বে মিশর প্রথম জাতি হিসেবে ইহুদি রাষ্ট্র ইসরায়েলের সাথে একটি | g British forces. Anwar Sadat was active in many political movements, including the Muslim Brotherhood, the fascist Young Egypt, the pro-palace Iron Guard of Egypt, and the secret military group called the Free Officers. Along with his fellow Free Officers, Sadat participated in the military coup that launched the Egyptian Revolution of 1952, which overthrew King Farouk on 23 July of that year. Sadat was assigned to announce the news of the revolution to the Egyptian people over
 
-### test_query881 · negative_test_query881_00003 · PARTIAL
+### test_query483 · negative_test_query483_00005 · PARTIAL
 
-Windows 195985 / 863479 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 3961 passage 1
+Windows 191194 / 740783 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6223 passage 6
 
-Repeated Buddhist birth and death, path releases one
+Nasser led 1952 overthrow and became president in 1956
 
 Evaluation | Training
 ---|---
-সংসারকে শ্রমণরা একটি শুরুহীন চক্রীয় প্রক্রিয়া হিসাবে দেখেছিল যার প্রতিটি জন্ম ও মৃত্যু সেই প্রক্রিয়ার বিরামচিহ্ন হিসাবে ছিল, এবং আধ্যাত্মিক মুক্তিকে পুনর্জন্ম ও পুনর্জন্ম থেকে মুক্তি হিসাবে। সাংসারিক পুনর্জন্ম ও পুনর্জন্মের ধারণাগুলি এই ধর্মে বিভিন্ন পদে আলোচনা করা হয়েছে, যেমন আগতিগতি, বৌদ্ধধর্মের অনেক প্রাথমিক পালিসূত্র। | Within Buddhism, samsara is defined as the continual repetitive cycle of birth and death that arises from ordinary beings&#x27; grasping and fixating on a self and experiences. Specifically, samsara refers to the process of cycling through one rebirth after another within the six realms of existence,[note 2] where each realm can be understood as physical realm or a psychological state characterized by a particular type of suffering. Samsara arises out of avidya (ignorance) and is characterized by dukkha (suffering, anxiety, dissatisfaction). In the Buddhist view, liberation from samsara is possible by following the Buddhist path.
+েশ ছিল। ১৯২২ সালে দেশটি একটি রাজতন্ত্র হিসেবে স্বাধীনতা অর্জন করলেও ব্রিটিশ সেনারা মিশরে থেকে যায়। ১৯৫২ সালে জামাল আব্দেল নাসের-এর নেতৃত্বে একদল সামরিক অফিসার রাজতন্ত্র উৎখাত করে এবং একটি প্রজাতন্ত্র হিসেবে মিশর প্রতিষ্ঠা করে। নাসের ১৯৫৬ সালের মধ্যে মিশর থেকে সমস্ত ব্রিটিশ সেনাকে সরিয়ে দেন। ১৯৭৯ সালে রাষ্ট্রপতি আনোয়ার আল-সাদাতের নেতৃত্বে মিশর প্রথম জাতি হিসেবে ইহুদি রাষ্ট্র ইসরায়েলের সাথে একটি | Gamal Abdel Nasser Hussein (Arabic: جمال عبد الناصر حسين‎ ‎ , ] ; 15 January 1918 – 28 September 1970) was the second President of Egypt, serving from 1956 until his death. Nasser led the 1952 overthrow of the monarchy and introduced far-reaching land reforms the following year. Following a 1954 attempt on his life by a Muslim Brotherhood member, he cracked down on the organization, put President Muhammad Naguib under house arrest, and assumed executive office, officially becoming president in June 1956.
 
-### test_query881 · negative_test_query881_00003 · PARTIAL
+### test_query483 · negative_test_query483_00006 · PARTIAL
 
-Windows 195985 / 471365 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5599 passage 14
+Windows 191196 / 1506520 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 7000 passage 10
 
-Cyclic Buddhist samsara, nirvana ends rebirth
+Egyptian Arabic varieties and liturgical Coptic use
 
 Evaluation | Training
 ---|---
-সংসারকে শ্রমণরা একটি শুরুহীন চক্রীয় প্রক্রিয়া হিসাবে দেখেছিল যার প্রতিটি জন্ম ও মৃত্যু সেই প্রক্রিয়ার বিরামচিহ্ন হিসাবে ছিল, এবং আধ্যাত্মিক মুক্তিকে পুনর্জন্ম ও পুনর্জন্ম থেকে মুক্তি হিসাবে। সাংসারিক পুনর্জন্ম ও পুনর্জন্মের ধারণাগুলি এই ধর্মে বিভিন্ন পদে আলোচনা করা হয়েছে, যেমন আগতিগতি, বৌদ্ধধর্মের অনেক প্রাথমিক পালিসূত্র। | : Are Nirvana and Moksha the Same?, International Philosophical Quarterly, Volume 23, Issue 1, pages 65-74 The ignorance or misperception (avijjā) that anything is permanent or that there is self in any being is considered a wrong understanding, and the primary source of clinging and dukkha. Rebirth Saṃsāra Saṃsāra means &quot;wandering&quot; or &quot;world&quot;, with the connotation of cyclic, circuitous change. It refers to the theory of rebirth and &quot;cyclicality of all life, matter, existence&quot;, a fundamental assumption of Buddhism, as with all major Indian religions. Samsara in Buddhism is considered to be dukkha, unsatisfactory and painful, perpetuated by desire and avidya (ignorance), and the resulting karma. The theory of rebirths, and realms in which these rebirths can occur, is extensively developed in Buddhism, in particular Tibetan Buddhism with its wheel of existence (Bhavacakra) doctrine. Liberation from this cycle of existence, Nirvana, has been the foundation and the most important historical justification of Buddhism. The later Buddhist texts assert that rebirth can occur
+আরবি ভাষা মিশরের সরকারি ভাষা। মিশরের জনগণেরর অধিকাংশই আরবি ভাষাতে কথা বলে। মিশরে আরবি ভাষার বেশ কিছু স্থানীয় কথ্য উপভাষা প্রচলিত। মিশরের জিপসি সম্প্রদায়ের প্রায় অর্ধেক লোক জিপসি দোমারি ভাষাতে কথা বলেন। এছাড়াও এখানে আর্মেনীয় ভাষা, গ্রিক ভাষা এবং নীল নুবীয় ভাষা প্রচলিত। কিছু ধর্মীয় অনুষ্ঠানাদিতে সীমিত পরিমাণে কপ্টীয় ভাষা ব্যবহার করা হয়। আন্তর্জাতিক বাণিজ্য ও পর্যটন শিল্পে ইংরেজি ভাষা ব্যবহার করা | The daily language of the Egyptians is a continuum of the local varieties of Arabic; the most famous dialect is known as Egyptian Arabic or Masri. Additionally, a sizable minority of Egyptians living in Upper Egypt speak Sa&#x27;idi Arabic. Egyptians are predominantly adherents of Sunni Islam with a Shia minority and a significant proportion who follow native Sufi orders. A considerable percentage of Egyptians are Coptic Christians who belong to the Coptic Orthodox Church, whose liturgical language, Coptic, is the most recent stage of the ancient Egyptian language and is still used in prayers along with Egyptian Arabic.
 
-### test_query881 · negative_test_query881_00003 · PARTIAL
+### test_query484 · negative_test_query484_00002 · PARTIAL
 
-Windows 195985 / 1502657 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 6483 passage 12
+Windows 191202 / 754013 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 7944 passage 8
 
-Samsara is cyclic death and rebirth
+1993 Sohan film debuted both actors and succeeded
 
 Evaluation | Training
 ---|---
-সংসারকে শ্রমণরা একটি শুরুহীন চক্রীয় প্রক্রিয়া হিসাবে দেখেছিল যার প্রতিটি জন্ম ও মৃত্যু সেই প্রক্রিয়ার বিরামচিহ্ন হিসাবে ছিল, এবং আধ্যাত্মিক মুক্তিকে পুনর্জন্ম ও পুনর্জন্ম থেকে মুক্তি হিসাবে। সাংসারিক পুনর্জন্ম ও পুনর্জন্মের ধারণাগুলি এই ধর্মে বিভিন্ন পদে আলোচনা করা হয়েছে, যেমন আগতিগতি, বৌদ্ধধর্মের অনেক প্রাথমিক পালিসূত্র। | Saṃsāra (Devanagari: संसार) is a Pali/Sanskrit word that means &quot;wandering&quot; as well as &quot;world,&quot; wherein the term connotes &quot;cyclic change&quot; or, less formally, &quot;running around in circles.&quot; Saṃsāra is referred to with terms or phrases such as transmigration/reincarnation, karmic cycle, or Punarjanman, and &quot;cycle of aimless drifting, wandering or mundane existence&quot;. When related to the theory of karma it is the cycle of death and rebirth.
+মৌসুমী ১৯৯৩ সালে সোহানুর রহমান সোহান পরিচালিত কেয়ামত থেকে কেয়ামত ছায়াছবির মাধ্যমে চলচ্চিত্রাঙ্গনে পদার্পণ করেন। প্রথম চলচ্চিত্রে তার বিপরীতে ছিল অকাল প্রয়াত অভিনেতা সালমান শাহ। দুজনেরই এটি ছিল প্রথম চলচ্চিত্র। সিনেমাটি তখনকার সময়ে তেরো কোটি টাকা ইনকাম করে।যা ইতিহাসে রেকর্ড ব্যবসা করার নজির স্থাপন করেন। মৌসুমী বনে যান সুপাস্টার। ছিনিয়ে নেয় শীর্ষ নায়িকার আসন।আসনটি ধরে রেখেছিল সাত বছর। অর্থাৎ ১৯৯৯ | Keyamat Theke Keyamat (Bengali: কেয়ামত থেকে কেয়ামত ; Translation: &quot;From Doom to Doom&quot;) is a Bangladeshi feature film released on 20 March 1993 directed by Sohanur Rahman Sohan. This romantic drama film was released on Eid vacation and was a huge success throughout Bangladesh. This movie was also the debut film of its two main leads Salman Shah and Mousumi, both of whom later became top movie stars in Bangladesh. The film is a remake of the 1988 Hindi language film titled &quot;Qayamat Se Qayamat Tak&quot;.
 
-### test_query881 · negative_test_query881_00003 · PARTIAL
+### test_query484 · negative_test_query484_00003 · PARTIAL
 
-Windows 195985 / 436991 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 3263 passage 4
+Windows 191205 / 1212201 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 3269 passage 2
 
-Rebirth part of cyclic samsara in Buddhism
+Moushumi starred in Hayat&#x27;s 1999 Ammajan
 
 Evaluation | Training
 ---|---
-সংসারকে শ্রমণরা একটি শুরুহীন চক্রীয় প্রক্রিয়া হিসাবে দেখেছিল যার প্রতিটি জন্ম ও মৃত্যু সেই প্রক্রিয়ার বিরামচিহ্ন হিসাবে ছিল, এবং আধ্যাত্মিক মুক্তিকে পুনর্জন্ম ও পুনর্জন্ম থেকে মুক্তি হিসাবে। সাংসারিক পুনর্জন্ম ও পুনর্জন্মের ধারণাগুলি এই ধর্মে বিভিন্ন পদে আলোচনা করা হয়েছে, যেমন আগতিগতি, বৌদ্ধধর্মের অনেক প্রাথমিক পালিসূত্র। | Reincarnation is the philosophical or religious concept that an aspect of a living being starts a new life in a different physical body or form after each biological death. It is also called rebirth or transmigration, and is a part of the Saṃsāra doctrine of cyclic existence. It is a central tenet of all major Indian religions, namely Buddhism, Hinduism, Jainism, and Sikhism. The idea of reincarnation is found in many ancient cultures, and a belief in rebirth/metempsychosis was held by Greek historic figures, such as Pythagoras, Socrates, and Plato. It is also a common belief of various ancient and modern religions such as Spiritism, Theosophy, and Eckankar and is found as well in many tribal societies around the world, in places such as Australia, East Asia, Siberia, and South America.
+ার অভিনীত উল্লেখযোগ্য চলচ্চিত্র শহীদুল ইসলাম খোকনের সাইকো-থ্রিলার বিশ্বপ্রেমিক। ১৯৯৬ সালে নিজের প্রযোজিত গরীবের রানী ও সুখের ঘরে দুখের আগুন চলচ্চিত্রে অভিনয় করেন। এছাড়া চিত্রনায়ক মান্না প্রযোজিত প্রথম চলচ্চিত্র লুটতরাজ-এ অভিনয় করেন। ১৯৯৯ সালে কাজী হায়াৎ পরিচালিত আম্মাজান ও মনতাজুর রহমান আকবর পরিচালিত মগের মুল্লুক ছায়াছবি দুটি ব্যবসাসফল হয়। তবে শুধু অভিনয় নয়, অসাধারণ দেহ-বল্লব এর অধিকারিণী | Ammajan is a Bangladeshi Bengali- language crime- drama film directed by Kazi Hayat and written by Monwar Hossain Dipjol. The film was released in 1999 in Bangladesh. It was produced by Monwar Hossain Dipjol. It stars Manna, Shabnam, Moushumi, Amin Khan, Monwar Hossain Dipjol in lead roles.
 
-### test_query881 · negative_test_query881_00006 · PARTIAL
+### test_query484 · negative_test_query484_00004 · PARTIAL
 
-Windows 195989 / 420306 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2855 passage 15
+Windows 191209 / 1237200 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 8627 passage 1
 
-Intent and karma shape future rebirth and circumstances
+2013 Devdas adapts Chattopadhyay, directed by Chashi
 
 Evaluation | Training
 ---|---
-, ক্রমাগত পরিবর্তন হয়, জন্ম হয় এবং মারা যায়। বর্তমান কর্ম এই জীবনে ভবিষ্যতের পরিস্থিতি, সেইসাথে ভবিষ্যতের রূপ এবং জীবনের ক্ষেত্রগুলিকে প্রভাবিত করে। ভাল অভিপ্রায় ও কর্ম ভাল ভবিষ্যতের দিকে নিয়ে যায়, খারাপ উদ্দেশ্য এবং কর্ম খারাপ ভবিষ্যতের দিকে পরিচালিত করে, জীবনের হিন্দু দৃষ্টিভঙ্গিতে। | ism nor that everything that happens to a person is caused by Karma. A central aspect of Buddhist theory of karma is that intent (cetanā) matters and essential to bring about a consequence or phala &quot;fruit&quot; or vipāka &quot;result&quot;. However, good or bad karma accumulates even if there is no physical action, and just having ill or good thoughts create karmic seeds; thus, actions of body, speech or mind all lead to karmic seeds. In the Buddhist traditions, life aspects affected by the law of karma in past and current births of a being include form of rebirth, realm of rebirth, social class, character and major circumstances of a lifetime. It operates like the laws of physics, without external intervention, on every being in all six realms of existence including human beings and gods. A notable aspect of the karma theory in Buddhism is merit transfer. A person accumulates merit not only through intentions and ethical living, but also is able to gain merit from others by exchanging goods and services, such as through dāna (charity to monks or nuns). Further, a person can transfer one&#x27;s
+২০১১ সালে মুক্তি পায় মুশফিকুর রহমান গুলজার পরিচালিত কুসুম কুসুম প্রেম, মুহাম্মদ মোস্তফা কামাল রাজের প্রজাপতি, ও চাষী নজরুল ইসলাম পরিচালিত দুই পুরুষ। প্রজাপতি ছায়াছবিতে অভিনয়ের জন্য দর্শক জরিপে শ্রেষ্ঠ চলচ্চিত্র অভিনয়শিল্পী (নারী) বিভাগে মেরিল-প্রথম আলো পুরস্কার লাভ করেন। ২০১৩ সালে নন্দিত কথাসাহিত্যিক শরৎচন্দ্র চট্টোপাধ্যায় রচিত উপন্যাস দেবদাস অবলম্বনে চাষী নজরুল ইসলাম পরিচালিত দেবদাস চলচ্চিত্রে | Devdas is a Bangladeshi Bengali romantic film based on the Sharat Chandra Chattopadhyay novel &quot;Devdas&quot;. It is the second Bangladeshi and fifth Bengali version of the story. It was directed by Chashi Nazrul Islam, who also directed the 1982 version, and stars Shakib Khan as Devdas, alongside Moushumi and Apu Biswas in the leading roles. It was released on 15 February 2013 to positive response from critics, and a good opening at the box office.
 
-### test_query881 · negative_test_query881_00006 · PARTIAL
+### test_query484 · negative_test_query484_00004 · PARTIAL
 
-Windows 195989 / 562748 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14337 passage 13
+Windows 191209 / 1260374 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 14430 passage 9
 
-Karmic consequences depend on intent and affect rebirth
+Moushumi in Gulzar&#x27;s Kusum Kusum Prem in 2011
 
 Evaluation | Training
 ---|---
-, ক্রমাগত পরিবর্তন হয়, জন্ম হয় এবং মারা যায়। বর্তমান কর্ম এই জীবনে ভবিষ্যতের পরিস্থিতি, সেইসাথে ভবিষ্যতের রূপ এবং জীবনের ক্ষেত্রগুলিকে প্রভাবিত করে। ভাল অভিপ্রায় ও কর্ম ভাল ভবিষ্যতের দিকে নিয়ে যায়, খারাপ উদ্দেশ্য এবং কর্ম খারাপ ভবিষ্যতের দিকে পরিচালিত করে, জীবনের হিন্দু দৃষ্টিভঙ্গিতে। | e or in a subsequent rebirth. The existence of Karma is a core belief in Buddhism, as with all major Indian religions, it implies neither fatalism nor that everything that happens to a person is caused by Karma. A central aspect of Buddhist theory of karma is that intent (cetanā) matters and essential to bring about a consequence or phala &quot;fruit&quot; or vipāka
+২০১১ সালে মুক্তি পায় মুশফিকুর রহমান গুলজার পরিচালিত কুসুম কুসুম প্রেম, মুহাম্মদ মোস্তফা কামাল রাজের প্রজাপতি, ও চাষী নজরুল ইসলাম পরিচালিত দুই পুরুষ। প্রজাপতি ছায়াছবিতে অভিনয়ের জন্য দর্শক জরিপে শ্রেষ্ঠ চলচ্চিত্র অভিনয়শিল্পী (নারী) বিভাগে মেরিল-প্রথম আলো পুরস্কার লাভ করেন। ২০১৩ সালে নন্দিত কথাসাহিত্যিক শরৎচন্দ্র চট্টোপাধ্যায় রচিত উপন্যাস দেবদাস অবলম্বনে চাষী নজরুল ইসলাম পরিচালিত দেবদাস চলচ্চিত্রে | Kusum Kusum Prem is a Bangladeshi Bengali language film. It was released 2011. The film directed by Mushfiqur Rahman Gulzar who also wrote the story. The film produced by Impress Telefilm Limited. Film stars Moushumi, Ferdous and Riaz in lead roles along with ATM Shamsuzzaman, Prabir Mitra, Khaleda Akter Kalpana, Amol Bose, Nahima Khan and Raichu Break.
 
-### test_query883 · negative_test_query883_00000 · PARTIAL
+### test_query485 · negative_test_query485_00000 · PARTIAL
 
-Windows 196004 / 561866 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14267 passage 3
+Windows 191217 / 1104911 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 1528 passage 1
 
-Prokaryotes formerly bacteria, now Bacteria and Archaea
+Uncontrolled growth produces benign or malignant tumors
 
 Evaluation | Training
 ---|---
-আর্কিয়া ( ; singular archaeon ) হল বিশেষ ধরনের এককোষী অণুজীব যারা জাতিজনি শ্রেনীবিন্যাস (Phylogenetic Classification) পদ্ধতিতে একটি আলাদা ডোমাইন (Domain) আর্কিয়ার অন্তর্গত। এই অণুজীবের কোষ নিউক্লিয়াসের অভাব রয়েছে এবং একারণে এরা প্রোক্যারিওট। আর্কিয়াকে প্রাথমিকভাবে ব্যাকটেরিয়া হিসাবে শ্রেণীবদ্ধ (জগৎ- মনেরা) করা হয়েছিল, কিন্তু এই শব্দটি ব্যবহার করা বন্ধ হয়ে গেছে। | ukaryotes, bacterial cells do not contain a nucleus and rarely harbour membrane-bound organelles. Although the term bacteria traditionally included all prokaryotes, the scientific classification changed after the discovery in the 1990s that prokaryotes consist of two very different groups of organisms that evolved from an ancient common ancestor. These evolutionary domains are called Bacteria and Archaea. Etymology The word bacteria is the plural of the New Latin &#x27;, which is the latinisation of the Greek (bakterion), the diminutive of βακτηρία (bakteria),
+প্রাণি দেহের কোষগুলো একটা নির্দিষ্ট সময় পরপর মারা যায়। এই পুরনো কোষগুলোর জায়গায় নতুন কোষ এসে জায়গা করে নেয়। সাধারনভাবে কোষগুলো নিয়ন্ত্রিতভাবে এবং নিয়মমতো বিভাজিত হয়ে নতুন কোষের জন্ম দেয়। সাধারনভাবে বলতে গেলে যখন এই কোষগুলো কোনও কারণে অনিয়ন্ত্রিতভাবে বাড়তে থাকে তখনই ত্বকের নিচে মাংসের দলা অথবা চাকা দেখা যায়। একেই টিউমার বলে। এই টিউমার বিনাইন বা ম্যালিগন্যান্ট হতে পারে। ম্যালিগন্যান্ট | multiplicam incontrolavelmente e invadem órgãos ou tecidos adjacentes , ocorre o câncer, ou seja, as células normais se tornam cancerígenas Tipos de câncer Embora os termos câncer e tumor sejam frequentemente confundidos como se estivessem se referindo à mesma coisa, na verdade não é assim: o câncer é um tumor mais sério. Os tumores podem ser benignos ou malignos. No primeiro caso, as células se multiplicam incontrolavelmente, mas sem se espalhar para outras partes do corpo. Esse tipo de tumor representa menos risco para a vida da pessoa que o sofre, embora, em algumas ocasiões, possa se tornar um tumor mais sério. O tumor maligno ou câncer ocorre quando células descontroladas se espalham para outras áreas do corpo, chamadas metástases . O que é câncer de cólon?
 
-### test_query883 · negative_test_query883_00000 · PARTIAL
+### test_query485 · negative_test_query485_00000 · PARTIAL
 
-Windows 196004 / 864069 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 4212 passage 8
+Windows 191218 / 1104911 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 1528 passage 1
 
-Earlier bacterial classification replaced by separate Archaea domain
+Tumors can be benign or malignant cancer
 
 Evaluation | Training
 ---|---
-আর্কিয়া ( ; singular archaeon ) হল বিশেষ ধরনের এককোষী অণুজীব যারা জাতিজনি শ্রেনীবিন্যাস (Phylogenetic Classification) পদ্ধতিতে একটি আলাদা ডোমাইন (Domain) আর্কিয়ার অন্তর্গত। এই অণুজীবের কোষ নিউক্লিয়াসের অভাব রয়েছে এবং একারণে এরা প্রোক্যারিওট। আর্কিয়াকে প্রাথমিকভাবে ব্যাকটেরিয়া হিসাবে শ্রেণীবদ্ধ (জগৎ- মনেরা) করা হয়েছিল, কিন্তু এই শব্দটি ব্যবহার করা বন্ধ হয়ে গেছে। | The term &quot;bacteria&quot; was traditionally applied to all microscopic, single-cell prokaryotes. However, molecular systematics showed prokaryotic life to consist of two separate domains, originally called Eubacteria and Archaebacteria, but now called Bacteria and Archaea that evolved independently from an ancient common ancestor. The archaea and eukaryotes are more closely related to each other than either is to the bacteria. These two domains, along with Eukarya, are the basis of the three-domain system, which is currently the most widely used classification system in microbiolology. However, due to the relatively recent introduction of molecular systematics and a rapid increase in the number of genome sequences that are available, bacterial classification remains a changing and expanding field. For example, a few biologists argue that the Archaea and Eukaryotes evolved from Gram-positive bacteria.
+র বলে। এই টিউমার বিনাইন বা ম্যালিগন্যান্ট হতে পারে। ম্যালিগন্যান্ট টিউমারকেই ক্যান্সার বলে। | multiplicam incontrolavelmente e invadem órgãos ou tecidos adjacentes , ocorre o câncer, ou seja, as células normais se tornam cancerígenas Tipos de câncer Embora os termos câncer e tumor sejam frequentemente confundidos como se estivessem se referindo à mesma coisa, na verdade não é assim: o câncer é um tumor mais sério. Os tumores podem ser benignos ou malignos. No primeiro caso, as células se multiplicam incontrolavelmente, mas sem se espalhar para outras partes do corpo. Esse tipo de tumor representa menos risco para a vida da pessoa que o sofre, embora, em algumas ocasiões, possa se tornar um tumor mais sério. O tumor maligno ou câncer ocorre quando células descontroladas se espalham para outras áreas do corpo, chamadas metástases . O que é câncer de cólon?
 
-### test_query884 · negative_test_query884_00006 · PARTIAL
+### test_query485 · negative_test_query485_00000 · PARTIAL
 
-Windows 196024 / 1577026 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 17684 passage 8
+Windows 191217 / 1114817 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 2475 passage 3
 
-Chinese paper spread, replacing papyrus and supporting books
+Normal cell turnover contrasts with uncontrolled tumor growth
 
 Evaluation | Training
 ---|---
-৭৫১ সালে চীন থেকে কাগজের প্রচলন (দেখুন তালাসের যুদ্ধ) গুরুত্বপূর্ণ ভূমিকা রাখে। এখন পর্যন্ত পশ্চিমে আরবদের মধ্যে কাগজের প্রচলন ছিল না। পারসিয়ানরা পেপিরাস ও ইউরোপীয়ানরা ভেলাম ব্যবহার করত। কাগজ নির্ভর শিল্প বাগদাদে ব্যাপক হয়ে উঠে। শহরের একটি সড়ক শুধু কাগজ ও বইয়ের বিক্রির জন্য ব্যবহৃত হত। আব্বাসীয় আমলাতন্ত্রের বিস্তৃতিতে কাগজের স্বল্পমূল্য ও স্থায়ীত্ব প্রভাব ফেলেছিল। | Islamic calligraphy can be applied to a wide range of decorative mediums other than paper, such as tiles, vessels, carpets, and stone. Before the advent of paper, papyrus and parchment were used for writing. During the 9th century, an influx of paper from China revolutionized calligraphy. While monasteries in Europe treasured a few dozen volumes, libraries in the Muslim world regularly contained hundreds and even thousands of books.
+প্রাণি দেহের কোষগুলো একটা নির্দিষ্ট সময় পরপর মারা যায়। এই পুরনো কোষগুলোর জায়গায় নতুন কোষ এসে জায়গা করে নেয়। সাধারনভাবে কোষগুলো নিয়ন্ত্রিতভাবে এবং নিয়মমতো বিভাজিত হয়ে নতুন কোষের জন্ম দেয়। সাধারনভাবে বলতে গেলে যখন এই কোষগুলো কোনও কারণে অনিয়ন্ত্রিতভাবে বাড়তে থাকে তখনই ত্বকের নিচে মাংসের দলা অথবা চাকা দেখা যায়। একেই টিউমার বলে। এই টিউমার বিনাইন বা ম্যালিগন্যান্ট হতে পারে। ম্যালিগন্যান্ট | Un pregunta que ronda mucho en la cabeza de mucha gente: ¿Qué es el cáncer? La palabra “Cáncer” se refiere a todo un conjunto de enfermedades cuya característica principal es el crecimiento celular anómalo o desmedido, estas células se dividen y crecen sin control en cualquier parte del cuerpo, originando los tipos de cáncer que suelen ser más de 200, sin embargo, los más comunes son cáncer de pulmones, mama, colorrectal y piel. El proceso natural es que las células en el cuerpo se dividan y mueran durante un tiempo determinado, en el caso de las células cancerosas éstas no mueren sino se dividen sin límite y continúan creciendo de forma anómala. Debido a esta proliferación se forman masas llamadas tumores o neoplasias, las cuales destruyen los tejidos normales. Hay canceres que no originan tumores, como el caso de los sanguíneos, así como no todos los tumores se infiltran en los tejidos y por tanto no todos son malignos, cuando esto sucede son llamados tumores benignos. Tabla de contenidos ¿Cómo se diagnostica el cáncer? El cáncer se diagnostica mediante
 
-### test_query885 · negative_test_query885_00001 · PARTIAL
+### test_query485 · negative_test_query485_00000 · PARTIAL
 
-Windows 196028 / 1629506 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 26717 passage 6
+Windows 191217 / 1114819 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 2475 passage 5
 
-Greek chloro root refers to yellow-green color
+Normal replacement, regulated division and palpable tumors
 
 Evaluation | Training
 ---|---
-ক্লোরোসিস শব্দটি গ্রীক খ্লোরোস থেকে উদ্ভূত যার অর্থ &quot;সবুজাভ-হলুদ&quot;, &quot;ফ্যাকাশে সবুজ&quot;, &quot;ফ্যাকাশে&quot;, &quot;মলিন&quot; বা &quot;তাজা&quot;। | Chloe (; ), also spelled Chloë, Chlöe, or Chloé, is a feminine name meaning &quot;blooming&quot; or &quot;fertility&quot; in Greek. The name ultimately derives, through Greek, from the Proto-Indo-European root , which relates to the colors yellow and green. The common scientific prefix chloro- (e.g. chlorine and chloroplast) derives from the same Greek root. In Greek the word refers to the young, green foliage or shoots of plants in spring.
+প্রাণি দেহের কোষগুলো একটা নির্দিষ্ট সময় পরপর মারা যায়। এই পুরনো কোষগুলোর জায়গায় নতুন কোষ এসে জায়গা করে নেয়। সাধারনভাবে কোষগুলো নিয়ন্ত্রিতভাবে এবং নিয়মমতো বিভাজিত হয়ে নতুন কোষের জন্ম দেয়। সাধারনভাবে বলতে গেলে যখন এই কোষগুলো কোনও কারণে অনিয়ন্ত্রিতভাবে বাড়তে থাকে তখনই ত্বকের নিচে মাংসের দলা অথবা চাকা দেখা যায়। একেই টিউমার বলে। এই টিউমার বিনাইন বা ম্যালিগন্যান্ট হতে পারে। ম্যালিগন্যান্ট | E l cáncer es una enfermedad celular y el cuerpo humano esta formado por millones de células. Nuestro organismo siempre las esta produciendo, de esta manera vamos creciendo y reemplazando las que se van desgastando, o podemos recuperar las que han resultado lesionadas. Los genes son partes de las células que le indican cómo actuar, algunos genes le ordenan a la célula cuando debe multiplicarse. El cáncer es causado por genes lesionados, estos pueden averiarse debido a diferentes circunstancias en el medio ambiente tales como el cigarrillo, los alimentos que ingerimos y la exposición extrema a la luz del sol. Algunas veces los genes lesionados pueden ser heredados de padres a hijos. Los genes normales les ordenan a las celulas cuando deben multiplicarse y cuando deben morir. Esto ocurre todo el tiempo en nuestro cuerpo. Pero los genes lesionados algunas veces envián a la célula el mensaje de multiplicarse demasiado, o detienen su proceso de muerte. Estas células extras continúan creciendo y pueden producir un tumor. Algunos tumores pueden palparse y otros no. Algunos de
 
-### test_query886 · negative_test_query886_00001 · PARTIAL
+### test_query485 · negative_test_query485_00000 · PARTIAL
 
-Windows 196040 / 428192 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 1487 passage 0
+Windows 191217 / 1114820 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 2475 passage 5
 
-Satyajit Ray adapted Shankar&#x27;s Seemabaddha in 1971
+Excess cells can form palpable benign or malignant tumors
 
 Evaluation | Training
 ---|---
-শংকরের উপন্যাস ‘সীমাবদ্ধ’ থেকে একই নামে ছবি নির্মাণ করেন সত্যজিৎ রায়। ছবিটি মুক্তি পায় ১৯৭১ সালে। তখন প্রতিবেশি দেশে স্বাধীনতা অর্জনের জন্য মুক্তিযুদ্ধ হচ্ছে। লাখ লাখ শরণার্থী আশ্রয় নিয়েছে পশ্চিমবঙ্গে। সামরিক প্রশিক্ষণ দিয়ে বাংলাদেশের মুক্তিযোদ্ধাদের সাহায্য করছে ভারতীয় সেনাবাহিনী। আর পশ্চিমবঙ্গের ভেতরে চলছে নকশালপন্থী সিপিআই-এমএলের সশস্ত্র সংগ্রাম, তাদের দমনে প্রশাসন কঠোর থেকে কঠোরতর হচ্ছে। | Seemabaddha ( &quot;Shimabôddho&quot;; English title: &quot;Company Limited&quot;) is a 1971 social drama Bengali film directed by Satyajit Ray. It is based on the novel &quot;Seemabaddha&quot; by Mani Shankar Mukherjee. It stars Barun Chanda, Harindranath Chattopadhyay, and Sharmila Tagore in lead roles. The film was the second entry in Ray&#x27;s Calcutta trilogy, which included &quot;Pratidwandi&quot; (&quot;The Adversary&quot;) (1970) and &quot;Jana Aranya&quot; (&quot;The Middleman&quot;) (1976). The films deal with the rapid modernization of Calcutta, rising corporate culture and greed, and the futility of the rat race.
+প্রাণি দেহের কোষগুলো একটা নির্দিষ্ট সময় পরপর মারা যায়। এই পুরনো কোষগুলোর জায়গায় নতুন কোষ এসে জায়গা করে নেয়। সাধারনভাবে কোষগুলো নিয়ন্ত্রিতভাবে এবং নিয়মমতো বিভাজিত হয়ে নতুন কোষের জন্ম দেয়। সাধারনভাবে বলতে গেলে যখন এই কোষগুলো কোনও কারণে অনিয়ন্ত্রিতভাবে বাড়তে থাকে তখনই ত্বকের নিচে মাংসের দলা অথবা চাকা দেখা যায়। একেই টিউমার বলে। এই টিউমার বিনাইন বা ম্যালিগন্যান্ট হতে পারে। ম্যালিগন্যান্ট | iplicarse demasiado, o detienen su proceso de muerte. Estas células extras continúan creciendo y pueden producir un tumor. Algunos tumores pueden palparse y otros no. Algunos de estos son benignos, o sea que no son cancerosos. Otros son malignos y son los portadores de cáncer. Al principio un cáncer se desarrolla en el sitio donde se inició, y es denominado como primario. Este puede crecer lo suficiente para causar síntomas. Mas adelante, algunas células cancerosas pueden abandonar el cáncer primario y dirigirse a otras partes del cuerpo. Estas se transportan a través de la sangre o el sistema linfático, pueden producir cáncer en otras partes del organismo y son conocidos como cánceres secundarios o metástasis. Algunas veces una persona no se entera que está enferma, hasta que aparecen los síntomas del cáncer secundario.
 
-### test_query888 · negative_test_query888_00006 · DIFFERENT
+### test_query485 · negative_test_query485_00001 · PARTIAL
 
-Windows 196075 / 1094653 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 595 passage 2
+Windows 191220 / 1104911 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 1528 passage 1
 
-General morality defined, achara concept absent
+Benign tumors sometimes progress; malignant growth invades
 
 Evaluation | Training
 ---|---
-আচার এর আক্ষরিক অর্থ &quot;ভাল আচরণ, প্রথা&quot;। এটি সম্প্রদায়ের আদর্শিক আচরণ এবং অনুশীলনকে বোঝায়, নিয়মাবলী ও আচরণ যা সমাজ এবং বিভিন্ন ব্যক্তিকে কাজ করতে সক্ষম করে। | 1.A. LA MORALIDAD VISTO COMO SUSTANTIVO Y ADJETIVO La moral dependiendo del contexto en el que nos encontremos obedece a diferentes significados. La palabra “moral” se puede entender como sustantivo o como adjetivo, ambos usos tienen significaciones según los contextos. Siguiendo la estructura de estudio de la palabra “moral” del libro “ética” de Adela Cortina y Emilio Martínez, se parte del término “moral” como sustantivo si se refiere a un conjunto de principios, preceptos, mandatos, prohibiciones, permisos, patrones de conducta, valores e ideales de vida buena que en su conjunto conforman un sistema más o menos coherente, propio de un colectivo humano concreto en una determinada época histórica. Se entiende por tanto como una forma de vida, un conjunto de contenidos que articulan nuestros actos, de tal forma que, no afectan de manera individual, sino a toda una comunidad. Es cierto, que la moral no afecta de forma obligada a todos los residentes de dicha comunidad, puede variar, ya que estos principios, preceptos, mandatos y patrones de conducta, se
+মার বা ক্যান্সার, এবং তার অনিয়ন্ত্রিত বিভাজনক্ষম ভেদক ক্ষমতাযুক্ত কোষগুলিকে ক্যান্সার কোষ বলে। অনেক ক্যান্সার প্রথমে বিনাইন টিউমার হিসাবে শুরু হয়, পরে তার মধ্যেকার কিছু কোষ পরিবর্তিত (ট্রান্সফর্মেসন) হয়ে ম্যালিগন্যান্ট (অর্থাৎ ভেদক ক্ষমতাযুক্ত) হয়ে যায়। তবে বিনাইন টিউমার ক্যান্সারে পরিবর্তিত হবেই তার কোন স্থিরতা নেই। কিছু বিনাইন টিউমার সদৃশ ব্যাধি আছে যাতে ক্যান্সার হওয়া অবশ্যম্ভাবী - এদের | multiplicam incontrolavelmente e invadem órgãos ou tecidos adjacentes , ocorre o câncer, ou seja, as células normais se tornam cancerígenas Tipos de câncer Embora os termos câncer e tumor sejam frequentemente confundidos como se estivessem se referindo à mesma coisa, na verdade não é assim: o câncer é um tumor mais sério. Os tumores podem ser benignos ou malignos. No primeiro caso, as células se multiplicam incontrolavelmente, mas sem se espalhar para outras partes do corpo. Esse tipo de tumor representa menos risco para a vida da pessoa que o sofre, embora, em algumas ocasiões, possa se tornar um tumor mais sério. O tumor maligno ou câncer ocorre quando células descontroladas se espalham para outras áreas do corpo, chamadas metástases . O que é câncer de cólon?
 
-### test_query888 · negative_test_query888_00006 · DIFFERENT
+### test_query485 · negative_test_query485_00001 · PARTIAL
 
-Windows 196075 / 1293802 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 6085 passage 6
+Windows 191221 / 1114820 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 2475 passage 5
 
-Honor code differs from communal achara customs
+Metastasis spreads through blood and lymphatic system
 
 Evaluation | Training
 ---|---
-আচার এর আক্ষরিক অর্থ &quot;ভাল আচরণ, প্রথা&quot;। এটি সম্প্রদায়ের আদর্শিক আচরণ এবং অনুশীলনকে বোঝায়, নিয়মাবলী ও আচরণ যা সমাজ এবং বিভিন্ন ব্যক্তিকে কাজ করতে সক্ষম করে। | Honour (Commonwealth English) or honor (American English; see spelling differences) is a quality of a person that is both of social teaching and of personal ethos, that manifests itself as a code of conduct, and has various elements such as valour, chivalry, honesty, and compassion. It is an abstract concept entailing a perceived quality of worthiness and respectability that affects both the social standing and the self-evaluation of an individual or of institutions such as a family, school, regiment, or nation. Accordingly, individuals (or institutions) are assigned worth and stature based on the harmony of their actions with a specific code of honour, and with the moral code of the society at large.
+নাইন টিউমার সদৃশ ব্যাধি আছে যাতে ক্যান্সার হওয়া অবশ্যম্ভাবী - এদের প্রি-ক্যান্সার বলে। নামে বিনাইন অর্থাৎ নিরীহ হলেও বিনাইন টিউমারও চাপ দিয়ে আশেপাশের কলার ক্ষতি করতে পারে। মেটাস্ট্যাসিস হলো ক্যান্সারের একটি পর্যায়, যাতে ক্যান্সার কোষগুলি অন্যান্য কলাকে ভেদ করে ও রক্ত, লসিকাতন্ত্র (Lymphatic System) ইত্যাদির মাধ্যমে দূরবর্তী কলায় ছড়িয়ে যায়। স্বাস্থ্যের পক্ষে ক্ষতিকর যদি আমরা ধূমপান করি তাহলে অন্যথায় এটি নাও হতে | iplicarse demasiado, o detienen su proceso de muerte. Estas células extras continúan creciendo y pueden producir un tumor. Algunos tumores pueden palparse y otros no. Algunos de estos son benignos, o sea que no son cancerosos. Otros son malignos y son los portadores de cáncer. Al principio un cáncer se desarrolla en el sitio donde se inició, y es denominado como primario. Este puede crecer lo suficiente para causar síntomas. Mas adelante, algunas células cancerosas pueden abandonar el cáncer primario y dirigirse a otras partes del cuerpo. Estas se transportan a través de la sangre o el sistema linfático, pueden producir cáncer en otras partes del organismo y son conocidos como cánceres secundarios o metástasis. Algunas veces una persona no se entera que está enferma, hasta que aparecen los síntomas del cáncer secundario.
 
-### test_query89 · negative_test_query89_00002 · PARTIAL
+### test_query485 · negative_test_query485_00001 · PARTIAL
 
-Windows 186424 / 1425900 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 45058 passage 6
+Windows 191219 / 1564468 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 15626 passage 10
 
-Free Google email accessible by mobile app
+Benign tumors lack invasion; malignant tumors are cancerous
 
 Evaluation | Training
 ---|---
-জিমেইল মোবাইল গুগলের জিমেইলের ই-মেইল সেবা। ২০০৫ সালের ১৬ ডিসেম্বর জিমেইল মোবাইল সেবা চালু হয় এবং বর্তমানে প্রায় ৪০টি ভাষায় জিমেইল মোবাইল সংস্করণ রয়েছে। এতে সহজে গুগলের নানা সেবার মতো জিমেইলও মোবাইল ফোনে ব্যবহার করা যায়। এটি বিনামূল্যে ব্যবহার করা যায় স্মার্টফোন কিংবা মোবাইল ফোনে। জিমেইলের মোবাইলের জন্য বিশেষ অ্যাপসটি বেশ ছোট এবং মোবাইলের স্ক্রিনের সাইজ অনুযায়ী তৈরী করা। এতে ব্যবহারকারীরা মোবাইলে | Gmail is a free email service provided by Google. it had 1.5 billion active users worldwide making it the largest email service in the world. It also provides a webmail interface, accessible through a web browser, and is also accessible through the official mobile application. Google also supports the use of third-party email clients via the POP and IMAP protocols.
+বিস্তারিতভাবে বলতে গেলে, অনিয়ন্ত্রিতভাবে বিভাজনক্ষম হয়ে বৃদ্ধি পাওয়া কলাকে নিওপ্লাসিয়া (টিউমার) বলে, এবং সেই রকম ক্রিয়া যুক্ত কোষকে নিওপ্লাস্টিক কোষ বলে। নিওপ্লাস্টিক কোষ আশেপাশের কলাকে ভেদ করতে না পারলে তাকে বলে নিরীহ বা বিনাইন টিউমার। বিনাইন টিউমর ক্যান্সার নয়। নিওপ্লাসিয়া কলা ভেদক ক্ষমতা সম্পন্ন হলে তাকে ম্যালিগন্যান্ট টিউমার বা ক্যান্সার, এবং তার অনিয়ন্ত্রিত বিভাজনক্ষম ভেদক ক্ষমতাযুক্ত | A benign tumor is a mass of cells (tumor) that does not invade neighboring tissue or metastasize (spread throughout the body). Compared to malignant (cancerous) tumors, benign tumors generally have a slower growth rate. Benign tumors have relatively well differentiated cells. They are often surrounded by an outer surface (fibrous sheath of connective tissue) or stay contained within the epithelium. Common examples of benign tumors include moles and uterine fibroids.
 
-### test_query890 · negative_test_query890_00002 · PARTIAL
+### test_query485 · negative_test_query485_00001 · PARTIAL
 
-Windows 196099 / 1494579 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5429 passage 8
+Windows 191220 / 1114820 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 2475 passage 5
 
-Cassady, Babbs, Garcia and other named Pranksters
+Uncontrolled tumor growth can be benign or malignant
 
 Evaluation | Training
 ---|---
-১৯৬০-এর দশকের প্রারম্ভে, ক্যালিফর্নিয়ায় উপন্যাসিক কেন কেসি এবং ম্যারি প্রাঙ্কস্টারেরা একসাথে বাস করত। বিট প্রজন্মের তারকা নিল কাসাডি, কেন বাব্বস, ক্যারলিন অ্যাডামস (আকা মাউন্টেইন গার্ল/ক্যারলিন গর্সিয়া), স্টুয়ার্ট ব্যান্ড, ডেল ক্লোস, পল ফস্টার, জর্জ ওয়াকার, স্যান্ডি লেহমান-হাউপ্ট এবং প্রমুখ অর্ন্তভূক্ত ছিলেন। তদের প্রারম্ভিক উচ্ছৃঙ্খলতা প্রমাণ্যকরণ হয়েছিল টম উল্ফ রচিত দ্য ইলাক্ট্রিক কুল-এইড এসিড টেস্ট | Notable members of the group include Kesey&#x27;s best friend Ken Babbs, Carolyn &quot;Mountain Girl&quot; Garcia, Lee Quarnstrom, and Neal Cassady. Stewart Brand, Dorothy Fadiman, Paul Foster, George Walker, the Warlocks (later known as the Grateful Dead), Del Close (then a lighting designer for the Grateful Dead), Wavy Gravy, Paul Krassner, and Kentucky Fab Five writers Ed McClanahan and Gurney Norman (who overlapped with Kesey and Babbs as creative writing graduate students at Stanford University) were associated with the group to varying degrees.
+মার বা ক্যান্সার, এবং তার অনিয়ন্ত্রিত বিভাজনক্ষম ভেদক ক্ষমতাযুক্ত কোষগুলিকে ক্যান্সার কোষ বলে। অনেক ক্যান্সার প্রথমে বিনাইন টিউমার হিসাবে শুরু হয়, পরে তার মধ্যেকার কিছু কোষ পরিবর্তিত (ট্রান্সফর্মেসন) হয়ে ম্যালিগন্যান্ট (অর্থাৎ ভেদক ক্ষমতাযুক্ত) হয়ে যায়। তবে বিনাইন টিউমার ক্যান্সারে পরিবর্তিত হবেই তার কোন স্থিরতা নেই। কিছু বিনাইন টিউমার সদৃশ ব্যাধি আছে যাতে ক্যান্সার হওয়া অবশ্যম্ভাবী - এদের | iplicarse demasiado, o detienen su proceso de muerte. Estas células extras continúan creciendo y pueden producir un tumor. Algunos tumores pueden palparse y otros no. Algunos de estos son benignos, o sea que no son cancerosos. Otros son malignos y son los portadores de cáncer. Al principio un cáncer se desarrolla en el sitio donde se inició, y es denominado como primario. Este puede crecer lo suficiente para causar síntomas. Mas adelante, algunas células cancerosas pueden abandonar el cáncer primario y dirigirse a otras partes del cuerpo. Estas se transportan a través de la sangre o el sistema linfático, pueden producir cáncer en otras partes del organismo y son conocidos como cánceres secundarios o metástasis. Algunas veces una persona no se entera que está enferma, hasta que aparecen los síntomas del cáncer secundario.
 
-### test_query890 · negative_test_query890_00002 · PARTIAL
+### test_query485 · negative_test_query485_00001 · PARTIAL
 
-Windows 196100 / 388772 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 468 passage 1
+Windows 191221 / 1104911 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 1528 passage 1
 
-Wolfe documented Pranksters&#x27; Furthur road trip and LSD
+Malignant invasion and spread to other tissues
 
 Evaluation | Training
 ---|---
-প্রমাণ্যকরণ হয়েছিল টম উল্ফ রচিত দ্য ইলাক্ট্রিক কুল-এইড এসিড টেস্ট বইয়ে। কাসাডির সাথে ফারদার নামের একটি বাসে চড়ে ম্যারি প্রাঙ্কস্টারেরা যুক্তরাষ্ট্রে ভ্রমণ করেন, কেসি’র সামথিং অ্যা গ্রেট নোশান উপন্যাস উদ্‌যাপন করতে এবং নিউ ইয়র্কে ১৯৬৪ সালের বিশ্ব মেলা পরিদর্শন করতে। ম্যারি প্রাঙ্কস্টারেরা পরিচিত ছিলে গাঁজা, আমফেটামিন ও এলএসডি সেবনের কারণে, এবং ভ্রমণের সময় তারা অনেককেই এইসমস্ত ড্রাগ সেবনে &quot;উদ্দীপ্ত | The Electric Kool-Aid Acid Test is a nonfiction book by Tom Wolfe that was published in 1968. The book is remembered today as an early – and arguably the most popular – example of the growing literary style called New Journalism. Wolfe presents an as-if-firsthand account of the experiences of Ken Kesey and his band of Merry Pranksters, who traveled across the country in a colorfully painted school bus, the destination of which was always &quot;Furthur&quot;, as indicated on its sign, but also exemplified by the general ethos of the Pranksters themselves. Kesey and the Pranksters became famous for their use of LSD and other psychedelic drugs in hopes of achieving intersubjectivity. The book chronicles the Acid Tests (parties in which LSD-laced Kool-Aid was used to obtain a communal trip), the group&#x27;s encounters with (in)famous figures of the time, including famous authors, Hells Angels, and The Grateful Dead, and it also describes Kesey&#x27;s exile to Mexico and his arrests.
+নাইন টিউমার সদৃশ ব্যাধি আছে যাতে ক্যান্সার হওয়া অবশ্যম্ভাবী - এদের প্রি-ক্যান্সার বলে। নামে বিনাইন অর্থাৎ নিরীহ হলেও বিনাইন টিউমারও চাপ দিয়ে আশেপাশের কলার ক্ষতি করতে পারে। মেটাস্ট্যাসিস হলো ক্যান্সারের একটি পর্যায়, যাতে ক্যান্সার কোষগুলি অন্যান্য কলাকে ভেদ করে ও রক্ত, লসিকাতন্ত্র (Lymphatic System) ইত্যাদির মাধ্যমে দূরবর্তী কলায় ছড়িয়ে যায়। স্বাস্থ্যের পক্ষে ক্ষতিকর যদি আমরা ধূমপান করি তাহলে অন্যথায় এটি নাও হতে | multiplicam incontrolavelmente e invadem órgãos ou tecidos adjacentes , ocorre o câncer, ou seja, as células normais se tornam cancerígenas Tipos de câncer Embora os termos câncer e tumor sejam frequentemente confundidos como se estivessem se referindo à mesma coisa, na verdade não é assim: o câncer é um tumor mais sério. Os tumores podem ser benignos ou malignos. No primeiro caso, as células se multiplicam incontrolavelmente, mas sem se espalhar para outras partes do corpo. Esse tipo de tumor representa menos risco para a vida da pessoa que o sofre, embora, em algumas ocasiões, possa se tornar um tumor mais sério. O tumor maligno ou câncer ocorre quando células descontroladas se espalham para outras áreas do corpo, chamadas metástases . O que é câncer de cólon?
 
-### test_query890 · negative_test_query890_00002 · PARTIAL
+### test_query485 · negative_test_query485_00001 · PARTIAL
 
-Windows 196099 / 1494572 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5429 passage 0
+Windows 191219 / 1114817 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 2475 passage 3
 
-Kesey&#x27;s communal California group chronicled by Tom Wolfe
+Uncontrolled growth forms neoplasms; noninvasive tumors are benign
 
 Evaluation | Training
 ---|---
-১৯৬০-এর দশকের প্রারম্ভে, ক্যালিফর্নিয়ায় উপন্যাসিক কেন কেসি এবং ম্যারি প্রাঙ্কস্টারেরা একসাথে বাস করত। বিট প্রজন্মের তারকা নিল কাসাডি, কেন বাব্বস, ক্যারলিন অ্যাডামস (আকা মাউন্টেইন গার্ল/ক্যারলিন গর্সিয়া), স্টুয়ার্ট ব্যান্ড, ডেল ক্লোস, পল ফস্টার, জর্জ ওয়াকার, স্যান্ডি লেহমান-হাউপ্ট এবং প্রমুখ অর্ন্তভূক্ত ছিলেন। তদের প্রারম্ভিক উচ্ছৃঙ্খলতা প্রমাণ্যকরণ হয়েছিল টম উল্ফ রচিত দ্য ইলাক্ট্রিক কুল-এইড এসিড টেস্ট | The Merry Pranksters were followers of American author Ken Kesey. Kesey and the Merry Pranksters lived communally at Kesey&#x27;s homes in California and Oregon, and are noted for the sociological significance of a lengthy road trip they took in the summer of 1964, traveling across the United States in a psychedelic painted school bus called Furthur, organizing parties, and giving out LSD. During this time they met many of the guiding lights of the 1960s cultural movement and presaged what are commonly thought of as hippies with odd behavior, tie-dyed and red, white, and blue clothing, and renunciation of normal society, which they dubbed The Establishment. Tom Wolfe chronicled their early escapades in his 1968 book The Electric Kool-Aid Acid Test, and documents a 1966 trip on Furthur from Mexico through Houston, stopping to visit Kesey&#x27;s friend the novelist Larry McMurtry. Kesey was in flight from a drug charge at the time.
+বিস্তারিতভাবে বলতে গেলে, অনিয়ন্ত্রিতভাবে বিভাজনক্ষম হয়ে বৃদ্ধি পাওয়া কলাকে নিওপ্লাসিয়া (টিউমার) বলে, এবং সেই রকম ক্রিয়া যুক্ত কোষকে নিওপ্লাস্টিক কোষ বলে। নিওপ্লাস্টিক কোষ আশেপাশের কলাকে ভেদ করতে না পারলে তাকে বলে নিরীহ বা বিনাইন টিউমার। বিনাইন টিউমর ক্যান্সার নয়। নিওপ্লাসিয়া কলা ভেদক ক্ষমতা সম্পন্ন হলে তাকে ম্যালিগন্যান্ট টিউমার বা ক্যান্সার, এবং তার অনিয়ন্ত্রিত বিভাজনক্ষম ভেদক ক্ষমতাযুক্ত | Un pregunta que ronda mucho en la cabeza de mucha gente: ¿Qué es el cáncer? La palabra “Cáncer” se refiere a todo un conjunto de enfermedades cuya característica principal es el crecimiento celular anómalo o desmedido, estas células se dividen y crecen sin control en cualquier parte del cuerpo, originando los tipos de cáncer que suelen ser más de 200, sin embargo, los más comunes son cáncer de pulmones, mama, colorrectal y piel. El proceso natural es que las células en el cuerpo se dividan y mueran durante un tiempo determinado, en el caso de las células cancerosas éstas no mueren sino se dividen sin límite y continúan creciendo de forma anómala. Debido a esta proliferación se forman masas llamadas tumores o neoplasias, las cuales destruyen los tejidos normales. Hay canceres que no originan tumores, como el caso de los sanguíneos, así como no todos los tumores se infiltran en los tejidos y por tanto no todos son malignos, cuando esto sucede son llamados tumores benignos. Tabla de contenidos ¿Cómo se diagnostica el cáncer? El cáncer se diagnostica mediante
 
-### test_query890 · negative_test_query890_00002 · PARTIAL
+### test_query485 · negative_test_query485_00001 · PARTIAL
 
-Windows 196100 / 689496 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 104 passage 6
+Windows 191220 / 1114817 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 2475 passage 3
 
-Wolfe&#x27;s book records cross-country bus trip and LSD
+Cancer grows without control, while benign tumors lack infiltration
 
 Evaluation | Training
 ---|---
-প্রমাণ্যকরণ হয়েছিল টম উল্ফ রচিত দ্য ইলাক্ট্রিক কুল-এইড এসিড টেস্ট বইয়ে। কাসাডির সাথে ফারদার নামের একটি বাসে চড়ে ম্যারি প্রাঙ্কস্টারেরা যুক্তরাষ্ট্রে ভ্রমণ করেন, কেসি’র সামথিং অ্যা গ্রেট নোশান উপন্যাস উদ্‌যাপন করতে এবং নিউ ইয়র্কে ১৯৬৪ সালের বিশ্ব মেলা পরিদর্শন করতে। ম্যারি প্রাঙ্কস্টারেরা পরিচিত ছিলে গাঁজা, আমফেটামিন ও এলএসডি সেবনের কারণে, এবং ভ্রমণের সময় তারা অনেককেই এইসমস্ত ড্রাগ সেবনে &quot;উদ্দীপ্ত | The Electric Kool-Aid Acid Test is a nonfiction book by Tom Wolfe that was published in 1968. The book is remembered today as an early – and arguably the most popular – example of the growing literary style called New Journalism. Wolfe presents an as-if-firsthand account of the experiences of Ken Kesey and his band of Merry Pranksters, who traveled across the country in a colorfully painted school bus named &quot;Further&quot;. Kesey and the Pranksters became famous for their use of LSD and other psychedelic drugs in hopes of achieving intersubjectivity. The book chronicles the Acid Tests (parties in which LSD-laced Kool-Aid was used to obtain a communal trip), the group&#x27;s encounters with (in)famous figures of the time, including famous authors, Hells Angels, and The Grateful Dead, and it also describes Kesey&#x27;s exile to Mexico and his arrests.
+মার বা ক্যান্সার, এবং তার অনিয়ন্ত্রিত বিভাজনক্ষম ভেদক ক্ষমতাযুক্ত কোষগুলিকে ক্যান্সার কোষ বলে। অনেক ক্যান্সার প্রথমে বিনাইন টিউমার হিসাবে শুরু হয়, পরে তার মধ্যেকার কিছু কোষ পরিবর্তিত (ট্রান্সফর্মেসন) হয়ে ম্যালিগন্যান্ট (অর্থাৎ ভেদক ক্ষমতাযুক্ত) হয়ে যায়। তবে বিনাইন টিউমার ক্যান্সারে পরিবর্তিত হবেই তার কোন স্থিরতা নেই। কিছু বিনাইন টিউমার সদৃশ ব্যাধি আছে যাতে ক্যান্সার হওয়া অবশ্যম্ভাবী - এদের | Un pregunta que ronda mucho en la cabeza de mucha gente: ¿Qué es el cáncer? La palabra “Cáncer” se refiere a todo un conjunto de enfermedades cuya característica principal es el crecimiento celular anómalo o desmedido, estas células se dividen y crecen sin control en cualquier parte del cuerpo, originando los tipos de cáncer que suelen ser más de 200, sin embargo, los más comunes son cáncer de pulmones, mama, colorrectal y piel. El proceso natural es que las células en el cuerpo se dividan y mueran durante un tiempo determinado, en el caso de las células cancerosas éstas no mueren sino se dividen sin límite y continúan creciendo de forma anómala. Debido a esta proliferación se forman masas llamadas tumores o neoplasias, las cuales destruyen los tejidos normales. Hay canceres que no originan tumores, como el caso de los sanguíneos, así como no todos los tumores se infiltran en los tejidos y por tanto no todos son malignos, cuando esto sucede son llamados tumores benignos. Tabla de contenidos ¿Cómo se diagnostica el cáncer? El cáncer se diagnostica mediante
 
-### test_query890 · negative_test_query890_00002 · PARTIAL
+### test_query485 · negative_test_query485_00001 · PARTIAL
 
-Windows 196100 / 1494572 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5429 passage 0
+Windows 191219 / 1035163 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 6844 passage 2
 
-Pranksters distributed LSD on 1964 trip in Furthur
+Invasive uncontrolled cell growth defines malignant neoplasia
 
 Evaluation | Training
 ---|---
-প্রমাণ্যকরণ হয়েছিল টম উল্ফ রচিত দ্য ইলাক্ট্রিক কুল-এইড এসিড টেস্ট বইয়ে। কাসাডির সাথে ফারদার নামের একটি বাসে চড়ে ম্যারি প্রাঙ্কস্টারেরা যুক্তরাষ্ট্রে ভ্রমণ করেন, কেসি’র সামথিং অ্যা গ্রেট নোশান উপন্যাস উদ্‌যাপন করতে এবং নিউ ইয়র্কে ১৯৬৪ সালের বিশ্ব মেলা পরিদর্শন করতে। ম্যারি প্রাঙ্কস্টারেরা পরিচিত ছিলে গাঁজা, আমফেটামিন ও এলএসডি সেবনের কারণে, এবং ভ্রমণের সময় তারা অনেককেই এইসমস্ত ড্রাগ সেবনে &quot;উদ্দীপ্ত | The Merry Pranksters were followers of American author Ken Kesey. Kesey and the Merry Pranksters lived communally at Kesey&#x27;s homes in California and Oregon, and are noted for the sociological significance of a lengthy road trip they took in the summer of 1964, traveling across the United States in a psychedelic painted school bus called Furthur, organizing parties, and giving out LSD. During this time they met many of the guiding lights of the 1960s cultural movement and presaged what are commonly thought of as hippies with odd behavior, tie-dyed and red, white, and blue clothing, and renunciation of normal society, which they dubbed The Establishment. Tom Wolfe chronicled their early escapades in his 1968 book The Electric Kool-Aid Acid Test, and documents a 1966 trip on Furthur from Mexico through Houston, stopping to visit Kesey&#x27;s friend the novelist Larry McMurtry. Kesey was in flight from a drug charge at the time.
+বিস্তারিতভাবে বলতে গেলে, অনিয়ন্ত্রিতভাবে বিভাজনক্ষম হয়ে বৃদ্ধি পাওয়া কলাকে নিওপ্লাসিয়া (টিউমার) বলে, এবং সেই রকম ক্রিয়া যুক্ত কোষকে নিওপ্লাস্টিক কোষ বলে। নিওপ্লাস্টিক কোষ আশেপাশের কলাকে ভেদ করতে না পারলে তাকে বলে নিরীহ বা বিনাইন টিউমার। বিনাইন টিউমর ক্যান্সার নয়। নিওপ্লাসিয়া কলা ভেদক ক্ষমতা সম্পন্ন হলে তাকে ম্যালিগন্যান্ট টিউমার বা ক্যান্সার, এবং তার অনিয়ন্ত্রিত বিভাজনক্ষম ভেদক ক্ষমতাযুক্ত | Câncer (ou neoplasia maligna) é um termo que abrange mais de 100 diferentes tipos de doenças malignas que têm como característica comum o crescimento desordenado de células, que podem invadir tecidos adjacentes ou órgãos à distância. Como se dividem rápido, estas células tendem a ser muito agressivas e incontroláveis, determinando a formação de tumores, que podem espalhar-se para outras regiões do corpo. Dependendo da célula do corpo que for atingida, é o que determinará o tipo de câncer. Se começar em tecidos epiteliais, como pele ou mucosas, são denominados carcinomas. Quando o ponto de partida são os tecidos conjuntivos, como osso, músculo ou cartilagem, são chamados sarcomas. Quando atinge o sangue, como a leucemia, será uma exceção, pois não geram tumores, nem metástase, mas podem infiltrar os tecidos e órgãos diretamente. Devido aos avanços na medicina, receber o diagnóstico de câncer não é mais sinônimo de sentença de morte. Nem sempre pode ser evitado, mas políticas eficazes de incentivo a hábitos saudáveis, acesso aos serviços de
 
-### test_query890 · negative_test_query890_00002 · PARTIAL
+### test_query485 · negative_test_query485_00001 · PARTIAL
 
-Windows 196100 / 1494581 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5429 passage 10
+Windows 191219 / 1104908 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 1528 passage 0
 
-Kesey and Pranksters took 1964 Furthur bus trip
+Uncontrolled accumulating cells acquire invasive capacity
 
 Evaluation | Training
 ---|---
-প্রমাণ্যকরণ হয়েছিল টম উল্ফ রচিত দ্য ইলাক্ট্রিক কুল-এইড এসিড টেস্ট বইয়ে। কাসাডির সাথে ফারদার নামের একটি বাসে চড়ে ম্যারি প্রাঙ্কস্টারেরা যুক্তরাষ্ট্রে ভ্রমণ করেন, কেসি’র সামথিং অ্যা গ্রেট নোশান উপন্যাস উদ্‌যাপন করতে এবং নিউ ইয়র্কে ১৯৬৪ সালের বিশ্ব মেলা পরিদর্শন করতে। ম্যারি প্রাঙ্কস্টারেরা পরিচিত ছিলে গাঁজা, আমফেটামিন ও এলএসডি সেবনের কারণে, এবং ভ্রমণের সময় তারা অনেককেই এইসমস্ত ড্রাগ সেবনে &quot;উদ্দীপ্ত | On June 17, 1964, Kesey and 13 Merry Pranksters boarded Furthur at Kesey&#x27;s ranch in La Honda, California, and set off eastward. Kesey wanted to see what would happen when hallucinogenic-inspired spontaneity confronted what he saw as the banality and conformity of American society. Ken Babbs has suggested that the bus trip reversed the historic American westward movement.
+বিস্তারিতভাবে বলতে গেলে, অনিয়ন্ত্রিতভাবে বিভাজনক্ষম হয়ে বৃদ্ধি পাওয়া কলাকে নিওপ্লাসিয়া (টিউমার) বলে, এবং সেই রকম ক্রিয়া যুক্ত কোষকে নিওপ্লাস্টিক কোষ বলে। নিওপ্লাস্টিক কোষ আশেপাশের কলাকে ভেদ করতে না পারলে তাকে বলে নিরীহ বা বিনাইন টিউমার। বিনাইন টিউমর ক্যান্সার নয়। নিওপ্লাসিয়া কলা ভেদক ক্ষমতা সম্পন্ন হলে তাকে ম্যালিগন্যান্ট টিউমার বা ক্যান্সার, এবং তার অনিয়ন্ত্রিত বিভাজনক্ষম ভেদক ক্ষমতাযুক্ত | O que é? O câncer, também chamado de neoplasia, pode ser definido como uma modificação de comportamento celular, ou seja, uma alteração na estrutura genética (DNA) que produz crescimento incontrolável favorecendo o acúmulo desordenado de células, com capacidade de invasão local e/ou à distância. Como Surge? O organismo humano é formado por células dispostas de maneira organizada e interativa, compondo os tecidos, que, por sua vez, formam os órgãos. A maioria das células está em constante renovação, num processo altamente organizado, dependente de um código genético pré-estabelecido, que permite evitar eventuais distorções da arquitetura original das células, durante as fases de multiplicação e crescimento. Cada célula possui uma mensagem, em seu material genético (DNA), que determina, ao longo da vida, a sua capacidade de crescimento, multiplicação, função, diferenciação e morte. Essa mensagem regula todas as funções bioquímicas celulares, fazendo com que as células possam controlar o quanto, quando e como devem se multiplicar e crescer.
 
-### test_query893 · negative_test_query893_00004 · PARTIAL
+### test_query485 · negative_test_query485_00002 · PARTIAL
 
-Windows 196136 / 807628 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 498 passage 15
+Windows 191223 / 1003259 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4634 passage 5
 
-1930 Casti connubii prohibits artificial birth control
+Cancer risk rises with age and weakened immunity
 
 Evaluation | Training
 ---|---
-পোপ সম্পর্কিত এনসাইক্লিকাল ক্যাস্টাই কনুবিল (১৯৩০) অনুসারে বাইবেলের এই ঘটনা দ্বারা প্রকাশ পায় যে কোনো জন্ম নিয়ন্ত্রক সঙ্গম ধর্মে নিষিদ্ধ এবং গীর্জা গুলোর এটাই শিক্ষা দেওয়া উচিত। | Casti connubii (Latin: &quot;of chaste wedlock&quot;) was a papal encyclical promulgated by Pope Pius XI on 31 December 1930 in response to the Lambeth Conference of the Anglican church. It stressed the sanctity of marriage, prohibited Catholics from using any form of artificial birth control, and reaffirmed the prohibition on abortion. It also explained the authority of Church doctrine on moral matters, and advocated that civil governments follow the lead of the Church in this area.
+সাধারণত বয়স যত বাড়তে থাকে ক্যান্সারে আক্রান্ত হওয়ার ঝুঁকিও তত বাড়তে থাকে, কারণ এ সময়ে শরীরের রোগ প্রতিরোধ ক্ষমতা ধীরে ধীরে কমতে থাকে। এক হিসেবে দেখা যায় যত মানুষ ক্যান্সারে আক্রান্ত হয় তাদের শতকরা ৭০ ভাগেরই বয়স ৬০ বছরের ওপর। | 不过一开始的时候，并不需要过分的担心，因癌细胞的诞生的概率是很低的。并且人体中会存在大量的防御警察——免疫细胞。身体好的时候，免疫细胞会把癌细胞干倒并清除干净。 但是，随着时间的推移，人逐渐老去，以及各种不良的生活习惯：熬夜、抽烟、喝酒、大量食用烧烤类食品……都在慢慢消耗身体的健康。久而久之，免疫细胞战斗力下降，癌细胞卷土重来，人体就会患上癌症。 中国癌症防治研究会研究报告指出，年龄是诱发癌症的重要原因。只要你活得足够长就一定会得癌症。除了年龄，还有一些人更容易得癌，比如：吸烟者，袅袅升腾的烟雾中有78种明确致癌物，这类人群患肺癌概率大增。 诺贝尔奖得主、英国科学家悉尼•布雷内在《程序性细胞死亡理论》一书中写到：人是由细胞组成的，细胞病变是百病之源。细胞健康依赖于正负离子的动态平衡，一旦这个平衡被打破，细胞就会病变，从而导致整个身
 
-### test_query895 · negative_test_query895_00000 · PARTIAL
+### test_query485 · negative_test_query485_00003 · PARTIAL
 
-Windows 196151 / 576789 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15278 passage 11
+Windows 191224 / 1074114 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 9883 passage 7
 
-Translation and rotation are shape-preserving transformations
+Discusses proposed links between dietary sugar and cancer
 
 Evaluation | Training
 ---|---
-দুটি বস্তুর আকারের তুলনা করার বিভিন্ন উপায় রয়েছে: &#42; সম্মিলিত: দুটি বস্তু হল একত্রে আবর্তন, অনুবাদ এবং / অথবা প্রতিবিম্বের অনুক্রমের সাহায্যে যদি একজনকে অন্যটিতে রূপান্তর করা যায় | which case they may be analyzed by differential geometry, or as fractals. Equivalence of shapes In geometry, two subsets of a Euclidean space have the same shape if one can be transformed to the other by a combination of translations, rotations (together also called rigid transformations), and uniform scalings. In other words, the shape of a set of points is all the geometrical information that is invariant to translations, rotations, and size changes. Having the same shape is an equivalence relation, and accordingly a precise mathematical definition of the notion of shape can be given
+খাবার এবং জীবনযাপনের ধারার সাথে ক্যান্সারের গভীর সম্পর্ক খুঁজে পেয়েছে গবেষকরা। যেমন, ধূমপান বা মদ্যপানের সাথে ফুসফুস, মুখ ও কণ্ঠনালীর এবং যকৃৎ বা লিভারের ক্যান্সারের যোগাযোগ রয়েছে। তেমনই ভাবে পান-সুপারি, জর্দা, মাংস, অতিরিক্ত লবণ, চিনি ইত্যাদি খাবারের সাথেও ক্যান্সারের যোগসূত্র রয়েছে। | Cáncer y azúcar, ¿existe relación? Azúcar, o sacarosa, esa sustancia que podemos encontrarla en casi todos los productos que más nos gustan, en diferentes colores y texturas, pero a la que nos cuesta tanto resistirnos, y que resulta ser el principal endulzante de nuestra dieta, ¿qué mal puede hacernos? Esa tarta casera que nos hace nuestra abuela con todo el cariño, o ese refresco fresquito que tanto nos “quita la sed” tras un día caluroso. ¿Acaso puede tener algo de malo? Conocida como la droga silenciosa, cada día multitud de investigaciones nos muestran que SÍ, que es uno de los principales culpables de esta epidemia de obesidad que nos está invadiendo, pero quizá muchos no sepan que la relación consumo de azúcar-cáncer, está más que demostrada. Multitud de estudios van poblando nuestras bases de datos en los cuales se relaciona el consumo de este dulce “alimento”. Es evidente, que la incidencia de cáncer es cada vez mayor en los países desarrollados, y como explica Cordain, L, en 2005, gran parte se debe a nuestras nuevos hábitos alimenticios.
 
-### test_query895 · negative_test_query895_00003 · PARTIAL
+### test_query485 · negative_test_query485_00004 · PARTIAL
 
-Windows 196154 / 576788 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15278 passage 11
+Windows 191225 / 573045 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15043 passage 0
 
-Outline alone can equate hollow and solid spheres
+Asbestos causes most mesothelioma affecting lung and abdominal linings
 
 Evaluation | Training
 ---|---
-কখনও কখনও, দুটি অনুরূপ বা একত্রিত বস্তু একটি অন্যকে রূপান্তরিত করার জন্য যদি প্রতিবিম্বের প্রয়োজন হয় তবে এটি আলাদা আকৃতি হিসাবে বিবেচিত হতে পারে। উদাহরণস্বরূপ, &quot;b&quot; এবং &quot;d&quot; একে অপরের প্রতিবিম্ব, এবং সেজন্য এগুলি একত্রে এবং অনুরূপ, তবে কিছু প্রসঙ্গে তাদেরকে একই আকৃতি বলে গণ্য করা হয় না। কখনও কখনও, কেবলমাত্র এর আউটলাইন বা বাহ্যিক সীমানা তার আকৃতি নির্ধারণের জন্য বিবেচনা করা হয়। উদাহরণস্বরূপ, একটি ফাঁকা গোলকটি শক্ত | some contexts they are not regarded as having the same shape. Sometimes, only the outline or external boundary of the object is considered to determine its shape. For instance, an hollow sphere may be considered to have the same shape as a solid sphere. Procrustes analysis is used in many sciences to determine whether or not two objects have the same shape, or to measure the difference between two shapes. In advanced mathematics, quasi-isometry can be used as a criterion to state that two shapes are approximately the same. Simple shapes can often be classified into basic geometric objects such as a point, a line, a curve, a plane, a plane figure (e.g. square or circle), or a solid figure (e.g. cube or sphere). However, most shapes occurring in the physical world are complex. Some, such as plant structures and coastlines, may be so complicated as to defy traditional mathematical description – in which case they may be analyzed by differential geometry, or as fractals. Equivalence of shapes In geometry, two subsets of a Euclidean space have the same shape if one can be
+রাসায়নিক পদার্থের সাথে ক্যান্সারের অনেক বড় একটা সম্পর্ক রয়েছে। যেমন, জমেসোথেলিওমিয়া-তে (এক ধরনের দূর্লভ ক্যান্সার, এতে ফুসফুসের চারপাশ এবং পেটের দিকের কোষগুলো আক্রান্ত হয়) আক্রান্তদের ১০ জনের মধ্যে ৯ জনই এসবেস্টস ধাতুর সংস্পর্শে আসার কারণে এই ক্যান্সারে আক্রান্ত হয়েছেন। সাধারণত জাহাজ তৈরির শিল্পের সাথে যারা জড়িত তাদের এই ধাতুর সংস্পর্শে আসার সম্ভাবনাটা বেশি থাকে। এই কারণেই অনেক দেশে এই ধাতুর ব্যবহার | Mesothelioma is a type of cancer that develops from the thin layer of tissue that covers many of the internal organs (known as the mesothelium). The most common area affected is the lining of the lungs and chest wall. Less commonly the lining of the abdomen and rarely the sac surrounding the heart, or the sac surrounding the testis may be affected. Signs and symptoms of mesothelioma may include shortness of breath due to fluid around the lung, a swollen abdomen, chest wall pain, cough, feeling tired, and weight loss. These symptoms typically come on slowly. Greater than 80% of mesothelioma is caused by exposure to asbestos. The greater the exposure the greater the risk. As of 2013 about 125 million people have been exposed to asbestos at work. High rates of disease occur in people who mine asbestos, produce products from asbestos, work with asbestos products, live with asbestos workers, or work in buildings containing asbestos. Often it takes around 40 years for the disease to begin. Washing the clothing of someone who worked with asbestos also increases the risk. Other risk
 
-### test_query895 · negative_test_query895_00003 · PARTIAL
+### test_query485 · negative_test_query485_00004 · PARTIAL
 
-Windows 196155 / 576788 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15278 passage 11
+Windows 191225 / 1423769 · Qwen rank 5 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 44235 passage 6
 
-Hollow and solid spheres, Procrustes analysis and quasi-isometry
+Mesothelioma often linked to asbestos and affects organ linings
 
 Evaluation | Training
 ---|---
-র্ধারণের জন্য বিবেচনা করা হয়। উদাহরণস্বরূপ, একটি ফাঁকা গোলকটি শক্ত গোলকের মতো একই আকার হিসাবে বিবেচিত হতে পারে। প্রোক্রেস্টেস অ্যানালাইসিস দুটি বিজ্ঞানের একই আকার রয়েছে কিনা তা নির্ধারণ করতে বা দুটি আকারের মধ্যে পার্থক্য পরিমাপ করতে বহুবিজ্ঞানে ব্যবহৃত হয়। উন্নত গণিতে, অর্ধ-আইসোমেট্রি দুটি মান প্রায় একই রকম বলে বোঝাতে একটি মানদণ্ড হিসাবে ব্যবহার করা যেতে পারে | some contexts they are not regarded as having the same shape. Sometimes, only the outline or external boundary of the object is considered to determine its shape. For instance, an hollow sphere may be considered to have the same shape as a solid sphere. Procrustes analysis is used in many sciences to determine whether or not two objects have the same shape, or to measure the difference between two shapes. In advanced mathematics, quasi-isometry can be used as a criterion to state that two shapes are approximately the same. Simple shapes can often be classified into basic geometric objects such as a point, a line, a curve, a plane, a plane figure (e.g. square or circle), or a solid figure (e.g. cube or sphere). However, most shapes occurring in the physical world are complex. Some, such as plant structures and coastlines, may be so complicated as to defy traditional mathematical description – in which case they may be analyzed by differential geometry, or as fractals. Equivalence of shapes In geometry, two subsets of a Euclidean space have the same shape if one can be
+রাসায়নিক পদার্থের সাথে ক্যান্সারের অনেক বড় একটা সম্পর্ক রয়েছে। যেমন, জমেসোথেলিওমিয়া-তে (এক ধরনের দূর্লভ ক্যান্সার, এতে ফুসফুসের চারপাশ এবং পেটের দিকের কোষগুলো আক্রান্ত হয়) আক্রান্তদের ১০ জনের মধ্যে ৯ জনই এসবেস্টস ধাতুর সংস্পর্শে আসার কারণে এই ক্যান্সারে আক্রান্ত হয়েছেন। সাধারণত জাহাজ তৈরির শিল্পের সাথে যারা জড়িত তাদের এই ধাতুর সংস্পর্শে আসার সম্ভাবনাটা বেশি থাকে। এই কারণেই অনেক দেশে এই ধাতুর ব্যবহার | most often forms on the mesothelium, the thin membrane lining the lungs, chest and abdomen. The mesothelium surrounds and protects vital organs like the lungs and heart, making a lubricating fluid that allows the organs to move. Mesothelioma can be cancerous or noncancerous. If the tumor on the mesothelium is cancerous, it is called malignant mesothelioma. If the tumor on the mesothelium is noncancerous, it is called benign mesothelioma. What Causes Malignant Mesothelioma? Virtually all cases of malignant mesothelioma are linked to asbestos exposure. Symptoms of the disease typically start to occur 10 to 50 years after exposure. While there are several treatment options available, including chemotherapy, radiation therapy and resection, the disease still has a high mortality rate because it is not usually discovered until late stages when tumors have spread throughout the body. Types of Cells Associated with Malignant Mesothelioma
 
-### test_query895 · negative_test_query895_00004 · SAME
+### test_query486 · negative_test_query486_00000 · PARTIAL
 
-Windows 196156 / 576789 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 15278 passage 11
+Windows 191230 / 650102 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 3778 passage 11
 
-Shape equivalence via rotation, translation and uniform scaling
+Marriage understood as socially consequential contract between two people
 
 Evaluation | Training
 ---|---
-জ্যামিতিতে, ইউক্লিডিয়ান স্পেস এর দুটি উপসর্গ একই আকারে থাকে যদি একটির অনুবাদ, ঘূর্ণন এর সংমিশ্রণে অন্যকে রূপান্তর করা যায় তবে (একসাথে এছাড়াও বলা হয়) কঠোর রূপান্তরগুলি, এবং অভিন্ন স্কেলিং অন্য কথায়, আকৃতি বিন্দুগুলির একটি সেট হল সমস্ত জ্যামিতিক তথ্য যা অনুবাদ, ঘোরানো এবং আকার পরিবর্তনের ক্ষেত্রে অবিচ্ছিন্ন। একই আকৃতিটি একটি সমতুল্য সম্পর্ক, এবং সেই অনুসারে আকারের ধারণার একটি সঠিক গাণিতিক সংজ্ঞা একই | which case they may be analyzed by differential geometry, or as fractals. Equivalence of shapes In geometry, two subsets of a Euclidean space have the same shape if one can be transformed to the other by a combination of translations, rotations (together also called rigid transformations), and uniform scalings. In other words, the shape of a set of points is all the geometrical information that is invariant to translations, rotations, and size changes. Having the same shape is an equivalence relation, and accordingly a precise mathematical definition of the notion of shape can be given
+বিবাহ বা বিয়ে হল একটি সামাজিক বন্ধন বা বৈধ চুক্তি যার মাধ্যমে দু&#x27;জন মানুষের মধ্যে দাম্পত্য সম্পর্ক স্থাপিত হয়। বিভিন্ন দেশে সংস্কৃতিভেদে বিবাহের সংজ্ঞার তারতম্য থাকলেও সাধারণ ভাবে বিবাহ এমন একটি প্রতিষ্ঠান যার মাধ্যমে দু&#x27;জন মানুষের মধ্যে ঘনিষ্ঠ ও যৌন সম্পর্ক সামাজিক স্বীকৃতি লাভ করে। কিছু সংস্কৃতিতে, যে কোন প্রকারের যৌন কর্মকাণ্ডে প্রবৃত্ত হওয়ার পূর্বে বিবাহ সম্পন্ন করাকে বাধ্যতামূলক হিসেবে পরামর্শ | User: 3 Marriage The legal view of marriage is that it is a contract between two persons. I used to live in London, but I moved to Tehran two years ago. Because it fundamentally affects the status of each of the contracting parties and imposes rights and obligations of a special kind, marriage is accorded a particular importance legally as well as socially. Lord Penzance defined marriage as the voluntary union for life of one man and one woman to the exclusion of all others (Hyde v. Hyde, 1866). It follows from the above definition that forcible marriage and marriage by deceit or by mistake must be void. Deceit means misrepresentation of the essential nature of the transaction; mistake means an essential mistake, e.g. the identity of the other party, or the ceremony itself. The …
 
-### test_query896 · negative_test_query896_00000 · PARTIAL
+### test_query486 · negative_test_query486_00000 · PARTIAL
 
-Windows 196164 / 746408 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6959 passage 7
+Windows 191232 / 965647 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 2433 passage 7
 
-Structural isomers share composition but differ in connectivity
+Formalized marital contract creates reciprocal duties and family rights
 
 Evaluation | Training
 ---|---
-কাঠামোগত সমাণু এর প্রতিটি উপাদানে একই সংখ্যক অণু (তাই একই আণবিক সংকেত) থাকে। তবে পরমাণুগুলি যুক্তিযুক্তভাবে পৃথক উপায়ে সংযুক্ত থাকে। | The connectivity of a molecule often has a strong influence on its physical and chemical properties and behavior. Two molecules composed of the same numbers of the same types of atoms (i.e. a pair of isomers) might have completely different chemical and/or physical properties if the atoms are connected differently or in different positions. In such cases, a structural formula is useful, as it illustrates which atoms are bonded to which other ones. From the connectivity, it is often possible to deduce the approximate shape of the molecule.
+ায়শই একটি চুক্তি হিসেবে দেখা হয়। সাধারণত আনুষ্ঠানিকভাবে ধর্মীয় অথবা ধর্মনিরপেক্ষ আচার অনুষ্ঠানের মধ্য দিয়ে বিবাহ সম্পন্ন করা হয়। বৈবাহিক কার্যক্রম সাধারণত দম্পতির মাঝে সমাজ-স্বীকৃত বা আইনগত দায়িত্ববোধ তৈরি করে, এবং এর মাধ্যমে তারা বৈধভাবে স্বেচ্ছায় সন্তানসন্তানাদির জন্ম দিতে পারে। বিশ্বের কিছু স্থানে, পরিবার-পরিকল্পিত বিবাহ, শিশু বিবাহ, বহুবিবাহ এবং জোরপূর্বক বিবাহ সাংস্কৃতিক ঐতিহ্য হিসেবে পালিত | Obligaciones matrimoniales El matrimonio es un contrato de Derecho de Familia, muy especial, por lo cual, si bien parte del consentimiento de las partes, está regulado por normas de derecho público (algunos autores no lo consideran contrato sino institución) que trae como consecuencia de su formalización, derechos y obligaciones recíprocas entre los contrayentes, y como es la base de una futura familia, también existen derechos y deberes vinculados a los hijos, bajo la institución de la patria potestad. Las obligaciones entre esposos, fue variando a medida que fue cambiando el rol social de la mujer.
 
-### test_query896 · negative_test_query896_00001 · PARTIAL
+### test_query486 · negative_test_query486_00003 · PARTIAL
 
-Windows 196166 / 409571 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2378 passage 3
+Windows 191240 / 1315021 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 11165 passage 3
 
-Propanol isomers have terminal versus middle hydroxyl groups
+Sharia permits polygyny, limits women to one Muslim husband
 
 Evaluation | Training
 ---|---
-বদ্ধ হাইড্রোক্সিলের বন্ধনের পার্থক্য: কার্বন শৃঙ্খলের এক প্রান্তে প্রোপান-১-অল (১-প্রোপান, n-প্রোপাইল অ্যালকোহল, n-প্রপানল; I) বা মাঝের কার্বনে প্রোপান-২-অল (২-প্রপানল, আইসোপ্রোপাইল অ্যালকোহল, আইসোপ্রোপানল; II)। এগুলিকে ঘনীভূত কাঠামোগত সংকেত দ্বারা বর্ণনা করা যেতে পারে –– এবং –– | and adds &quot;ol&quot;, e.g., as in &quot;methanol&quot; and &quot;ethanol&quot;. When necessary, the position of the hydroxyl group is indicated by a number between the alkane name and the &quot;ol&quot;: propan-1-ol for CH3CH2CH2OH, propan-2-ol for CH3CH(OH)CH3. If a higher priority group is present (such as an aldehyde, ketone, or carboxylic acid), then the prefix &quot;hydroxy&quot; is used, e.g., as
+ইসলামী বিধান অনুযায়ী, একজন পুরুষ সকল স্ত্রীকে সমান অধিকার প্রদানের তার চাহিদা অনুসারে সর্বোচ্চ চারটি বিয়ে করতে পারে। আর সমান অধিকার দিতে অপারগ হলে শুধু একটি বিয়ে করার অনুমতি পাবে। মেয়েদের ক্ষেত্রে একাধিক বিয়ের অনুমতি নেই। ইসলামে একজন মুসলিম একজন অমুসলিমকে বিয়ে করতে পারবে যদি উক্ত অমুসলিম ঈমান আনে (ইসলাম গ্রহণ করে)। | yes de matrimonio El padre David C. Trosch de Life Enterprises Unlimited explica de manera general la ley y prácticas de la Sharia en su sitio web trosch.org. La Sharia establece que una mujer musulmana sólo puede casarse con un hombre musulmán. No puede casarse sin el permiso de su protector actual. Después de que la mujer está casada, su esposo se convierte en su nuevo protector. Mientras que los hombres musulmanes pueden tener varias esposas, la Sharia limita a la mujer a un marido. Una mujer que quiera divorciarse debe tener el consentimiento de su marido. Una vez que él da el consentimiento para el divorcio, la mujer debe pagarle la dote. Proceso jurídico
 
-### test_query896 · negative_test_query896_00006 · PARTIAL
+### test_query486 · negative_test_query486_00003 · PARTIAL
 
-Windows 196171 / 530184 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12199 passage 14
+Windows 191240 / 470866 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5569 passage 1
 
-Tautomers interconvert spontaneously among structural isomers
+Islam prohibits polyandry and conditions polygyny on fairness
 
 Evaluation | Training
 ---|---
-টটোমার হলো গাঠনিক সমাণু। এতে সহজেই আন্তঃরূপান্তর ঘটে যাতে দুই বা ততোধিক প্রজাতি H–X–Y=Z X=Y–Z–H. এর মতো ভারসাম্যে সহাবস্থান করে। গুরুত্বপূর্ণ উদাহরণ হ&#x27;ল কিটো-ইনোল টটোমারিজম এবং নিরপেক্ষর ও একটি অ্যামাইনো অ্যাসিড এর জুইটেরিয়নিক আকারের মধ্যে ভারসাম্য রক্ষা করে। | one chemical compound with the same composition and molecular weight. Generally, these are called isomers. Isomers usually have substantially different chemical properties, may be isolated and do not spontaneously convert to each other. A common example is glucose vs. fructose. The former is an aldehyde, the latter is a ketone. Their interconversion requires either enzymatic or acid-base catalysis. However, there are also tautomers, where isomerization occurs spontaneously, such that a pure substance cannot be isolated into its tautomers. A common example is glucose, which has open-chain and ring forms. One cannot manufacture pure open-chain glucose
+ইসলামী বিধান অনুযায়ী, একজন পুরুষ সকল স্ত্রীকে সমান অধিকার প্রদানের তার চাহিদা অনুসারে সর্বোচ্চ চারটি বিয়ে করতে পারে। আর সমান অধিকার দিতে অপারগ হলে শুধু একটি বিয়ে করার অনুমতি পাবে। মেয়েদের ক্ষেত্রে একাধিক বিয়ের অনুমতি নেই। ইসলামে একজন মুসলিম একজন অমুসলিমকে বিয়ে করতে পারবে যদি উক্ত অমুসলিম ঈমান আনে (ইসলাম গ্রহণ করে)। | ce of a woman having more than one husband, is not permitted. Based on verse 30:21 of Quran the ideal relationship is the comfort that a couple find in each other&#x27;s embrace: The polygyny that is allowed in the Koran is for special situations, however it advises monogamy if a man fears he can&#x27;t deal justly with them. This is based on verse 4:3 of Quran which says: There are strict requirements to marrying more than one woman, as the
 
-### test_query897 · negative_test_query897_00003 · PARTIAL
+### test_query486 · negative_test_query486_00006 · DIFFERENT
 
-Windows 196180 / 841675 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 2954 passage 14
+Windows 191243 / 1252957 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 12510 passage 0
 
-Goddess worship on Saturdays and Tuesdays
+Similar wedding customs across different cultural ceremonies
 
 Evaluation | Training
 ---|---
-দেবীর বিশেষপল্লীগত পূজা লক্ষ্য করা যায়। বর্তমানে কলেরা প্রসঙ্গ না থেকে প্রথাগত ও পারম্পরিক ভাবে পল্লীতে শনিবার বা মঙ্গলবার একত্র হয়ে পূজার আয়োজন করা হয়। | Ghaghar Burhi (ঘাঘর বুড়ি, घाघर बुढ़ी) is on the outskirts of Asansol city, by the side of the National Highway (Bypass) in West Bengal, India. It is a small shrine dedicated to Goddess Kali. Worship is held every Tuesday and Saturday. A country fair is held on 15 January every year. Animals are sacrificed as part of worship.
+বাইয়র : এই অনুষ্ঠানে বরপক্ষের লোকজন কনের বাড়িতে যায়। যা আগেই কথা বলে ঠিক করে রাখা হয়। এ অনুষ্ঠানে উপস্থিত বর-কনে সবার আশির্বাদ গ্রহণ করে। | res the bride&#x27;s family needs until the wedding date. The chores can vary from sweeping to helping the father in law with work in the ranch. The beginning of the celebration begins around six or seven in the morning when the groom&#x27;s family goes to the bride&#x27;s house. They bring 12 turkeys, pan de yema, chocolate, clayudas, and ingredients to make the traditional mole dish as offerings. Minutes later the groom and godparents arrive with a band. As soon as everyone is present at the bride&#x27;s house the godparents and parents, along with other relatives, provide their blessings for the couple. Once this aspect is completed everyone comes together at the catholic wedding ceremony. As everyone walks to the church the band plays. The groom and bride walk in front of the band to announce their wedding. Bands are an important component to the wedding as it brings life to the celebration of unity between a man and woman.
 
-### test_query9 · negative_test_query9_00000 · PARTIAL
+### test_query487 · negative_test_query487_00000 · PARTIAL
 
-Windows 185359 / 694883 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 715 passage 5
+Windows 191250 / 1324258 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 13604 passage 8
 
-Dutch land and sea borders and major cities
+Bengali regions in India and international diaspora overlap
 
 Evaluation | Training
 ---|---
-নেদারল্যান্ডস ১২টি প্রদেশ নিয়ে গঠিত। দেশটির সাথে পূর্বে জার্মানি ও দক্ষিণে বেলজিয়ামের স্থলসীমান্ত আছে। দেশটি উত্তর সাগরের উপকূলে অবস্থিত; পশ্চিমে বেলজিয়াম ও যুক্তরাজ্যের সাথে ও পূর্বে জার্মানির সাথে দেশটির সামুদ্রিক সীমান্ত আছে। নেদারল্যান্ডসের রাজধানী শহরের নাম আমস্টারডাম। এছাড়া রটারডাম, হেগ, উট্রেখট ও আইন্ডহোফেন চারটি বৃহৎ শহর। | The Netherlands ( ; Dutch: &quot;Nederland&quot; ] ; West Frisian: &quot;Nederlân&quot; ), also known informally as Holland, is a densely populated country in Western Europe, also incorporating three island territories in the Caribbean. It is the main constituent country of the Kingdom of the Netherlands. The European portion of the Netherlands borders Germany to the east, Belgium to the south, and the North Sea to the northwest, sharing maritime borders in the North Sea with Belgium, the United Kingdom, and Germany. The four largest cities in the Netherlands are Amsterdam, Rotterdam, The Hague and Utrecht. Amsterdam is the country&#x27;s capital, while The Hague holds the Dutch seat of parliament and government. The port of Rotterdam is the largest port in Europe and the world&#x27;s largest outside east Asia. Utrecht is a central node for road and railway communications, commerce, and cultural events.
+শ্চিমবঙ্গের জনসাধারণ এবং ত্রিপুরা, বিহার, উড়িষ্যা ও আসামের কয়েকটি অঞ্চলের মানুষের ভাষা বাংলা। এ ছাড়া যুক্তরাষ্ট্র ও যুক্তরাজ্যসহ বিশ্বের অনেক দেশে বাংলা ভাষাভাষী জনগণ রয়েছে। বর্তমানে পৃথিবীতে প্রায় ত্রিশ কোটি লোকের মুখের ভাষা বাংলা।ভাষা মানুষে-মানুষে যোগাযোগের প্রধানতম বাহন। ভাষার কতটুকু মানুষের কোন জন্মগত বৈশিষ্ট্য আর কতটুকু পরিবেশনির্ভর সে ব্যাপারে আধুনিক ভাষাবিজ্ঞানীদের মতভেদ আছে। তবে সবাই | Bengali is the official, national, and most widely spoken language of Bangladesh, with 98% of Bangladeshis using Bengali as their first language. It is the second-most widely spoken of the 22 scheduled languages of India, and is the official language of the states of West Bengal and Tripura and the Barak Valley region of the state of Assam. It is also the second official language of the Indian state of Jharkhand since September 2011. It is the most widely spoken language in the Andaman and Nicobar Islands in the Bay of Bengal, and is spoken by significant populations in other states including Bihar, Arunachal Pradesh, Delhi, Chhattisgarh, Meghalaya, Mizoram, Nagaland, Odisha and Uttarakhand. Bengali is also spoken by the Bengali diasporas (Bangladeshi diaspora and Indian Bengalis) in Europe, the United States, the Middle East and other countries.

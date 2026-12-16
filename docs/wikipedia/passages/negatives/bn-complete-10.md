@@ -2,1502 +2,1502 @@
 
 [Review summary](README.md)
 
-### test_query477 · negative_test_query477_00007 · PARTIAL
+### test_query1478 · negative_test_query1478_00006 · PARTIAL
 
-Windows 191095 / 453689 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4581 passage 1
+Windows 203005 / 580452 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15549 passage 11
 
-Grassy, usually oval field without prescribed dimensions
+Both recount capture, elephant hunting, discovery of the graveyard and release, while training adds the return and conclusion.
 
 Evaluation | Training
 ---|---
-ক্রিকেট মাঠ একটি বিশাল বিশাল বৃত্তাকার অথবা ডিম্বাকার ঘাসবহুল জমিনের উপর নির্মিত হয়। যদিও মাঠের আকারের বেলায় সুনির্দিষ্ট কোন নিয়ম নেই তবে এটির ব্যাস সাধারণত ৪৫০ ফুট (১৩৭ মি) থেকে ৫০০ ফুট (১৫০ মি) এর মধ্যে হয়ে থাকে। অধিকাংশ মাঠেই দড়ি দিয়ে মাঠের পরিসীমা ঘেরা দেয়া থাকে যা সীমানা নামে পরিচিত। | ings when they have accumulated enough runs, in the hope that they will have enough time left to dismiss the other team and thus avoid a draw, but risking a loss if the other team scores enough runs. Pitch, wickets and creases Playing surface Cricket is played on a grassy field. The Laws of Cricket do not specify the size or shape of the field, but it is often oval. In the centre
+) পেয়ে অনেক খুশি হন এবং সিন্দাবাদকে অঢেল উপহারসামগ্রী প্রদান করেন। ফিরতি পথে সিন্দাবাদ আবারও দুর্ঘটনার কবলে পড়ে এবং এবার একদল লোক তাকে বন্দি করে দাস হিসেবে বিক্রি করে দেয়। সিন্দাবাদের প্রভু তাকে তীর-ধনুক দিয়ে হাতি শিকারে পাঠায়। সেখান থেকে হাতিদের রাজা তাকে হাতিদের কবরস্থানে তুলে নিয়ে যায়৷ সিন্দাবাদ সেখান থেকে অনেক হাতির দাঁত নিয়ে এলে, তার প্রভু খুশি হলে সিন্দাবাদকে মুক্ত করে দেয়। সিন্দাবাদ অনেক হাতির | b is well pleased with the Caliph&#x27;s gifts (which include, among other things, the food tray of King Solomon) and showers Sinbad with his favour. On the return voyage the usual catastrophe strikes: Sinbad is captured and sold into slavery. His master sets him to shooting elephants with a bow and arrow, which he does until the king of the elephants carries him off to the elephants&#x27; graveyard. Sinbad&#x27;s master is so pleased with the huge quantities of ivory in the graveyard that he sets Sinbad free, and Sinbad returns to Baghdad, rich with ivory and gold. &quot;Here I went in to the Caliph and, after saluting him and kissing hands, informed him of all that had befallen me; whereupon he rejoiced in my safety and thanked Almighty Allah; and he made my story be written in letters of gold. I then entered my house and met my family and brethren: and such is the end of the history that happened to me during my seven voyages. Praise be to Allah, the One, the Creator, the Maker of all things in Heaven and Earth!&quot;. In some versions we return to the frame story, in which Sinbad the Porter may
 
-### test_query478 · negative_test_query478_00000 · PARTIAL
+### test_query1478 · negative_test_query1478_00006 · PARTIAL
 
-Windows 191096 / 456305 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4720 passage 14
+Windows 203004 / 580452 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15549 passage 11
 
-Luna 1 flyby, Luna 2 impact, Luna 3 photos
+Both describe Solomon&#x27;s tray and the pleased king, while training continues through capture, elephant ivory and the frame story.
 
 Evaluation | Training
 ---|---
-চাঁদই একমাত্র জ্যোতির্বৈজ্ঞানিক বস্তু যাতে মানুষ ভ্রমণ করেছে এবং যার পৃষ্ঠতলে মানুষ অবতরণ করেছে। প্রথম যে কৃত্রিম বস্তুটি পৃথিবীর অভিকর্ষ অতিক্রম করেছিল এবং চাঁদের কাছ দিয়ে উড়ে যেতে সক্ষম হয়েছিল তা হল সোভিয়েত ইউনিয়নের লুনা ১। লুনা ২ প্রথবারের মত চাঁদের পৃষ্ঠতলকে প্রভাবান্বিত করেছিল। চাঁদের দূরবর্তী যে অংশটা স্বাভাবিকভাবে লুকায়িত থাকে তার প্রথম সাধারণ ছবি তুলেছিল লুনা ৩। এই তিনটি ঘটনাই সোভিয়েত | acceleration of interest in exploration of the Moon. Once launchers had the necessary capabilities, these nations sent unmanned probes on both flyby and impact/lander missions. Spacecraft from the Soviet Union&#x27;s Luna program were the first to accomplish a number of goals: following three unnamed, failed missions in 1958, the first human-made object to escape Earth&#x27;s gravity and pass near the Moon was Luna 1; the first human-made object to impact the lunar surface was Luna 2, and the first photographs of the normally occluded far side of the Moon were made by Luna 3, all in 1959. The first spacecraft to perform a successful lunar soft landing was Luna 9 and the first unmanned vehicle to orbit the Moon was Luna 10, both in 1966. Rock and soil samples were brought back to Earth by three Luna sample return missions (Luna 16 in 1970, Luna 20 in 1972, and Luna 24 in 1976), which returned 0.3 kg total. Two pioneering robotic rovers landed on the Moon in 1970 and 1973 as a part of Soviet Lunokhod programme. United States missions The United States launched unmanned probes to develop
+লিফাকে তার সমুদ্র অভিযানে দুর্ভাগ্যের কথা জানায়। হারুনুর রশিদ তার কথা শুনে সমব্যথী হন এবং জানান “যার এমন দুর্ভাগ্য, তার কাছে আর যাত্রার কথা বলা উচিত নয়।” তবুও, খলিফার অনুরোধ রেখে সিন্দাবাদ এবার এক ভিন্ন উদ্দেশ্যে (কূটনৈতিক প্রয়োজনে) সমুদ্রে যাত্রা করে। সেরেনদ্বীপের রাজা খলিফার অসাধারণ উপহার (যার মধ্যে বাদশাহ সুলাইমানের খাবারপাত্রও ছিল) পেয়ে অনেক খুশি হন এবং সিন্দাবাদকে অঢেল উপহারসামগ্রী প্রদান করেন। | b is well pleased with the Caliph&#x27;s gifts (which include, among other things, the food tray of King Solomon) and showers Sinbad with his favour. On the return voyage the usual catastrophe strikes: Sinbad is captured and sold into slavery. His master sets him to shooting elephants with a bow and arrow, which he does until the king of the elephants carries him off to the elephants&#x27; graveyard. Sinbad&#x27;s master is so pleased with the huge quantities of ivory in the graveyard that he sets Sinbad free, and Sinbad returns to Baghdad, rich with ivory and gold. &quot;Here I went in to the Caliph and, after saluting him and kissing hands, informed him of all that had befallen me; whereupon he rejoiced in my safety and thanked Almighty Allah; and he made my story be written in letters of gold. I then entered my house and met my family and brethren: and such is the end of the history that happened to me during my seven voyages. Praise be to Allah, the One, the Creator, the Maker of all things in Heaven and Earth!&quot;. In some versions we return to the frame story, in which Sinbad the Porter may
 
-### test_query478 · negative_test_query478_00000 · PARTIAL
+### test_query1478 · negative_test_query1478_00006 · PARTIAL
 
-Windows 191097 / 456305 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4720 passage 14
+Windows 203004 / 580439 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15549 passage 4
 
-Soviet 1959 far-side photos and 1966 firsts
+Both describe Haroun al-Rashid and gifts between the courts, but the accounts largely cover different directions of travel.
 
 Evaluation | Training
 ---|---
-িত থাকে তার প্রথম সাধারণ ছবি তুলেছিল লুনা ৩। এই তিনটি ঘটনাই সোভিয়েত ইউনিয়নের পরিচালনায় ১৯৫৯ সালে সংঘটিত হয়। ১৯৬৬ সালে লুনা ৯ প্রথমবারের মত চন্দ্রপৃষ্ঠে অবতরণ করে এবং লুনা ১০ প্রথমবারের মতো চাঁদের কক্ষপথ পরিক্রমণ করতে সমর্থ হয়। যুক্তরাষ্ট্র এদিকে সোভিয়েত ইউনিয়নের সাথে পাল্লা দিতে অ্যাপোলো প্রকল্প শুরু করে। পরে ১৯৬৯ সালে, অ্যাপোলো-১১ অভিযান প্রথমবারের মতো চাঁদে মনুষ্যবাহী নভোযান অবতরণ করাতে সমর্থ হয়। | acceleration of interest in exploration of the Moon. Once launchers had the necessary capabilities, these nations sent unmanned probes on both flyby and impact/lander missions. Spacecraft from the Soviet Union&#x27;s Luna program were the first to accomplish a number of goals: following three unnamed, failed missions in 1958, the first human-made object to escape Earth&#x27;s gravity and pass near the Moon was Luna 1; the first human-made object to impact the lunar surface was Luna 2, and the first photographs of the normally occluded far side of the Moon were made by Luna 3, all in 1959. The first spacecraft to perform a successful lunar soft landing was Luna 9 and the first unmanned vehicle to orbit the Moon was Luna 10, both in 1966. Rock and soil samples were brought back to Earth by three Luna sample return missions (Luna 16 in 1970, Luna 20 in 1972, and Luna 24 in 1976), which returned 0.3 kg total. Two pioneering robotic rovers landed on the Moon in 1970 and 1973 as a part of Soviet Lunokhod programme. United States missions The United States launched unmanned probes to develop
+লিফাকে তার সমুদ্র অভিযানে দুর্ভাগ্যের কথা জানায়। হারুনুর রশিদ তার কথা শুনে সমব্যথী হন এবং জানান “যার এমন দুর্ভাগ্য, তার কাছে আর যাত্রার কথা বলা উচিত নয়।” তবুও, খলিফার অনুরোধ রেখে সিন্দাবাদ এবার এক ভিন্ন উদ্দেশ্যে (কূটনৈতিক প্রয়োজনে) সমুদ্রে যাত্রা করে। সেরেনদ্বীপের রাজা খলিফার অসাধারণ উপহার (যার মধ্যে বাদশাহ সুলাইমানের খাবারপাত্রও ছিল) পেয়ে অনেক খুশি হন এবং সিন্দাবাদকে অঢেল উপহারসামগ্রী প্রদান করেন। | a place whose inhabitants spend each night in boats off-shore, while their town is abandoned to man-eating apes. Yet through the apes Sinbad recoups his fortune, and so eventually finds a ship which takes him home once more to Baghdad. The Sixth Voyage of Sinbad the Sailor &quot;My soul yearned for travel and traffic&quot;. Sinbad is shipwrecked yet again, this time quite violently as his ship is dashed to pieces on tall cliffs. There is no food to be had anywhere, and Sinbad&#x27;s companions die of starvation until only he is left. He builds a raft and discovers a river running out of a cavern beneath the cliffs. The stream proves to be filled with precious stones and becomes apparent that the island&#x27;s streams flow with ambergris. He falls asleep as he journeys through the darkness and awakens in the city of the king of Serendib (Ceylon, Sri Lanka), &quot;diamonds are in its rivers and pearls are in its valleys&quot;. The king marvels at what Sinbad tells him of the great Haroun al-Rashid, and asks that he take a present back to Baghdad on his behalf, a cup carved from a single ruby, with other gifts
 
-### test_query478 · negative_test_query478_00000 · PARTIAL
+### test_query1478 · negative_test_query1478_00007 · PARTIAL
 
-Windows 191098 / 388231 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 383 passage 7
+Windows 203007 / 580453 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 15549 passage 11
 
-Apollo 11 first, six landings during 1969–1972
+Both describe alternate endings involving Sinbad the Porter, while training also touches on later cultural status.
 
 Evaluation | Training
 ---|---
-িযান প্রথমবারের মতো চাঁদে মনুষ্যবাহী নভোযান অবতরণ করাতে সমর্থ হয়। নিল আর্মস্ট্রং এবং বাজ অলড্রিন ছিলেন প্রথম মানুষ যাঁরা চাঁদে হেঁটেছেন । পরে আরও ১০ মানুষ কেবল চাঁদে হেঁটেছিল। ১৯৬৯ থেকে ১৯৭২ সালের মধ্যে ছয়টি নভোযান চন্দ্রপৃষ্ঠে অবতরণ করে। অ্যাপোলো অভিযানের পর জ্যোতির্বিজ্ঞানীরা চাঁদে মানুষ পাঠানোর সকল পরিকল্পনা ত্যাগ করে। ২০০৯ সালে প্রথম দিকে ভারত, চন্দ্রযান নামে একটি মহাকাশযান চাঁদে পাঠায়। কিন্তু | The United States&#x27; Apollo 11 was the first manned mission to land on the Moon, on 20 July 1969. There have been six manned U.S. landings (between 1969 and 1972) and numerous unmanned landings, with no soft landings happening from 22 August 1976 until 14 December 2013.
+কিছু কিছু বর্ণনায় গল্প আবার মূল সময়ে ফিরে যায়, যেখানে কুলি সিন্দাবাদ নাবিক সিন্দাবাদের কাছ থেকে সর্বশেষ উপহার গ্রহণ করে। আবার কিছু কিছু বর্ণনায় গল্পের শেষে কুলি সিন্দাবাদের উল্লেখ পাওয়া যায় না। | en voyages. Praise be to Allah, the One, the Creator, the Maker of all things in Heaven and Earth!&quot;. In some versions we return to the frame story, in which Sinbad the Porter may receive a final generous gift from Sinbad the Sailor. In other versions the story cycle ends here, and there is no further mention of Sinbad the Porter. Sinbad in popular culture Sinbad&#x27;s quasi-iconic status in Western culture has led to his
 
-### test_query478 · negative_test_query478_00000 · PARTIAL
+### test_query148 · negative_test_query148_00000 · PARTIAL
 
-Windows 191097 / 388233 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 383 passage 10
+Windows 187084 / 991408 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3873 passage 6
 
-Apollo 11 first crewed landing in 1969
+CPU electronics execute arithmetic logical and control operations
 
 Evaluation | Training
 ---|---
-িত থাকে তার প্রথম সাধারণ ছবি তুলেছিল লুনা ৩। এই তিনটি ঘটনাই সোভিয়েত ইউনিয়নের পরিচালনায় ১৯৫৯ সালে সংঘটিত হয়। ১৯৬৬ সালে লুনা ৯ প্রথমবারের মত চন্দ্রপৃষ্ঠে অবতরণ করে এবং লুনা ১০ প্রথমবারের মতো চাঁদের কক্ষপথ পরিক্রমণ করতে সমর্থ হয়। যুক্তরাষ্ট্র এদিকে সোভিয়েত ইউনিয়নের সাথে পাল্লা দিতে অ্যাপোলো প্রকল্প শুরু করে। পরে ১৯৬৯ সালে, অ্যাপোলো-১১ অভিযান প্রথমবারের মতো চাঁদে মনুষ্যবাহী নভোযান অবতরণ করাতে সমর্থ হয়। | The Moon was first reached in September 1959 by the Soviet Union&#x27;s Luna 2, an unmanned spacecraft. The United States&#x27; NASA Apollo program achieved the only manned lunar missions to date, beginning with the first manned orbital mission by Apollo 8 in 1968, and six manned landings between 1969 and 1972, with the first being Apollo 11 in July 1969. These missions returned lunar rocks which have been used to develop a geological understanding of the Moon&#x27;s origin, internal structure, and the Moon&#x27;s later history. Since the 1972 Apollo 17 mission the Moon has been visited only by unmanned spacecraft.
+মাইক্রোপ্রসেসর বা “অণুপ্রক্রিয়াজাতকারক” বলতে এক শ্রেণীর অতিক্ষুদ্র ইলেকট্রনীয় যন্ত্র বা যন্ত্রাংশকে বোঝায়, যেটি ডিজিটাল কম্পিউটার তথা ইলেকট্রনীয় পরিগণকযন্ত্রের কেন্দ্রীয় প্রক্রিয়াজাতকরণ অংশের কাজগুলি সম্পাদন করার জন্য প্রয়োজনীয় গাণিতিক, যুক্তিভিত্তিক ও নিয়ন্ত্রণমূলক ইলেকট্রনীয় বর্তনী ধারণ করে রাখে। এটি এক ধরনের সমন্বিত বর্তনী যা উচ্চতর ভাষাতে লিখিত প্রোগ্রাম তথা নির্দেশনাক্রম যান্ত্রিক | A central processing unit (CPU)—also called a central processor or main processor—is the most important processor in a given computer. Its electronic circuitry executes instructions of a computer program, such as arithmetic, logic, controlling, and input/output (I/O) operations. This role contrasts with that of external components, such as main memory and I/O circuitry, and specialized coprocessors such as graphics processing units (GPUs).
 
-### test_query478 · negative_test_query478_00000 · PARTIAL
+### test_query148 · negative_test_query148_00000 · PARTIAL
 
-Windows 191098 / 445213 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4138 passage 0
+Windows 187086 / 595388 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16602 passage 5
 
-First moonwalkers Armstrong and Aldrin, twelve across six missions
+Input data processed by CPU then sent to output
 
 Evaluation | Training
 ---|---
-িযান প্রথমবারের মতো চাঁদে মনুষ্যবাহী নভোযান অবতরণ করাতে সমর্থ হয়। নিল আর্মস্ট্রং এবং বাজ অলড্রিন ছিলেন প্রথম মানুষ যাঁরা চাঁদে হেঁটেছেন । পরে আরও ১০ মানুষ কেবল চাঁদে হেঁটেছিল। ১৯৬৯ থেকে ১৯৭২ সালের মধ্যে ছয়টি নভোযান চন্দ্রপৃষ্ঠে অবতরণ করে। অ্যাপোলো অভিযানের পর জ্যোতির্বিজ্ঞানীরা চাঁদে মানুষ পাঠানোর সকল পরিকল্পনা ত্যাগ করে। ২০০৯ সালে প্রথম দিকে ভারত, চন্দ্রযান নামে একটি মহাকাশযান চাঁদে পাঠায়। কিন্তু | an unmanned spacecraft around the Moon. On the next two missions docking maneuvers that were needed for the Moon landing were practiced and then finally the Moon landing was made on the Apollo 11 mission in July 1969. The first person to stand on the Moon was Neil Armstrong, who was followed by Buzz Aldrin, while Michael Collins orbited above. Five subsequent Apollo missions also landed astronauts on the Moon, the last in December 1972. Throughout these six Apollo spaceflights, twelve men walked on the Moon. These missions returned a wealth of scientific data and of lunar samples. Topics covered by experiments performed included soil mechanics, meteoroids, seismology, heat flow, lunar ranging, magnetic fields, and solar wind. The Moon landing marked the end of the space race; and as a gesture, Armstrong mentioned mankind when he stepped down on the Moon. Apollo set major milestones in human spaceflight. It stands alone in sending manned missions beyond low Earth orbit, and landing humans on another celestial body. Apollo 8 was the first manned spacecraft to orbit another
+াইক্রোপ্রসেসরে প্রবেশ করে, এবং মাইক্রোপ্রসেসরটি তথ্য-উপাত্তগুলিকে প্রদত্ত নির্দেশনাক্রম অনুযায়ী প্রক্রিয়াজাত করে ফলাফলগুলিকে তথ্য-উপাত্ত নির্গতকারী যন্ত্রাংশে (আউটপুট) প্রেরণ করে, যাতে সেগুলিকে মানুষের জন্য বোধগম্য রূপে প্রদর্শন (ডিসপ্লে) করা হয় বা মুদ্রণ (প্রিন্ট) করা হয়। | ni Computer &#42; Mainframe computer &#42; Super computer Input devices When unprocessed data is sent to the computer with the help of input devices, the data is processed and sent to output devices. The input devices may be hand-operated or automated. The act of processing is mainly regulated by the CPU. Some examples of hand-operated input devices are: &#42; Overlay keyboard &#42; Trackball &#42; Joystick &#42; Digital camera &#42; Microphone &#42; Touchscreen &#42; Digital video &#42; Image scanner &#42; Graphics tablet
 
-### test_query478 · negative_test_query478_00000 · PARTIAL
+### test_query148 · negative_test_query148_00000 · PARTIAL
 
-Windows 191096 / 1470614 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2364 passage 14
+Windows 187086 / 839209 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 808 passage 16
 
-Soviet Luna 1 first escaped Earth near Moon
+Processor follows instructions and peripherals handle data results
 
 Evaluation | Training
 ---|---
-চাঁদই একমাত্র জ্যোতির্বৈজ্ঞানিক বস্তু যাতে মানুষ ভ্রমণ করেছে এবং যার পৃষ্ঠতলে মানুষ অবতরণ করেছে। প্রথম যে কৃত্রিম বস্তুটি পৃথিবীর অভিকর্ষ অতিক্রম করেছিল এবং চাঁদের কাছ দিয়ে উড়ে যেতে সক্ষম হয়েছিল তা হল সোভিয়েত ইউনিয়নের লুনা ১। লুনা ২ প্রথবারের মত চাঁদের পৃষ্ঠতলকে প্রভাবান্বিত করেছিল। চাঁদের দূরবর্তী যে অংশটা স্বাভাবিকভাবে লুকায়িত থাকে তার প্রথম সাধারণ ছবি তুলেছিল লুনা ৩। এই তিনটি ঘটনাই সোভিয়েত | Luna 1, also known as Mechta ( , lit.: Dream), E-1 No.4 and First Lunar Rover, was the first spacecraft to reach the vicinity of Earth&#x27;s Moon, the first spacecraft to leave Earth&#x27;s orbit, and the first to be placed in heliocentric orbit. Intended as a Moon impactor, Luna 1 was launched as part of the Soviet Luna programme in 1959.
+াইক্রোপ্রসেসরে প্রবেশ করে, এবং মাইক্রোপ্রসেসরটি তথ্য-উপাত্তগুলিকে প্রদত্ত নির্দেশনাক্রম অনুযায়ী প্রক্রিয়াজাত করে ফলাফলগুলিকে তথ্য-উপাত্ত নির্গতকারী যন্ত্রাংশে (আউটপুট) প্রেরণ করে, যাতে সেগুলিকে মানুষের জন্য বোধগম্য রূপে প্রদর্শন (ডিসপ্লে) করা হয় বা মুদ্রণ (প্রিন্ট) করা হয়। | Conventionally, a computer consists of at least one processing element, typically a central processing unit (CPU), and some form of memory. The processing element carries out arithmetic and logic operations, and a sequencing and control unit can change the order of operations in response to stored information. Peripheral devices allow information to be retrieved from an external source, and the result of operations saved and retrieved.
 
-### test_query478 · negative_test_query478_00000 · PARTIAL
+### test_query148 · negative_test_query148_00000 · PARTIAL
 
-Windows 191098 / 388233 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 383 passage 10
+Windows 187084 / 830804 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 8768 passage 9
 
-1969 first crewed landing, six by 1972
+Microprocessor integrates CPU control and arithmetic logic circuitry
 
 Evaluation | Training
 ---|---
-িযান প্রথমবারের মতো চাঁদে মনুষ্যবাহী নভোযান অবতরণ করাতে সমর্থ হয়। নিল আর্মস্ট্রং এবং বাজ অলড্রিন ছিলেন প্রথম মানুষ যাঁরা চাঁদে হেঁটেছেন । পরে আরও ১০ মানুষ কেবল চাঁদে হেঁটেছিল। ১৯৬৯ থেকে ১৯৭২ সালের মধ্যে ছয়টি নভোযান চন্দ্রপৃষ্ঠে অবতরণ করে। অ্যাপোলো অভিযানের পর জ্যোতির্বিজ্ঞানীরা চাঁদে মানুষ পাঠানোর সকল পরিকল্পনা ত্যাগ করে। ২০০৯ সালে প্রথম দিকে ভারত, চন্দ্রযান নামে একটি মহাকাশযান চাঁদে পাঠায়। কিন্তু | The Moon was first reached in September 1959 by the Soviet Union&#x27;s Luna 2, an unmanned spacecraft. The United States&#x27; NASA Apollo program achieved the only manned lunar missions to date, beginning with the first manned orbital mission by Apollo 8 in 1968, and six manned landings between 1969 and 1972, with the first being Apollo 11 in July 1969. These missions returned lunar rocks which have been used to develop a geological understanding of the Moon&#x27;s origin, internal structure, and the Moon&#x27;s later history. Since the 1972 Apollo 17 mission the Moon has been visited only by unmanned spacecraft.
+মাইক্রোপ্রসেসর বা “অণুপ্রক্রিয়াজাতকারক” বলতে এক শ্রেণীর অতিক্ষুদ্র ইলেকট্রনীয় যন্ত্র বা যন্ত্রাংশকে বোঝায়, যেটি ডিজিটাল কম্পিউটার তথা ইলেকট্রনীয় পরিগণকযন্ত্রের কেন্দ্রীয় প্রক্রিয়াজাতকরণ অংশের কাজগুলি সম্পাদন করার জন্য প্রয়োজনীয় গাণিতিক, যুক্তিভিত্তিক ও নিয়ন্ত্রণমূলক ইলেকট্রনীয় বর্তনী ধারণ করে রাখে। এটি এক ধরনের সমন্বিত বর্তনী যা উচ্চতর ভাষাতে লিখিত প্রোগ্রাম তথা নির্দেশনাক্রম যান্ত্রিক | The control unit, ALU, and registers are collectively known as a central processing unit (CPU). Early CPUs were composed of many separate components but since the mid-1970s CPUs have typically been constructed on a single integrated circuit called a microprocessor.
 
-### test_query478 · negative_test_query478_00000 · PARTIAL
+### test_query148 · negative_test_query148_00000 · DIFFERENT
 
-Windows 191098 / 388228 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 383 passage 4
+Windows 187084 / 1343518 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 18422 passage 1
 
-Armstrong and Aldrin first of twelve across six landings
+Generic processor description without integrated circuit or operations
 
 Evaluation | Training
 ---|---
-িযান প্রথমবারের মতো চাঁদে মনুষ্যবাহী নভোযান অবতরণ করাতে সমর্থ হয়। নিল আর্মস্ট্রং এবং বাজ অলড্রিন ছিলেন প্রথম মানুষ যাঁরা চাঁদে হেঁটেছেন । পরে আরও ১০ মানুষ কেবল চাঁদে হেঁটেছিল। ১৯৬৯ থেকে ১৯৭২ সালের মধ্যে ছয়টি নভোযান চন্দ্রপৃষ্ঠে অবতরণ করে। অ্যাপোলো অভিযানের পর জ্যোতির্বিজ্ঞানীরা চাঁদে মানুষ পাঠানোর সকল পরিকল্পনা ত্যাগ করে। ২০০৯ সালে প্রথম দিকে ভারত, চন্দ্রযান নামে একটি মহাকাশযান চাঁদে পাঠায়। কিন্তু | A total of twelve men have landed on the Moon. This was accomplished with two US pilot - astronauts flying a Lunar Module on each of six NASA missions across a 41 - month period starting on 20 July 1969 UTC, with Neil Armstrong and Buzz Aldrin on Apollo 11, and ending on 14 December 1972 UTC with Gene Cernan and Jack Schmitt on Apollo 17. Cernan was the last to step off the lunar surface.
+মাইক্রোপ্রসেসর বা “অণুপ্রক্রিয়াজাতকারক” বলতে এক শ্রেণীর অতিক্ষুদ্র ইলেকট্রনীয় যন্ত্র বা যন্ত্রাংশকে বোঝায়, যেটি ডিজিটাল কম্পিউটার তথা ইলেকট্রনীয় পরিগণকযন্ত্রের কেন্দ্রীয় প্রক্রিয়াজাতকরণ অংশের কাজগুলি সম্পাদন করার জন্য প্রয়োজনীয় গাণিতিক, যুক্তিভিত্তিক ও নিয়ন্ত্রণমূলক ইলেকট্রনীয় বর্তনী ধারণ করে রাখে। এটি এক ধরনের সমন্বিত বর্তনী যা উচ্চতর ভাষাতে লিখিত প্রোগ্রাম তথা নির্দেশনাক্রম যান্ত্রিক | Qué es procesador – Definición, Significado y Concepto Cuando hablamos de procesador, delimitamos la posibilidad de recabar información del exterior y llegar a almacenarla de forma ordenada para uso del usuario en cualquier momento, por lo que debes tener en cuenta Qué es un procesado Definición, Significado y Concepto. El procesador ofrece funcionalidad al ordenador, es decir, le provee de herramienta para realizar el trabajo de una manera rápida o lenta según sea la capacidad del mismo y por lo tanto se requiere de un conocimiento avanzado para llegar a tener contacto directo con él. El procesador viene a ser el sistema central del ordenador, puesto que sin él no se tendría los comandos u órdenes que se requieren para establecer una actividad dentro de del mismo y no solo de estos aparatos, sino de muchos más como los móviles, Tablet, entre otros. Que Necesitas - Memoria interna. - Pantalla. - PC. - Intel. - AMD. - Importante elemento. - Trabajo o actividad. - Núcleos. - Caché. - Controlador. - Tarjeta gráfica o inalámbrica. Instrucciones El procesador es la
 
-### test_query478 · negative_test_query478_00001 · PARTIAL
+### test_query148 · negative_test_query148_00000 · PARTIAL
 
-Windows 191100 / 423908 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 188 passage 6
+Windows 187084 / 651417 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 3924 passage 5
 
-Moon orbits prograde, 27.32 and 29.53 days
+Processor executes instructions via arithmetic logic and control
 
 Evaluation | Training
 ---|---
-চাঁদের আবর্তনের পর্যায়কাল এবং তার কক্ষপথের পর্যায়কাল একই হওয়ায় আমরা পৃথিবী থেকে চাঁদের একই পৃষ্ঠ সবসময় দেখতে পাই। চাঁদ পৃথিবীকে প্রদক্ষিণ করতে ২৭ দিন ৭ ঘণ্টা ৪৩ মিনিট ১১ সেকেন্ড সময় নেয়। কিন্তু সমসাময়িক আবর্তনের ফলে পৃথিবীর পর্যবেক্ষকরা প্রায় ২৯.৫ দিন হিসেবে গণনা করে। একটি ঘণ্টা আবর্তনের পর্যায়কাল অর্ধেক ডিগ্রি দূরত্ব অতিক্রম করে। চাঁদ পৃথিবীকে যে অক্ষরেখায় পশ্চিম থেকে পূর্ব দিকে আবর্তন করছে, সে | The Moon orbits Earth in the prograde direction and completes one revolution relative to the stars in about 27.32 days (a sidereal month) and one revolution relative to the Sun in about 29.53 days (a synodic month). Earth and the Moon orbit about their barycenter (common center of mass), which lies about 4,600 km (2,900 mi) from Earth&#x27;s center (about 3 / 4 of the radius of Earth). On average, the distance to the Moon is about 385,000 km (239,000 mi) from Earth&#x27;s center, which corresponds to about 60 Earth radii.
+মাইক্রোপ্রসেসর বা “অণুপ্রক্রিয়াজাতকারক” বলতে এক শ্রেণীর অতিক্ষুদ্র ইলেকট্রনীয় যন্ত্র বা যন্ত্রাংশকে বোঝায়, যেটি ডিজিটাল কম্পিউটার তথা ইলেকট্রনীয় পরিগণকযন্ত্রের কেন্দ্রীয় প্রক্রিয়াজাতকরণ অংশের কাজগুলি সম্পাদন করার জন্য প্রয়োজনীয় গাণিতিক, যুক্তিভিত্তিক ও নিয়ন্ত্রণমূলক ইলেকট্রনীয় বর্তনী ধারণ করে রাখে। এটি এক ধরনের সমন্বিত বর্তনী যা উচ্চতর ভাষাতে লিখিত প্রোগ্রাম তথা নির্দেশনাক্রম যান্ত্রিক | Assistant: The processor, also known as the central processing unit (CPU), is the brain of a computer or electronic device. It is responsible for executing instructions and carrying out calculations. The processor is made up of several parts that work together to ensure the smooth functioning of the device. Firstly, the control unit oversees the entire operation of the processor. It retrieves and interprets instructions from memory and directs the ALU (Arithmetic logic unit) to perform calculations. The ALU performs the arithmetic and logical operations that the processor needs to carry out, such as addition, subtraction, and comparison. Secondly, the memory unit stores data and instructions that the CPU will need to access in order to execute programs. There are two types of memory included; cache memory and RAM. Cache memory is used for temporarily storing high-speed access to frequently used data and instructions, whereas RAM (Random Access Memory) stores the …
 
-### test_query478 · negative_test_query478_00001 · PARTIAL
+### test_query148 · negative_test_query148_00002 · PARTIAL
 
-Windows 191100 / 399949 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2009 passage 12
+Windows 187089 / 828905 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 7553 passage 5
 
-Lunar sidereal and synodic periods approximately match
+Affordable microprocessor made compact capable microcomputer practical
 
 Evaluation | Training
 ---|---
-চাঁদের আবর্তনের পর্যায়কাল এবং তার কক্ষপথের পর্যায়কাল একই হওয়ায় আমরা পৃথিবী থেকে চাঁদের একই পৃষ্ঠ সবসময় দেখতে পাই। চাঁদ পৃথিবীকে প্রদক্ষিণ করতে ২৭ দিন ৭ ঘণ্টা ৪৩ মিনিট ১১ সেকেন্ড সময় নেয়। কিন্তু সমসাময়িক আবর্তনের ফলে পৃথিবীর পর্যবেক্ষকরা প্রায় ২৯.৫ দিন হিসেবে গণনা করে। একটি ঘণ্টা আবর্তনের পর্যায়কাল অর্ধেক ডিগ্রি দূরত্ব অতিক্রম করে। চাঁদ পৃথিবীকে যে অক্ষরেখায় পশ্চিম থেকে পূর্ব দিকে আবর্তন করছে, সে | The Moon and Earth orbit a common barycenter every 27.32 days relative to the background stars. When combined with the Earth–Moon system&#x27;s common orbit around the Sun, the period of the synodic month, from new moon to new moon, is 29.53 days. Viewed from the celestial north pole, the motion of Earth, the Moon, and their axial rotations are all counterclockwise. Viewed from a vantage point above the north poles of both the Sun and Earth, Earth orbits in a counterclockwise direction about the Sun. The orbital and axial planes are not precisely aligned: Earth&#x27;s axis is tilted some 23.4 degrees from the perpendicular to the Earth–Sun plane (the ecliptic), and the Earth–Moon plane is tilted up to ±5.1 degrees against the Earth–Sun plane. Without this tilt, there would be an eclipse every two weeks, alternating between lunar eclipses and solar eclipses. The Hill sphere, or gravitational sphere of influence, of Earth is about in radius. This is the maximum distance at which the Earth&#x27;s gravitational influence is stronger than the more distant Sun and planets. Objects must
+স্বল্পমূল্যের মাইক্রোপ্রসেসর উদ্ভাবনের ফলে কম্পিউটার প্রকৌশলীরা &quot;মাইক্রোকম্পিউটার&quot; অর্থাৎ অণু-পরিগণকযন্ত্র (অতিক্ষুদ্র পরিগণকযন্ত্র) নির্মাণে সফল হন। এই কম্পিউটার ব্যবস্থাগুলি আকারে ছোট হলেও বিভিন্ন ব্যবসা, শিল্প, স্বাস্থ্যসেবা ও বৈজ্ঞানিক কাজের জন্য প্রয়োজনীয় গণন ক্ষমতার অধিকারী। বর্তমানে আধুনিক সমাজের বহুক্ষেত্রে মাইক্রোপ্রসেসর ব্যবহৃত হচ্ছে। গৃহস্থালি ও দৈনন্দিন বিভিন্ন ইলেকট্রনীয় যন্ত্রপাতি | The invention of the Intel 8080 microprocessor chip in April 1974 made practical the development of the (relatively) affordable mass - market microcomputer. In the USA this first appeared in early 1975 in the form of an unassembled kit, the Altair 8800; shortly afterward pre-assembled Altairs were offered. The sudden popularity of desktop computers happened because the 8080 CPU could represent and manipulate 256 discrete values in its 8 - bit registers. Thus the 7 - bit ASCII standard for the representation of alphanumeric data became feasible for the first time in a machine much smaller and less expensive than the furniture - size minicomputers, with their processors that occupied entire circuit boards. This new class of computer was practical for serious work because it could input, process, and output alphanumeric information. It also enabled sophisticated programs such as database managers and BASIC interpreters to become available to a larger market consisting of people possessing lesser technical skills.
 
-### test_query478 · negative_test_query478_00001 · PARTIAL
+### test_query148 · negative_test_query148_00003 · PARTIAL
 
-Windows 191100 / 449882 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4375 passage 5
+Windows 187091 / 387829 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 327 passage 0
 
-Tidally locked Moon always shows same face
+Intel 4004 and Garrett Central Air Data Computer
 
 Evaluation | Training
 ---|---
-চাঁদের আবর্তনের পর্যায়কাল এবং তার কক্ষপথের পর্যায়কাল একই হওয়ায় আমরা পৃথিবী থেকে চাঁদের একই পৃষ্ঠ সবসময় দেখতে পাই। চাঁদ পৃথিবীকে প্রদক্ষিণ করতে ২৭ দিন ৭ ঘণ্টা ৪৩ মিনিট ১১ সেকেন্ড সময় নেয়। কিন্তু সমসাময়িক আবর্তনের ফলে পৃথিবীর পর্যবেক্ষকরা প্রায় ২৯.৫ দিন হিসেবে গণনা করে। একটি ঘণ্টা আবর্তনের পর্যায়কাল অর্ধেক ডিগ্রি দূরত্ব অতিক্রম করে। চাঁদ পৃথিবীকে যে অক্ষরেখায় পশ্চিম থেকে পূর্ব দিকে আবর্তন করছে, সে | The lunar phase or phase of the moon is the shape of the illuminated (sunlit) portion of the Moon as seen by an observer on Earth. The lunar phases change cyclically as the Moon orbits the Earth, according to the changing positions of the Moon and Sun relative to the Earth. The Moon&#x27;s rotation is tidally locked by the Earth&#x27;s gravity, therefore the same lunar surface always faces Earth. This face is variously sunlit depending on the position of the Moon in its orbit. Therefore, the portion of this hemisphere that is visible to an observer on Earth can vary from about 100% (full moon) to 0% (new moon). The lunar terminator is the boundary between the illuminated and darkened hemispheres. Each of the four &quot;intermediate&quot; lunar phases (see below) is roughly seven days (~7.4 days) but this varies slightly due to the elliptical shape of the Moon&#x27;s orbit. Aside from some craters near the lunar poles such as Shoemaker, all parts of the Moon see around 14.77 days of sunlight, followed by 14.77 days of &quot;night&quot;. (The side of the Moon facing away from the Earth is sometimes called the &quot;dark
+১৯৬০এর দশকের শেষে ও ১৯৭০ এর দশকের শুরুর দিকের ৩টি প্রকল্প হতে মাইক্রোপ্রসেসরের সূচনা হয়। এগুলি হলো, ইন্টেলের ৪০০৪, টেক্সাস ইন্সট্রুমেন্টসের টিএমএসে ১০০০ এবং গ্যারেট এআইরিসার্চ এর সেন্ট্রাল এয়ার ডাটা কম্পিউটার। | By the late 1960s, designers were striving to integrate the central processing unit (CPU) functions of a computer onto a handful of MOS LSI chips, called microprocessor unit (MPU) chipsets. Building on an earlier Busicom design from 1969, Intel introduced the first commercial microprocessor, the 4 - bit Intel 4004, in 1971, followed by its 8 - bit microprocessor 8008 in 1972. In 1969, Lee Boysel, b 8 - bit arithmetic logic units (3800 / 3804) he designed earlier at Fairchild, created the Four - Phase Systems Inc. AL - 1, an 8 - bit CPU slice that was expandable to 32 - bits. In 1970, Steve Geller and Ray Holt of Garrett AiResearch designed the MP944 chipset to implement the F - 14A Central Air Data Computer on six metal-gate chips fabricated by AMI.
 
-### test_query478 · negative_test_query478_00002 · PARTIAL
+### test_query148 · negative_test_query148_00005 · PARTIAL
 
-Windows 191103 / 449889 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4375 passage 9
+Windows 187093 / 387829 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 327 passage 0
 
-Lunar orbit tilted about five degrees to ecliptic
+Intel four-bit 1971 and eight-bit 1972 processors
 
 Evaluation | Training
 ---|---
-সূর্য ও পৃথিবীর কক্ষপথের সাথে চাঁদ ও পৃথিবীর কক্ষপথ প্রায় ৫ ডিগ্রি হেলে থাকে। ফলে রাতের বেলাতেও সূর্যের আলো চাঁদে প্রতিফলিত হয়ে পৃথিবীতে আসে। | appen every month. Nor is it true that during every full moon, the Earth&#x27;s shadow falls on the Moon, causing a lunar eclipse. Solar and lunar eclipses are not observed every month because the plane of the Moon&#x27;s orbit around the Earth is tilted by about five degrees with respect to the plane of Earth&#x27;s orbit around the Sun (the plane of the ecliptic). Thus, when new and full moons occur, the Moon usually lies to the north or south of a direct line through the Earth and Sun. Although an eclipse can only occur
+১৯৭১ সালে ইন্টেল দ্বারা নির্মিত ৪-বিটের মাইক্রোপ্রসেসরগুলোকে ১ম প্রজন্মের মাইক্রোপ্রসেসর বলা হতো, যেগুলোর অস্তিত্ব ছিলো ১৯৭১-৭২ পর্যন্ত। এই মাইক্রোপ্রসেসরকে বিদায় জানাতে ইন্টেল ১৯৭২ সালে নিয়ে আসে ৮-বিটের এক উন্নত ও শক্তিশালী মাইক্রোপ্রসেসর যার নাম ছিলো ইন্টেল-৮০০৮, একে পরে পুনর্গঠন করে রুপ দেওয়া হয় ৮০৮৮ নামে। এগুলো ৮-বিটের ডাটা নিয়ে কাজ করতে পারে। ৮০০৮এর কিছু সমস্যাকে সমাধান করে ১৯৭৪ সালে ইন্টেল পরিচয় | By the late 1960s, designers were striving to integrate the central processing unit (CPU) functions of a computer onto a handful of MOS LSI chips, called microprocessor unit (MPU) chipsets. Building on an earlier Busicom design from 1969, Intel introduced the first commercial microprocessor, the 4 - bit Intel 4004, in 1971, followed by its 8 - bit microprocessor 8008 in 1972. In 1969, Lee Boysel, b 8 - bit arithmetic logic units (3800 / 3804) he designed earlier at Fairchild, created the Four - Phase Systems Inc. AL - 1, an 8 - bit CPU slice that was expandable to 32 - bits. In 1970, Steve Geller and Ray Holt of Garrett AiResearch designed the MP944 chipset to implement the F - 14A Central Air Data Computer on six metal-gate chips fabricated by AMI.
 
-### test_query478 · negative_test_query478_00002 · PARTIAL
+### test_query1480 · negative_test_query1480_00001 · PARTIAL
 
-Windows 191103 / 842980 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 4293 passage 19
+Windows 203019 / 545577 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 13172 passage 6
 
-Moonlight is sunlight reflected from lunar surface
+Both report tender meat from slow outdoor growth and the UK slaughter count, with different animal descriptions and extra US information.
 
 Evaluation | Training
 ---|---
-সূর্য ও পৃথিবীর কক্ষপথের সাথে চাঁদ ও পৃথিবীর কক্ষপথ প্রায় ৫ ডিগ্রি হেলে থাকে। ফলে রাতের বেলাতেও সূর্যের আলো চাঁদে প্রতিফলিত হয়ে পৃথিবীতে আসে। | Moonlight consists of mostly sunlight (with little earthlight) reflected from the parts of the Moon&#x27;s surface where the Sun&#x27;s light strikes.
+হেরফোর্ড বা অ্যাবেডিন অ্যাঙ্গাসের মত গবাদি পশুর সংখ্যা ১৭০০-এর দশকের শেষের দিকে এবং কয়েক হাজার কৃষক দ্বারা নিবন্ধিত গবাদিপশুর থেকে সংখ্যা বাড়িয়ে চলছে। মহিষ, যারা সারাবছর বাইরে বাস করে, এরা প্রাকৃতিক বাসস্থানে ধীরে ধীরে বৃদ্ধি পায়, পরিণামে একটি কোমল মাংস উৎপন্ন করে। যুক্তরাজ্যে বছরে প্রায় ২,২০০,০০০ গবাদিপশু গরুর মাংসের জন্য যবেহ করা হয়। | n Angus date back to the 1700s, and a handful of farmers continue to raise cattle sired by registered pedigree bulls. Bullocks, which live outdoors year-round, grow slowly as they would in their natural habitat, ultimately producing a distinctly tender meat. Around 2,200,000 cattle are slaughtered for beef each year in the United Kingdom. United States In the United States, cuts of beef for retail sale include various beefsteaks, as well as stew meat and hamburger meat. In the U.
 
-### test_query478 · negative_test_query478_00004 · PARTIAL
+### test_query1480 · negative_test_query1480_00005 · PARTIAL
 
-Windows 191105 / 549073 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13408 passage 11
+Windows 203023 / 545586 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13172 passage 12
 
-Lunar gravity gradient primarily generates Earth&#x27;s tides
+Both list steak cuts and tuna doneness, while training adds different country cuts and ways to serve steak.
 
 Evaluation | Training
 ---|---
-পৃথিবীর সাথে চাঁদের গভীর সম্পর্ক রয়েছে। জ্যোতির্বৈজ্ঞানিক দূরত্বের দিক থেকে চিন্তা করলে এরা একে-অপরের বেশ নিকটে অবস্থিত, আর তাই মহাকর্ষীয় আকর্ষণজনিত প্রভাবও বেশি। এই প্রভাবের প্রধানতম অবদান হচ্ছে জোয়ার-ভাটা। | ree of illumination) is given by \frac{1}{2}(1-\cos e), where e is the elongation (i.e. the angle between Moon, the observer (on Earth) and the Sun). Tidal effects The tides on Earth are mostly generated by the gradient in intensity of the Moon&#x27;s gravitational pull from one side of Earth to the other, the tidal forces. This forms two tidal bulges on Earth, which are most clearly seen in elevated sea level as ocean tides. Because Earth spins about 27 times faster than the Moon moves around it,
+মাংসের স্টেকগুলি সাধারণত অল্প সময়ের মধ্যে রান্না করা হয়, যেমন ভাজা মাংস দ্রুত সময়ের মধ্যে রান্না করা হয়, বিশেষ করে যখন গ্রিল করে ভাজা হয়। মাছের স্টেক, যেমন টুনা, বিভিন্ন তাপমাত্রায় রান্নার হতে পারে, যেমন বিরল এবং মাঝারি-বিরল পদ্ধতি। একটি স্টেক রান্না জন্য মাংস বিভিন্ন উপায়ে কাটা যেতে পারে - রিব আই স্টেক, গরুর মাংসের দাবনার স্টেক, টেন্ডারলাইন, র্যাম্প স্টেক, পোর্টারহাউজ এবং টি-হাড় স্টেক। | well-done are typically cooked throughout the entire cut of meat. For example, a beefsteak cooked well-done will not have any pinkness in the middle when sliced. Uncooked beef steak can be served raw, such as in steak tartare. Fish steaks are generally cooked for a short time, as the flesh cooks quickly, especially when grilled. Fish steaks, such as tuna, can also be cooked to various temperatures, such as rare and medium-rare. The different ways in which a steak dish could be cut are - rib eye, sirloin, tenderloin, rump, porterhouse and t-bone. Cuts of steak are quite dissimilar between countries owing to different methods of cutting up the carcass. The result is that a steak found in one country is not the same as in another, although the recipes may be the same, differing &quot;only in their sauces, butters or garnitures&quot;. Dining Steak has become a popular dish in many places around the world, cooked in domestic as well as professional kitchens, and is often a primary ingredient in a menu. It is used in small amounts in an hors d&#x27;oeuvre, in an entrée dish or more usually, in a
 
-### test_query478 · negative_test_query478_00004 · PARTIAL
+### test_query1480 · negative_test_query1480_00007 · PARTIAL
 
-Windows 191105 / 779307 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 11387 passage 7
+Windows 203025 / 545587 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 13172 passage 12
 
-Moon&#x27;s differential gravitational attraction causes ocean tides
+Both describe steak&#x27;s use on menus and serrated steak knives, with differing portion details and an extra breakfast reference.
 
 Evaluation | Training
 ---|---
-পৃথিবীর সাথে চাঁদের গভীর সম্পর্ক রয়েছে। জ্যোতির্বৈজ্ঞানিক দূরত্বের দিক থেকে চিন্তা করলে এরা একে-অপরের বেশ নিকটে অবস্থিত, আর তাই মহাকর্ষীয় আকর্ষণজনিত প্রভাবও বেশি। এই প্রভাবের প্রধানতম অবদান হচ্ছে জোয়ার-ভাটা। | The tidal force is a force that is the secondary effect of the force of gravity; it is responsible for the phenomenon of tides. It arises because the gravitational force exerted by one body on another is not constant across it: the nearest side is attracted more strongly than the farthest side. Thus, the tidal force is differential. Consider the gravitational attraction of the Moon on the oceans nearest to the Moon, the solid Earth and the oceans farthest from the Moon. There is a mutual attraction between the Moon and the solid Earth, which can be considered to act on its centre of mass. However, the near oceans are more strongly attracted and, especially since they are fluid, they approach the Moon slightly, causing a high tide. The far oceans are attracted less. The attraction on the far-side oceans could be expected to cause a low tide, but since the solid Earth is attracted (accelerated) more strongly towards the moon, there is a &quot;relative&quot; acceleration of those waters in the outwards direction. Viewing the Earth as a whole, we see that all its mass experiences a mutual
+স্টেক সারা বিশ্বে অনেক জায়গায় একটি জনপ্রিয় ডিশ হয়ে উঠেছে, গার্হস্থ্য রান্না কিংবা পেশাদার রান্না হিসাবে প্রায়ই একটি মেনুর প্রাথমিক উপাদান হয়ে উঠেছে। এটি সাধারণত একটি হর্সডিঅব্রে ডিশে অথবা অ্যান্ট্রে রান্নার সংগে বড় পরিমাণে ব্যবহৃত হয়। একটি স্টেক ছুরি একটি বিশেষ টুকরায় স্ট্যাক কাটতে সহজ করেছে। অন্যান্য ছুরির চেয়ে এটি তীক্ষ্ণ এবং এর করাত প্রান্ত রয়েছে। স্টেক এছাড়াও একটি গুরুত্বপূর্ণ ব্রেকফাস্ট | n domestic as well as professional kitchens, and is often a primary ingredient in a menu. It is used in small amounts in an hors d&#x27;oeuvre, in an entrée dish or more usually, in a larger amount as the main course. A steak knife is a specialized piece of cutlery to make cutting the steak easier. It is sharper than other knives and has a serrated edge. Steak has also been an
 
-### test_query478 · negative_test_query478_00005 · PARTIAL
+### test_query1480 · negative_test_query1480_00007 · PARTIAL
 
-Windows 191107 / 459316 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4884 passage 0
+Windows 203025 / 545590 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13172 passage 15
 
-Two tidal bulges rotate around Earth daily
+Both describe a serrated steak knife and steak for breakfast, while training adds doneness orders and historical examples.
 
 Evaluation | Training
 ---|---
-জোরে আকৃষ্ট হয়। কারণ এই মাটি জল অপেক্ষা চাঁদের বেশি নিকটবর্তী। ফলে সেখানকার জল মাটি থেকে দূরে সরে যায় অর্থাৎ ছাপিয়ে উঠে। এক্ষেত্রে ফুলে উঠার কাহিনীটিই ঘটে। পৃথিবী যে সময়ের মধ্যে নিজ অক্ষের চারদিকে একবার আবর্তন করে (এক দিনে) সে সময়ের মধ্যে পৃথিবীর যে-কোন অংশ একবার চাঁদের দিকে থাকে এবং একবার চাঁদের বিপরীত দিকে থাকে। এ কারণে পৃথিবীর যে-কোন স্থানে দুইবার জোয়ার এবং দুইবার ভাটা হয়। | one side of Earth to the other, the tidal forces. This forms two tidal bulges on Earth, which are most clearly seen in elevated sea level as ocean tides. Because Earth spins about 27 times faster than the Moon moves around it, the bulges are dragged along with Earth&#x27;s surface faster than the Moon moves, rotating around Earth once a day as it spins on its axis. The ocean tides are magnified by other effects: frictional coupling of water to Earth&#x27;s rotation through the ocean floors, the inertia of water&#x27;s movement, ocean basins that get shallower near land, and oscillations between different ocean basins. The tidal effect of the Sun on Earth&#x27;s oceans is almost half that of the Moon, and their gravitational interplay is responsible for spring and neap tides. Gravitational coupling between the Moon and the bulge nearest the Moon acts as a torque on Earth&#x27;s rotation, draining angular momentum and rotational kinetic energy from Earth&#x27;s spin. In turn, angular momentum is added to the Moon&#x27;s orbit in a process confusingly known as tidal acceleration, which lifts the Moon into a higher
+স্টেক সারা বিশ্বে অনেক জায়গায় একটি জনপ্রিয় ডিশ হয়ে উঠেছে, গার্হস্থ্য রান্না কিংবা পেশাদার রান্না হিসাবে প্রায়ই একটি মেনুর প্রাথমিক উপাদান হয়ে উঠেছে। এটি সাধারণত একটি হর্সডিঅব্রে ডিশে অথবা অ্যান্ট্রে রান্নার সংগে বড় পরিমাণে ব্যবহৃত হয়। একটি স্টেক ছুরি একটি বিশেষ টুকরায় স্ট্যাক কাটতে সহজ করেছে। অন্যান্য ছুরির চেয়ে এটি তীক্ষ্ণ এবং এর করাত প্রান্ত রয়েছে। স্টেক এছাড়াও একটি গুরুত্বপূর্ণ ব্রেকফাস্ট | more usually, in a larger amount as the main course. A steak knife is a specialized piece of cutlery to make cutting the steak easier. It is sharper than other knives and has a serrated edge. Steak has also been an important breakfast dish, especially for people undertaking hard outdoor work, such as farmers. When ordering steak at a restaurant, it is common practice to advise the chef or person taking orders of how you would like your steak cooked. The terms rare, medium-rare, medium, medium-well or well-done denote individual preferences. Print references to the word &quot;rare&quot; go back at least to the 17th century c. 1615.&quot;[&quot;implied in: G. Markham Eng. Hus-wife in Countrey Contentments ii. 54 To know when meate is rosted enough, for as too much rareness is vnwholsome, so too much drinesse is not nourishing. [at rareness n.2] 1776 G. Colman Spleen ii. 26 For which reason they leave the food without any juices at all. Without them, Sir, instead of beef or mutton, you might as well eat mahogany?. Eat your meat as rare as possible, Sir...&quot; Steak clubs Beefsteak Clubs were once part of
 
-### test_query478 · negative_test_query478_00005 · PARTIAL
+### test_query1481 · negative_test_query1481_00007 · PARTIAL
 
-Windows 191106 / 459316 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4884 passage 0
+Windows 203037 / 1600259 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 21615 passage 9
 
-Tidal gravity produces two bulges and lunar orbital change
+Both identify cave habitat and groundwater pollution as threats, while training lists several other threats.
 
 Evaluation | Training
 ---|---
-পৃথিবী-চন্দ্র সমাহারের অবিরত পরিবর্তন হচ্ছে। জোয়ার-ভাটার সাথে এর সম্পর্ক রয়েছে। চাঁদের আকর্ষণে চাঁদের দিকে অবস্থিত সমুদ্রের জল তার নিচের মাটি অপেক্ষা বেশি জোরে আকৃষ্ট হয়। এ কারণে চাঁদের দিকে অবস্থিত জল বেশি ফুলে উঠে। আবার পৃথিবীর যে অংশে অবস্থিত জল চাঁদের বিপরীত দিকে থাকে, সেদিকের সমুদ্রের নিচের মাটি তার উপরের জল অপেক্ষা চাঁদ কর্তৃক অধিক জোরে আকৃষ্ট হয়। কারণ এই মাটি জল অপেক্ষা চাঁদের বেশি নিকটবর্তী। ফলে | one side of Earth to the other, the tidal forces. This forms two tidal bulges on Earth, which are most clearly seen in elevated sea level as ocean tides. Because Earth spins about 27 times faster than the Moon moves around it, the bulges are dragged along with Earth&#x27;s surface faster than the Moon moves, rotating around Earth once a day as it spins on its axis. The ocean tides are magnified by other effects: frictional coupling of water to Earth&#x27;s rotation through the ocean floors, the inertia of water&#x27;s movement, ocean basins that get shallower near land, and oscillations between different ocean basins. The tidal effect of the Sun on Earth&#x27;s oceans is almost half that of the Moon, and their gravitational interplay is responsible for spring and neap tides. Gravitational coupling between the Moon and the bulge nearest the Moon acts as a torque on Earth&#x27;s rotation, draining angular momentum and rotational kinetic energy from Earth&#x27;s spin. In turn, angular momentum is added to the Moon&#x27;s orbit in a process confusingly known as tidal acceleration, which lifts the Moon into a higher
+গুহায় বসবাসের জন্য মানিয়ে চলার ক্ষেত্রে পরিবেষগত পরিবর্তনের কারণে ওমের অস্তিত্ব মারাত্মক হুমকির মুখে আছে। কার্স্ট অঞ্চলের পানি দূষণের ক্ষেত্রে খুবই নাজুক। | A number of threats to the survival of this species have been identified. Habitat degradation due to groundwater pollution from residential septic systems and concentrated animal feeding operations has been identified as the main threat. Additional threats include trampling by trespassers and explorers in the caves, low reproductive rate, specimen collection, predation, and flooding.
 
-### test_query478 · negative_test_query478_00005 · PARTIAL
+### test_query1482 · negative_test_query1482_00000 · PARTIAL
 
-Windows 191107 / 779308 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 11387 passage 7
+Windows 203038 / 1463981 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1573 passage 8
 
-Far ocean water accelerates relatively outward
+Both describe yakshas as nature spirits with variable dispositions across Hindu, Jain and Buddhist traditions, while supplying different examples.
 
 Evaluation | Training
 ---|---
-জোরে আকৃষ্ট হয়। কারণ এই মাটি জল অপেক্ষা চাঁদের বেশি নিকটবর্তী। ফলে সেখানকার জল মাটি থেকে দূরে সরে যায় অর্থাৎ ছাপিয়ে উঠে। এক্ষেত্রে ফুলে উঠার কাহিনীটিই ঘটে। পৃথিবী যে সময়ের মধ্যে নিজ অক্ষের চারদিকে একবার আবর্তন করে (এক দিনে) সে সময়ের মধ্যে পৃথিবীর যে-কোন অংশ একবার চাঁদের দিকে থাকে এবং একবার চাঁদের বিপরীত দিকে থাকে। এ কারণে পৃথিবীর যে-কোন স্থানে দুইবার জোয়ার এবং দুইবার ভাটা হয়। | trongly towards the moon, there is a &quot;relative&quot; acceleration of those waters in the outwards direction. Viewing the Earth as a whole, we see that all its mass experiences a mutual attraction with that of the Moon, but the near oceans more so than the far oceans, leading to a separation of the two.
+হিন্দু, জৈন, খাসা ও বৌদ্ধ গ্রন্থে, যক্ষের দ্বৈত ব্যক্তিত্ব রয়েছে। একদিকে, যক্ষ আক্রমণাত্মক প্রকৃতি-পরী হতে পারে, যা বন ও পাহাড়ের সাথে যুক্ত; তবে যক্ষের গাঢ় সংস্করণও রয়েছে, যা এক ধরনের ভূত যা প্রান্তর ও পথ-ঘাটে তাড়া করে এবং রাক্ষসদের মতোই ভ্রমণকারীদের গ্রাস করে। | The Yakshas (; ) are a broad class of nature-spirits, usually benevolent, but sometimes mischievous or capricious, connected with water, fertility, trees, the forest, treasure and wilderness. They appear in Hindu, Jain and Buddhist texts, as well as ancient and medieval era temples of South Asia and Southeast Asia as guardian deities. The feminine form of the word is or yakshini (; , Tamil: Iyakki, vul Isakki).
 
-### test_query478 · negative_test_query478_00005 · PARTIAL
+### test_query1482 · negative_test_query1482_00001 · PARTIAL
 
-Windows 191106 / 549073 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13408 passage 11
+Windows 203040 / 1463981 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1573 passage 8
 
-Differential lunar pull produces near and far bulges
+Both discuss yakshas as guardians associated with forests and treasure, while evaluation names archaeological figures and training gives religious contexts.
 
 Evaluation | Training
 ---|---
-পৃথিবী-চন্দ্র সমাহারের অবিরত পরিবর্তন হচ্ছে। জোয়ার-ভাটার সাথে এর সম্পর্ক রয়েছে। চাঁদের আকর্ষণে চাঁদের দিকে অবস্থিত সমুদ্রের জল তার নিচের মাটি অপেক্ষা বেশি জোরে আকৃষ্ট হয়। এ কারণে চাঁদের দিকে অবস্থিত জল বেশি ফুলে উঠে। আবার পৃথিবীর যে অংশে অবস্থিত জল চাঁদের বিপরীত দিকে থাকে, সেদিকের সমুদ্রের নিচের মাটি তার উপরের জল অপেক্ষা চাঁদ কর্তৃক অধিক জোরে আকৃষ্ট হয়। কারণ এই মাটি জল অপেক্ষা চাঁদের বেশি নিকটবর্তী। ফলে | ree of illumination) is given by \frac{1}{2}(1-\cos e), where e is the elongation (i.e. the angle between Moon, the observer (on Earth) and the Sun). Tidal effects The tides on Earth are mostly generated by the gradient in intensity of the Moon&#x27;s gravitational pull from one side of Earth to the other, the tidal forces. This forms two tidal bulges on Earth, which are most clearly seen in elevated sea level as ocean tides. Because Earth spins about 27 times faster than the Moon moves around it,
+তে, দুটি স্মারক যক্ষ পাটনা থেকে, বিদিশা থেকে এবং পারখাম থেকে, সেইসাথে বিদিশা থেকে যক্ষিণী পরিচিত। যক্ষরা মূলত বন ও গ্রামের তত্ত্বাবধায়ক দেবতা হতে পারে, এবং পরে তাদের পৃথিবীর এবং নীচে সমাহিত সম্পদের স্টুয়ার্ড দেবতা হিসাবে দেখা হয়েছিল। | The Yakshas (; ) are a broad class of nature-spirits, usually benevolent, but sometimes mischievous or capricious, connected with water, fertility, trees, the forest, treasure and wilderness. They appear in Hindu, Jain and Buddhist texts, as well as ancient and medieval era temples of South Asia and Southeast Asia as guardian deities. The feminine form of the word is or yakshini (; , Tamil: Iyakki, vul Isakki).
 
-### test_query478 · negative_test_query478_00005 · PARTIAL
+### test_query1482 · negative_test_query1482_00005 · PARTIAL
 
-Windows 191107 / 779307 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 11387 passage 7
+Windows 203045 / 1463981 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1573 passage 8
 
-Solid Earth pulled more strongly than far oceans
+Both describe yaksha and yakshini guardian roles and Jain associations, while evaluation adds detailed devotional iconography.
 
 Evaluation | Training
 ---|---
-জোরে আকৃষ্ট হয়। কারণ এই মাটি জল অপেক্ষা চাঁদের বেশি নিকটবর্তী। ফলে সেখানকার জল মাটি থেকে দূরে সরে যায় অর্থাৎ ছাপিয়ে উঠে। এক্ষেত্রে ফুলে উঠার কাহিনীটিই ঘটে। পৃথিবী যে সময়ের মধ্যে নিজ অক্ষের চারদিকে একবার আবর্তন করে (এক দিনে) সে সময়ের মধ্যে পৃথিবীর যে-কোন অংশ একবার চাঁদের দিকে থাকে এবং একবার চাঁদের বিপরীত দিকে থাকে। এ কারণে পৃথিবীর যে-কোন স্থানে দুইবার জোয়ার এবং দুইবার ভাটা হয়। | The tidal force is a force that is the secondary effect of the force of gravity; it is responsible for the phenomenon of tides. It arises because the gravitational force exerted by one body on another is not constant across it: the nearest side is attracted more strongly than the farthest side. Thus, the tidal force is differential. Consider the gravitational attraction of the Moon on the oceans nearest to the Moon, the solid Earth and the oceans farthest from the Moon. There is a mutual attraction between the Moon and the solid Earth, which can be considered to act on its centre of mass. However, the near oceans are more strongly attracted and, especially since they are fluid, they approach the Moon slightly, causing a high tide. The far oceans are attracted less. The attraction on the far-side oceans could be expected to cause a low tide, but since the solid Earth is attracted (accelerated) more strongly towards the moon, there is a &quot;relative&quot; acceleration of those waters in the outwards direction. Viewing the Earth as a whole, we see that all its mass experiences a mutual
+জৈনরা প্রধানত অরিহন্ত ও তীর্থঙ্করদের সাম্প্রদায়িক চিত্র বজায় রাখে, যারা অভ্যন্তরীণ আবেগকে জয় করেছে এবং মোক্ষ অর্জন করেছে। যক্ষ ও যক্ষিণী জিনদের ধর্মের চিত্রের চারপাশে জোড়ায় দেখা যায়, যা অভিভাবক দেবতা হিসেবে কাজ করে। যক্ষ সাধারণত জিনা চিত্রের ডানদিকে থাকে যখন যক্ষিণী বাম দিকে থাকে। তারা প্রধানত জিনের ভক্ত হিসাবে বিবেচিত হয় এবং তাদের অতিপ্রাকৃত ক্ষমতা রয়েছে। তারাও জাগতিক আত্মার মতোই জন্ম-মৃত্যুর | The Yakshas (; ) are a broad class of nature-spirits, usually benevolent, but sometimes mischievous or capricious, connected with water, fertility, trees, the forest, treasure and wilderness. They appear in Hindu, Jain and Buddhist texts, as well as ancient and medieval era temples of South Asia and Southeast Asia as guardian deities. The feminine form of the word is or yakshini (; , Tamil: Iyakki, vul Isakki).
 
-### test_query478 · negative_test_query478_00005 · PARTIAL
+### test_query1486 · negative_test_query1486_00002 · PARTIAL
 
-Windows 191106 / 616670 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 283 passage 15
+Windows 203086 / 1094337 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 569 passage 7
 
-Gravity varies across Earth and affects oceans
+Both describe fault and no-fault divorce, while evaluation compares countries and training adds legal examples and visitation.
 
 Evaluation | Training
 ---|---
-পৃথিবী-চন্দ্র সমাহারের অবিরত পরিবর্তন হচ্ছে। জোয়ার-ভাটার সাথে এর সম্পর্ক রয়েছে। চাঁদের আকর্ষণে চাঁদের দিকে অবস্থিত সমুদ্রের জল তার নিচের মাটি অপেক্ষা বেশি জোরে আকৃষ্ট হয়। এ কারণে চাঁদের দিকে অবস্থিত জল বেশি ফুলে উঠে। আবার পৃথিবীর যে অংশে অবস্থিত জল চাঁদের বিপরীত দিকে থাকে, সেদিকের সমুদ্রের নিচের মাটি তার উপরের জল অপেক্ষা চাঁদ কর্তৃক অধিক জোরে আকৃষ্ট হয়। কারণ এই মাটি জল অপেক্ষা চাঁদের বেশি নিকটবর্তী। ফলে | Assistant: V=0 How do tidal forces work? Tidal forces are caused by the gravitational pull of one object varying across the body of another, such as the Moon&#x27;s gravity affecting Earth&#x27;s oceans.
+তে, কিছু দেশে (যেমন সুইডেন, ফিনল্যান্ড, অস্ট্রেলিয়া, নিউজিল্যান্ড), বিবাহবিচ্ছেদ বিশুদ্ধভাবে কোন দোষ নয় ।এর মানে এটা কোন বিষয় নয় যে কোন দল বা দলগুলো আলাদা হতে চায়।বিবাহবিচ্ছেদের জন্য কাউকে দোষী প্রমাণ না করেই তারা তাদের স্বাধীন ইচ্ছায় আলাদা হতে পারে।অনেক বিচারব্যবস্থা নো ফল্ট ডিভোর্স এবং অ্যাট ফল্ট ডিভোর্স উভয়েরই বিকল্প অফার করে।এই ঘটনা, উদাহরণস্বরূপ, অনেক মার্কিন রাজ্যে ( বিচ্ছেদের জন্য ভিত্তি দেখুন | Any parent who believes they are on the losing end of the visitation rights can appeal to the court for modifications of the agreement. When a married couple seeks a divorce, there must be a reason for the marriage to be dissolved lawfully. This means they have to get the marriage legally divorced by the state. Otherwise, the couple will remain technically married to one another until one or both of them take action. The specific grounds for a divorce vary from state to state, but there are two different general types of divorce: fault and no fault. All states offer fault divorces, but the acceptable reasons may vary between them. These are divorces that are sought after because one partner has wronged the other. Common reasons for fault divorce include: - Drug addiction - Criminal conviction No fault divorces differ in that one partner does not have to egregiously harm or wrong the other in order for the court to consider granting one. Every state has a way for citizens to seek a no fault divorce. This kind of divorce covers couples who have agreed that their marriage is not
 
-### test_query478 · negative_test_query478_00006 · PARTIAL
+### test_query1486 · negative_test_query1486_00003 · PARTIAL
 
-Windows 191108 / 459316 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4884 passage 0
+Windows 203088 / 1094337 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 569 passage 7
 
-Weaker solar influence combines with Moon for spring tides
+Both distinguish fault and no-fault frameworks by jurisdiction, while evaluation details court considerations and training names grounds.
 
 Evaluation | Training
 ---|---
-তবে জোয়ার-ভাটার জন্য সূর্যের আকর্ষণও অনেকাংশে দায়ী। তবে অনেক দূরে থাকায় সূর্যের আকর্ষণ চাঁদের আকর্ষণের থেকে কম কার্যকর। সূর্য এবং চাঁদ যখন সমসূত্রে পৃথিবীর একই দিকে বা বিপরীত দিকে অবস্থান করে তখন উভয়ের আকর্ষণে সর্বাপেক্ষা উঁচু জোয়ার হয়, জোয়ারের জল বেশি ছাপিয়ে পড়ে। এই অবস্থাকে ভরা কাটাল বা উঁচু জোয়ার বলা হয়। আর পৃথিবীকে কেন্দ্র করে সূর্য এবং চাঁদের মধ্য কৌণিক দূরত্ব যখন এক সমকোণ পরিমাণ হয় তখন একের | one side of Earth to the other, the tidal forces. This forms two tidal bulges on Earth, which are most clearly seen in elevated sea level as ocean tides. Because Earth spins about 27 times faster than the Moon moves around it, the bulges are dragged along with Earth&#x27;s surface faster than the Moon moves, rotating around Earth once a day as it spins on its axis. The ocean tides are magnified by other effects: frictional coupling of water to Earth&#x27;s rotation through the ocean floors, the inertia of water&#x27;s movement, ocean basins that get shallower near land, and oscillations between different ocean basins. The tidal effect of the Sun on Earth&#x27;s oceans is almost half that of the Moon, and their gravitational interplay is responsible for spring and neap tides. Gravitational coupling between the Moon and the bulge nearest the Moon acts as a torque on Earth&#x27;s rotation, draining angular momentum and rotational kinetic energy from Earth&#x27;s spin. In turn, angular momentum is added to the Moon&#x27;s orbit in a process confusingly known as tidal acceleration, which lifts the Moon into a higher
+যদিও বিবাহবিচ্ছেদের আইন এখতিয়ারের মধ্যে পরিবর্তিত হয়, তবে বিবাহবিচ্ছেদের দুটি মৌলিক পদ্ধতি রয়েছে: দোষ ভিত্তিক এবং নো-ফল্ট ভিত্তিক।যাইহোক, এমনকি কিছু বিচারব্যবস্থায় যেখানে কোনও পক্ষকে তাদের অংশীদারের দোষ দাবি করার প্রয়োজন হয় না, একটি আদালত এখনও সম্পত্তি, ঋণ, হেফাজতের মূল্যায়ন, ভাগ করা যত্নের ব্যবস্থা এবং সমর্থন ভাগ করার সময় পক্ষগুলির আচরণ বিবেচনা করতে পারে।কিছু বিচারব্যবস্থায়, একজন পত্নীকে অন্য | Any parent who believes they are on the losing end of the visitation rights can appeal to the court for modifications of the agreement. When a married couple seeks a divorce, there must be a reason for the marriage to be dissolved lawfully. This means they have to get the marriage legally divorced by the state. Otherwise, the couple will remain technically married to one another until one or both of them take action. The specific grounds for a divorce vary from state to state, but there are two different general types of divorce: fault and no fault. All states offer fault divorces, but the acceptable reasons may vary between them. These are divorces that are sought after because one partner has wronged the other. Common reasons for fault divorce include: - Drug addiction - Criminal conviction No fault divorces differ in that one partner does not have to egregiously harm or wrong the other in order for the court to consider granting one. Every state has a way for citizens to seek a no fault divorce. This kind of divorce covers couples who have agreed that their marriage is not
 
-### test_query479 · negative_test_query479_00001 · PARTIAL
+### test_query149 · negative_test_query149_00000 · PARTIAL
 
-Windows 191113 / 1356387 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 21812 passage 6
+Windows 187098 / 1343445 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 18380 passage 12
 
-Arabic Allah cognate with Hebrew El and Elohim
+B2B constitutes eighty percent of electronic commerce
 
 Evaluation | Training
 ---|---
-যেহেতু আরবি এবং হিব্রু খুবই ঘনিষ্ঠ সম্পর্কযুক্ত সেমিটিক ভাষা, এটি বহুল প্রচলিত মতামত যে, আল্লাহ(আরবি শব্দমূল: ইলাহ) এবং বাইবেলে বর্ণিত ইলোহিম এর আদিশব্দ একই। ইহুদি ধর্মগ্রন্থে, ইলোহিম শব্দকে ঈশ্বরের (ইহুদি মতানুযায়ী যাকে ইয়াওহে বা জেহোবা&#x27;&#x27; বলা হয়) একটি বর্ণনামূলক নাম হিসেবে ব্যবহার করা হয়েছে। আবার একই সাথে শব্দটিকে সময়ের বিবর্তনে এক সময়ে পৌত্তলিকদের দেবতাদের ক্ষেত্রেও ব্যবহার করা হয়েছে। | Allah (; , , ) is the common Arabic word for God. In the English language, the word generally refers to God in Islam. The word is thought to be derived by contraction from al-ilāh, which means &quot;the god&quot;, and is linguistically related to the Aramaic words Elah and Syriac (ʼAlāhā) and the Hebrew word El (Elohim) for God.
+ব্যবসা-থেকে-ব্যবসা ইলেকট্রনিক কমার্স সম্পাদিত হয় একাধিক ব্যবসা প্রতিষ্ঠানের মধ্যে। ৮০ শতাংশের (৮০%) মত ইলেকট্রনিক কমার্স ব্যবসা-থেকে-ব্যবসা প্রকার এর অন্তর্ভুক্ত। | o, el llamado bussines to consumers B2C, la venta a los consumidores. Esto sólo representa el 20% del total de las transacciones electrónicas comerciales en Internet. El 80% son transacciones de empresa a empresa para relaciones comerciales entre las empresas y esto se está acentuando en estos momentos (B2B). Es decir, que el volumen crece y, por tanto, al crecer el volumen global, también crece el número de transacciones hacia los consumidores. El volumen que crece mucho más, en términos absolutos y relativos, es el de relación de empresa a empresa. ¿Qué está ocurriendo? Que casi todo el trabajo interior de empresa, de relación con los proveedores y de relación con los clientes se está haciendo por la red.
 
-### test_query479 · negative_test_query479_00001 · PARTIAL
+### test_query149 · negative_test_query149_00001 · PARTIAL
 
-Windows 191113 / 408671 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2341 passage 1
+Windows 187099 / 1449134 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 54447 passage 0
 
-Hebrew Elohim denotes God and plural gods
+B2C direct business-to-consumer electronic sales
 
 Evaluation | Training
 ---|---
-যেহেতু আরবি এবং হিব্রু খুবই ঘনিষ্ঠ সম্পর্কযুক্ত সেমিটিক ভাষা, এটি বহুল প্রচলিত মতামত যে, আল্লাহ(আরবি শব্দমূল: ইলাহ) এবং বাইবেলে বর্ণিত ইলোহিম এর আদিশব্দ একই। ইহুদি ধর্মগ্রন্থে, ইলোহিম শব্দকে ঈশ্বরের (ইহুদি মতানুযায়ী যাকে ইয়াওহে বা জেহোবা&#x27;&#x27; বলা হয়) একটি বর্ণনামূলক নাম হিসেবে ব্যবহার করা হয়েছে। আবার একই সাথে শব্দটিকে সময়ের বিবর্তনে এক সময়ে পৌত্তলিকদের দেবতাদের ক্ষেত্রেও ব্যবহার করা হয়েছে। | but it is not clear whether these &quot;el&quot;s refer to deity in general or to the god El in particular. Elohim A common name of God in the Hebrew Bible is Elohim (). Despite the -im ending common to many plural nouns in Hebrew, the word Elohim when referring to God is grammatically singular, and takes a singular verb in the Hebrew Bible. The word is identical to the usual plural of el meaning gods or magistrates, and is cognate to the lhm found in Ugaritic, where it is used for the pantheon of Canaanite gods, the children of El and conventionally vocalized as &quot;Elohim&quot; although the original Ugaritic vowels are unknown. When the Hebrew Bible uses elohim not in reference to God, it is plural (for example, Exodus 20:2). There are a few other such uses in Hebrew, for example Behemoth. In Modern Hebrew, the singular word ba&#x27;alim (&quot;owner&quot;, &quot;lord&quot;, or &quot;husband&quot;) looks plural, but likewise takes a singular verb. A number of scholars have traced the etymology to the Semitic root &#42;yl, &quot;to be first, powerful&quot;, despite some difficulties with this view. Elohim is thus the plural construct
+ব্যবসা-থেকে-গ্রাহক (B2C) ব্যবসা-থেকে-গ্রাহক ইলেকট্রনিক কমার্স সম্পাদিত হয় ব্যবসা প্রতিষ্ঠান ও গ্রাহকের মধ্যে। এই প্রকারে দ্বিতীয় সর্বাপেক্ষা বেশি ইলেকট্রনিক বাণিজ্য সম্পাদন হয়ে থাকে। | B2C (pronuncia-se bí-tchu-ci), é uma sigla em inglês que significa business to consumer, que em português pode ser traduzido como um tipo de relação comercial direta entre empresas (business) e consumidores (consumers). Nesse modelo, é bastante comum que as relações financeiras aconteçam na internet, ou seja, através de plataformas de e-commerce, ou seja, sites de venda. O modelo B2C envolve um produto ou serviço sendo vendido por uma empresa em troca de dinheiro do consumidor. O comprador do seu produto é o seu consumidor final, e não um intermediário como uma distribuidora, por exemplo. Como usar a expressão B2C: Exemplo 1 “A ideia do meu negócio é oferecer serviços online de aulas particulares em um formato B2C.” Exemplo 2 “Eu conheço bem o meu cliente final porque o meu negócio é B2C .”
 
-### test_query479 · negative_test_query479_00001 · PARTIAL
+### test_query1493 · negative_test_query1493_00003 · PARTIAL
 
-Windows 191113 / 402110 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2082 passage 11
+Windows 203170 / 1499070 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 6026 passage 2
 
-Elah related to Allah, used for multiple deities
+Both explain rupture and waves after stress exceeds a maximum, while training discusses slow earthquakes.
 
 Evaluation | Training
 ---|---
-যেহেতু আরবি এবং হিব্রু খুবই ঘনিষ্ঠ সম্পর্কযুক্ত সেমিটিক ভাষা, এটি বহুল প্রচলিত মতামত যে, আল্লাহ(আরবি শব্দমূল: ইলাহ) এবং বাইবেলে বর্ণিত ইলোহিম এর আদিশব্দ একই। ইহুদি ধর্মগ্রন্থে, ইলোহিম শব্দকে ঈশ্বরের (ইহুদি মতানুযায়ী যাকে ইয়াওহে বা জেহোবা&#x27;&#x27; বলা হয়) একটি বর্ণনামূলক নাম হিসেবে ব্যবহার করা হয়েছে। আবার একই সাথে শব্দটিকে সময়ের বিবর্তনে এক সময়ে পৌত্তলিকদের দেবতাদের ক্ষেত্রেও ব্যবহার করা হয়েছে। | maic.) Elah is used to describe both pagan gods and the Jews&#x27; God. The word &#x27;Elah - إله&#x27; is also an Arabic word which means god. The name is etymologically related to Allah الله used by Muslims . &#42; Elah-avahati, God of my fathers, (Daniel 2:23) &#42; Elah Elahin, God of gods (Daniel 2:47) &#42; Elah Yerushelem, God of Jerusalem (Ezra 7:19) &#42; Elah Yisrael, God of Israel (Ezra 5:1) &#42; Elah Shemaya, God of Heaven (Ezra 7:23) El Roi In the Book of Genesis, Hagar is said to call the name of Yahweh who spoke to her through his angel. In Hebrew, her phrase &quot;El Roi&quot; is taken as an epithet of God (&quot;God of Seeing&quot;) although the King James Version translates it as a statement: &quot;Thou God seest me.&quot; Elyon The name Elyon (Hebrew: עליון) occurs in combination with El, YHWH, Elohim and alone. It appears chiefly in poetic and later Biblical passages. The modern Hebrew adjective &quot;`Elyon&quot; means &quot;supreme&quot; (as in &quot;Supreme Court&quot;) or &quot;Most High&quot;. El Elyon has been traditionally translated into English as &#x27;
+চাপ বৃদ্ধি পায় এবং যখন একটি ভূ-চ্যুতির সহ্যক্ষমতার সর্বোচ্চ মানকে অতিক্রম করে, তখন ভূ-চ্যুতির বিদারণ ঘটে এবং কর্ষণ শক্তির সৃষ্টি হয় ভূকম্পন তরঙ্গ রূপে, যা ভূমিকম্পের জন্য দায়ী। | Earthquakes occur as a consequence of gradual stress increases in a region, and once it reaches the maximum stress that the rocks can withstand a rupture generates and the resulting earthquake motion is related to a drop in the shear stress of the system. Earthquakes generate seismic waves when the rupture in the system occurs, the seismic waves consist of different types of waves that are capable of moving through the Earth like ripples over water. The causes that lead to slow earthquakes have only been theoretically investigated, by the formation of longitudinal shear cracks that were analysed using mathematical models. The different distributions of initial stress, sliding frictional stress, and specific fracture energy are all taken into account. If the initial stress minus the sliding frictional stress (with respect to the initial crack) is low, and the specific fracture energy or the strength of the crustal material (relative to the amount of stress) is high then slow earthquakes will occur regularly. In other words, slow earthquakes are caused by a variety of stick-slip and
 
-### test_query479 · negative_test_query479_00004 · PARTIAL
+### test_query1493 · negative_test_query1493_00003 · PARTIAL
 
-Windows 191117 / 1356390 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 21812 passage 10
+Windows 203170 / 597691 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16768 passage 11
 
-Indonesian and Malaysian Christians use Allah for God
+Both explain stress accumulation, rupture and seismic waves, while training discusses asperities, heat and energy partition.
 
 Evaluation | Training
 ---|---
-মালয়েশিয়া ও ইন্দোনেশিয়ার খ্রিস্টানগণ মালয়েশীয় ও ইন্দোনেশীয় ভাষায় ঈশ্বরকে বোঝাতে &quot;আল্লাহ&quot; শব্দটি ব্যবহার করে (ভাষা দুটি মালয় ভাষার প্রমিত রূপ)। এই দুই ভাষায় প্রচলিত বাইবেল অনুবাদগুলোতে হিব্রু &quot;এলোহিম&quot; শব্দের অনুবাদ হিসেবে &quot;আল্লাহ&quot; শব্দটি ব্যবহৃত হয় (ইংরেজি বাইবেলে &quot;গড&quot; হিসেবে অনুবাদ করা হয়)। এই শব্দটি ষোড়শ শতাব্দীতে ফ্রান্সিস জেভিয়ারের প্রাথমিক অনুবাদ থেকে বিদ্যমান। ১৬৫০ সালে আলবার্ট কর্নেলিয়াস | The word Allah has been used by Arabic people of different religions since pre-Islamic times. The pre-Islamic Arabs worshipped a supreme deity whom they called Allah, alongside other lesser deities. Muhammad used the word Allah to indicate the Islamic conception of God. Allah has been used as a term for God by Muslims (both Arab and non-Arab), Judaeo-Arabic-speaking Jews, and Arab Christians after the term &quot;al-ilāh&quot; and &quot;Allah&quot; were used interchangeably in Classical Arabic by the majority of Arabs who had become Muslims. It is also often, albeit not exclusively, used in this way by Bábists, Baháʼís, Mandaeans, Indonesian and Maltese Christians, and Sephardi Jews, as well as by the Gagauz people. Similar usage by Christians and Sikhs in Peninsular Malaysia has recently led to political and legal controversies.
+চাপ বৃদ্ধি পায় এবং যখন একটি ভূ-চ্যুতির সহ্যক্ষমতার সর্বোচ্চ মানকে অতিক্রম করে, তখন ভূ-চ্যুতির বিদারণ ঘটে এবং কর্ষণ শক্তির সৃষ্টি হয় ভূকম্পন তরঙ্গ রূপে, যা ভূমিকম্পের জন্য দায়ী। | there are no irregularities or asperities along the fault surface that increase the frictional resistance. Most fault surfaces do have such asperities and this leads to a form of stick-slip behavior. Once the fault has locked, continued relative motion between the plates leads to increasing stress and therefore, stored strain energy in the volume around the fault surface. This continues until the stress has risen sufficiently to break through the asperity, suddenly allowing sliding over the locked portion of the fault, releasing the stored energy. This energy is released as a combination of radiated elastic strain seismic waves, frictional heating of the fault surface, and cracking of the rock, thus causing an earthquake. This process of gradual build-up of strain and stress punctuated by occasional sudden earthquake failure is referred to as the elastic-rebound theory. It is estimated that only 10 percent or less of an earthquake&#x27;s total energy is radiated as seismic energy. Most of the earthquake&#x27;s energy is used to power the earthquake fracture growth or is converted into heat
 
-### test_query480 · negative_test_query480_00000 · PARTIAL
+### test_query1496 · negative_test_query1496_00000 · PARTIAL
 
-Windows 191125 / 1392693 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 33210 passage 4
+Windows 203193 / 475214 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5844 passage 1
 
-Treponema transmission through sex, kissing and placenta
+Both give the six periods and diversification and move onto land, while training adds eon context and groups.
 
 Evaluation | Training
 ---|---
-Treponema Pellidum এ রোগের জীবাণু, ইহা যৌনসংগমের মাধ্যমে ছড়িয়ে পড়ে। যৌনসঙ্গমের দরুন যৌন অঙ্গের চামড়ায় সামান্য ক্ষত হলে ঐ স্থানে জীবাণু কর্তৃক আক্রান্ত হতে পারে। কারো কারো বংশে থাকলে তার সন্তানের হতে পারে।শরীরের যে কোন স্থানের ক্ষত জায়গা দিয়েও এই জীবাণু ঢুকে রোগ সৃষ্টি করে। চুম্বনের মাধ্যমে এ রোগ ছড়ায়। যে সকল পতিতা বা মহিলার মধ্যে এ জীবাণু আছে তাদের সাথে মুক্তভাবে সহবাস করলে এ রোগ হয়। সেবিকা, দাই, দন্ত চিকিৎসকের | 梅毒とは 昔から有名な性感染症（性病）のひとつに、梅毒があります。梅毒は「梅毒トレポネーマ」と呼ばれる病原体が原因で発症する病気です。治療は主にペニシリン等の抗生物質が使用されますが、ペニシリンができるまでは不治の病と考えられており、恐れられていました。現在では、早期治療することで完治します。梅毒は、感染者の粘膜または皮膚との接触で感染するため、性行為のみならず、性器に病変部がある人とのオーラルセックスや、キスなどでも感染することがあります。 また、梅毒の感染率は、１回の性行為で20%以上と考えられており、感染力が高いという特徴があります。妊娠中に感染すると、胎盤を通じて胎児に感染し、先天性梅毒を発症する可能性があります。コンドームの着用で感染は予防できますが、性器以外に病変部が見られる場合には、コンドームの着用だけでは感染を防げ
+প্যালিওজোয়িক পৃথিবীর ইতিহাসে এমন একটা সময় ছিল যখন জটিল জীবনের রূপ উদ্ভূত হয়েছিল যারা স্থলে প্রথম অক্সিজেনের মাধ্যমে শ্বাস নিয়েছিল এবং তখন পৃথিবীতে বিদ্যমান সকল অগ্রবর্তী জীবগণ বৈচিত্র্যপূর্ণ হতে থাকে। প্যালিওজোয়িক মহাযুগে ছয়টি যুগ রয়েছে: ক্যাম্ব্রিয়ান, অর্ডোভিশিয়ান, সিলুরিয়ান, ডেভোনিয়ান, কার্বনিফেরাস এবং পার্মিয়ান। | The Paleozoic (or Palaeozoic) Era (; from the Greek palaios (παλαιός), &quot;old&quot; and zoe (ζωή), &quot;life&quot;, meaning &quot;ancient life&quot;) is the earliest of three geologic eras of the Phanerozoic Eon, spanning from . It is the longest of the Phanerozoic eras, and is subdivided into six geologic periods (from oldest to youngest): the Cambrian, Ordovician, Silurian, Devonian, Carboniferous, and Permian. The Paleozoic comes after the Neoproterozoic Era of the Proterozoic Eon, and is followed by the Mesozoic Era. The Paleozoic was a time of dramatic geological, climatic, and evolutionary change. The Cambrian Period witnessed the most rapid and widespread diversification of life in Earth&#x27;s history, known as the Cambrian explosion, in which most modern phyla first appeared. Fish, arthropods, amphibians, anapsida, synapsida, euryapsida and diapsida all evolved during the Paleozoic. Life began in the ocean but eventually transitioned onto land, and by the
 
-### test_query480 · negative_test_query480_00000 · PARTIAL
+### test_query1496 · negative_test_query1496_00000 · PARTIAL
 
-Windows 191126 / 1067875 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 9368 passage 10
+Windows 203193 / 385309 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 41 passage 14
 
-Sexual, blood and maternal routes of infection
+Both give the same six periods, while evaluation discusses life on land and training gives geological dates and continents.
 
 Evaluation | Training
 ---|---
-াদের সাথে মুক্তভাবে সহবাস করলে এ রোগ হয়। সেবিকা, দাই, দন্ত চিকিৎসকের হাতের আঙ্গুলের দ্বারাও এ রোগ হয়ে থাকে। রক্ত আদান প্রদানের মাধ্যমে এ রোগ হয়ে থাকে। আক্রান্ত মায়ের গর্ভের শিশুর ও এ রোগ হয়ে থাকে। | ações sexuais (oral, anal e vaginal) é o método mais eficaz para a redução do risco de transmissão das DSTs, em especial do vírus da AIDS, o HIV. Outra forma de infecção pode ocorrer pela transfusão de sangue contaminado ou pelo compartilhamento de seringas e agulhas, principalmente no uso de drogas injetáveis. A AIDS e a sífilis também podem ser transmitidas da mãe infectada, sem tratamento, para o bebê durante a gravidez, o parto. E, no caso da AIDS, também na amamentação. O tratamento das DSTs melhora a qualidade de vida do paciente e o seu controle não se dá somente com o tratamento de quem busca ajuda nos serviços de saúde. Para interromper a transmissão dessas doenças e evitar a reinfecção, é fundamental que os parceiros sejam testados e tratados com orientações de um profissional de saúde.
+প্যালিওজোয়িক পৃথিবীর ইতিহাসে এমন একটা সময় ছিল যখন জটিল জীবনের রূপ উদ্ভূত হয়েছিল যারা স্থলে প্রথম অক্সিজেনের মাধ্যমে শ্বাস নিয়েছিল এবং তখন পৃথিবীতে বিদ্যমান সকল অগ্রবর্তী জীবগণ বৈচিত্র্যপূর্ণ হতে থাকে। প্যালিওজোয়িক মহাযুগে ছয়টি যুগ রয়েছে: ক্যাম্ব্রিয়ান, অর্ডোভিশিয়ান, সিলুরিয়ান, ডেভোনিয়ান, কার্বনিফেরাস এবং পার্মিয়ান। | The Paleozoic spanned from roughly 541 to 252 million years ago (Ma) and is subdivided into six geologic periods; from oldest to youngest they are the Cambrian, Ordovician, Silurian, Devonian, Carboniferous and Permian. Geologically, the Paleozoic starts shortly after the breakup of a supercontinent called Pannotia and at the end of a global ice age. Throughout the early Paleozoic, the Earth&#x27;s landmass was broken up into a substantial number of relatively small continents. Toward the end of the era the continents gathered together into a supercontinent called Pangaea, which included most of the Earth&#x27;s land area.
 
-### test_query480 · negative_test_query480_00000 · PARTIAL
+### test_query1496 · negative_test_query1496_00001 · PARTIAL
 
-Windows 191125 / 1019893 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 5724 passage 2
+Windows 203194 / 1341451 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 17826 passage 2
 
-Syphilis spreads sexually and from mother to child
+Both put the Cambrian first in the Paleozoic, while dating differs slightly and evaluation describes rapid diversification.
 
 Evaluation | Training
 ---|---
-Treponema Pellidum এ রোগের জীবাণু, ইহা যৌনসংগমের মাধ্যমে ছড়িয়ে পড়ে। যৌনসঙ্গমের দরুন যৌন অঙ্গের চামড়ায় সামান্য ক্ষত হলে ঐ স্থানে জীবাণু কর্তৃক আক্রান্ত হতে পারে। কারো কারো বংশে থাকলে তার সন্তানের হতে পারে।শরীরের যে কোন স্থানের ক্ষত জায়গা দিয়েও এই জীবাণু ঢুকে রোগ সৃষ্টি করে। চুম্বনের মাধ্যমে এ রোগ ছড়ায়। যে সকল পতিতা বা মহিলার মধ্যে এ জীবাণু আছে তাদের সাথে মুক্তভাবে সহবাস করলে এ রোগ হয়। সেবিকা, দাই, দন্ত চিকিৎসকের | here were nearly 75,000 new syphilis infections reported – a 17.7% increase over 2014. Syphilis is a bacterial infection that is primarily spread through sexual contact, but the disease can also be transmitted from mother to child during pregnancy. Any sexually active person can acquire syphilis, but men who have sex with men (MSM) and women of childbearing age are especially impacted. While treatable, syphilis infections that remain undiagnosed or untreated can cause neurological damage including permanent blindness and dementia, fetal death or developmental delays, and skin sores that can increase the risk of transmitting and acquiring HIV infection.
+ক্যাম্ব্রিয়ান প্যালিওজোয়িক মহাযুগের অন্তর্গত প্রথম যুগ এবং ব্যাপ্তিকাল হল ৫৪.১ কোটি বছর পূর্ব হতে ৪৮.৫ কোটি বছর পূর্ব পর্যন্ত। ক্যাম্ব্রিয়ান যুগ বিবর্তনের ক্ষেত্রে ব্যাপক বৃদ্ধির চিহ্ন রেখে গেছে যা ক্যাম্ব্রিয়ান বিস্ফোরণ ঘটনা নামে পরিচিত এবং এই সময় পৃথিবীর ইতিহাসে কোন একটি যুগে সর্বোচ্চ সংখ্যায় জীব উদ্ভূত হয়। শৈবালের মত উদ্ভিদ সৃষ্টি হয় এবং এই যুগে সর্বত্র প্রাধান্য বিস্তারকারী প্রাণী ছিল | The Cambrian Period ( ; sometimes symbolized Ꞓ) is the first geological period of the Paleozoic Era, and of the Phanerozoic Eon. The Cambrian lasted 53.4 million years from the end of the preceding Ediacaran Period 538.8 million years ago (mya) to the beginning of the Ordovician Period mya. Its subdivisions, and its base, are somewhat in flux.
 
-### test_query480 · negative_test_query480_00002 · PARTIAL
+### test_query1496 · negative_test_query1496_00001 · PARTIAL
 
-Windows 191129 / 1107161 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 1731 passage 10
+Windows 203195 / 475216 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5844 passage 2
 
-Secondary syphilis timing, spread, fever and headaches
+Both mention Cambrian algae and trilobites and formation of Gondwana, while naming different breakup supercontinents.
 
 Evaluation | Training
 ---|---
-২য় অবস্থা, প্রাথমিক ক্ষত প্রকাশের ২/৩ বা ৪ মাসের পর ২য় অবস্থা শুরু হয়। দুর্বল রোগীর ক্ষেত্রে অল্প দিনে এবং বলবান রোগীর ক্ষেত্রে দেরীতে প্রকাশ পায়। এ অবস্থায় রোগীদের নানা রকম রোগ হয়। চর্ম শ্লৈষ্মিক ঝিল্লী, চক্ষু, স্নায়ুমন্ডলী এবং দেহের অন্যান্য অংশে এ রোগের জীবাণু সঞ্চিত হয়। এ সময় রোগীর সামান্য জ্বর, গলায় ব্যথা, নিস্তেজ ভাব, হাত ও পায়ে বেদনা, রক্তসল্পতা, শিরঃপীড়া ও ওজন হ্রাস পায়। চর্মে যে সমস্ত পিড়কা | Des semaines ou des mois après l’infection primaire, environ un quart des patients non traités peuvent développer une syphilis secondaire. La syphilis secondaire commence 4 à 10 semaines après l’apparition du cancer. La bactérie se propage dans tout l’organisme, provoquant des symptômes généraux, tels qu’ un malaise, une fièvre, une perte d’appétit, des nausées, des maux de tête, une fatigue, des blessures et plaies rougeâtres qui ne grattent pas les paumes des mains et la plante des pieds et d’autres parties du corps. Il est fréquent que les symptômes soient confondus avec ceux d’autres maladies, ce qui rend le diagnostic difficile. D’autres symptômes peuvent apparaître dans la syphilis secondaire, notamment des douleurs musculaires, la perte des cheveux et des sourcils, des modifications de l’intestin, du foie, des reins et même du SNC (système nerveux central). – Symptômes de la phase latente : La syphilis latente est la prochaine étape de l’infection, dans laquelle la bactérie continue à se développer dans le corps. La plupart des
+ভিদ সৃষ্টি হয় এবং এই যুগে সর্বত্র প্রাধান্য বিস্তারকারী প্রাণী ছিল ট্রাইলোবাইটের মত সাঁজোয়াযুক্ত আর্থোপোড। প্রায় সকল সামুদ্রিক পর্বের প্রাণী এই যুগে সৃষ্টি হয়েছিল। এই সময় সুপারমহাদেশ প্যানোটিয়া ভাঙতে শুরু করে এবং যার বেশির ভাগ অংশ পরবর্তীতে সংযুক্ত হয়ে গন্ডোয়ানা মহাদেশ সৃষ্টি করেছিল। | e period. Creatures like algae evolve, but most of the water is populated by armored arthropods, like trilobites. Almost all marine phyla evolved in this period. During this time, the supercontinent Rodinia begins to break up, most of which becomes the supercontinent Gondwana. Ordovician The Ordovician spans from 485 million years to 443
 
-### test_query480 · negative_test_query480_00004 · PARTIAL
+### test_query1496 · negative_test_query1496_00001 · PARTIAL
 
-Windows 191134 / 1107161 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 1731 passage 10
+Windows 203195 / 475215 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5844 passage 2
 
-Secondary syphilis timing, fever, headache, palm and sole rash
+Both describe Cambrian algae, trilobites, marine phyla and Gondwana, while training develops other geological periods.
 
 Evaluation | Training
 ---|---
-২য় অবস্থা সাধারণত প্রাথমিক Chancre এর ৬-৮ সপ্তাহ পর শুরু হয়। সেক্ষেত্রে সাধারণ রোগ সমূহ যেমন-মাথাব্যথা সঙ্গে সামান্য জ্বর থাকে এবং অসস্তি বোধ হয়। সাধারণত ৪টি মৌলিক চিহ্ন দেখা যায়- Syphilistic Rash, সমস্ত শরীর হাত ও পায়ের তালু। এটা সাধারণত ফুসকুড়ির মত হয়। অনেক সময় ফুসকুড়িতে জল হয়। Condylomata Lata, আর্দ্র জায়গায় ফুসকুড়ি ওঠে। সাধারণত মলদ্বারের পাশে। Generalized Lymphadenopathy, সাধারণত লসিকা গ্রন্থি ফুলে যাবে। Mucous Patches, মুখ, গলা ও যৌনাঙ্গের | Des semaines ou des mois après l’infection primaire, environ un quart des patients non traités peuvent développer une syphilis secondaire. La syphilis secondaire commence 4 à 10 semaines après l’apparition du cancer. La bactérie se propage dans tout l’organisme, provoquant des symptômes généraux, tels qu’ un malaise, une fièvre, une perte d’appétit, des nausées, des maux de tête, une fatigue, des blessures et plaies rougeâtres qui ne grattent pas les paumes des mains et la plante des pieds et d’autres parties du corps. Il est fréquent que les symptômes soient confondus avec ceux d’autres maladies, ce qui rend le diagnostic difficile. D’autres symptômes peuvent apparaître dans la syphilis secondaire, notamment des douleurs musculaires, la perte des cheveux et des sourcils, des modifications de l’intestin, du foie, des reins et même du SNC (système nerveux central). – Symptômes de la phase latente : La syphilis latente est la prochaine étape de l’infection, dans laquelle la bactérie continue à se développer dans le corps. La plupart des
+ভিদ সৃষ্টি হয় এবং এই যুগে সর্বত্র প্রাধান্য বিস্তারকারী প্রাণী ছিল ট্রাইলোবাইটের মত সাঁজোয়াযুক্ত আর্থোপোড। প্রায় সকল সামুদ্রিক পর্বের প্রাণী এই যুগে সৃষ্টি হয়েছিল। এই সময় সুপারমহাদেশ প্যানোটিয়া ভাঙতে শুরু করে এবং যার বেশির ভাগ অংশ পরবর্তীতে সংযুক্ত হয়ে গন্ডোয়ানা মহাদেশ সৃষ্টি করেছিল। | During the early Paleozoic, the huge continent Gondwanaland had either formed or was forming. By mid-Paleozoic, the collision of North America and Europe produced the Acadian-Caledonian uplifts, and a subduction plate uplifted eastern Australia. By the late Paleozoic, continental collisions formed the supercontinent Pangaea and resulted in some of the great mountain chains, including the Appalachians, Urals, and mountains of Tasmania. Periods of the Paleozoic There are six periods in the Paleozoic era: the Cambrian, the Ordovician, the Silurian, the Devonian, the Carboniferous and the Permian. Cambrian The Cambrian spans from 541 million years to 485 million years ago and is the first period of the Paleozoic and of the Phanerozoic Eon. The Cambrian sparks a boom in evolution in an event known as the Cambrian Explosion in which the largest number of creatures evolve in the history of Earth during one period. Creatures like algae evolve, but most of the water is populated by armored arthropods, like trilobites. Almost all marine phyla evolved in this period. During this time,
 
-### test_query480 · negative_test_query480_00007 · DIFFERENT
+### test_query1496 · negative_test_query1496_00001 · PARTIAL
 
-Windows 191138 / 579409 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15472 passage 8
+Windows 203194 / 475214 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5844 passage 1
 
-Congenital rubella versus congenital syphilis
+Both describe the Cambrian explosion early in the Paleozoic, while training covers other epochs and evolutionary events.
 
 Evaluation | Training
 ---|---
-বংশগত ফিরঙ্গের জটিলতা হচ্ছে আক্রান্ত মায়ের শিশুর অল্প ওজন হয় এবং জন্মের সাথে সাথে মৃত্যুবরণ করতে পারে এবং আক্রান্ত মায়ের অকাল প্রসব অথবা গর্ভপাত হতে পারে। | pneumonia, either direct viral pneumonia or secondary bacterial pneumonia, and bronchitis (either viral bronchitis or secondary bacterial bronchitis). Congenital rubella syndrome Rubella can cause congenital rubella syndrome in the newborn. The syndrome (CRS) follows intrauterine infection by the rubella virus and comprises cardiac, cerebral, ophthalmic and auditory defects. It may also cause prematurity, low birth weight, and neonatal thrombocytopenia, anemia and hepatitis. The risk of major defects or organogenesis is highest for infection in the first trimester. CRS is the main reason a vaccine for rubella was developed. Many mothers who contract rubella within the first critical trimester either have a miscarriage or a still born baby. If the baby survives the infection, it can be born with severe heart disorders (Patent ductus arteriosus being the most common), blindness, deafness, or other life-threatening organ disorders. The skin manifestations are called &quot;blueberry muffin lesions&quot;. For these reasons, rubella is included on the TORCH complex of perinatal infections.
+ক্যাম্ব্রিয়ান প্যালিওজোয়িক মহাযুগের অন্তর্গত প্রথম যুগ এবং ব্যাপ্তিকাল হল ৫৪.১ কোটি বছর পূর্ব হতে ৪৮.৫ কোটি বছর পূর্ব পর্যন্ত। ক্যাম্ব্রিয়ান যুগ বিবর্তনের ক্ষেত্রে ব্যাপক বৃদ্ধির চিহ্ন রেখে গেছে যা ক্যাম্ব্রিয়ান বিস্ফোরণ ঘটনা নামে পরিচিত এবং এই সময় পৃথিবীর ইতিহাসে কোন একটি যুগে সর্বোচ্চ সংখ্যায় জীব উদ্ভূত হয়। শৈবালের মত উদ্ভিদ সৃষ্টি হয় এবং এই যুগে সর্বত্র প্রাধান্য বিস্তারকারী প্রাণী ছিল | The Paleozoic (or Palaeozoic) Era (; from the Greek palaios (παλαιός), &quot;old&quot; and zoe (ζωή), &quot;life&quot;, meaning &quot;ancient life&quot;) is the earliest of three geologic eras of the Phanerozoic Eon, spanning from . It is the longest of the Phanerozoic eras, and is subdivided into six geologic periods (from oldest to youngest): the Cambrian, Ordovician, Silurian, Devonian, Carboniferous, and Permian. The Paleozoic comes after the Neoproterozoic Era of the Proterozoic Eon, and is followed by the Mesozoic Era. The Paleozoic was a time of dramatic geological, climatic, and evolutionary change. The Cambrian Period witnessed the most rapid and widespread diversification of life in Earth&#x27;s history, known as the Cambrian explosion, in which most modern phyla first appeared. Fish, arthropods, amphibians, anapsida, synapsida, euryapsida and diapsida all evolved during the Paleozoic. Life began in the ocean but eventually transitioned onto land, and by the
 
-### test_query482 · negative_test_query482_00000 · PARTIAL
+### test_query1496 · negative_test_query1496_00001 · PARTIAL
 
-Windows 191147 / 542089 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12942 passage 13
+Windows 203194 / 451197 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4442 passage 2
 
-Milošević accepted June peace plan, resolution and KFOR
+Both identify the first Paleozoic period and its explosion of complex life, while training discusses Welsh geology.
 
 Evaluation | Training
 ---|---
-যদিও বেলগ্রেডে চীনা দূতাবাসে বোমা হামলা সহ উচ্চ বেসামরিক হতাহতের জন্য প্রচারণার সমালোচনা করা হয়েছিল, মিলোশেভিচ অবশেষে ৩ জুন ১৯৯৯-এ কসোভো যুদ্ধের সমাপ্তি ঘটিয়ে একটি আন্তর্জাতিক শান্তি পরিকল্পনার শর্তাদি মেনে নেন। ১১ জুন, মিলোশেভিচ জাতিসংঘের প্রস্তাব ১২৪৪ কে আরও গ্রহণ করেন, যার আদেশের অধীনে ন্যাটো তখন কেএফআর শান্তিরক্ষা বাহিনী প্রতিষ্ঠায় সহায়তা করেছিল। প্রায় এক মিলিয়ন উদ্বাস্তু কসোভো থেকে পালিয়ে | , Milošević finally accepted the terms of an international peace plan on 3 June 1999, ending the Kosovo War. On 11 June, Milošević further accepted UN resolution 1244, under the mandate of which NATO then helped establish the KFOR peacekeeping force. Nearly one million refugees had fled Kosovo, and part of KFOR&#x27;s mandate was to protect the humanitarian missions, in addition to deterring violence. In August–September 2001, the alliance also mounted Operation Essential Harvest, a mission disarming ethnic Albanian militias in the Republic of Macedonia. , 4,882 KFOR soldiers, representing 31 countries, continue to operate in the area. The US, the UK, and most other NATO countries opposed efforts to require the U.N. Security Council to approve NATO military strikes, such as the action against Serbia in 1999, while France and some others claimed that the alliance needed UN approval. The US/UK side claimed that this would undermine the authority of the alliance, and they noted that Russia and China would have exercised their Security Council vetoes to block the strike on
+ক্যাম্ব্রিয়ান প্যালিওজোয়িক মহাযুগের অন্তর্গত প্রথম যুগ এবং ব্যাপ্তিকাল হল ৫৪.১ কোটি বছর পূর্ব হতে ৪৮.৫ কোটি বছর পূর্ব পর্যন্ত। ক্যাম্ব্রিয়ান যুগ বিবর্তনের ক্ষেত্রে ব্যাপক বৃদ্ধির চিহ্ন রেখে গেছে যা ক্যাম্ব্রিয়ান বিস্ফোরণ ঘটনা নামে পরিচিত এবং এই সময় পৃথিবীর ইতিহাসে কোন একটি যুগে সর্বোচ্চ সংখ্যায় জীব উদ্ভূত হয়। শৈবালের মত উদ্ভিদ সৃষ্টি হয় এবং এই যুগে সর্বত্র প্রাধান্য বিস্তারকারী প্রাণী ছিল | , St Winefride&#x27;s Wells, Llangollen bridge and Gresford bells. Geology The earliest geological period of the Paleozoic era, the Cambrian, takes its name from the Cambrian Mountains, where geologists first identified Cambrian remnants. In evolutionary studies the Cambrian is the period when most major groups of complex animals appeared (the Cambrian explosion). The older rocks underlying the Cambrian rocks in Wales lacked fossils which could be used to differentiate their various groups and were referred to as Pre-cambrian. In the mid-19th century, two prominent geologists, Roderick Murchison and Adam Sedgwick (who first proposed the name of the Cambrian period), independently used their studies of the geology of Wales to establish certain principles of stratigraphy and palaeontology. The next two periods of the Paleozoic era, the Ordovician and Silurian, were named after ancient Celtic tribes from this area based on Murchison&#x27;s and Sedgwick&#x27;s work. Climate Wales lies within the north temperate zone. It has a changeable, maritime climate and is one of the wettest countries in
 
-### test_query482 · negative_test_query482_00000 · PARTIAL
+### test_query1496 · negative_test_query1496_00002 · PARTIAL
 
-Windows 191148 / 542089 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12942 passage 13
+Windows 203196 / 475229 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5844 passage 10
 
-KFOR mandate, refugee total, Essential Harvest and troop count
+Both give Ordovician dates and marine organisms, while training adds colonization, glaciation and extinction.
 
 Evaluation | Training
 ---|---
-ায় সহায়তা করেছিল। প্রায় এক মিলিয়ন উদ্বাস্তু কসোভো থেকে পালিয়ে গিয়েছিল, এবং KFOR-এর আদেশের অংশ ছিল সহিংসতা রোধ করার পাশাপাশি মানবিক মিশনগুলিকে রক্ষা করা। আগস্ট-সেপ্টেম্বর ২০০১ সালে, জোটটি অপারেশন এসেনশিয়াল হারভেস্টও মাউন্ট করেছিল, একটি মিশন যা মেসিডোনিয়া প্রজাতন্ত্রে জাতিগত আলবেনিয়ান মিলিশিয়াদের নিরস্ত্রীকরণ করে। ৪,৮৮২টি KFOR সৈন্য, প্রতিনিধিত্ব ৩১ দেশগুলো, এলাকায় কাজ চালিয়ে যাচ্ছে। [ অ-প্রাথমিক | , Milošević finally accepted the terms of an international peace plan on 3 June 1999, ending the Kosovo War. On 11 June, Milošević further accepted UN resolution 1244, under the mandate of which NATO then helped establish the KFOR peacekeeping force. Nearly one million refugees had fled Kosovo, and part of KFOR&#x27;s mandate was to protect the humanitarian missions, in addition to deterring violence. In August–September 2001, the alliance also mounted Operation Essential Harvest, a mission disarming ethnic Albanian militias in the Republic of Macedonia. , 4,882 KFOR soldiers, representing 31 countries, continue to operate in the area. The US, the UK, and most other NATO countries opposed efforts to require the U.N. Security Council to approve NATO military strikes, such as the action against Serbia in 1999, while France and some others claimed that the alliance needed UN approval. The US/UK side claimed that this would undermine the authority of the alliance, and they noted that Russia and China would have exercised their Security Council vetoes to block the strike on
+অর্ডোভিশিয়ান যুগের ব্যাপ্তিকাল হল ৪৮.৫ কোটি বছর পূর্ব হতে ৪৪ কোটি বছর পূর্ব পর্যন্ত। অর্ডোভিশিয়ান পৃথিবীর ইতিহাসে এমন একটা সময় ছিল যখন আদিম মাছ, সেফালোপড (শামুক জাতীয় প্রাণী) এবং প্রবালের মত অনেক প্রজাতির সৃষ্টি হয়েছিল যেগুলি বর্তমান সময়েও প্রভাব বিস্তার করছে। সবথেকে প্রচলিত গঠনের প্রাণীর মধ্যে ছিল ট্রাইলোবাইট, শামুক এবং খোলসযুক্ত মাছ। সবচেয়ে গুরুত্বপূর্ণভাবে বলা যায় শূণ্য গন্ডোয়ানা মহাদেশের | in this period. During this time, the supercontinent Rodinia begins to break up, most of which becomes the supercontinent Gondwana. Ordovician The Ordovician spans from 485 million years to 443 million years ago. The Ordovician is a time in Earth&#x27;s history in which many species still prevalent today evolved, such as primitive fish, cephalopods, and coral. The most common forms of life, however, were trilobites, snails and shellfish. More importantly, the first arthropods went ashore to colonize the empty continent of Gondwana. By the end of the period, Gondwana was at the south pole, early North America had collided with Europe, closing the Atlantic Ocean. Glaciation of Africa resulted in a major drop in sea level, killing off all life that staked a claim along coastal Gondwana. Glaciation caused a snowball earth, and the Ordovician-Silurian extinction in which 60% of marine invertebrates and 25% of families became extinct, and is considered the first mass extinction and the second deadliest extinction. Silurian The Silurian spans from 443 million years to 419 million years
 
-### test_query482 · negative_test_query482_00001 · PARTIAL
+### test_query1496 · negative_test_query1496_00002 · PARTIAL
 
-Windows 191150 / 542089 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12942 passage 13
+Windows 203197 / 475224 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5844 passage 6
 
-NATO members divided over UN authorization and vetoes
+Both describe Gondwana moving poleward and cooling marine habitats, while adding different tectonic and biological detail.
 
 Evaluation | Training
 ---|---
-মার্কিন যুক্তরাষ্ট্র, যুক্তরাজ্য এবং অন্যান্য ন্যাটো দেশগুলি ১৯৯৯ সালে সার্বিয়ার বিরুদ্ধে পদক্ষেপের মতো ন্যাটো সামরিক হামলার অনুমোদনের জন্য জাতিসংঘের নিরাপত্তা পরিষদের প্রয়োজনের প্রচেষ্টার বিরোধিতা করেছিল, যখন ফ্রান্স এবং অন্য কিছু দাবি করেছিল যে জোটটির জাতিসংঘের অনুমোদন প্রয়োজন। ইউএস/ইউকে পক্ষ দাবি করেছে যে এটি জোটের কর্তৃত্বকে ক্ষুণ্ন করবে, এবং তারা উল্লেখ করেছে যে রাশিয়া এবং চীন যুগোস্লাভিয়ার | , Milošević finally accepted the terms of an international peace plan on 3 June 1999, ending the Kosovo War. On 11 June, Milošević further accepted UN resolution 1244, under the mandate of which NATO then helped establish the KFOR peacekeeping force. Nearly one million refugees had fled Kosovo, and part of KFOR&#x27;s mandate was to protect the humanitarian missions, in addition to deterring violence. In August–September 2001, the alliance also mounted Operation Essential Harvest, a mission disarming ethnic Albanian militias in the Republic of Macedonia. , 4,882 KFOR soldiers, representing 31 countries, continue to operate in the area. The US, the UK, and most other NATO countries opposed efforts to require the U.N. Security Council to approve NATO military strikes, such as the action against Serbia in 1999, while France and some others claimed that the alliance needed UN approval. The US/UK side claimed that this would undermine the authority of the alliance, and they noted that Russia and China would have exercised their Security Council vetoes to block the strike on
+মাছ। সবচেয়ে গুরুত্বপূর্ণভাবে বলা যায় শূণ্য গন্ডোয়ানা মহাদেশের উপকূলে বসবাস করার জন্যে প্রথম আর্থোপোডা পর্বের প্রাণীরা গিয়েছিল। অর্ডোভিশিয়ান যুগের শেষের দিকে গন্ডোয়ানা বিষুবরেখা হতে দক্ষিণ মেরুতে স্থানান্তরিত হয়েছিল এবং লউরেনশিয়া বাল্টিকার সাথে সংঘর্ষ করেছিল যার ফলে ইয়াপিটাস মহাসাগর শুকিয়ে গিয়েছিল। গন্ডোয়ানার হিমবাহের ফলশ্রুতিতে সমুদ্রপৃষ্ঠের উচ্চতা ব্যাপকভাবে নেমে যায় এবং এর উপকূলে | ever, as if to offset this trend, Gondwana moved south with considerable speed, so that, in Ordovician time, most of West Gondwana (Africa and South America) lay directly over the South Pole. The early Paleozoic climate was also strongly zonal, with the result that the &quot;climate&quot;, in an abstract sense became warmer, but the living space of most organisms of the time—the continental shelf marine environment—became steadily colder.
 
-### test_query482 · negative_test_query482_00001 · PARTIAL
+### test_query1496 · negative_test_query1496_00002 · DIFFERENT
 
-Windows 191151 / 542090 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 12942 passage 13
+Windows 203196 / 475216 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5844 passage 2
 
-Russian and Chinese veto concern, April Strategic Concept
+Only the clipped Ordovician start date overlaps, while the life forms in training are described as Cambrian.
 
 Evaluation | Training
 ---|---
-ষুণ্ন করবে, এবং তারা উল্লেখ করেছে যে রাশিয়া এবং চীন যুগোস্লাভিয়ার উপর ধর্মঘট রোধ করতে তাদের নিরাপত্তা পরিষদের ভেটো ব্যবহার করবে এবং ভবিষ্যতে যেখানে ন্যাটো হস্তক্ষেপের প্রয়োজন ছিল সেখানেও একই কাজ করতে পারে।, এইভাবে সংগঠনের সমগ্র ক্ষমতা এবং উদ্দেশ্য বাতিল করে দেয়। শীতল যুদ্ধ-পরবর্তী সামরিক পরিবেশকে স্বীকৃতি দিয়ে, ন্যাটো ১৯৯৯ সালের এপ্রিলে ওয়াশিংটন সম্মেলনের সময় জোট কৌশলগত ধারণা গ্রহণ করে যা সংঘাত | ide claimed that this would undermine the authority of the alliance, and they noted that Russia and China would have exercised their Security Council vetoes to block the strike on Yugoslavia, and could do the same in future conflicts where NATO intervention was required, thus nullifying the entire potency and purpose of the organization. Recognizing the post-Cold War military environment, NATO adopted the Alliance Strategic Concept during its Washington summit in April 1999 that emphasized conflict prevention and crisis management. Afghanistan War The September 11
+অর্ডোভিশিয়ান যুগের ব্যাপ্তিকাল হল ৪৮.৫ কোটি বছর পূর্ব হতে ৪৪ কোটি বছর পূর্ব পর্যন্ত। অর্ডোভিশিয়ান পৃথিবীর ইতিহাসে এমন একটা সময় ছিল যখন আদিম মাছ, সেফালোপড (শামুক জাতীয় প্রাণী) এবং প্রবালের মত অনেক প্রজাতির সৃষ্টি হয়েছিল যেগুলি বর্তমান সময়েও প্রভাব বিস্তার করছে। সবথেকে প্রচলিত গঠনের প্রাণীর মধ্যে ছিল ট্রাইলোবাইট, শামুক এবং খোলসযুক্ত মাছ। সবচেয়ে গুরুত্বপূর্ণভাবে বলা যায় শূণ্য গন্ডোয়ানা মহাদেশের | e period. Creatures like algae evolve, but most of the water is populated by armored arthropods, like trilobites. Almost all marine phyla evolved in this period. During this time, the supercontinent Rodinia begins to break up, most of which becomes the supercontinent Gondwana. Ordovician The Ordovician spans from 485 million years to 443
 
-### test_query483 · negative_test_query483_00000 · PARTIAL
+### test_query1496 · negative_test_query1496_00002 · PARTIAL
 
-Windows 191166 / 1506520 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 7000 passage 10
+Windows 203197 / 475229 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5844 passage 10
 
-Egyptian Arabic varieties and predominantly Sunni population
+Both describe colonization of Gondwana, poleward shift and sea-level decline, while giving different tectonic names and extinction details.
 
 Evaluation | Training
 ---|---
-মিশরের ৯৯% অধিবাসী প্রাচীন মিশরের হামীয় জাতি এবং মধ্যযুগ থেকে অভিবাসনের মাধ্যমে আগত আরব জাতির লোকদের মধ্যে বহু প্রজন্মের আন্তঃবিবাহের ফলশ্রুতিতে উদ্ভূত এক ধরনের মিশ্র বংশধর জাতি। অন্যান্য জাতিগোষ্ঠীর মধ্যে নুবীয়, ভারতীয় বেদে বা জিপসি, আর্মেনীয় ও গ্রিক জাতির নাম প্রণিধানযোগ্য। আরবি মিশরের সরকারী ভাষা; এছাড়া ফরাসি, ইংরেজি ও বার্বার ভাষাগুলিও প্রচলিত। ইসলাম এখানকার সরকারী ধর্ম; জনগণের ৯০%ই সুন্নি | The daily language of the Egyptians is a continuum of the local varieties of Arabic; the most famous dialect is known as Egyptian Arabic or Masri. Additionally, a sizable minority of Egyptians living in Upper Egypt speak Sa&#x27;idi Arabic. Egyptians are predominantly adherents of Sunni Islam with a Shia minority and a significant proportion who follow native Sufi orders. A considerable percentage of Egyptians are Coptic Christians who belong to the Coptic Orthodox Church, whose liturgical language, Coptic, is the most recent stage of the ancient Egyptian language and is still used in prayers along with Egyptian Arabic.
+মাছ। সবচেয়ে গুরুত্বপূর্ণভাবে বলা যায় শূণ্য গন্ডোয়ানা মহাদেশের উপকূলে বসবাস করার জন্যে প্রথম আর্থোপোডা পর্বের প্রাণীরা গিয়েছিল। অর্ডোভিশিয়ান যুগের শেষের দিকে গন্ডোয়ানা বিষুবরেখা হতে দক্ষিণ মেরুতে স্থানান্তরিত হয়েছিল এবং লউরেনশিয়া বাল্টিকার সাথে সংঘর্ষ করেছিল যার ফলে ইয়াপিটাস মহাসাগর শুকিয়ে গিয়েছিল। গন্ডোয়ানার হিমবাহের ফলশ্রুতিতে সমুদ্রপৃষ্ঠের উচ্চতা ব্যাপকভাবে নেমে যায় এবং এর উপকূলে | in this period. During this time, the supercontinent Rodinia begins to break up, most of which becomes the supercontinent Gondwana. Ordovician The Ordovician spans from 485 million years to 443 million years ago. The Ordovician is a time in Earth&#x27;s history in which many species still prevalent today evolved, such as primitive fish, cephalopods, and coral. The most common forms of life, however, were trilobites, snails and shellfish. More importantly, the first arthropods went ashore to colonize the empty continent of Gondwana. By the end of the period, Gondwana was at the south pole, early North America had collided with Europe, closing the Atlantic Ocean. Glaciation of Africa resulted in a major drop in sea level, killing off all life that staked a claim along coastal Gondwana. Glaciation caused a snowball earth, and the Ordovician-Silurian extinction in which 60% of marine invertebrates and 25% of families became extinct, and is considered the first mass extinction and the second deadliest extinction. Silurian The Silurian spans from 443 million years to 419 million years
 
-### test_query483 · negative_test_query483_00000 · PARTIAL
+### test_query1496 · negative_test_query1496_00002 · PARTIAL
 
-Windows 191167 / 1506520 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 7000 passage 10
+Windows 203197 / 385303 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 41 passage 2
 
-Sunni majority and Coptic Orthodox Christian minority
+Both trace Gondwana toward the South Pole and Iapetus constriction, while each adds distinct tectonic and biological events.
 
 Evaluation | Training
 ---|---
-ার ভাষাগুলিও প্রচলিত। ইসলাম এখানকার সরকারী ধর্ম; জনগণের ৯০%ই সুন্নি মতাবলম্বী মুসলমান। তবে প্রায় ১০% মিশরীয় নাগরিক খ্রিস্ট ধর্মাবলম্বী; এদের সিংহভাগই রোমান আমল থেকে কপ্টীয় মূলধারার মন্ডলীর অনুসারী। বাণিজ্য ও প্রশাসনে কপ্টীয় খ্রিস্টানদের গুরত্বপূর্ণ প্রভাব আছে। এছাড়া মিশরে একটি ক্ষুদ্র ইহুদী সম্প্রদায়ও বাস করে। মিশরের সিংহভাগ জনগণ নীল নদের উপত্যকা ও ব-দ্বীপে বাস করে। অর্ধেকেরও বেশি লোক গ্রামাঞ্চলে | The daily language of the Egyptians is a continuum of the local varieties of Arabic; the most famous dialect is known as Egyptian Arabic or Masri. Additionally, a sizable minority of Egyptians living in Upper Egypt speak Sa&#x27;idi Arabic. Egyptians are predominantly adherents of Sunni Islam with a Shia minority and a significant proportion who follow native Sufi orders. A considerable percentage of Egyptians are Coptic Christians who belong to the Coptic Orthodox Church, whose liturgical language, Coptic, is the most recent stage of the ancient Egyptian language and is still used in prayers along with Egyptian Arabic.
+মাছ। সবচেয়ে গুরুত্বপূর্ণভাবে বলা যায় শূণ্য গন্ডোয়ানা মহাদেশের উপকূলে বসবাস করার জন্যে প্রথম আর্থোপোডা পর্বের প্রাণীরা গিয়েছিল। অর্ডোভিশিয়ান যুগের শেষের দিকে গন্ডোয়ানা বিষুবরেখা হতে দক্ষিণ মেরুতে স্থানান্তরিত হয়েছিল এবং লউরেনশিয়া বাল্টিকার সাথে সংঘর্ষ করেছিল যার ফলে ইয়াপিটাস মহাসাগর শুকিয়ে গিয়েছিল। গন্ডোয়ানার হিমবাহের ফলশ্রুতিতে সমুদ্রপৃষ্ঠের উচ্চতা ব্যাপকভাবে নেমে যায় এবং এর উপকূলে | The Ordovician Period started at a major extinction event called the Cambrian-Ordovician extinction events some time about 485.4 ± 1.9 Ma. During the Ordovician the southern continents were collected into a single continent called Gondwana. Gondwana started the period in the equatorial latitudes and, as the period progressed, drifted toward the South Pole. Early in the Ordovician the continents Laurentia, Siberia and Baltica were still independent continents (since the break-up of the supercontinent Pannotia earlier), but Baltica began to move toward Laurentia later in the period, causing the Iapetus Ocean to shrink between them. Also, Avalonia broke free from Gondwana and began to head north toward Laurentia. The Rheic Ocean was formed as a result of this. By the end of the period, Gondwana had neared or approached the pole and was largely glaciated.
 
-### test_query483 · negative_test_query483_00000 · DIFFERENT
+### test_query1496 · negative_test_query1496_00004 · PARTIAL
 
-Windows 191168 / 1622373 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 25430 passage 4
+Windows 203202 / 475231 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5844 passage 12
 
-Whole Nile basin rural population versus Egypt
+Both give Carboniferous dates, temperatures and coal-forming swamps, while training adds Devonian and early tetrapod developments.
 
 Evaluation | Training
 ---|---
-নীল নদের উপত্যকা ও ব-দ্বীপে বাস করে। অর্ধেকেরও বেশি লোক গ্রামাঞ্চলে বাস করে। | The main water supplier for the basin is Lake Victoria, located in the Great Rift Valley. About 238 million people live within the Nile basin, 172 million of those inhabit rural localities.
+কার্বনিফেরাস যুগের ব্যাপ্তিকাল হল ৩৬ কোটি বছর পূর্ব হতে ৩০ কোটি বছর পূর্ব পর্যন্ত। এই সময় বৈশ্বিক গড় তাপমাত্রা অতীব বেশি ছিল: যদিও কার্বনিফেরাস যুগে তাপমাত্রার গড় ছিল ২০ ডিগ্রি সেলসিয়াস (কিন্তু মধ্য কার্বনিফেরাস যুগে তাপমাত্রা কমে ১০ ডিগ্রি সেলসিয়াস হয়েছিল)। পৃথিবীতে গ্রীষ্মমণ্ডলীয় জলাভূমির প্রাধান্য ছিল এবং প্রচুর উদ্ভিদ প্রজাতি কার্বন উৎপন্ন করে যা ভূগর্ভস্থ কয়লার স্তর (এজন্যে এই যুগের নাম | diversified incredibly in an event known as the Devonian Explosion where the first trees evolved, as well as seeds. This event also diversified arthropod life. The first amphibians also evolved, and the fish were now at the top of the food chain. Near the end of the Devonian, 70% of all species became extinct in an event known as the Late Devonian extinction and is the second mass extinction event the world has seen. Carboniferous The Carboniferous spans from 359 million to 299 million years ago. During this time, average global temperatures were exceedingly high; the early Carboniferous averaged at about 20 degrees Celsius (but cooled down to 10 degrees during the Middle Carboniferous). Tropical swamps dominated the earth, and the large amounts of trees created much of the carbon for the coal that is used today (hence the name &quot;Carboniferous&quot;). Perhaps the most important evolutionary development of the time was the evolution of amniotic eggs, which allowed amphibians to head farther inland and remained the dominant vertebrae throughout the duration of this period. Also, the
 
-### test_query483 · negative_test_query483_00000 · PARTIAL
+### test_query1496 · negative_test_query1496_00004 · PARTIAL
 
-Windows 191167 / 1175066 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 8810 passage 4
+Windows 203203 / 475231 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5844 passage 12
 
-Islam official and Egyptians concentrated near Nile
+Both connect swamp plants to coal and amniotic eggs to landward movement, while training adds many other developments.
 
 Evaluation | Training
 ---|---
-ার ভাষাগুলিও প্রচলিত। ইসলাম এখানকার সরকারী ধর্ম; জনগণের ৯০%ই সুন্নি মতাবলম্বী মুসলমান। তবে প্রায় ১০% মিশরীয় নাগরিক খ্রিস্ট ধর্মাবলম্বী; এদের সিংহভাগই রোমান আমল থেকে কপ্টীয় মূলধারার মন্ডলীর অনুসারী। বাণিজ্য ও প্রশাসনে কপ্টীয় খ্রিস্টানদের গুরত্বপূর্ণ প্রভাব আছে। এছাড়া মিশরে একটি ক্ষুদ্র ইহুদী সম্প্রদায়ও বাস করে। মিশরের সিংহভাগ জনগণ নীল নদের উপত্যকা ও ব-দ্বীপে বাস করে। অর্ধেকেরও বেশি লোক গ্রামাঞ্চলে | Egypt&#x27;s current government, a semi-presidential republic led by Abdel Fattah el-Sisi since 2014, has been described by a number of watchdogs as authoritarian and responsible for perpetuating the country&#x27;s poor human rights record. Islam is the official religion of Egypt and Arabic is its official language. The great majority of its people live near the banks of the Nile River, an area of about , where the only arable land is found. The large regions of the Sahara desert, which constitute most of Egypt&#x27;s territory, are sparsely inhabited. About 43% of Egypt&#x27;s residents live across the country&#x27;s urban areas, with most spread across the densely populated centres of greater Cairo, Alexandria and other major cities in the Nile Delta.
+জাতি কার্বন উৎপন্ন করে যা ভূগর্ভস্থ কয়লার স্তর (এজন্যে এই যুগের নাম কার্বনিফেরাস) সৃষ্টি করে। এই গ্রীষ্মমণ্ডলীয় জলাভূমির কারণে সৃষ্ট উচ্চ অক্সিজেনের ঘনমাত্রা বৃহদাকার আর্থ্রোপোডদের শ্বসনতন্ত্রের আকার নিয়ন্ত্রণ করার মাধ্যমে তাদের আকার বৃদ্ধির প্রবণতাকে কমিয়ে দিয়েছিল। সম্ভবত এই সময়ের সবচেয়ে গুরুত্বপূর্ণ বিবর্তনীয় ক্রমবিকাশ ছিল অ্যামনিয়টিক ডিমের বিবর্তন যা উভচরকে অধিকতর দূরবর্তী স্থলাভিমুখে | diversified incredibly in an event known as the Devonian Explosion where the first trees evolved, as well as seeds. This event also diversified arthropod life. The first amphibians also evolved, and the fish were now at the top of the food chain. Near the end of the Devonian, 70% of all species became extinct in an event known as the Late Devonian extinction and is the second mass extinction event the world has seen. Carboniferous The Carboniferous spans from 359 million to 299 million years ago. During this time, average global temperatures were exceedingly high; the early Carboniferous averaged at about 20 degrees Celsius (but cooled down to 10 degrees during the Middle Carboniferous). Tropical swamps dominated the earth, and the large amounts of trees created much of the carbon for the coal that is used today (hence the name &quot;Carboniferous&quot;). Perhaps the most important evolutionary development of the time was the evolution of amniotic eggs, which allowed amphibians to head farther inland and remained the dominant vertebrae throughout the duration of this period. Also, the
 
-### test_query483 · negative_test_query483_00001 · PARTIAL
+### test_query1496 · negative_test_query1496_00004 · SAME
 
-Windows 191171 / 1175065 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 8810 passage 0
+Windows 203204 / 475232 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train2.jsonl` line 5844 passage 12
 
-Egyptian tourism economically crucial, almost fifteen million visitors
+Both discuss amniotic eggs, early reptiles and synapsids, and Carboniferous cooling and glaciation.
 
 Evaluation | Training
 ---|---
-়। সুয়েজ খাল দিয়ে গমনকারী বাৎসরিক ১৪ হাজারেরও বেশি জাহাজগুলি থেকে মাশুল আদায় করেও মিশর বিপুল পরিমাণ অর্থ আয় করে। এর বাইরে পর্যটন খাতটিও মিশরের অর্থনীতির জন্য খুবই গুরুত্বপূর্ণ। প্রতি বছর প্রায় দেড় কোটি পর্যটক গিজা শহরের কাছে অবস্থিত স্ফিংক্স, মহা পিরামিডগুলি ও অন্যান্য প্রাচীন স্মৃতিস্তম্ভগুলি পরিদর্শন করতে মিশরে আগমন করে। সাম্প্রতিককালে সন্ত্রাসবাদী হামলা ও রাজনৈতিক অস্থিরতার কারণে পর্যটন ও | Tourism is one of the leading sources of income, crucial to Egypt&#x27;s economy. At its peak in 2010, the sector employed about 12% of workforce of Egypt, serving approximately 14.7 million visitors to Egypt, and providing revenues of nearly $12.5 billion as well as contributing more than 11% of GDP and 14.4% of foreign currency revenues.
+অ্যামনিয়টিক ডিমের বিবর্তন যা উভচরকে অধিকতর দূরবর্তী স্থলাভিমুখে স্থানান্তরিত হতে সাহায্য করেছিল এবং এই যুগের সর্বোচ্চ প্রাধান্য বিস্তারকারী মেরুদণ্ডী প্রাণীতে পরিণত করেছিল। এছাড়াও জলাভূমিতে প্রথম সরিসৃপ এবং সিন্যাপসিড সৃষ্টি হয়েছিল। কার্বনিফেরাস জুড়েই শীতলতা প্রবণতা আব্যাহত ছিল যা পার্মো-কার্বনিফেরাস হিমবাহ এবং কার্বনিফেরাস রেইনফরেস্টের পতন ঘটাতে তরান্বিত করেছিল এবং এসময় গন্ডোয়ানার বেশির ভাগ | the time was the evolution of amniotic eggs, which allowed amphibians to head farther inland and remained the dominant vertebrae throughout the duration of this period. Also, the first reptiles and synapsids evolved in the swamps. Throughout the Carboniferous, there was a cooling pattern, which eventually led to the glaciation of Gondwana as much of it was situated around the south pole in an event known as the Permo-Carboniferous glaciation or the Carboniferous Rainforest Collapse.
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query1496 · negative_test_query1496_00004 · PARTIAL
 
-Windows 191174 / 510763 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9333 passage 2
+Windows 203204 / 475231 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5844 passage 12
 
-Upper and Lower unification and three stable kingdoms
+Both describe amniotic eggs and landward movement and cooling, while training gives other Paleozoic milestones.
 
 Evaluation | Training
 ---|---
-মিশরে বিশ্বের ইতিহাসের সবচেয়ে দীর্ঘমেয়াদী ধারাবাহিক সভ্যতাটি অবস্থিত। আনুমানিক ৩০০০ খ্রিস্টপূর্বাব্দে ঊর্ধ্ব ও নিম্ন মিশর অঞ্চলটি একীভূত হয়ে মিশরে জন্ম হয়। মিশরের ইতিহাসের প্রথম ২৫০০ বছরের প্রায় পুরোটা জুড়েই (২৯২৫ খ্রিস্টপূর্বাব্দ থেকে ৩৩২ খ্রিস্টপূর্বাব্দ পর্যন্ত) স্থানীয় রাজা ও রাণীরা দেশটি শাসন করেন। মিশরের প্রাচীন ইতিহাসকে পুরাতন, মধ্য ও নতুন রাজ্য এই তিন পর্বে ভাগ করা হয়েছে এবং এগুলিকে | Ancient Egypt was a civilization of ancient Northeastern Africa, concentrated along the lower reaches of the Nile River in the place that is now the country Egypt. It is one of six historic civilizations to arise independently. Egyptian civilization followed prehistoric Egypt and coalesced around 3150 BC (according to conventional Egyptian chronology) with the political unification of Upper and Lower Egypt under Menes (often identified with Narmer). The history of ancient Egypt occurred as a series of stable kingdoms, separated by periods of relative instability known as Intermediate Periods: the Old Kingdom of the Early Bronze Age, the Middle Kingdom of the Middle Bronze Age and the New Kingdom of the Late Bronze Age.
+অ্যামনিয়টিক ডিমের বিবর্তন যা উভচরকে অধিকতর দূরবর্তী স্থলাভিমুখে স্থানান্তরিত হতে সাহায্য করেছিল এবং এই যুগের সর্বোচ্চ প্রাধান্য বিস্তারকারী মেরুদণ্ডী প্রাণীতে পরিণত করেছিল। এছাড়াও জলাভূমিতে প্রথম সরিসৃপ এবং সিন্যাপসিড সৃষ্টি হয়েছিল। কার্বনিফেরাস জুড়েই শীতলতা প্রবণতা আব্যাহত ছিল যা পার্মো-কার্বনিফেরাস হিমবাহ এবং কার্বনিফেরাস রেইনফরেস্টের পতন ঘটাতে তরান্বিত করেছিল এবং এসময় গন্ডোয়ানার বেশির ভাগ | diversified incredibly in an event known as the Devonian Explosion where the first trees evolved, as well as seeds. This event also diversified arthropod life. The first amphibians also evolved, and the fish were now at the top of the food chain. Near the end of the Devonian, 70% of all species became extinct in an event known as the Late Devonian extinction and is the second mass extinction event the world has seen. Carboniferous The Carboniferous spans from 359 million to 299 million years ago. During this time, average global temperatures were exceedingly high; the early Carboniferous averaged at about 20 degrees Celsius (but cooled down to 10 degrees during the Middle Carboniferous). Tropical swamps dominated the earth, and the large amounts of trees created much of the carbon for the coal that is used today (hence the name &quot;Carboniferous&quot;). Perhaps the most important evolutionary development of the time was the evolution of amniotic eggs, which allowed amphibians to head farther inland and remained the dominant vertebrae throughout the duration of this period. Also, the
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query1496 · negative_test_query1496_00004 · PARTIAL
 
-Windows 191176 / 424574 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 348 passage 3
+Windows 203204 / 465088 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5227 passage 11
 
-Alexander conquered Egypt, Ptolemies succeeded, Rome annexed
+Both connect Carboniferous amniotic eggs to terrestrial life and early synapsids, while training details membranes and lineages.
 
 Evaluation | Training
 ---|---
-ক ম্যাসিডোনিয়া রাজ্যের রাজা মহামতি আলেকজান্ডার মিশর আক্রমণ করেন। ম্যাসিডোনীয় জাতির লোকেরা এরপর প্রায় ৩০০ বছর ধরে ৩০ খ্রিস্টপূর্বাব্দ পর্যন্ত দেশটি শাসন করে, যাকে টলেমীয় পর্ব বলা হয়। এরপরে রোমানরা দেশটি দখলে নেয় এবং ৩৯৫ খ্রিস্টাব্দ পর্যন্ত এটিকে শাসন করে। পরবর্তীতে এটি বাইজেন্টীয় সাম্রাজ্যের অংশে পরিণত হয়। ৩১৩ সালে রোমান সম্রাট কোনস্তানতিন খ্রিস্টানদেরকে ধর্মপালনের অনুমতি দিলে মিশরে কপ্টীয় | In 332 BC, Macedonian ruler Alexander the Great conquered Egypt as he toppled the Achaemenids and established the Hellenistic Ptolemaic Kingdom, whose first ruler was one of Alexander&#x27;s former generals, Ptolemy I Soter. The Ptolemies had to fight native rebellions and were involved in foreign and civil wars that led to the decline of the kingdom and its final annexation by Rome. The death of Cleopatra ended the nominal independence of Egypt resulting in Egypt becoming one of the provinces of the Roman Empire.
+অ্যামনিয়টিক ডিমের বিবর্তন যা উভচরকে অধিকতর দূরবর্তী স্থলাভিমুখে স্থানান্তরিত হতে সাহায্য করেছিল এবং এই যুগের সর্বোচ্চ প্রাধান্য বিস্তারকারী মেরুদণ্ডী প্রাণীতে পরিণত করেছিল। এছাড়াও জলাভূমিতে প্রথম সরিসৃপ এবং সিন্যাপসিড সৃষ্টি হয়েছিল। কার্বনিফেরাস জুড়েই শীতলতা প্রবণতা আব্যাহত ছিল যা পার্মো-কার্বনিফেরাস হিমবাহ এবং কার্বনিফেরাস রেইনফরেস্টের পতন ঘটাতে তরান্বিত করেছিল এবং এসময় গন্ডোয়ানার বেশির ভাগ | crown group. Evolution from amniotes The first fully terrestrial vertebrates were amniotes. Like their amphibious tetrapod predecessors, they had lungs and limbs. Amniotic eggs, however, have internal membranes that allow the developing embryo to breathe but keep water in. Hence, amniotes can lay eggs on dry land, while amphibians generally need to lay their eggs in water. The first amniotes apparently arose in the Late Carboniferous. They descended from earlier reptiliomorph amphibious tetrapods, which lived on land that was already inhabited by insects and other invertebrates as well as ferns, mosses and other plants. Within a few million years, two important amniote lineages became distinct: the synapsids, which would later include the common ancestor of the mammals; and the sauropsids, which now include turtles, lizards, snakes, crocodilians, dinosaurs and birds. Synapsids have a single hole (temporal fenestra) low on each side of the skull. One synapsid group, the pelycosaurs, included the largest and fiercest animals of the early Permian. Nonmammalian synapsids are
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query1496 · negative_test_query1496_00005 · PARTIAL
 
-Windows 191177 / 1607851 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22896 passage 3
+Windows 203207 / 475212 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train2.jsonl` line 5844 passage 0
 
-Islam replaced Christianity gradually after Arab conquest
+Both describe dry Permian habitats and their species, while training adds Pangaea&#x27;s formation and geological dates.
 
 Evaluation | Training
 ---|---
-ট কোনস্তানতিন খ্রিস্টানদেরকে ধর্মপালনের অনুমতি দিলে মিশরে কপ্টীয় খ্রিস্টাব মন্ডলীর উদ্ভব ঘটে। এর পরে ৬৪২ খ্রিস্টাব্দে এসে আরব মুসলমানেরা মিশর বিজয় করে। এর কয়েক শতাব্দীর মধ্যেই মিশর একটি আরব রাষ্ট্রে রূপান্তরিত হয়। মিশরের অধিবাসীরা ধীরে ধীরে খ্রিস্টধর্ম থেকে ইসলাম ধর্মে ধর্মান্তরিত হয়। এসময় মিশর উমায়িদ ও আব্বাসিদ রাজবংশের অধীনে ছিল। ১৫১৭ খ্রিস্টাব্দে তুর্কি উসমানীয় সাম্রাজ্য মিশরের নিয়ন্ত্রণ | rity to Arabic after the Muslim conquest. Islam became the dominant religion centuries after the Muslim conquest in Egypt. This is due to centuries of conversion from Christianity to Islam. The modern term then became exclusively associated with Egyptian Christianity and Coptic Christians who are members of the Coptic Orthodox Church or Coptic Catholic Church. References to native Muslims as Copts are attested until the Mamluk period. Masryeen (), the modern Egyptian Arabic name, which comes from the ancient Semitic name for Egypt. The term originally connoted &quot;Civilization&quot; or &quot;Metropolis&quot;. Classical Arabi
+রের জলবায়ু এর বৃহৎ পানির উৎস দ্বারা নিয়ন্ত্রিত হতো না। নতুন শুষ্ক জলবায়ুতে ডায়াপসিড এবং সিন্যাপসিড উদ্ভূত হয়। ডিমেট্রডন এবং ইডাফোসরাসের মত প্রাণীগুলি নতুন মহাদেশে প্রাধান্য বিস্তার করেছিল। প্রথম কনিফার উদ্ভিদ সৃষ্টি হয় এবং স্থলজ জমিতে আধিপত্য করে। পার্মিয়ান যুগের শেষের দিকে স্কুটোসরাস এবং গোরগনোপসিড দ্বারা শূণ্য মরুভূমি পূর্ণ হয়ে যায়। এরপর তারা পৃথিবীর আরও ৯৫% প্রজাতির সাথে সাথে আকস্মিক | pattern, which eventually led to the glaciation of Gondwana as much of it was situated around the south pole in an event known as the Permo-Carboniferous glaciation or the Carboniferous Rainforest Collapse. Permian The Permian spans from 299 million to 252 million years ago and was the last period of the Paleozoic. At the beginning, all continents joined together to form the supercontinent Pangaea which was encircled by one ocean called Panthalassa. The earth was very dry during this time, with harsh seasons as the climate of the interior of Pangaea wasn&#x27;t regulated by large bodies of water. Diapsids and synapsids flourished in the new dry climate. Creatures such as Dimetrodon and Edaphosaurus ruled the new continent. The first conifers evolve, and dominate the terrestrial landscape. Nearing the end of the Permian, however, Pangaea got drier and drier. The interior was nothing but dry deserts, and new species such as Scutosaurus and Gorgonopsids filled the empty desert. Eventually, they disappeared, along with 95% of all life on Earth, in a cataclysm known as &quot;The Great Dying&quot;,
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query1496 · negative_test_query1496_00005 · PARTIAL
 
-Windows 191178 / 516006 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 10175 passage 7
+Windows 203206 / 387229 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 246 passage 15
 
-Ottoman province, Napoleon invasion and Ali&#x27;s 1805 governorship
+Both connect late Paleozoic Pangaea with Panthalassa, while giving different assembly and climate details.
 
 Evaluation | Training
 ---|---
-িল। ১৫১৭ খ্রিস্টাব্দে তুর্কি উসমানীয় সাম্রাজ্য মিশরের নিয়ন্ত্রণ হাতে নেয়। এসময় মিশরের সাংস্কৃতিক ও অর্থনৈতিক অবনমন ঘটে। ১৭৯৮ সালে ফ্রান্সের সেনাপতি নেপোলিয়ন মিশর আক্রমণ করেন, কিন্তু উসমানীয় সাম্রাজ্য দ্রুত ক্ষমতা ফিরে পেতে সক্ষম হয়। উসমানীয় সেনাবাহিনীর একজন কর্মকর্তা মুহাম্মাদ আলিকে ১৮০৫ খ্রিস্টাব্দে মিশরের প্রশাসক বানানো হয়। তিনি দেশটির আধুনিকীকরণের লক্ষ্যে বেশ কিছু সংস্কার সাধন করেন। আলির | Monarchs of the Muhammad Ali dynasty reigned over Egypt from 1805 to 1953. Their rule also extended to Sudan throughout much of this period, as well as to the Levant, and Hejaz during the first half of the 19th century. The Muhammad Ali dynasty was founded by Muhammad Ali Pasha, an Albanian commander in the expeditionary force sent by the Ottoman Empire in 1801 to dislodge the French occupation of Egypt led by Napoleon Bonaparte. The defeat and departure of the French left a power vacuum in Egypt, which had been an Ottoman province since the 16th century, but in which the pre-Ottoman Mamluk military caste maintained considerable power. After a three-year civil war, Muhammad Ali managed to consolidate his control over Egypt, and declared himself Khedive of the country. The Ottoman Porte refused to acknowledge this title, instead recognizing Muhammad Ali by the more junior title of &quot;Wāli&quot; (meaning governor or viceroy) on 18 June 1805, making Muhammad Ali the successor to Ahmad Khurshid Pasha in that position. In the years following his consolidation of power, Muhammad Ali extended
+পার্মিয়ান যুগের ব্যাপ্তিকাল হল ৩০ কোটি বছর পূর্ব হতে ২৫ কোটি বছর পূর্ব পর্যন্ত এবং এটি প্যালিওজোয়িক মহাযুগের সর্বশেষ যুগ ছিল। এই যুগের শুরুতে, সকল মহাদেশ পরস্পরের সাথে সংযুক্ত হয়ে সুপারমহাদেশ প্যানজিয়া গঠন করে যা প্যানথালাসা নামক মহাসাগর দ্বারা আবৃত ছিল। এই সময় পৃথিবী খুব শুষ্ক ছিল এবং ঋতুগুলিও খুব রুক্ষ ছিল কারণ প্যানজিয়ার অভ্যন্তরের জলবায়ু এর বৃহৎ পানির উৎস দ্বারা নিয়ন্ত্রিত হতো না। নতুন শুষ্ক | Pangaea or Pangea (/ pænˈdʒiːə /) was a supercontinent that existed during the late Paleozoic and early Mesozoic eras. It assembled from earlier continental units approximately 335 million years ago, and it began to break apart about 175 million years ago. In contrast to the present Earth and its distribution of continental mass, much of Pangaea was in the southern hemisphere and surrounded by a superocean, Panthalassa. Pangaea was the most recent supercontinent to have existed and the first to be reconstructed by geologists.
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query1496 · negative_test_query1496_00005 · PARTIAL
 
-Windows 191180 / 475561 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5862 passage 9
+Windows 203207 / 475221 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5844 passage 5
 
-1922 independence followed protectorate with British troops remaining
+Both describe dominant diapsids and synapsids, early conifers and mass extinction, while naming different species and consequences.
 
 Evaluation | Training
 ---|---
-ক্তরাজ্যের উপর নির্ভরশীল একটি অঞ্চলের মর্যাদা দেয়। ১৯২২ সালে মিশর নামমাত্র স্বাধীনতা লাভ করে এবং এটিকে একটি সংবিধানিক রাজতন্ত্রে পরিণত করা হয়। কিন্তু এতে ব্রিটিশ সেনা উপস্থিতি অব্যাহত থাকে। ১৯৪০-এর দশকে দেশটি আরব লিগ নামের একটি সংস্থা প্রতিষ্ঠা করতে সাহায্য করে, যাতে একাধিক আরব রাষ্ট্র সহযোগিতার উদ্দেশ্যে একত্রিত হয়। আরব লিগ মিশরের প্রতিবেশী অঞ্চল ফিলিস্তিনের স্থানীয় আরব জনগণ ও সম্প্রতি ইউরোপ থেকে | ontinued to simmer for the next 25 years. In 1922, Egypt, which had been declared a British protectorate at the outbreak of the First World War, was granted formal independence, though it continued to be a British client state until 1954. British troops remained stationed in Egypt until the signing of the Anglo-Egyptian Treaty in 1936, under which it was agreed that the troops would withdraw but continue to occupy and defend the Suez Canal zone. In return, Egypt was assisted to join the League of Nations. Iraq, a British mandate since 19
+রের জলবায়ু এর বৃহৎ পানির উৎস দ্বারা নিয়ন্ত্রিত হতো না। নতুন শুষ্ক জলবায়ুতে ডায়াপসিড এবং সিন্যাপসিড উদ্ভূত হয়। ডিমেট্রডন এবং ইডাফোসরাসের মত প্রাণীগুলি নতুন মহাদেশে প্রাধান্য বিস্তার করেছিল। প্রথম কনিফার উদ্ভিদ সৃষ্টি হয় এবং স্থলজ জমিতে আধিপত্য করে। পার্মিয়ান যুগের শেষের দিকে স্কুটোসরাস এবং গোরগনোপসিড দ্বারা শূণ্য মরুভূমি পূর্ণ হয়ে যায়। এরপর তারা পৃথিবীর আরও ৯৫% প্রজাতির সাথে সাথে আকস্মিক | appeared. Fish, arthropods, amphibians, anapsida, synapsida, euryapsida and diapsida all evolved during the Paleozoic. Life began in the ocean but eventually transitioned onto land, and by the late Paleozoic, it was dominated by various forms of organisms. Great forests of primitive plants covered the continents, many of which formed the coal beds of Europe and eastern North America. Towards the end of the era, large, sophisticated diapsida and synapsida were dominant and the first modern plants (conifers) appeared. The Paleozoic Era ended with the largest mass extinction in Earth&#x27;s history, the Permian–Triassic extinction event. The effects of this catastrophe were so devastating that it took life on land 30 million years into the Mesozoic to recover. Recovery of life in the sea may have been much faster. Geology In North America, the era began with deep sedimentary basins along the eastern, southeastern, and western sides of the continent, while the interior was dry land. As the era proceeded, the marginal seas periodically washed over the stable interior, leaving
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query1496 · negative_test_query1496_00006 · PARTIAL
 
-Windows 191182 / 419750 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2831 passage 15
+Windows 203209 / 482067 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 2010 passage 11
 
-British departure, Nasser and 1958–61 Syrian union
+Both give the Triassic, Jurassic and Cretaceous order and age of reptiles, while training focuses on Jurassic extinctions.
 
 Evaluation | Training
 ---|---
-কে ক্ষমতা থেকে উৎখাত করে নির্বাসনে পাঠায়, ব্রিটিশ সেনাদের দেশ থেকে উৎখাত করে এবং তাদের নেতা জামাল আবদেল নাসের প্রায় ২০০০ বছর পরে প্রথম স্থানীয় মিশরীয় হিসেবে দেশটির শাসনক্ষমতার অধিকারী হন। ১৯৫৩ খ্রিস্টাব্দে মিশর একটি প্রজাতান্ত্রিক রাষ্ট্রে পরিণত হয়। নাসের মিশরকে আরব বিশ্বের নেতৃস্থানীয় রাষ্ট্র হিসেবে দেখতে চেয়েছিলেন। ১৯৫৮ থেকে ১৯৬১ সালে মিশর ও সিরিয়া একত্রে মিলে একীভূত আরব প্রজাতন্ত্র নামের একটি | the first President of the Republic. Reign of president Nasser (1956–1970) Naguib was forced to resign in 1954 by Gamal Abdel Nasser - the real architect of the 1952 movement - and was later put under house arrest. Nasser assumed power as President in June 1956. British forces completed their withdrawal from the occupied Suez Canal Zone on 13 June 1956. He nationalised the Suez Canal on 26 July 1956, prompting the 1956 Suez Crisis. In 1958, Egypt and Syria formed a sovereign union known as the United Arab Republic. The union was short-lived, ending in 1961 when Syria seceded, thus ending the union. During most of its existence, the United Arab Republic was also in a loose confederation with North Yemen (or the Mutawakkilite Kingdom of Yemen), known as the United Arab States. In 1959, the All-Palestine Government of the Gaza Strip, an Egyptian client state, was absorbed into the United Arab Republic under the pretext of Arab union, and was never restored. In the early 1960s, Egypt became fully involved in the North Yemen Civil War. The Egyptian President, Gamal Abdel Nasser,
+মেসোজোয়িক মহাযুগের ব্যাপ্তিকাল হল ২৫.২ কোটি বছর পূর্ব হতে ৬.৬ কোটি বছর পূর্ব পর্যন্ত। মেসোজোয়িককে &quot;ডাইনোসরের যুগ&quot; ও বলা হয় এবং এই ১৫ কোটি বছর সময়ে স্থলে, জলে এবং বায়ুতে অনেক সরিসৃপ প্রাণীর উত্থান ঘটে। মেসোজোয়িকে তিনটি যুগ রয়েছে: ট্রায়াসিক, জুরাসিক এবং ক্রিটেশিয়াস। | The Jurassic period (; from Jura Mountains) is a geologic period and system that spanned 56 million years from the end of the Triassic Period million years ago (Mya) to the beginning of the Cretaceous Period Mya. The Jurassic constitutes the middle period of the Mesozoic Era, also known as the Age of Reptiles. The start of the period was marked by the major Triassic–Jurassic extinction event. Two other extinction events occurred during the period: the Pliensbachian-Toarcian extinction in the Early Jurassic, and the Tithonian event at the end; neither event ranks among the &quot;Big Five&quot; mass extinctions, however.
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query1496 · negative_test_query1496_00006 · PARTIAL
 
-Windows 191183 / 419750 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2831 passage 15
+Windows 203209 / 1292269 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 5711 passage 0
 
-Suez nationalization and short-lived Syrian union match
+Both give similar Mesozoic dates, subdivisions and dinosaur dominance, while training develops extinction and diversity figures.
 
 Evaluation | Training
 ---|---
-১ সালে মিশর ও সিরিয়া একত্রে মিলে একীভূত আরব প্রজাতন্ত্র নামের একটি রাষ্ট্র গঠন করেছিল, কিন্তু সেটি টেকেনি। নাসের আরব সমাজতন্ত্রের প্রবক্তা ছিলেন। তিনি ব্রিটিশদের কাছ থেকে অনেক শিল্প কারখানা ও সুয়েজ খালের রাষ্ট্রায়ত্তকরণ সম্পন্ন করেন। তাঁর শাসনামলে মিশর ও ইসরায়েলের মধ্যে আরও দুইবার (১৯৫৬ ও ১৯৬৭ সালে) যুদ্ধ হয়। ১৯৭০ সালে আনওয়ার এল-সাদাত মিশরের রাষ্ট্রপতি হন। ১৯৭৩ সালে মিশর ইসরায়েলের সাথে আরেকটি | the first President of the Republic. Reign of president Nasser (1956–1970) Naguib was forced to resign in 1954 by Gamal Abdel Nasser - the real architect of the 1952 movement - and was later put under house arrest. Nasser assumed power as President in June 1956. British forces completed their withdrawal from the occupied Suez Canal Zone on 13 June 1956. He nationalised the Suez Canal on 26 July 1956, prompting the 1956 Suez Crisis. In 1958, Egypt and Syria formed a sovereign union known as the United Arab Republic. The union was short-lived, ending in 1961 when Syria seceded, thus ending the union. During most of its existence, the United Arab Republic was also in a loose confederation with North Yemen (or the Mutawakkilite Kingdom of Yemen), known as the United Arab States. In 1959, the All-Palestine Government of the Gaza Strip, an Egyptian client state, was absorbed into the United Arab Republic under the pretext of Arab union, and was never restored. In the early 1960s, Egypt became fully involved in the North Yemen Civil War. The Egyptian President, Gamal Abdel Nasser,
+মেসোজোয়িক মহাযুগের ব্যাপ্তিকাল হল ২৫.২ কোটি বছর পূর্ব হতে ৬.৬ কোটি বছর পূর্ব পর্যন্ত। মেসোজোয়িককে &quot;ডাইনোসরের যুগ&quot; ও বলা হয় এবং এই ১৫ কোটি বছর সময়ে স্থলে, জলে এবং বায়ুতে অনেক সরিসৃপ প্রাণীর উত্থান ঘটে। মেসোজোয়িকে তিনটি যুগ রয়েছে: ট্রায়াসিক, জুরাসিক এবং ক্রিটেশিয়াস। | ¿Están todos extintos? Desde que se originó la vida en la Tierra (hace 3770 Ma. según las últimas evidencias), la evolución ha ido dejando la huella de innumerables organismos vivos en el planeta. Algunos evolucionaron convirtiéndose en nuevas especies mientras otros desaparecieron debido a multitud de factores, principalmente ambientales. Entre ellos, los dinosaurios. ¿Cuándo vivieron los dinosaurios? La Era Mesozoica (desde hace 251 Ma. hasta hace 65 Ma.) en la escala temporal de la Tierra se divide en tres períodos de tiempo: Triásico, Jurásico y Cretácico. Durante estos períodos los dinosaurios fueron los vertebrados terrestres dominantes de nuestro planeta. Un clado de reptiles muy diverso que prácticamente desapareció en la extinción masiva del Cretácico-Terciario finalizando así la Era Mesozoica. Paleontología, dinosaurios y aves Tanto con los estudios de restos fósiles como evolutivos, se han identificado hasta la fecha más de 500 géneros distintos y 1.000 especies de dinosaurios. Pese a las diferencias de tamaño (de los 35 cm del A. huxleyi a los
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query1496 · negative_test_query1496_00007 · PARTIAL
 
-Windows 191184 / 1579187 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 18033 passage 1
+Windows 203210 / 1585322 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 19089 passage 4
 
-1978 accords preceded 1979 peace under Carter mediation
+Both name the three Triassic divisions, while evaluation gives overall timing and training names Middle Triassic stages.
 
 Evaluation | Training
 ---|---
-ল-সাদাত মিশরের রাষ্ট্রপতি হন। ১৯৭৩ সালে মিশর ইসরায়েলের সাথে আরেকটি স্বল্পমেয়াদী যুদ্ধে অংশগ্রহণ করে। ১৯৭৮ সালে রাষ্ট্রপতি সাদাত মার্কিন যুক্তরাষ্ট্রের মধ্যস্থতায় তৎকালীন ইসরায়েলি প্রধানমন্ত্রী মেনাকেম বেগিনের সাথে বৈঠক করেন। এই বৈঠকের সূত্র ধরে ১৯৭৯ সালে মিশর ও ইসরায়েলের মধ্যে এক ঐতিহাসিক শান্তিচুক্তি (ক্যাম্প ডেভিড চুক্তি) সম্পাদিত হয়। মিশর গাজা উপত্যকা থেকে সেনা প্রত্যাহার করে নেয় ও ইসরায়েলকে | The Egypt–Israel peace treaty (; , Heskem HaShalom Bein Yisrael LeMitzrayim) was signed in Washington, D.C., United States, on 26 March 1979, following the 1978 Camp David Accords. The Egypt–Israel treaty was signed by Anwar Sadat, President of Egypt, and Menachem Begin, Prime Minister of Israel, and witnessed by Jimmy Carter, President of the United States.
+ট্রায়াসিকের ব্যাপ্তিকাল হল ২৫ কোটি বছর পূর্ব হতে ২০ কোটি বছর পূর্ব পর্যন্ত। পৃথিবীর ইতিহাসে ট্রায়াসিক হল পার্মিয়ান বিলুপ্তি এবং লাস জুরাসিকের মধ্যবর্তী জনশূণ্য পরিবর্তনশীল সময়। এর তিনটি উপযুগ রয়েছে: আদিম ট্রায়াসিক, মধ্য ট্রায়াসিক এবং অন্ত্য ট্রায়াসিক। | In the geologic timescale, the Middle Triassic is the second of three epochs of the Triassic period or the middle of three series in which the Triassic system is divided in chronostratigraphy. The Middle Triassic spans the time between Ma and Ma (million years ago). It is preceded by the Early Triassic Epoch and followed by the Late Triassic Epoch. The Middle Triassic is divided into the Anisian and Ladinian ages or stages.
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query1497 · negative_test_query1497_00006 · PARTIAL
 
-Windows 191185 / 545448 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13165 passage 10
+Windows 203220 / 801960 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 14684 passage 9
 
-Mubarak succession, Arab League return and Gulf War coalition
+Both give the WWF&#x27;s report and frequency, while supplying different information on methods and contributors.
 
 Evaluation | Training
 ---|---
-ত হয়। মিশর গাজা উপত্যকা থেকে সেনা প্রত্যাহার করে নেয় ও ইসরায়েলকে আনুষ্ঠানিক স্বীকৃতি দেয়। বেশির ভাগ আরব রাষ্ট্রই এই চুক্তির ব্যাপারে নারাজ ছিল। ১৯৮১ সালে মুসলমান চরমপন্থীরা সাদাতকে হত্যা করে। নতুন রাষ্ট্রপতি হোসনি মুবারকের নেতৃত্বে মিশরের সাথে অন্যান্য আরব রাষ্ট্রের সম্পর্কের উন্নতি ঘটে। তবে মিশর ১৯৯১ সালে ইরাকের বিরুদ্ধে সম্মিলিত জোটের অংশ হিসেবে ১ম পারস্য উপসাগরীয় যুদ্ধে অংশগ্রহণ করে। &quot;আরব বসন্ত&quot; | k was injured during the assassination of President Sadat in October 1981 by soldiers led by Lieutenant Khalid Islambouli. Following Sadat&#x27;s death, Mubarak became the fourth president of Egypt and the chairman of the National Democratic Party (NDP). Egypt&#x27;s return to the Arab League Until Libya&#x27;s suspension from the Arab League at the beginning of the Libyan Civil War, Egypt was the only state in the history of the organization to have had its membership suspended, because of President Sadat&#x27;s peace treaty with Israel. In 1989, Egypt was re-admitted as a full member and the League&#x27;s headquarters were moved to their original location in Cairo. Gulf War of 1991 Egypt was a member of the allied coalition during the 1991 Gulf War; Egyptian infantry were some of the first to land in Saudi Arabia to remove Iraqi forces from Kuwait. Egypt&#x27;s participation in the war solidified its central role in the Arab World and brought financial benefits for the Egyptian government. Reports that sums of up to per soldier were paid or debt forgiven were published in the news media. According to The
+ন এ রিপোর্টে এ হুঁশিয়ারি জানায়। এ রিপোর্ট তৈরির কাজে বিশ্বের নানা প্রান্তের ৫৯ জন বিজ্ঞানী সহযোগিতা করেন। প্রতি দুই বছর অন্তর লিভিং প্লানেট রিপোর্ট নামে বন্যপ্রাণী সংরক্ষণ গবেষণা পত্র প্রকাশ করে দ্য ডব্লিউডব্লিউএফ। এর মাধ্যমে তারা বিশ্বের বিভিন্ন দেশে বন্যপ্রাণীর সংখ্যা ও সংরক্ষণ বিষয়ে পরিসংখ্যান উপস্থাপন করে। | The Living Planet Report is published every two years by the World Wide Fund for Nature since 1998. It is based on the Living Planet Index and ecological footprint calculations.
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query1497 · negative_test_query1497_00006 · PARTIAL
 
-Windows 191186 / 851372 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 122 passage 16
+Windows 203220 / 801959 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 14684 passage 8
 
-Brotherhood achieved electoral power; Morsi subsequently deposed
+Both identify the biennial WWF Living Planet Report, while evaluation adds scientist participation and training gives institutional and index history.
 
 Evaluation | Training
 ---|---
-োটের অংশ হিসেবে ১ম পারস্য উপসাগরীয় যুদ্ধে অংশগ্রহণ করে। &quot;আরব বসন্ত&quot; পর্বে এসে একটি গণঅভ্যুত্থানের বদৌলতে মুবারকের সেনা-সমর্থিত শাসনের অবসান ঘটে এবং নির্বাচনে মুসলমান ভ্রাতৃত্ব নামক ধর্মভিত্তিক রাজনৈতিক দলের জয় হয়, কিন্তু তাদেরকেও কিছুদিন পরে ক্ষমতাচ্যুত করা হয়। বর্তমানে মিশরে ইসলামী উগ্রবাদের উত্থান ঘটেছে এবং এতে স্থানীয় মুসলমান ও খ্রিস্টান সম্প্রদায়ের মধ্যে বহু শতাব্দী যাবৎ বিদ্যমান সৌহার্দ্যমূলক | Despite periodic repression, the Brotherhood has become one of the most influential movements in the Islamic world, particularly in the Arab world. For many years it was described as &quot;semi-legal&quot; and was the only opposition group in Egypt able to field candidates during elections. In the Egyptian parliamentary election, 2011–2012, the political parties identified as &quot;Islamist&quot; (the Brotherhood&#x27;s Freedom and Justice Party, Salafi Al-Nour Party and liberal Islamist Al-Wasat Party) won 75% of the total seats. Mohamed Morsi, an Islamist democrat of Muslim Brotherhood, was the first democratically elected president of Egypt. He was deposed during the 2013 Egyptian coup d&#x27;état.
+ন এ রিপোর্টে এ হুঁশিয়ারি জানায়। এ রিপোর্ট তৈরির কাজে বিশ্বের নানা প্রান্তের ৫৯ জন বিজ্ঞানী সহযোগিতা করেন। প্রতি দুই বছর অন্তর লিভিং প্লানেট রিপোর্ট নামে বন্যপ্রাণী সংরক্ষণ গবেষণা পত্র প্রকাশ করে দ্য ডব্লিউডব্লিউএফ। এর মাধ্যমে তারা বিশ্বের বিভিন্ন দেশে বন্যপ্রাণীর সংখ্যা ও সংরক্ষণ বিষয়ে পরিসংখ্যান উপস্থাপন করে। | The World Wide Fund for Nature (WWF) is an international non-governmental organization founded in 1961, working in the field of the wilderness preservation, and the reduction of humanity&#x27;s footprint on the environment. It was formerly named the World Wildlife Fund, which remains its official name in Canada and the United States. The living planet report is published every two years by WWF since 1998, it is based on living planet index and ecological footprint calculation.
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query1497 · negative_test_query1497_00006 · PARTIAL
 
-Windows 191188 / 1354872 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 21421 passage 8
+Windows 203219 / 842448 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 3711 passage 2
 
-Regional power and five founding memberships match
+Both cite WWF wildlife declines since 1970, while giving different percentages and report detail.
 
 Evaluation | Training
 ---|---
-েছে। দেশটির বর্তমান রাষ্ট্রপতি আবদেল ফাত্তাহ আল সিসি। মিশরকে উত্তর আফ্রিকা, মধ্যপ্রাচ্য ও ইসলামী বিশ্বের একটি আঞ্চলিক শক্তি, এবং বিশ্বমঞ্চে একটি মধ্যম শক্তি হিসেবে গণ্য করা হয়। দেশটি জাতিসংঘ, আরব লিগ, জোট-নিরপেক্ষ আন্দোলন, আফ্রিকান ঐক্য এবং ইসলামী সহযোগিতা সংস্থার প্রতিষ্ঠাতা সদস্য। | Egypt is considered to be a regional power in North Africa, the Middle East and the Muslim world, and a middle power worldwide. It is a developing country having a diversified economy, which is the third-largest in Africa, the 38th-largest economy by nominal GDP and 127th by nominal GDP per capita. Egypt is a founding member of the United Nations, the Non-Aligned Movement, the Arab League, the African Union, Organisation of Islamic Cooperation and the World Youth Forum.
+১৯৭০ সাল থেকে এ পর্যন্ত ৬০ শতাংশ স্তন্যপায়ী জীবজন্তু, পাখি, মাছ ও সরীসৃপ জাতীয় প্রাণী ধ্বংসের পেছনে ভূমিকা রয়েছে মানুষের। বিশ্বের শীর্ষস্থানীয় বিজ্ঞানীরা সতর্ক করে দিয়ে বলেছেন, বন্যপ্রাণী ধ্বংস এখন এমন এক পর্যায়ে পৌঁছে গেছে যে, মানব সভ্যতাও হুমকির মুখে পড়তে যাচ্ছে। ওয়ার্ল্ড ওয়াইল্ড ফান্ড ফর নেচার (ডব্লিউডব্লিউএফ) সম্প্রতি নতুন এ রিপোর্টে এ হুঁশিয়ারি জানায়। এ রিপোর্ট তৈরির কাজে বিশ্বের নানা | In absolute terms, the planet has lost 52% of its biodiversity since 1970 according to a 2014 study by the World Wildlife Fund. The Living Planet Report 2014 claims that &quot;the number of mammals, birds, reptiles, amphibians and fish across the globe is, on average, about half the size it was 40 years ago&quot;. Of that number, 39% accounts for the terrestrial wildlife gone, 39% for the marine wildlife gone, and 76% for the freshwater wildlife gone. Biodiversity took the biggest hit in Latin America, plummeting 83 percent. High-income countries showed a 10% increase in biodiversity, which was canceled out by a loss in low-income countries. This is despite the fact that high-income countries use five times the ecological resources of low-income countries, which was explained as a result of process whereby wealthy nations are outsourcing resource depletion to poorer nations, which are suffering the greatest ecosystem losses.
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query1497 · negative_test_query1497_00007 · PARTIAL
 
-Windows 191174 / 485646 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 4044 passage 13
+Windows 203221 / 1044240 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 7532 passage 6
 
-Upper and Lower Egypt unified, three named kingdoms
+Both report roughly one-quarter unaffected land and a projected tenth by 2050, while training adds socioeconomic effects.
 
 Evaluation | Training
 ---|---
-মিশরে বিশ্বের ইতিহাসের সবচেয়ে দীর্ঘমেয়াদী ধারাবাহিক সভ্যতাটি অবস্থিত। আনুমানিক ৩০০০ খ্রিস্টপূর্বাব্দে ঊর্ধ্ব ও নিম্ন মিশর অঞ্চলটি একীভূত হয়ে মিশরে জন্ম হয়। মিশরের ইতিহাসের প্রথম ২৫০০ বছরের প্রায় পুরোটা জুড়েই (২৯২৫ খ্রিস্টপূর্বাব্দ থেকে ৩৩২ খ্রিস্টপূর্বাব্দ পর্যন্ত) স্থানীয় রাজা ও রাণীরা দেশটি শাসন করেন। মিশরের প্রাচীন ইতিহাসকে পুরাতন, মধ্য ও নতুন রাজ্য এই তিন পর্বে ভাগ করা হয়েছে এবং এগুলিকে | Ancient Egypt was a civilization of ancient Northeastern Africa, concentrated along the lower reaches of the Nile River in the place that is now the country Egypt. Egyptian civilization followed prehistoric Egypt and coalesced around 3100 BC (according to conventional Egyptian chronology) with the political unification of Upper and Lower Egypt under Menes (often identified with Narmer). The history of ancient Egypt occurred as a series of stable kingdoms, separated by periods of relative instability known as Intermediate Periods: the Old Kingdom of the Early Bronze Age, the Middle Kingdom of the Middle Bronze Age and the New Kingdom of the Late Bronze Age.
+২০১৮ সালে প্রকাশিত রিপোর্টে বলা হচ্ছে, বিশ্বের চার ভাগ অঞ্চলের মধ্যে মাত্র এক ভাগ অঞ্চলে মানবসৃষ্ট এ বিপর্যয় থেকে বন্যপ্রাণীরা নিরাপদ রয়েছে। তা ছাড়া বাকি তিন ভাগে তাদের জীবন চরমভাবে সঙ্কটাপন্ন। ২০৫০ সাল নাগাদ বিশ্বের দশ ভাগের মধ্যে নয় ভাগ অঞ্চল বন্যপ্রাণী বসবাসের অনুপযুক্ত হয়ে পড়বে। | Menos de una cuarta parte de la superficie terrestre de la Tierra ha escapado al impacto de la actividad humana, y para 2050 los expertos estiman que esta cifra será inferior al 10%. La Plataforma Intergubernamental Científico-Normativa sobre Diversidad Biológica y Servicios de los Ecosistemas (IPBES) advierte hoy de que la degradación de la tierra afectará negativamente a dos tercios de la humanidad y es el principal factor de extinción de especies. CATHERINE HARTE informa El empeoramiento de la degradación de la tierra en todo el mundo está socavando el bienestar de 3.200 millones de personas y es la principal causa de la pérdida de especies, según un nuevo informe publicado hoy. La histórica evaluación de tres años realizada por la Plataforma Intergubernamental Científico-Política sobre Diversidad Biológica y Servicios de los Ecosistemas (IPBES) afirma que la degradación de la tierra costó el equivalente al 10% del producto bruto anual del mundo en 2010 por la pérdida de biodiversidad y servicios de los ecosistemas. Sus autores afirman que también ha
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query1499 · negative_test_query1499_00005 · PARTIAL
 
-Windows 191177 / 486903 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 4805 passage 5
+Windows 203246 / 593427 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16461 passage 7
 
-Egypt gradually shifted from Christian to Muslim majority
+Both describe acid-related damage to marble and avoiding acid cleaners, while training emphasizes limestone and evaluation describes black crust.
 
 Evaluation | Training
 ---|---
-ট কোনস্তানতিন খ্রিস্টানদেরকে ধর্মপালনের অনুমতি দিলে মিশরে কপ্টীয় খ্রিস্টাব মন্ডলীর উদ্ভব ঘটে। এর পরে ৬৪২ খ্রিস্টাব্দে এসে আরব মুসলমানেরা মিশর বিজয় করে। এর কয়েক শতাব্দীর মধ্যেই মিশর একটি আরব রাষ্ট্রে রূপান্তরিত হয়। মিশরের অধিবাসীরা ধীরে ধীরে খ্রিস্টধর্ম থেকে ইসলাম ধর্মে ধর্মান্তরিত হয়। এসময় মিশর উমায়িদ ও আব্বাসিদ রাজবংশের অধীনে ছিল। ১৫১৭ খ্রিস্টাব্দে তুর্কি উসমানীয় সাম্রাজ্য মিশরের নিয়ন্ত্রণ | Although Egypt was a majority Christian country before the 7th Century, after Islam arrived, the country was slowly Islamified to become a majority Muslim country. Egypt emerged as a centre of politics and culture in the Muslim world. Under Anwar Sadat, Islam became the official state religion and Sharia the main source of law. It is estimated that 15 million Egyptians follow Native Sufi orders, with the Sufi leadership asserting that the numbers are much greater as many Egyptian Sufis are not officially registered with a Sufi order.
+সুতরাং ভিনেগার বা অন্যান্য অম্লীয় দ্রবণ মার্বেলে ব্যবহার করা অনুচিত। একইভাবে কার্বনেশন, সালফেশন বা &quot;ব্ল্যাক-ক্রাস্ট&quot; (ক্যালসিয়াম সালফেট, নাইট্রেট ও কার্বন কণার পুঞ্জিভূতকরণ) গঠনের কারণে বাইরের মার্বেল ভাষ্কর্য, কবরের পাথর বা অন্যান্য মার্বেল কাঠামো অ্যাসিড বৃষ্টিতে ক্ষতিগ্রস্থ হয়। | ried limestone, called Indiana limestone. Many famous buildings in London are built from Portland limestone. Limestone was also a very popular building block in the Middle Ages in the areas where it occurred, since it is hard, durable, and commonly occurs in easily accessible surface exposures. Many medieval churches and castles in Europe are made of limestone. Beer stone was a popular kind of limestone for medieval buildings in southern England. Limestone and (to a lesser extent) marble are reactive to acid solutions, making acid rain a significant problem to the preservation of artifacts made from this stone. Many limestone statues and building surfaces have suffered severe damage due to acid rain. Acid-based cleaning chemicals can also etch limestone, which should only be cleaned with a neutral or mild alkaline-based cleaner. Other uses include: &#42; It is the raw material for the manufacture of quicklime (calcium oxide), slaked lime (calcium hydroxide), cement and mortar. &#42; Pulverized limestone is used as a soil conditioner to neutralize acidic soils. &#42; Is crushed for use as
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query150 · negative_test_query150_00005 · PARTIAL
 
-Windows 191182 / 1214505 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 3723 passage 4
+Windows 187111 / 580592 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15557 passage 2
 
-Nasser overthrew monarchy and led pan-Arab union with Syria
+Kosher and halal use cutting and blood drainage
 
 Evaluation | Training
 ---|---
-কে ক্ষমতা থেকে উৎখাত করে নির্বাসনে পাঠায়, ব্রিটিশ সেনাদের দেশ থেকে উৎখাত করে এবং তাদের নেতা জামাল আবদেল নাসের প্রায় ২০০০ বছর পরে প্রথম স্থানীয় মিশরীয় হিসেবে দেশটির শাসনক্ষমতার অধিকারী হন। ১৯৫৩ খ্রিস্টাব্দে মিশর একটি প্রজাতান্ত্রিক রাষ্ট্রে পরিণত হয়। নাসের মিশরকে আরব বিশ্বের নেতৃস্থানীয় রাষ্ট্র হিসেবে দেখতে চেয়েছিলেন। ১৯৫৮ থেকে ১৯৬১ সালে মিশর ও সিরিয়া একত্রে মিলে একীভূত আরব প্রজাতন্ত্র নামের একটি | Gamal Abdel Nasser Hussein (15 January 1918 – 28 September 1970) was the second President of Egypt, serving from 1954 until his death in 1970. Nasser led the 1952 overthrow of the monarchy and introduced far-reaching land reforms the following year. Following a 1954 attempt on his life by a Muslim Brotherhood member, he cracked down on the organization, put President Mohamed Naguib under house arrest and assumed executive office. He was formally elected president in June 1956. Nasser&#x27;s popularity in Egypt and the Arab world skyrocketed after his nationalization of the Suez Canal and his political victory in the subsequent Suez Crisis. Calls for pan-Arab unity under his leadership increased, culminating with the formation of the United Arab Republic with Syria from 1958 to 1961. In 1962, Nasser began a series of major socialist measures and modernization reforms in Egypt. Despite setbacks to his pan-Arabist cause, by 1963 Nasser&#x27;s supporters gained power in several Arab countries, but he became embroiled in the North Yemen Civil War and eventually the much larger Arab Cold War. He
+তিনটি পদ্ধতিই ধারালো ছুরি ব্যবহার করে। কোশার, শেচিতা ও হালাল পদ্ধতিতে, প্রাণীটিকে দ্রুত গতিতে বধ করা হয়, নিরবচ্ছিন্নভাবে শ্বাসনালি, খাদ্যনালী, ক্যারোটিড ধমনী, জাগুলার শিরা ও ভ্যাগাস স্নায়ু বিচ্ছিন্ন করা হয়, এর পরে একটি সময় যেখানে পশুর রক্ত ​​বের হয় বাইরে। ঝাটকা পদ্ধতিতে, একটি দ্রুত নিরবচ্ছিন্ন কাটা মাথা এবং মেরুদণ্ড বিচ্ছিন্ন করে। হালাল ও শেচিতা উভয় পদ্ধতিতে, বধ প্রক্রিয়া শুরু করার সময় ঈশ্বরের কাছে | exsanguination is mandated by Judaic kashrut (kosher) and Islamic dhabihah (halal) dietary laws. The double edged pointed knife is prohibited. Instead, a long knife with a squared off end is used that in Jewish law must be at least twice the width of the animal&#x27;s neck. The operation of sticking or exsanguination is executed faster than when using the pointed knife, as four large blood vessels in the neck are severed simultaneously. A 1978 study at the University of Veterinary Medicine Hanover indicates
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query151 · negative_test_query151_00000 · PARTIAL
 
-Windows 191183 / 1214505 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 3723 passage 4
+Windows 187115 / 1354351 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 21260 passage 10
 
-Suez nationalization, pan-Arab union and socialist reform
+Olympic gold and bronze rank conventions match
 
 Evaluation | Training
 ---|---
-১ সালে মিশর ও সিরিয়া একত্রে মিলে একীভূত আরব প্রজাতন্ত্র নামের একটি রাষ্ট্র গঠন করেছিল, কিন্তু সেটি টেকেনি। নাসের আরব সমাজতন্ত্রের প্রবক্তা ছিলেন। তিনি ব্রিটিশদের কাছ থেকে অনেক শিল্প কারখানা ও সুয়েজ খালের রাষ্ট্রায়ত্তকরণ সম্পন্ন করেন। তাঁর শাসনামলে মিশর ও ইসরায়েলের মধ্যে আরও দুইবার (১৯৫৬ ও ১৯৬৭ সালে) যুদ্ধ হয়। ১৯৭০ সালে আনওয়ার এল-সাদাত মিশরের রাষ্ট্রপতি হন। ১৯৭৩ সালে মিশর ইসরায়েলের সাথে আরেকটি | Gamal Abdel Nasser Hussein (15 January 1918 – 28 September 1970) was the second President of Egypt, serving from 1954 until his death in 1970. Nasser led the 1952 overthrow of the monarchy and introduced far-reaching land reforms the following year. Following a 1954 attempt on his life by a Muslim Brotherhood member, he cracked down on the organization, put President Mohamed Naguib under house arrest and assumed executive office. He was formally elected president in June 1956. Nasser&#x27;s popularity in Egypt and the Arab world skyrocketed after his nationalization of the Suez Canal and his political victory in the subsequent Suez Crisis. Calls for pan-Arab unity under his leadership increased, culminating with the formation of the United Arab Republic with Syria from 1958 to 1961. In 1962, Nasser began a series of major socialist measures and modernization reforms in Egypt. Despite setbacks to his pan-Arabist cause, by 1963 Nasser&#x27;s supporters gained power in several Arab countries, but he became embroiled in the North Yemen Civil War and eventually the much larger Arab Cold War. He
+শীর্ষস্থান বা চ্যাম্পিয়ন এবং তৃতীয় স্থানের অধিকারী খেলোয়াড় বা দলকে সনাতনী ধারায় যথাক্রমে স্বর্ণপদক এবং ব্রোঞ্জপদক প্রদান করা হয়ে থাকে। | An Olympic medal is awarded to successful competitors at one of the Olympic Games. There are three classes of medal to be won: gold, silver, and bronze, awarded to first, second, and third place, respectively. The granting of awards is laid out in detail in the Olympic protocols.
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query151 · negative_test_query151_00000 · PARTIAL
 
-Windows 191184 / 460266 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4940 passage 7
+Windows 187115 / 451219 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4443 passage 9
 
-Carter-mediated Camp David produced 1979 Sadat–Begin treaty
+Bronze conventionally awarded to third-place finisher
 
 Evaluation | Training
 ---|---
-ল-সাদাত মিশরের রাষ্ট্রপতি হন। ১৯৭৩ সালে মিশর ইসরায়েলের সাথে আরেকটি স্বল্পমেয়াদী যুদ্ধে অংশগ্রহণ করে। ১৯৭৮ সালে রাষ্ট্রপতি সাদাত মার্কিন যুক্তরাষ্ট্রের মধ্যস্থতায় তৎকালীন ইসরায়েলি প্রধানমন্ত্রী মেনাকেম বেগিনের সাথে বৈঠক করেন। এই বৈঠকের সূত্র ধরে ১৯৭৯ সালে মিশর ও ইসরায়েলের মধ্যে এক ঐতিহাসিক শান্তিচুক্তি (ক্যাম্প ডেভিড চুক্তি) সম্পাদিত হয়। মিশর গাজা উপত্যকা থেকে সেনা প্রত্যাহার করে নেয় ও ইসরায়েলকে | at decided to take more progressive stance towards building a comprehensive peace agreement with Israel. On 19 November 1977, Sadat became the first Arab leader to visit Israel officially when he met with Israeli Prime Minister Menachem Begin, and spoke before the Knesset in Jerusalem about his views on how to achieve a comprehensive peace to the Arab–Israeli conflict, which included the full implementation of UN Resolutions 242 and 338. He said during his visit that he hopes &quot;that we can keep the momentum in Geneva, and may God guide the steps of Premier Begin and Knesset, because there is a great need for hard and drastic decision&quot;. The Peace treaty was finally signed by Anwar Sadat and Israeli Prime Minister Menachem Begin in Washington, D.C., United States, on 26 March 1979, following the Camp David Accords (1978), a series of meetings between Egypt and Israel facilitated by US President Jimmy Carter. Both Sadat and Begin were awarded the Nobel Peace Prize for creating the treaty. In his acceptance speech, Sadat referred to the long-awaited peace desired by both Arabs and
+শীর্ষস্থান বা চ্যাম্পিয়ন এবং তৃতীয় স্থানের অধিকারী খেলোয়াড় বা দলকে সনাতনী ধারায় যথাক্রমে স্বর্ণপদক এবং ব্রোঞ্জপদক প্রদান করা হয়ে থাকে। | o the next place finishers, has been adopted in other competitive fields, such as music and writing, as well as some competitive games. Typically bronze medals are awarded only to third place, but in some contests there is some variety, such as International barbershop music contests where bronze medals are awarded for third, fourth, and fifth place.
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query151 · negative_test_query151_00000 · PARTIAL
 
-Windows 191185 / 419732 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2831 passage 6
+Windows 187115 / 1024720 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 6063 passage 12
 
-Arab backlash, Sadat&#x27;s assassination and Mubarak&#x27;s improved ties
+Gold for first and bronze for third
 
 Evaluation | Training
 ---|---
-ত হয়। মিশর গাজা উপত্যকা থেকে সেনা প্রত্যাহার করে নেয় ও ইসরায়েলকে আনুষ্ঠানিক স্বীকৃতি দেয়। বেশির ভাগ আরব রাষ্ট্রই এই চুক্তির ব্যাপারে নারাজ ছিল। ১৯৮১ সালে মুসলমান চরমপন্থীরা সাদাতকে হত্যা করে। নতুন রাষ্ট্রপতি হোসনি মুবারকের নেতৃত্বে মিশরের সাথে অন্যান্য আরব রাষ্ট্রের সম্পর্কের উন্নতি ঘটে। তবে মিশর ১৯৯১ সালে ইরাকের বিরুদ্ধে সম্মিলিত জোটের অংশ হিসেবে ১ম পারস্য উপসাগরীয় যুদ্ধে অংশগ্রহণ করে। &quot;আরব বসন্ত&quot; | led to the 1979 peace treaty in exchange for Israeli withdrawal from Sinai. Sadat&#x27;s initiative sparked enormous controversy in the Arab world and led to Egypt&#x27;s expulsion from the Arab League, but it was supported by most Egyptians. Sadat was assassinated by an Islamic extremist in October 1981. Reign of president Mubarak (1981–2011) Hosni Mubarak came to power after the assassination of Sadat in a referendum in which he was the only candidate. Hosni Mubarak reaffirmed Egypt&#x27;s relationship with Israel yet eased the tensions with Egypt&#x27;s Arab neighbours. Domestically, Mubarak faced serious problems. Even though farm and industry output expanded, the economy could not keep pace with the population boom. Mass poverty and unemployment led rural families to stream into cities like Cairo where they ended up in crowded slums, barely managing to survive. In the 1980s, 1990s, and 2000s, terrorist attacks in Egypt became numerous and severe, and began to target Christian Copts, foreign tourists and government officials. In the 1990s an Islamist group, Al-Gama&#x27;a al-Islamiyya, engaged
+শীর্ষস্থান বা চ্যাম্পিয়ন এবং তৃতীয় স্থানের অধিকারী খেলোয়াড় বা দলকে সনাতনী ধারায় যথাক্রমে স্বর্ণপদক এবং ব্রোঞ্জপদক প্রদান করা হয়ে থাকে। | Three medals are awarded: gold for first place, silver for second place, and bronze for third place. Tie breakers have not been used in every year. In the event of a tie between two gymnasts, both names are listed, and the following position (second for a tie for first, third for a tie for second) is left empty because a medal was not awarded for that position. If three gymnastics tied for a position, the following two positions are left empty.
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query151 · negative_test_query151_00002 · PARTIAL
 
-Windows 191186 / 1173050 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 8570 passage 0
+Windows 187118 / 421677 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2926 passage 15
 
-Mubarak ousted by protests; Brotherhood elected then deposed
+Gold for commander, silver officers and foreign parallels
 
 Evaluation | Training
 ---|---
-োটের অংশ হিসেবে ১ম পারস্য উপসাগরীয় যুদ্ধে অংশগ্রহণ করে। &quot;আরব বসন্ত&quot; পর্বে এসে একটি গণঅভ্যুত্থানের বদৌলতে মুবারকের সেনা-সমর্থিত শাসনের অবসান ঘটে এবং নির্বাচনে মুসলমান ভ্রাতৃত্ব নামক ধর্মভিত্তিক রাজনৈতিক দলের জয় হয়, কিন্তু তাদেরকেও কিছুদিন পরে ক্ষমতাচ্যুত করা হয়। বর্তমানে মিশরে ইসলামী উগ্রবাদের উত্থান ঘটেছে এবং এতে স্থানীয় মুসলমান ও খ্রিস্টান সম্প্রদায়ের মধ্যে বহু শতাব্দী যাবৎ বিদ্যমান সৌহার্দ্যমূলক | In 2011, hundreds of thousands of Egyptians took to the streets in an ideologically and socially diverse mass protest movement that ultimately ousted longtime president Hosni Mubarak. A protracted political crisis ensued, with the Supreme Council of the Armed Forces taking control of the country until the 2012 presidential election brought Mohamed Morsi, the former Muslim Brotherhood leader, into power as the first democratically elected President of Egypt. However, ongoing disputes between the Muslim Brotherhood and secularists led to anti-government protests and ultimately culminated in the 3 July 2013 coup d&#x27;état against Morsi, led by chief General Abdel Fattah el-Sisi. The military move deepened the political schism and led to a crackdown by security forces, resulting in the killing of over a thousand of Morsi-supporters. In 2014, Abdel Fattah el-Sisi eventually won the presidential election in a landslide victory, criticized by international observers as lacking democratic standards.
+প্রেসিডেন্ট সংশ্লিষ্ট ও মনোনীত সামরিক ব্যক্তিকে স্বর্ণপদক প্রদান করবেন। এতে আরো বলা হয়, কমান্ডিং অফিসারকে স্বর্ণপদক এবং তার অধীনস্থ কর্মকর্তাকে রৌপ্যপদক প্রদান করা হবে। অন্যান্য দেশগুলোও তাদের সামরিক এবং নৌ-বিজয়ে একই ধরনের সম্মাননা প্রদানের চর্চা করতে শুরু করে। | d with 24 carat gold. Before 1980 they were struck in 23 carat gold. Military origins Before the establishment of standard military awards, e.g., the Medal of Honor, it was common practice to have a medal specially created to provide national recognition for a significant military or naval victory or accomplishment. In the United States, Congress would enact a resolution asking the President to reward those responsible. The commanding officer would receive a gold medal and his officers silver medals. Other countries similarly honored their military and naval victors in a similar fashion. Competition medals Medals have historically been given as prizes in various types of competitive activities, especially athletics. Traditionally, medals are made of the following metals: # Gold (or another yellow metal, e.g., brass) # Silver (or another grey metal, e.g., steel) # Bronze Occasionally, Platinum medals can be awarded. These metals designate the first three Ages of Man in Greek mythology: the Golden Age, when men lived among the gods, the Silver Age, where youth lasted a
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query151 · negative_test_query151_00002 · PARTIAL
 
-Windows 191188 / 385392 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 48 passage 14
+Windows 187117 / 524293 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 11532 passage 6
 
-Same regional and worldwide middle-power assessments
+Highest decoration awarded by President for Congress
 
 Evaluation | Training
 ---|---
-েছে। দেশটির বর্তমান রাষ্ট্রপতি আবদেল ফাত্তাহ আল সিসি। মিশরকে উত্তর আফ্রিকা, মধ্যপ্রাচ্য ও ইসলামী বিশ্বের একটি আঞ্চলিক শক্তি, এবং বিশ্বমঞ্চে একটি মধ্যম শক্তি হিসেবে গণ্য করা হয়। দেশটি জাতিসংঘ, আরব লিগ, জোট-নিরপেক্ষ আন্দোলন, আফ্রিকান ঐক্য এবং ইসলামী সহযোগিতা সংস্থার প্রতিষ্ঠাতা সদস্য। | Modern Egypt is considered to be a regional and middle power, with significant cultural, political, and military influence in North Africa, the Middle East and the Muslim world. Its economy is one of the largest and most diversified in the Middle East, with sectors such as tourism, agriculture, industry and services at almost equal production levels. In 2011, longtime President Hosni Mubarak stepped down amid mass protests. Later elections saw the rise of the Muslim Brotherhood, which was ousted by the army a year later amid mass protests.
+সামরিক বাহিনীতে পুরস্কার প্রদানের সুনির্দিষ্ট মানদণ্ড প্রবর্তনের পূর্বে সর্বোচ্চ সামরিক সম্মাননা হিসেবে মেডেল অব অনার প্রদান করা হতো। উল্লেখযোগ্য সামরিক সফলতা অথবা নৌ বিজয় অথবা অর্জিত গুণাবলীকে জাতীয় পর্যায়ে স্বীকৃতি প্রদানের লক্ষ্যে স্বর্ণপদক দেয়া হয়। মার্কিন যুক্তরাষ্ট্রের কংগ্রেস আইনসভায় এ সংক্রান্ত অধ্যাদেশ জারী করা হয় যাতে প্রেসিডেন্ট সংশ্লিষ্ট ও মনোনীত সামরিক ব্যক্তিকে স্বর্ণপদক প্রদান | The Medal of Honor is the United States of America&#x27;s highest and most prestigious personal military decoration that may be awarded to recognize U.S. military service members who distinguished themselves by acts of valor. The medal is normally awarded by the President of the United States in the name of the U.S. Congress. There are three versions of the medal, one for the Army, one for the Navy, and one for the Air Force. Personnel of the Marine Corps and Coast Guard receive the Navy version. U.S. awards, including the Medal of Honor, do not have post-nominal titles, and while there is no official abbreviation, the most common abbreviations are &quot;MOH&quot; and &quot;MH&quot;. The Medal of Honor is the oldest continuously issued combat decoration of the United States armed forces.
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query151 · negative_test_query151_00002 · PARTIAL
 
-Windows 191174 / 1565115 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 15726 passage 12
+Windows 187117 / 421677 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2926 passage 15
 
-Egyptian unification circa 3100 BCE, three kingdoms
+Congressional medals recognize military and naval accomplishments
 
 Evaluation | Training
 ---|---
-মিশরে বিশ্বের ইতিহাসের সবচেয়ে দীর্ঘমেয়াদী ধারাবাহিক সভ্যতাটি অবস্থিত। আনুমানিক ৩০০০ খ্রিস্টপূর্বাব্দে ঊর্ধ্ব ও নিম্ন মিশর অঞ্চলটি একীভূত হয়ে মিশরে জন্ম হয়। মিশরের ইতিহাসের প্রথম ২৫০০ বছরের প্রায় পুরোটা জুড়েই (২৯২৫ খ্রিস্টপূর্বাব্দ থেকে ৩৩২ খ্রিস্টপূর্বাব্দ পর্যন্ত) স্থানীয় রাজা ও রাণীরা দেশটি শাসন করেন। মিশরের প্রাচীন ইতিহাসকে পুরাতন, মধ্য ও নতুন রাজ্য এই তিন পর্বে ভাগ করা হয়েছে এবং এগুলিকে | Ancient Egypt was a civilization in Northeast Africa situated in the Nile Valley. Ancient Egyptian civilization followed prehistoric Egypt and coalesced around 3100BC (according to conventional Egyptian chronology) with the political unification of Upper and Lower Egypt under Menes (often identified with Narmer). The history of ancient Egypt occurred as a series of stable kingdoms, separated by periods of relative instability known as Intermediate Periods: the Old Kingdom of the Early Bronze Age, the Middle Kingdom of the Middle Bronze Age and the New Kingdom of the Late Bronze Age.
+সামরিক বাহিনীতে পুরস্কার প্রদানের সুনির্দিষ্ট মানদণ্ড প্রবর্তনের পূর্বে সর্বোচ্চ সামরিক সম্মাননা হিসেবে মেডেল অব অনার প্রদান করা হতো। উল্লেখযোগ্য সামরিক সফলতা অথবা নৌ বিজয় অথবা অর্জিত গুণাবলীকে জাতীয় পর্যায়ে স্বীকৃতি প্রদানের লক্ষ্যে স্বর্ণপদক দেয়া হয়। মার্কিন যুক্তরাষ্ট্রের কংগ্রেস আইনসভায় এ সংক্রান্ত অধ্যাদেশ জারী করা হয় যাতে প্রেসিডেন্ট সংশ্লিষ্ট ও মনোনীত সামরিক ব্যক্তিকে স্বর্ণপদক প্রদান | d with 24 carat gold. Before 1980 they were struck in 23 carat gold. Military origins Before the establishment of standard military awards, e.g., the Medal of Honor, it was common practice to have a medal specially created to provide national recognition for a significant military or naval victory or accomplishment. In the United States, Congress would enact a resolution asking the President to reward those responsible. The commanding officer would receive a gold medal and his officers silver medals. Other countries similarly honored their military and naval victors in a similar fashion. Competition medals Medals have historically been given as prizes in various types of competitive activities, especially athletics. Traditionally, medals are made of the following metals: # Gold (or another yellow metal, e.g., brass) # Silver (or another grey metal, e.g., steel) # Bronze Occasionally, Platinum medals can be awarded. These metals designate the first three Ages of Man in Greek mythology: the Golden Age, when men lived among the gods, the Silver Age, where youth lasted a
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query151 · negative_test_query151_00003 · PARTIAL
 
-Windows 191176 / 1565116 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 15726 passage 13
+Windows 3991 / 421677 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2926 passage 15
 
-Alexander&#x27;s conquest preceded Ptolemies and Roman annexation
+Athletic competition medals historically use several metals
 
 Evaluation | Training
 ---|---
-ক ম্যাসিডোনিয়া রাজ্যের রাজা মহামতি আলেকজান্ডার মিশর আক্রমণ করেন। ম্যাসিডোনীয় জাতির লোকেরা এরপর প্রায় ৩০০ বছর ধরে ৩০ খ্রিস্টপূর্বাব্দ পর্যন্ত দেশটি শাসন করে, যাকে টলেমীয় পর্ব বলা হয়। এরপরে রোমানরা দেশটি দখলে নেয় এবং ৩৯৫ খ্রিস্টাব্দ পর্যন্ত এটিকে শাসন করে। পরবর্তীতে এটি বাইজেন্টীয় সাম্রাজ্যের অংশে পরিণত হয়। ৩১৩ সালে রোমান সম্রাট কোনস্তানতিন খ্রিস্টানদেরকে ধর্মপালনের অনুমতি দিলে মিশরে কপ্টীয় | Egypt reached the pinnacle of its power in the New Kingdom, ruling much of Nubia and a sizable portion of the Levant, after which it entered a period of slow decline. During the course of its history, Egypt was invaded or conquered by a number of foreign powers, including the Hyksos, the Nubians, the Assyrians, the Achaemenid Persians, and the Macedonians under Alexander the Great. The Greek Ptolemaic Kingdom, formed in the aftermath of Alexander&#x27;s death, ruled Egypt until 30BC, when, under Cleopatra, it fell to the Roman Empire and became a Roman province.
+জয়-পরাজয় নির্ধারণী প্রতিযোগিতায় পদক প্রদান অনেক পূর্ব থেকেই প্রবর্তিত হয়েছে। ক্রীড়া প্রতিযোগিতা বিশেষতঃ এথলেটিক্সে বিভিন্ন ধরনের পদক প্রদান করা হয়। ঐতিহ্যগতভাবে পদকে বিভিন্ন ধরনের ধাতব পদার্থ ব্যবহার করা হয়। তন্মধ্যে - | d with 24 carat gold. Before 1980 they were struck in 23 carat gold. Military origins Before the establishment of standard military awards, e.g., the Medal of Honor, it was common practice to have a medal specially created to provide national recognition for a significant military or naval victory or accomplishment. In the United States, Congress would enact a resolution asking the President to reward those responsible. The commanding officer would receive a gold medal and his officers silver medals. Other countries similarly honored their military and naval victors in a similar fashion. Competition medals Medals have historically been given as prizes in various types of competitive activities, especially athletics. Traditionally, medals are made of the following metals: # Gold (or another yellow metal, e.g., brass) # Silver (or another grey metal, e.g., steel) # Bronze Occasionally, Platinum medals can be awarded. These metals designate the first three Ages of Man in Greek mythology: the Golden Age, when men lived among the gods, the Silver Age, where youth lasted a
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query151 · negative_test_query151_00004 · PARTIAL
 
-Windows 191177 / 1607850 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22896 passage 3
+Windows 187119 / 1354351 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 21260 passage 10
 
-Muslim conquest followed by gradual Islamization and Arabization
+First three ranks receive gold silver bronze
 
 Evaluation | Training
 ---|---
-ট কোনস্তানতিন খ্রিস্টানদেরকে ধর্মপালনের অনুমতি দিলে মিশরে কপ্টীয় খ্রিস্টাব মন্ডলীর উদ্ভব ঘটে। এর পরে ৬৪২ খ্রিস্টাব্দে এসে আরব মুসলমানেরা মিশর বিজয় করে। এর কয়েক শতাব্দীর মধ্যেই মিশর একটি আরব রাষ্ট্রে রূপান্তরিত হয়। মিশরের অধিবাসীরা ধীরে ধীরে খ্রিস্টধর্ম থেকে ইসলাম ধর্মে ধর্মান্তরিত হয়। এসময় মিশর উমায়িদ ও আব্বাসিদ রাজবংশের অধীনে ছিল। ১৫১৭ খ্রিস্টাব্দে তুর্কি উসমানীয় সাম্রাজ্য মিশরের নিয়ন্ত্রণ | 𓂋𓍿𓀂𓁐𓏥𓈖𓆎𓅓𓏏𓊖 rmṯ n Km.t, the native Egyptian name and description of the Black Soil of the Nile Valley. In antiquity The name is vocalized as &quot;&quot; in the late (Bohairic) Coptic stage of the language during the Greco-Roman era. (&quot;&quot; with the plural definite article, &quot;Black Lands&quot;). Egyptians, from Greek &quot;&quot;, , from &quot;&quot;, &quot;&quot;. Prominent Ancient Greek Geographer, Strabo, provided a folk etymology stating that &quot;&quot; had evolved as a compound from &quot;&quot; , meaning &quot;Below the Aegean&quot;. In English, the noun &quot;Egyptians&quot; appears in the 14th century, in Wycliff&#x27;s Bible, as Egipcions. Copts (قبط, ), also a derivative of the Greek word , Aiguptios (&quot;Egypt, Egyptian&quot;), that appeared under Muslim rule when it overtook Roman rule in Egypt. The term referred to the Egyptian locals, to distinguish them from the Arab rulers. Coptic was the language of the Christian church and people, but lost its popularity to Arabic after the Muslim conquest. Islam became the dominant religion centuries after the Muslim conquest in Egypt. This is due to centuries of conversion from Christianity
+পুরস্কার প্রদানের ক্ষেত্রে ধারাবাহিকভাবে শীর্ষস্থান অর্জনকারীকে স্বর্ণ, রৌপ্য এবং ব্রোঞ্জ পদকের মাধ্যমে কমপক্ষে ঊনবিংশ শতক থেকে প্রদান করা হচ্ছে। | An Olympic medal is awarded to successful competitors at one of the Olympic Games. There are three classes of medal to be won: gold, silver, and bronze, awarded to first, second, and third place, respectively. The granting of awards is laid out in detail in the Olympic protocols.
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query151 · negative_test_query151_00004 · PARTIAL
 
-Windows 191179 / 863279 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 3856 passage 9
+Windows 187119 / 421678 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2926 passage 15
 
-Suez Canal opened in 1869; British occupied in 1882
+Medal sequence established by nineteenth century
 
 Evaluation | Training
 ---|---
-। তিনি দেশটির আধুনিকীকরণের লক্ষ্যে বেশ কিছু সংস্কার সাধন করেন। আলির মৃত্যুর পরে তার পরিবারের সদস্যরা প্রায় ১০০ বছর ধরে মিশরের শাসনভার নিজেদের হাতে রেখে দেন। ১৮৫৯ থেকে ১৮৬৯ খ্রিস্টাব্দ সময়কালে একটি ফরাসি নির্মাণ প্রতিষ্ঠানকে সুয়েজ খাল তৈরি করার অনুমতি দেওয়া হয়। ১৮৮২ সালে ব্রিটিশ সেনারা মিশর দখলে নিয়ে নেয় এবং ১৯১৪ সালে দেশটিকে যুক্তরাজ্যের উপর নির্ভরশীল একটি অঞ্চলের মর্যাদা দেয়। ১৯২২ সালে মিশর | In 1869 the Suez Canal opened under Napoleon III, linking the Mediterranean with the Indian Ocean. Initially the Canal was opposed by the British; but once opened, its strategic value was quickly recognised and became the &quot;jugular vein of the Empire&quot;. In 1875, the Conservative government of Benjamin Disraeli bought the indebted Egyptian ruler Isma&#x27;il Pasha&#x27;s 44 percent shareholding in the Suez Canal for £4 million (£340 million in 2013). Although this did not grant outright control of the strategic waterway, it did give Britain leverage. Joint Anglo-French financial control over Egypt ended in outright British occupation in 1882. The French were still majority shareholders and attempted to weaken the British position, but a compromise was reached with the 1888 Convention of Constantinople, which made the Canal officially neutral territory.
+পুরস্কার প্রদানের ক্ষেত্রে ধারাবাহিকভাবে শীর্ষস্থান অর্জনকারীকে স্বর্ণ, রৌপ্য এবং ব্রোঞ্জ পদকের মাধ্যমে কমপক্ষে ঊনবিংশ শতক থেকে প্রদান করা হচ্ছে। | medals can be awarded. These metals designate the first three Ages of Man in Greek mythology: the Golden Age, when men lived among the gods, the Silver Age, where youth lasted a hundred years, and the Bronze Age, the era of heroes. The custom of awarding the sequence of gold, silver, and bronze medals for the first three highest achievers dates from at least the 19th century, with the National Association of Amateur Athletes in the United States awarding such medals as early as 1884. This standard was adopted for Olympic competition at the
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query151 · negative_test_query151_00005 · PARTIAL
 
-Windows 191182 / 419727 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2831 passage 3
+Windows 187121 / 533636 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12422 passage 9
 
-1952 military takeover, 1953 republic and Nasser&#x27;s role
+First three medal tiers began at 1904 Olympics
 
 Evaluation | Training
 ---|---
-কে ক্ষমতা থেকে উৎখাত করে নির্বাসনে পাঠায়, ব্রিটিশ সেনাদের দেশ থেকে উৎখাত করে এবং তাদের নেতা জামাল আবদেল নাসের প্রায় ২০০০ বছর পরে প্রথম স্থানীয় মিশরীয় হিসেবে দেশটির শাসনক্ষমতার অধিকারী হন। ১৯৫৩ খ্রিস্টাব্দে মিশর একটি প্রজাতান্ত্রিক রাষ্ট্রে পরিণত হয়। নাসের মিশরকে আরব বিশ্বের নেতৃস্থানীয় রাষ্ট্র হিসেবে দেখতে চেয়েছিলেন। ১৯৫৮ থেকে ১৯৬১ সালে মিশর ও সিরিয়া একত্রে মিলে একীভূত আরব প্রজাতন্ত্র নামের একটি | f his son Fuad. British military presence in Egypt lasted until 1954. Republic (1953–) Following the 1952 Revolution by the Free Officers Movement, the rule of Egypt passed to military hands. On 18 June 1953, the Egyptian Republic was declared, with General Muhammad Naguib as the first President of the Republic. Reign of president Nasser (1956–1970) Naguib was forced to resign in 1954 by Gamal Abdel Nasser - the real architect of the 1952 movement - and was
+া হয়। পরবর্তীতে ১৯০৪ সালের গ্রীষ্মকালীন অলিম্পিকে প্রথম তিন স্থান অধিকারীকে স্বর্ণপদক, রৌপ্যপদক এবং ব্রোঞ্জপদক প্রদান করা হয়। এ ধারাটি পরবর্তীকালে বিভিন্ন ক্রীড়া প্রতিযোগিতায় অনুসরণ করা হয়। পদক হিসেবে স্বাগতিক দেশের টাকশাল বা কোষাগার থেকে প্রদানের দায়িত্ব অর্পণ করা হয়। ১৯২৮ গ্রীষ্মকালীন অলিম্পিক্‌সের আসর থেকে শুরু করে ১৯৬৮ গ্রীষ্মকালীন অলিম্পিক্‌সের আসর পর্যন্ত ফ্লোরেন্সে জন্মগ্রহণকারী বিখ্যাত | e noted that the use of &#x27;Gold medals&#x27; did not occur until the 1904 St. Louis, Missouri Olympic Games to represent a First place finish. The &#x27;Silver medal&#x27; did not represent Second place until the 1904 Games. In 1896, Silver was given to the winner. &#x27;Bronze medals&#x27; were not given for Third place initially. In 1896, they were given to the Second place (&quot;runner-up&quot;) finisher. In 1904, they were first given as Third place medals (&quot;second runner-up&quot;).
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query151 · negative_test_query151_00005 · PARTIAL
 
-Windows 191183 / 424513 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 333 passage 2
+Windows 187122 / 599510 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16905 passage 0
 
-Nasser&#x27;s nationalization, socialist measures, Syrian union and 1967 war
+Host name, triumphant athlete and 1928–1968 design
 
 Evaluation | Training
 ---|---
-১ সালে মিশর ও সিরিয়া একত্রে মিলে একীভূত আরব প্রজাতন্ত্র নামের একটি রাষ্ট্র গঠন করেছিল, কিন্তু সেটি টেকেনি। নাসের আরব সমাজতন্ত্রের প্রবক্তা ছিলেন। তিনি ব্রিটিশদের কাছ থেকে অনেক শিল্প কারখানা ও সুয়েজ খালের রাষ্ট্রায়ত্তকরণ সম্পন্ন করেন। তাঁর শাসনামলে মিশর ও ইসরায়েলের মধ্যে আরও দুইবার (১৯৫৬ ও ১৯৬৭ সালে) যুদ্ধ হয়। ১৯৭০ সালে আনওয়ার এল-সাদাত মিশরের রাষ্ট্রপতি হন। ১৯৭৩ সালে মিশর ইসরায়েলের সাথে আরেকটি | Nasser&#x27;s nationalization of the Suez Canal and his emergence as the political victor from the subsequent Suez Crisis substantially elevated his popularity in Egypt and the Arab world. Calls for pan-Arab unity under his leadership increased, culminating with the formation of the United Arab Republic with Syria (1958–1961). In 1962, Nasser began a series of major socialist measures and modernization reforms in Egypt. Despite setbacks to his pan-Arabist cause, by 1963 Nasser&#x27;s supporters gained power in several Arab countries and he became embroiled in the North Yemen Civil War. He began his second presidential term in March 1965 after his political opponents were banned from running. Following Egypt&#x27;s defeat by Israel in the 1967 Six-Day War, Nasser resigned, but he returned to office after popular demonstrations called for his reinstatement. By 1968, Nasser had appointed himself prime minister, launched the War of Attrition to regain lost territory, began a process of depoliticizing the military, and issued a set of political liberalization reforms. After the conclusion of the 1970
+কালীন অলিম্পিক্‌সের আসর পর্যন্ত ফ্লোরেন্সে জন্মগ্রহণকারী বিখ্যাত চিত্রকর ও ভাস্কর গিউসেপ্পি ক্যাসিওলি&#x27;র অঙ্কিত নকশার একপার্শ্বে স্বাগতিক শহরের নাম ও অন্যপার্শ্বে অলিম্পিক চ্যাম্পিয়নের প্রতিকৃতি সংবলিত পদকের প্রচলন ছিল। লক্ষ্যণীয় যে, ক্যাসিওলি&#x27;র অঙ্কিত নকশায় রোমানদের রঙ্গস্থলের দৃশ্য তুলে ধরা হয়েছে যা গ্রীক নাম থেকে উদ্ভূত। ১৯৭২ সালের গ্রীষ্মকালীন অলিম্পিক্‌স থেকে ২০০০ সালের গ্রীষ্মকালীন | top right section of the medal a space was left for the name of the Olympic host and the Games numeral. The reverse features a crowd of people carrying a triumphant athlete. His winning design was first presented at the 1928 Summer Olympics in Amsterdam. The competition saw this design used for 40 years until the 1972 Summer Olympics in Munich became the first Games with a different design for the reverse side of the medal. Cassioli&#x27;s design continued to inspire the obverse of the
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query151 · negative_test_query151_00005 · PARTIAL
 
-Windows 191184 / 387972 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 347 passage 7
+Windows 187121 / 599523 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16905 passage 9
 
-US-mediated 1978 Sadat–Begin talks led to 1979 treaty
+1904 introduces gold silver bronze for top three
 
 Evaluation | Training
 ---|---
-ল-সাদাত মিশরের রাষ্ট্রপতি হন। ১৯৭৩ সালে মিশর ইসরায়েলের সাথে আরেকটি স্বল্পমেয়াদী যুদ্ধে অংশগ্রহণ করে। ১৯৭৮ সালে রাষ্ট্রপতি সাদাত মার্কিন যুক্তরাষ্ট্রের মধ্যস্থতায় তৎকালীন ইসরায়েলি প্রধানমন্ত্রী মেনাকেম বেগিনের সাথে বৈঠক করেন। এই বৈঠকের সূত্র ধরে ১৯৭৯ সালে মিশর ও ইসরায়েলের মধ্যে এক ঐতিহাসিক শান্তিচুক্তি (ক্যাম্প ডেভিড চুক্তি) সম্পাদিত হয়। মিশর গাজা উপত্যকা থেকে সেনা প্রত্যাহার করে নেয় ও ইসরায়েলকে | The Camp David Accords were signed by Egyptian President Anwar El Sadat and Israeli Prime Minister Menachem Begin on 17 September 1978, following twelve days of secret negotiations at Camp David. The two framework agreements were signed at the White House, and were witnessed by United States President Jimmy Carter. The second of these frameworks (A Framework for the Conclusion of a Peace Treaty between Egypt and Israel) led directly to the 1979 Egypt -- Israel Peace Treaty. Due to the agreement, Sadat and Begin received the shared 1978 Nobel Peace Prize. The first framework (A Framework for Peace in the Middle East), which dealt with the Palestinian territories, was written without participation of the Palestinians and was condemned by the United Nations.
+া হয়। পরবর্তীতে ১৯০৪ সালের গ্রীষ্মকালীন অলিম্পিকে প্রথম তিন স্থান অধিকারীকে স্বর্ণপদক, রৌপ্যপদক এবং ব্রোঞ্জপদক প্রদান করা হয়। এ ধারাটি পরবর্তীকালে বিভিন্ন ক্রীড়া প্রতিযোগিতায় অনুসরণ করা হয়। পদক হিসেবে স্বাগতিক দেশের টাকশাল বা কোষাগার থেকে প্রদানের দায়িত্ব অর্পণ করা হয়। ১৯২৮ গ্রীষ্মকালীন অলিম্পিক্‌সের আসর থেকে শুরু করে ১৯৬৮ গ্রীষ্মকালীন অলিম্পিক্‌সের আসর পর্যন্ত ফ্লোরেন্সে জন্মগ্রহণকারী বিখ্যাত | history The olive wreath was the prize for the winner at the Ancient Olympic Games. It was an olive branch, of the wild-olive tree that grew at Olympia, intertwined to form a circle or a horse-shoe. According to Pausanias it was introduced by Heracles as a prize for the winner of the running race to honour Zeus. When the modern Olympic Games began in 1896 medals started to be given to successful olympan competitors. However, gold medals were not awarded at the inaugural Olympics in 1896 in Athens, Greece. The winners were instead given a silver medal and an olive branch, while runners-up received a laurel branch and a copper or bronze medal. In 1900, most winners received cups or trophies instead of medals. The custom of the sequence of gold, silver, and bronze for the first three places dates from the 1904 Summer Olympics in St. Louis, Missouri in the United States. The International Olympic Committee (IOC) has retroactively assigned gold, silver and bronze medals to the three best placed athletes in each event of the 1896 and 1900 Games. If there is a tie for any of
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query151 · negative_test_query151_00005 · PARTIAL
 
-Windows 191186 / 772234 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 10391 passage 1
+Windows 187122 / 451218 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4443 passage 9
 
-Mubarak ousted, Brotherhood elected and Morsi overthrown
+Cassioli design uses host name and Roman amphitheater
 
 Evaluation | Training
 ---|---
-োটের অংশ হিসেবে ১ম পারস্য উপসাগরীয় যুদ্ধে অংশগ্রহণ করে। &quot;আরব বসন্ত&quot; পর্বে এসে একটি গণঅভ্যুত্থানের বদৌলতে মুবারকের সেনা-সমর্থিত শাসনের অবসান ঘটে এবং নির্বাচনে মুসলমান ভ্রাতৃত্ব নামক ধর্মভিত্তিক রাজনৈতিক দলের জয় হয়, কিন্তু তাদেরকেও কিছুদিন পরে ক্ষমতাচ্যুত করা হয়। বর্তমানে মিশরে ইসলামী উগ্রবাদের উত্থান ঘটেছে এবং এতে স্থানীয় মুসলমান ও খ্রিস্টান সম্প্রদায়ের মধ্যে বহু শতাব্দী যাবৎ বিদ্যমান সৌহার্দ্যমূলক | The Egyptian crisis began with the Egyptian revolution of 2011, when hundreds of thousands of Egyptians took to the streets in an ideologically and socially diverse mass protest movement that ultimately forced longtime president Hosni Mubarak from office. A protracted political crisis ensued, with the Supreme Council of the Armed Forces taking control of the country until a series of popular elections brought the Muslim Brotherhood to power. However, disputes between elected Islamist president Mohamed Morsi and secularists continued until the anti-government protests in June 2013 that lead to the overthrow of Morsi in 2013, in what has been variably described as a coup d&#x27;état or as an ending to the second revolution, or both. Abdel Fattah el-Sisi, who announced the overthrow of Morsi, then became the leader of Egypt the following year, winning election to the presidency in a landslide victory described by EU observers as free but not necessarily fair. Nonetheless, Sisi&#x27;s election was widely recognized, and the political situation has largely stabilized since he officially took
+কালীন অলিম্পিক্‌সের আসর পর্যন্ত ফ্লোরেন্সে জন্মগ্রহণকারী বিখ্যাত চিত্রকর ও ভাস্কর গিউসেপ্পি ক্যাসিওলি&#x27;র অঙ্কিত নকশার একপার্শ্বে স্বাগতিক শহরের নাম ও অন্যপার্শ্বে অলিম্পিক চ্যাম্পিয়নের প্রতিকৃতি সংবলিত পদকের প্রচলন ছিল। লক্ষ্যণীয় যে, ক্যাসিওলি&#x27;র অঙ্কিত নকশায় রোমানদের রঙ্গস্থলের দৃশ্য তুলে ধরা হয়েছে যা গ্রীক নাম থেকে উদ্ভূত। ১৯৭২ সালের গ্রীষ্মকালীন অলিম্পিক্‌স থেকে ২০০০ সালের গ্রীষ্মকালীন | in the background and text naming the host city; the reverse showed another generic design of Nike saluting an Olympic champion. From the 1972 Summer Olympics through 2000, Cassioli&#x27;s design (or a slight modification) remained on the obverse with a custom design by the host city on the reverse. Noting that Cassioli&#x27;s design showed a Roman amphitheater for what originally were Greek games, a new obverse design was commissioned for the 2004 Summer Olympics in Athens. For the 2008 Beijing Olympics medals had a diameter of 70mm and were 6mm thick, with the front displaying a winged figure of victory and the back showed a Beijing Olympics symbol surrounded by an inset jade circle. Winter Olympics medals have been of more varied design. The silver and bronze medals have always borne the same designs. Other gold medal awards The award of a gold medal, often coupled with the award of silver and bronze medals to the next place finishers, has been adopted in other competitive fields, such as music and writing, as well as some competitive games. Typically bronze medals are awarded only to
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query151 · negative_test_query151_00005 · PARTIAL
 
-Windows 191174 / 510762 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9333 passage 1
+Windows 187120 / 472585 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5677 passage 12
 
-Unification near 3150 BCE and sequence of kingdoms
+1896 rankings and 1900 prizes precede 1904 standard
 
 Evaluation | Training
 ---|---
-মিশরে বিশ্বের ইতিহাসের সবচেয়ে দীর্ঘমেয়াদী ধারাবাহিক সভ্যতাটি অবস্থিত। আনুমানিক ৩০০০ খ্রিস্টপূর্বাব্দে ঊর্ধ্ব ও নিম্ন মিশর অঞ্চলটি একীভূত হয়ে মিশরে জন্ম হয়। মিশরের ইতিহাসের প্রথম ২৫০০ বছরের প্রায় পুরোটা জুড়েই (২৯২৫ খ্রিস্টপূর্বাব্দ থেকে ৩৩২ খ্রিস্টপূর্বাব্দ পর্যন্ত) স্থানীয় রাজা ও রাণীরা দেশটি শাসন করেন। মিশরের প্রাচীন ইতিহাসকে পুরাতন, মধ্য ও নতুন রাজ্য এই তিন পর্বে ভাগ করা হয়েছে এবং এগুলিকে | Ancient Egypt was an ancient civilization of eastern North Africa, concentrated along the northern reaches of the Nile River in Egypt. The civilization coalesced around 3150 BC with the political unification of Upper and Lower Egypt under the first pharaoh, and it developed over the next three millennia. Its history occurred in a series of stable &quot;kingdoms&quot;, separated by periods of relative instability known as &quot;intermediate periods&quot;. Ancient Egypt reached its pinnacle during the New Kingdom, after which it entered a period of slow decline. Egypt was conquered by a succession of foreign powers in this late period, and the rule of the pharaohs officially ended in 31 BC when the early Roman Empire conquered Egypt and made it a province. Although the Egyptian military forces in the Old and Middle kingdoms were well maintained, the new form that emerged in the New Kingdom showed the state becoming more organized to serve its needs.
+১৮৯৬ সালের গ্রীষ্মকালীন অলিম্পিক্‌সের আসরে বিজয়ী বা চ্যাম্পিয়ন প্রতিযোগীদেরকে স্বর্ণপদক প্রদান করা হয়নি। বিজয়ীকে রূপার পদক ও জলপাই পাতার মুকুট প্রদান করার মাধ্যমে সম্মানিত করা হয়েছিল। দ্বিতীয় স্থান অধিকারীকে তামা বা ব্রোঞ্জের পদক ও লরেল পাতার মুকুট প্রদান করা হয়। ১৯০০ সালে অধিকাংশ বিজয়ীকে পদকের পরিবর্তে কাপ কিংবা ট্রফি দেয়া হয়। পরবর্তীতে ১৯০৪ সালের গ্রীষ্মকালীন অলিম্পিকে প্রথম তিন স্থান | the first three highest achievers dates from at least the 19th century, with the National Association of Amateur Athletes in the United States awarding such medals as early as 1884. This standard was adopted for Olympic competition at the 1904 Summer Olympics. At the 1896 event, silver was awarded to winners and bronze to runners-up, while at 1900 other prizes were given, not medals. Olympic Games At the modern Olympic Games, winners of a sporting discipline receive a gold medal in recognition of their achievement. At the Ancient Olympic Games only one winner per event was crowned with kotinos, an olive wreath made of wild olive leaves from a sacred tree near the temple of Zeus at Olympia. Aristophanes in Plutus makes a remark why victorious athletes are crowned with wreath made of wild olive instead of gold. Herodotus describes a story that explains why there were only a few Greek men at the Battle of Thermopylae since &quot;all other men were participating in the Olympic Games&quot; and that the prize for the winner was &quot;an olive-wreath&quot;. When Tigranes, an Armenian general learned
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query151 · negative_test_query151_00005 · PARTIAL
 
-Windows 191181 / 536113 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12569 passage 1
+Windows 187122 / 599515 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16905 passage 3
 
-Israel declared in 1948 and neighboring armies invaded
+Cassioli obverse and Roman rather than Greek imagery
 
 Evaluation | Training
 ---|---
-্রতিবেশী অঞ্চল ফিলিস্তিনের স্থানীয় আরব জনগণ ও সম্প্রতি ইউরোপ থেকে বহিরাগত ইহুদীদের মধ্যবর্তী ক্রমবর্ধমান দ্বন্দ্বের মধ্যে জড়িয়ে পড়ে। ১৯৪৮ সালে ইহুদীরা ফিলিস্তিনের একটি অংশকে ইসরায়েল রাষ্ট্র হিসেবে ঘোষণা করলে মিশর ও তার আরব মিত্ররাষ্ট্রগুলি ইসরায়েলকে আক্রমণ করে কিন্তু পরাজিত হয়। ১৯৫২ খ্রিস্টাব্দে একটি সামরিক দল মিশরের রাজা ফারুককে ক্ষমতা থেকে উৎখাত করে নির্বাসনে পাঠায়, ব্রিটিশ সেনাদের দেশ থেকে | negotiations between Israel and the Palestinian Authority (see [http://www.pij.org/details.php?id 460 &quot;Negotiating Jerusalem,&quot; Palestine–Israel Journal]). See Positions on Jerusalem for more information. On 29 November 1947, the United Nations General Assembly adopted a Partition Plan for Mandatory Palestine. This specified borders for new Arab and Jewish states and an area of Jerusalem which was to be administered by the UN under an international regime. The end of the British Mandate for Palestine was set for midnight on 14 May 1948. That day, David Ben-Gurion, the executive head of the Zionist Organization and president of the Jewish Agency for Palestine, declared &quot;the establishment of a Jewish state in Eretz Israel, to be known as the State of Israel&quot;, which would start to function from the termination of the mandate. The borders of the new state were not specified in the declaration. Neighboring Arab armies invaded the former British mandate on the next day and fought the Israeli forces. Israel has since fought several wars with neighboring Arab states, in the
+কালীন অলিম্পিক্‌সের আসর পর্যন্ত ফ্লোরেন্সে জন্মগ্রহণকারী বিখ্যাত চিত্রকর ও ভাস্কর গিউসেপ্পি ক্যাসিওলি&#x27;র অঙ্কিত নকশার একপার্শ্বে স্বাগতিক শহরের নাম ও অন্যপার্শ্বে অলিম্পিক চ্যাম্পিয়নের প্রতিকৃতি সংবলিত পদকের প্রচলন ছিল। লক্ষ্যণীয় যে, ক্যাসিওলি&#x27;র অঙ্কিত নকশায় রোমানদের রঙ্গস্থলের দৃশ্য তুলে ধরা হয়েছে যা গ্রীক নাম থেকে উদ্ভূত। ১৯৭২ সালের গ্রীষ্মকালীন অলিম্পিক্‌স থেকে ২০০০ সালের গ্রীষ্মকালীন | Amsterdam. The competition saw this design used for 40 years until the 1972 Summer Olympics in Munich became the first Games with a different design for the reverse side of the medal. Cassioli&#x27;s design continued to inspire the obverse of the medal for many more years, though recreated each time, with the Olympic host and numeral updated. The obverse remained true to the Trionfo design until the 1992 Summer Olympics in Barcelona, Spain, where the IOC allowed an updated version to be created. For the next few events they mandated the use of the Nike motif but allowed other aspects to change. The trend ended in 2004 due to the negative publicity in reaction to the design of medal for the 2000 Summer Olympics in Sydney. Wojciech Pietranik, the designer of the medal, along with the organisers of the Games were criticised by the Greek press for using the Roman Colosseum rather than the Greek Parthenon. Pietranik&#x27;s original design had featured the Sydney Opera House on the obverse but the IOC concluded that it should be replaced by the Colosseum and a chariot rider. He made the
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query151 · negative_test_query151_00005 · PARTIAL
 
-Windows 191184 / 1242884 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 10006 passage 1
+Windows 187120 / 533635 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12422 passage 9
 
-Sadat and Begin&#x27;s 1978 accords led to 1979 treaty
+1896 medals branches and 1904 gold timing
 
 Evaluation | Training
 ---|---
-ল-সাদাত মিশরের রাষ্ট্রপতি হন। ১৯৭৩ সালে মিশর ইসরায়েলের সাথে আরেকটি স্বল্পমেয়াদী যুদ্ধে অংশগ্রহণ করে। ১৯৭৮ সালে রাষ্ট্রপতি সাদাত মার্কিন যুক্তরাষ্ট্রের মধ্যস্থতায় তৎকালীন ইসরায়েলি প্রধানমন্ত্রী মেনাকেম বেগিনের সাথে বৈঠক করেন। এই বৈঠকের সূত্র ধরে ১৯৭৯ সালে মিশর ও ইসরায়েলের মধ্যে এক ঐতিহাসিক শান্তিচুক্তি (ক্যাম্প ডেভিড চুক্তি) সম্পাদিত হয়। মিশর গাজা উপত্যকা থেকে সেনা প্রত্যাহার করে নেয় ও ইসরায়েলকে | The Camp David Accords were signed by Egyptian President Anwar Sadat and Israeli Prime Minister Menachem Begin on 17 September 1978, following twelve days of secret negotiations at Camp David. The two framework agreements were signed at the White House, and were witnessed by President Jimmy Carter. The second of these frameworks(&quot; A Framework for the Conclusion of a Peace Treaty between Egypt and Israel&quot;) led directly to the 1979 Egypt – Israel Peace Treaty. Due to the agreement, Sadat and Begin received the shared 1978 Nobel Peace Prize. The first framework(&quot; A Framework for Peace in the Middle East&quot;), which dealt with the Palestinian territories, was written without participation of the Palestinians and was condemned by the United Nations. Historian Jørgen Jensehaugen argues that by the time Carter left office in January 1981, he:
+১৮৯৬ সালের গ্রীষ্মকালীন অলিম্পিক্‌সের আসরে বিজয়ী বা চ্যাম্পিয়ন প্রতিযোগীদেরকে স্বর্ণপদক প্রদান করা হয়নি। বিজয়ীকে রূপার পদক ও জলপাই পাতার মুকুট প্রদান করার মাধ্যমে সম্মানিত করা হয়েছিল। দ্বিতীয় স্থান অধিকারীকে তামা বা ব্রোঞ্জের পদক ও লরেল পাতার মুকুট প্রদান করা হয়। ১৯০০ সালে অধিকাংশ বিজয়ীকে পদকের পরিবর্তে কাপ কিংবা ট্রফি দেয়া হয়। পরবর্তীতে ১৯০৪ সালের গ্রীষ্মকালীন অলিম্পিকে প্রথম তিন স্থান | is also sometimes included because of Dionysios Kasdaglis&#x27; participation. Belgium and Russia had entered the names of competitors, but withdrew. Medal count Ten of the 14 participating nations earned medals, in addition to three medals won by mixed teams, i.e. teams made up of athletes from multiple nations. The United States won the most gold medals&#42; (11), while host nation Greece won the most medals overall (46) as well as the most silver&#42; (17) and bronze&#42; (19) medals, finishing with one fewer gold medal than the United States. During these inaugural Olympics, winners were given a silver medal, an olive branch, and a diploma, while runners-up received a copper medal, laurel branch, and diploma. The IOC has retroactively assigned gold, silver and bronze medals to the three best placed athletes in each event to comport with more recent traditions. &#42;As stated in the previous paragraph, it should be noted that the use of &#x27;Gold medals&#x27; did not occur until the 1904 St. Louis, Missouri Olympic Games to represent a First place finish. The &#x27;Silver medal&#x27; did not represent Second
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query151 · negative_test_query151_00005 · PARTIAL
 
-Windows 191186 / 385392 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 48 passage 14
+Windows 187123 / 419155 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2800 passage 15
 
-Mass protests ousted Mubarak; Brotherhood elected then removed
+Cassioli obverse retained from 1972 through 2000
 
 Evaluation | Training
 ---|---
-োটের অংশ হিসেবে ১ম পারস্য উপসাগরীয় যুদ্ধে অংশগ্রহণ করে। &quot;আরব বসন্ত&quot; পর্বে এসে একটি গণঅভ্যুত্থানের বদৌলতে মুবারকের সেনা-সমর্থিত শাসনের অবসান ঘটে এবং নির্বাচনে মুসলমান ভ্রাতৃত্ব নামক ধর্মভিত্তিক রাজনৈতিক দলের জয় হয়, কিন্তু তাদেরকেও কিছুদিন পরে ক্ষমতাচ্যুত করা হয়। বর্তমানে মিশরে ইসলামী উগ্রবাদের উত্থান ঘটেছে এবং এতে স্থানীয় মুসলমান ও খ্রিস্টান সম্প্রদায়ের মধ্যে বহু শতাব্দী যাবৎ বিদ্যমান সৌহার্দ্যমূলক | Modern Egypt is considered to be a regional and middle power, with significant cultural, political, and military influence in North Africa, the Middle East and the Muslim world. Its economy is one of the largest and most diversified in the Middle East, with sectors such as tourism, agriculture, industry and services at almost equal production levels. In 2011, longtime President Hosni Mubarak stepped down amid mass protests. Later elections saw the rise of the Muslim Brotherhood, which was ousted by the army a year later amid mass protests.
+১৯৭২ সালের গ্রীষ্মকালীন অলিম্পিক্‌স থেকে ২০০০ সালের গ্রীষ্মকালীন অলিম্পিক্‌স পর্যন্ত ক্যাসিওলি&#x27;র অঙ্কিত নকশায় অল্প পরিবর্তন করা হয়। কিন্তু সম্মুখ পার্শ্বের নকশা ২০০৪ সালের এথেন্স অলিম্পিকে পরিবর্তিত হয়। | ting the medals is the responsibility of the Olympic host. From 1928 through 1968 the design was always the same: the obverse showed a generic design by Florentine artist Giuseppe Cassioli of Greek goddess Nike with Rome&#x27;s Colloseum in the background and text naming the host city; the reverse showed another generic design of Nike saluting an Olympic champion. From the 1972 Summer Olympics through 2000, Cassioli&#x27;s design (or a slight modification) remained on the ob
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query152 · negative_test_query152_00000 · UNCERTAIN
 
-Windows 191174 / 510761 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9333 passage 0
+Windows 187127 / 587806 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16055 passage 10
 
-Upper and Lower Egypt united, Macedonian rule in 332 BCE
+Similar edge habitat but plant identity uncertain
 
 Evaluation | Training
 ---|---
-মিশরে বিশ্বের ইতিহাসের সবচেয়ে দীর্ঘমেয়াদী ধারাবাহিক সভ্যতাটি অবস্থিত। আনুমানিক ৩০০০ খ্রিস্টপূর্বাব্দে ঊর্ধ্ব ও নিম্ন মিশর অঞ্চলটি একীভূত হয়ে মিশরে জন্ম হয়। মিশরের ইতিহাসের প্রথম ২৫০০ বছরের প্রায় পুরোটা জুড়েই (২৯২৫ খ্রিস্টপূর্বাব্দ থেকে ৩৩২ খ্রিস্টপূর্বাব্দ পর্যন্ত) স্থানীয় রাজা ও রাণীরা দেশটি শাসন করেন। মিশরের প্রাচীন ইতিহাসকে পুরাতন, মধ্য ও নতুন রাজ্য এই তিন পর্বে ভাগ করা হয়েছে এবং এগুলিকে | The history of ancient Egypt spans the period from the early prehistoric settlements of the northern Nile valley to the Roman conquest, in 30 BC. The Pharaonic Period is dated from the 32nd century BC, when Upper and Lower Egypt were unified, until the country fell under Macedonian rule, in 332 BC.
+ক্ত স্থান এবং বনের প্রান্ত পছন্দ করে, তবে খোলা, রৌদ্রোজ্জ্বল স্থানেও স্থাপন করতে পারে। এটি স্থানীয় প্রজাতির সাথে দৃঢ়ভাবে প্রতিদ্বন্দ্বিতা করে নীরবচ্ছিন্ন গুল্মভূমিতে আক্রমণ করতে পারে। অন্যান্য গাছপালা বাদ দিয়ে পুরো পাহাড়ি এলাকা ঢেকে রাখা যেতে পারে। | ies. It is normally found in wooded areas, especially along edge areas where the tree line breaks and allows sunshine to filter through. It also grows in exposed rocky areas, open fields and disturbed areas. It may grow as a forest understory plant, although it is only somewhat shade-tolerant. The plant is extremely common in suburban and exurban areas of New England, the Mid-Atlantic, and southeastern United States. The similar species T. diversilo
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query153 · negative_test_query153_00000 · SAME
 
-Windows 191176 / 1628470 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 26542 passage 7
+Windows 187139 / 1477294 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 3176 passage 15
 
-Macedonian Ptolemies ruled Egypt nearly three centuries
+Same attic location synonyms rafters and difficult corners
 
 Evaluation | Training
 ---|---
-ক ম্যাসিডোনিয়া রাজ্যের রাজা মহামতি আলেকজান্ডার মিশর আক্রমণ করেন। ম্যাসিডোনীয় জাতির লোকেরা এরপর প্রায় ৩০০ বছর ধরে ৩০ খ্রিস্টপূর্বাব্দ পর্যন্ত দেশটি শাসন করে, যাকে টলেমীয় পর্ব বলা হয়। এরপরে রোমানরা দেশটি দখলে নেয় এবং ৩৯৫ খ্রিস্টাব্দ পর্যন্ত এটিকে শাসন করে। পরবর্তীতে এটি বাইজেন্টীয় সাম্রাজ্যের অংশে পরিণত হয়। ৩১৩ সালে রোমান সম্রাট কোনস্তানতিন খ্রিস্টানদেরকে ধর্মপালনের অনুমতি দিলে মিশরে কপ্টীয় | The Ptolemaic Kingdom (; ) or Ptolemaic Empire was an Ancient Greek state based in Egypt during the Hellenistic period. It was founded in 305 BC by the Macedonian general Ptolemy I Soter, a companion of Alexander the Great, and ruled by the Ptolemaic dynasty until the death of Cleopatra VII in 30 BC. Reigning for nearly three centuries, the Ptolemies were the longest and final dynasty of ancient Egypt heralding a distinctly new era for religious syncretism and the blending of a new Greco-Egyptian culture.
+একটি চিলেকোঠা (কখনও কখনও একটি মাচা হিসাবে উল্লেখ করা হয়) হল একটি স্থান যা একটি বাড়ি বা অন্য ভবনের ঢালু ছাদের নীচে পাওয়া যায়; একটি চিলেকোঠাকে স্কাই পার্লার বা একটি গ্যারেটও বলা যেতে পারে। যেহেতু চিলেকোঠা একটি ভবনের উপরের তলার সিলিং এবং ঢালু ছাদের মধ্যে স্থান পূরণ করে, সেগুলি উন্মুক্ত ভেলার মতো এবং কোণগুলিতে পৌঁছান কষ্টসাধ্য স্থান হিসাবে পরিচিত। | An attic (sometimes referred to as a loft) is a space found directly below the pitched roof of a house or other building; an attic may also be called a sky parlor or a garret. Because attics fill the space between the ceiling of the top floor of a building and the slanted roof, they are known for being awkwardly shaped spaces with difficult-to-reach corners and often exposed rafters.
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query156 · negative_test_query156_00000 · PARTIAL
 
-Windows 191181 / 1005220 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4775 passage 11
+Windows 187173 / 743127 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6529 passage 7
 
-Jewish-Arab conflict preceded Israel&#x27;s 1948 declaration
+Many Markdown implementations emerged to fill gaps
 
 Evaluation | Training
 ---|---
-্রতিবেশী অঞ্চল ফিলিস্তিনের স্থানীয় আরব জনগণ ও সম্প্রতি ইউরোপ থেকে বহিরাগত ইহুদীদের মধ্যবর্তী ক্রমবর্ধমান দ্বন্দ্বের মধ্যে জড়িয়ে পড়ে। ১৯৪৮ সালে ইহুদীরা ফিলিস্তিনের একটি অংশকে ইসরায়েল রাষ্ট্র হিসেবে ঘোষণা করলে মিশর ও তার আরব মিত্ররাষ্ট্রগুলি ইসরায়েলকে আক্রমণ করে কিন্তু পরাজিত হয়। ১৯৫২ খ্রিস্টাব্দে একটি সামরিক দল মিশরের রাজা ফারুককে ক্ষমতা থেকে উৎখাত করে নির্বাসনে পাঠায়, ব্রিটিশ সেনাদের দেশ থেকে | ensions between Jews and the Arab majority population. The UN-approved 1947 partition plan subsequently triggered a civil war between these two peoples. The British terminated the Mandate on 14 May 1948, and Israel declared independence on the same day.
+মার্কডাউনের জনপ্রিয়তা দ্রুত বৃদ্ধির সাথে সাথে, অনেক মার্কডাউন বাস্তবায়ন আবির্ভূত হয়েছে, যা মূলত অতিরিক্ত বৈশিষ্ট্য যেমন টেবিল, পাদটীকা, সংজ্ঞা তালিকা, এবং এইচটিএমএল ব্লকের মধ্যে মার্কডাউনের প্রয়োজনীয়তার দ্বারা চালিত হয়েছে। | Markdown is a lightweight markup language with plain text formatting syntax. It is designed so that it can be converted to HTML and many other formats using a tool by the same name. Markdown is often used to format readme files, for writing messages in online discussion forums, and to create rich text using a plain text editor. As the initial description of Markdown contained ambiguities and unanswered questions, many implementations and extensions of Markdown appeared over the years to answer these issues.
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query157 · negative_test_query157_00000 · PARTIAL
 
-Windows 191183 / 460258 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4940 passage 2
+Windows 187184 / 1486428 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4358 passage 2
 
-Sadat succeeded Nasser in 1970 and led 1973 war
+Actor dancer voice artist and language filmography match
 
 Evaluation | Training
 ---|---
-১ সালে মিশর ও সিরিয়া একত্রে মিলে একীভূত আরব প্রজাতন্ত্র নামের একটি রাষ্ট্র গঠন করেছিল, কিন্তু সেটি টেকেনি। নাসের আরব সমাজতন্ত্রের প্রবক্তা ছিলেন। তিনি ব্রিটিশদের কাছ থেকে অনেক শিল্প কারখানা ও সুয়েজ খালের রাষ্ট্রায়ত্তকরণ সম্পন্ন করেন। তাঁর শাসনামলে মিশর ও ইসরায়েলের মধ্যে আরও দুইবার (১৯৫৬ ও ১৯৬৭ সালে) যুদ্ধ হয়। ১৯৭০ সালে আনওয়ার এল-সাদাত মিশরের রাষ্ট্রপতি হন। ১৯৭৩ সালে মিশর ইসরায়েলের সাথে আরেকটি | Muhammad Anwar el-Sadat ( &#x27; Egyptian; 25 December 1918 – 6 October 1981) was the third President of Egypt, serving from 15 October 1970 until his assassination by fundamentalist army officers on 6 October 1981. Sadat was a senior member of the Free Officers who overthrew King Farouk in the Egyptian Revolution of 1952, and a close confidant of President Gamal Abdel Nasser, under whom he served as Vice President twice and whom he succeeded as President in 1970. In his eleven years as president, he changed Egypt&#x27;s trajectory, departing from many of the political and economic tenets of Nasserism, re-instituting a multi-party system, and launching the Infitah economic policy. As President, he led Egypt in the Yom Kippur War of 1973 to regain Egypt&#x27;s Sinai Peninsula, which Israel had occupied since the Six-Day War of 1967, making him a hero in Egypt and, for a time, the wider Arab World. Afterwards, he engaged in negotiations with Israel, culminating in the Egypt–Israel Peace Treaty; this won him and Israeli Prime Minister Menachem Begin the Nobel Peace Prize, making Sadat the first
+ভানুপ্রিয়া হলেন একজন ভারতীয় চলচ্চিত্র অভিনেত্রী, কুচিপুড়ি নৃত্যশিল্পী এবং কণ্ঠশিল্পী। তিনি মূলত তামিল ও তেলুগু চলচ্চিত্রে অভিনয় করেন। এছাড়াও তিনি কয়েকটি বলিউড, মালায়ালাম ও কন্নড় চলচ্চিত্রে এবং টেলিভিশনের বিভিন্ন অনুষ্ঠানে অভিনয় করেছেন। তামিল চলচ্চিত্র মেলা পেসুঙ্গাল (১৯৮৩) দিয়ে তার অভিনয় জীবনের শুরু হয়। তারপরে তিনি বিখ্যাত তেলুগু চলচ্চিত্র সিতারাতে অভিনয় করেন। চলচ্চিত্রটি সে বছর শ্রেষ্ঠ | Bhanupriya (born Mangabhanu; 15 January 1967) is an Indian actress, Kuchipudi dancer, and voice artiste. In a career spanning over 4 decades, Bhanupriya has appeared in 155 feature films- predominantly in Tamil &amp; Telugu, in addition to occasional performances in Malayalam, Kannada and Hindi films. She has starred in a variety of roles, ranging from slapstick comedy to epic dramas. She has won three state Nandi Awards, two Tamil Nadu State Film Awards, two Filmfare Awards South and two Cinema Express Awards.
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query157 · negative_test_query157_00002 · PARTIAL
 
-Windows 191184 / 460258 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4940 passage 2
+Windows 187188 / 1486428 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4358 passage 2
 
-Sadat led 1973 war and negotiated Israeli peace
+Over 150 films and several matching awards
 
 Evaluation | Training
 ---|---
-ল-সাদাত মিশরের রাষ্ট্রপতি হন। ১৯৭৩ সালে মিশর ইসরায়েলের সাথে আরেকটি স্বল্পমেয়াদী যুদ্ধে অংশগ্রহণ করে। ১৯৭৮ সালে রাষ্ট্রপতি সাদাত মার্কিন যুক্তরাষ্ট্রের মধ্যস্থতায় তৎকালীন ইসরায়েলি প্রধানমন্ত্রী মেনাকেম বেগিনের সাথে বৈঠক করেন। এই বৈঠকের সূত্র ধরে ১৯৭৯ সালে মিশর ও ইসরায়েলের মধ্যে এক ঐতিহাসিক শান্তিচুক্তি (ক্যাম্প ডেভিড চুক্তি) সম্পাদিত হয়। মিশর গাজা উপত্যকা থেকে সেনা প্রত্যাহার করে নেয় ও ইসরায়েলকে | Muhammad Anwar el-Sadat ( &#x27; Egyptian; 25 December 1918 – 6 October 1981) was the third President of Egypt, serving from 15 October 1970 until his assassination by fundamentalist army officers on 6 October 1981. Sadat was a senior member of the Free Officers who overthrew King Farouk in the Egyptian Revolution of 1952, and a close confidant of President Gamal Abdel Nasser, under whom he served as Vice President twice and whom he succeeded as President in 1970. In his eleven years as president, he changed Egypt&#x27;s trajectory, departing from many of the political and economic tenets of Nasserism, re-instituting a multi-party system, and launching the Infitah economic policy. As President, he led Egypt in the Yom Kippur War of 1973 to regain Egypt&#x27;s Sinai Peninsula, which Israel had occupied since the Six-Day War of 1967, making him a hero in Egypt and, for a time, the wider Arab World. Afterwards, he engaged in negotiations with Israel, culminating in the Egypt–Israel Peace Treaty; this won him and Israeli Prime Minister Menachem Begin the Nobel Peace Prize, making Sadat the first
+তেত্রিশ বছর ব্যাপী কর্মজীবনে, ভানুপ্রিয়া বিভিন্ন চরিত্রে একশত পঞ্চাশেরও বেশি পূর্ণদৈর্ঘ্য চলচ্চিত্রে অভিনয় করেছেন এবং তিনটি রাজ্য নন্দী পুরস্কার, তিনটি তামিলনাড়ু রাজ্য চলচ্চিত্র পুরস্কার, দুটি সিনেমা এক্সপ্রেস পুরস্কার (দক্ষিণ), দুটি ফিল্মফেয়ার পুরস্কার অর্জন করেছেন। এছাড়াও দক্ষিণ ভারতীয় চলচ্চিত্রে তাঁর অবদানের জন্য তিনি সাউথ ইন্ডিয়া এওয়ার্ডসের জেএফডাব্লিউ দিবস পুরস্কার, টেলিভিশনে আজীবন | Bhanupriya (born Mangabhanu; 15 January 1967) is an Indian actress, Kuchipudi dancer, and voice artiste. In a career spanning over 4 decades, Bhanupriya has appeared in 155 feature films- predominantly in Tamil &amp; Telugu, in addition to occasional performances in Malayalam, Kannada and Hindi films. She has starred in a variety of roles, ranging from slapstick comedy to epic dramas. She has won three state Nandi Awards, two Tamil Nadu State Film Awards, two Filmfare Awards South and two Cinema Express Awards.
 
-### test_query483 · negative_test_query483_00002 · PARTIAL
+### test_query159 · negative_test_query159_00000 · SAME
 
-Windows 191185 / 1056377 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8467 passage 11
+Windows 187205 / 1600435 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 21643 passage 2
 
-Gaza withdrawal and recognition of Israel followed Camp David
+Same three schools, named proponents and mendicant order
 
 Evaluation | Training
 ---|---
-ত হয়। মিশর গাজা উপত্যকা থেকে সেনা প্রত্যাহার করে নেয় ও ইসরায়েলকে আনুষ্ঠানিক স্বীকৃতি দেয়। বেশির ভাগ আরব রাষ্ট্রই এই চুক্তির ব্যাপারে নারাজ ছিল। ১৯৮১ সালে মুসলমান চরমপন্থীরা সাদাতকে হত্যা করে। নতুন রাষ্ট্রপতি হোসনি মুবারকের নেতৃত্বে মিশরের সাথে অন্যান্য আরব রাষ্ট্রের সম্পর্কের উন্নতি ঘটে। তবে মিশর ১৯৯১ সালে ইরাকের বিরুদ্ধে সম্মিলিত জোটের অংশ হিসেবে ১ম পারস্য উপসাগরীয় যুদ্ধে অংশগ্রহণ করে। &quot;আরব বসন্ত&quot; | ntury, Egypt endured social and religious strife and political instability, fighting several armed conflicts with Israel in 1948, 1956, 1967 and 1973, and occupying the Gaza Strip intermittently until 1967. In 1978, Egypt signed the Camp David Accords, officially withdrawing from the Gaza Strip and recognising Israel. After the Arab Spring, which led to the 2011 Egyptian revolution and overthrow of Hosni Mubarak, the country faced a protracted period of political unrest.
+দর্শনটি বেদান্তের অন্য দুটি প্রধান উপ-দর্শনের সাথে বিপরীত, আদি শঙ্করের অদ্বৈত অনুসারে ব্রহ্ম ও মানব আত্মা (আত্মা) অভিন্ন, এবং রামানুজের বিশিষ্টাদ্বৈত অনুসারে ব্রহ্ম ও মানব আত্মা ভিন্ন কিন্তু অভিন্ন হওয়ার সম্ভাবনা রয়েছে। দ্বৈতবেদান্তের সন্ন্যাসী একদন্ডী ঐতিহ্যের অন্তর্গত। | The Dvaita school contrasts with the other two major sub-schools of Vedanta, the Advaita Vedanta of Adi Shankara which posits nondualism—that ultimate reality (Brahman) and human soul (Ātman) are identical and all reality is interconnected oneness, and Vishishtadvaita of Ramanuja which posits qualified nondualism—that ultimate reality (Brahman) and human soul are different but with the potential to be identical. Sanyasi&#x27;s of the Dvaita Vedanta tradition belong to the ēkadaṇḍi order.
 
-### test_query483 · negative_test_query483_00004 · PARTIAL
+### test_query159 · negative_test_query159_00000 · PARTIAL
 
-Windows 191192 / 852005 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 239 passage 0
+Windows 187205 / 1006695 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4872 passage 15
 
-Egypt retained ancient and Greek-Roman influences through Islamization
+Advaita and Vishishtadvaita views of Atman Brahman match
 
 Evaluation | Training
 ---|---
-বাণিজ্যিক অবস্থান এবং দীর্ঘমেয়াদী রাজনৈতিক ঐক‍্যের ফলস্বরূপ এখনও পুরনো ঐতিহ্য ও রীতিনীতিগুলি হারিয়ে যায়নি। বর্তমান মিশর আরবিভাষী মুসলিম রাষ্ট্র হলেও এটি অতীতের খ্রিস্টান, গ্রীক-রোমান ও প্রাচীন আদিবাসী ঐতিহ্যের গুরুত্বপূর্ণ দিকগুলি এখনও ধরে রেখেছে। | Egypt has one of the longest histories of any modern country, arising in the tenth millennium BC as one of the world&#x27;s first nation states. Considered a cradle of civilisation, Ancient Egypt experienced some of the earliest developments of writing, agriculture, urbanisation, organised religion and central government. Iconic monuments such as the Giza Necropolis and its Great Sphinx, as well the ruins of Memphis, Thebes, Karnak, and the Valley of the Kings, reflect this legacy and remain a significant focus of archaeological study and popular interest worldwide. Egypt&#x27;s rich cultural heritage is an integral part of its national identity, having endured, and at times assimilated, various foreign influences, including Greek, Persian, Roman, Arab, Ottoman, and European. Although Christianised in the first century of the Common Era, it was subsequently Islamised due to the Islamic conquests of the seventh century.
+দর্শনটি বেদান্তের অন্য দুটি প্রধান উপ-দর্শনের সাথে বিপরীত, আদি শঙ্করের অদ্বৈত অনুসারে ব্রহ্ম ও মানব আত্মা (আত্মা) অভিন্ন, এবং রামানুজের বিশিষ্টাদ্বৈত অনুসারে ব্রহ্ম ও মানব আত্মা ভিন্ন কিন্তু অভিন্ন হওয়ার সম্ভাবনা রয়েছে। দ্বৈতবেদান্তের সন্ন্যাসী একদন্ডী ঐতিহ্যের অন্তর্গত। | Summarizing the Upanishadic conceptions of God, the Gita posits the existence of an individual self (Atman) and the supreme self (Brahman) within each being. The dialogue between the prince and his charioteer has been interpreted as a metaphor for an immortal dialogue between the human self and God. Commentators of Vedanta read varying notions in the Bhagavad Gita about the relationship between the Atman (individual Self) and Brahman (supreme Self); Advaita Vedanta affirms on the non-dualism of Atman and Brahman, Vishishtadvaita asserts qualified non-dualism with Atman and Brahman being related but different in certain aspects, while Dvaita Vedanta declares the complete duality of Atman and Brahman.
 
-### test_query483 · negative_test_query483_00005 · PARTIAL
+### test_query159 · negative_test_query159_00002 · PARTIAL
 
-Windows 191193 / 1056376 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8467 passage 11
+Windows 187207 / 480808 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 1357 passage 14
 
-Seventh-century Islamization and 1922 independence as monarchy
+Dvaita two realities and Vishnu sole independent reality
 
 Evaluation | Training
 ---|---
-৬৪১ সালে আরব মুসলিমরা মিশরে আসলে মিশরের মানুষ দলে দলে ইসলাম ধর্ম গ্রহণ করে। তখন থেকেই মিশর মুসলিম ও আরব বিশ্বের একটি অংশ। আধুনিক মিশরের প্রতিষ্ঠাতা মোহাম্মদ আলী। দেশটি যখন উসমানীয় সাম্রাজ্যের একটি অংশ ছিল, তখন ১৮০৫ থেকে ১৮৪৯ সাল পর্যন্ত তিনি দেশটির বড়লাট ছিলেন। ১৮৮২ সালে ব্রিটিশ সেনারা মিশর দখল করে। এরপর প্রায় ৪০ বছর মিশর ব্রিটিশ উপনিবেশ ছিল। ১৯২২ সালে দেশটি একটি রাজতন্ত্র হিসেবে স্বাধীনতা অর্জন করলেও | Egypt has one of the longest histories of any country, tracing its heritage along the Nile Delta back to the 6th–4th millennia BCE. Considered a cradle of civilisation, Ancient Egypt saw some of the earliest developments of writing, agriculture, urbanisation, organised religion and central government. Egypt&#x27;s long and rich cultural heritage is an integral part of its national identity, which reflects its unique transcontinental location being simultaneously Mediterranean, Middle Eastern and North African. Egypt was an early and important centre of Christianity, but was largely Islamised in the seventh century. Modern Egypt dates back to 1922, when it gained independence from the British Empire as a monarchy. Following the 1952 revolution, Egypt declared itself a republic, and in 1958 it merged with Syria to form the United Arab Republic, which dissolved in 1961. Throughout the second half of the 20th century, Egypt endured social and religious strife and political instability, fighting several armed conflicts with Israel in 1948, 1956, 1967 and 1973, and occupying the Gaza Strip
+দ্বৈত বেদান্ত হল বেদের দ্বৈতবাদী ব্যাখ্যা যা দুটি পৃথক বাস্তবতার অস্তিত্বের তত্ত্ব দিয়ে দ্বৈতবাদকে সমর্থন করে। দ্বৈত দর্শন বলে, প্রথম ও একমাত্র স্বাধীন বাস্তবতা (স্বতন্ত্র-তত্ত্ব), বিষ্ণু ব্রহ্মরূপে। বিষ্ণু হচ্ছেন সর্বোত্তম স্বয়ং, অন্যান্য প্রধান ধর্মে একেশ্বরবাদী ঈশ্বরের অনুরূপ। তিনি সর্বশক্তিমান, শাশ্বত, সর্বদা বিদ্যমান, চিরস্থায়ী, সর্বজ্ঞানী ও করুণাময় বলে বিশ্বাস করা হয়। দ্বিতীয় বাস্তবতা হল | Dvaita Vedanta is a dualistic interpretation of the Vedas, espouses dualism by theorizing the existence of two separate realities. The first and the only independent reality, states the Dvaita school, is that of Vishnu or Brahman. Vishnu is the supreme Self, in a manner similar to monotheistic God in other major religions. The distinguishing factor of Dvaita philosophy, as opposed to monistic Advaita Vedanta, is that God takes on a personal role and is seen as a real eternal entity that governs and controls the universe. Like Vishishtadvaita Vedanta subschool, Dvaita philosophy also embraced Vaishnavism, with the metaphysical concept of Brahman in the Vedas identified with Vishnu and the one and only Supreme Being. However, unlike Vishishtadvaita which envisions ultimate qualified nondualism, the dualism of Dvaita was permanent.
 
-### test_query483 · negative_test_query483_00005 · PARTIAL
+### test_query159 · negative_test_query159_00002 · PARTIAL
 
-Windows 191194 / 419727 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2831 passage 3
+Windows 187208 / 480808 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 1357 passage 14
 
-Nasser&#x27;s 1952 officers established republic; British presence ended
+Personal eternal deity distinguished from Advaita monism
 
 Evaluation | Training
 ---|---
-েশ ছিল। ১৯২২ সালে দেশটি একটি রাজতন্ত্র হিসেবে স্বাধীনতা অর্জন করলেও ব্রিটিশ সেনারা মিশরে থেকে যায়। ১৯৫২ সালে জামাল আব্দেল নাসের-এর নেতৃত্বে একদল সামরিক অফিসার রাজতন্ত্র উৎখাত করে এবং একটি প্রজাতন্ত্র হিসেবে মিশর প্রতিষ্ঠা করে। নাসের ১৯৫৬ সালের মধ্যে মিশর থেকে সমস্ত ব্রিটিশ সেনাকে সরিয়ে দেন। ১৯৭৯ সালে রাষ্ট্রপতি আনোয়ার আল-সাদাতের নেতৃত্বে মিশর প্রথম জাতি হিসেবে ইহুদি রাষ্ট্র ইসরায়েলের সাথে একটি | f his son Fuad. British military presence in Egypt lasted until 1954. Republic (1953–) Following the 1952 Revolution by the Free Officers Movement, the rule of Egypt passed to military hands. On 18 June 1953, the Egyptian Republic was declared, with General Muhammad Naguib as the first President of the Republic. Reign of president Nasser (1956–1970) Naguib was forced to resign in 1954 by Gamal Abdel Nasser - the real architect of the 1952 movement - and was
+়ী, সর্বজ্ঞানী ও করুণাময় বলে বিশ্বাস করা হয়। দ্বিতীয় বাস্তবতা হল নির্ভরশীল (অশ্বতন্ত্র-তত্ত্ব) কিন্তু সমানভাবে বাস্তব মহাবিশ্ব যা তার নিজস্ব স্বতন্ত্র সারাংশ নিয়ে বিদ্যমান। দ্বিতীয় বাস্তবতা দ্বারা গঠিত সমস্ত কিছু, যেমন স্বতন্ত্র আত্মা, পদার্থ এবং এর মতো তাদের নিজস্ব পৃথক বাস্তবতার সাথে বিদ্যমান। অদ্বৈত বেদান্তের বিপরীতে এই দর্শনের বিশিষ্ট গুণক হল যে ঈশ্বর ব্যক্তিগত ভূমিকা গ্রহণ করেন এবং তাকে বাস্তব | Dvaita Vedanta is a dualistic interpretation of the Vedas, espouses dualism by theorizing the existence of two separate realities. The first and the only independent reality, states the Dvaita school, is that of Vishnu or Brahman. Vishnu is the supreme Self, in a manner similar to monotheistic God in other major religions. The distinguishing factor of Dvaita philosophy, as opposed to monistic Advaita Vedanta, is that God takes on a personal role and is seen as a real eternal entity that governs and controls the universe. Like Vishishtadvaita Vedanta subschool, Dvaita philosophy also embraced Vaishnavism, with the metaphysical concept of Brahman in the Vedas identified with Vishnu and the one and only Supreme Being. However, unlike Vishishtadvaita which envisions ultimate qualified nondualism, the dualism of Dvaita was permanent.
 
-### test_query483 · negative_test_query483_00005 · PARTIAL
+### test_query159 · negative_test_query159_00002 · PARTIAL
 
-Windows 191194 / 419726 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2831 passage 3
+Windows 187207 / 1600442 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 21643 passage 9
 
-Independence in 1922, lingering British presence and 1952 coup
+Vishnu is independent and distinct from individual souls
 
 Evaluation | Training
 ---|---
-েশ ছিল। ১৯২২ সালে দেশটি একটি রাজতন্ত্র হিসেবে স্বাধীনতা অর্জন করলেও ব্রিটিশ সেনারা মিশরে থেকে যায়। ১৯৫২ সালে জামাল আব্দেল নাসের-এর নেতৃত্বে একদল সামরিক অফিসার রাজতন্ত্র উৎখাত করে এবং একটি প্রজাতন্ত্র হিসেবে মিশর প্রতিষ্ঠা করে। নাসের ১৯৫৬ সালের মধ্যে মিশর থেকে সমস্ত ব্রিটিশ সেনাকে সরিয়ে দেন। ১৯৭৯ সালে রাষ্ট্রপতি আনোয়ার আল-সাদাতের নেতৃত্বে মিশর প্রথম জাতি হিসেবে ইহুদি রাষ্ট্র ইসরায়েলের সাথে একটি | his uncle, Hussein Kamel, as sultan. After World War I, Saad Zaghlul and the Wafd Party led the Egyptian nationalist movement to a majority at the local Legislative Assembly. When the British exiled Zaghlul and his associates to Malta on 8 March 1919, the country arose in its first modern revolution. The revolt led the UK government to issue a unilateral declaration of Egypt&#x27;s independence on 22 February 1922. The new government drafted and implemented a constitution in 1923 based on a parliamentary system. Saad Zaghlul was popularly elected as Prime Minister of Egypt in 1924. In 1936, the Anglo-Egyptian Treaty was concluded. Continued instability due to remaining British influence and increasing political involvement by the king led to the dissolution of the parliament in a military coup d&#x27;état known as the 1952 Revolution. The Free Officers Movement forced King Farouk to abdicate in support of his son Fuad. British military presence in Egypt lasted until 1954. Republic (1953–) Following the 1952 Revolution by the Free Officers Movement, the rule of Egypt passed to
+দ্বৈত বেদান্ত হল বেদের দ্বৈতবাদী ব্যাখ্যা যা দুটি পৃথক বাস্তবতার অস্তিত্বের তত্ত্ব দিয়ে দ্বৈতবাদকে সমর্থন করে। দ্বৈত দর্শন বলে, প্রথম ও একমাত্র স্বাধীন বাস্তবতা (স্বতন্ত্র-তত্ত্ব), বিষ্ণু ব্রহ্মরূপে। বিষ্ণু হচ্ছেন সর্বোত্তম স্বয়ং, অন্যান্য প্রধান ধর্মে একেশ্বরবাদী ঈশ্বরের অনুরূপ। তিনি সর্বশক্তিমান, শাশ্বত, সর্বদা বিদ্যমান, চিরস্থায়ী, সর্বজ্ঞানী ও করুণাময় বলে বিশ্বাস করা হয়। দ্বিতীয় বাস্তবতা হল | Dvaita Vedanta (); (originally known as Tattvavada; IAST: Tattvavāda), is a sub-school in the Vedanta tradition of Hindu philosophy. The term Tattvavada literally means &quot;arguments from a realist viewpoint&quot;. The Tattvavada (Dvaita) Vedanta sub-school was founded by the 13th-century Indian philosopher-saint Madhvacharya. Madhvacharya believed in three entities: God, jiva (soul), and jada (maya, matter). The Dvaita Vedanta school believes that God and the individual souls (jīvātman) exist as independent realities, and these are distinct, being said that Vishnu (Narayana) is independent (svatantra), and souls are dependent (paratantra) on him.
 
-### test_query483 · negative_test_query483_00005 · PARTIAL
+### test_query159 · negative_test_query159_00002 · PARTIAL
 
-Windows 191194 / 573000 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15039 passage 12
+Windows 187208 / 1600442 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 21643 passage 9
 
-Egyptian Free Officers deposed monarchy in 1952
+Dependent souls and matter possess distinct reality
 
 Evaluation | Training
 ---|---
-েশ ছিল। ১৯২২ সালে দেশটি একটি রাজতন্ত্র হিসেবে স্বাধীনতা অর্জন করলেও ব্রিটিশ সেনারা মিশরে থেকে যায়। ১৯৫২ সালে জামাল আব্দেল নাসের-এর নেতৃত্বে একদল সামরিক অফিসার রাজতন্ত্র উৎখাত করে এবং একটি প্রজাতন্ত্র হিসেবে মিশর প্রতিষ্ঠা করে। নাসের ১৯৫৬ সালের মধ্যে মিশর থেকে সমস্ত ব্রিটিশ সেনাকে সরিয়ে দেন। ১৯৭৯ সালে রাষ্ট্রপতি আনোয়ার আল-সাদাতের নেতৃত্বে মিশর প্রথম জাতি হিসেবে ইহুদি রাষ্ট্র ইসরায়েলের সাথে একটি | g British forces. Anwar Sadat was active in many political movements, including the Muslim Brotherhood, the fascist Young Egypt, the pro-palace Iron Guard of Egypt, and the secret military group called the Free Officers. Along with his fellow Free Officers, Sadat participated in the military coup that launched the Egyptian Revolution of 1952, which overthrew King Farouk on 23 July of that year. Sadat was assigned to announce the news of the revolution to the Egyptian people over
+়ী, সর্বজ্ঞানী ও করুণাময় বলে বিশ্বাস করা হয়। দ্বিতীয় বাস্তবতা হল নির্ভরশীল (অশ্বতন্ত্র-তত্ত্ব) কিন্তু সমানভাবে বাস্তব মহাবিশ্ব যা তার নিজস্ব স্বতন্ত্র সারাংশ নিয়ে বিদ্যমান। দ্বিতীয় বাস্তবতা দ্বারা গঠিত সমস্ত কিছু, যেমন স্বতন্ত্র আত্মা, পদার্থ এবং এর মতো তাদের নিজস্ব পৃথক বাস্তবতার সাথে বিদ্যমান। অদ্বৈত বেদান্তের বিপরীতে এই দর্শনের বিশিষ্ট গুণক হল যে ঈশ্বর ব্যক্তিগত ভূমিকা গ্রহণ করেন এবং তাকে বাস্তব | Dvaita Vedanta (); (originally known as Tattvavada; IAST: Tattvavāda), is a sub-school in the Vedanta tradition of Hindu philosophy. The term Tattvavada literally means &quot;arguments from a realist viewpoint&quot;. The Tattvavada (Dvaita) Vedanta sub-school was founded by the 13th-century Indian philosopher-saint Madhvacharya. Madhvacharya believed in three entities: God, jiva (soul), and jada (maya, matter). The Dvaita Vedanta school believes that God and the individual souls (jīvātman) exist as independent realities, and these are distinct, being said that Vishnu (Narayana) is independent (svatantra), and souls are dependent (paratantra) on him.
 
-### test_query483 · negative_test_query483_00005 · PARTIAL
+### test_query159 · negative_test_query159_00003 · PARTIAL
 
-Windows 191194 / 740783 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6223 passage 6
+Windows 187210 / 1600440 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 21643 passage 8
 
-Nasser led 1952 overthrow and became president in 1956
+Madhva personal saguna deity and sole Vishnu referent
 
 Evaluation | Training
 ---|---
-েশ ছিল। ১৯২২ সালে দেশটি একটি রাজতন্ত্র হিসেবে স্বাধীনতা অর্জন করলেও ব্রিটিশ সেনারা মিশরে থেকে যায়। ১৯৫২ সালে জামাল আব্দেল নাসের-এর নেতৃত্বে একদল সামরিক অফিসার রাজতন্ত্র উৎখাত করে এবং একটি প্রজাতন্ত্র হিসেবে মিশর প্রতিষ্ঠা করে। নাসের ১৯৫৬ সালের মধ্যে মিশর থেকে সমস্ত ব্রিটিশ সেনাকে সরিয়ে দেন। ১৯৭৯ সালে রাষ্ট্রপতি আনোয়ার আল-সাদাতের নেতৃত্বে মিশর প্রথম জাতি হিসেবে ইহুদি রাষ্ট্র ইসরায়েলের সাথে একটি | Gamal Abdel Nasser Hussein (Arabic: جمال عبد الناصر حسين‎ ‎ , ] ; 15 January 1918 – 28 September 1970) was the second President of Egypt, serving from 1956 until his death. Nasser led the 1952 overthrow of the monarchy and introduced far-reaching land reforms the following year. Following a 1954 attempt on his life by a Muslim Brotherhood member, he cracked down on the organization, put President Muhammad Naguib under house arrest, and assumed executive office, officially becoming president in June 1956.
+রামানুজের মত, মধ্বাচার্যও বৈষ্ণবধর্ম গ্রহণ করেছিলেন। মধ্বাচার্য ঈশ্বরকে ব্যক্তিগত ও সগুণ বলে মনে করেন, যা গুণাবলী ও গুণাবলী দ্বারা সমৃদ্ধ (মানুষের পরিভাষায়, যা ঈশ্বরকে সম্পূর্ণরূপে বর্ণনা করতে সক্ষম বলে বিশ্বাস করা হয় না)। মধ্বাচার্যের কাছে, বেদে ব্রহ্মের আধিভৌতিক ধারণা ছিল বিষ্ণু। তিনি &quot;ব্রহ্মশব্দশ্চ বিষ্ণবেব&quot; বলেছেন, যে ব্রহ্ম শুধুমাত্র বিষ্ণুকে উল্লেখ করতে পারেন। যে ধর্মগ্রন্থগুলি ভিন্ন বলে তা তাঁর | Like Ramanuja, Madhvacharya also embraced Vaishnavism. Madhvacharya posits God as being personal and saguna, that is endowed with attributes and qualities (in human terms, which are not believed to be able to fully describe God). To Madhvacharya, the metaphysical concept of Brahman in the Vedas was Vishnu. He stated: &quot;Brahmaśabdaśca Viṣṇaveva&quot;, that Brahman can only refer to Vishnu. Scriptures which say different are declared as non-authoritative by him. To him, Vishnu was not just any other deva, but rather the one and only Supreme Being. According to him, the devas are souls of deceased persons who were rewarded for good deeds by being reincarnated into the heavenly worlds and becoming following organs of God&#x27;s will, which would also be the case with Vayu and Lakshmi. He also believes that they are mortal, and that some of them could sink into lower stages of existence after death. Therefore, he believes that only God shall be worshipped through them, and that worshipping them on their own behalf is an apostasy which emerged during Treta Yuga, and did not yet exist during
 
-### test_query483 · negative_test_query483_00006 · PARTIAL
+### test_query159 · negative_test_query159_00003 · PARTIAL
 
-Windows 191196 / 1506520 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 7000 passage 10
+Windows 187210 / 480808 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 1357 passage 14
 
-Egyptian Arabic varieties and liturgical Coptic use
+Ramanuja and Madhva embrace personal Vishnu as Brahman
 
 Evaluation | Training
 ---|---
-আরবি ভাষা মিশরের সরকারি ভাষা। মিশরের জনগণেরর অধিকাংশই আরবি ভাষাতে কথা বলে। মিশরে আরবি ভাষার বেশ কিছু স্থানীয় কথ্য উপভাষা প্রচলিত। মিশরের জিপসি সম্প্রদায়ের প্রায় অর্ধেক লোক জিপসি দোমারি ভাষাতে কথা বলেন। এছাড়াও এখানে আর্মেনীয় ভাষা, গ্রিক ভাষা এবং নীল নুবীয় ভাষা প্রচলিত। কিছু ধর্মীয় অনুষ্ঠানাদিতে সীমিত পরিমাণে কপ্টীয় ভাষা ব্যবহার করা হয়। আন্তর্জাতিক বাণিজ্য ও পর্যটন শিল্পে ইংরেজি ভাষা ব্যবহার করা | The daily language of the Egyptians is a continuum of the local varieties of Arabic; the most famous dialect is known as Egyptian Arabic or Masri. Additionally, a sizable minority of Egyptians living in Upper Egypt speak Sa&#x27;idi Arabic. Egyptians are predominantly adherents of Sunni Islam with a Shia minority and a significant proportion who follow native Sufi orders. A considerable percentage of Egyptians are Coptic Christians who belong to the Coptic Orthodox Church, whose liturgical language, Coptic, is the most recent stage of the ancient Egyptian language and is still used in prayers along with Egyptian Arabic.
+রামানুজের মত, মধ্বাচার্যও বৈষ্ণবধর্ম গ্রহণ করেছিলেন। মধ্বাচার্য ঈশ্বরকে ব্যক্তিগত ও সগুণ বলে মনে করেন, যা গুণাবলী ও গুণাবলী দ্বারা সমৃদ্ধ (মানুষের পরিভাষায়, যা ঈশ্বরকে সম্পূর্ণরূপে বর্ণনা করতে সক্ষম বলে বিশ্বাস করা হয় না)। মধ্বাচার্যের কাছে, বেদে ব্রহ্মের আধিভৌতিক ধারণা ছিল বিষ্ণু। তিনি &quot;ব্রহ্মশব্দশ্চ বিষ্ণবেব&quot; বলেছেন, যে ব্রহ্ম শুধুমাত্র বিষ্ণুকে উল্লেখ করতে পারেন। যে ধর্মগ্রন্থগুলি ভিন্ন বলে তা তাঁর | Dvaita Vedanta is a dualistic interpretation of the Vedas, espouses dualism by theorizing the existence of two separate realities. The first and the only independent reality, states the Dvaita school, is that of Vishnu or Brahman. Vishnu is the supreme Self, in a manner similar to monotheistic God in other major religions. The distinguishing factor of Dvaita philosophy, as opposed to monistic Advaita Vedanta, is that God takes on a personal role and is seen as a real eternal entity that governs and controls the universe. Like Vishishtadvaita Vedanta subschool, Dvaita philosophy also embraced Vaishnavism, with the metaphysical concept of Brahman in the Vedas identified with Vishnu and the one and only Supreme Being. However, unlike Vishishtadvaita which envisions ultimate qualified nondualism, the dualism of Dvaita was permanent.
 
-### test_query484 · negative_test_query484_00002 · PARTIAL
+### test_query16 · negative_test_query16_00001 · PARTIAL
 
-Windows 191202 / 754013 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 7944 passage 8
+Windows 185458 / 565406 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14497 passage 9
 
-1993 Sohan film debuted both actors and succeeded
+Brahe saw new stars; Bruno proposed other solar systems
 
 Evaluation | Training
 ---|---
-মৌসুমী ১৯৯৩ সালে সোহানুর রহমান সোহান পরিচালিত কেয়ামত থেকে কেয়ামত ছায়াছবির মাধ্যমে চলচ্চিত্রাঙ্গনে পদার্পণ করেন। প্রথম চলচ্চিত্রে তার বিপরীতে ছিল অকাল প্রয়াত অভিনেতা সালমান শাহ। দুজনেরই এটি ছিল প্রথম চলচ্চিত্র। সিনেমাটি তখনকার সময়ে তেরো কোটি টাকা ইনকাম করে।যা ইতিহাসে রেকর্ড ব্যবসা করার নজির স্থাপন করেন। মৌসুমী বনে যান সুপাস্টার। ছিনিয়ে নেয় শীর্ষ নায়িকার আসন।আসনটি ধরে রেখেছিল সাত বছর। অর্থাৎ ১৯৯৯ | Keyamat Theke Keyamat (Bengali: কেয়ামত থেকে কেয়ামত ; Translation: &quot;From Doom to Doom&quot;) is a Bangladeshi feature film released on 20 March 1993 directed by Sohanur Rahman Sohan. This romantic drama film was released on Eid vacation and was a huge success throughout Bangladesh. This movie was also the debut film of its two main leads Salman Shah and Mousumi, both of whom later became top movie stars in Bangladesh. The film is a remake of the 1988 Hindi language film titled &quot;Qayamat Se Qayamat Tak&quot;.
+তারাকে স্বর্গীয় অপরিবর্তনীয় বস্তুরূপে কল্পনা করলেও চৈনিক জ্যোতির্বিদরা বুঝতে পেরেছিলেন, নতুন তারার উদ্ভব হতে পারে। টাইকো ব্রাহের মত আদি ইউরোপীয় জ্যোতির্বিজ্ঞানীরা রাতের আকাশে নতুন তারার উদ্ভব দেখতে পান। এ থেকে তারা প্রস্তাব করেন, স্বর্গ অপরিবর্তনীয় নয়। ১৫৮৪ সালে জর্দানো ব্রুনো বলেন, তারাগুলো মূলত অন্যান্য সূর্য যাদের পৃথিবীর মত বা একটু অন্যরকম গ্রহও থাকতে পারে। | oor, in the 11th century, the Persian polymath scholar Abu Rayhan Biruni described the Milky Way galaxy as a multitude of fragments having the properties of nebulous stars, and also gave the latitudes of various stars during a lunar eclipse in 1019. According to Josep Puig, the Andalusian astronomer Ibn Bajjah proposed that the Milky Way was made up of many stars that almost touched one another and appeared to be a continuous image due to the effect of refraction from sublunary material, citing his observation of the conjunction of Jupiter and Mars on 500 AH (1106/1107 AD) as evidence. Early European astronomers such as Tycho Brahe identified new stars in the night sky (later termed novae), suggesting that the heavens were not immutable. In 1584 Giordano Bruno suggested that the stars were like the Sun, and may have other planets, possibly even Earth-like, in orbit around them, an idea that had been suggested earlier by the ancient Greek philosophers, Democritus and Epicurus, and by medieval Islamic cosmologists such as Fakhr al-Din al-Razi. By the following century, the
 
-### test_query484 · negative_test_query484_00003 · PARTIAL
+### test_query16 · negative_test_query16_00002 · PARTIAL
 
-Windows 191205 / 1212201 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 3269 passage 2
+Windows 185460 / 565407 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14497 passage 9
 
-Moushumi starred in Hayat&#x27;s 1999 Ammajan
+Bentley prompted Newton&#x27;s uniformly distributed star proposal
 
 Evaluation | Training
 ---|---
-ার অভিনীত উল্লেখযোগ্য চলচ্চিত্র শহীদুল ইসলাম খোকনের সাইকো-থ্রিলার বিশ্বপ্রেমিক। ১৯৯৬ সালে নিজের প্রযোজিত গরীবের রানী ও সুখের ঘরে দুখের আগুন চলচ্চিত্রে অভিনয় করেন। এছাড়া চিত্রনায়ক মান্না প্রযোজিত প্রথম চলচ্চিত্র লুটতরাজ-এ অভিনয় করেন। ১৯৯৯ সালে কাজী হায়াৎ পরিচালিত আম্মাজান ও মনতাজুর রহমান আকবর পরিচালিত মগের মুল্লুক ছায়াছবি দুটি ব্যবসাসফল হয়। তবে শুধু অভিনয় নয়, অসাধারণ দেহ-বল্লব এর অধিকারিণী | Ammajan is a Bangladeshi Bengali- language crime- drama film directed by Kazi Hayat and written by Monwar Hossain Dipjol. The film was released in 1999 in Bangladesh. It was produced by Monwar Hossain Dipjol. It stars Manna, Shabnam, Moushumi, Amin Khan, Monwar Hossain Dipjol in lead roles.
+ন বলেন, তারা আসলে মহাবিশ্বে সমানভাবে বন্টিত। ধর্মতাত্ত্বিক রিচার্ড বেন্টলি সমরূপতার এই ধারণাটি প্রথম উল্লেখ করেছিলেন। | n suggested earlier by the ancient Greek philosophers, Democritus and Epicurus, and by medieval Islamic cosmologists such as Fakhr al-Din al-Razi. By the following century, the idea of the stars being the same as the Sun was reaching a consensus among astronomers. To explain why these stars exerted no net gravitational pull on the Solar System, Isaac Newton suggested that the stars were equally distributed in every direction, an idea prompted by the theologian Richard Bentley
 
-### test_query484 · negative_test_query484_00004 · PARTIAL
+### test_query16 · negative_test_query16_00003 · PARTIAL
 
-Windows 191209 / 1237200 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 8627 passage 1
+Windows 185461 / 565404 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14497 passage 8
 
-2013 Devdas adapts Chattopadhyay, directed by Chashi
+Montanari&#x27;s Algol and Halley&#x27;s proper motion discoveries
 
 Evaluation | Training
 ---|---
-২০১১ সালে মুক্তি পায় মুশফিকুর রহমান গুলজার পরিচালিত কুসুম কুসুম প্রেম, মুহাম্মদ মোস্তফা কামাল রাজের প্রজাপতি, ও চাষী নজরুল ইসলাম পরিচালিত দুই পুরুষ। প্রজাপতি ছায়াছবিতে অভিনয়ের জন্য দর্শক জরিপে শ্রেষ্ঠ চলচ্চিত্র অভিনয়শিল্পী (নারী) বিভাগে মেরিল-প্রথম আলো পুরস্কার লাভ করেন। ২০১৩ সালে নন্দিত কথাসাহিত্যিক শরৎচন্দ্র চট্টোপাধ্যায় রচিত উপন্যাস দেবদাস অবলম্বনে চাষী নজরুল ইসলাম পরিচালিত দেবদাস চলচ্চিত্রে | Devdas is a Bangladeshi Bengali romantic film based on the Sharat Chandra Chattopadhyay novel &quot;Devdas&quot;. It is the second Bangladeshi and fifth Bengali version of the story. It was directed by Chashi Nazrul Islam, who also directed the 1982 version, and stars Shakib Khan as Devdas, alongside Moushumi and Apu Biswas in the leading roles. It was released on 15 February 2013 to positive response from critics, and a good opening at the box office.
+ইতালীয় জ্যোতির্বিজ্ঞানী জেমিনিয়ানো মোন্তানারি ১৬৬৭ সালে আলগল নামক তারার জ্যোতির পরিবর্তন পর্যবেক্ষণ করেন। এডমন্ড হ্যালি সর্বপ্রথম আমাদের কাছাকাছি অবস্থিত এক জোড়া স্থির তারার সঠিক গতি পরিমাপ করে তা প্রকাশ করেছিলেন। এর মাধ্যমে তিনি দেখান প্রাচীন গ্রিক জ্যোতির্বিজ্ঞানী টলেমি এবং হিপ্পার্কুসের সময়ে এটি যে অবস্থানে ছিল, এখন সেখানে নেই। পৃথিবী থেকে একটি তারার দূরত্ব প্রথম সঠিকভাবে পরিমাপ করেন ফ্রিডরিক | as the Sun was reaching a consensus among astronomers. To explain why these stars exerted no net gravitational pull on the Solar System, Isaac Newton suggested that the stars were equally distributed in every direction, an idea prompted by the theologian Richard Bentley. The Italian astronomer Geminiano Montanari recorded observing variations in luminosity of the star Algol in 1667. Edmond Halley published the first measurements of the proper motion of a pair of nearby &quot;fixed&quot; stars, demonstrating that they had changed positions since the time of the ancient Greek astronomers Ptolemy and Hipparchus. William Herschel was the first astronomer to attempt to determine the distribution of stars in the sky. During the 1780s he established a series of gauges in 600 directions and counted the stars observed along each line of sight. From this he deduced that the number of stars steadily increased toward one side of the sky, in the direction of the Milky Way core. His son John Herschel repeated this study in the southern hemisphere and found a corresponding increase in the same
 
-### test_query484 · negative_test_query484_00004 · PARTIAL
+### test_query16 · negative_test_query16_00003 · PARTIAL
 
-Windows 191209 / 1260374 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 14430 passage 9
+Windows 185462 / 843712 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 5275 passage 4
 
-Moushumi in Gulzar&#x27;s Kusum Kusum Prem in 2011
+Bessel&#x27;s 1838 parallax yields 11.4 light-years
 
 Evaluation | Training
 ---|---
-২০১১ সালে মুক্তি পায় মুশফিকুর রহমান গুলজার পরিচালিত কুসুম কুসুম প্রেম, মুহাম্মদ মোস্তফা কামাল রাজের প্রজাপতি, ও চাষী নজরুল ইসলাম পরিচালিত দুই পুরুষ। প্রজাপতি ছায়াছবিতে অভিনয়ের জন্য দর্শক জরিপে শ্রেষ্ঠ চলচ্চিত্র অভিনয়শিল্পী (নারী) বিভাগে মেরিল-প্রথম আলো পুরস্কার লাভ করেন। ২০১৩ সালে নন্দিত কথাসাহিত্যিক শরৎচন্দ্র চট্টোপাধ্যায় রচিত উপন্যাস দেবদাস অবলম্বনে চাষী নজরুল ইসলাম পরিচালিত দেবদাস চলচ্চিত্রে | Kusum Kusum Prem is a Bangladeshi Bengali language film. It was released 2011. The film directed by Mushfiqur Rahman Gulzar who also wrote the story. The film produced by Impress Telefilm Limited. Film stars Moushumi, Ferdous and Riaz in lead roles along with ATM Shamsuzzaman, Prabir Mitra, Khaleda Akter Kalpana, Amol Bose, Nahima Khan and Raichu Break.
+। পৃথিবী থেকে একটি তারার দূরত্ব প্রথম সঠিকভাবে পরিমাপ করেন ফ্রিডরিক বেসেল, ১৮৩৮ সালে। লম্বন কৌশল ব্যবহার করে তিনি এই দূরত্ব পরিমাপ করেছিলেন। তিনি পৃথিবী থেকে ৬১ সিগনি নামক তারাটির দূরত্ব ১১.৪ আলোকবর্ষ নির্ণয় করেছিলেন। লম্বন পরিমাপের মাধ্যমেই বোঝা গিয়েছিল স্বর্গীয় স্থির তারাগুলো আসলে একে অপর থেকে কতো দূরে দূরে অবস্থান করছে। | The first direct measurement of the distance to a star (61 Cygni at 11.4 light-years) was made in 1838 by Friedrich Bessel using the parallax technique. Parallax measurements demonstrated the vast separation of the stars in the heavens. Observation of double stars gained increasing importance during the 19th century. In 1834, Friedrich Bessel observed changes in the proper motion of the star Sirius and inferred a hidden companion. Edward Pickering discovered the first spectroscopic binary in 1899 when he observed the periodic splitting of the spectral lines of the star Mizar in a 104-day period. Detailed observations of many binary star systems were collected by astronomers such as Friedrich Georg Wilhelm von Struve and S. W. Burnham, allowing the masses of stars to be determined from computation of orbital elements. The first solution to the problem of deriving an orbit of binary stars from telescope observations was made by Felix Savary in 1827.
 
-### test_query485 · negative_test_query485_00000 · PARTIAL
+### test_query16 · negative_test_query16_00003 · PARTIAL
 
-Windows 191217 / 1104911 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 1528 passage 1
+Windows 185462 / 768736 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9909 passage 6
 
-Uncontrolled growth produces benign or malignant tumors
+Bessel first reliably measured stellar distance by parallax
 
 Evaluation | Training
 ---|---
-প্রাণি দেহের কোষগুলো একটা নির্দিষ্ট সময় পরপর মারা যায়। এই পুরনো কোষগুলোর জায়গায় নতুন কোষ এসে জায়গা করে নেয়। সাধারনভাবে কোষগুলো নিয়ন্ত্রিতভাবে এবং নিয়মমতো বিভাজিত হয়ে নতুন কোষের জন্ম দেয়। সাধারনভাবে বলতে গেলে যখন এই কোষগুলো কোনও কারণে অনিয়ন্ত্রিতভাবে বাড়তে থাকে তখনই ত্বকের নিচে মাংসের দলা অথবা চাকা দেখা যায়। একেই টিউমার বলে। এই টিউমার বিনাইন বা ম্যালিগন্যান্ট হতে পারে। ম্যালিগন্যান্ট | multiplicam incontrolavelmente e invadem órgãos ou tecidos adjacentes , ocorre o câncer, ou seja, as células normais se tornam cancerígenas Tipos de câncer Embora os termos câncer e tumor sejam frequentemente confundidos como se estivessem se referindo à mesma coisa, na verdade não é assim: o câncer é um tumor mais sério. Os tumores podem ser benignos ou malignos. No primeiro caso, as células se multiplicam incontrolavelmente, mas sem se espalhar para outras partes do corpo. Esse tipo de tumor representa menos risco para a vida da pessoa que o sofre, embora, em algumas ocasiões, possa se tornar um tumor mais sério. O tumor maligno ou câncer ocorre quando células descontroladas se espalham para outras áreas do corpo, chamadas metástases . O que é câncer de cólon?
+। পৃথিবী থেকে একটি তারার দূরত্ব প্রথম সঠিকভাবে পরিমাপ করেন ফ্রিডরিক বেসেল, ১৮৩৮ সালে। লম্বন কৌশল ব্যবহার করে তিনি এই দূরত্ব পরিমাপ করেছিলেন। তিনি পৃথিবী থেকে ৬১ সিগনি নামক তারাটির দূরত্ব ১১.৪ আলোকবর্ষ নির্ণয় করেছিলেন। লম্বন পরিমাপের মাধ্যমেই বোঝা গিয়েছিল স্বর্গীয় স্থির তারাগুলো আসলে একে অপর থেকে কতো দূরে দূরে অবস্থান করছে। | Friedrich Wilhelm Bessel (] ; 22 July 1784 – 17 March 1846) was a German astronomer, mathematician, physicist and geodesist. He was the first astronomer who determined reliable values for the distance from the sun to another star by the method of parallax. A special type of mathematical functions were named Bessel functions after Bessel&#x27;s death, though they had originally been discovered by Daniel Bernoulli and then generalised by Bessel.
 
-### test_query485 · negative_test_query485_00000 · PARTIAL
+### test_query16 · negative_test_query16_00003 · PARTIAL
 
-Windows 191218 / 1104911 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 1528 passage 1
+Windows 185462 / 412376 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2494 passage 10
 
-Tumors can be benign or malignant cancer
+Bessel&#x27;s 1838 parallax measured distance to 61 Cygni
 
 Evaluation | Training
 ---|---
-র বলে। এই টিউমার বিনাইন বা ম্যালিগন্যান্ট হতে পারে। ম্যালিগন্যান্ট টিউমারকেই ক্যান্সার বলে। | multiplicam incontrolavelmente e invadem órgãos ou tecidos adjacentes , ocorre o câncer, ou seja, as células normais se tornam cancerígenas Tipos de câncer Embora os termos câncer e tumor sejam frequentemente confundidos como se estivessem se referindo à mesma coisa, na verdade não é assim: o câncer é um tumor mais sério. Os tumores podem ser benignos ou malignos. No primeiro caso, as células se multiplicam incontrolavelmente, mas sem se espalhar para outras partes do corpo. Esse tipo de tumor representa menos risco para a vida da pessoa que o sofre, embora, em algumas ocasiões, possa se tornar um tumor mais sério. O tumor maligno ou câncer ocorre quando células descontroladas se espalham para outras áreas do corpo, chamadas metástases . O que é câncer de cólon?
+। পৃথিবী থেকে একটি তারার দূরত্ব প্রথম সঠিকভাবে পরিমাপ করেন ফ্রিডরিক বেসেল, ১৮৩৮ সালে। লম্বন কৌশল ব্যবহার করে তিনি এই দূরত্ব পরিমাপ করেছিলেন। তিনি পৃথিবী থেকে ৬১ সিগনি নামক তারাটির দূরত্ব ১১.৪ আলোকবর্ষ নির্ণয় করেছিলেন। লম্বন পরিমাপের মাধ্যমেই বোঝা গিয়েছিল স্বর্গীয় স্থির তারাগুলো আসলে একে অপর থেকে কতো দূরে দূরে অবস্থান করছে। | of Newton&#x27;s theory, explaining the longer period of oscillation of a pendulum at the equator and the differing size of a degree of latitude, gradually became available over the period 1673–1738. In addition, stellar aberration was observed by Robert Hooke in 1674 and tested in a series of observations by Jean Picard over ten years finishing in 1680. However, it was not explained until 1729 when James Bradley provided an approximate explanation in terms of the earth&#x27;s rotation about the sun. In 1838, astronomer Friedrich Wilhelm Bessel measured the parallax of the star 61 Cygni successfully, and disproved Ptolemy&#x27;s claim that parallax motion did not exist. This finally confirmed the assumptions made by Copernicus, provided accurate, dependable scientific observations, and displayed truly how far away stars were from Earth. A geocentric frame is useful for many everyday activities and most laboratory experiments, but is a less appropriate choice for solar-system mechanics and space travel. While a heliocentric frame is most useful in those cases, galactic and extra-galactic
 
-### test_query485 · negative_test_query485_00000 · PARTIAL
+### test_query16 · negative_test_query16_00004 · PARTIAL
 
-Windows 191217 / 1114817 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 2475 passage 3
+Windows 185463 / 565405 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14497 passage 8
 
-Normal cell turnover contrasts with uncontrolled tumor growth
+Fraunhofer and Secchi pioneered comparative stellar spectroscopy
 
 Evaluation | Training
 ---|---
-প্রাণি দেহের কোষগুলো একটা নির্দিষ্ট সময় পরপর মারা যায়। এই পুরনো কোষগুলোর জায়গায় নতুন কোষ এসে জায়গা করে নেয়। সাধারনভাবে কোষগুলো নিয়ন্ত্রিতভাবে এবং নিয়মমতো বিভাজিত হয়ে নতুন কোষের জন্ম দেয়। সাধারনভাবে বলতে গেলে যখন এই কোষগুলো কোনও কারণে অনিয়ন্ত্রিতভাবে বাড়তে থাকে তখনই ত্বকের নিচে মাংসের দলা অথবা চাকা দেখা যায়। একেই টিউমার বলে। এই টিউমার বিনাইন বা ম্যালিগন্যান্ট হতে পারে। ম্যালিগন্যান্ট | Un pregunta que ronda mucho en la cabeza de mucha gente: ¿Qué es el cáncer? La palabra “Cáncer” se refiere a todo un conjunto de enfermedades cuya característica principal es el crecimiento celular anómalo o desmedido, estas células se dividen y crecen sin control en cualquier parte del cuerpo, originando los tipos de cáncer que suelen ser más de 200, sin embargo, los más comunes son cáncer de pulmones, mama, colorrectal y piel. El proceso natural es que las células en el cuerpo se dividan y mueran durante un tiempo determinado, en el caso de las células cancerosas éstas no mueren sino se dividen sin límite y continúan creciendo de forma anómala. Debido a esta proliferación se forman masas llamadas tumores o neoplasias, las cuales destruyen los tejidos normales. Hay canceres que no originan tumores, como el caso de los sanguíneos, así como no todos los tumores se infiltran en los tejidos y por tanto no todos son malignos, cuando esto sucede son llamados tumores benignos. Tabla de contenidos ¿Cómo se diagnostica el cáncer? El cáncer se diagnostica mediante
+নাক্ষত্রিক বর্ণালিবিক্ষণ বিজ্ঞানের উন্নয়ন ঘটান জোসেফ ফন ফ্রাউনহফার এবং অ্যাঞ্জেলো সেচি তারাসমূহের বর্ণালীর তুলনা করে তারা তাদের শক্তি এবং তাদের বর্ণালীতে উপস্থিত বিশোষণ রেখার সংখ্যায় পার্থক্য দেখতে পান। বিশোষণ রেখা বলতে নাক্ষত্রিক বর্ণালিতে উপস্থিত এমন সব কালো রেখাকে বোঝায়, তারাটির পরিবেশে আলোর নির্দিষ্ট কিছু কম্পাঙ্কের শোষণের কারণে যার সৃষ্টি হয়। ১৮৬৫ সালে Secchi তারাগুলোকে বর্ণালী ধরনে বিভক্ত করা | rd one side of the sky, in the direction of the Milky Way core. His son John Herschel repeated this study in the southern hemisphere and found a corresponding increase in the same direction. In addition to his other accomplishments, William Herschel is also noted for his discovery that some stars do not merely lie along the same line of sight, but are also physical companions that form binary star systems. The science of stellar spectroscopy was pioneered by Joseph von Fraunhofer and Angelo Secchi. By comparing the spectra of stars such as Sirius to the Sun, they found differences in the strength and number of
 
-### test_query485 · negative_test_query485_00000 · PARTIAL
+### test_query16 · negative_test_query16_00005 · PARTIAL
 
-Windows 191217 / 1114819 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 2475 passage 5
+Windows 185465 / 843712 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 5275 passage 4
 
-Normal replacement, regulated division and palpable tumors
+Bessel infers unseen Sirius companion in 1834
 
 Evaluation | Training
 ---|---
-প্রাণি দেহের কোষগুলো একটা নির্দিষ্ট সময় পরপর মারা যায়। এই পুরনো কোষগুলোর জায়গায় নতুন কোষ এসে জায়গা করে নেয়। সাধারনভাবে কোষগুলো নিয়ন্ত্রিতভাবে এবং নিয়মমতো বিভাজিত হয়ে নতুন কোষের জন্ম দেয়। সাধারনভাবে বলতে গেলে যখন এই কোষগুলো কোনও কারণে অনিয়ন্ত্রিতভাবে বাড়তে থাকে তখনই ত্বকের নিচে মাংসের দলা অথবা চাকা দেখা যায়। একেই টিউমার বলে। এই টিউমার বিনাইন বা ম্যালিগন্যান্ট হতে পারে। ম্যালিগন্যান্ট | E l cáncer es una enfermedad celular y el cuerpo humano esta formado por millones de células. Nuestro organismo siempre las esta produciendo, de esta manera vamos creciendo y reemplazando las que se van desgastando, o podemos recuperar las que han resultado lesionadas. Los genes son partes de las células que le indican cómo actuar, algunos genes le ordenan a la célula cuando debe multiplicarse. El cáncer es causado por genes lesionados, estos pueden averiarse debido a diferentes circunstancias en el medio ambiente tales como el cigarrillo, los alimentos que ingerimos y la exposición extrema a la luz del sol. Algunas veces los genes lesionados pueden ser heredados de padres a hijos. Los genes normales les ordenan a las celulas cuando deben multiplicarse y cuando deben morir. Esto ocurre todo el tiempo en nuestro cuerpo. Pero los genes lesionados algunas veces envián a la célula el mensaje de multiplicarse demasiado, o detienen su proceso de muerte. Estas células extras continúan creciendo y pueden producir un tumor. Algunos tumores pueden palparse y otros no. Algunos de
+ঊনবিংশ শতাব্দীতে যুগল তারা নিয়ে গবেষণার গুরুত্ব বৃদ্ধি পায়। ১৮৩৪ সালে ফ্রিডরিক বেসেল লুব্ধক তারার প্রকৃত গতিতে বিবর্তন লক্ষ করেন এবং এর একটি গুপ্ত সাথী রয়েছে বলে সিদ্ধান্তে আসেন। | The first direct measurement of the distance to a star (61 Cygni at 11.4 light-years) was made in 1838 by Friedrich Bessel using the parallax technique. Parallax measurements demonstrated the vast separation of the stars in the heavens. Observation of double stars gained increasing importance during the 19th century. In 1834, Friedrich Bessel observed changes in the proper motion of the star Sirius and inferred a hidden companion. Edward Pickering discovered the first spectroscopic binary in 1899 when he observed the periodic splitting of the spectral lines of the star Mizar in a 104-day period. Detailed observations of many binary star systems were collected by astronomers such as Friedrich Georg Wilhelm von Struve and S. W. Burnham, allowing the masses of stars to be determined from computation of orbital elements. The first solution to the problem of deriving an orbit of binary stars from telescope observations was made by Felix Savary in 1827.
 
-### test_query485 · negative_test_query485_00000 · PARTIAL
+### test_query16 · negative_test_query16_00007 · PARTIAL
 
-Windows 191217 / 1114820 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 2475 passage 5
+Windows 185467 / 814567 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 1791 passage 0
 
-Excess cells can form palpable benign or malignant tumors
+Astronomical unit equals about 150 million kilometers
 
 Evaluation | Training
 ---|---
-প্রাণি দেহের কোষগুলো একটা নির্দিষ্ট সময় পরপর মারা যায়। এই পুরনো কোষগুলোর জায়গায় নতুন কোষ এসে জায়গা করে নেয়। সাধারনভাবে কোষগুলো নিয়ন্ত্রিতভাবে এবং নিয়মমতো বিভাজিত হয়ে নতুন কোষের জন্ম দেয়। সাধারনভাবে বলতে গেলে যখন এই কোষগুলো কোনও কারণে অনিয়ন্ত্রিতভাবে বাড়তে থাকে তখনই ত্বকের নিচে মাংসের দলা অথবা চাকা দেখা যায়। একেই টিউমার বলে। এই টিউমার বিনাইন বা ম্যালিগন্যান্ট হতে পারে। ম্যালিগন্যান্ট | iplicarse demasiado, o detienen su proceso de muerte. Estas células extras continúan creciendo y pueden producir un tumor. Algunos tumores pueden palparse y otros no. Algunos de estos son benignos, o sea que no son cancerosos. Otros son malignos y son los portadores de cáncer. Al principio un cáncer se desarrolla en el sitio donde se inició, y es denominado como primario. Este puede crecer lo suficiente para causar síntomas. Mas adelante, algunas células cancerosas pueden abandonar el cáncer primario y dirigirse a otras partes del cuerpo. Estas se transportan a través de la sangre o el sistema linfático, pueden producir cáncer en otras partes del organismo y son conocidos como cánceres secundarios o metástasis. Algunas veces una persona no se entera que está enferma, hasta que aparecen los síntomas del cáncer secundario.
+বড় দৈর্ঘ্যের (যেমনঃ দৈত্যাকার তারার ব্যাসার্ধ বা দৈত্য নক্ষত্রব্যবস্থার অর্ধ-মুখ্য অক্ষ) পরিমাপে জ্যোতির্বিদ্যা-একক (AU) ব্যবহৃত হয় -যা প্রায় পৃথিবী ও সূর্যের মধ্যকার গড় দূরত্বের সমান (১৫ কোটি কিলোমিটার বা ৯.৩ কোটি মাইল)। | The distance from Earth to the Sun is 1 astronomical unit (150,000,000 km), or AU. For comparison, the radius of the Sun is 0.0047 AU (700,000 km). Thus, the Sun occupies 0.00001% (10%) of the volume of a sphere with a radius the size of Earth&#x27;s orbit, whereas Earth&#x27;s volume is roughly one millionth (10) that of the Sun. Jupiter, the largest planet, is 5.2 astronomical units (780,000,000 km) from the Sun and has a radius of 71,000 km (0.00047 AU), whereas the most distant planet, Neptune, is 30 AU (4.5 × 10 km) from the Sun.
 
-### test_query485 · negative_test_query485_00001 · PARTIAL
+### test_query161 · negative_test_query161_00000 · PARTIAL
 
-Windows 191220 / 1104911 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 1528 passage 1
+Windows 187226 / 758288 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 8505 passage 8
 
-Benign tumors sometimes progress; malignant growth invades
+Pittsburgh anchors western Pennsylvania metro around 2.4 million
 
 Evaluation | Training
 ---|---
-মার বা ক্যান্সার, এবং তার অনিয়ন্ত্রিত বিভাজনক্ষম ভেদক ক্ষমতাযুক্ত কোষগুলিকে ক্যান্সার কোষ বলে। অনেক ক্যান্সার প্রথমে বিনাইন টিউমার হিসাবে শুরু হয়, পরে তার মধ্যেকার কিছু কোষ পরিবর্তিত (ট্রান্সফর্মেসন) হয়ে ম্যালিগন্যান্ট (অর্থাৎ ভেদক ক্ষমতাযুক্ত) হয়ে যায়। তবে বিনাইন টিউমার ক্যান্সারে পরিবর্তিত হবেই তার কোন স্থিরতা নেই। কিছু বিনাইন টিউমার সদৃশ ব্যাধি আছে যাতে ক্যান্সার হওয়া অবশ্যম্ভাবী - এদের | multiplicam incontrolavelmente e invadem órgãos ou tecidos adjacentes , ocorre o câncer, ou seja, as células normais se tornam cancerígenas Tipos de câncer Embora os termos câncer e tumor sejam frequentemente confundidos como se estivessem se referindo à mesma coisa, na verdade não é assim: o câncer é um tumor mais sério. Os tumores podem ser benignos ou malignos. No primeiro caso, as células se multiplicam incontrolavelmente, mas sem se espalhar para outras partes do corpo. Esse tipo de tumor representa menos risco para a vida da pessoa que o sofre, embora, em algumas ocasiões, possa se tornar um tumor mais sério. O tumor maligno ou câncer ocorre quando células descontroladas se espalham para outras áreas do corpo, chamadas metástases . O que é câncer de cólon?
+পিট্‌সবার্গ মার্কিন যুক্তরাষ্ট্রের পেন্সিলভেনিয়া অঙ্গরাজ্যের একটি শহর এবং আলেঘেনি কাউন্টির একটি কাউন্টি আসন। ২০১৯ সালের হিসাব মোতাবেক, এই শহরের জনসংখ্যা প্রায় ৩০০,২৮৬ জন, ফলে এটি জনসংখ্যার দিক থেকে মার্কিন যুক্তরাষ্ট্রের ৬৬তম বৃহত্তম শহর এবং ফিলাডেলফিয়ার পর পেন্সিলভেনিয়ার দ্বিতীয় সর্বাধিক জনবহুল শহর। পিট্‌সবার্গ মেট্রোপলিটন এলাকা পশ্চিম পেন্সিলভেনিয়ার নঙ্গর ফেলার স্থান। ২,৩২৪,৭৪৩ জন বাসিন্দা | Western Pennsylvania refers to the western third of the state of Pennsylvania in the United States. Pittsburgh is the region&#x27;s principal city, with a metropolitan area population of about 2.4 million people, and serves as its economic and cultural center. Erie, Altoona, and Johnstown are its other metropolitan centers. As of the 2010 census, Western Pennsylvania&#x27;s total population is nearly 4 million.
 
-### test_query485 · negative_test_query485_00001 · PARTIAL
+### test_query161 · negative_test_query161_00000 · PARTIAL
 
-Windows 191221 / 1114820 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 2475 passage 5
+Windows 187226 / 1554401 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 14039 passage 1
 
-Metastasis spreads through blood and lymphatic system
+Pittsburgh regional importance and metropolitan population overlap
 
 Evaluation | Training
 ---|---
-নাইন টিউমার সদৃশ ব্যাধি আছে যাতে ক্যান্সার হওয়া অবশ্যম্ভাবী - এদের প্রি-ক্যান্সার বলে। নামে বিনাইন অর্থাৎ নিরীহ হলেও বিনাইন টিউমারও চাপ দিয়ে আশেপাশের কলার ক্ষতি করতে পারে। মেটাস্ট্যাসিস হলো ক্যান্সারের একটি পর্যায়, যাতে ক্যান্সার কোষগুলি অন্যান্য কলাকে ভেদ করে ও রক্ত, লসিকাতন্ত্র (Lymphatic System) ইত্যাদির মাধ্যমে দূরবর্তী কলায় ছড়িয়ে যায়। স্বাস্থ্যের পক্ষে ক্ষতিকর যদি আমরা ধূমপান করি তাহলে অন্যথায় এটি নাও হতে | iplicarse demasiado, o detienen su proceso de muerte. Estas células extras continúan creciendo y pueden producir un tumor. Algunos tumores pueden palparse y otros no. Algunos de estos son benignos, o sea que no son cancerosos. Otros son malignos y son los portadores de cáncer. Al principio un cáncer se desarrolla en el sitio donde se inició, y es denominado como primario. Este puede crecer lo suficiente para causar síntomas. Mas adelante, algunas células cancerosas pueden abandonar el cáncer primario y dirigirse a otras partes del cuerpo. Estas se transportan a través de la sangre o el sistema linfático, pueden producir cáncer en otras partes del organismo y son conocidos como cánceres secundarios o metástasis. Algunas veces una persona no se entera que está enferma, hasta que aparecen los síntomas del cáncer secundario.
+পিট্‌সবার্গ মার্কিন যুক্তরাষ্ট্রের পেন্সিলভেনিয়া অঙ্গরাজ্যের একটি শহর এবং আলেঘেনি কাউন্টির একটি কাউন্টি আসন। ২০১৯ সালের হিসাব মোতাবেক, এই শহরের জনসংখ্যা প্রায় ৩০০,২৮৬ জন, ফলে এটি জনসংখ্যার দিক থেকে মার্কিন যুক্তরাষ্ট্রের ৬৬তম বৃহত্তম শহর এবং ফিলাডেলফিয়ার পর পেন্সিলভেনিয়ার দ্বিতীয় সর্বাধিক জনবহুল শহর। পিট্‌সবার্গ মেট্রোপলিটন এলাকা পশ্চিম পেন্সিলভেনিয়ার নঙ্গর ফেলার স্থান। ২,৩২৪,৭৪৩ জন বাসিন্দা | Western Pennsylvania is a region in the Commonwealth of Pennsylvania encompassing the western third of the state. Pittsburgh is the region&#x27;s principal city, with a metropolitan area population of about 2.4 million people, and serves as its economic and cultural center. Erie, Altoona, and Johnstown are its other metropolitan centers. As of the 2010 census, Western Pennsylvania&#x27;s total population is nearly 4 million.
 
-### test_query485 · negative_test_query485_00001 · PARTIAL
+### test_query161 · negative_test_query161_00001 · PARTIAL
 
-Windows 191219 / 1564468 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 15626 passage 10
+Windows 187228 / 1554406 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 14039 passage 10
 
-Benign tumors lack invasion; malignant tumors are cancerous
+Three rivers meet at Point State Park
 
 Evaluation | Training
 ---|---
-বিস্তারিতভাবে বলতে গেলে, অনিয়ন্ত্রিতভাবে বিভাজনক্ষম হয়ে বৃদ্ধি পাওয়া কলাকে নিওপ্লাসিয়া (টিউমার) বলে, এবং সেই রকম ক্রিয়া যুক্ত কোষকে নিওপ্লাস্টিক কোষ বলে। নিওপ্লাস্টিক কোষ আশেপাশের কলাকে ভেদ করতে না পারলে তাকে বলে নিরীহ বা বিনাইন টিউমার। বিনাইন টিউমর ক্যান্সার নয়। নিওপ্লাসিয়া কলা ভেদক ক্ষমতা সম্পন্ন হলে তাকে ম্যালিগন্যান্ট টিউমার বা ক্যান্সার, এবং তার অনিয়ন্ত্রিত বিভাজনক্ষম ভেদক ক্ষমতাযুক্ত | A benign tumor is a mass of cells (tumor) that does not invade neighboring tissue or metastasize (spread throughout the body). Compared to malignant (cancerous) tumors, benign tumors generally have a slower growth rate. Benign tumors have relatively well differentiated cells. They are often surrounded by an outer surface (fibrous sheath of connective tissue) or stay contained within the epithelium. Common examples of benign tumors include moles and uterine fibroids.
+পিট্‌সবার্গ পেন্সিলভেনিয়া অঙ্গরাজ্যের দক্ষিণ-পশ্চিমে আলেঘেনি, মনোঙ্গাহেলা ও ওহাইও নদীর সঙ্গমস্থলে অবস্থিত। পিট্‌সবার্গ তিন শতাধিক ইস্পাতের সাথে জড়িত ব্যবসায়ের জন্য &quot;ইস্পাত নগরী&quot; এবং ৪৪৬ সেতুর জন্য &quot;সেতুর নগরী&quot; নামে পরিচিত। শহরটিতে ৩০টি গগনচুম্বী অট্টালিকা, দুটি বাঁকানো রেলপথ, একটি প্রাক-স্বাধীনতার পরিখাপ্রাচীর এবং নদীর সঙ্গমস্থলে একটি পয়েন্ট স্টেট পার্ক রয়েছে। শহরটি আটলান্টিক উপকূলের সাথে | The largest rivers in this area are the Allegheny River, which flows southward from the New York border, and the Monongahela River, which flows northward from West Virginia. These two rivers meet in Downtown Pittsburgh and join to form the Ohio River, which from that point flows an additional southwest to the Mississippi River. The juncture of the Allegheny and Monongahela was historically regarded as strategic and the gateway to the interior of the continent from the east. At various times this juncture has been called the Forks of the Ohio, Fort Duquesne, Fort Pitt, the Golden Triangle, and today, at its apex, Point State Park. Incredibly, after several decades of border war and 150 years of high-rent city-center urbanization, the original 1764 blockhouse from Fort Pitt still stands here and is one of the oldest buildings in the region.
 
-### test_query485 · negative_test_query485_00001 · PARTIAL
+### test_query161 · negative_test_query161_00006 · PARTIAL
 
-Windows 191220 / 1114820 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 2475 passage 5
+Windows 187238 / 744161 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6668 passage 3
 
-Uncontrolled tumor growth can be benign or malignant
+Carnegie Mellon private research university in Pittsburgh
 
 Evaluation | Training
 ---|---
-মার বা ক্যান্সার, এবং তার অনিয়ন্ত্রিত বিভাজনক্ষম ভেদক ক্ষমতাযুক্ত কোষগুলিকে ক্যান্সার কোষ বলে। অনেক ক্যান্সার প্রথমে বিনাইন টিউমার হিসাবে শুরু হয়, পরে তার মধ্যেকার কিছু কোষ পরিবর্তিত (ট্রান্সফর্মেসন) হয়ে ম্যালিগন্যান্ট (অর্থাৎ ভেদক ক্ষমতাযুক্ত) হয়ে যায়। তবে বিনাইন টিউমার ক্যান্সারে পরিবর্তিত হবেই তার কোন স্থিরতা নেই। কিছু বিনাইন টিউমার সদৃশ ব্যাধি আছে যাতে ক্যান্সার হওয়া অবশ্যম্ভাবী - এদের | iplicarse demasiado, o detienen su proceso de muerte. Estas células extras continúan creciendo y pueden producir un tumor. Algunos tumores pueden palparse y otros no. Algunos de estos son benignos, o sea que no son cancerosos. Otros son malignos y son los portadores de cáncer. Al principio un cáncer se desarrolla en el sitio donde se inició, y es denominado como primario. Este puede crecer lo suficiente para causar síntomas. Mas adelante, algunas células cancerosas pueden abandonar el cáncer primario y dirigirse a otras partes del cuerpo. Estas se transportan a través de la sangre o el sistema linfático, pueden producir cáncer en otras partes del organismo y son conocidos como cánceres secundarios o metástasis. Algunas veces una persona no se entera que está enferma, hasta que aparecen los síntomas del cáncer secundario.
+এই শহরের ঐতিহ্যবাহী সাংস্কৃতিক কেন্দ্র ওকল্যাণ্ডে কার্লো, কার্নেগি মেলন ও পিট্‌সবার্গ বিশ্ববিদ্যালয়ের প্রাঙ্গনগুলো একে অপরের কাছাকাছি অবস্থানে রয়েছে। অ্যান্ড্রু কার্নেগি ও অ্যান্ড্রু মেলনের প্রতিষ্ঠিত বেসরকারি গবেষণা বিশ্ববিদ্যালয় কার্নেগি মেলন বিশ্ববিদ্যালয় ইউএস নিউজ অ্যান্ড ওয়ার্ল্ড রিপোর্টের তালিকায় মার্কিন যুক্তরাষ্ট্রের সেরা বিশ্ববিদ্যালয়ের মধ্যে ২৩তম স্থান অধিকার করেছে। এটি সারা | Carnegie Mellon University (Carnegie Mellon or CMU or ) is a private research university in Pittsburgh, Pennsylvania.
 
-### test_query485 · negative_test_query485_00001 · PARTIAL
+### test_query164 · negative_test_query164_00000 · SAME
 
-Windows 191221 / 1104911 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 1528 passage 1
+Windows 187260 / 1482321 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 3822 passage 12
 
-Malignant invasion and spread to other tissues
+Same academician definition honorific and Soviet administrative privileges
 
 Evaluation | Training
 ---|---
-নাইন টিউমার সদৃশ ব্যাধি আছে যাতে ক্যান্সার হওয়া অবশ্যম্ভাবী - এদের প্রি-ক্যান্সার বলে। নামে বিনাইন অর্থাৎ নিরীহ হলেও বিনাইন টিউমারও চাপ দিয়ে আশেপাশের কলার ক্ষতি করতে পারে। মেটাস্ট্যাসিস হলো ক্যান্সারের একটি পর্যায়, যাতে ক্যান্সার কোষগুলি অন্যান্য কলাকে ভেদ করে ও রক্ত, লসিকাতন্ত্র (Lymphatic System) ইত্যাদির মাধ্যমে দূরবর্তী কলায় ছড়িয়ে যায়। স্বাস্থ্যের পক্ষে ক্ষতিকর যদি আমরা ধূমপান করি তাহলে অন্যথায় এটি নাও হতে | multiplicam incontrolavelmente e invadem órgãos ou tecidos adjacentes , ocorre o câncer, ou seja, as células normais se tornam cancerígenas Tipos de câncer Embora os termos câncer e tumor sejam frequentemente confundidos como se estivessem se referindo à mesma coisa, na verdade não é assim: o câncer é um tumor mais sério. Os tumores podem ser benignos ou malignos. No primeiro caso, as células se multiplicam incontrolavelmente, mas sem se espalhar para outras partes do corpo. Esse tipo de tumor representa menos risco para a vida da pessoa que o sofre, embora, em algumas ocasiões, possa se tornar um tumor mais sério. O tumor maligno ou câncer ocorre quando células descontroladas se espalham para outras áreas do corpo, chamadas metástases . O que é câncer de cólon?
+একজন শিক্ষাবিদ একটি শৈল্পিক, সাহিত্যিক, প্রকৌশল বা বৈজ্ঞানিক একাডেমির পূর্ণ সদস্য। অনেক দেশে, এটি একটি সম্মানজনক উপাধি ও একটি একাডেমির পূর্ণ সদস্যকে বোঝাতে ব্যবহৃত হয়। শিক্ষাবিদ উপাধি জাতীয় জীবনে শক্তিশালী প্রভাব ফেলে। ইউএসএসআর এর একাডেমি অফ সায়েন্সেসের মতো সিস্টেমে, শিরোনাম বরাদ্দ এবং গবেষণা অগ্রাধিকারগুলির জন্য বিশেষাধিকার এবং প্রশাসনিক দায়িত্ব প্রদান করে। শিক্ষাবিদ একটি শিক্ষা ব্যবস্থায় কাজ | An academician is a full member of an artistic, literary, engineering, or scientific academy. In many countries, it is an honorific title used to denote a full member of an academy that has a strong influence on national scientific life. In systems such as the Academy of Sciences of the USSR, the title grants privileges and administrative responsibilities for funding allocation and research priorities.
 
-### test_query485 · negative_test_query485_00001 · PARTIAL
+### test_query164 · negative_test_query164_00003 · PARTIAL
 
-Windows 191219 / 1114817 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 2475 passage 3
+Windows 187265 / 956346 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 1922 passage 5
 
-Uncontrolled growth forms neoplasms; noninvasive tumors are benign
+British academy fellows replaced academician title July 2014
 
 Evaluation | Training
 ---|---
-বিস্তারিতভাবে বলতে গেলে, অনিয়ন্ত্রিতভাবে বিভাজনক্ষম হয়ে বৃদ্ধি পাওয়া কলাকে নিওপ্লাসিয়া (টিউমার) বলে, এবং সেই রকম ক্রিয়া যুক্ত কোষকে নিওপ্লাস্টিক কোষ বলে। নিওপ্লাস্টিক কোষ আশেপাশের কলাকে ভেদ করতে না পারলে তাকে বলে নিরীহ বা বিনাইন টিউমার। বিনাইন টিউমর ক্যান্সার নয়। নিওপ্লাসিয়া কলা ভেদক ক্ষমতা সম্পন্ন হলে তাকে ম্যালিগন্যান্ট টিউমার বা ক্যান্সার, এবং তার অনিয়ন্ত্রিত বিভাজনক্ষম ভেদক ক্ষমতাযুক্ত | Un pregunta que ronda mucho en la cabeza de mucha gente: ¿Qué es el cáncer? La palabra “Cáncer” se refiere a todo un conjunto de enfermedades cuya característica principal es el crecimiento celular anómalo o desmedido, estas células se dividen y crecen sin control en cualquier parte del cuerpo, originando los tipos de cáncer que suelen ser más de 200, sin embargo, los más comunes son cáncer de pulmones, mama, colorrectal y piel. El proceso natural es que las células en el cuerpo se dividan y mueran durante un tiempo determinado, en el caso de las células cancerosas éstas no mueren sino se dividen sin límite y continúan creciendo de forma anómala. Debido a esta proliferación se forman masas llamadas tumores o neoplasias, las cuales destruyen los tejidos normales. Hay canceres que no originan tumores, como el caso de los sanguíneos, así como no todos los tumores se infiltran en los tejidos y por tanto no todos son malignos, cuando esto sucede son llamados tumores benignos. Tabla de contenidos ¿Cómo se diagnostica el cáncer? El cáncer se diagnostica mediante
+ব্রিটিশ সম্মান &quot;রয়্যাল সোসাইটির ফেলো&quot; (এফআরএস) বা একাডেমি অফ সোশ্যাল সায়েন্সেসের ফেলোকে মোটামুটি সমতুল্য হিসাবে বিবেচনা করা যেতে পারে। একাডেমি অফ সোশ্যাল সায়েন্সেসের ফেলোশিপ জুলাই 2014 পর্যন্ত শিক্ষাবিদ পুরস্কার হিসেবে পরিচিত ছিল। যুক্তরাজ্যের রয়েল একাডেমি অফ ইঞ্জিনিয়ারিং এর ফেলোরা শিক্ষাবিদ হিসেবে স্বীকৃত এবং সদস্যদের মধ্যে নোবেল পুরস্কার বিজয়ী এবং দেশের শীর্ষ প্রকৌশলী এবং বিজ্ঞানী অন্তর্ভুক্ত। | Fellows were previously known as Academicians and used the post-nominal letter &quot;AcSS&quot;. This was changed in July 2014 to bring the Academy in line with other British learned societies.
 
-### test_query485 · negative_test_query485_00001 · PARTIAL
+### test_query164 · negative_test_query164_00004 · PARTIAL
 
-Windows 191220 / 1114817 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 2475 passage 3
+Windows 187267 / 519410 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 10733 passage 8
 
-Cancer grows without control, while benign tumors lack infiltration
+Swedish academies select same Nobel prize fields
 
 Evaluation | Training
 ---|---
-মার বা ক্যান্সার, এবং তার অনিয়ন্ত্রিত বিভাজনক্ষম ভেদক ক্ষমতাযুক্ত কোষগুলিকে ক্যান্সার কোষ বলে। অনেক ক্যান্সার প্রথমে বিনাইন টিউমার হিসাবে শুরু হয়, পরে তার মধ্যেকার কিছু কোষ পরিবর্তিত (ট্রান্সফর্মেসন) হয়ে ম্যালিগন্যান্ট (অর্থাৎ ভেদক ক্ষমতাযুক্ত) হয়ে যায়। তবে বিনাইন টিউমার ক্যান্সারে পরিবর্তিত হবেই তার কোন স্থিরতা নেই। কিছু বিনাইন টিউমার সদৃশ ব্যাধি আছে যাতে ক্যান্সার হওয়া অবশ্যম্ভাবী - এদের | Un pregunta que ronda mucho en la cabeza de mucha gente: ¿Qué es el cáncer? La palabra “Cáncer” se refiere a todo un conjunto de enfermedades cuya característica principal es el crecimiento celular anómalo o desmedido, estas células se dividen y crecen sin control en cualquier parte del cuerpo, originando los tipos de cáncer que suelen ser más de 200, sin embargo, los más comunes son cáncer de pulmones, mama, colorrectal y piel. El proceso natural es que las células en el cuerpo se dividan y mueran durante un tiempo determinado, en el caso de las células cancerosas éstas no mueren sino se dividen sin límite y continúan creciendo de forma anómala. Debido a esta proliferación se forman masas llamadas tumores o neoplasias, las cuales destruyen los tejidos normales. Hay canceres que no originan tumores, como el caso de los sanguíneos, así como no todos los tumores se infiltran en los tejidos y por tanto no todos son malignos, cuando esto sucede son llamados tumores benignos. Tabla de contenidos ¿Cómo se diagnostica el cáncer? El cáncer se diagnostica mediante
+সুইডেন শিক্ষাবিদ ধারণাটি ব্যবহার করে না, তবে সুইডিশ রাষ্ট্রীয় ক্যালেন্ডারে শিক্ষিত সমাজে সদস্যতা উল্লেখ করা হয়। সুইডিশ রাজকীয় একাডেমিগুলি স্বাধীন সংগঠন, যা রয়েল কমান্ডের উপর প্রতিষ্ঠিত, যা সুইডেনে শিল্প, সংস্কৃতি এবং বিজ্ঞানের উন্নয়নে কাজ করে। সুইডিশ একাডেমি এবং একাডেমি অফ সায়েন্স যারা সাহিত্য, পদার্থবিজ্ঞান, রসায়ন, এবং অর্থনৈতিক বিজ্ঞানে পুরস্কারে নোবেল পুরস্কার বিজয়ীদের নির্বাচনের জন্য দায়ী। | The Nobel Prizes are awarded annually by the Royal Swedish Academy of Sciences, the Swedish Academy, the Karolinska Institute, and the Norwegian Nobel Committee to individuals who make outstanding contributions in the fields of Chemistry, Physics, Literature, Peace, Physiology or Medicine and Economics. All but the economics prize were established by the 1895 will of Alfred Nobel, which dictates that the awards should be administered by the Nobel Foundation. The Nobel prize in Economics, or The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel, was established in 1968 by the Sveriges Riksbank, the central bank of Sweden, for outstanding contributions in the field of Economics. Each prize is awarded by a separate committee; the Royal Swedish Academy of Sciences awards the Prizes in Physics, Chemistry, and Economics, the Swedish Academy awards the Prize in Literature, the Karolinska Institute awards the Prize in Physiology or Medicine, and the Norwegian Nobel Committee awards the Prize in Peace. Each recipient receives a medal, a diploma and a cash prize that has
 
-### test_query485 · negative_test_query485_00001 · PARTIAL
+### test_query164 · negative_test_query164_00005 · PARTIAL
 
-Windows 191219 / 1035163 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 6844 passage 2
+Windows 187269 / 1482321 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 3822 passage 12
 
-Invasive uncontrolled cell growth defines malignant neoplasia
+Academician honorific for influential academy full members
 
 Evaluation | Training
 ---|---
-বিস্তারিতভাবে বলতে গেলে, অনিয়ন্ত্রিতভাবে বিভাজনক্ষম হয়ে বৃদ্ধি পাওয়া কলাকে নিওপ্লাসিয়া (টিউমার) বলে, এবং সেই রকম ক্রিয়া যুক্ত কোষকে নিওপ্লাস্টিক কোষ বলে। নিওপ্লাস্টিক কোষ আশেপাশের কলাকে ভেদ করতে না পারলে তাকে বলে নিরীহ বা বিনাইন টিউমার। বিনাইন টিউমর ক্যান্সার নয়। নিওপ্লাসিয়া কলা ভেদক ক্ষমতা সম্পন্ন হলে তাকে ম্যালিগন্যান্ট টিউমার বা ক্যান্সার, এবং তার অনিয়ন্ত্রিত বিভাজনক্ষম ভেদক ক্ষমতাযুক্ত | Câncer (ou neoplasia maligna) é um termo que abrange mais de 100 diferentes tipos de doenças malignas que têm como característica comum o crescimento desordenado de células, que podem invadir tecidos adjacentes ou órgãos à distância. Como se dividem rápido, estas células tendem a ser muito agressivas e incontroláveis, determinando a formação de tumores, que podem espalhar-se para outras regiões do corpo. Dependendo da célula do corpo que for atingida, é o que determinará o tipo de câncer. Se começar em tecidos epiteliais, como pele ou mucosas, são denominados carcinomas. Quando o ponto de partida são os tecidos conjuntivos, como osso, músculo ou cartilagem, são chamados sarcomas. Quando atinge o sangue, como a leucemia, será uma exceção, pois não geram tumores, nem metástase, mas podem infiltrar os tecidos e órgãos diretamente. Devido aos avanços na medicina, receber o diagnóstico de câncer não é mais sinônimo de sentença de morte. Nem sempre pode ser evitado, mas políticas eficazes de incentivo a hábitos saudáveis, acesso aos serviços de
+&quot;শিক্ষাবিদ&quot; একটি কার্যকরী শিরোনামও হতে পারে এবং সেসব দেশে ন্যাশনাল একাডেমি অব সায়েন্সেসের পূর্ণ সদস্যকে বোঝাতে পারে যেখানে একাডেমির জাতীয় বৈজ্ঞানিক জীবনে বিশেষ করে সোভিয়েত ইউনিয়নের অংশ বা প্রভাবিত দেশগুলির উপর শক্তিশালী প্রভাব রয়েছে। এই ধরনের দেশে, &quot;শিক্ষাবিদ&quot; একটি সম্মানজনক উপাধি হিসাবে ব্যবহার করা হয় (যেমন &quot;ডাক্তার&quot;, &quot;অধ্যাপক&quot;, ইত্যাদি) যখন কাউকে সম্বোধন বা কথা বলার সময়। যেসব দেশে শিক্ষাবিদ শব্দটি | An academician is a full member of an artistic, literary, engineering, or scientific academy. In many countries, it is an honorific title used to denote a full member of an academy that has a strong influence on national scientific life. In systems such as the Academy of Sciences of the USSR, the title grants privileges and administrative responsibilities for funding allocation and research priorities.
 
-### test_query485 · negative_test_query485_00001 · PARTIAL
+### test_query166 · negative_test_query166_00000 · PARTIAL
 
-Windows 191219 / 1104908 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 1528 passage 0
+Windows 187284 / 1486633 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4388 passage 14
 
-Uncontrolled accumulating cells acquire invasive capacity
+Ravana holds kidnapped Sita in Lanka&#x27;s Ashoka Vatika
 
 Evaluation | Training
 ---|---
-বিস্তারিতভাবে বলতে গেলে, অনিয়ন্ত্রিতভাবে বিভাজনক্ষম হয়ে বৃদ্ধি পাওয়া কলাকে নিওপ্লাসিয়া (টিউমার) বলে, এবং সেই রকম ক্রিয়া যুক্ত কোষকে নিওপ্লাস্টিক কোষ বলে। নিওপ্লাস্টিক কোষ আশেপাশের কলাকে ভেদ করতে না পারলে তাকে বলে নিরীহ বা বিনাইন টিউমার। বিনাইন টিউমর ক্যান্সার নয়। নিওপ্লাসিয়া কলা ভেদক ক্ষমতা সম্পন্ন হলে তাকে ম্যালিগন্যান্ট টিউমার বা ক্যান্সার, এবং তার অনিয়ন্ত্রিত বিভাজনক্ষম ভেদক ক্ষমতাযুক্ত | O que é? O câncer, também chamado de neoplasia, pode ser definido como uma modificação de comportamento celular, ou seja, uma alteração na estrutura genética (DNA) que produz crescimento incontrolável favorecendo o acúmulo desordenado de células, com capacidade de invasão local e/ou à distância. Como Surge? O organismo humano é formado por células dispostas de maneira organizada e interativa, compondo os tecidos, que, por sua vez, formam os órgãos. A maioria das células está em constante renovação, num processo altamente organizado, dependente de um código genético pré-estabelecido, que permite evitar eventuais distorções da arquitetura original das células, durante as fases de multiplicação e crescimento. Cada célula possui uma mensagem, em seu material genético (DNA), que determina, ao longo da vida, a sua capacidade de crescimento, multiplicação, função, diferenciação e morte. Essa mensagem regula todas as funções bioquímicas celulares, fazendo com que as células possam controlar o quanto, quando e como devem se multiplicar e crescer.
+বাল্মীকি রচিত মূল রামায়ণে, ত্রিজটাকে একজন বয়স্ক রাক্ষসী (দানব) হিসেবে বর্ণনা করা হয়েছে এবং তাঁকে দুটি ঘটনায় বিশিষ্টভাবে দেখানো হয়েছে। প্রথমটি মহাকাব্যের পঞ্চম বই সুন্দর কাণ্ডে আছে। অপহৃত রানি সীতা লঙ্কার অশোক বাটিকায় বন্দী। সীতাকে যে রাক্ষসীরা পাহারা দেয়, লঙ্কার রাক্ষস-রাজা রাবণ তাদের নির্দেশ দিয়েছেন যে কোনও উপায়ে সীতাকে রাজি করাতে যাতে তিনি রাবণকে বিবাহ করেন। কারণ সীতা তাঁর স্বামী রামের প্রতি | Ravana (; , , ) is a multi-headed rakshasa king of the island of Lanka, and the chief antagonist in the Hindu epic Ramayana. In the Ramayana, Ravana is described as the eldest son of sage Vishrava and Kaikesi. He abducted Prince Rama&#x27;s wife, Sita, and took her to his kingdom of Lanka, where he held her in the Ashoka Vatika. Rama, with the support of vanara King Sugriva and his army of vanaras, launched an invasion against Ravana in Lanka. Ravana was subsequently slain, and Rama rescued his beloved wife Sita.
 
-### test_query485 · negative_test_query485_00002 · PARTIAL
+### test_query166 · negative_test_query166_00002 · PARTIAL
 
-Windows 191223 / 1003259 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4634 passage 5
+Windows 187289 / 1309631 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 9819 passage 2
 
-Cancer risk rises with age and weakened immunity
+First-day Nagapasha leaves Rama and Lakshmana unconscious
 
 Evaluation | Training
 ---|---
-সাধারণত বয়স যত বাড়তে থাকে ক্যান্সারে আক্রান্ত হওয়ার ঝুঁকিও তত বাড়তে থাকে, কারণ এ সময়ে শরীরের রোগ প্রতিরোধ ক্ষমতা ধীরে ধীরে কমতে থাকে। এক হিসেবে দেখা যায় যত মানুষ ক্যান্সারে আক্রান্ত হয় তাদের শতকরা ৭০ ভাগেরই বয়স ৬০ বছরের ওপর। | 不过一开始的时候，并不需要过分的担心，因癌细胞的诞生的概率是很低的。并且人体中会存在大量的防御警察——免疫细胞。身体好的时候，免疫细胞会把癌细胞干倒并清除干净。 但是，随着时间的推移，人逐渐老去，以及各种不良的生活习惯：熬夜、抽烟、喝酒、大量食用烧烤类食品……都在慢慢消耗身体的健康。久而久之，免疫细胞战斗力下降，癌细胞卷土重来，人体就会患上癌症。 中国癌症防治研究会研究报告指出，年龄是诱发癌症的重要原因。只要你活得足够长就一定会得癌症。除了年龄，还有一些人更容易得癌，比如：吸烟者，袅袅升腾的烟雾中有78种明确致癌物，这类人群患肺癌概率大增。 诺贝尔奖得主、英国科学家悉尼•布雷内在《程序性细胞死亡理论》一书中写到：人是由细胞组成的，细胞病变是百病之源。细胞健康依赖于正负离子的动态平衡，一旦这个平衡被打破，细胞就会病变，从而导致整个身
+দ্বিতীয় ঘটনাটি ষষ্ঠ গ্রন্থ যুদ্ধকাণ্ডে পাওয়া যায়। রাম ও তাঁর ভাই লক্ষ্মণ সীতাকে রাক্ষস-রাজের কবল থেকে উদ্ধার করার জন্য বানর সেনা নিয়ে আসেন। যুদ্ধের প্রথম দিনে রাবণের পুত্র ইন্দ্রজিৎ ভাইদের নাগপাশ (সর্প-বন্ধন) দিয়ে বেঁধে রাখেন এবং ভাইয়েরা জ্ঞান হারিয়ে ফেলেন। রাবণ ত্রিজটার সাথে সীতাকে যুদ্ধক্ষেত্র দেখতে পাঠান। স্বামী মারা গেছেন ভেবে সীতা বিলাপ শুরু করেন, কিন্তু ত্রিজটা তাঁকে আশ্বস্ত করেন যে দুই ভাই এখনও | On the first day of his battle with Rama&#x27;s army, Indrajita was fast with his weapons. Angada did defeat Indrajita and forced him to retreat . However, he swiftly wiped out the armies of Sugriva, calling on Rama and Lakshmana to come in a direct combat by his illusion tactics of sorcery, so he could avenge the deaths of his paternal uncle and his brothers. When Lakshmana appeared before him, he fought fiercely and used his most nefarious weapon Nagapasha (a trap made of a million snakes). Rama and Lakshmana fell on the ground breathless. They were rescued by Garuda on behest of Hanuman. Garuda was the uncle of Jatayu and Sampati and the enemy of the serpents and also the flying vehicle of Vishnu, of whom Rama was the seventh avatar.
 
-### test_query485 · negative_test_query485_00003 · PARTIAL
+### test_query166 · negative_test_query166_00002 · PARTIAL
 
-Windows 191224 / 1074114 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 9883 passage 7
+Windows 187289 / 1309628 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 9819 passage 0
 
-Discusses proposed links between dietary sugar and cancer
+Ravana&#x27;s son incapacitates brothers with serpent weapon
 
 Evaluation | Training
 ---|---
-খাবার এবং জীবনযাপনের ধারার সাথে ক্যান্সারের গভীর সম্পর্ক খুঁজে পেয়েছে গবেষকরা। যেমন, ধূমপান বা মদ্যপানের সাথে ফুসফুস, মুখ ও কণ্ঠনালীর এবং যকৃৎ বা লিভারের ক্যান্সারের যোগাযোগ রয়েছে। তেমনই ভাবে পান-সুপারি, জর্দা, মাংস, অতিরিক্ত লবণ, চিনি ইত্যাদি খাবারের সাথেও ক্যান্সারের যোগসূত্র রয়েছে। | Cáncer y azúcar, ¿existe relación? Azúcar, o sacarosa, esa sustancia que podemos encontrarla en casi todos los productos que más nos gustan, en diferentes colores y texturas, pero a la que nos cuesta tanto resistirnos, y que resulta ser el principal endulzante de nuestra dieta, ¿qué mal puede hacernos? Esa tarta casera que nos hace nuestra abuela con todo el cariño, o ese refresco fresquito que tanto nos “quita la sed” tras un día caluroso. ¿Acaso puede tener algo de malo? Conocida como la droga silenciosa, cada día multitud de investigaciones nos muestran que SÍ, que es uno de los principales culpables de esta epidemia de obesidad que nos está invadiendo, pero quizá muchos no sepan que la relación consumo de azúcar-cáncer, está más que demostrada. Multitud de estudios van poblando nuestras bases de datos en los cuales se relaciona el consumo de este dulce “alimento”. Es evidente, que la incidencia de cáncer es cada vez mayor en los países desarrollados, y como explica Cordain, L, en 2005, gran parte se debe a nuestras nuevos hábitos alimenticios.
+দ্বিতীয় ঘটনাটি ষষ্ঠ গ্রন্থ যুদ্ধকাণ্ডে পাওয়া যায়। রাম ও তাঁর ভাই লক্ষ্মণ সীতাকে রাক্ষস-রাজের কবল থেকে উদ্ধার করার জন্য বানর সেনা নিয়ে আসেন। যুদ্ধের প্রথম দিনে রাবণের পুত্র ইন্দ্রজিৎ ভাইদের নাগপাশ (সর্প-বন্ধন) দিয়ে বেঁধে রাখেন এবং ভাইয়েরা জ্ঞান হারিয়ে ফেলেন। রাবণ ত্রিজটার সাথে সীতাকে যুদ্ধক্ষেত্র দেখতে পাঠান। স্বামী মারা গেছেন ভেবে সীতা বিলাপ শুরু করেন, কিন্তু ত্রিজটা তাঁকে আশ্বস্ত করেন যে দুই ভাই এখনও | Meghanada (), also referred to by his epithet Indrajita , according to Hindu texts, was a son of Ravana and the crown prince of Lanka, who conquered Indraloka (Heaven). He is regarded as one of the greatest warriors in Hindu texts. He is a major character mentioned in the Indian epic Ramayana. Meghanada is the central character in Bengali ballad Meghnad Badh Kavya. He played an active role in the great war between Rama and Ravana. He acquired many kinds of celestial weapons from his Guru Shukra. His most prominent feat is having defeated the devas in heaven. Using the Brahmastra, Indrajita killed 670 million vanaras in a single day; nearly exterminating the entirety of the vanara race. No warrior had ever achieved this statistical feat before in the Ramayana. He is the only warrior in the entire Ramayana to defeat both Rama and Lakshmana twice while they were both armed by making them unconscious in a battle with the help of astras and sorcery (once by using &quot;Nagapashastra&quot; and another time by using Brahmastra). He was said to be more powerful and superior warrior than his father
 
-### test_query485 · negative_test_query485_00004 · PARTIAL
+### test_query166 · negative_test_query166_00002 · PARTIAL
 
-Windows 191225 / 573045 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15043 passage 0
+Windows 187289 / 1486633 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4388 passage 14
 
-Asbestos causes most mesothelioma affecting lung and abdominal linings
+Rama&#x27;s monkey army attacks Lanka to rescue Sita
 
 Evaluation | Training
 ---|---
-রাসায়নিক পদার্থের সাথে ক্যান্সারের অনেক বড় একটা সম্পর্ক রয়েছে। যেমন, জমেসোথেলিওমিয়া-তে (এক ধরনের দূর্লভ ক্যান্সার, এতে ফুসফুসের চারপাশ এবং পেটের দিকের কোষগুলো আক্রান্ত হয়) আক্রান্তদের ১০ জনের মধ্যে ৯ জনই এসবেস্টস ধাতুর সংস্পর্শে আসার কারণে এই ক্যান্সারে আক্রান্ত হয়েছেন। সাধারণত জাহাজ তৈরির শিল্পের সাথে যারা জড়িত তাদের এই ধাতুর সংস্পর্শে আসার সম্ভাবনাটা বেশি থাকে। এই কারণেই অনেক দেশে এই ধাতুর ব্যবহার | Mesothelioma is a type of cancer that develops from the thin layer of tissue that covers many of the internal organs (known as the mesothelium). The most common area affected is the lining of the lungs and chest wall. Less commonly the lining of the abdomen and rarely the sac surrounding the heart, or the sac surrounding the testis may be affected. Signs and symptoms of mesothelioma may include shortness of breath due to fluid around the lung, a swollen abdomen, chest wall pain, cough, feeling tired, and weight loss. These symptoms typically come on slowly. Greater than 80% of mesothelioma is caused by exposure to asbestos. The greater the exposure the greater the risk. As of 2013 about 125 million people have been exposed to asbestos at work. High rates of disease occur in people who mine asbestos, produce products from asbestos, work with asbestos products, live with asbestos workers, or work in buildings containing asbestos. Often it takes around 40 years for the disease to begin. Washing the clothing of someone who worked with asbestos also increases the risk. Other risk
+দ্বিতীয় ঘটনাটি ষষ্ঠ গ্রন্থ যুদ্ধকাণ্ডে পাওয়া যায়। রাম ও তাঁর ভাই লক্ষ্মণ সীতাকে রাক্ষস-রাজের কবল থেকে উদ্ধার করার জন্য বানর সেনা নিয়ে আসেন। যুদ্ধের প্রথম দিনে রাবণের পুত্র ইন্দ্রজিৎ ভাইদের নাগপাশ (সর্প-বন্ধন) দিয়ে বেঁধে রাখেন এবং ভাইয়েরা জ্ঞান হারিয়ে ফেলেন। রাবণ ত্রিজটার সাথে সীতাকে যুদ্ধক্ষেত্র দেখতে পাঠান। স্বামী মারা গেছেন ভেবে সীতা বিলাপ শুরু করেন, কিন্তু ত্রিজটা তাঁকে আশ্বস্ত করেন যে দুই ভাই এখনও | Ravana (; , , ) is a multi-headed rakshasa king of the island of Lanka, and the chief antagonist in the Hindu epic Ramayana. In the Ramayana, Ravana is described as the eldest son of sage Vishrava and Kaikesi. He abducted Prince Rama&#x27;s wife, Sita, and took her to his kingdom of Lanka, where he held her in the Ashoka Vatika. Rama, with the support of vanara King Sugriva and his army of vanaras, launched an invasion against Ravana in Lanka. Ravana was subsequently slain, and Rama rescued his beloved wife Sita.
 
-### test_query485 · negative_test_query485_00004 · PARTIAL
+### test_query167 · negative_test_query167_00001 · PARTIAL
 
-Windows 191225 / 1423769 · Qwen rank 5 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 44235 passage 6
+Windows 187305 / 543477 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13030 passage 9
 
-Mesothelioma often linked to asbestos and affects organ linings
+New Spain horse ban exemptions and cattle-driven hiring
 
 Evaluation | Training
 ---|---
-রাসায়নিক পদার্থের সাথে ক্যান্সারের অনেক বড় একটা সম্পর্ক রয়েছে। যেমন, জমেসোথেলিওমিয়া-তে (এক ধরনের দূর্লভ ক্যান্সার, এতে ফুসফুসের চারপাশ এবং পেটের দিকের কোষগুলো আক্রান্ত হয়) আক্রান্তদের ১০ জনের মধ্যে ৯ জনই এসবেস্টস ধাতুর সংস্পর্শে আসার কারণে এই ক্যান্সারে আক্রান্ত হয়েছেন। সাধারণত জাহাজ তৈরির শিল্পের সাথে যারা জড়িত তাদের এই ধাতুর সংস্পর্শে আসার সম্ভাবনাটা বেশি থাকে। এই কারণেই অনেক দেশে এই ধাতুর ব্যবহার | most often forms on the mesothelium, the thin membrane lining the lungs, chest and abdomen. The mesothelium surrounds and protects vital organs like the lungs and heart, making a lubricating fluid that allows the organs to move. Mesothelioma can be cancerous or noncancerous. If the tumor on the mesothelium is cancerous, it is called malignant mesothelioma. If the tumor on the mesothelium is noncancerous, it is called benign mesothelioma. What Causes Malignant Mesothelioma? Virtually all cases of malignant mesothelioma are linked to asbestos exposure. Symptoms of the disease typically start to occur 10 to 50 years after exposure. While there are several treatment options available, including chemotherapy, radiation therapy and resection, the disease still has a high mortality rate because it is not usually discovered until late stages when tumors have spread throughout the body. Types of Cells Associated with Malignant Mesothelioma
+নতুন স্পেনের সুবেদার স্থানীয় অধিবাসীদেরকে অশ্বচালনা বা নিজেদের ব্যক্তিগত ঘোড়া রাখা নিষিদ্ধ ঘোষণা করে। কেবলমাত্র তাক্সকালটেক অভিজাত সম্প্রদায় ও অন্যান্য মিত্র প্রধান এবং তাঁদের বংশোদ্ভূতদেরকে এ আইনের বাইরে রাখা হয়। যাইহোক, গবাদি পশু বৃদ্ধির জন্যও ঘোড়া ব্যবহারের প্রয়োজনীয়তা ছিল। এরফলে কৃষকদেরকে রাখাল রাখার আবশ্যকতা দেখা দেয়। তাঁরা এরজন্যে মেস্তিজো ও ইন্ডিয়ানদেরকে অগ্রাধিকার দেয়। কেউ ঘোড়ার | &quot;bad&quot;. The Real Academia maintains the same definition and origin. Origins The viceroyalty of New Spain had prohibited Native Americans from riding or owning horses with the exception of the Tlaxcaltec nobility and other allied chieftains and their descendants. However, cattle raising required the use of horses, for which farmers would hire cowboys that were prefereably mestizo and rarely Indians. Some of the requirements for riding a horse were that one had to be employed by a plantation, had to use saddles that differed from those in the military, and had to wear leather clothing from which the term &quot;cuerudo&quot; (Leathered one) came from. With time, landowners and their employees, starting with those living in the Mexican Plateau and later the rest of the country, adapted their cowboy style to better fit the Mexican terrain and temperature, evolving away from the Spanish style of cattle raising. After the Mexican War of Independence, horse riding exploded in popularity. Many men became mercenaries, messengers and workers in plantations. The most successful of these were those of
 
-### test_query486 · negative_test_query486_00000 · PARTIAL
+### test_query167 · negative_test_query167_00001 · PARTIAL
 
-Windows 191230 / 650102 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 3778 passage 11
+Windows 187306 / 543477 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13030 passage 9
 
-Marriage understood as socially consequential contract between two people
+Plantation employment, distinct saddles and cuerudo origin
 
 Evaluation | Training
 ---|---
-বিবাহ বা বিয়ে হল একটি সামাজিক বন্ধন বা বৈধ চুক্তি যার মাধ্যমে দু&#x27;জন মানুষের মধ্যে দাম্পত্য সম্পর্ক স্থাপিত হয়। বিভিন্ন দেশে সংস্কৃতিভেদে বিবাহের সংজ্ঞার তারতম্য থাকলেও সাধারণ ভাবে বিবাহ এমন একটি প্রতিষ্ঠান যার মাধ্যমে দু&#x27;জন মানুষের মধ্যে ঘনিষ্ঠ ও যৌন সম্পর্ক সামাজিক স্বীকৃতি লাভ করে। কিছু সংস্কৃতিতে, যে কোন প্রকারের যৌন কর্মকাণ্ডে প্রবৃত্ত হওয়ার পূর্বে বিবাহ সম্পন্ন করাকে বাধ্যতামূলক হিসেবে পরামর্শ | User: 3 Marriage The legal view of marriage is that it is a contract between two persons. I used to live in London, but I moved to Tehran two years ago. Because it fundamentally affects the status of each of the contracting parties and imposes rights and obligations of a special kind, marriage is accorded a particular importance legally as well as socially. Lord Penzance defined marriage as the voluntary union for life of one man and one woman to the exclusion of all others (Hyde v. Hyde, 1866). It follows from the above definition that forcible marriage and marriage by deceit or by mistake must be void. Deceit means misrepresentation of the essential nature of the transaction; mistake means an essential mistake, e.g. the identity of the other party, or the ceremony itself. The …
+ঁরা এরজন্যে মেস্তিজো ও ইন্ডিয়ানদেরকে অগ্রাধিকার দেয়। কেউ ঘোড়ার পিঠে চড়ে, কেউ বাগানের কাজে ব্যবহৃত হতে থাকে। তবে, তাঁদের গদি সামরিকবাহিনীর কাজে ব্যবহৃত ভিন্নতর ছিল। চামড়া দিয়ে তৈরি গদি থেকে কুইরুদো (একদা চামড়ার) পরিভাষাটি এসেছে। | &quot;bad&quot;. The Real Academia maintains the same definition and origin. Origins The viceroyalty of New Spain had prohibited Native Americans from riding or owning horses with the exception of the Tlaxcaltec nobility and other allied chieftains and their descendants. However, cattle raising required the use of horses, for which farmers would hire cowboys that were prefereably mestizo and rarely Indians. Some of the requirements for riding a horse were that one had to be employed by a plantation, had to use saddles that differed from those in the military, and had to wear leather clothing from which the term &quot;cuerudo&quot; (Leathered one) came from. With time, landowners and their employees, starting with those living in the Mexican Plateau and later the rest of the country, adapted their cowboy style to better fit the Mexican terrain and temperature, evolving away from the Spanish style of cattle raising. After the Mexican War of Independence, horse riding exploded in popularity. Many men became mercenaries, messengers and workers in plantations. The most successful of these were those of
 
-### test_query486 · negative_test_query486_00000 · PARTIAL
+### test_query167 · negative_test_query167_00002 · PARTIAL
 
-Windows 191232 / 965647 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 2433 passage 7
+Windows 187307 / 543477 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13030 passage 9
 
-Formalized marital contract creates reciprocal duties and family rights
+Mexican riders adapt Spanish style and become widespread
 
 Evaluation | Training
 ---|---
-ায়শই একটি চুক্তি হিসেবে দেখা হয়। সাধারণত আনুষ্ঠানিকভাবে ধর্মীয় অথবা ধর্মনিরপেক্ষ আচার অনুষ্ঠানের মধ্য দিয়ে বিবাহ সম্পন্ন করা হয়। বৈবাহিক কার্যক্রম সাধারণত দম্পতির মাঝে সমাজ-স্বীকৃত বা আইনগত দায়িত্ববোধ তৈরি করে, এবং এর মাধ্যমে তারা বৈধভাবে স্বেচ্ছায় সন্তানসন্তানাদির জন্ম দিতে পারে। বিশ্বের কিছু স্থানে, পরিবার-পরিকল্পিত বিবাহ, শিশু বিবাহ, বহুবিবাহ এবং জোরপূর্বক বিবাহ সাংস্কৃতিক ঐতিহ্য হিসেবে পালিত | Obligaciones matrimoniales El matrimonio es un contrato de Derecho de Familia, muy especial, por lo cual, si bien parte del consentimiento de las partes, está regulado por normas de derecho público (algunos autores no lo consideran contrato sino institución) que trae como consecuencia de su formalización, derechos y obligaciones recíprocas entre los contrayentes, y como es la base de una futura familia, también existen derechos y deberes vinculados a los hijos, bajo la institución de la patria potestad. Las obligaciones entre esposos, fue variando a medida que fue cambiando el rol social de la mujer.
+সময়ের সাথে সাথে ভূস্বামী ও তাদের কর্মচারীরা মেক্সিকান মালভূমিতে বসবাস করতে শুরু করে। অন্যদেশে থেকে আসা বাদ-বাকি রাখালেরা মেক্সিকান ভূখণ্ড এবং তাপমাত্রা মানানসই কাউবয় ধরনের উপযোগী পোশাক গ্রহণ করে যা গবাদিপশু বৃদ্ধিকল্পে স্পেনীয় ধরন থেকে ভিন্নতর। মেক্সিকোর স্বাধীনতা যুদ্ধের পর অশ্বারোহন অসম্ভব জনপ্রিয়তা লাভ করে। অনেক লোক ভাড়াটে, বার্তাবাহক ও শ্রমিকরূপে বাগানে কাজ করতে শুরু করে। এগুলোর মধ্যে সবচেয়ে | &quot;bad&quot;. The Real Academia maintains the same definition and origin. Origins The viceroyalty of New Spain had prohibited Native Americans from riding or owning horses with the exception of the Tlaxcaltec nobility and other allied chieftains and their descendants. However, cattle raising required the use of horses, for which farmers would hire cowboys that were prefereably mestizo and rarely Indians. Some of the requirements for riding a horse were that one had to be employed by a plantation, had to use saddles that differed from those in the military, and had to wear leather clothing from which the term &quot;cuerudo&quot; (Leathered one) came from. With time, landowners and their employees, starting with those living in the Mexican Plateau and later the rest of the country, adapted their cowboy style to better fit the Mexican terrain and temperature, evolving away from the Spanish style of cattle raising. After the Mexican War of Independence, horse riding exploded in popularity. Many men became mercenaries, messengers and workers in plantations. The most successful of these were those of
 
-### test_query486 · negative_test_query486_00003 · PARTIAL
+### test_query167 · negative_test_query167_00002 · PARTIAL
 
-Windows 191240 / 1315021 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 11165 passage 3
+Windows 187308 / 543478 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13030 passage 9
 
-Sharia permits polygyny, limits women to one Muslim husband
+Mixed-race Chinacos become vaqueros following independence war
 
 Evaluation | Training
 ---|---
-ইসলামী বিধান অনুযায়ী, একজন পুরুষ সকল স্ত্রীকে সমান অধিকার প্রদানের তার চাহিদা অনুসারে সর্বোচ্চ চারটি বিয়ে করতে পারে। আর সমান অধিকার দিতে অপারগ হলে শুধু একটি বিয়ে করার অনুমতি পাবে। মেয়েদের ক্ষেত্রে একাধিক বিয়ের অনুমতি নেই। ইসলামে একজন মুসলিম একজন অমুসলিমকে বিয়ে করতে পারবে যদি উক্ত অমুসলিম ঈমান আনে (ইসলাম গ্রহণ করে)। | yes de matrimonio El padre David C. Trosch de Life Enterprises Unlimited explica de manera general la ley y prácticas de la Sharia en su sitio web trosch.org. La Sharia establece que una mujer musulmana sólo puede casarse con un hombre musulmán. No puede casarse sin el permiso de su protector actual. Después de que la mujer está casada, su esposo se convierte en su nuevo protector. Mientras que los hombres musulmanes pueden tener varias esposas, la Sharia limita a la mujer a un marido. Una mujer que quiera divorciarse debe tener el consentimiento de su marido. Una vez que él da el consentimiento para el divorcio, la mujer debe pagarle la dote. Proceso jurídico
+্তাবাহক ও শ্রমিকরূপে বাগানে কাজ করতে শুরু করে। এগুলোর মধ্যে সবচেয়ে সফল মিশ্র গোত্রের লোকেরা। তাঁরা পাতলা চামড়ার অধিকারী স্পেনীয় ও কালো চামড়ার আদিবাসীদের তুলনায় অধিক সফলতা লাভ করে। চিনাকোজ নামে পরিচিত এ সকল ব্যক্তিদেরকে স্বাধীনতা যুদ্ধ চলাকালীন খুব সহজেই চিহ্নিত করা যেতো। পরবর্তীতে তাঁরা ভাকুরোজ নামে পরিচিতি পান। | he Mexican War of Independence, horse riding exploded in popularity. Many men became mercenaries, messengers and workers in plantations. The most successful of these were those of mixed race who could act as middlemen of the lighter skinned Spanish people and the darker skinned indigenous tribes of the area. Better known as Chinacos, these men became distinguished during the independence war but later became the modern &quot;vaqueros&quot;. Rich plantation owners would often dress themselves and their horses in clothing that portrayed their status in the community. The poorer riders would also dress their horses
 
-### test_query486 · negative_test_query486_00003 · PARTIAL
+### test_query167 · negative_test_query167_00002 · PARTIAL
 
-Windows 191240 / 470866 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5569 passage 1
+Windows 187307 / 543478 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13030 passage 9
 
-Islam prohibits polyandry and conditions polygyny on fairness
+After Mexican independence horses popular among same occupations
 
 Evaluation | Training
 ---|---
-ইসলামী বিধান অনুযায়ী, একজন পুরুষ সকল স্ত্রীকে সমান অধিকার প্রদানের তার চাহিদা অনুসারে সর্বোচ্চ চারটি বিয়ে করতে পারে। আর সমান অধিকার দিতে অপারগ হলে শুধু একটি বিয়ে করার অনুমতি পাবে। মেয়েদের ক্ষেত্রে একাধিক বিয়ের অনুমতি নেই। ইসলামে একজন মুসলিম একজন অমুসলিমকে বিয়ে করতে পারবে যদি উক্ত অমুসলিম ঈমান আনে (ইসলাম গ্রহণ করে)। | ce of a woman having more than one husband, is not permitted. Based on verse 30:21 of Quran the ideal relationship is the comfort that a couple find in each other&#x27;s embrace: The polygyny that is allowed in the Koran is for special situations, however it advises monogamy if a man fears he can&#x27;t deal justly with them. This is based on verse 4:3 of Quran which says: There are strict requirements to marrying more than one woman, as the
+সময়ের সাথে সাথে ভূস্বামী ও তাদের কর্মচারীরা মেক্সিকান মালভূমিতে বসবাস করতে শুরু করে। অন্যদেশে থেকে আসা বাদ-বাকি রাখালেরা মেক্সিকান ভূখণ্ড এবং তাপমাত্রা মানানসই কাউবয় ধরনের উপযোগী পোশাক গ্রহণ করে যা গবাদিপশু বৃদ্ধিকল্পে স্পেনীয় ধরন থেকে ভিন্নতর। মেক্সিকোর স্বাধীনতা যুদ্ধের পর অশ্বারোহন অসম্ভব জনপ্রিয়তা লাভ করে। অনেক লোক ভাড়াটে, বার্তাবাহক ও শ্রমিকরূপে বাগানে কাজ করতে শুরু করে। এগুলোর মধ্যে সবচেয়ে | he Mexican War of Independence, horse riding exploded in popularity. Many men became mercenaries, messengers and workers in plantations. The most successful of these were those of mixed race who could act as middlemen of the lighter skinned Spanish people and the darker skinned indigenous tribes of the area. Better known as Chinacos, these men became distinguished during the independence war but later became the modern &quot;vaqueros&quot;. Rich plantation owners would often dress themselves and their horses in clothing that portrayed their status in the community. The poorer riders would also dress their horses
 
-### test_query486 · negative_test_query486_00006 · DIFFERENT
+### test_query167 · negative_test_query167_00003 · PARTIAL
 
-Windows 191243 / 1252957 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 12510 passage 0
+Windows 187309 / 543478 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13030 passage 9
 
-Similar wedding customs across different cultural ceremonies
+Wealthy plantation owners outfit horses to convey status
 
 Evaluation | Training
 ---|---
-বাইয়র : এই অনুষ্ঠানে বরপক্ষের লোকজন কনের বাড়িতে যায়। যা আগেই কথা বলে ঠিক করে রাখা হয়। এ অনুষ্ঠানে উপস্থিত বর-কনে সবার আশির্বাদ গ্রহণ করে। | res the bride&#x27;s family needs until the wedding date. The chores can vary from sweeping to helping the father in law with work in the ranch. The beginning of the celebration begins around six or seven in the morning when the groom&#x27;s family goes to the bride&#x27;s house. They bring 12 turkeys, pan de yema, chocolate, clayudas, and ingredients to make the traditional mole dish as offerings. Minutes later the groom and godparents arrive with a band. As soon as everyone is present at the bride&#x27;s house the godparents and parents, along with other relatives, provide their blessings for the couple. Once this aspect is completed everyone comes together at the catholic wedding ceremony. As everyone walks to the church the band plays. The groom and bride walk in front of the band to announce their wedding. Bands are an important component to the wedding as it brings life to the celebration of unity between a man and woman.
+সমৃদ্ধ বাগান মালিকেরা প্রায়শঃই পোশাক প্রদান করতেন ও তাঁদের ঘোড়াগুলোকে পোশাক দিয়ে মোড়ানো হতো যাতে তাঁদের সামাজিক মর্যাদা ফুটিয়ে তোলা হতো। দরিদ্ররাও তাদের ঘোড়াগুলোকে চামোইস চামড়া দিয়ে অল্প মুড়িয়ে রাখতে সচেষ্ট হতেন। | he Mexican War of Independence, horse riding exploded in popularity. Many men became mercenaries, messengers and workers in plantations. The most successful of these were those of mixed race who could act as middlemen of the lighter skinned Spanish people and the darker skinned indigenous tribes of the area. Better known as Chinacos, these men became distinguished during the independence war but later became the modern &quot;vaqueros&quot;. Rich plantation owners would often dress themselves and their horses in clothing that portrayed their status in the community. The poorer riders would also dress their horses
 
-### test_query487 · negative_test_query487_00000 · PARTIAL
+### test_query167 · negative_test_query167_00004 · PARTIAL
 
-Windows 191250 / 1324258 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 13604 passage 8
+Windows 187310 / 543476 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 13030 passage 8
 
-Bengali regions in India and international diaspora overlap
+Reform War, Maximilian alliance and charro pants match
 
 Evaluation | Training
 ---|---
-শ্চিমবঙ্গের জনসাধারণ এবং ত্রিপুরা, বিহার, উড়িষ্যা ও আসামের কয়েকটি অঞ্চলের মানুষের ভাষা বাংলা। এ ছাড়া যুক্তরাষ্ট্র ও যুক্তরাজ্যসহ বিশ্বের অনেক দেশে বাংলা ভাষাভাষী জনগণ রয়েছে। বর্তমানে পৃথিবীতে প্রায় ত্রিশ কোটি লোকের মুখের ভাষা বাংলা।ভাষা মানুষে-মানুষে যোগাযোগের প্রধানতম বাহন। ভাষার কতটুকু মানুষের কোন জন্মগত বৈশিষ্ট্য আর কতটুকু পরিবেশনির্ভর সে ব্যাপারে আধুনিক ভাষাবিজ্ঞানীদের মতভেদ আছে। তবে সবাই | Bengali is the official, national, and most widely spoken language of Bangladesh, with 98% of Bangladeshis using Bengali as their first language. It is the second-most widely spoken of the 22 scheduled languages of India, and is the official language of the states of West Bengal and Tripura and the Barak Valley region of the state of Assam. It is also the second official language of the Indian state of Jharkhand since September 2011. It is the most widely spoken language in the Andaman and Nicobar Islands in the Bay of Bengal, and is spoken by significant populations in other states including Bihar, Arunachal Pradesh, Delhi, Chhattisgarh, Meghalaya, Mizoram, Nagaland, Odisha and Uttarakhand. Bengali is also spoken by the Bengali diasporas (Bangladeshi diaspora and Indian Bengalis) in Europe, the United States, the Middle East and other countries.
+উনিশ শতকের মাঝামাঝি সময়ে মেক্সিকান আরোহণকারীরা পুণঃগঠনের যুদ্ধের মুখোমুখি হয়। অ্যাবোলেঞ্জোর আরোহণকারীরা ভিনদেশী রাজকুমার মেক্সিকোর প্রথম ম্যাক্সিমিলানের সাথে মিত্রতার বন্ধনে আবদ্ধ হয়। গড়পড়তা মেক্সিকান হিসেবে গড়ে তোলার স্বার্থে নিজ দেশের সংস্কৃতির বেষ্টনিতে জড়িয়ে ফেলেন। চারোর আধুনিক প্যান্ট তাঁর নিজের ব্যক্তিগত নকশার মাধ্যমে তৈরি হয়েছে। অন্যদিকে, ধনী ও উদার বাগানের মালিকদের আরোহণকারীরা | con el lazo y con la lanza se forjó el Charro (With lasso and lance, the Charro was forged). In the mid-nineteenth century, Mexican riders faced the Reform War. Those riders of Abolengo allied themselves with the foreign prince Maximilian I of Mexico who surrounded himself in their culture in order to appease to the average Mexican. The modern pants of the charro is attributed to his own personal design. On the other hand, the &quot;plateados&quot;, riders belonging to rich liberal plantation owners, allied
 
-### test_query487 · negative_test_query487_00000 · PARTIAL
+### test_query167 · negative_test_query167_00004 · PARTIAL
 
-Windows 191249 / 1324258 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 13604 passage 8
+Windows 187311 / 543469 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13030 passage 0
 
-Bengali predominates in Bangladesh and named neighboring Indian states
+Liberal riders join republic and Gallardo pioneers charreria
 
 Evaluation | Training
 ---|---
-হয়ে এসেছে। ফলে এ শতকে মানুষ তার দৈনন্দিন জীবনে যে ভাষা ব্যবহার করে, হাজার বছর আগেকার মানুষের ভাষা ঠিক এমনটি ছিল না।বর্তমান পৃথিবীতে ৭,০৯৯ টি ভাষা প্রচলিত আছে।(তথ্য সূত্রঃ ইথনোলগ ২০তম সংস্করণ)।তার মধ্যে বাংলা একটি ভাষা। ভাষাভাষী জনসংখ্যার দিক দিয়ে বাংলা পৃথিবীর চতুর্থ বৃহৎ মাতৃভাষা। বাংলাদেশের অধিবাসীদের মাতৃভাষা বাংলা। বাংলাদেশ ছাড়াও পশ্চিমবঙ্গের জনসাধারণ এবং ত্রিপুরা, বিহার, উড়িষ্যা ও আসামের কয়েকটি | Bengali is the official, national, and most widely spoken language of Bangladesh, with 98% of Bangladeshis using Bengali as their first language. It is the second-most widely spoken of the 22 scheduled languages of India, and is the official language of the states of West Bengal and Tripura and the Barak Valley region of the state of Assam. It is also the second official language of the Indian state of Jharkhand since September 2011. It is the most widely spoken language in the Andaman and Nicobar Islands in the Bay of Bengal, and is spoken by significant populations in other states including Bihar, Arunachal Pradesh, Delhi, Chhattisgarh, Meghalaya, Mizoram, Nagaland, Odisha and Uttarakhand. Bengali is also spoken by the Bengali diasporas (Bangladeshi diaspora and Indian Bengalis) in Europe, the United States, the Middle East and other countries.
+্যমে তৈরি হয়েছে। অন্যদিকে, ধনী ও উদার বাগানের মালিকদের আরোহণকারীরা নিজেদের প্রজাতন্ত্রের সঙ্গে মিত্রতার বন্ধন গড়ে। এ সময় থেকেই কার্লোস রিঙ্কন গালারাদো চারেরিয়ার জনক হিসেবে নিজেকে প্রতিষ্ঠিত করেন এবং আধুনিক চারোজসহ অনেক পোলো খেলোয়াড়ের কাছ থেকে প্রশংসিত হন। | who surrounded himself in their culture in order to appease to the average Mexican. The modern pants of the charro is attributed to his own personal design. On the other hand, the &quot;plateados&quot;, riders belonging to rich liberal plantation owners, allied themselves with the republic. From this time period, Carlos Rincon Gallardo established himself as the father of &#x27;charreria&#x27; and is hailed by modern charros as well as many players of polo. However, the most notable example of &#x27;charreria&#x27; is General Emiliano Zapata who was known before the revolution as an amazing horse rider and horse tamer. Although it is said that Charros came from the state of Jalisco and the state of Mexico, it wasn&#x27;t until the 1930s that charreria became a rules sport when rural people began moving towards the cities. During this time, paintings of charros also became popular. Use of term The traditional Mexican charro is known for colorful clothing and participating in coleadero y charreada, a specific type of Mexican rodeo. The charreada is the national sport in Mexico, and is regulated by the Federación
 
-### test_query487 · negative_test_query487_00004 · PARTIAL
+### test_query167 · negative_test_query167_00007 · PARTIAL
 
-Windows 191261 / 841593 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 2891 passage 14
+Windows 187314 / 543470 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13030 passage 0
 
-Innate language acquisition linked to universal grammar
+Colorful charros, national rodeo and regulating federation match
 
 Evaluation | Training
 ---|---
-করণ (এখানে ব্যাকরণ বলতে স্কুলপাঠ্য ব্যাকরণ বই নয়, ভাষার বাক্য গঠনের অন্তর্নিহিত মানসিক নিয়মগুলি বোঝানো হয়েছে) আয়ত্ত করে ফেলে। এ থেকে বোঝা যায় যে, শিশুরা বংশগতভাবেই ভাষা অর্জন ও ব্যবহারের ক্ষমতা নিয়ে জন্মায়, এবং এই ক্ষমতা বিশ্বজনীন ব্যাকরণের অংশ। | The Language Instinct is a 1994 book by Steven Pinker, written for a general audience. Pinker argues that humans are born with an innate capacity for language. He deals sympathetically with Noam Chomsky&#x27;s claim that all human language shows evidence of a universal grammar, but dissents from Chomsky&#x27;s skepticism that evolutionary theory can explain the human language instinct.
+ঐতিহ্যগত মেক্সিকান চারো বর্ণাঢ্যময় রঙিন পোশাকের জন্য পরিচিত এবং কোলিদেরো ওয়াই চারেদা এলাকায় অংশগ্রহণকারীরা নির্দিষ্ট ধরনের মেক্সিকান রোদেও ব্যবহার করছে। চারেদা মেক্সিকোর জাতীয় খেলা হিসেবে রয়েছে। ফেদারেশিওন মেক্সিকানা দ্য চারেরিয়া কর্তৃক এটি নিয়ন্ত্রিত হয়। | colorful clothing and participating in coleadero y charreada, a specific type of Mexican rodeo. The charreada is the national sport in Mexico, and is regulated by the Federación Mexicana de Charrería. Prior to the Mexican Revolution of 1910 the distinctive charro suit, with its sombrero, heavily embroidered jacket and tightly cut trousers, was widely worn by men of the affluent upper classes on social occasions, especially when on horseback. A light grey version with silver embroidery served
 
-### test_query489 · negative_test_query489_00001 · DIFFERENT
+### test_query167 · negative_test_query167_00007 · PARTIAL
 
-Windows 191279 / 1417084 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 41755 passage 4
+Windows 187314 / 543473 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13030 passage 2
 
-Kazakhstan presidency differs from Maldivian religious voting rules
+Charreada is Mexico&#x27;s official sport and charro tradition
 
 Evaluation | Training
 ---|---
-দেশটিতে বর্তমানে রাষ্ট্রপতিশাসিত সরকারব্যবস্থা বিদ্যমান। প্রেসিডেন্ট হচ্ছেন সরকারপ্রধান। প্রেসিডেন্টই ক্যাবিনেট মন্ত্রীদের নিয়োগ দেন এবং তিনি হচ্ছেন তাদের প্রধান। প্রেসিডেন্ট পাঁচ বছরের জন্য দায়িত্বপ্রাপ্ত হন। তবে দেশটিতে অমুসলিমদের কোনো ভোটাধিকার নেই। দেশটিতে ৫০ সদস্যের একটি মজলিসে সুরা আছে। এরা পাঁচ বছরের জন্য দায়িত্বপ্রাপ্ত হন। এই ৫০ সদস্যের মধ্যে আটজন প্রেসিডেন্ট কর্তৃক মনোনীত হন। এই একটি | The president is elected by popular vote for a five-year term. The prime minister and first deputy prime minister are appointed by the president. The Council of Ministers is also appointed by the president. Then-president Nursultan Nazarbayev expanded his presidential powers by decree: only he can initiate constitutional amendments, appoint and dismiss the government, dissolve Parliament, call referendums at his discretion, and appoint administrative heads of regions and cities.
+ঐতিহ্যগত মেক্সিকান চারো বর্ণাঢ্যময় রঙিন পোশাকের জন্য পরিচিত এবং কোলিদেরো ওয়াই চারেদা এলাকায় অংশগ্রহণকারীরা নির্দিষ্ট ধরনের মেক্সিকান রোদেও ব্যবহার করছে। চারেদা মেক্সিকোর জাতীয় খেলা হিসেবে রয়েছে। ফেদারেশিওন মেক্সিকানা দ্য চারেরিয়া কর্তৃক এটি নিয়ন্ত্রিত হয়। | Charro is a term referring to a traditional horseman from Mexico, originating in the central-western regions primarily in the states of Jalisco, Michoacan, Zacatecas, Durango, Chihuahua, Aguascalientes, and Guanajuato. The Spanish terms vaquero and ranchero (cowboy and rancher) are similar to the charro but different in culture, etiquette, mannerism, clothing, tradition and social status. Charreada has become the official sport of Mexico and maintains all rules and regulations original to the practice since colonial times up to the Mexican Revolution. Etymology The word &#x27;Charro&#x27; is documented since the XVII century (1627) as a synonym of &quot;person who stops&quot; (basto), &quot;Person who speaks roughly&quot; (tosco), &quot;person of the land&quot; (aldeano), &quot;person with bad taste&quot;, and attributes its origins to the Basque language from the word txar which means &quot;bad&quot;. The Real Academia maintains the same definition and origin. Origins The viceroyalty of New Spain had prohibited Native Americans from riding or owning horses with the exception of the Tlaxcaltec nobility and other allied
 
-### test_query489 · negative_test_query489_00005 · PARTIAL
+### test_query168 · negative_test_query168_00000 · PARTIAL
 
-Windows 191285 / 766221 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9557 passage 7
+Windows 187315 / 1154104 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 6530 passage 4
 
-Dhivehi is dominant national language of Maldives
+Anguilla part of 1967 federation and May police expulsion
 
 Evaluation | Training
 ---|---
-ধিবেহী ভাষা বা মালদ্বীপীয় ভাষা মালদ্বীপের সরকারি ভাষা। এই দ্বীপগুলির প্রায় সবাই ধিবেহী ভাষার বিভিন্ন উপভাষায় কথা বলেন। এছারাও এখানে সিংহলি ভাষা, আরবি ভাষা এবং বিভিন্ন ভারতীয় ভাষার প্রচলন আছে। আন্তর্জাতিক বাণিজ্য ও পর্যটন শিল্পে ইংরেজি ভাষা ব্যবহার করা হয়। | Maldivian, also known as Dhivehi or Divehi&lt;ref name=&quot;ISO 639-2/RA&quot;&gt; &lt;/ref&gt;&lt;ref name=&quot;ISO 639-3/RA&quot;&gt; &lt;/ref&gt; (ދިވެހި , &quot;dhivehi &quot; or ދިވެހިބަސް , &quot;dhivehi-bas &quot;), is an Indo-Aryan language predominantly spoken by about 350,000 people in the Maldives, where it is the national language. It is also the first language of nearly 10,000 people on the island of Minicoy in the Union territory of Lakshadweep, India, where the Mahl dialect of the Maldivian language is spoken. The ethnic autonym for the language, &quot;Divehi&quot;, is occasionally found in English as &quot;Dhivehi&quot; (spelled according to the locally used Malé Latin for romanization of the Maldivian language), which is the official spelling as well as the common usage in the Maldives. Maldivian is written in the Thaana script.
+১৯৫২ সালে অ্যাঙ্গুইলায় সকল প্রাপ্তবয়স্কদের ভোটাধিকার শুরু হয়। সংক্ষিপ্ত সময়ের জন্য (১৯৫৮-৬২) ওয়েস্ট ইন্ডিজ সংঘের অংশ হওয়ার পরে, সংযুক্ত রাষ্ট্র সেইন্ট কিটস-নেভিস-অ্যাঙ্গুইলার সাথে অ্যাঙ্গুউলা অংশ হয়ে ১৯৬৭ সালে সম্পূর্ণ আভ্যন্তরীণ স্বায়ত্তশাসন শুরু করে। যাইহোক, বেশিরভাগ অ্যাঙ্গুলিয়ানদের উক্ত সংঘের অংশ হওয়ার ইচ্ছা ছিলো না, এবং সেইন্ট কিটসের আধিপত্য নিয়ে তাঁরা বিরক্তই ছিলো। ১৯৬৭ সালের ৩০ মে, দ্বীপ | A referendum on separating from Saint Kitts and Nevis was held in Anguilla on 11 July 1967. In February Anguilla had become part of the Saint Christopher-Nevis-Anguilla federation. However, on 30 May the police were expelled and a &quot;Peace Keeping Committee&quot; installed as a government. The referendum was approved by 99.72% of voters, and the following day &quot;President&quot; Ronald Webster declared the separation. However, his new government was not recognised by either the Saint Christopher-Nevis-Anguilla federation or the United Kingdom.
 
-### test_query489 · negative_test_query489_00006 · PARTIAL
+### test_query168 · negative_test_query168_00000 · PARTIAL
 
-Windows 191286 / 430519 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 2384 passage 2
+Windows 187316 / 1154104 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 6530 passage 4
 
-Conversion to Islam influenced Maldivian culture
+May expulsion, referendum and Webster separation declaration
 
 Evaluation | Training
 ---|---
-যেহেতু মালদ্বীপে দীর্ঘ ৮০০ বছর যাবত ইসলামি সালতানাত প্রতিষ্ঠিত ছিল তাই স্বভাবতই মালদ্বীপের বর্তমান সংস্কৃতি অনেকটাই ইসলাাম দ্বারা প্রভাবিত । | Since the 12th century AD there were also influences from Arabia in the language and culture of the Maldives because of the conversion to Islam and its location as a crossroads in the central Indian Ocean. This was due to the long trading history between the far east and the middle east.
+ন্ট কিটসের আধিপত্য নিয়ে তাঁরা বিরক্তই ছিলো। ১৯৬৭ সালের ৩০ মে, দ্বীপ হতে সেইন্ট কিটসের পুলিশ সেনাদের জোরকরে বের করে দেয়। এবং একটি গণভোটের মাধ্যমে সেইন্ট কিটস হতে নিজেদের আলাদা করার ঘোষণা দেয়। অটলিন হ্যারিংগার ও রোনাল্ড ওয়েবস্টার অন্যদের সাথে এই ঘটনা পরিচালনা করে, যা অ্যাঙ্গুলিয়ান বিপ্লব নামে পরিচিতি পায়। স্বাধীনতা অর্জন অবশ্য এর লক্ষ্য ছিলো না, বরং উদ্দেশ্য ছিলো সেইন্ট কিটস ও নেভিস হতে মুক্তি এবং বির্টিশ | A referendum on separating from Saint Kitts and Nevis was held in Anguilla on 11 July 1967. In February Anguilla had become part of the Saint Christopher-Nevis-Anguilla federation. However, on 30 May the police were expelled and a &quot;Peace Keeping Committee&quot; installed as a government. The referendum was approved by 99.72% of voters, and the following day &quot;President&quot; Ronald Webster declared the separation. However, his new government was not recognised by either the Saint Christopher-Nevis-Anguilla federation or the United Kingdom.
 
-### test_query489 · negative_test_query489_00007 · PARTIAL
+### test_query168 · negative_test_query168_00001 · PARTIAL
 
-Windows 191287 / 435428 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 3050 passage 14
+Windows 187318 / 1154104 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 6530 passage 4
 
-Maldivian airline operates internationally from Ibrahim Nasir airport
+Webster leads Anguillan separation but referendum phase differs
 
 Evaluation | Training
 ---|---
-ইব্রাহিম নাসির আন্তর্জাতিক বিমানবন্দর মালদ্বীপ প্রধান প্রবেশদ্বার । সরকারি মালিকানাধীন আইল্যান্ড এভিয়েশন সার্ভিসেস ( মালদ্বীভিয়ান ) চেন্নাই ও তিরুবনন্তপুরম , ভারত ও বাংলাদেশ এ আন্তর্জাতিক পরিবহন করে থাকে । | Maldivian is the airline division of Island Aviation Services based in Malé, in the Maldives. It is the national airline of the Maldives. It operates international flights in addition to inter-island services. Its main base is Ibrahim Nasir International Airport.
+পরবর্তীতে অচলাবস্থা কাটাতে আয়োজিত আলোচনা ব্যর্থ হওয়ায় দ্বিতীয় গণভোট হয়। তাতে অ্যাঙ্গুলিয়ানরা সেইন্ট কিটস হতে আলাদা হওয়ার ইচ্ছা প্রকাশ অব্যাহত রাখে। এবং প্রজাতন্ত্র অ্যাঙ্গুইলায় রোনাল্ড ওয়েবস্টারকে একতরফাভাবে রাষ্ট্রপতি ঘোষণা করা হয়। ব্রিটিশ দূত উইলিয়াম হুয়িটলক সেখানে অচলাবস্থা কাটাতে চেষ্টা চালায় এবং ব্যর্থ হয়। পরবর্তীকালে ১৯৬৯ এর মার্চে ৩০০ সৈন্য পাঠানো হয়। সেখানে ব্রিটিশ কর্তৃত্ব | A referendum on separating from Saint Kitts and Nevis was held in Anguilla on 11 July 1967. In February Anguilla had become part of the Saint Christopher-Nevis-Anguilla federation. However, on 30 May the police were expelled and a &quot;Peace Keeping Committee&quot; installed as a government. The referendum was approved by 99.72% of voters, and the following day &quot;President&quot; Ronald Webster declared the separation. However, his new government was not recognised by either the Saint Christopher-Nevis-Anguilla federation or the United Kingdom.
 
-### test_query490 · negative_test_query490_00000 · PARTIAL
+### test_query168 · negative_test_query168_00002 · PARTIAL
 
-Windows 191288 / 999384 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4381 passage 10
+Windows 187321 / 758838 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 8579 passage 5
 
-Forced sexual penetration overlaps definition of rape
+Caribbean location east of Puerto Rico and island length
 
 Evaluation | Training
 ---|---
-&#x27;ধর্ষণ&#x27; () এক ধরনের যৌন নিগ্রহ। সাধারণত একজন ব্যক্তির অনুমতি ব্যতিরেকে তার সঙ্গে যৌনসঙ্গম বা অন্য কোনো ধরনের যৌন অনুপ্রবেশ ঘটানোকে ধর্ষণ বলা হয়। ধর্ষণ শারীরিক বলপ্রয়োগ, অন্যভাবে চাপ প্রদান কিংবা কর্তৃত্বের অপব্যবহারের মাধ্যমে সংঘটিত হতে পারে। অনুমতি প্রদানে অক্ষম (যেমন- কোনো অজ্ঞান, বিকলাঙ্গ, মানসিক প্রতিবন্ধী কিংবা অপ্রাপ্তবয়স্ক ব্যক্তি) এরকম কোনো ব্যক্তির সঙ্গে যৌনমিলনে লিপ্ত হওয়াও ধর্ষণের আওতাভুক্ত। | us consecuencias. ¿Qué es el Delito de Acceso Carnal Violento? El delito por acceso carnal violento se efectúa cuando una persona -con intención de hacer daño a otra persona- penetra con el miembro viril u otros objetos a otra persona de cualquier sexo ya sea por vía anal, vaginal u oral, de manera forzada, produciéndose el coito o un equivalente anormal del mismo. Según el derecho penal la penetración es elemento indispensable para tipificar e imputar por dicho delito, así haya sido incompleto o no se haya producido la eyaculación. Sin embargo, el acceso carnal violento está vinculado con los delitos como la violación, estupro, adulterio, entre otros, siempre y cuando se haya concebido la penetración, es decir, si este no se dio, no sería delito por acceso carnal violento sino un delito por actos sexual en el cual el acusado manipuló las zonas erógenas de la víctima.
+অ্যাঙ্গুইলা হলো সমতল ভূমি, ক্যারিবিয়ান সাগরের মাঝে প্রবাল ও চুনাপাথরে ভরা নিন্মতলীয় দ্বীপ, যেটি ১৬ মাইল (২৬ কি.মি.) লম্বা এবং ৩.৫ মাইল (৬ কি.মি. চওড়া। এটি পুয়ের্তো রিকো ও ভার্জিন আইল্যান্ডের পূর্বে এবং সেইন্ট মার্টিনের সোজা পূর্বে যা অ্যাঙ্গুইলা চ্যানেলের মাধ্যমে আলাদা হয়ে আছে। দ্বীপটির মাটি সাধারণত পাতলা ও দুর্বল ধরনের, ঝোপঝাড়, উষ্ণমন্ডলীয় গাছ ও শাকসবজির জন্য উপযুক্ত। বিস্তৃত ভূখন্ড স্বাভাবিকভাবে | Anguilla ( ) is a British overseas territory in the Caribbean. It is one of the most northerly of the Leeward Islands in the Lesser Antilles, lying east of Puerto Rico and the Virgin Islands and directly north of Saint Martin. The territory consists of the main island of Anguilla, approximately 16 miles (26 km) long by 3 miles (5 km) wide at its widest point, together with a number of much smaller islands and cays with no permanent population. The island&#x27;s capital is The Valley. The total land area of the territory is 35 square miles (90 km), with a population of approximately ( estimate).
 
-### test_query490 · negative_test_query490_00002 · PARTIAL
+### test_query168 · negative_test_query168_00002 · PARTIAL
 
-Windows 191292 / 1033268 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 6721 passage 5
+Windows 187321 / 1052780 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8166 passage 5
 
-Rape and sexual slavery classified as war crimes
+Anguilla lies east of Puerto Rico and Virgin Islands
 
 Evaluation | Training
 ---|---
-আন্তর্জাতিক সংঘাত বা যুদ্ধের সময়ও নিয়মতান্ত্রিকভাবে ও ব্যাপক হারে ধর্ষণ (যুদ্ধকালীন যৌন সহিংসতা ও যৌন দাসত্ব) ঘটতে পারে। এ ধরনের ঘটনাকে মানবতার বিরুদ্ধে অপরাধ ও যুদ্ধাপরাধ হিসেবে চিহ্নিত করা হয়েছে। ধর্ষণ গণহত্যার একটি উপাদান হিসেবেও স্বীকৃত। | o de Roma de la Corte Penal Internacional (ICC), 1998, incluye a la violencia sexual -la violación, la esclavitud sexual, la prostitución forzada y los embarazos forzados- en la definición de crímenes contra la humanidad y crímenes de guerra; en la revisión de Beijing (Beijing +5) se llama a la criminalización de la violencia contra las mujeres y a contar con medidas para terminar con la violencia contra las mujeres por motivos de raza y se incluyeron por primera vez los crímenes de honor; la Declaración del Milenio de Naciones Unidas, 2000 plantea &quot;combatir todas formas de violencia contra la mujer&quot;, así como el apoyo de algunas de las convenciones mencionadas anteriormente.
+অ্যাঙ্গুইলা হলো সমতল ভূমি, ক্যারিবিয়ান সাগরের মাঝে প্রবাল ও চুনাপাথরে ভরা নিন্মতলীয় দ্বীপ, যেটি ১৬ মাইল (২৬ কি.মি.) লম্বা এবং ৩.৫ মাইল (৬ কি.মি. চওড়া। এটি পুয়ের্তো রিকো ও ভার্জিন আইল্যান্ডের পূর্বে এবং সেইন্ট মার্টিনের সোজা পূর্বে যা অ্যাঙ্গুইলা চ্যানেলের মাধ্যমে আলাদা হয়ে আছে। দ্বীপটির মাটি সাধারণত পাতলা ও দুর্বল ধরনের, ঝোপঝাড়, উষ্ণমন্ডলীয় গাছ ও শাকসবজির জন্য উপযুক্ত। বিস্তৃত ভূখন্ড স্বাভাবিকভাবে | Anguilla ( ) is a British Overseas Territory in the Caribbean. It is one of the most northerly of the Leeward Islands in the Lesser Antilles, lying east of Puerto Rico and the Virgin Islands and directly north of Saint Martin. The territory consists of the main island of Anguilla, approximately long by wide at its widest point, together with a number of much smaller islands and cays with no permanent population. The territory&#x27;s capital is The Valley. The total land area of the territory is , with a population of approximately ().
 
-### test_query491 · negative_test_query491_00003 · PARTIAL
+### test_query168 · negative_test_query168_00002 · PARTIAL
 
-Windows 191307 / 610055 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17689 passage 0
+Windows 187321 / 758839 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 8579 passage 6
 
-Sura names derive from distinctive or opening words
+Anguilla Caribbean location and sixteen-mile length
 
 Evaluation | Training
 ---|---
-্রথম শব্দের জন্য নামকরণ করা হয়েছিল, যেমন কাফ, ইয়া-সিন এবং আর-রহমান। অধ্যায়ে সংঘটিত একটি অনন্য শব্দ অনুসারে কিছু সূরার নামকরণ করা হয়েছিল, যেমন আল-বাকারাহ (গরু), আন-নুর (আলো), আল-নাহল (মৌমাছি), আয্‌-যুখরুফ (সোনার অলঙ্কার), আল-হাদিদ (লোহা), এবং আল-মাউন (ছোট দয়া)। | vice versa. Sura titles are derived from a name or quality discussed in the text, or from the first letters or words of the sura. Suras are arranged roughly in order of decreasing size. The sura arrangement is thus not connected to the sequence of revelation. Each sura except the ninth starts with the Bismillah (), an Arabic phrase meaning &quot;In the name of God&quot;. There are, however, still 114 occurrences of the Bismillah in the Quran, due to its presence in Quran as the opening of Solomon&#x27;s letter to the Queen of Sheba. Each sura consists of several
+অ্যাঙ্গুইলা হলো সমতল ভূমি, ক্যারিবিয়ান সাগরের মাঝে প্রবাল ও চুনাপাথরে ভরা নিন্মতলীয় দ্বীপ, যেটি ১৬ মাইল (২৬ কি.মি.) লম্বা এবং ৩.৫ মাইল (৬ কি.মি. চওড়া। এটি পুয়ের্তো রিকো ও ভার্জিন আইল্যান্ডের পূর্বে এবং সেইন্ট মার্টিনের সোজা পূর্বে যা অ্যাঙ্গুইলা চ্যানেলের মাধ্যমে আলাদা হয়ে আছে। দ্বীপটির মাটি সাধারণত পাতলা ও দুর্বল ধরনের, ঝোপঝাড়, উষ্ণমন্ডলীয় গাছ ও শাকসবজির জন্য উপযুক্ত। বিস্তৃত ভূখন্ড স্বাভাবিকভাবে | Anguilla is a British overseas territory in the Caribbean. It is one of the most northerly of the Leeward Islands in the Lesser Antilles, lying east of Puerto Rico and the Virgin Islands and directly north of Saint Martin. The territory consists of the main island of Anguilla, approximately 16 miles (26 km) long by 3 miles (5 km) wide at its widest point, together with a number of much smaller islands and cays with no permanent population. The island&#x27;s capital is The Valley. The total land area of the territory is 35 square miles (90 km), with a population of approximately 13,500 (2006 estimate).
 
-### test_query491 · negative_test_query491_00003 · PARTIAL
+### test_query168 · negative_test_query168_00003 · PARTIAL
 
-Windows 191306 / 486305 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 4428 passage 5
+Windows 187323 / 758835 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 8579 passage 2
 
-Suras named after textual themes or opening words
+Anguilla includes smaller offshore uninhabited islands and cays
 
 Evaluation | Training
 ---|---
-আরব ঐতিহ্য, সেই সময়ের অন্যান্য উপজাতীয় সংস্কৃতির অনুরূপ, তাদের অনন্য বৈশিষ্ট্য অনুযায়ী জিনিসের নাম ছিল। তারা এই একই পদ্ধতি ব্যবহার করে কুরআনিক অধ্যায়ের নাম দেয়। অধিকাংশ অধ্যায়ের নাম হাদিসে পাওয়া যায়। কিছু তাদের কেন্দ্রীয় বিষয়বস্তু অনুযায়ী নামকরণ করা হয়েছিল, যেমন আল-ফাতিহা (উদ্বোধনী) এবং ইউসুফ (জোসেফ), এবং কিছু অধ্যায়ের শুরুতে প্রথম শব্দের জন্য নামকরণ করা হয়েছিল, যেমন কাফ, ইয়া-সিন এবং আর-রহমান। | The Quran consists of 114 chapters of varying lengths, each known as a sura. Suras are classified as Meccan or Medinan, depending on whether the verses were revealed before or after the migration of Muhammad to the city of Medina. However, a sura classified as Medinan may contain Meccan verses in it and vice versa. Sura titles are derived from a name or quality discussed in the text, or from the first letters or words of the sura. Suras are arranged roughly in order of decreasing size. The sura arrangement is thus not connected to the sequence of revelation. Each sura except the ninth starts with the Bismillah (بسم الله الرحمن الرحيم), an Arabic phrase meaning &quot;In the name of God&quot;. There are, however, still 114 occurrences of the Bismillah in the Quran, due to its presence in Quran 27:30 as the opening of Solomon&#x27;s letter to the Queen of Sheba.
+অ্যাঙ্গুইলা মূল দ্বীপ হতে খানিক দূরের অঞ্চলে আরো কিছু সংখ্যক ছোট ছোট দ্বীপ ও প্রবালদ্বীপ রয়েছে, যার বেশিরভাগই সরু আকারের ও বসবাসের উপযোগী নয়: | Anguilla is a British overseas territory in the Caribbean, one of the most northerly of the Leeward Islands in the Lesser Antilles. It consists of the main island of Anguilla itself, together with a number of much smaller islands and cays with no permanent population.
 
-### test_query491 · negative_test_query491_00003 · PARTIAL
+### test_query169 · negative_test_query169_00005 · PARTIAL
 
-Windows 191306 / 610055 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17689 passage 0
+Windows 187335 / 1630020 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 26801 passage 4
 
-Quran chapter titles reflect themes or initial words
+Songtsen Gampo marries Nepal&#x27;s Princess Bhrikuti
 
 Evaluation | Training
 ---|---
-আরব ঐতিহ্য, সেই সময়ের অন্যান্য উপজাতীয় সংস্কৃতির অনুরূপ, তাদের অনন্য বৈশিষ্ট্য অনুযায়ী জিনিসের নাম ছিল। তারা এই একই পদ্ধতি ব্যবহার করে কুরআনিক অধ্যায়ের নাম দেয়। অধিকাংশ অধ্যায়ের নাম হাদিসে পাওয়া যায়। কিছু তাদের কেন্দ্রীয় বিষয়বস্তু অনুযায়ী নামকরণ করা হয়েছিল, যেমন আল-ফাতিহা (উদ্বোধনী) এবং ইউসুফ (জোসেফ), এবং কিছু অধ্যায়ের শুরুতে প্রথম শব্দের জন্য নামকরণ করা হয়েছিল, যেমন কাফ, ইয়া-সিন এবং আর-রহমান। | vice versa. Sura titles are derived from a name or quality discussed in the text, or from the first letters or words of the sura. Suras are arranged roughly in order of decreasing size. The sura arrangement is thus not connected to the sequence of revelation. Each sura except the ninth starts with the Bismillah (), an Arabic phrase meaning &quot;In the name of God&quot;. There are, however, still 114 occurrences of the Bismillah in the Quran, due to its presence in Quran as the opening of Solomon&#x27;s letter to the Queen of Sheba. Each sura consists of several
+জিউ ট্যাংশু গ্রন্থ অনুযায়ী 泥婆羅 (নিপোলুয়ো) বা নেপালে লিচ্ছবি রাজকুমার নরেন্দ্রদেবের পিতার মৃত্যু হলে নরেন্দ্রদেবের জৈষ্ঠ্যতাত বিষ্ণুগুপ্ত সিংহাসন দখল করে নেন। নরেন্দ্রদেবকে তিব্বত সম্রাট আশ্রয় দেন ও ৬৪১ খ্রিষ্টাব্দে তকে নেপালে নিজের রাজ্য দখলে সহায়তা করেন। স্রোং-ব্ত্সন-স্গাম-পোর সঙ্গে ভৃকুটী দেবী নামে এক লিচ্ছবি রাজকুমারীর বিবাহ হয়। | By the mid 7th century, Songtsen Gampo became the leader of the Tibetan Empire that had risen to power in the Yarlung Tsangpo River (whose lower reaches in India is known as the Brahmaputra River) Valley. After conquering the kingdom of Zhangzhung in the west, he moved the capital from the Chingwa Taktsé Castle in Chongye County (pinyin: Qióngjié Xiàn), southwest of Yarlung, to Rasa (Lhasa) where in 637 he raised the first structures on the site of what is now the Potala Palace on Mount Marpori. In CE 639 and 641, Songtsen Gampo, who by this time had conquered the whole Tibetan region, is said to have contracted two alliance marriages, firstly to a Princess Bhrikuti of Nepal, and then, two years later, to Princess Wencheng of the Imperial Tang court. Bhrikuti is said to have converted him to Buddhism, which was also the faith attributed to his second wife Wencheng. In 641 he constructed the Jokhang (or Rasa Trülnang Tsulagkhang) and Ramoche Temples in Lhasa in order to house two Buddha statues, the Akshobhya Vajra (depicting the Buddha at the age of eight) and the Jowo
 
-### test_query493 · negative_test_query493_00004 · PARTIAL
+### test_query169 · negative_test_query169_00007 · PARTIAL
 
-Windows 191336 / 389616 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 600 passage 12
+Windows 187338 / 1630020 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 26801 passage 4
 
-Qur&#x27;an interpreted to permit master–slave sexual relations
+Songtsen Gampo marries Bhrikuti and Wencheng
 
 Evaluation | Training
 ---|---
-প্রাচীন সংস্কৃতির ধারাবাহিকতায় ইসলামের প্রাথমিক যুগে কুরআন এর অনুমতিক্রমে মুহাম্মদের নির্দেশানুযায়ী একজন বিবাহিত বা অবিবাহিত মুসলিম পুরুষ তার নিজ মালিকানাধীন কোন ক্রীতদাসীর সাথে উক্ত ক্রীতদাসীর সম্মতিতে অথবা সম্মতি ব্যতিরেকে যৌন ক্রিয়াকলাপ করতে পারত এবং এ ধরনের যৌনতা যিনা হিসেবে গণ্য হত না। | Due to the patriarchal nature of Arab society, Arab men, including during the slave trade in North Africa, enslaved more black women than men. They used more black female slaves in domestic service and agriculture than males. The men interpreted the Qur&#x27;an to permit sexual relations between a male master and his female slave outside of marriage (see Ma malakat aymanukum and sex), leading to many mixed-race children. When an enslaved woman became pregnant with her Arab master&#x27;s child, she was considered as umm walad or &quot;mother of a child&quot;, a status that granted her privileged rights. The child was given rights of inheritance to the father&#x27;s property, so mixed-race children could share in any wealth of the father. Because the society was patrilineal, the children took their fathers&#x27; social status at birth and were born free.
+স্রোং-ব্ত্সন-স্গাম-পোর প্রধান দুই রাণী ছিলেন রাজকুমারী ওয়েংচেন গোংঝু এবং লিচ্ছবি রাজকুমারী ভৃকুটী দেবী। এছাড়াও তিনি ইয়াংটংয়ের রাজা লিগ-ম্যি-র্হ্যার ভগিনী এবং লাসার পশ্চিমে অবস্থিত স্তোদ-লুং উপত্যকার মাং গোষ্ঠীর রাজকুমারী মাং-ব্জা খ্রি-মো-ম্ন্যেন-ল্দোং-স্তেংকে বিবাহ করেন। মাং-ব্জা খ্রি-মো-ম্ন্যেন-ল্দোং-স্তেংয়ের পুত্র গুং-স্রোং-গুং-ব্ত্সন ছিলেন তিব্বত সাম্রাজ্যের উত্তরাধিকারী। গুং-স্রোং-গুং-ব্ত্সন তেরো | By the mid 7th century, Songtsen Gampo became the leader of the Tibetan Empire that had risen to power in the Yarlung Tsangpo River (whose lower reaches in India is known as the Brahmaputra River) Valley. After conquering the kingdom of Zhangzhung in the west, he moved the capital from the Chingwa Taktsé Castle in Chongye County (pinyin: Qióngjié Xiàn), southwest of Yarlung, to Rasa (Lhasa) where in 637 he raised the first structures on the site of what is now the Potala Palace on Mount Marpori. In CE 639 and 641, Songtsen Gampo, who by this time had conquered the whole Tibetan region, is said to have contracted two alliance marriages, firstly to a Princess Bhrikuti of Nepal, and then, two years later, to Princess Wencheng of the Imperial Tang court. Bhrikuti is said to have converted him to Buddhism, which was also the faith attributed to his second wife Wencheng. In 641 he constructed the Jokhang (or Rasa Trülnang Tsulagkhang) and Ramoche Temples in Lhasa in order to house two Buddha statues, the Akshobhya Vajra (depicting the Buddha at the age of eight) and the Jowo
 
-### test_query494 · negative_test_query494_00007 · PARTIAL
+### test_query170 · negative_test_query170_00000 · DIFFERENT
 
-Windows 191349 / 572380 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14993 passage 0
+Windows 187340 / 1626508 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 26185 passage 11
 
-Slash substitutes for or between alternative words
+Same charter year and king but different town
 
 Evaluation | Training
 ---|---
-কোন শব্দ যখন অন্য একটি শব্দের পরিপূরক হিসেবে ব্যবহার করার সময় যে চিহ্ন ব্যবহার করা হয় তখন ঐ চিহ্নকে বিকল্প চিহ্ন বলা হয়। এছাড়াও “অথবা” শব্দের পরিবর্তে বিকল্প (/) চিহ্ন ব্যবহার করা হয়। যেমন: “সময়মত সালাত/নামাজ আদায় করুন।” এখানে সালাতের পরিবর্তে নামাজ শব্দটিও ব্যবহার করা যাবে। | he usual name &quot;stroke&quot;. Clarifying terms such as &quot;forward slash&quot; have been coined owing to widespread use of Microsoft&#x27;s DOS and Windows operating systems, which use the backslash extensively. Usage Conjunction Connecting alternatives The slash is commonly used in many languages as a shorter substitute for the conjunction &quot;or&quot;, typically with the sense of exclusive or (e.g., Y/N permits yes or no but not both). Its use in this sense is somewhat informal,. although it is used in
+১৬২১ সালে কিং গুস্তাভুস আদল্ফুস গোথেনবার্গ প্রতিষ্ঠা করেন। এর সমুদ্রতীরে অবস্থিত পোর্ট অব গোথেনবার্গ বর্তমানে নোরডিক কাউন্টির সবথেকে বড় সমুদ্র বন্দর। | The town&#x27;s Royal charter was granted in 1621 by King Gustavus Adolphus of Sweden. The original town was situated where Gammelstad (Old Town) is situated today. The town had to be moved in 1649 to the current site, due to the post-glacial rebound that had made the bay too shallow for ships to enter.
 
-### test_query496 · negative_test_query496_00004 · PARTIAL
+### test_query170 · negative_test_query170_00006 · DIFFERENT
 
-Windows 191366 / 538092 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12689 passage 12
+Windows 187348 / 1626508 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 26185 passage 11
 
-Pubertal breast development is thelarche on Tanner scale
+Royal charter pertains to Luleå rather than Gothenburg
 
 Evaluation | Training
 ---|---
-মেয়েদের ক্ষেত্রে বয়ঃসন্ধির প্রথম লক্ষণ হিসেবে এক বা উভয় স্তনের অ্যারিওলার (areola) নিচে সাধারণত একটা শক্ত ও কোমল পিণ্ড দেখা যায়। এ ব্যাপারটা গড়ে ১০.৫ বছর বয়সে ঘটে। এটাকে বলা হয় থেলারশে। এটা হচ্ছে স্তনবৃদ্ধির দ্বিতীয় পর্ব যা বয়ঃসন্ধির ট্যানার পর্ব নামেও পরিচিত (বয়ঃসন্ধি পূর্ববর্তী, স্তন সমান থাকাকালীন সময়টা হচ্ছে প্রথম পর্ব)। এরপর ৬-১২ মাসের মধ্যে স্তন উভয় পাশেই ফুলে ও নরম হয়ে ওঠে। তখন অ্যারিওলার প্রান্ত | , or breast augmentation. Depending on the nature of the asymmetry, it may be necessary to operate on one or both breasts. Development The morphological structure of the human breast is identical in males and females until puberty. For a girl in puberty, during thelarche (the breast-development stage), the female sex hormones (principally estrogens), in conjunction with growth hormone, promote the sprouting, growth, and development of the breasts, in the course of which, as mammary glands, they grow in size and volume, and rest on her chest; these development stages of secondary sex characteristics (breasts, pubic hair, etc.) are illustrated in the five-stage Tanner Scale. During thelarche, the developing breasts sometimes are of unequal size, and usually the left breast is slightly larger; said condition of asymmetry is transitory and statistically normal to female physical and sexual development. Moreover, breast development sometimes is abnormal, manifested either as overdevelopment (e.g., virginal breast hypertrophy, macromastia) or as underdevelopment (e.g., tuberous
+১৬২১ সালের প্রাথমিক আধুনিক সময়ে দক্ষিণ সমুদ্র এবং আটলান্টিক মহাসাগর এর তীরে সফলভাবে গোথেনবার্গ প্রতিষ্ঠা করা হয়। ১৬২১ সালে রাজা গোয়াএস্টাবাস এডোল্ফুস গোথেনবার্গ প্রতিষ্ঠা করেন। | The town&#x27;s Royal charter was granted in 1621 by King Gustavus Adolphus of Sweden. The original town was situated where Gammelstad (Old Town) is situated today. The town had to be moved in 1649 to the current site, due to the post-glacial rebound that had made the bay too shallow for ships to enter.
 
-### test_query497 · negative_test_query497_00001 · PARTIAL
+### test_query174 · negative_test_query174_00000 · PARTIAL
 
-Windows 191375 / 1595976 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 20888 passage 6
+Windows 187381 / 599772 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16918 passage 10
 
-Same five PLA service branches listed
+Apostasy is punishable by death under sharia
 
 Evaluation | Training
 ---|---
-পিপলস লিবারেশন আর্মি (পিএলএ) বিশ্বের অন্যতম শক্তিশালী সামরিক বাহিনী হিসাবে বিবেচিত এবং সাম্প্রতিক দশকগুলিতে দ্রুত আধুনিকীকরণ করেছে। এটি গ্রাউন্ড ফোর্স (PLAGF), নৌবাহিনী (PLAN), বিমান বাহিনী (PLAAF), রকেট ফোর্স (PLARF) এবং স্ট্র্যাটেজিক সাপোর্ট ফোর্স (PLASSF) নিয়ে গঠিত। এর প্রায় ২.২ মিলিয়ন সক্রিয় ডিউটি ​​কর্মী বিশ্বের যা বিশ্বের ২য় বৃহত্তম। চীনে বিশ্বের তৃতীয় বৃহত্তম পারমাণবিক অস্ত্রের মজুদ রয়েছে, এবং বিশ্বের দ্বিতীয় | The People&#x27;s Liberation Army (PLA) is the armed wing of the Chinese Communist Party (CCP) and the principal military force of the People&#x27;s Republic of China. The PLA consists of five service branches: the Ground Force, Navy, Air Force, Rocket Force, and Strategic Support Force. It is under the leadership of the Central Military Commission (CMC) with its chairman as commander-in-chief.
+যেহেতু ইসলামী আইনের ( শরিয়া ) ঐতিহ্যগত ব্যাখ্যা অনুসারে ধর্মত্যাগের শাস্তি হলো মৃত্যুদণ্ড এবং এটি মুসলিম সম্প্রদায়ের (উম্মাহ) মধ্যে বিবাদ ও সহিংসতা সৃষ্টির সম্ভাব্য কারণ, তাই একটি অপ্রমাণিত অথবা ধারণামূলক তাকফিরের অভিযোগ ইসলামি আইনে একটি প্রধান নিষিদ্ধ কাজ (হারাম)। একটি হাদিসে ঘোষণা করা হয়েছে যে, যে ব্যক্তি একজন মুসলিমকে কাফের ঘোষণা করবে, নিঃসন্দেহে তাদের যেকোনো একজনের প্রতি সেই কুফরি আপতিত হবে। তার কথা | tizenship in an Islamic state. &#42; Leaving Islam is a sin and a religious crime. Once any man or woman is officially classified as Muslim, because of birth or religious conversion, he or she will be subject to the death penalty if he or she becomes an apostate, that is, abandons his or her faith in Islam in order to become an atheist, agnostic or to convert to another religion. Before executing the death penalty, sharia demands that the individual be offered one chance to return to Islam. &#42; If a person has never been a Muslim,
 
-### test_query497 · negative_test_query497_00001 · PARTIAL
+### test_query174 · negative_test_query174_00000 · PARTIAL
 
-Windows 191377 / 1595976 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 20888 passage 6
+Windows 187381 / 562686 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14334 passage 1
 
-CMC directs PLA and chairman is commander
+Classical Islamic law prescribes death for apostasy
 
 Evaluation | Training
 ---|---
-ন মার্কিন ডলার বা জিডিপির ১.৭ শতাংশ, শুধুমাত্র মার্কিন যুক্তরাষ্ট্র তাদের সামরিক খাতের পিছনে প্রতি বছর $৭৩৪ বিলিয়ন খরচ করে যা জিডিপির ৩.৬ শতাংশ। পিএলএ পার্টি এবং রাজ্যের কেন্দ্রীয় সামরিক কমিশন (সিএমসি) দ্বারা পরিচালিত হয়; যদিও আনুষ্ঠানিকভাবে দুটি পৃথক সংস্থা, নেতৃত্বের পরিবর্তনের সময় ব্যতীত দুটি CMC-এর অভিন্ন সদস্যপদ রয়েছে এবং কার্যকরভাবে একটি সংস্থা হিসাবে কাজ করে। CMC-এর চেয়ারম্যান হলেন PLA-এর কমান্ডার-ইন-চিফ, | The People&#x27;s Liberation Army (PLA) is the armed wing of the Chinese Communist Party (CCP) and the principal military force of the People&#x27;s Republic of China. The PLA consists of five service branches: the Ground Force, Navy, Air Force, Rocket Force, and Strategic Support Force. It is under the leadership of the Central Military Commission (CMC) with its chairman as commander-in-chief.
+যেহেতু ইসলামী আইনের ( শরিয়া ) ঐতিহ্যগত ব্যাখ্যা অনুসারে ধর্মত্যাগের শাস্তি হলো মৃত্যুদণ্ড এবং এটি মুসলিম সম্প্রদায়ের (উম্মাহ) মধ্যে বিবাদ ও সহিংসতা সৃষ্টির সম্ভাব্য কারণ, তাই একটি অপ্রমাণিত অথবা ধারণামূলক তাকফিরের অভিযোগ ইসলামি আইনে একটি প্রধান নিষিদ্ধ কাজ (হারাম)। একটি হাদিসে ঘোষণা করা হয়েছে যে, যে ব্যক্তি একজন মুসলিমকে কাফের ঘোষণা করবে, নিঃসন্দেহে তাদের যেকোনো একজনের প্রতি সেই কুফরি আপতিত হবে। তার কথা | ulturalism trend, Islam&#x27;s influence on the ability of Muslim immigrants in the West to assimilate has been criticized. In classical Islamic law, the penalty for apostasy (leaving a religion) in Islam is death. However the Koran does not stipulate that the penalty for apostasy should be death.
 
-### test_query497 · negative_test_query497_00001 · PARTIAL
+### test_query175 · negative_test_query175_00001 · UNCERTAIN
 
-Windows 191378 / 1595976 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 20888 passage 6
+Windows 187398 / 1598172 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 21255 passage 2
 
-CMC chair serves as PLA commander-in-chief
+Range overlaps but alternate passage lacks species identity
 
 Evaluation | Training
 ---|---
-টি সংস্থা হিসাবে কাজ করে। CMC-এর চেয়ারম্যান হলেন PLA-এর কমান্ডার-ইন-চিফ, অফিসহোল্ডারও সাধারণত CCP-এর সাধারণ সম্পাদক হন, যা তাদেরকে চীনের সর্বশ্রেষ্ঠ নেতা করে তোলে। | The People&#x27;s Liberation Army (PLA) is the armed wing of the Chinese Communist Party (CCP) and the principal military force of the People&#x27;s Republic of China. The PLA consists of five service branches: the Ground Force, Navy, Air Force, Rocket Force, and Strategic Support Force. It is under the leadership of the Central Military Commission (CMC) with its chairman as commander-in-chief.
+এই প্রজাপতি ভারতের মুম্বাই, মহারাষ্ট্র, সিকিম, বিহার এছাড়া পূর্ব হিমালয়, ভারতীয় উপদ্বীপেও দেখা যায়। মায়ানমার এবং শ্রীলংকায় বরুনপাখা লক্ষ্য করা যায়। | It is a common resident of the Indian peninsula. It migrates slightly south during winter. The distribution extends from Himalayan foothills to Southern India and to eastern Indian states Arunachal Pradesh, Nagaland, Manipur, Meghalaya and Assam. The species distribution extends to Pakistan, Burma, Vietnam, Sri Lanka and Yunnan province in southern China. Its altitude ranges from plains and goes up to 1000 meters (3280 ft) P. h. hodgsonii and up to 1800 meters (5900 ft) P. h. rufula in Meghalaya.
 
-### test_query497 · negative_test_query497_00003 · PARTIAL
+### test_query18 · negative_test_query18_00001 · PARTIAL
 
-Windows 191382 / 571982 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 14967 passage 0
+Windows 185484 / 606453 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17403 passage 14
 
-Most Chinese land neighbors and several maritime borders match
+Archaeology studies past cultures through material remains
 
 Evaluation | Training
 ---|---
-চীনের স্থলসীমার দৈর্ঘ্য প্রায় ২২,৮০০ কিলোমিটার। চীনের পূর্ব দিকে উত্তর কোরিয়া, উত্তর দিকে মঙ্গোলিয়া, উত্তর -পূর্ব দিকে রাশিয়া, উত্তর-পশ্চিম দিকে কাজাকিস্তান, কিরগিজস্তান, ও তাজিকিস্তান, পশ্চিম ও দক্ষিণ-পশ্চিম দিকে আফগানিস্তান, পাকিস্তান, ভারত, নেপাল, ও ভুটান, দক্ষিণ দিকে মিয়ানমার, লাওস ও ভিয়েতনাম। পূর্ব ও দক্ষিণ-পূর্ব দিকে দক্ষিণ কোরিয়া, জাপান, ফিলিপাইন, ব্রুনাই, মালয়েশিয়া ও ইন্দোনেশিয়ার সঙ্গে চীনের | other country except Russia, which also borders 14. China extends across much of East Asia, bordering Vietnam, Laos, and Myanmar (Burma) in Southeast Asia; India, Bhutan, Nepal, Afghanistan, and Pakistan in South Asia; Tajikistan, Kyrgyzstan and Kazakhstan in Central Asia; and Russia, Mongolia, and North Korea in Inner Asia and Northeast Asia. Additionally, China shares maritime boundaries with South Korea, Japan, Vietnam, and the
+প্রত্নতাত্ত্বিক নৃবিজ্ঞান হলো অতীতের মানুষ ও তার সমাজ সংস্কৃতি নিয়ে অনুসন্ধান ও গবেষণার ক্ষেত্র। নৃবিজ্ঞানের এই শাখায় মানুষের পূর্বসূরী ও মানব-সদৃশ প্রাণীর জীবাশ্মের নিদর্শন এবং সেইসব মানুষ ও মানব-সদৃশ প্রাণী গোষ্ঠীর জীবন যাপনে ব্যবহৃত প্রাকৃতিক ও সামাজিক বস্তুসামগ্রী গুরুত্বসহকারে পর্যালোচনা করা। এই ক্ষেত্রের উল্লেখযোগ্য দিক হলো প্রাগৈতিহাসিক সংস্কৃতির সাথে বর্তমানের সেতুবন্ধন। | Archaeology, or archeology, is the study of human activity through the recovery and analysis of material culture. The archaeological record consists of artifacts, architecture, biofacts or ecofacts, and cultural landscapes. Archaeology can be considered both a social science and a branch of the humanities. In North America, archaeology is considered a sub-field of anthropology, while in Europe archaeology is often viewed as either a discipline in its own right or a sub-field of other disciplines. Archaeologists study human prehistory and history, from the development of the first stone tools at Lomekwi in East Africa 3.3 million years ago up until recent decades. Archaeology as a field is distinct from the discipline of paleontology, the study of fossil remains. Archaeology is particularly important for learning about prehistoric societies, for whom there may be no written records to study. Prehistory includes over 99% of the human past, from the Paleolithic until the advent of literacy in societies across the world. Archaeology has various goals, which range from understanding
 
-### test_query497 · negative_test_query497_00003 · PARTIAL
+### test_query18 · negative_test_query18_00005 · PARTIAL
 
-Windows 191382 / 571983 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14967 passage 1
+Windows 185488 / 1116762 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 2657 passage 14
 
-Central and northern neighbors and several maritime borders match
+Ethnographic field observation produces detailed society accounts
 
 Evaluation | Training
 ---|---
-চীনের স্থলসীমার দৈর্ঘ্য প্রায় ২২,৮০০ কিলোমিটার। চীনের পূর্ব দিকে উত্তর কোরিয়া, উত্তর দিকে মঙ্গোলিয়া, উত্তর -পূর্ব দিকে রাশিয়া, উত্তর-পশ্চিম দিকে কাজাকিস্তান, কিরগিজস্তান, ও তাজিকিস্তান, পশ্চিম ও দক্ষিণ-পশ্চিম দিকে আফগানিস্তান, পাকিস্তান, ভারত, নেপাল, ও ভুটান, দক্ষিণ দিকে মিয়ানমার, লাওস ও ভিয়েতনাম। পূর্ব ও দক্ষিণ-পূর্ব দিকে দক্ষিণ কোরিয়া, জাপান, ফিলিপাইন, ব্রুনাই, মালয়েশিয়া ও ইন্দোনেশিয়ার সঙ্গে চীনের | South Asia; Tajikistan, Kyrgyzstan and Kazakhstan in Central Asia; and Russia, Mongolia, and North Korea in Inner Asia and Northeast Asia. Additionally, China shares maritime boundaries with South Korea, Japan, Vietnam, and the Philippines. Landscape and climate The territory of China lies between latitudes 18° and 54° N, and longitudes 73° and 135° E. China&#x27;s landscapes vary significantly across its vast width. In the east, along the shores of the Yellow Sea and the East China Sea, there are extensive and densely populated alluvial plains, while on the edges of the Inner Mongolian plateau in the north, broad grasslands predominate. Southern China is dominated by hills and low mountain ranges, while the central-east hosts the deltas of China&#x27;s two major rivers, the Yellow River and the Yangtze River. Other major rivers include the Xi, Mekong, Brahmaputra and Amur. To the west sit major mountain ranges, most notably the Himalayas. High plateaus feature among the more arid landscapes of the north, such as the Taklamakan and the Gobi Desert. The world&#x27;s highest point, Mount
+বর্তমান ও নিকট অতীতের জাতিগুলির রীতিনীতি, চিন্তাভাবনা ও কাজকর্মের মধ্যে কী পার্থক্য আছে এবং কেনই বা এই পার্থক্য হয়, তা জাতিবিজ্ঞানে আলোচিত হয়। জাতিবিজ্ঞানীদের একাংশ জাতিবিবরণে আগ্রহী; একজন জাতিবিবরক কোন একটি সমাজে গিয়ে বছরখানেক বাস করেন, কথা বলেন এবং সেই সমাজের রীতিনীতি পর্যবেক্ষণ করেন। পরবর্তীতে তিনি সামাজিক দলটির একটি পূর্ণাঙ্গ জাতিগত বিবরণ প্রস্তুত করেন। আরেক ধরনের জাতিবিজ্ঞানীর নাম জাতি-ইতিহাসবিদ; | L&#x27;anthropologie s&#x27;organise autour de deux grands types de travaux étroitement liés : d&#x27;une part, les travaux d’ethnographie, qui sont des enquêtes et observations de terrain (empiriques) concernant dans les détails et de façon isolée les peuples, cultures et sociétés humaines, et dont les résultats sont le plus souvent publiés sous la forme de monographies ; et d&#x27;autre part, les travaux d’ethnologie, dans lesquels sont étudié les peuples, cultures et sociétés humaines de façon comparée et sur la base de recherches (théoriques) au sein des publications ethnographiques, et dont les résultats sont le plus souvent publiés sous forme d&#x27;essais. (WiKi) L’ethnographie est l’étape de collecte des données, l’ethnologie le stade des premières synthèses, l’anthropologie est la phase de généralisation théorique après comparaison L’anthropologie et l&#x27;ethnologie s’assignent comme tâche de penser l’autre. Nous avons 61 invités et aucun membre en ligne
 
-### test_query497 · negative_test_query497_00005 · PARTIAL
+### test_query180 · negative_test_query180_00000 · PARTIAL
 
-Windows 191388 / 679258 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 6822 passage 7
+Windows 187450 / 528422 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12079 passage 0
 
-Shanghai is largest city and major commercial port
+Three root afflictions ignorance attachment and aversion match
 
 Evaluation | Training
 ---|---
-রাজধানী এবং দেশের সাংস্কৃতিক, অর্থনৈতিক ও যোগাযোগ কেন্দ্র। ইয়াংছে নদীর কাছে অবস্থিত সাংহাই শহর সবচেয়ে জনবহুল শহর, বৃহত্তম শিল্প ও বাণিজ্য নগরী এবং চীনের প্রধান বন্দর। | Assistant: Shanghai is a sprawling metropolis and the largest city in China, known for its vibrant and fast-paced atmosphere. The city is famous for its iconic skyline, filled with towering skyscrapers like the Oriental Pearl Tower and Shanghai Tower. Shanghai is a global financial hub and an important center for trade and commerce, with a rich history as a major port city. Visitors to Shanghai can explore the historic waterfront area known as the Bund, which offers stunning views of the city&#x27;s modern architecture and the Huangpu River. Shanghai is also renowned for its diverse range of cuisine, from traditional Chinese dishes to international fare, making it a popular destination for food lovers.
+factors, all of them agree in identifying three primary afflictions that form the basis of all other factors that inhibit our ability to see things as they really are: ignorance, attachment, and aversion.&#124;group=n}} | The three poisons (Sanskrit: triviṣa; Tibetan: dug gsum) or the three unwholesome roots (Sanskrit: akuśala-mūla; Pāli: akusala-mūla), in Buddhism, refer to the three root kleshas of Moha (delusion, confusion), Raga (greed, sensual attachment), and Dvesha (aversion, ill will). These three poisons are considered to be three afflictions or character flaws innate in a being, the root of Taṇhā (craving), and thus in part the cause of Dukkha (suffering, pain, unsatisfactoriness) and rebirths. The three poisons are symbolically drawn at the center of Buddhist Bhavachakra artwork, with cock, snake and pig, representing greed, ill will and delusion respectively. Brief description In the Buddhist teachings, the three poisons (of ignorance, attachment, and aversion) are the primary causes that keep sentient beings trapped in samsara. These three poisons are said to be the root of all of the other kleshas. The three poisons
 
-### test_query497 · negative_test_query497_00006 · PARTIAL
+### test_query180 · negative_test_query180_00001 · SAME
 
-Windows 191389 / 460435 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4951 passage 7
+Windows 187451 / 528424 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 12079 passage 2
 
-Cold dry northern winds versus moist warm summer monsoon
+Same tradition labels and subtle moha avidya distinction
 
 Evaluation | Training
 ---|---
-চীনের বেশিরভাগ উত্তর নাতিশীতোষ্ণ অঞ্চলে অবস্থিত, যা স্বতন্ত্র ঋতু এবং একটি মহাদেশীয় মৌসুমী জলবায়ু দ্বারা চিহ্নিত। বছরের সেপ্টেম্বর থেকে এপ্রিল পর্যন্ত সাইবেরিয়া এবং মঙ্গোলীয় মালভূমি থেকে শুষ্ক ও ঠান্ডা বর্ষা বয়ে যায়, যার ফলে ঠান্ডা ও শুষ্ক শীত হয় এবং উত্তর ও দক্ষিণ চীনের তাপমাত্রার মধ্যে বড় পার্থক্য দেখা যায়। এপ্রিল থেকে সেপ্টেম্বর পর্যন্ত উষ্ণ এবং আর্দ্র বর্ষা সাগর থেকে পূর্ব ও দক্ষিণে প্রবাহিত | the Sino-Nepalese border. The country&#x27;s lowest point, and the world&#x27;s third-lowest, is the dried lake bed of Ayding Lake (−154m) in the Turpan Depression. China&#x27;s climate is mainly dominated by dry seasons and wet monsoons, which lead to pronounced temperature differences between winter and summer. In the winter, northern winds coming from high-latitude areas are cold and dry; in summer, southern winds from coastal areas at lower latitudes are warm and moist. The climate in China differs from region to region because of the country&#x27;s highly complex topography. A major environmental issue in China is the continued expansion of its deserts, particularly the Gobi Desert. Although barrier tree lines planted since the 1970s have reduced the frequency of sandstorms, prolonged drought and poor agricultural practices have resulted in dust storms plaguing northern China each spring, which then spread to other parts of east Asia, including Korea and Japan. China&#x27;s environmental watchdog, SEPA, stated in 2007 that China is losing a million acres (4,000 km²) per year to
+মহাযান বৌদ্ধ ধর্মে এই তিনটি ক্লেশকে একত্রে ত্রিবিষ এবং থেরবাদ বৌদ্ধ ধর্মে একে অকুশল মূল বলে উল্লেখ করা হয়েছে। মহাযান বৌদ্ধ ধর্মে অবিদ্যার একটি প্রকারভেদ হিসেবে মোহকে উল্লেখ করা হয়েছে। থেরবাদ বৌদ্ধ ধর্মে মোহ এবং অবিদ্যা সমার্থক শব্দ কিন্তু মোহ চৈতসিকের সঙ্গে সম্পর্কিত যেখানে অবিদ্যা নিদানের সঙ্গে সম্পর্কিত। | to as the three poisons (Skt. triviṣa; Tibetan: dug gsum) in the Mahayana tradition and as the three unwholesome roots (Pāli, akusala-mūla; Skt. akuśala-mūla ) in the Therevada tradition. The Sanskrit, Pali, and Tibetan terms for each of the three poisons are as follows: In the Mahayana tradition moha is identified as a subcategory of avidya. Whereas avidya is defined as a fundamental ignorance, moha is defined as delusion, confusion and incorrect beliefs. In the Theravada tradition, moha and avidya are equivalent terms, but they are used in different contexts; moha is used when referring to mental factors, and avidya is used when referring to the twelve links.
 
-### test_query498 · negative_test_query498_00001 · PARTIAL
+### test_query180 · negative_test_query180_00001 · PARTIAL
 
-Windows 191397 / 443854 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4071 passage 3
+Windows 187451 / 528423 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12079 passage 1
 
-Nonplanar definition and spherical and hyperbolic examples
+Mahayana and Theravada names for three roots match
 
 Evaluation | Training
 ---|---
-একটি অসামতলিক (নন-প্লানার) ত্রিভুজ হল একটি ত্রিভুজ যা একটি সমতলের উপর অবস্থান করে না। অ-ইউক্লিডীয় জ্যামিতিতে অসামতলিক ত্রিভুজের কিছু উদাহরণ হল গোলাকার জ্যামিতিতে গোলাকার ত্রিভুজ এবং পরাবৃত্তীয় (হাইপারবোলিক) জ্যামিতিতে পরাবৃত্তীয় (হাইপারবোলিক) ত্রিভুজ । | weights that would have to be put on the three vertices in order to balance the otherwise weightless triangle on the given point. Non-planar triangles A non-planar triangle is a triangle which is not contained in a (flat) plane. Some examples of non-planar triangles in non-Euclidean geometries are spherical triangles in spherical geometry and hyperbolic triangles in hyperbolic geometry. While the measures of the internal angles in planar triangles always sum to 180°, a hyperbolic triangle has measures of angles that sum to less than 180°, and a spherical triangle has measures of angles that sum to more than 180°. A hyperbolic triangle can be obtained by drawing on a negatively curved surface, such as a saddle surface, and a spherical triangle can be obtained by drawing on a positively curved surface such as a sphere. Thus, if one draws a giant triangle on the surface of the Earth, one will find that the sum of the measures of its angles is greater than 180°; in fact it will be between 180° and 540°. In particular it is possible to draw a triangle on a sphere such that the
+মহাযান বৌদ্ধ ধর্মে এই তিনটি ক্লেশকে একত্রে ত্রিবিষ এবং থেরবাদ বৌদ্ধ ধর্মে একে অকুশল মূল বলে উল্লেখ করা হয়েছে। মহাযান বৌদ্ধ ধর্মে অবিদ্যার একটি প্রকারভেদ হিসেবে মোহকে উল্লেখ করা হয়েছে। থেরবাদ বৌদ্ধ ধর্মে মোহ এবং অবিদ্যা সমার্থক শব্দ কিন্তু মোহ চৈতসিকের সঙ্গে সম্পর্কিত যেখানে অবিদ্যা নিদানের সঙ্গে সম্পর্কিত। | of ignorance, attachment, and aversion) are the primary causes that keep sentient beings trapped in samsara. These three poisons are said to be the root of all of the other kleshas. The three poisons are represented in the hub of the wheel of life as a pig, a bird, and a snake (representing ignorance, attachment, and aversion, respectively). As shown in the wheel of life (Sanskrit: bhavacakra), the three poisons lead to the creation of karma, which leads to rebirth in the six realms of samsara. Opposite wholesome qualities The three wholesome mental factors that are identified as the opposites of the three poisons are: &#42; amoha (non-delusion) or prajna (wisdom) &#42; alobha (non-attachment) or dāna (generosity) &#42; adveṣa (non-hatred) or mettā (loving-kindness) Buddhist path considers these essential for liberation. Sanskrit/Pali/Tibetan terms and translations The three kleshas of ignorance, attachment and aversion are referred to as the three poisons (Skt. triviṣa; Tibetan: dug gsum) in the Mahayana tradition and as the three unwholesome roots (Pāli, akusala-mūla; Sk
 
-### test_query498 · negative_test_query498_00002 · PARTIAL
+### test_query181 · negative_test_query181_00007 · PARTIAL
 
-Windows 191398 / 443855 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4071 passage 3
+Windows 187472 / 482974 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 2480 passage 12
 
-Spherical triangle angles sum above 180 degrees
+Prithviraj loses Second Battle of Tarain in 1192
 
 Evaluation | Training
 ---|---
-যদিও সামতলিক ত্রিভুজের অভ্যন্তরীণ কোণগুলির সমষ্টি সর্বদা ১৮০ ° হয়, একটি পরাবৃত্তীয় ত্রিভুজের কোণগুলির সমষ্টি ১৮০° এর কম হয় এবং একটি গোলাকার ত্রিভুজের কোণগুলির সমষ্টি ১৮০° এর বেশি হয়। একটি পরাবৃত্তীয় ত্রিভুজ একটি ঋণাত্মকভাবে ন্যুব্জ পৃষ্ঠের উপর অঙ্কন করে পাওয়া যায়, যেমন একটি স্যাডল পৃষ্ঠ, এবং একটি গোলকের মতো একটি ধনাত্মকভাবে ন্যুব্জ পৃষ্ঠে অঙ্কন করে একটি গোলাকার ত্রিভুজ পাওয়া যায়। এইরূপে, কেউ যদি | the sum of the measures of its angles is greater than 180°; in fact it will be between 180° and 540°. In particular it is possible to draw a triangle on a sphere such that the measure of each of its internal angles is equal to 90°, adding up to a total of 270°. Specifically, on a sphere the sum of the angles of a triangle is 180° × (1 + 4f), where f is the fraction of the sphere&#x27;s area which is enclosed by
+চৌহানরা ঐতিহাসিকভাবে এই অঞ্চলে একটি শক্তিশালী গোষ্ঠী ছিল যা বর্তমানে রাজস্থান নামে পরিচিত। খ্রিস্টীয় ৭ম শতাব্দী থেকে প্রায় ৪০০ বছর ধরে সম্ভারে তাদের শক্তি এই অঞ্চলের দক্ষিণ-পশ্চিমে গুহিলটদের শক্তি-ভিত্তির জন্য হুমকি ছিল, পাশাপাশি তাদের সহযোগী অগ্নিবংশী গোষ্ঠীর শক্তিও ছিল। ১১৯২ সালে তাদের নেতা পৃথ্বীরাজ চৌহান তরাইনের দ্বিতীয় যুদ্ধে পরাজিত হলে তারা একটি বিপর্যয়ের সম্মুখীন হয় কিন্তু এটি তাদের মৃত্যুর | 2nd Battle of Tarain Date 1192 Location near Thanesar Result Ghurid victory Territorial changes Mu&#x27;izz al - Din takes Bihar province Belligerents Ghurid Empire Chauhan Rajput Commanders and leaders Mu&#x27;izz al - Din Prithviraj Chauhan † Strength 120,000 300,000 (likely exaggeration) Casualties and losses Prithviraj Chauhan (executed)
 
-### test_query498 · negative_test_query498_00002 · PARTIAL
+### test_query183 · negative_test_query183_00004 · SAME
 
-Windows 191399 / 443855 · Qwen rank 2 · Bison SAME · `benchmark_chains/ctx_train2.jsonl` line 4071 passage 3
+Windows 187491 / 1489825 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 4798 passage 2
 
-Spherical sums exceed 180 and can reach 270
+Identical Frazer edition and Greek text availability
 
 Evaluation | Training
 ---|---
-জ পৃষ্ঠে অঙ্কন করে একটি গোলাকার ত্রিভুজ পাওয়া যায়। এইরূপে, কেউ যদি পৃথিবীর পৃষ্ঠে একটি অতিকায় ত্রিভুজ অঙ্কন করে, তবে কেউ দেখতে পাবে যে এর কোণগুলির সমষ্টি ১৮০° এর চেয়ে বেশি; প্রকৃতপক্ষে এটি ১৮০° এবং ৫৪০° এর মধ্যে হবে। বিশেষত একটি গোলকের উপর একটি ত্রিভুজ আঁকা সম্ভব যাতে এর প্রতিটি অভ্যন্তরীণ কোণের পরিমাপ ৯০° এর সমান হয়, যার সমষ্টি ২৭০° পর্যন্ত হতে পারে। | the sum of the measures of its angles is greater than 180°; in fact it will be between 180° and 540°. In particular it is possible to draw a triangle on a sphere such that the measure of each of its internal angles is equal to 90°, adding up to a total of 270°. Specifically, on a sphere the sum of the angles of a triangle is 180° × (1 + 4f), where f is the fraction of the sphere&#x27;s area which is enclosed by
+Pseudo-Apollodorus, The Library with an English Translation by Sir James George Frazer, F.B.A., F.R.S. in 2 Volumes, Cambridge, MA, Harvard University Press; London, William Heinemann Ltd. 1921. Online version at the Perseus Digital Library. Greek text available from the same website. | Apollodorus, The Library with an English Translation by Sir James George Frazer, F.B.A., F.R.S. in 2 Volumes, Cambridge, MA, Harvard University Press; London, William Heinemann Ltd. 1921. ISBN 0-674-99135-4. Online version at the Perseus Digital Library. Greek text available from the same website.
 
-### test_query498 · negative_test_query498_00002 · PARTIAL
+### test_query183 · negative_test_query183_00005 · PARTIAL
 
-Windows 191399 / 443863 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4071 passage 8
+Windows 187492 / 1480041 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 3530 passage 8
 
-Earth example yields triangle with three right angles
+Same Greenough edition with adjacent unrelated citation fragment
 
 Evaluation | Training
 ---|---
-জ পৃষ্ঠে অঙ্কন করে একটি গোলাকার ত্রিভুজ পাওয়া যায়। এইরূপে, কেউ যদি পৃথিবীর পৃষ্ঠে একটি অতিকায় ত্রিভুজ অঙ্কন করে, তবে কেউ দেখতে পাবে যে এর কোণগুলির সমষ্টি ১৮০° এর চেয়ে বেশি; প্রকৃতপক্ষে এটি ১৮০° এবং ৫৪০° এর মধ্যে হবে। বিশেষত একটি গোলকের উপর একটি ত্রিভুজ আঁকা সম্ভব যাতে এর প্রতিটি অভ্যন্তরীণ কোণের পরিমাপ ৯০° এর সমান হয়, যার সমষ্টি ২৭০° পর্যন্ত হতে পারে। | to a total of 270°. Specifically, on a sphere the sum of the angles of a triangle is 180° × (1 + 4f), where f is the fraction of the sphere&#x27;s area which is enclosed by the triangle. For example, suppose that we draw a triangle on the Earth&#x27;s surface with vertices at the North Pole, at a point on the equator at 0° longitude, and a point on the equator at 90° West longitude. The great circle line between the latter two points is the equator, and the great circle line between either of those points and the North Pole is a line of longitude; so there are right angles at the two points on the equator. Moreover, the angle at the North Pole is also 90° because the other two vertices differ by 90° of longitude. So the sum of the angles in this triangle is . The triangle encloses 1/4 of the northern hemisphere (90°/360° as viewed from the North Pole) and therefore 1/8 of the Earth&#x27;s surface, so in the formula ; thus the formula correctly gives the sum of the triangle&#x27;s angles as 270°. From the above angle sum formula we can also see that the Earth&#x27;s surface is locally flat: If
+Publius Vergilius Maro, Bucolics, Aeneid, and Georgics of Vergil. J. B. Greenough. Boston. Ginn &amp; Co. 1900. Online version at the Perseus Digital Library. | Co. 1910. Online version at the Perseus Digital Library. Publius Vergilius Maro, Bucolics, Aeneid, and Georgics. J. B. Greenough. Boston. Ginn &amp; Co. 1900. Latin text available at the Perseus Digital Library.
 
-### test_query498 · negative_test_query498_00003 · PARTIAL
+### test_query183 · negative_test_query183_00006 · PARTIAL
 
-Windows 191401 / 443863 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train2.jsonl` line 4071 passage 8
+Windows 187493 / 1489824 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4798 passage 1
 
-Same great circles, right angles and one-eighth area
+Same Williams Aeneid edition amid additional references
 
 Evaluation | Training
 ---|---
-ু দু&#x27;টির যে কোনো একটির এবং উত্তর মেরুর মধ্যবর্তী বৃহৎ বৃত্ত রেখাটি হল একটি দ্রাঘিমারেখা; তাই বিষুবরেখার দুটি বিন্দুতে সমকোণ রয়েছে। অধিকন্তু, উত্তর মেরুতে কোণটিও ৯০° কারণ অন্য দুটি শীর্ষবিন্দু ৯০° দ্রাঘিমাংশ দ্বারা পৃথক। সুতরাং এই ত্রিভুজের কোণগুলির সমষ্টি হল । ত্রিভুজটি উত্তর গোলার্ধের ১/৪ অংশ (৯০°/৩৬০° উত্তর মেরুর পরিপ্রেক্ষিতে) এবং তাই সমগ্র পৃথিবীপৃষ্ঠের ১/৮ ভাগ, তাই সূত্রে ; এইরূপে সূত্রটি সঠিকভাবেই | to a total of 270°. Specifically, on a sphere the sum of the angles of a triangle is 180° × (1 + 4f), where f is the fraction of the sphere&#x27;s area which is enclosed by the triangle. For example, suppose that we draw a triangle on the Earth&#x27;s surface with vertices at the North Pole, at a point on the equator at 0° longitude, and a point on the equator at 90° West longitude. The great circle line between the latter two points is the equator, and the great circle line between either of those points and the North Pole is a line of longitude; so there are right angles at the two points on the equator. Moreover, the angle at the North Pole is also 90° because the other two vertices differ by 90° of longitude. So the sum of the angles in this triangle is . The triangle encloses 1/4 of the northern hemisphere (90°/360° as viewed from the North Pole) and therefore 1/8 of the Earth&#x27;s surface, so in the formula ; thus the formula correctly gives the sum of the triangle&#x27;s angles as 270°. From the above angle sum formula we can also see that the Earth&#x27;s surface is locally flat: If
+Publius Vergilius Maro, Aeneid. Theodore C. Williams. trans. Boston. Houghton Mifflin Co. 1910. Online version at the Perseus Digital Library. | am Heinemann, Ltd. 1924. . Online version at the Perseus Digital Library. Homer, Homeri Opera in five volumes. Oxford, Oxford University Press. 1920. . Greek text available at the Perseus Digital Library. Publius Vergilius Maro, Aeneid. Theodore C. Williams. trans. Boston. Houghton Mifflin Co. 1910. Online version at the Perseus Digital Library. Publius Vergilius Maro, Bucolics, Aeneid, and Georgics. J. B. Greenough. Boston. Ginn &amp; Co. 1900. Latin text available at the Perseus Digital Library.
 
-### test_query498 · negative_test_query498_00003 · PARTIAL
+### test_query183 · negative_test_query183_00007 · PARTIAL
 
-Windows 191402 / 443864 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4071 passage 8
+Windows 187494 / 1480041 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 3530 passage 8
 
-Spherical formula gives 270-degree example total
+Same Greenough publication and Perseus Latin text
 
 Evaluation | Training
 ---|---
-ই সমগ্র পৃথিবীপৃষ্ঠের ১/৮ ভাগ, তাই সূত্রে ; এইরূপে সূত্রটি সঠিকভাবেই ত্রিভুজের কোণগুলির সমষ্টি ২৭০° প্রদান করে। | ormula ; thus the formula correctly gives the sum of the triangle&#x27;s angles as 270°. From the above angle sum formula we can also see that the Earth&#x27;s surface is locally flat: If we draw an arbitrarily small triangle in the neighborhood of one point on the Earth&#x27;s surface, the fraction f of the Earth&#x27;s surface which is enclosed by the triangle will be arbitrarily close to zero. In this case the angle sum
+Publius Vergilius Maro, Bucolics, Aeneid, and Georgics. J. B. Greenough. Boston. Ginn &amp; Co. 1900. Latin text available at the Perseus Digital Library. | Co. 1910. Online version at the Perseus Digital Library. Publius Vergilius Maro, Bucolics, Aeneid, and Georgics. J. B. Greenough. Boston. Ginn &amp; Co. 1900. Latin text available at the Perseus Digital Library.
 
-### test_query498 · negative_test_query498_00004 · PARTIAL
+### test_query184 · negative_test_query184_00006 · PARTIAL
 
-Windows 191403 / 443871 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4071 passage 12
+Windows 187501 / 1191109 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 10682 passage 12
 
-Rectangular convenience versus triangular structural strength
+Ukrainian guided tours and relatively low radiation risk
 
 Evaluation | Training
 ---|---
-আয়তক্ষেত্র অট্টালিকার জন্য সাধারণ জ্যামিতিক আকার এবং সবচেয়ে জনপ্রিয় হয়েছে কারণ আকারটি স্তূপাকারে রাখা যায় এবং সংগঠিত করা সহজ; একটি মানদন্ড হিসাবে, আয়তাকার আকৃতির অট্টালিকার ভিতরে খাপ খাওয়ানোর জন্য আসবাবপত্র এবং দৃঢ়সংলগ্ন আসবাব (ফিক্সচার) উদ্ভাবন করা সহজ। কিন্তু ত্রিভুজ, ধারণাগতভাবে ব্যবহার করা আরও কঠিন হলেও প্রচুর শক্তি প্রদান করে। যেহেতু কম্পিউটার প্রযুক্তি স্থপতিদের সৃজনশীল নতুন অট্টালিকা | is locally flat: If we draw an arbitrarily small triangle in the neighborhood of one point on the Earth&#x27;s surface, the fraction f of the Earth&#x27;s surface which is enclosed by the triangle will be arbitrarily close to zero. In this case the angle sum formula simplifies to 180°, which we know is what Euclidean geometry tells us for triangles on a flat surface. Triangles in construction Rectangles have been the most popular and common geometric form for buildings since the shape is easy to stack and organize; as a standard, it is easy to design furniture and fixtures to fit inside rectangularly shaped buildings. But triangles, while more difficult to use conceptually, provide a great deal of strength. As computer technology helps architects design creative new buildings, triangular shapes are becoming increasingly prevalent as parts of buildings and as the primary shape for some types of skyscrapers as well as building materials. In Tokyo in 1989, architects had wondered whether it was possible to build a 500-story tower to provide affordable office space for this densely packed
+প্রাকৃতিক উদ্বেগ হল প্রিপিয়াত এবং তার চারপাশ ঘুরে দেখা নিরাপদ কিনা। জোন অব এলিয়েনেশন পরিদর্শন করা তুলনামূলকভাবে নিরাপদ হিসেবে বিবেচিত হয় এবং বেশকয়েকটি ইউক্রেনিয় সংস্থা এই অঞ্চলে গাইডেড ট্যুর সরবরাহ করে থাকে। শহরের মধ্যে বেশিরভাগ জায়গায়, বিকিরণের মাত্রা প্রতি ঘন্টায় 1 μSv (এক মাইক্রোসিভার্ট) এর সমপরিমাণ ডোজ অতিক্রম করে না। | Les deux évènements ont été abondamment couverts par les médias internationaux, ce qui a sans doute apaisé les craintes de ceux qui hésitaient à se rendre à Tchernobyl, estime-t-il, assurant que ces voyages ne représentent aucun danger. &quot;Une journée de séjour dans la zone équivaut à deux heures de vol au-dessus de l&#x27;Océan atlantique en terme de dose de radiation absorbée&quot;, affirme M. Khartchenko. Joel Alvaretto, un étudiant argentin, avoue lui, avoir &quot;un peu peur&quot; des radiations. On dit &quot;qu&#x27;on peut voir les effets des radiations beaucoup d&#x27;années plus tard, mais je ne sais pas&quot;, ajoute-il. &quot;La Nature plus forte que les humains&quot; En quittant Tchernobyl, tout le monde est obligé de passer des contrôles de radiation. Un grand dosimètre dans lequel on se tient debout, affiche &quot;propre&quot; pour M. Alvaretto, tout comme pour les autres membres de son groupe. Plusieurs agences de voyages ukrainiennes offrent des excursions à Tchernobyl, d&#x27;une durée d&#x27;un à sept jours, et dont le prix varient entre 25 et 650 euros. Au programme: visite de la nouvelle chape recouvrant le
 
-### test_query498 · negative_test_query498_00004 · PARTIAL
+### test_query185 · negative_test_query185_00003 · PARTIAL
 
-Windows 191404 / 443872 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4071 passage 12
+Windows 187509 / 1578974 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 17997 passage 2
 
-Tokyo 500-storey affordable office proposal in 1989
+Cizlakite quartz monzogabbro occurs in Pohorje
 
 Evaluation | Training
 ---|---
-করে। যেহেতু কম্পিউটার প্রযুক্তি স্থপতিদের সৃজনশীল নতুন অট্টালিকা উদ্ভাবন করতে সাহায্য করে, তাই ত্রিভুজাকার গঠনগুলি অট্টালিকার অংশ হিসাবে এবং কিছু ধরণের আকাশচুম্বী ভবনের সাথে নির্মাণ সামগ্রীর প্রাথমিক আকৃতি হিসাবে ক্রমবর্ধমানভাবে প্রচলিত হয়ে উঠছে। ১৯৮৯ সালে টোকিওতে, স্থপতিরা ভেবেছিলেন যে এই ঘনবসতিপূর্ণ শহরের জন্য সাশ্রয়ী মূল্যের দপ্তরের স্থান সরবরাহ করার জন্য ৫০০-তলা মিনার (টাওয়ার) তৈরি করা সম্ভব কি না, | well as building materials. In Tokyo in 1989, architects had wondered whether it was possible to build a 500-story tower to provide affordable office space for this densely packed city, but with the danger to buildings from earthquakes, architects considered that a triangular shape would have been necessary if such a building was ever to have been built (it hasn&#x27;t by 2011). In New York City, as Broadway crisscrosses major avenues, the resulting blocks are cut like triangles, and buildings have been built on these shapes; one such building is the triangularly shaped Flatiron Building which real estate people admit has a &quot;warren of awkward spaces
+&#x27;কোয়ার্টজ গ্যাব্রো&#x27; বা মঞ্জোগ্যাব্রো&#x27;র উপস্থিতিও দেখা যায়, যেমন- উত্তর-পূর্ব স্লোভেনিয়ার পোহরিয়াতে (Pohorje) প্রাপ্ত সিয্‌লাকিতে (cizlakite)। এগুলো সম্ভবত সিলিকা দ্বারা অতিপৃক্ত ম্যাগমা হতে জাত। এসেক্সাইট (Essexite) দ্বারা ওইসব গ্যাব্রোকে বোঝায় যেগুলোর গঠনকারী ম্যাগমায় সিলিকা অসম্পৃক্ত অবস্থায় ছিল; ফলস্বরূপ আনুষঙ্গিক খনিজ হিসেবে কোয়ার্টজ গঠিত না হয়ে, নেফিলিন, ক্যানক্রিনাইট, সোডালাইট- এর মত ফেল্ডসপ্যাথয়েড-জাতীয় | Near the village of Cezlak lies probably the only known deposit of cizlakite (quartz monzogabbro; a green plutonic rock). The southern parts of Pohorje are known for white marble, which was quarried in Roman times.
 
-### test_query498 · negative_test_query498_00004 · PARTIAL
+### test_query186 · negative_test_query186_00006 · PARTIAL
 
-Windows 191405 / 443871 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4071 passage 12
+Windows 187525 / 1584661 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 18975 passage 4
 
-Tokyo architects considered 500-floor affordable office tower
+Abdallah al-Mahdi founded the Ismaili Fatimid Caliphate
 
 Evaluation | Training
 ---|---
-ের স্থান সরবরাহ করার জন্য ৫০০-তলা মিনার (টাওয়ার) তৈরি করা সম্ভব কি না, কিন্তু ভূমিকম্পের কারণে ভবনগুলির বিপদের জন্য, স্থপতিরা মনে করেছিলেন যে যদি এমন একটি ভবন নির্মাণ করতে হয় তবে ত্রিভুজাকার গঠনের প্রয়োজন। | is locally flat: If we draw an arbitrarily small triangle in the neighborhood of one point on the Earth&#x27;s surface, the fraction f of the Earth&#x27;s surface which is enclosed by the triangle will be arbitrarily close to zero. In this case the angle sum formula simplifies to 180°, which we know is what Euclidean geometry tells us for triangles on a flat surface. Triangles in construction Rectangles have been the most popular and common geometric form for buildings since the shape is easy to stack and organize; as a standard, it is easy to design furniture and fixtures to fit inside rectangularly shaped buildings. But triangles, while more difficult to use conceptually, provide a great deal of strength. As computer technology helps architects design creative new buildings, triangular shapes are becoming increasingly prevalent as parts of buildings and as the primary shape for some types of skyscrapers as well as building materials. In Tokyo in 1989, architects had wondered whether it was possible to build a 500-story tower to provide affordable office space for this densely packed
+ক্তিত্ব যিনি বিচারের দিনের আগে পৃথিবীতে আবির্ভূত হবেন এবং পৃথিবীকে অন্যায়, অবিচার ও অত্যাচার থেকে মুক্তি দেবেন)। কারমাত এবং তার শ্যালক এর বিরোধিতা করেন এবং প্রকাশ্যে সালামিয়ীদের সাথে সম্পর্ক ছিন্ন করেন; আবদানকে হত্যা করা হলে তিনি আত্মগোপন করেন এবং পরবর্তীতে অনুতপ্ত হন। কারমাট নতুন ইমাম আবদুল্লাহ আল-মাহদি বিল্লাহ (873-934) এর একজন ধর্মপ্রচারক হয়ে ওঠেন, যিনি 909 সালে উত্তর আফ্রিকায় ফাতেমীয় খিলাফত প্রতিষ্ঠা | The Fatimids rulers were Arab in origin, starting with its founder the Isma&#x27;ili Shia Caliph Abdallah al-Mahdi Billah. The caliphate&#x27;s establishment was accomplished with Kutama Berbers from Little Kabylia, who converted to the Fatimid cause early and made up its original military forces.
 
-### test_query498 · negative_test_query498_00006 · PARTIAL
+### test_query186 · negative_test_query186_00006 · PARTIAL
 
-Windows 191408 / 1188849 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 10407 passage 8
+Windows 187524 / 1584667 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 18975 passage 11
 
-Triangulation prevents rectangular frame deformation
+Ismaili movement centered on advent of messianic figure
 
 Evaluation | Training
 ---|---
-ত্রিভুজগুলি মজবুত; কিন্তু একটি আয়তক্ষেত্রের একটি বিন্দুতে চাপ থেকে সামান্তরিকে ভেঙে পড়তে পারে, ত্রিভুজের একটি সহজাত শক্তি থাকে যা পার্শ্বীয় চাপের থেকে কাঠামোকে রক্ষা করে। একটি ত্রিভুজ তার গঠন পরিবর্তন করে না যতক্ষণ না এর বাহুগুলি বেঁকে বা প্রসারিত হয়ে বা ভেঙে যায় বা এর সংযোগস্থলগুলি ভেঙে না যায়; সারাংশে, তিনটি বাহুর প্রত্যেকটি অন্য দুটি বাহুকে অবলম্বন প্রদান করে। একটি আয়তক্ষেত্র, অপরপক্ষে, | os mecanismos sometidos al desgaste, que requiere un mantenimiento y, en el caso de no ser este correcto, puede fallar o descomponerse. En cambio los otros sistemas descriptos son totalmente estáticos, los exime de toda clase de mantenimiento y asegura su funcionamiento permanente. TRANQUERA Los modelos de tranqueras son muchos. Las variaciones de los modelos se corresponden con las de los tamaños, pero siempre dentro de una lógica estructura de tablas o varillas de hierro que siguen las líneas de la estática, impidiendo la deformación del rectángulo. Al rectángulo se lo debe descomponer en triángulos por ser esta la única figura geométrica que por sus propiedades es indeformable. En cuanto al material con que se debe construir una tranquera responderá necesariamente a los esfuerzos a los que esta sometida y podrá ser
+899 সালে সালামিয়াহতে নেতৃত্বের পরিবর্তন আন্দোলনে বিভক্ত হয়ে পড়ে। সংখ্যালঘু ইসমাইলীরা, যাদের নেতা সালামিয়া কেন্দ্রের নিয়ন্ত্রণ নিয়েছিলেন, তারা তাদের শিক্ষা ঘোষণা করতে শুরু করেছিলেন - যে ইমাম মুহাম্মাদ মারা গেছেন, এবং সালামিয়ার নতুন নেতা (আব্দুল্লাহ আল-মাহদি বিল্লাহ) আসলে তাঁরই বংশধর। লুকিয়ে ছিলেন এবং মাহদি ছিলেন (একজন মেসিআনিক ব্যক্তিত্ব যিনি বিচারের দিনের আগে পৃথিবীতে আবির্ভূত হবেন এবং পৃথিবীকে | The Fatimid dynasty came to power as the leaders of Isma&#x27;ilism, a revolutionary Shi&#x27;a movement &quot;which was at the same time political and religious, philosophical and social&quot;, and which originally proclaimed nothing less than the arrival of an Islamic messiah. The origins of that movement, and of the dynasty itself, are obscure prior to the late ninth century.
 
-### test_query498 · negative_test_query498_00006 · PARTIAL
+### test_query189 · negative_test_query189_00000 · PARTIAL
 
-Windows 191409 / 443871 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4071 passage 12
+Windows 187546 / 1427306 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 45601 passage 10
 
-Triangular shapes increasingly used in architecture and building materials
+MacPaint launch bundle and graphic interoperability; price differs
 
 Evaluation | Training
 ---|---
-টি অন্য দুটি বাহুকে অবলম্বন প্রদান করে। একটি আয়তক্ষেত্র, অপরপক্ষে, কাঠামোগতভাবে তার সংযোগস্থলগুলির শক্তির উপর বেশি নির্ভরশীল। কিছু উদ্ভাবনী নকশাকার আয়তাকার নয় বরং ত্রিভুজাকার গঠন দিয়ে ইট তৈরির প্রস্তাব করেছেন, যা তিনটি মাত্রায় সংযুক্ত করা যেতে পারে। এটি সম্ভাব্য যে, স্থাপত্যে জটিলতা বৃদ্ধির সাথে সাথে নতুন উপায়ে ত্রিভুজগুলি ক্রমবর্ধমানভাবে ব্যবহৃত হবে। এটা মাথায় রাখা গুরুত্বপূর্ণ যে ত্রিভুজগুলি | is locally flat: If we draw an arbitrarily small triangle in the neighborhood of one point on the Earth&#x27;s surface, the fraction f of the Earth&#x27;s surface which is enclosed by the triangle will be arbitrarily close to zero. In this case the angle sum formula simplifies to 180°, which we know is what Euclidean geometry tells us for triangles on a flat surface. Triangles in construction Rectangles have been the most popular and common geometric form for buildings since the shape is easy to stack and organize; as a standard, it is easy to design furniture and fixtures to fit inside rectangularly shaped buildings. But triangles, while more difficult to use conceptually, provide a great deal of strength. As computer technology helps architects design creative new buildings, triangular shapes are becoming increasingly prevalent as parts of buildings and as the primary shape for some types of skyscrapers as well as building materials. In Tokyo in 1989, architects had wondered whether it was possible to build a 500-story tower to provide affordable office space for this densely packed
+ম্যাকপেইন্ট একটি বিটম্যাপ ভিত্তিক ছবি আঁকার সফটওয়্যার যা অ্যাপল কম্পিউটার দ্বারা বানানো এবং ২৪ শে জানুয়ারী, ১৯৮৪ সালে ম্যাকিনটশের আদি ব্যক্তিগত কম্পিউটার এর সাথে অবমুক্ত করা হয়। এটি ১৬৫ ইউএস ডলার আলাদা মূল্যে তারই একটি অংশ ম্যাকরাইট ওয়ার্ড প্রসেসর এর সাথে বিক্রি করা হত । ম্যাকপেইন্ট উল্লেখযোগ্য কারণ এটি গ্রাফিক তৈরী করতে পারত যা অন্যান্য অ্যাপ্লিকেশন ব্যবহার করতে পারত। মাউস এবং ক্লিপবোর্ড ও কুইকড্র | MacPaint is a raster graphics editor developed by Apple Computer and released with the original Macintosh personal computer on January 24, 1984. It was sold separately for US$195 with its word processing counterpart, MacWrite. MacPaint was notable because it could generate graphics that could be used by other applications. It taught consumers what a graphics-based system could do by using the mouse, the clipboard, and QuickDraw picture language. Pictures could be cut from MacPaint and pasted into MacWrite documents.
 
-### test_query499 · negative_test_query499_00001 · PARTIAL
+### test_query189 · negative_test_query189_00000 · PARTIAL
 
-Windows 191417 / 472718 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5688 passage 3
+Windows 187547 / 1427306 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 45601 passage 10
 
-Persian was Timur&#x27;s primary administrative and literary language
+QuickDraw clipboard and MacWrite pasting explicitly overlap
 
 Evaluation | Training
 ---|---
-চলিত ছিল। মধ্য এশিয়ার তৃণপ্রধান বৃক্ষহীন প্রান্তরে চেঙ্গিস খানের পৃষ্ঠপোষকতায় এরা এক রাজনৈতিক সংগঠনে পরিনত হয়েছিল। এদের প্রধান ভাষা ফার্সি ছিল, তাজিক ভাষা এদের মাতৃভাষা ছিল(ফার্সি)। সমস্ত শিক্ষিত এবং শহুরে মানুষের ভাষাও ছিল ফার্সি। তৈমুর লঙ্গের সরকারি রাজভাষাও ফার্সিই ছিল এবং তার প্রশাসন, ইতিহাস,কবিতা ,সংস্কৃতি এই ভাষার মাধ্যমেই প্রকাশ পেয়েছিল। কিন্তু তৈমুর লঙ্গের পরিবার বাড়িতে চাঘাতাই ভাষায় কথা | Timur, Nader Shah conquered most of Caucasia, Persia, and Central Asia along with also sacking Delhi. Timur&#x27;s short-lived empire also melded the Turko-Persian tradition in Transoxiana, and in most of the territories which he incorporated into his fiefdom, Persian became the primary language of administration and literary culture (diwan), regardless of ethnicity. In addition, during his reign, some contributions to Turkic literature were penned, with Turkic cultural influence expanding and flourishing as a result. A literary form of Chagatai Turkic came into use alongside Persian as both a cultural and an official language. Tamerlane virtually exterminated the Church of the East, also known to Westerners as the Nestorian church, which had previously been a major branch of Christianity but afterwards was largely confined to certain parts of Iraq. Timur became a relatively popular figure in Europe for centuries after his death, mainly because of his victory over the Ottoman Sultan Bayezid. The Ottoman armies were at the time invading Eastern Europe and Timur was ironically seen
+ান্য অ্যাপ্লিকেশন ব্যবহার করতে পারত। মাউস এবং ক্লিপবোর্ড ও কুইকড্র ছবিভাষা ব্যবহার করে ছবি ম্যাকপেইন্ট থেকে কাট করে ম্যাকরাইট এর ডকুমেন্টে পেস্ট করা যেত । ছবিগুলোকে ম্যাকপেইন্ট থেকে কাট করে রেসএডিট এর মাধ্যমে যেকোন অ্যাপ্লিকেশনের রিসোর্স ফোর্ক এ পেস্ট করা যেত যা অ্যাপ্লিকেশন কে আন্তর্জাতিক করে তুলত। | MacPaint is a raster graphics editor developed by Apple Computer and released with the original Macintosh personal computer on January 24, 1984. It was sold separately for US$195 with its word processing counterpart, MacWrite. MacPaint was notable because it could generate graphics that could be used by other applications. It taught consumers what a graphics-based system could do by using the mouse, the clipboard, and QuickDraw picture language. Pictures could be cut from MacPaint and pasted into MacWrite documents.
 
-### test_query5 · negative_test_query5_00000 · PARTIAL
+### test_query189 · negative_test_query189_00001 · PARTIAL
 
-Windows 185310 / 1588191 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 19590 passage 11
+Windows 187548 / 1427300 · Qwen rank 1 · Bison SAME · `rerank_set/ctx_rrfull.jsonl` line 45601 passage 3
 
-Zu Chongzhi&#x27;s exact pi bounds and long-standing record
+Atkinson MacSketch Lisa roots, Claris and final release
 
 Evaluation | Training
 ---|---
-৯৬ বাহু বিশিষ্ট বহুভূজ একে তিনি দেখালেন ২২৩/৭১&lt; π &lt; ২২/৭ এই দুই-এর গড় নিয়ে পাই-এর একটি মান পাওয়া গেল ৩.১৪১৯। পরবর্তী শতকগুলোতে ভারত ও চীনে বেশ কাজ হয়েছ। মোটামুটি ৪৮০ সালে চীনা গণিতজ্ঞ জু চোঙ্গজি পাই‌ এর আসন্ন মান বের করলেন ৩৫৫/১১৩ এবং প্রমাণ করলেন ৩.১৪১৫৯২৬ &lt; π &lt; ৩.১৪১৫৯২৭, যা কিনা পরবর্তী ৯০০ বছর পর্যন্ত সবচেয়ে সঠিক হিসাবে বিবেচিত হয়েছে। | Zu Chongzhi (; 429–500 AD), courtesy name Wenyuan (), was a Chinese astronomer, mathematician, politician, inventor, and writer during the Liu Song and Southern Qi dynasties. He was most notable for calculating pi as between 3.1415926 and 3.1415927, a record in accuracy which would not be surpassed for over 800 years.
+মূল ম্যাকপেইন্ট এর বিকাশ সাধন হয়েছিল বিল আটকিনসনের দ্বারা যিনি অ্যাপলের মূল ম্যাকিনটশের উন্নয়নকারী দলের একজন সদস্য ছিলেন । প্রথমদিকের ম্যাকপেইন্ট এর সংস্করঙুলোকে ম্যাকস্কেচ ডাকা হত যা তার নামের মূল লিসাস্কেচের নাম ধরে রেখেছিল । এটি পরে বিকাশ লাভ করে ক্লেরিস এর দ্বারা, যা অ্যাপলের সহায়ক সফটওয়্যার এবং ১৯৮৭ সালে গঠিত হয়েছিল। ম্যাকপেইন্টের সর্বশেষ সংস্করণ হচ্ছে ১৯৮৮ সালে মুক্তি পাওয়া সংস্করণ ২.০। এরপর | The original MacPaint was developed by Bill Atkinson, a member of Apple&#x27;s original Macintosh development team. Early development versions of MacPaint were called MacSketch, still retaining part of the name of its roots, LisaSketch. It was later developed by Claris, the software subsidiary of Apple which was formed in 1987. The last version of MacPaint was version 2.0, released in 1988. It was discontinued by Claris in 1998 because of diminishing sales.
 
-### test_query50 · negative_test_query50_00000 · PARTIAL
+### test_query189 · negative_test_query189_00001 · PARTIAL
 
-Windows 185877 / 992241 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3924 passage 3
+Windows 187549 / 1427300 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 45601 passage 3
 
-Aloe juice claimed to maintain healthy weight
+Final 1988 version and 1998 discontinuation due sales
 
 Evaluation | Training
 ---|---
-ওজন কমাতে অ্যালোভেরা জুস বেশ কার্যকরী। ক্রনিক প্রদাহের কারণে শরীরে মেদ জমে। অ্যালোভেরা জুসের অ্যান্টি ইনফ্লামেনটরি উপাদান এই প্রদাহ রোধ করে ওজন হ্রাস করে থাকে। পুষ্টিবিদগণ এই সকল কারণে ডায়েট লিস্টে অ্যালোভেরা জুস রাখার পরামর্শ দিয়ে থাকেন। | iele substancji spożywczych, które mogą powodować zmęczenie i wyczerpanie, które możesz zwalczyć pijąc sok z aloesu. Regularnie spożywany sok z aloesu pomaga również w zwiększeniu poziomu energii i pomaga utrzymać zdrową masę ciała. 4. Leczy chorobę dziąseł
+টের সর্বশেষ সংস্করণ হচ্ছে ১৯৮৮ সালে মুক্তি পাওয়া সংস্করণ ২.০। এরপর ১৯৯৮ সালে একদম কম বিক্রির জন্য ক্লেরিস এটিকে বাদ দিয়ে দেন । | The original MacPaint was developed by Bill Atkinson, a member of Apple&#x27;s original Macintosh development team. Early development versions of MacPaint were called MacSketch, still retaining part of the name of its roots, LisaSketch. It was later developed by Claris, the software subsidiary of Apple which was formed in 1987. The last version of MacPaint was version 2.0, released in 1988. It was discontinued by Claris in 1998 because of diminishing sales.
 
-### test_query500 · negative_test_query500_00002 · PARTIAL
+### test_query189 · negative_test_query189_00002 · PARTIAL
 
-Windows 191433 / 1398098 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 35115 passage 0
+Windows 187550 / 1427300 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 45601 passage 3
 
-Andorra has French president and Urgell bishop as co-princes
+Original developer Atkinson from Macintosh development team
 
 Evaluation | Training
 ---|---
-প্রায় ৭০০ বছর ধরে আন্দোর্‌রা ফ্রান্সের নেতা ও উত্তর-পশ্চিম স্পেনের উর্গেল অঞ্চলের বিশপ একত্রে শাসন করতেন। তাদেরকে একত্রে &quot;আন্দোর্‌রার যুবরাজগণ&quot; উল্লেখ করা হত। ১৯৩৩ সালে আন্দোর্‌রাবাসী স্বাধীন গণতান্ত্রিক এলাকা তাদের প্রথম সংবিধান পাশ করে। বর্তমানে ফ্রান্সের প্রেসিডেন্ট ও উর্গেলের বিশপ দেশটির কেবল নামেই শাসক। | Andorra, officially the Principality of Andorra, is a sovereign landlocked country and microstate on the Iberian Peninsula, in the eastern Pyrenees, bordered by France to the north and Spain to the south. Believed to have been created by Charlemagne, Andorra was ruled by the count of Urgell until 988, when it was transferred to the Roman Catholic Diocese of Urgell. The present principality was formed by a charter in 1278. It is currently headed by two co-princes: the bishop of Urgell in Catalonia, Spain and the president of France. Its capital and largest city is Andorra la Vella.
+ম্যাকপেইন্ট লিখেন বিল আটকিনসন, যিনি অ্যাপলের মূল ম্যাকিনটশের উন্নয়নকারী দলের একজন সদস্য ছিলেন । মূল ম্যাকপেইন্ট পাসক্যাল কম্পিউটার কোডের ৫৮০৪ লাইন দ্বারা গঠিত হয়েছিল এবং সমৃদ্ধ হয়েছিল ৬৮০০০ অ্যাসেম্বলী ল্যাঙ্গুয়েজ এর ২৭৩৮ লাইন দ্বারা । ম্যাকপেইন্ট এর ইউজার ইন্টারফেসের নকশা করেন সুসান কেয়ার যিনিও অ্যাপলের ম্যাকিনটশের দলের একজন সদস্য ছিলেন । কেয়ার ম্যাকপেইন্ট মুক্তির আগের এর বেটা পরীক্ষাও করেন । | The original MacPaint was developed by Bill Atkinson, a member of Apple&#x27;s original Macintosh development team. Early development versions of MacPaint were called MacSketch, still retaining part of the name of its roots, LisaSketch. It was later developed by Claris, the software subsidiary of Apple which was formed in 1987. The last version of MacPaint was version 2.0, released in 1988. It was discontinued by Claris in 1998 because of diminishing sales.

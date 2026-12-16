@@ -2,1502 +2,1502 @@
 
 [Review summary](README.md)
 
-### test_query55 · negative_test_query55_00000 · DIFFERENT
+### test_query268 · negative_test_query268_00003 · PARTIAL
 
-Windows 185960 / 1528143 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 10118 passage 14
+Windows 188474 / 557264 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13949 passage 2
 
-Hindustan rather than Hindu with separate historical usage
+Divine pharaohs identified with Horus and Osiris
 
 Evaluation | Training
 ---|---
-হিন্দু শব্দটি একটি প্রতিশব্দ যা ইন্দো-আর্য এবং সংস্কৃত শব্দ সিন্ধু থেকে উদ্ভূত । যার অর্থ &quot;জলের একটি বৃহৎ অংশ&quot; । এটি সিন্ধু নদীর নাম হিসাবে ব্যবহৃত হতো এবং এর উপনদীগুলিকেও উল্লেখ করা হত। প্রকৃত শব্দ &#x27;হিন্দু&#x27; প্রথম দেখা যায়, গ্যাভিন ফ্লাড বলেন, &quot; সিন্ধু (সংস্কৃত: সিন্ধু )&quot; নদীর ওপারে বসবাসকারী লোকদের জন্য একটি ফার্সি ভৌগোলিক পরিভাষা হিসাবে । গেবিন ফ্লাডের মতে, &quot;আসল পরিভাষা হিন্দু প্রথম দেওয়া হয় ফার্সি ভৌগোলিক | Hindūstān () is the Persian-language name for India, broadly referring to the Indian subcontinent. Also shortly known as Hind, it is the Iranic cognate of the Indic word Sindh, and originally referred to the tract of land on the left bank of the lower Indus River. Later, the term referred to the Indo-Gangetic plain, and became the classical name of the region in the Hindustani language, and it finally referred to the entire subcontinent since the early modern period. Since the Partition of India in 1947, Hindustan continues to be used to the present day as a historic name for the Republic of India.
+প্রাচীন মিশরীয় ফেরাউনদের ঐশ্বরিক মূর্তি হিসেবে দেখা হত এবং দেবতা হোরাসের সমতুল্য জ্ঞান করা হত এবং মৃত্যুর পরে দেবতা ওসিরিসের সমতুল্য মনে করা হতো। তবে তিনি মিশরীয় প্যানথিয়নের অন্যান্য দেবদেবীদের সমতুল্য বিবেচিত হতেন না। ফেরাউনকে দেবতা এবং সাধারণ মানুষের মাঝে মধ্যস্থতার দায়িত্ব পালন করতেন। | and this form may instead hark back to the earliest, limbless depictions of deities. Among the inanimate objects representing deities are disk-like emblems for the sun and the moon. Some objects associated with a specific god, like the shield and crossed bows representing Neith (R24) or the emblem of Min (R22), symbolized the cults of those deities in Predynastic times. In many of these cases, the nature of the original object is mysterious. Interactions with humans Relationship with the pharaoh In official writings, pharaohs are said to be divine, and they are constantly depicted in the company of the deities of the pantheon. Each pharaoh and his predecessors were considered the successors of the gods who had ruled Egypt in mythic prehistory. Living kings were equated with Horus and called the &quot;son&quot; of many deities, particularly Osiris and Ra; deceased kings were equated with these elder gods. Pharaohs had their own mortuary temples where rituals were performed for them during their lives and after their deaths. But few pharaohs were worshipped as gods long after their
 
-### test_query55 · negative_test_query55_00000 · PARTIAL
+### test_query268 · negative_test_query268_00003 · PARTIAL
 
-Windows 185961 / 539940 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12809 passage 6
+Windows 188474 / 1588511 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 19647 passage 9
 
-Flood identifies historical Persian term for beyond Indus
+Pharaoh embodies Horus alive, Osiris after death
 
 Evaluation | Training
 ---|---
-বিন ফ্লাডের মতে, &quot;আসল পরিভাষা হিন্দু প্রথম দেওয়া হয় ফার্সি ভৌগোলিক পরিভাষা থেকে যা দ্বারা সিন্ধু নদীর পাশে বসবাসকারী লোকেদের বোঝানো হত। শব্দটি দিয়ে তখন ভৌগোলিক অবস্থান বোঝানো হত এবং এর দ্বারা কোন ধর্মকে বোঝানো হত না। খ্রিষ্টীয় চতুর্দশ শতাব্দীতে আরব, পারসিক ও আফগানরা উক্ত অঞ্চলের অধিবাসীদের প্রথম &quot;হিন্দু&quot; নামে অভিহিত করে। মধ্যযুগীয় ভারতের ঐতিহাসিক বিবরণীগুলি থেকে দেশীয় রাষ্ট্রব্যবস্থার বর্ণনায় হিন্দু | s. The actual term first occurs, states Gavin Flood, as &quot;a Persian geographical term for the people who lived beyond the river Indus (Sanskrit: Sindhu)&quot;, more specifically in the 6th-century BCE inscription of Darius I. The Punjab region, called Sapta Sindhava in the Vedas, is called Hapta Hindu in Zend Avesta. The 6th-century BCE inscription of Darius I mentions the province of Hi[n]dush, referring to northwestern India
+প্রাচীন মিশরীয় ফেরাউনদের ঐশ্বরিক মূর্তি হিসেবে দেখা হত এবং দেবতা হোরাসের সমতুল্য জ্ঞান করা হত এবং মৃত্যুর পরে দেবতা ওসিরিসের সমতুল্য মনে করা হতো। তবে তিনি মিশরীয় প্যানথিয়নের অন্যান্য দেবদেবীদের সমতুল্য বিবেচিত হতেন না। ফেরাউনকে দেবতা এবং সাধারণ মানুষের মাঝে মধ্যস্থতার দায়িত্ব পালন করতেন। | The earliest recorded form of Horus is the tutelary deity of Nekhen in Upper Egypt, who is the first known national god, specifically related to the ruling pharaoh who in time came to be regarded as a manifestation of Horus in life and Osiris in death. The most commonly encountered family relationship describes Horus as the son of Isis and Osiris, and he plays a key role in the Osiris myth as Osiris&#x27;s heir and the rival to Set, the murderer and brother of Osiris. In another tradition, Hathor is regarded as his mother and sometimes as his wife.
 
-### test_query55 · negative_test_query55_00000 · DIFFERENT
+### test_query268 · negative_test_query268_00004 · PARTIAL
 
-Windows 185960 / 410464 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2413 passage 13
+Windows 188475 / 433191 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 2748 passage 0
 
-India etymology shares Sindhu root but different headword
+Ancient Israel governed by judges before monarchy
 
 Evaluation | Training
 ---|---
-হিন্দু শব্দটি একটি প্রতিশব্দ যা ইন্দো-আর্য এবং সংস্কৃত শব্দ সিন্ধু থেকে উদ্ভূত । যার অর্থ &quot;জলের একটি বৃহৎ অংশ&quot; । এটি সিন্ধু নদীর নাম হিসাবে ব্যবহৃত হতো এবং এর উপনদীগুলিকেও উল্লেখ করা হত। প্রকৃত শব্দ &#x27;হিন্দু&#x27; প্রথম দেখা যায়, গ্যাভিন ফ্লাড বলেন, &quot; সিন্ধু (সংস্কৃত: সিন্ধু )&quot; নদীর ওপারে বসবাসকারী লোকদের জন্য একটি ফার্সি ভৌগোলিক পরিভাষা হিসাবে । গেবিন ফ্লাডের মতে, &quot;আসল পরিভাষা হিন্দু প্রথম দেওয়া হয় ফার্সি ভৌগোলিক | ethnic society. It is also home to a diversity of wildlife in a variety of protected habitats. Etymology The name India is derived from Indus, which originates from the Old Persian word Sindhi. The latter term stems from the Sanskrit word Sindhu, which was the historical local appellation for the Indus River. The ancient Greeks referred to the Indians as Indoi (Ινδοί), which translates as &quot;The people of the Indus&quot;. The geographical term Bharat (,), which is recognised by the Constitution of India as an official name for the country, is used by many Indian languages in its variations. It is a modernisation of the historical name Bharatavarsha, which gained increasing currency from the mid-19th century onwards as a native name of India. Scholars believe it to be named after the Vedic tribe of Bharatas in the second millennium B.C.E. It is also traditionally associated with the rule of the legendary emperor Bharata. Gaṇarājya (literally, people&#x27;s State) is the Sanskrit/Hindi term for &quot;republic&quot; dating back to the ancient times. Hindustan is an ancient Persian name for
+প্রথমদিকে ইসরায়েল ছিল ক্রিটর্কি (মোজেস বা নবী মূসা কর্তৃক প্রবর্তিত ব্যবস্থা), যেখানে রাজতন্ত্র প্রতিষ্ঠার আগে বিচারকরা শাসন করতেন। বিচারকদের ইয়াহ্‌ওয়েহ বা যেহোভার প্রতিনিধি মনে করা হতো। | Kritarchy is a system of rule by judges (Hebrew: שופטים‎ , &quot;shoftim&quot;) in the tribal confederacy of ancient Israel during the period of time described in the Book of Judges, following Joshua&#x27;s conquest of Canaan and prior to the united monarchy under Saul.
 
-### test_query55 · negative_test_query55_00000 · DIFFERENT
+### test_query268 · negative_test_query268_00007 · PARTIAL
 
-Windows 185961 / 1528143 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 10118 passage 14
+Windows 188478 / 389777 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 627 passage 11
 
-Different word and distinct usage chronology
+Dalai Lama unifies Gelug Tibet with Güshi Khan
 
 Evaluation | Training
 ---|---
-বিন ফ্লাডের মতে, &quot;আসল পরিভাষা হিন্দু প্রথম দেওয়া হয় ফার্সি ভৌগোলিক পরিভাষা থেকে যা দ্বারা সিন্ধু নদীর পাশে বসবাসকারী লোকেদের বোঝানো হত। শব্দটি দিয়ে তখন ভৌগোলিক অবস্থান বোঝানো হত এবং এর দ্বারা কোন ধর্মকে বোঝানো হত না। খ্রিষ্টীয় চতুর্দশ শতাব্দীতে আরব, পারসিক ও আফগানরা উক্ত অঞ্চলের অধিবাসীদের প্রথম &quot;হিন্দু&quot; নামে অভিহিত করে। মধ্যযুগীয় ভারতের ঐতিহাসিক বিবরণীগুলি থেকে দেশীয় রাষ্ট্রব্যবস্থার বর্ণনায় হিন্দু | Hindūstān () is the Persian-language name for India, broadly referring to the Indian subcontinent. Also shortly known as Hind, it is the Iranic cognate of the Indic word Sindh, and originally referred to the tract of land on the left bank of the lower Indus River. Later, the term referred to the Indo-Gangetic plain, and became the classical name of the region in the Hindustani language, and it finally referred to the entire subcontinent since the early modern period. Since the Partition of India in 1947, Hindustan continues to be used to the present day as a historic name for the Republic of India.
+বৌদ্ধ তিব্বতে একীভূত ধর্মীয় শাসন শুরু হয়েছিল ১৬৩২ সালে, যখন পঞ্চম দালাই লামা গেকুগ স্কুলের প্রধান হিসেবে তাঁর অফিসের চারদিকে রাজনৈতিক শক্তি ও কেন্দ্র নিয়ন্ত্রণকে সুসংহত করার জন্য মঙ্গোল গুশরি খানের সামরিক শক্তির সঙ্গে জোটবদ্ধ হয়েছিলেন। এ প্রক্রিয়া সরকারের দ্বৈত ব্যবস্থা হিসেবে পরিচিত। ১৬৪২ এর আগে, বিশেষ কিছু মঠ এবং সন্ন্যাসীরা তিব্বত জুড়ে যথেষ্ট ক্ষমতা অর্জন করেছিল, তবে সম্পূর্ণ নিয়ন্ত্রণের নেয়ার | The 5th Dalai Lama is known for unifying the Tibetan heartland under the control of the Gelug school of Tibetan Buddhism, after defeating the rival Kagyu and Jonang sects and the secular ruler, the Tsangpa prince, in a prolonged civil war. His efforts were successful in part because of aid from Güshi Khan, the Oirat leader of the Khoshut Khanate. With Güshi Khan as a largely uninvolved overlord, the 5th Dalai Lama and his intimates established a civil administration which is referred to by historians as the Lhasa state. This Tibetan regime or government is also referred to as the Ganden Phodrang.
 
-### test_query55 · negative_test_query55_00005 · PARTIAL
+### test_query269 · negative_test_query269_00000 · PARTIAL
 
-Windows 185970 / 410449 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2413 passage 5
+Windows 188481 / 497494 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 7295 passage 8
 
-Indian religious and political traditions spread across Southeast Asia
+Propellant exhaust creates opposite reaction thrust
 
 Evaluation | Training
 ---|---
-প্রাচীনকালে, হিন্দু রাজ্যের উত্থান ঘটে এবং দক্ষিণ-পূর্ব এশিয়া, বিশেষ করে থাইল্যান্ড , নেপাল , বার্মা , মালয়েশিয়া , ইন্দোনেশিয়া , কম্বোডিয়া , লাওস , ফিলিপাইন এবং ভিয়েতনাম জুড়ে হিন্দু ধর্ম ও ঐতিহ্য ছড়িয়ে পড়ে। | s began to appear everywhere as India underwent another urbanisation. By the 8th and 9th centuries, the effects were felt in South-East Asia, as South Indian culture and political systems were exported to lands that became part of modern-day Myanmar, Thailand, Laos, Cambodia, Vietnam, Philippines, Malaysia, and Java. Indian merchants, scholars, and sometimes armies were involved in this transmission; South-East Asians took the initiative as well, with many sojourning in Indian seminaries and translating Buddhist and Hindu texts into their languages. After the 10th century, Muslim Central Asian nom
+রকেট এ রকেট ইঞ্জিনের অগ্রভাগের দহন কক্ষ থেকে নির্গত নিষ্কাশন গ্যাস এর ভরবেগের পরিবর্তন সময়-হারের সাথে ত্বরান্বিত হয়। এতে একই মাত্রায় বিপরীত দিকে ধাক্কা বল সৃষ্টি হয় এবং তাতেই রকেটের অগ্রগমন ঘটে। এটিই রকেটের নিষ্কাশন বেগ যা রকেটের ভরকে সময়-হারে বহিষ্কার করে বা গাণিতিক ভাষায়: | A rocket engine is a type of jet engine that uses only stored rocket propellant mass for forming its high-speed propulsive jet. Rocket engines are reaction engines, obtaining thrust in accordance with Newton&#x27;s third law. Most rocket engines are internal combustion engines, although non-combusting forms (such as cold gas thrusters) also exist. Vehicles propelled by rocket engines are commonly called rockets. Since they need no external material to form their jet, rocket engines can perform in a vacuum and thus can be used to propel spacecraft and ballistic missiles.
 
-### test_query55 · negative_test_query55_00005 · PARTIAL
+### test_query27 · negative_test_query27_00000 · PARTIAL
 
-Windows 185970 / 535980 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12561 passage 15
+Windows 185570 / 497038 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 7233 passage 1
 
-Indian traditions influence Thailand and Southeast Asia
+Aryabhata encodes numbers using consonant-vowel Sanskrit syllables
 
 Evaluation | Training
 ---|---
-প্রাচীনকালে, হিন্দু রাজ্যের উত্থান ঘটে এবং দক্ষিণ-পূর্ব এশিয়া, বিশেষ করে থাইল্যান্ড , নেপাল , বার্মা , মালয়েশিয়া , ইন্দোনেশিয়া , কম্বোডিয়া , লাওস , ফিলিপাইন এবং ভিয়েতনাম জুড়ে হিন্দু ধর্ম ও ঐতিহ্য ছড়িয়ে পড়ে। | Mae Hong Son. Similar to other regions in Southeast Asia, Thailand was heavily influenced by the culture and religions of India, starting with the Kingdom of Funan around the 1st century CE to the Khmer Empire. Thailand in its earliest days was under the rule
+আর্যভট্ট ধ্বনিসংক্রান্ত সংখ্যার স্বরলিপির একটি সিস্টেম তৈরি করেছিলেন যেখানে সংখ্যাগুলিকে ব্যঞ্জনবর্ণ-স্বরবর্ণের মনোসিলেবল দ্বারা উপস্থাপন করা হয়েছিল। পরবর্তী ভাষ্যকার যেমন ব্রহ্মগুপ্ত তার কাজকে গণিতা (&quot;গণিত&quot;), কালক্রিয়া (&quot;সময়ের গণনা&quot;) এবং গোলাপদা (&quot;গোলাকার জ্যোতির্বিদ্যা&quot;) এ ভাগ করেছেন । তাঁর বিশুদ্ধ গণিত আলোচনা করে যেমন বর্গ এবং ঘনমূলের নির্ণয় , জ্যামিতিক পরিসংখ্যানগুলি তাদের বৈশিষ্ট্য এবং পরিমাপ সহ , | The Āryabhaṭa numeration is a system of numerals based on Sanskrit phonemes. It was introduced in the early 6th century in India by Āryabhaṭa, in the first chapter titled &quot;Gītika Padam&quot; of his &quot;Aryabhatiya&quot;. It attributes a numerical value to each syllable of the form consonant+vowel possible in Sanskrit phonology, from &quot;ka &quot; = 1 up to &quot;hau &quot; = 10.
 
-### test_query55 · negative_test_query55_00006 · PARTIAL
+### test_query27 · negative_test_query27_00003 · PARTIAL
 
-Windows 185972 / 539937 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12809 passage 1
+Windows 185577 / 497037 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 7233 passage 0
 
-Timur and Mughal persecution with Akbar exception
+Aryabhata was early classical scholar with both named works
 
 Evaluation | Training
 ---|---
-শ শতাব্দীর ইসলামী সেনাবাহিনীর আক্রমণের নেতৃত্বে। তৈমুর এবং দিল্লি সালতানাত এবং মুঘল সাম্রাজ্যের বিভিন্ন সুন্নি ইসলামি শাসক। আকবরের মতো মাঝেমধ্যে ব্যতিক্রম ছিল যিনি হিন্দুদের উপর অত্যাচার বন্ধ করেছিলেন কিন্তু তবুও মাঝে মাঝে গুরুতর নিপীড়ন যেমন আওরঙ্গজেবের অধীনে যারা মন্দির ধ্বংস করেছিল । অমুসলিমদের জোরপূর্বক ইসলামে ধর্মান্তরিত করেছিল এবং হোলির মতো হিন্দু উৎসব উদযাপন নিষিদ্ধ করেছিল । | army invasion led by Timur, and various Sunni Islamic rulers of the Delhi Sultanate and Mughal Empire. There were occasional exceptions such as Akbar who stopped the persecution of Hindus, and occasional severe persecution such as under Aurangzeb who destroyed temples and banned the celebration of Hindu festivals such as Holi and Diwali. Other recorded persecution of Hindus include those under the reign of 18th century Tipu Sultan in south India, and during the colonial era. In the modern era, religious persecution of Hindus have been reported outside India. Hindu nationalism Christophe Jaffrelot states that modern Hindu nationalism was born in Maharashtra, in the 1920s, as a reaction to the Islamic Khilafat Movement wherein Indian Muslims championed and took the cause of the Turkish Ottoman sultan as the Caliph of all Muslims, at the end of the World War I.Gail Minault (1982), The Khilafat Movement: Religious Symbolism and Political Mobilization in India, Columbia University Press, ISBN 978-0231050722, pages 1-11 and Preface section Hindus viewed this development as
+প্রাচীন ভারতীয় গণিতের ইতিহাসে আর্যভট্টের হাত ধরেই ক্লাসিকাল যুগ (কিংবা স্বর্ণযুগ) শুরু হয়। গণিত এবং জ্যোতির্বিদ্যা সংক্রান্ত আর্যভট্টের বিভিন্ন কাজ মূলত দুটি গ্রন্থে সংকলিত হয়েছে বলে জানা গেছে। এর মাঝে ‘আর্যভট্টীয়’ একটি, যেটি উদ্ধার করা গিয়েছে। এটি রচিত চার খণ্ডে, মোট ১১৮টি স্তোত্রে। অন্য যে কাজটি সম্পর্কে জানা যায় সেটি হল ‘আর্য-সিদ্ধান্ত’। আর্য-সিদ্ধান্তের কোন পাণ্ডুলিপি খুঁজে পাওয়া যায়নি, তবে | Aryabhata (IAST: Āryabhaṭa ) or Aryabhata I (476–550 CE) was the first of the major mathematician-astronomers from the classical age of Indian mathematics and Indian astronomy. His works include the &quot;Āryabhaṭīya&quot; (499 CE, when he was 23 years old) and the &quot;Arya-siddhanta&quot;.
 
-### test_query55 · negative_test_query55_00006 · PARTIAL
+### test_query27 · negative_test_query27_00003 · PARTIAL
 
-Windows 185972 / 428701 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 1671 passage 2
+Windows 185577 / 1555901 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 14280 passage 10
 
-Akbar tolerates Hindus; Aurangzeb destroys temples
+Aryabhatiya&#x27;s four sections in early classical astronomy
 
 Evaluation | Training
 ---|---
-শ শতাব্দীর ইসলামী সেনাবাহিনীর আক্রমণের নেতৃত্বে। তৈমুর এবং দিল্লি সালতানাত এবং মুঘল সাম্রাজ্যের বিভিন্ন সুন্নি ইসলামি শাসক। আকবরের মতো মাঝেমধ্যে ব্যতিক্রম ছিল যিনি হিন্দুদের উপর অত্যাচার বন্ধ করেছিলেন কিন্তু তবুও মাঝে মাঝে গুরুতর নিপীড়ন যেমন আওরঙ্গজেবের অধীনে যারা মন্দির ধ্বংস করেছিল । অমুসলিমদের জোরপূর্বক ইসলামে ধর্মান্তরিত করেছিল এবং হোলির মতো হিন্দু উৎসব উদযাপন নিষিদ্ধ করেছিল । | The Mughals were perhaps the richest single dynasty to have ever existed. During the Mughal era, the dominant political forces consisted of the Mughal Empire and its tributaries and, later on, the rising successor states – including the Maratha Empire – which fought an increasingly weak Mughal dynasty. The Mughals, while often employing brutal tactics to subjugate their empire, had a policy of integration with Indian culture, which is what made them successful where the short-lived Sultanates of Delhi had failed. This period marked vast social change in the subcontinent as the Hindu majority were ruled over by the Mughal emperors, most of whom showed religious tolerance, liberally patronising Hindu culture. The famous emperor Akbar, who was the grandson of Babar, tried to establish a good relationship with the Hindus. However, later emperors such as Aurangazeb tried to establish complete Muslim dominance, and as a result several historical temples were destroyed during this period and taxes imposed on non-Muslims. Akbar declared &quot;Amari&quot; or non-killing of animals in the holy days
+প্রাচীন ভারতীয় গণিতের ইতিহাসে আর্যভট্টের হাত ধরেই ক্লাসিকাল যুগ (কিংবা স্বর্ণযুগ) শুরু হয়। গণিত এবং জ্যোতির্বিদ্যা সংক্রান্ত আর্যভট্টের বিভিন্ন কাজ মূলত দুটি গ্রন্থে সংকলিত হয়েছে বলে জানা গেছে। এর মাঝে ‘আর্যভট্টীয়’ একটি, যেটি উদ্ধার করা গিয়েছে। এটি রচিত চার খণ্ডে, মোট ১১৮টি স্তোত্রে। অন্য যে কাজটি সম্পর্কে জানা যায় সেটি হল ‘আর্য-সিদ্ধান্ত’। আর্য-সিদ্ধান্তের কোন পাণ্ডুলিপি খুঁজে পাওয়া যায়নি, তবে | Indian astronomy flowered in the 5th–6th century, with Aryabhata, whose work, Aryabhatiya, represented the pinnacle of astronomical knowledge at the time. The Aryabhatiya is composed of four sections, covering topics such as units of time, methods for determining the positions of planets, the cause of day and night, and several other cosmological concepts. Later the Indian astronomy significantly influenced Muslim astronomy, Chinese astronomy, European astronomy, and others. Other astronomers of the classical era who further elaborated on Aryabhata&#x27;s work include Brahmagupta, Varahamihira and Lalla.
 
-### test_query553 · negative_test_query553_00005 · PARTIAL
+### test_query27 · negative_test_query27_00004 · PARTIAL
 
-Windows 192006 / 1620576 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 25105 passage 10
+Windows 185579 / 497038 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 7233 passage 1
 
-Isfahan prospered as Safavid Persian capital
+Aryabhata&#x27;s numeral system uses consonant-vowel syllables
 
 Evaluation | Training
 ---|---
-কিন্তু সাফাভিদ শাসকেরা পুনরায় এসফাহনের স্বর্ণযুগ ফিরিয়ে আনেন। ষোড়শ শতকে সাফাভিদ শাসক মহান শাহ আব্বাস (১৫৮৭-১৬২৯)-এর সময়কালে এসফাহন পুনরায় পারস্যের রাজধানীতে পরিণত হয়। এ সময়কালে এসফাহন সমৃদ্ধির শীর্ষে পৌঁছে যায়। এসফাহনের পার্ক, পাঠাগার, মসজিদ, স্থাপনা ইউরোপীয়দের অবাক করে দেয়। এসময় এসফাহনে ১৬৩টি মসজিদ , ৪৮টি ধর্মীয় শিক্ষা প্রতিষ্ঠান, ১৮০১টি দোকান এবং ২৬৩টি হাম্মামখানা নির্মিত হয়। | During the 17th and 18th centuries, Isfahan province enjoyed high standards of prosperity as it became the capital of Safavid Persia. While the city of Sepahan (Esfahan) was their seat of monarchical, Kashan was their place of vacation and leisure.
+আর্যভট্টের কাজে দশমিক সংখ্যা পদ্ধতির পূর্ণ ব্যবহার পাওয়া যায়। আর্যভট্ট অবশ্য তার কাজে প্রচলিত ব্রাহ্মী লিপি ব্যবহার করেননি। পদবাচ্যের আকারে গ্রন্থ রচনা করায় সংখ্যা উপস্থাপনের একটি নিজস্ব পদ্ধতি তৈরি করেছিলেন তিনি। সেখানে সংখ্যাকে শব্দের আকারে উপস্থাপন করা হত। ব্যঞ্জনবর্ণগুলোকে তিনি ব্যবহার করতেন বিভিন্ন অঙ্ক হিসেবে আর স্বরবর্ণগুলোর সাহায্যে বুঝিয়ে দিতেন যে কোন অঙ্কটি কোন অবস্থানে রয়েছে। সে দিক | The Āryabhaṭa numeration is a system of numerals based on Sanskrit phonemes. It was introduced in the early 6th century in India by Āryabhaṭa, in the first chapter titled &quot;Gītika Padam&quot; of his &quot;Aryabhatiya&quot;. It attributes a numerical value to each syllable of the form consonant+vowel possible in Sanskrit phonology, from &quot;ka &quot; = 1 up to &quot;hau &quot; = 10.
 
-### test_query553 · negative_test_query553_00005 · PARTIAL
+### test_query271 · negative_test_query271_00003 · DIFFERENT
 
-Windows 192006 / 951314 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 1663 passage 13
+Windows 188507 / 1176843 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 9013 passage 6
 
-Abbas restored Isfahan as capital with notable architecture
+Generic ocular risk list without astigmatism attribution
 
 Evaluation | Training
 ---|---
-কিন্তু সাফাভিদ শাসকেরা পুনরায় এসফাহনের স্বর্ণযুগ ফিরিয়ে আনেন। ষোড়শ শতকে সাফাভিদ শাসক মহান শাহ আব্বাস (১৫৮৭-১৬২৯)-এর সময়কালে এসফাহন পুনরায় পারস্যের রাজধানীতে পরিণত হয়। এ সময়কালে এসফাহন সমৃদ্ধির শীর্ষে পৌঁছে যায়। এসফাহনের পার্ক, পাঠাগার, মসজিদ, স্থাপনা ইউরোপীয়দের অবাক করে দেয়। এসময় এসফাহনে ১৬৩টি মসজিদ , ৪৮টি ধর্মীয় শিক্ষা প্রতিষ্ঠান, ১৮০১টি দোকান এবং ২৬৩টি হাম্মামখানা নির্মিত হয়। | Isfahan is located at the intersection of the two principal routes that traverse Iran, north–south and east–west. Isfahan flourished between the 9th and 18th centuries. Under the Safavid dynasty, Isfahan became the capital of Persia, for the second time in its history, under Shah Abbas the Great. The city retains much of its history. It is famous for its Perso–Islamic architecture, grand boulevards, covered bridges, palaces, tiled mosques, and minarets. Isfahan also has many historical buildings, monuments, paintings, and artifacts. The fame of Isfahan led to the Persian proverb Esfahān nesf-e-jahān ast (Isfahan is half (of) the world). Naqsh-e Jahan Square in Isfahan is one of the largest city squares in the world, and UNESCO has designated it a World Heritage Site.
+বিষমদৃষ্টির প্রকৃত কারণটি স্পষ্ট নয়, তবে বংশীয় সংশ্লিষ্টতা আছে বলে মনে করা হয়। চোখে আঘাত বা চোখের অস্ত্রোপচারের কারণেও হতে পারে। একটি বিরল রোগ কেরাটোকোনাস থেকে বিষমদৃষ্টি হতে পারে যেখানে অচ্ছোদপটল বা কর্নিয়া পাতলা ও মোচাকৃতির হয়ে যায়। | e pressure - Family history - Heritage – African-American, Hispanic, Asian - Medical conditions such as diabetes mellitus, hypertension, poor circulation, sleep apnea - Past eye injuries - Thin central cornea - Farsightedness or nearsightedness - Pre-existing thinning of the optic nerve
 
-### test_query553 · negative_test_query553_00006 · PARTIAL
+### test_query271 · negative_test_query271_00004 · PARTIAL
 
-Windows 192007 / 951303 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 1663 passage 1
+Windows 188508 / 1428729 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 46181 passage 5
 
-Isfahan ranks third largest among Iranian cities
+Astigmatism glasses, contact lenses and surgery risks
 
 Evaluation | Training
 ---|---
-বর্তমানে এসফাহন ইরানের তৃতীয় বৃহত্তম নগরী। শহরটি জায়নামাজ, শতরঞ্জি ও গালিচা, বস্ত্র, ইস্পাত এবং বিবিধ হস্তশিল্পের জন্য বিখ্যাত। এখানে পারমাণবিক জ্বালানি উৎপাদনের চুল্লী রয়েছে। ইউরেনিয়ামকে এখানে ইউরেনিয়াম হেক্সাফ্লুরাইডে পরিণত করা হয় । | Isfahan ( ; also rendered as Ispahan) is a major city in the Central District of the Isfahan Province of Iran. It is located south of Tehran and is the capital of Isfahan Province. The city has a population of approximately 2,220,000, making it the third-largest city in Iran, after Tehran and Mashhad, and the second-largest metropolitan area.
+বিষমদৃষ্টি চশমা, কন্ট্যাক্ট লেন্স ব্যবহার ও রিফ্র‍্যাক্টিভ সার্জারি করে ভালো করা যায়। চশমা সবচেয়ে সহজ ও নিরাপদ, তবে কন্ট্যাক্ট বা স্পর্শ লেন্সের একটি সুবিধা হলো এটি চোখের সাথে সাথে ঘুরে এবং প্রশস্ততর দৃষ্টিক্ষেত্র প্রদান করে। শল্যচিকিৎসা করলে স্থায়ীভাবে চশমা বা লেন্স ব্যবহারের দরকার পড়ে না, তবে অন্যান্য শল্যচিকিৎসার মতো জটিলতার ঝুঁকি রয়েছে। | Zdecydowana większość ludzi boryka się dzisiaj z problemami wzroku różnego rodzaju, krótkowzrocznością, dalekowzrocznością, często jest to astygmatyzm czy daltonizm. Na szczęście dzisiaj medycyna zna doskonałe rozwiązania dla tych wszystkich problemów – począwszy od możliwości noszenia okularów, przez soczewki kontaktowe, aż po operacje laserowej korekty wzroku. Ta ostatnia jest jednak czasem ryzykowna i nie każdego na nią stać, jednak tańszym i mało uciążliwym sposobem radzenia sobie z wadami wzroku będą również same soczewki kontaktowe. Dlaczego warto wybierać soczewki? Nowoczesne soczewki kontaktowe doskonale dbają o nasz wzrok, zapewniając nie tylko komfort noszenia oraz patrzenia, ale przede wszystkim dając możliwość korygowania wady wzroku podczas codziennego ich stosowania. Dzięki nowoczesnym technologiom, w jakich są tworzone, zapewniają odpowiednie dotlenienie oka, a także gwarantują, że białko nie zacznie żółknąć. Niektóre z nich dają również efekt noszenia okularów progresywnych, zapewniając dobre widzenie
 
-### test_query554 · negative_test_query554_00000 · SAME
+### test_query274 · negative_test_query274_00004 · PARTIAL
 
-Windows 192009 / 850185 · Qwen rank 1 · Bison SAME · `final_mix/train/ctx_mhtrain2.jsonl` line 13109 passage 5
+Windows 188551 / 601406 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17044 passage 11
 
-No sperm, infertility, treatments and prevalence figures match
+Self-knowledge and release from rebirth as moksha
 
 Evaluation | Training
 ---|---
-অ্যাজোস্পার্মিয়া হল চিকিৎসা বিজ্ঞানের ভাষায় এমন একটি রোগ যে অবস্থায় একজন পুরুষের বীর্যে কোন শুক্রাণু থাকে না। এটি বন্ধ্যাত্বের সাথে সম্পর্কিত। অনেকগুলি ক্ষেত্রে রোগটি চিকিৎসার জন্য অনুকূল অবস্থায় থাকতে পারে, সে সকল ক্ষেত্রে বীর্যে পুনরায় শুক্রানু আনা যায়। মোট পুরুষ জনসংখ্যার মধ্যে, অ্যাজোস্পার্মিয়ায় প্রায় ১% উক্ত রোগ হয়। এবং কানাডায় পুরুষ বন্ধ্যাত্বের ক্ষেত্রে এ হার ২০% পর্যন্ত দেখা গেছে। | Azoospermia is the medical condition of a man whose semen contains no sperm. It is associated with infertility, but many forms are amenable to medical treatment. In humans, azoospermia affects about 1% of the male population and may be seen in up to 20% of male infertility situations.
+আত্ম-উপলব্ধিকে মোক্ষ, পুনর্জন্ম থেকে মুক্তির প্রবেশদ্বার হিসেবে বিবেচনা করা হয়। যখন কুন্ডলিনী শক্তি মাথার মুকুটে সহস্রার চক্রের মধ্য দিয়ে ছিদ্র করে তখন এই অবস্থাটি প্রাপ্ত হয়। আত্মের উপলব্ধি, পরশিব, যা প্রতিটি আত্মার নিয়তি বলে বিবেচিত, ত্যাগ, স্থির ধ্যান এবং ভবিষ্যত কর্মের অঙ্কুরোদগম প্রতিরোধের মাধ্যমে অর্জনযোগ্য (&quot;কর্মফলের বীজ ভাজা&quot; শব্দটি প্রায়ই ব্যবহৃত হয়)। | life, or a person&#x27;s future lives. This cycle of birth, life, death and rebirth is called samsara. Libration from samsara through moksha is believed to ensure lasting happiness and peace. Hindu scriptures teach that the future is both a function of current human effort derived from free will and past human actions that set the circumstances. Moksha The ultimate goal of life, referred to as moksha, nirvana or samadhi, is understood in several different ways: as the realization of one&#x27;s union with God; as the realization of one&#x27;s eternal relationship with God; realization of the unity of all existence; perfect unselfishness and knowledge of the Self; as the attainment of perfect mental peace; and as detachment from worldly desires. Such realization liberates one from samsara, thereby ending the cycle of rebirth, sorrow and suffering. Due to belief in the indestructibility of the soul, death is deemed insignificant with respect to the cosmic self. The meaning of moksha differs among the various Hindu schools of thought. For example, Advaita Vedanta holds that after attaining
 
-### test_query554 · negative_test_query554_00003 · PARTIAL
+### test_query274 · negative_test_query274_00005 · PARTIAL
 
-Windows 192014 / 1592568 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 20321 passage 2
+Windows 188552 / 601407 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17044 passage 11
 
-Primary gonadal failure reduces FSH response, elevates gonadotropins
+Advaita moksha realizes self as Brahman
 
 Evaluation | Training
 ---|---
-এই পরিস্থিতিতে অন্ডকোষগুলি অস্বাভাবিক, অ্যাট্রোফিক বা অনুপস্থিত থাকে এবং শুক্রাণু উৎপাদন অনুপস্থিতির কারনে মারাত্মকভাবে ব্যহত হয়। এফএইচএস গ্রহণকারী ধাপটি ব্যাহত হওয়ায় (এফএসএইচে প্রতিক্রিয়া প্রতিরোধের অভাব) এফএসএইচ স্তরগুলি অনেক বেড়ে যাওয়ার (হাইপারগোনাডোট্রপিক) প্রবণতা রয়েছে। এই অবস্থাটি অ্যাজোস্পার্মিয়াতে আক্রান্ত মোট পুরুষদের ৪৯-৯৩% পুরুষদের মধ্যে দেখা যায়। টেস্টিকুলার ব্যর্থতার ফলে | Hypergonadotropic hypogonadism (HH), also known as primary or peripheral/gonadal hypogonadism or primary gonadal failure, is a condition which is characterized by hypogonadism which is due to an impaired response of the gonads to the gonadotropins, follicle-stimulating hormone (FSH) and luteinizing hormone (LH), and in turn a lack of sex steroid production. As compensation and the lack of negative feedback, gonadotropin levels are elevated. Individuals with HH have an intact and functioning hypothalamus and pituitary glands (of the hypothalamic-pituitary-gonadal (HPA) axis) so they are still able to produce FSH and LH. HH may present as either congenital or acquired, but the majority of cases are of the former nature. HH can be treated with hormone replacement therapy.
+আত্মা হল অদ্বৈত বেদান্তের প্রথম নীতি, ব্রহ্মের ধারণা সহ, আত্মা হচ্ছে বোধগম্য ব্যক্তিগত বিশেষ এবং ব্রহ্ম হচ্ছে অনুমানকৃত সীমাহীন সার্বজনীন, উভয় সমার্থক ও বিনিময়যোগ্য। অদ্বৈতে সোটেরিওলজিকাল লক্ষ্য হল আত্ম-জ্ঞান এবং আত্মা ও ব্রহ্মের পরিচয় সম্বন্ধে সম্পূর্ণ উপলব্ধি করা। আত্মা ও ব্রহ্ম সম্পর্কে সঠিক জ্ঞান সমস্ত দ্বৈতবাদী প্রবণতার বিলুপ্তি এবং মুক্তির দিকে নিয়ে যায়। আত্মা হিসাবে প্রকৃত পরিচয় উপলব্ধি করার | insignificant with respect to the cosmic self. The meaning of moksha differs among the various Hindu schools of thought. For example, Advaita Vedanta holds that after attaining moksha a person knows their &quot;soul, self&quot; and identifies it as one with Brahman and everyone in all respects. The followers of Dvaita (dualistic) schools, in moksha state, identify individual &quot;soul, self&quot; as distinct from Brahman but infinitesimally
 
-### test_query555 · negative_test_query555_00000 · PARTIAL
+### test_query274 · negative_test_query274_00005 · PARTIAL
 
-Windows 192022 / 608841 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17594 passage 0
+Windows 188552 / 444624 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4111 passage 0
 
-Zebra&#x27;s Italian/Portuguese and possible wild-horse roots
+Advaita seeks realization of Atman-Brahman identity
 
 Evaluation | Training
 ---|---
-ইংরেজি নাম &quot;জেব্রা&quot; ইতালীয়, স্প্যানিশ বা পর্তুগিজ থেকে এসেছে। এর উৎপত্তি হতে পারে ল্যাটিন ইকুইফেরাসে, যার অর্থ &quot;বন্য ঘোড়া&quot;। ইকুইফেরাস পর্তুগিজ ভাষায় ইজেব্রো বা জেব্রো হিসাবে প্রবেশ করেছে বলে মনে হয়, যা মূলত মধ্যযুগে আইবেরিয়ান উপদ্বীপের বন্য অঞ্চলে একটি কিংবদন্তি অশ্বচালনার জন্য ব্যবহৃত হয়েছিল। ১৫৯১ সালে, ইতালীয় অভিযাত্রী &quot;ফিলিপ্পো পিগাফেট্টা&quot; এই মহাদেশে পর্তুগিজ দর্শনার্থীদের দ্বারা আফ্রিকান | habitats, such as grasslands, savannas, woodlands, thorny scrublands, mountains, and coastal hills. However, various anthropogenic factors have had a severe impact on zebra populations, in particular hunting for skins and habitat destruction. Grévy&#x27;s zebra and the mountain zebra are endangered. While plains zebras are much more plentiful, one subspecies, the quagga, became extinct in the late 19th century – though there is currently a plan, called the Quagga Project, that aims to breed zebras that are phenotypically similar to the quagga in a process called breeding back. Etymology The name &quot;zebra&quot; in English dates back to c. 1600, from Italian zebra, perhaps from Portuguese, which in turn is said to be Congolese (as stated in the Oxford English Dictionary). The Encarta Dictionary says its ultimate origin is uncertain, but perhaps it may come from Latin equiferus meaning &quot;wild horse&quot;; from equus (&quot;horse&quot;) and ferus (&quot;wild, untamed&quot;). The word was traditionally pronounced with a long initial vowel, but over the course of the 20th century, the pronunciation with the short
+আত্মা হল অদ্বৈত বেদান্তের প্রথম নীতি, ব্রহ্মের ধারণা সহ, আত্মা হচ্ছে বোধগম্য ব্যক্তিগত বিশেষ এবং ব্রহ্ম হচ্ছে অনুমানকৃত সীমাহীন সার্বজনীন, উভয় সমার্থক ও বিনিময়যোগ্য। অদ্বৈতে সোটেরিওলজিকাল লক্ষ্য হল আত্ম-জ্ঞান এবং আত্মা ও ব্রহ্মের পরিচয় সম্বন্ধে সম্পূর্ণ উপলব্ধি করা। আত্মা ও ব্রহ্ম সম্পর্কে সঠিক জ্ঞান সমস্ত দ্বৈতবাদী প্রবণতার বিলুপ্তি এবং মুক্তির দিকে নিয়ে যায়। আত্মা হিসাবে প্রকৃত পরিচয় উপলব্ধি করার | tman. The soul is believed to be eternal. According to the monistic/pantheistic (non-dualist) theologies of Hinduism (such as Advaita Vedanta school), this Atman is indistinct from Brahman, the supreme spirit. The goal of life, according to the Advaita school, is to realise that one&#x27;s soul is identical to supreme soul, that the supreme soul is present in everything and everyone, all life is interconnected and there is oneness in all life. Dualistic schools (see Dvaita and Bhakti) understand Brahman as a Supreme Being separate from individual souls. They worship the Supreme Being variously as Vishnu, Brahma, Shiva, or Shakti, depending upon the sect. God is called Ishvara, Bhagavan, Parameshwara, Deva or Devi, and these terms have different meanings in different schools of Hinduism. The Hindu scriptures refer to celestial entities called Devas (or Devi&#124; in feminine form; &#x27; used synonymously for Deva in Hindi), which may be translated into English as &quot;gods&quot; or &quot;heavenly beings&quot;. The devas are an integral part of Hindu culture and are depicted in art, architecture and through
 
-### test_query555 · negative_test_query555_00002 · PARTIAL
+### test_query274 · negative_test_query274_00005 · PARTIAL
 
-Windows 192025 / 608848 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17594 passage 4
+Windows 188553 / 867117 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 5633 passage 0
 
-Equus classification and traditional zebra subgenera match
+Self-knowledge leads to moksha linked to Brahman
 
 Evaluation | Training
 ---|---
-জেব্রাগুলিকে ঘোড়া এবং গাধার সাথে ইকুস (অশ্বের নামে পরিচিত) গণে শ্রেণীবদ্ধ করা হয়। এই তিনটি দলই ইকুইডি পরিবারের একমাত্র জীবিত সদস্য। সমতল জেব্রা এবং পর্বত জেব্রা ঐতিহ্যগতভাবে সাবজেনাস হিপ্পোটিগ্রিস (সি. এইচ. স্মিথ, ১৮৪১) তে রাখা হয়েছিল গ্রেভি&#x27;স জেব্রার বিপরীতে যা সাবজেনাস ডলিকোহিপ্পাস (হেলার, ১৯১২) এর একমাত্র প্রজাতি হিসাবে বিবেচিত হয়েছিল। গ্রোভস এবং বেল (২০০৪) তিনটি প্রজাতিকে সাবজেনাস হিপ্পোটিগ্রিসে | Zebras ( or ) are several species of African equids (horse family) united by their distinctive black and white striped coats. Their stripes come in different patterns, unique to each individual. They are generally social animals that live in small harems to large herds. Unlike their closest relatives the horses and donkeys, zebras have never been truly domesticated. There are three species of zebras: the plains zebra, the Grévy&#x27;s zebra and the mountain zebra. The plains zebra and the mountain zebra belong to the subgenus Hippotigris, but Grévy&#x27;s zebra is the sole species of subgenus Dolichohippus. The latter resembles an ass, to which it is closely related, while the former two are more horse-like. All three belong to the genus Equus, along with other living equids. The unique stripes of zebras make them one of the animals most familiar to people. They occur in a variety of habitats, such as grasslands, savannas, woodlands, thorny scrublands, mountains, and coastal hills. However, various anthropogenic factors have had a severe impact on zebra populations, in particular
+বং মুক্তির দিকে নিয়ে যায়। আত্মা হিসাবে প্রকৃত পরিচয় উপলব্ধি করার মাধ্যমে এবং আত্মা ও ব্রহ্মের পরিচয়, এই জীবনে ব্রহ্ম হিসাবে প্রকৃত প্রকৃতির সম্পূর্ণ উপলব্ধি দ্বারা মোক্ষ অর্জিত হয়। এটি আদি শঙ্কর এইভাবে বলেছেন: | There is no permanent heaven or hell in Hinduism. In the afterlife, based on one&#x27;s karma, the soul is reborn as another being in heaven, hell, or a living being on earth (human, animal). Gods too die once their past karmic merit runs out, as do those in hell, and they return getting another chance on earth. This reincarnation continues, endlessly in cycles, until one embarks on a spiritual pursuit, realizes self - knowledge, and thereby gains mokṣa, the final release out of the reincarnation cycles. This release is believed to be a state of utter bliss, which Hindu traditions believe is either related or identical to Brahman, the unchanging reality that existed before the creation of universe, continues to exist, and shall exist after the universe ends.
 
-### test_query555 · negative_test_query555_00002 · PARTIAL
+### test_query274 · negative_test_query274_00006 · PARTIAL
 
-Windows 192026 / 612663 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17895 passage 3
+Windows 188554 / 471364 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5599 passage 10
 
-Quagga first considered separate, later placed within plains zebra
+Buddhist anātman rejects a permanent individual self
 
 Evaluation | Training
 ---|---
-েছিল। গ্রোভস এবং বেল (২০০৪) তিনটি প্রজাতিকে সাবজেনাস হিপ্পোটিগ্রিসে রেখেছে। ২০১৩ সালের ফাইলোজেনেটিক গবেষণায় দেখা গেছে যে সমতল জেব্রা পর্বত জেব্রাদের তুলনায় গ্রেভির জেব্রাদের সাথে আরও ঘনিষ্ঠভাবে সম্পর্কিত। বিলুপ্ত কোয়াগ্গা মূলত একটি স্বতন্ত্র প্রজাতি হিসাবে শ্রেণীবদ্ধ করা হয়েছিল। পরবর্তীকালে জেনেটিক অধ্যয়নগুলি এটিকে সমভূমি জেব্রা হিসাবে একই প্রজাতি হিসাবে স্থাপন করেছে, হয় একটি উপ-প্রজাতি বা | &quot;. The name is still used colloquially for the plains zebra. The quagga was originally classified as a distinct species, Equus quagga, in 1778 by Dutch naturalist Pieter Boddaert. Traditionally, the quagga and the other plains and mountain zebras were placed in the subgenus Hippotigris. There has been much debate over the status of the quagga in relation to the plains zebra. It is poorly represented in the fossil record, and the identification of these fossils is uncertain, as they were collected at a time when the name quagga referred to all zebras. Fossil skulls of Equus mauritanicus from Algeria have been claimed to show affinities with the quagga and the plains zebra, but they may be too badly damaged to allow definite conclusions to be drawn from them. Quaggas have also been identified in cave art attributed to the San. Reginald Innes Pocock was perhaps the first to suggest that the quagga was a subspecies of plains zebra in 1902. As the quagga was scientifically described and named before the plains zebra, the trinomial name for the quagga becomes E. quagga quagga under
+যেহেতু বৌদ্ধধর্ম পৃথক স্বত্বের অস্তিত্বকে অস্বীকার করে, যেমনটি অনাত্মান এবং সূর্যতার শিক্ষায় ব্যাখ্যা করা হয়েছে, তাই আত্ম-উপলব্ধি বৌদ্ধধর্মের পরিভাষায় দ্বন্দ্ব। যদিও তথাগতগর্ভ-শিক্ষাগুলি পৃথক আত্মের অস্তিত্ব শেখায় বলে মনে হয়, তারা জাগরণ অর্জনের অন্তর্নিহিত সম্ভাবনার দিকে নির্দেশ করে, পৃথক স্বর অস্তিত্বের দিকে নয়। ধর্মধাতু-শিক্ষা এটিকে আরও স্পষ্ট করে তোলে: বাস্তবতা অবিভক্ত সমগ্র; জাগরণ এই সমগ্র | &quot;Central to Buddhist soteriology is the doctrine of not-self (Pali: anattā, Sanskrit: anātman, the opposed doctrine of ātman is central to Brahmanical thought). Put very briefly, this is the [Buddhist] doctrine that human beings have no soul, no self, no unchanging essence.&quot;;[c] John C. Plott et al (2000), Global History of Philosophy: The Axial Age, Volume 1, Motilal Banarsidass, ISBN 978-8120801585, page 63, Quote: &quot;The Buddhist schools reject any Ātman concept. As we have already observed, this is the basic and ineradicable distinction between Hinduism and Buddhism&quot;;[d] Katie Javanaud (2013), [https://philosophynow.org/issues/97/Is_The_Buddhist_No-Self_Doctrine_Compatible_With_Pursuing_Nirvana Is The Buddhist &#x27;No-Self&#x27; Doctrine Compatible With Pursuing Nirvana?], Philosophy Now;[e] David Loy (1982), Enlightenment in Buddhism and Advaita Vedanta: Are Nirvana and Moksha the Same?, International Philosophical Quarterly, Volume 23, Issue 1, pages 65-74 The ignorance or misperception (avijjā) that anything is permanent or that there is self in
 
-### test_query557 · negative_test_query557_00000 · PARTIAL
+### test_query275 · negative_test_query275_00003 · PARTIAL
 
-Windows 192043 / 1465439 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1740 passage 13
+Windows 188561 / 1585796 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 19173 passage 10
 
-Ancient Belgrade sequence matches, with later history added
+Modern charts use meters outside U.S. fathom practice
 
 Evaluation | Training
 ---|---
-বেলগ্রেড ইউরোপ এবং বিশ্বের প্রাচীনতম অবিচ্ছিন্নভাবে বসবাসকারী শহরগুলির মধ্যে একটি। ইউরোপের অন্যতম গুরুত্বপূর্ণ প্রাগৈতিহাসিক সংস্কৃতি, ভিনকা সংস্কৃতি, ষষ্ঠ সহস্রাব্দ খ্রিস্টপূর্বাব্দে বেলগ্রেড এলাকায় বিকশিত হয়েছিল। প্রাচীনকালে, থ্রাকো-ড্যাসিয়ানরা এই অঞ্চলে বসবাস করত এবং ২৭৯ খ্রিস্টপূর্বাব্দের পরে, সেল্টস শহরটি বসতি স্থাপন করে, যার নাম দেয় সিঙ্গিদুন। অগাস্টাসের শাসনামলে এটি রোমানদের দ্বারা বিজিত | Belgrade is one of the oldest continuously inhabited cities in Europe and the world. One of the most important prehistoric cultures of Europe, the Vinča culture, evolved within the Belgrade area in the 6th millennium BC. In antiquity, Thraco-Dacians inhabited the region and, after 279 BC, Celts settled the city, naming it Singidūn. It was conquered by the Romans under the reign of Augustus and awarded Roman city rights in the mid-2nd century. It was settled by the Slavs in the 520s, and changed hands several times between the Byzantine Empire, the Frankish Empire, the Bulgarian Empire, and the Kingdom of Hungary before it became the seat of the Serbian king Stefan Dragutin in 1284. Belgrade served as capital of the Serbian Despotate during the reign of Stefan Lazarević, and then his successor Đurađ Branković returned it to the Hungarian king in 1427. Noon bells in support of the Hungarian army against the Ottoman Empire during the siege in 1456 have remained a widespread church tradition to this day. In 1521, Belgrade was conquered by the Ottomans and became the seat of the
+বেশির ভাগ আধুনিক নটিক্যাল চার্টে গভীরতাকে মিটারে প্রকাশ করা হয়ে থাকে। তবে মার্কিন নৌ-মহাসাগরীয় অফিস ফিট এবং ফ্যাদম ব্যবহার করে থাকে। নটিক্যাল চার্টে গভীরতার ক্ষেত্রে যে একক ব্যবহৃত হয় তা সুনির্দিষ্ট ভাবে উল্লেখ করা থাকে। | A fathom is a unit of length in the imperial and the U.S. customary systems equal to , used especially for measuring the depth of water. The fathom is neither an international standard (SI) unit, nor an internationally accepted non-SI unit. Historically it was the maritime measure of depth in the English-speaking world but, apart from within the US, charts now use metres.
 
-### test_query557 · negative_test_query557_00000 · PARTIAL
+### test_query277 · negative_test_query277_00003 · PARTIAL
 
-Windows 192045 / 1465439 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1740 passage 13
+Windows 188581 / 480656 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 1284 passage 4
 
-Despotate capital, 1427 return, bells and Ottoman conquest match
+IBM IMS was a hierarchical database
 
 Evaluation | Training
 ---|---
-বেশ কয়েকবার শহরটির হাত বদল হয়েছিল। বেলগ্রেড স্টেফান লাজারেভিচের শাসনামলে সার্বিয়ান ডেসপোটেটের রাজধানী ছিলো, এবং তারপরে তার উত্তরসূরি ডুরাড ব্র্যাঙ্কোভিচ এটি ১৪২৭ সালে হাঙ্গেরিয়ান রাজাকে ফিরিয়ে দেন। ১৪৫৬ সালে অবরোধের সময় উসমানীয় সাম্রাজ্যের বিরুদ্ধে হাঙ্গেরীয় সেনাবাহিনীর সমর্থনে নুন বেল গির্জা আজও ঐতিহ্য হিসেবে বিদ্যমান আছে। ১৫২১ সালে, বেলগ্রেড অটোমানদের দ্বারা বিজিত হয় এবং সেমেদেরেভোর | Belgrade is one of the oldest continuously inhabited cities in Europe and the world. One of the most important prehistoric cultures of Europe, the Vinča culture, evolved within the Belgrade area in the 6th millennium BC. In antiquity, Thraco-Dacians inhabited the region and, after 279 BC, Celts settled the city, naming it Singidūn. It was conquered by the Romans under the reign of Augustus and awarded Roman city rights in the mid-2nd century. It was settled by the Slavs in the 520s, and changed hands several times between the Byzantine Empire, the Frankish Empire, the Bulgarian Empire, and the Kingdom of Hungary before it became the seat of the Serbian king Stefan Dragutin in 1284. Belgrade served as capital of the Serbian Despotate during the reign of Stefan Lazarević, and then his successor Đurađ Branković returned it to the Hungarian king in 1427. Noon bells in support of the Hungarian army against the Ottoman Empire during the siege in 1456 have remained a widespread church tradition to this day. In 1521, Belgrade was conquered by the Ottomans and became the seat of the
+হায়ারার্কিকাল তথ্য নিয়ন্ত্রণ পদ্ধতি হল আইবিএম এর আইএমএস তথ্য নিয়ন্ত্রণ পদ্ধতির বাস্তবায়িত ফল,যার আবিষ্কর্তা রকওয়েল ইন্টারন্যাশনাল এর ড. আর.আর.ব্রাউন। | IBM also had their own DBMS in 1966, known as Information Management System (IMS). IMS was a development of software written for the Apollo program on the System/360. IMS was generally similar in concept to CODASYL, but used a strict hierarchy for its model of data navigation instead of CODASYL&#x27;s network model. Both concepts later became known as navigational databases due to the way data was accessed, and Bachman&#x27;s 1973 Turing Award presentation was The Programmer as Navigator. IMS is classified[by whom?] as a hierarchical database. IDMS and Cincom Systems&#x27; TOTAL database are classified as network databases. IMS remains in use as of 2014[update].
 
-### test_query557 · negative_test_query557_00000 · PARTIAL
+### test_query278 · negative_test_query278_00007 · PARTIAL
 
-Windows 192046 / 1465440 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 1740 passage 13
+Windows 188597 / 1097270 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 823 passage 6
 
-1521 conquest, Sanjak seat and Ottoman-Habsburg destruction match
+Jablonec Czech glass and jewelry manufacture
 
 Evaluation | Training
 ---|---
-আছে। ১৫২১ সালে, বেলগ্রেড অটোমানদের দ্বারা বিজিত হয় এবং সেমেদেরেভোর সানজাকের আসনে পরিণত হয়। এটি প্রায়শই অটোমান থেকে হ্যাবসবার্গ শাসনে চলে যেত, যে কারণে অটোমান-হ্যাবসবার্গ যুদ্ধের সময় বেশিরভাগ শহর ধ্বংসযজ্ঞের শিকার হয়েছিল। | nst the Ottoman Empire during the siege in 1456 have remained a widespread church tradition to this day. In 1521, Belgrade was conquered by the Ottomans and became the seat of the Sanjak of Smederevo. It frequently passed from Ottoman to Habsburg rule, which saw the destruction of most of the city during the Ottoman–Habsburg wars.
+চেক পুঁতিগুলো চেক রিপাবলিকে তৈরি করা হয়, বিশেষত জাবলোনেক মাদ নিসোউ নামক স্থানে। এই স্থানে কাঁচ পুঁতি তৈরি করা হয় ১৪শ শতাব্দী থেকে, যদিও নানা নিয়মে এটির উৎপাদন ক্ষমতা হ্রাস করে দেয়া হয়েছিল। দীর্ঘ ঐতিহ্যের জন্য এটির মানের সুখ্যাতী রয়েছে। | Jablonec nad Nisou (; ) is a city in the Liberec Region of the Czech Republic. It has about 46,000 inhabitants. It is the second-largest city in the region. It is a local centre for education, and is known for its glass and jewelry production, especially for bijou. The historic town centre is well preserved and is protected by law as an urban monument zone.
 
-### test_query557 · negative_test_query557_00000 · PARTIAL
+### test_query279 · negative_test_query279_00000 · PARTIAL
 
-Windows 192043 / 401939 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2076 passage 15
+Windows 188598 / 1512698 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 7842 passage 1
 
-Vinča, Thraco-Dacians and third-century Celtic Singidunum
+Mashhad university and namesake epic poet Ferdowsi
 
 Evaluation | Training
 ---|---
-বেলগ্রেড ইউরোপ এবং বিশ্বের প্রাচীনতম অবিচ্ছিন্নভাবে বসবাসকারী শহরগুলির মধ্যে একটি। ইউরোপের অন্যতম গুরুত্বপূর্ণ প্রাগৈতিহাসিক সংস্কৃতি, ভিনকা সংস্কৃতি, ষষ্ঠ সহস্রাব্দ খ্রিস্টপূর্বাব্দে বেলগ্রেড এলাকায় বিকশিত হয়েছিল। প্রাচীনকালে, থ্রাকো-ড্যাসিয়ানরা এই অঞ্চলে বসবাস করত এবং ২৭৯ খ্রিস্টপূর্বাব্দের পরে, সেল্টস শহরটি বসতি স্থাপন করে, যার নাম দেয় সিঙ্গিদুন। অগাস্টাসের শাসনামলে এটি রোমানদের দ্বারা বিজিত | ča cultures existed in or near modern-day Belgrade and dominated much of the Southeastern Europe, (as well as parts of Central Europe and Asia Minor). Two important local archeological sites from this era, Lepenski Vir and Vinča-Belo Brdo, still exist near the banks of the Danube. Ancient history During the Iron Age, Thracians, Dacians, and Illyrians were encountered by the Ancient Greeks during their expansion into the south of modern Serbia in the 4th century BC; the northwesternmost point of Alexander the Great&#x27;s empire being the town of Kale-Krševica. The Greek influx was followed shortly after by the Celtic tribe of Scordisci, who settled throughout the area in the 3rd century BC. The Scordisci formed their own tribal state in this area, and built several fortifications, including their state capital at Singidunum (present-day Belgrade) and Naissos (present-day Niš). The Romans conquered much of the territory in the 2nd century BC. In 167 BC the Roman province of Illyricum was established; the remainder was conquered around 75 BC, forming the Roman province of Moesia
+মাশহাদ বিখ্যাত পার্শি কবি ও শাহনামা কাব্যগ্রন্থের লেখক ফেরদৌসির শহর হিসেবেও পরিচিত। রেলপথ, সড়কপথ ও বিমানপথে এ&#x27; শহর রাজধানী তেহরানের সাথে খুব ভালোভাবে যুক্ত। অর্থনৈতিকভাবেও এই শহর ইরানের অন্যতম বিকাশশীল অঞ্চল। বিশেষ করে উল ও কার্পেট শিল্পের জন্য এ&#x27; শহরের খ্যাতি যথেষ্ট। শহরটিতে একটি বিশ্ববিদ্যালয়ও বিদ্যমান। | Ferdowsi University of Mashhad (FUM, , Danushgah-e Ferdusi-ye Mashhad) is a public university in Mashhad, the capital city of the Iranian province of Razavi Khorasan. FUM is named after Abul-Qâsem Ferdowsi Tusi, who is considered to be the national epic poet of Greater Iran. Having been established in 1949, FUM is the third-oldest modern university in Iran.
 
-### test_query557 · negative_test_query557_00000 · PARTIAL
+### test_query279 · negative_test_query279_00001 · PARTIAL
 
-Windows 192045 / 1465440 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1740 passage 13
+Windows 188601 / 1599040 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 21400 passage 8
 
-1456 bells and Ottoman conquest of Belgrade in 1521
+Mashhad&#x27;s Imam burial shrine includes museum
 
 Evaluation | Training
 ---|---
-বেশ কয়েকবার শহরটির হাত বদল হয়েছিল। বেলগ্রেড স্টেফান লাজারেভিচের শাসনামলে সার্বিয়ান ডেসপোটেটের রাজধানী ছিলো, এবং তারপরে তার উত্তরসূরি ডুরাড ব্র্যাঙ্কোভিচ এটি ১৪২৭ সালে হাঙ্গেরিয়ান রাজাকে ফিরিয়ে দেন। ১৪৫৬ সালে অবরোধের সময় উসমানীয় সাম্রাজ্যের বিরুদ্ধে হাঙ্গেরীয় সেনাবাহিনীর সমর্থনে নুন বেল গির্জা আজও ঐতিহ্য হিসেবে বিদ্যমান আছে। ১৫২১ সালে, বেলগ্রেড অটোমানদের দ্বারা বিজিত হয় এবং সেমেদেরেভোর | nst the Ottoman Empire during the siege in 1456 have remained a widespread church tradition to this day. In 1521, Belgrade was conquered by the Ottomans and became the seat of the Sanjak of Smederevo. It frequently passed from Ottoman to Habsburg rule, which saw the destruction of most of the city during the Ottoman–Habsburg wars.
+এর নির্দেশে একটি পবিত্র দরগা বা স্মরণগৃহ স্থাপিত হয় ও তাকে কেন্দ্র করে সাথে সাথে জনবসতিও বৃদ্ধি পেতে শুরু করে। নবম শতাব্দী শেষ হওয়ার আগেই ইমামের কবরস্থানের উপর একটি দর্শনীয় গম্বুজ গড়ে ওঠে ও তার চারিপাশে রীতিমতো বাজার ও বসতি প্রতিষ্ঠা হয়ে যায়। এইভাবেই মাশহাদ শহর গড়ে ওঠে। বর্তমানে এই দরগা ইরানের অন্যতম বৃহৎ শিল্প ও সাংস্কৃতিক সংগ্রহশালা হিসেবেও স্বীকৃত। শিয়াদের নানা ধর্মীয় আন্দোলনের সূতিকাগৃহ | The Imam Reza shrine () in Mashhad, Iran, is a complex which contains the mausoleum of Imam Reza, aka Ali al-Rida or Ali al-Ridha, the eighth Imam of Twelver Shias. It is the largest mosque in the world by area. Also contained within the complex are the Goharshad Mosque, a museum, a library, four seminaries, a cemetery, the Razavi University of Islamic Sciences, a dining hall for pilgrims, vast prayer halls, and other buildings.
 
-### test_query557 · negative_test_query557_00000 · PARTIAL
+### test_query279 · negative_test_query279_00006 · DIFFERENT
 
-Windows 192043 / 1505908 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 6912 passage 9
+Windows 188615 / 1557713 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 14563 passage 5
 
-Celtic Singidunum followed Thracian presence before Roman rule
+Generic seasonal resemblance with obscured temperature values
 
 Evaluation | Training
 ---|---
-বেলগ্রেড ইউরোপ এবং বিশ্বের প্রাচীনতম অবিচ্ছিন্নভাবে বসবাসকারী শহরগুলির মধ্যে একটি। ইউরোপের অন্যতম গুরুত্বপূর্ণ প্রাগৈতিহাসিক সংস্কৃতি, ভিনকা সংস্কৃতি, ষষ্ঠ সহস্রাব্দ খ্রিস্টপূর্বাব্দে বেলগ্রেড এলাকায় বিকশিত হয়েছিল। প্রাচীনকালে, থ্রাকো-ড্যাসিয়ানরা এই অঞ্চলে বসবাস করত এবং ২৭৯ খ্রিস্টপূর্বাব্দের পরে, সেল্টস শহরটি বসতি স্থাপন করে, যার নাম দেয় সিঙ্গিদুন। অগাস্টাসের শাসনামলে এটি রোমানদের দ্বারা বিজিত | Before the Roman conquest in the 1st century BC, Indo-European peoples of Illyrian, Thracian and Celtic origin inhabited this area. The first states organized in this area were the Celtic State of the Scordisci (3rd century BC-1st century AD) with capital in Singidunum (Belgrade), and the Dacian Kingdom of Burebista (1st century BC).
+ের তুলনায়ই অপেক্ষাকৃত আরামপ্রদ। শীতকালে এখানে যথেষ্ট ঠাণ্ডা পড়ে, বসন্তকালে আবহাওয়া মৃদু থাকে, গরমকালও অপেক্ষাকৃত কম উষ্ণ। | In summers (May–September) the temperature can rise up to and in winters (November–February) the temperature can go as low as . In the monsoon months, the weather is hot and humid and the spring season is pleasant with a mild chill.
 
-### test_query557 · negative_test_query557_00000 · PARTIAL
+### test_query281 · negative_test_query281_00002 · PARTIAL
 
-Windows 192045 / 401922 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2076 passage 5
+Windows 188628 / 1483424 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 3961 passage 2
 
-Belgrade fell to Ottomans in 1521
+Kizzuwatna, Adaniya and Hittite rule in region
 
 Evaluation | Training
 ---|---
-বেশ কয়েকবার শহরটির হাত বদল হয়েছিল। বেলগ্রেড স্টেফান লাজারেভিচের শাসনামলে সার্বিয়ান ডেসপোটেটের রাজধানী ছিলো, এবং তারপরে তার উত্তরসূরি ডুরাড ব্র্যাঙ্কোভিচ এটি ১৪২৭ সালে হাঙ্গেরিয়ান রাজাকে ফিরিয়ে দেন। ১৪৫৬ সালে অবরোধের সময় উসমানীয় সাম্রাজ্যের বিরুদ্ধে হাঙ্গেরীয় সেনাবাহিনীর সমর্থনে নুন বেল গির্জা আজও ঐতিহ্য হিসেবে বিদ্যমান আছে। ১৫২১ সালে, বেলগ্রেড অটোমানদের দ্বারা বিজিত হয় এবং সেমেদেরেভোর | e afterwards (in the 15th and 16th centuries). After the fall of Constantinople to the Ottomans in 1453 and the Siege of Belgrade, the Serbian Despotate fell in 1459 following the siege of the provisional capital of Smederevo. By 1455, central Serbia was completely conquered by the Ottoman Empire. After repelling Ottoman attacks for over 70 years, Belgrade finally fell in 1521, opening the way for Ottoman expansion into Central Europe. Vojvodi
+হিটিটি জাতির পাথরে খোদাইকৃত লেখা থেকে জানা যায় যে, কিযুওয়াতনা রাজ্যই প্রথম রাজ্য যা আদানাকে শাসন করেছে। ঐ সময়ে আদানার নাম ছিল আদানিয়া এবং এই অঞ্চলের অধিবাসীদের বলা হত দানুনা। ১১৯১-১১৮৯ খ্রিস্টপূর্বে মধ্যে হিটিটিদের সাথে দানুনাদের সংঘররষকালে পশ্চিম বিশ্ব থেকেও হামলা ও অধিক্রম শুরু হয়। এর ফলে একাধিক ছোট রাজ্য এই অঞ্চলের শাসনভার দখল করে। খ্রিস্টপূর্ব ষষ্ঠ শতাব্দীতে ফার্সিরা, ৩৩৩ শতাব্দীতে মহামতি | The region&#x27;s recorded history dates back over 6,000 years. During the Bronze Age, the region was known as Kizzuwatna. As an area located between the native Hurrian lands of Southeastern Anatolia and the native Luwian lands of the Mediterranean coast of Anatolia, it was a mixed Luwian-Hurrian region. Hence, these two indigenous languages, Luwian and Hurrian were prevalent in Kizzuwatna during the Bronze Age. The exact time of the Hittite conquest of Kizzuwatna is unknown but the scholars think that the region was incorporated into the Hittite Empire even before the reign of Ḫattušili I. Kizzuwatna plain was also known as Adaniya at the time.
 
-### test_query557 · negative_test_query557_00003 · PARTIAL
+### test_query281 · negative_test_query281_00004 · PARTIAL
 
-Windows 192052 / 930850 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 700 passage 7
+Windows 188631 / 1546301 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 12805 passage 11
 
-Belgrade stands at confluence of Sava and Danube
+Adana lies by fertile Cilician Çukurova plain
 
 Evaluation | Training
 ---|---
-বেলগ্রেড সমুদ্রপৃষ্ঠ থেকে ১১৬.৭৫ মিটার (৩৮৩.০ ফুট) উচ্চতায় এবং দানিউব এবং সাভা নদীর সঙ্গমস্থলে অবস্থিত। বেলগ্রেডের ঐতিহাসিক কেন্দ্র, কালেমেগডান, উভয় নদীর ডান তীরে অবস্থিত। ১৯ শতক থেকে, শহরটি দক্ষিণ ও পূর্ব দিকে বিস্তৃত হয়েছে; দ্বিতীয় বিশ্বযুদ্ধের পরে, নতুন বেলগ্রেড সাভা নদীর বাম তীরে নির্মিত হয়েছিল, বেলগ্রেডকে জেমুনের সাথে সংযুক্ত করেছিল। দানিউব জুড়ে গড়ে ওঠা ছোট, প্রধানত আবাসিক সম্প্রদায়গুলি, যেমন | Belgrade ( , ; , ; names in other languages) is the capital and largest city of Serbia. It is located at the confluence of the Sava and Danube rivers and at the crossroads of the Pannonian Plain and the Balkan Peninsula. The population of the Belgrade metropolitan area is 1,681,405 according to the 2022 census. It is one of the major cities of Southeast Europe and the third most populous city on the Danube river.
+আদানা ভূমধ্যসাগরের উত্তর-পূর্বে অবস্থিত এবং চুকোরোভা সমতলীয় অঞ্চলের প্রবেশপথ হিসেবে কাজ করে, যা ঐতিহাসিকভাবে পশ্চিম বিশ্বে জিলিজিয়ান সমতলীয় অঞ্চল হিসেবে পরিচিত ছিল। এই বিস্তীর্ণ সমতলীয় ভূমি পৃথিবীর সর্বাধিক উর্বর অঞ্চলগুলোর মধ্যে অন্যতম। আদানার পশ্চিমে চুকোরোভা এবং তারসুস থেকে আগত রাস্তা আদানার তাউরাস পর্বতের সম্মুখ দিয়ে আগ্রসর হয়। রাস্তাটি বিখ্যাত জিলিজিয়ান গেটের মধ্যে দিয়ে যায়, জিলিজিয়ান | Adana lies in the heart of Cilicia, which was once one of the most important regions of the classical world. Home to six million people, Cilicia is an important agricultural area, owing to the large fertile plain of Çukurova.
 
-### test_query557 · negative_test_query557_00003 · PARTIAL
+### test_query281 · negative_test_query281_00004 · PARTIAL
 
-Windows 192052 / 1543136 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 12350 passage 12
+Windows 188631 / 1483423 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 3961 passage 1
 
-Sava–Danube confluence and New Belgrade on Sava&#x27;s left
+Çukurova is fertile Cilician plain around Adana
 
 Evaluation | Training
 ---|---
-বেলগ্রেড সমুদ্রপৃষ্ঠ থেকে ১১৬.৭৫ মিটার (৩৮৩.০ ফুট) উচ্চতায় এবং দানিউব এবং সাভা নদীর সঙ্গমস্থলে অবস্থিত। বেলগ্রেডের ঐতিহাসিক কেন্দ্র, কালেমেগডান, উভয় নদীর ডান তীরে অবস্থিত। ১৯ শতক থেকে, শহরটি দক্ষিণ ও পূর্ব দিকে বিস্তৃত হয়েছে; দ্বিতীয় বিশ্বযুদ্ধের পরে, নতুন বেলগ্রেড সাভা নদীর বাম তীরে নির্মিত হয়েছিল, বেলগ্রেডকে জেমুনের সাথে সংযুক্ত করেছিল। দানিউব জুড়ে গড়ে ওঠা ছোট, প্রধানত আবাসিক সম্প্রদায়গুলি, যেমন | Ušće (; pronounced ) is an urban neighborhood of Belgrade, the capital of Serbia. It is located in Belgrade&#x27;s municipality of Novi Beograd. Ušće is located on the mouth of the Sava river into the Danube, thus the name (ušće is Serbian for confluence). It occupies Novi Beograd&#x27;s Blocks 10, 13, 14, 15 and 16 on the Sava&#x27;s left and the Danube&#x27;s right bank, covering a tip of land that overlooks the islands of Little War Island and Great War Island to the north and the old core of Belgrade, the fortress of Kalemegdan to the west. Ušće borders the neighborhoods of Staro Sajmište and Savograd on the south. As a compact grassy and forested area it stretches along the bank of the Danube into the Block 10, to the Zemun municipality and the Hotel Jugoslavija and the ENJUB shopping mall.
+আদানা ভূমধ্যসাগরের উত্তর-পূর্বে অবস্থিত এবং চুকোরোভা সমতলীয় অঞ্চলের প্রবেশপথ হিসেবে কাজ করে, যা ঐতিহাসিকভাবে পশ্চিম বিশ্বে জিলিজিয়ান সমতলীয় অঞ্চল হিসেবে পরিচিত ছিল। এই বিস্তীর্ণ সমতলীয় ভূমি পৃথিবীর সর্বাধিক উর্বর অঞ্চলগুলোর মধ্যে অন্যতম। আদানার পশ্চিমে চুকোরোভা এবং তারসুস থেকে আগত রাস্তা আদানার তাউরাস পর্বতের সম্মুখ দিয়ে আগ্রসর হয়। রাস্তাটি বিখ্যাত জিলিজিয়ান গেটের মধ্যে দিয়ে যায়, জিলিজিয়ান | Çukurova () or the Cilician Plain (Cilicia Pedias in antiquity), is a large fertile plain in the Cilicia region of southern Turkey. The plain covers the easternmost areas of Mersin Province, southern and central Adana Province, western Osmaniye Province and northwestern Hatay Province.
 
-### test_query559 · negative_test_query559_00000 · PARTIAL
+### test_query281 · negative_test_query281_00007 · PARTIAL
 
-Windows 192071 / 518801 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 10632 passage 1
+Windows 188636 / 1463840 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1558 passage 5
 
-Creationism attributes universe and life to divine creation
+Local economy has a developed services sector
 
 Evaluation | Training
 ---|---
-সৃষ্টিবাদ এমন এক ধর্মীয় বিষয়ে যে প্রকৃতি এবং যে জগৎ আমরা দেখি যেমন মহাবিশ্ব পৃথিবী জীবন এবং মানুষ সবকিছুই সৃষ্টি হয়েছে এমন এক সত্তার থেকে যাকে আমরা দেখি না।[১][২] বৃহত্তর অর্থে এটি মূলত ধর্মীয় চিন্তারই প্রতিফলন।[৩][৪] কোন কোন ধর্মীয় চিন্তা বিজ্ঞানের ব্যাখ্যা যেমন বিবর্তনবাদ এর সাথে মিলে আবার কোন কোনটি মিলে না।[৫][৬] | Creationism is the religious belief that the universe and life originated &quot;from specific acts of divine creation,&quot; as opposed to the scientific conclusion that they came about through natural processes. The first use of the term &quot;creationist&quot; to describe a proponent of creationism is found in an 1856 letter of Charles Darwin describing those who objected on religious grounds to the emerging science of evolution.
+ে। সেবামূলক খাত, ব্যাংকিং খাতসহ অন্যান্য খাতেও এই অঞ্চল সমৃদ্ধি লাভ করে। | It is very clear the economic system of the area is basically focused on service sector. Accordingly, main professions of major population in the area base on service sector. In addition, clear development can be seen in the industrial sector. People who engage in the agriculture, are in minor population and part-time farmers are more than full-time farmers of that population.
 
-### test_query559 · negative_test_query559_00001 · PARTIAL
+### test_query287 · negative_test_query287_00005 · PARTIAL
 
-Windows 192072 / 1049018 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 7896 passage 13
+Windows 188699 / 1348936 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 19799 passage 6
 
-Genesis creation presented as opposing evolutionary account
+Ecosia targets tree need and biodiversity hotspots
 
 Evaluation | Training
 ---|---
-নব্য পৃথিবী সৃজনবাদীগণ বাইবেলের জেনেসিসে বর্ণিত সৃষ্টিতত্ত্বকে সমর্থন করে বিবর্তনের বৈজ্ঞানিক তত্ত্বকে প্রত্যাখ্যান করে থাকেন। জেনেসিস অনুসারে, ঈশ্বর আদিতে বিদ্যমান বিশৃঙ্খল শূন্যতাকে সুসজ্জিত করে তা থেকে জীবন সৃষ্টি করেছেন। অন্যান্য ধর্মে সৃষ্টিতত্ত্বের পৃথক পৃথক পৌরাণিক ব্যাখ্যা রয়েছে। এর প্রথম উদ্যোগটি ক্রিয়েশিয়ো এক্স নিহিলো নামে পরিচিত। ল্যাটিন ভাষায় যার অর্থ হল কিছু নেই বা শূন্য থেকে সৃষ্টি। | Da versão original Creation´s Story Publicada pela John Ritchie Ltd., Escócia Versão em português autorizada pela Editora A Verdade www.editoraverdade.com.br CAPÍTULO 2 O COMEÇO: &quot;A FUNDAÇÃO DO MUNDO&quot; Uma afirmação única e majestosa compõe o primeiro versículo da nossa Bíblia. Em poucas palavras, está contida a resposta para uma questão fundamental, mesmo antes de ela ter existido. Ao longo do tempo, muitas pessoas se interrogaram: &quot;De onde é que tudo veio?&quot; &quot;O que é que foi o começo de tudo?&quot; Gênesis 1:1 conta-nos! &quot;No princípio, criou Deus...&quot;. Ele é a primeira causa e a origem de tudo. Aceitar essa afirmação pela fé (Hebreus 11:3) é a atitude mais sensata a se tomar. Isso vai ao encontro da experiência diária de que cada coisa foi feita por alguém, foi elaborada, teve um autor, uma causa, um criador. Isso, com certeza, inclui o maravilhoso e intrincado belo mundo natural. Mas a teoria da evolução diz que não. Isso não é razoável nem lógico, e não é verdadeiramente científico também, apesar dos altos clamores de que assim o é. A ciência
+ইকোশিয়া বৃক্ষরোপনের ক্ষেত্রে যেসব এলাকায় অধিক গাছপালা দরকার সেসমস্ত জায়গায় বৃক্ষরোপণ কর্মসূচি গ্রহণ করে। এছাড়াও জীববৈচিত্র্য হটস্পট এলাকায় বৃক্ষরোপণের দিকেও ইকোশিয়া দৃষ্টিপাত করে থাকে। | são de cerca de 6500 km cruzando a norte africano. A Ecosia diz que eles se concentram em plantar árvores onde são mais necessárias: “hotspots de biodiversidade”, que são áreas com grande número de espécies únicas, e regiões com comunidades pobres que não conseguem lidar com o plantio de árvores em larga escala por conta própria. O grande desafio está na competição com companhias gigantes como o Google. Por isso vamos ajudar a salvar nosso planeta, utilizando dessa plataforma para realizar nossas pesquisas.
 
-### test_query559 · negative_test_query559_00001 · PARTIAL
+### test_query288 · negative_test_query288_00000 · PARTIAL
 
-Windows 192072 / 1192689 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 10868 passage 11
+Windows 188702 / 601344 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17039 passage 0
 
-Genesis-based creation contrasted with evolutionary origins
+Largest pre-Columbian city, New Spain cabecera, Mexico ruins
 
 Evaluation | Training
 ---|---
-নব্য পৃথিবী সৃজনবাদীগণ বাইবেলের জেনেসিসে বর্ণিত সৃষ্টিতত্ত্বকে সমর্থন করে বিবর্তনের বৈজ্ঞানিক তত্ত্বকে প্রত্যাখ্যান করে থাকেন। জেনেসিস অনুসারে, ঈশ্বর আদিতে বিদ্যমান বিশৃঙ্খল শূন্যতাকে সুসজ্জিত করে তা থেকে জীবন সৃষ্টি করেছেন। অন্যান্য ধর্মে সৃষ্টিতত্ত্বের পৃথক পৃথক পৌরাণিক ব্যাখ্যা রয়েছে। এর প্রথম উদ্যোগটি ক্রিয়েশিয়ো এক্স নিহিলো নামে পরিচিত। ল্যাটিন ভাষায় যার অর্থ হল কিছু নেই বা শূন্য থেকে সৃষ্টি। | Duas hipóteses principais tentam explicar a origem do homem. Uma delas é a teoria da evolução concebida por Charles Robert Darwin (veja boxe a seguir); a outra hipótese, centrada na existência de Adão, é defendida pelos criacionistas. Acompanhe o slide logo abaixo e depois continue a leitura. A hipótese em que se baseia o criacionismo é de que o mundo e a humanidade foram criados por um ser supremo, conforme relata o primeiro livro da Bíblia, o Gênesis, que narra a criação do mundo, de Adão e de Eva, considerados os primeiros seres humanos segundo os criacionistas. O judaísmo e o cristianismo são exemplos de religiões cujas doutrinas se fundamentam no criacionismo. Mas, mesmo entre os seguidores dessas doutrinas, não há consenso a respeito dessa hipótese. A aceitação literal dos textos da Bíblia também não é unanimidade entre os criacionistas. Em oposição ao criacionismo, a teoria evolucionista ou darwinismo afirma que o homem e os demais seres vivos se originaram de organismos mais simples, que sofreram transformações ao longo do tempo. Hoje se sabe
+এর স্বর্ণালী সময়ে প্রাক-কলম্বীয় আমেরিকায় সর্ববৃহৎ শহর ছিল। পরবর্তীকালে নতুন স্পেনের সুবেদারী প্রথায় কাবেসেরা হিসেবে পরিচিতি পায়। বর্তমানে তেনোচতিৎলানের ধ্বংসাবশেষ মেক্সিকো সিটির শহরতলীতে দেখতে পাওয়া যায়। | Mexico-Tenochtitlan (,), commonly known as Tenochtitlan () was an Aztec altepetl (city-state) located on an island in Lake Texcoco, in the Valley of Mexico. Founded on June 20, 1325, it became the capital of the expanding Aztec Empire in the 15th century, until it was captured by the Spanish in 1521. At its peak it was the largest city in the Pre-Columbian Americas. It subsequently became a cabecera of the Viceroyalty of New Spain. Today the ruins of Tenochtitlan are located in Mexico City&#x27;s downtown. Tenochtitlan was one of two Nahua altepetl (city-states) on the island, the other being Tlatelolco. Etymology Traditionally, the name Tenochtitlan was thought to come from Nahuatl tetl (&quot;rock&quot;) and nōchtli (&quot;prickly pear&quot;) and is often thought to mean, &quot;Among the prickly pears [growing among] rocks&quot;. However, one attestation in the late 16th-century manuscript known as &quot;the Bancroft dialogues&quot; suggest the second vowel was short
 
-### test_query559 · negative_test_query559_00001 · PARTIAL
+### test_query288 · negative_test_query288_00004 · SAME
 
-Windows 192072 / 439664 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 3626 passage 0
+Windows 188706 / 846100 · Qwen rank 1 · Bison SAME · `final_mix/train/ctx_mhtrain2.jsonl` line 8675 passage 6
 
-Young Earth creationism relies on literal Genesis
+Swampy Texcoco island, flag vision and chinampa expansion
 
 Evaluation | Training
 ---|---
-নব্য পৃথিবী সৃজনবাদীগণ বাইবেলের জেনেসিসে বর্ণিত সৃষ্টিতত্ত্বকে সমর্থন করে বিবর্তনের বৈজ্ঞানিক তত্ত্বকে প্রত্যাখ্যান করে থাকেন। জেনেসিস অনুসারে, ঈশ্বর আদিতে বিদ্যমান বিশৃঙ্খল শূন্যতাকে সুসজ্জিত করে তা থেকে জীবন সৃষ্টি করেছেন। অন্যান্য ধর্মে সৃষ্টিতত্ত্বের পৃথক পৃথক পৌরাণিক ব্যাখ্যা রয়েছে। এর প্রথম উদ্যোগটি ক্রিয়েশিয়ো এক্স নিহিলো নামে পরিচিত। ল্যাটিন ভাষায় যার অর্থ হল কিছু নেই বা শূন্য থেকে সৃষ্টি। | Young Earth creationism (YEC) is a form of creationism, a religious belief which holds that the universe, Earth, and all life on Earth were created by direct acts of God less than 10,000 years ago. Its primary adherents are Christians who subscribe to a literal interpretation of the creation narrative in the Bible&#x27;s Book of Genesis and believe that God created the Earth in six 24-hour days. In contrast to YEC, old Earth creationism is the belief in a metaphorical interpretation of the Book of Genesis and the scientifically-determined estimated ages of the Earth and Universe.
+আজটেক সভ্যতায় টেক্সকোকো হ্রদকে ছোট জলাভূমি সমৃদ্ধ দ্বীপ হিসেবে দেখা হয যা বর্তমানে মেক্সিকার জাতীয় প্রতীক ও মেক্সিকান পতাকায় অমর হয়ে ধরা দিচ্ছে। প্রতিকূল ভূখণ্ডে তারা তাদের শহরে ভবন তৈরি করে, ভাসমান বাগান নামে পরিচিত চিনাপা পদ্ধতিতে কৃষিকাজ করে শুষ্ক দ্বীপকে বর্ধিত করেছিল। | The Mexica saw this vision on what was then a small swampy island in Lake Texcoco, a vision that is now immortalized in Mexico&#x27;s coat of arms and on the Mexican flag. Not deterred by the unfavourable terrain, they set about building their city, using the chinampa system (misnamed as ``floating gardens &#x27;&#x27;) for agriculture and to dry and expand the island.
 
-### test_query559 · negative_test_query559_00004 · PARTIAL
+### test_query288 · negative_test_query288_00004 · PARTIAL
 
-Windows 192076 / 439668 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 3626 passage 4
+Windows 188706 / 601362 · Qwen rank 2 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 17039 passage 9
 
-Old Earth creationism accepts geological ages and some evolution
+Swampy Texcoco island, national emblem and chinampas
 
 Evaluation | Training
 ---|---
-আস্তিক বিবর্তনবাদ, যা বিবর্তনীয় সৃজনবাদ নামেও পরিচিত, তা হল পৃথিবীর বয়স ও বিবর্তনভিত্তিক বৈজ্ঞানিক আবিষ্কারসমূহের সাথে ধর্মকে একীভূতকরণের একটি প্রয়াস। পুরোনো পৃথিবী সৃষ্টিতত্ত্বকেও (ওল্ড আর্থ ক্রিয়েশনিজম) এই মতবাদে সামঞ্জস্যপূর্ণভাবে অন্তর্ভুক্ত করা হয়েছে। | Progressive creationism (see for comparison intelligent design) is the religious belief that God created new forms of life gradually over a period of hundreds of millions of years. As a form of Old Earth creationism, it accepts mainstream geological and cosmological estimates for the age of the Earth, some tenets of biology such as microevolution as well as archaeology to make its case. In this view creation occurred in rapid bursts in which all &quot;kinds&quot; of plants and animals appear in stages lasting millions of years. The bursts are followed by periods of stasis or equilibrium to accommodate new arrivals. These bursts represent instances of God creating new types of organisms by divine intervention. As viewed from the archaeological record, progressive creationism holds that &quot;species do not gradually appear by the steady transformation of its ancestors; [but] appear all at once and &quot;fully formed.&quot; The view rejects macroevolution, claiming it is biologically untenable and not supported by the fossil record, and it rejects the concept of universal descent from a last universal common
+আজটেক সভ্যতায় টেক্সকোকো হ্রদকে ছোট জলাভূমি সমৃদ্ধ দ্বীপ হিসেবে দেখা হয যা বর্তমানে মেক্সিকার জাতীয় প্রতীক ও মেক্সিকান পতাকায় অমর হয়ে ধরা দিচ্ছে। প্রতিকূল ভূখণ্ডে তারা তাদের শহরে ভবন তৈরি করে, ভাসমান বাগান নামে পরিচিত চিনাপা পদ্ধতিতে কৃষিকাজ করে শুষ্ক দ্বীপকে বর্ধিত করেছিল। | ite for a great city whose location would be signaled by an Eagle eating a snake while perched atop a cactus. The Aztecs saw this vision on what was then a small swampy island in Lake Texcoco, a vision that is now immortalized in Mexico&#x27;s coat of arms and on the Mexican flag. Not deterred by the unfavourable terrain, they set about building their city, using the chinampa system (misnamed as &quot;floating gardens&quot;) for agriculture and to dry and expand the island. A thriving culture
 
-### test_query559 · negative_test_query559_00007 · PARTIAL
+### test_query288 · negative_test_query288_00005 · PARTIAL
 
-Windows 192079 / 748164 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 7190 passage 9
+Windows 188707 / 601349 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17039 passage 3
 
-John Rennie edited Scientific American
+Mexica dominance, Tenochtitlan enlargement and distant trade
 
 Evaluation | Training
 ---|---
-&quot;15 Answers to Creationist Nonsense&quot; by John Rennie, editor in chief of Scientific American magazine | John Rennie (born 1959) was the seventh editor in chief of &quot;Scientific American&quot; magazine. After leaving &quot;Scientific American&quot; in 2009, he began writing for &quot;Public Library of Science (PLoS) Blogs&quot;. Rennie has also been involved with several television programs and podcasts as well as multiple writing projects, including his latest position as a deputy editor on the staff of &quot;Quanta Magazine&quot;.
+একটি সমৃদ্ধ সংস্কৃতির উত্তোরণ ঘটতে থাকে এবং মেক্সিকা সভ্যতা মেক্সিকার সর্বত্র ছড়িয়ে-ছিটিয়ে থাকা অন্যান্য উপজাতিদের উপর প্রভাব বিস্তার করতে থাকে। ছোট প্রাকৃতিক দ্বীপটির বিস্তৃতি ঘটিয়ে তেনোচতিৎলান মেসোআমেরিকায় সর্বাপেক্ষা বৃহৎ ও সর্বাপেক্ষা শক্তিধর শহরে পরিণত হয়। বাণিজ্যিক পথের উত্তোরণ ঘটিয়ে মেক্সিকো উপসাগর, প্রশান্ত মহাসাগর এবং এমনকি ইনকা সাম্রাজ্যের সাথে মালামাল পরিবহনে ব্যবহার করতো। | on the Mexican flag. Not deterred by the unfavourable terrain, they set about building their city, using the chinampa system (misnamed as &quot;floating gardens&quot;) for agriculture and to dry and expand the island. A thriving culture developed, and the Mexica civilization came to dominate other tribes around Mexico. The small natural island was perpetually enlarged as Tenochtitlan grew to become the largest and most powerful city in Mesoamerica. Commercial routes were developed that brought goods from places as far as the Gulf of Mexico, the Pacific Ocean and perhaps even the Inca Empire. After a flood of Lake Texcoco, the city was rebuilt under the rule of Ahuitzotl in a style that made it one of the grandest ever in Mesoamerica. Spanish conquistador Hernán Cortés arrived in Tenochtitlan on November 8, 1519. With an estimated population between 200,000 and 300,000, many scholars believe Tenochtitlan to have been among the largest cities in the world at that time. Compared to Europe, only Paris, Venice and Constantinople might have rivaled it. It was five times the size of the
 
-### test_query56 · negative_test_query56_00000 · PARTIAL
+### test_query288 · negative_test_query288_00007 · PARTIAL
 
-Windows 185974 / 401044 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2046 passage 7
+Windows 188710 / 601350 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17039 passage 3
 
-Same denominations emphasize harmony of Bible and tradition
+London size ratio, royal letter and soldiers&#x27; astonishment
 
 Evaluation | Training
 ---|---
-বাইবেলের প্রতি মনোভাবের ক্ষেত্রেও খ্রীষ্টীয় দলগুলির মধ্যেও ভিন্নতা পরিলক্ষিত হয়। রোমীয় কাথোলিক, উচ্চমণ্ডলী ইঙ্গবাদী, পদ্ধতিবাদী ও পূর্বদেশীয় অর্থোডক্স খ্রীষ্টানরা বাইবেল ও পবিত্র ঐতিহ্য উভয়ের সঙ্গতি আর গুরুত্বের উপর জোর দেয়, আবার অনেক প্রতিবাদী মণ্ডলী সোলা স্ক্রিপতুরা ধারণার উপর বা কেবল ধর্মগ্রন্থের উপর গুরুত্ব আরোপ করে। সংস্কারকালে এই ধারণাটি প্রসিদ্ধি লাভ করেছিল এবং বর্তমানে অনেক মণ্ডলী | ptic writings. Among Christian denominations there is some disagreement about the contents of the canon, primarily in the Apocrypha, a list of works that are regarded with varying levels of respect. Attitudes towards the Bible also vary amongst Christian groups. Roman Catholics, Anglicans and Eastern Orthodox Christians stress the harmony and importance of the Bible and
+ি পাঁচগুণ বেশি ছিল। স্পেনীয় রাজাকে লেখা এক চিঠিতে কর্তেস লিখেছিলেন যে, তেনোচতিৎলান সেভিলে অথবা কর্ডোবার চেয়ে বেশি বড়। কর্তেসের লোকেরা নগরের দৃশ্যমালা দেখে বিস্মিত হয়ে যান ও অনেকেই আশ্চর্যান্বিত হয়ে পড়েন যা তারা স্বপ্নেও চিন্তা করতে পারেননি। | have been among the largest cities in the world at that time. Compared to Europe, only Paris, Venice and Constantinople might have rivaled it. It was five times the size of the London of Henry VIII. In a letter to the Spanish king, Cortés wrote that Tenochtitlan was as large as Seville or Córdoba. Cortes&#x27; men were in awe at the sight of the splendid city and many wondered if they were dreaming.
 
-### test_query56 · negative_test_query56_00000 · PARTIAL
+### test_query288 · negative_test_query288_00007 · PARTIAL
 
-Windows 185974 / 862049 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 3336 passage 4
+Windows 188709 / 601350 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17039 passage 3
 
-Protestant sola scriptura makes Bible highest authority
+World city ranking, European rivals and Tudor London ratio
 
 Evaluation | Training
 ---|---
-বাইবেলের প্রতি মনোভাবের ক্ষেত্রেও খ্রীষ্টীয় দলগুলির মধ্যেও ভিন্নতা পরিলক্ষিত হয়। রোমীয় কাথোলিক, উচ্চমণ্ডলী ইঙ্গবাদী, পদ্ধতিবাদী ও পূর্বদেশীয় অর্থোডক্স খ্রীষ্টানরা বাইবেল ও পবিত্র ঐতিহ্য উভয়ের সঙ্গতি আর গুরুত্বের উপর জোর দেয়, আবার অনেক প্রতিবাদী মণ্ডলী সোলা স্ক্রিপতুরা ধারণার উপর বা কেবল ধর্মগ্রন্থের উপর গুরুত্ব আরোপ করে। সংস্কারকালে এই ধারণাটি প্রসিদ্ধি লাভ করেছিল এবং বর্তমানে অনেক মণ্ডলী | All Protestant denominations reject the notion of papal supremacy over the Church universal and generally deny the Roman Catholic doctrine of transubstantiation, but they disagree among themselves regarding the real presence of Christ in the Eucharist. The various denominations generally emphasize the priesthood of all believers, the doctrine of justification by faith alone (sola fide) rather than by or with good works, and a belief in the Bible alone (rather than with Catholic tradition) as the highest authority in matters of faith and morals (sola scriptura). The &quot;Five solae&quot; summarize the reformers&#x27; basic differences in theological beliefs in opposition to the teaching of the Roman Catholic Church of the day.
+৮ নভেম্বর, ১৫১৯ তারিখে তেনোচতিৎলানে স্পেনীয় দখলদার হার্নান কর্তেস এ শহরে আসেন। এসময় শহরের জনসংখ্যা আনুমানিক ২,০০,০০০ থেকে ৩,০০,০০০ ছিল। অনেক পণ্ডিত মনে করেন যে, ঐ সময়ে তেনোচতিৎলান বিশ্বের অন্যতম সর্বাপেক্ষা বৃহৎ শহর ছিল। ইউরোপের সাথে তুলনান্তে কেবলমাত্র প্যারিস, ভেনিস এবং কনস্টান্টিনোপল এর চেয়ে এগিয়ে ছিল। লন্ডনের অষ্টম হেনরির তুলনায় এটি পাঁচগুণ বেশি ছিল। স্পেনীয় রাজাকে লেখা এক চিঠিতে কর্তেস লিখেছিলেন | have been among the largest cities in the world at that time. Compared to Europe, only Paris, Venice and Constantinople might have rivaled it. It was five times the size of the London of Henry VIII. In a letter to the Spanish king, Cortés wrote that Tenochtitlan was as large as Seville or Córdoba. Cortes&#x27; men were in awe at the sight of the splendid city and many wondered if they were dreaming.
 
-### test_query56 · negative_test_query56_00003 · PARTIAL
+### test_query288 · negative_test_query288_00007 · PARTIAL
 
-Windows 185979 / 482173 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 2076 passage 13
+Windows 188709 / 601347 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17039 passage 2
 
-Protestant thirty-nine and Catholic forty-six Old Testament books
+Cortés arrived, sent royal letter, population exceeded 200,000
 
 Evaluation | Training
 ---|---
-প্রচলিত প্রোটেস্ট্যান্ট বাইবেল ৬৬টি পুস্তকের (বা অধ্যায়ের) একটি সংকলন, যা দুটি প্রধান পর্বে বিভক্ত — ৩৯টি পুস্তক সংবলিত পুরাতন নিয়ম বা ওল্ড টেস্টামেন্ট এবং ২৭টি পুস্তক সংবলিত নতুন নিয়ম বা নিউ টেস্টামেন্ট। তবে ক্যাথলিক বাইবেলে পুস্তকসংখ্যা প্রোটেস্ট্যান্টদের চেয়ে ৭টি বেশি, অর্থাৎ ৭৩টি। খ্রিস্টধর্ম মতে ১৬০০ বছরেরও বেশি সময় ধরে ৪০জন লেখক বাইবেল লিপিবদ্ধ করেছিলেন। বাইবেলের মুখ্য বিষয়বস্তু বা কেন্দ্রমণি | The Old Testament (abbreviated OT) is the first part of Christian Bibles based primarily upon the Hebrew Bible (or Tanakh), a collection of ancient religious writings by the Israelites believed by most Christians and religious Jews to be the sacred Word of God. Its counterpart is the New Testament, the second part of the Christian Bible. The books that comprise the Old Testament canon differ between Christian Churches as well as their order and names. The most common Protestant canon comprises 39 books, the Catholic canon comprises 46 books, and the canons of the Eastern Orthodox and Oriental Orthodox Churches comprise up to 51 books. The 39 books in common to all the Christian canons correspond to the 24 books of the Tanakh, with some differences of order, and there are some differences in text. The additional number reflects the splitting of several texts (Kings, Samuel and Chronicles, Ezra -- Nehemiah and the minor prophets) into separate books in Christian bibles. The books which are part of a Christian Old Testament but which are not part of the Hebrew canon are sometimes
+৮ নভেম্বর, ১৫১৯ তারিখে তেনোচতিৎলানে স্পেনীয় দখলদার হার্নান কর্তেস এ শহরে আসেন। এসময় শহরের জনসংখ্যা আনুমানিক ২,০০,০০০ থেকে ৩,০০,০০০ ছিল। অনেক পণ্ডিত মনে করেন যে, ঐ সময়ে তেনোচতিৎলান বিশ্বের অন্যতম সর্বাপেক্ষা বৃহৎ শহর ছিল। ইউরোপের সাথে তুলনান্তে কেবলমাত্র প্যারিস, ভেনিস এবং কনস্টান্টিনোপল এর চেয়ে এগিয়ে ছিল। লন্ডনের অষ্টম হেনরির তুলনায় এটি পাঁচগুণ বেশি ছিল। স্পেনীয় রাজাকে লেখা এক চিঠিতে কর্তেস লিখেছিলেন | In a letter to the Spanish king, Cortés wrote that Tenochtitlan was as large as Seville or Córdoba. Cortes&#x27; men were in awe at the sight of the splendid city and many wondered if they were dreaming. Although some popular sources put the number as high as 350,000, the most common estimates of the population are of over 200,000 people. One of the few comprehensive academic surveys of Mesoamerican city and town sizes arrived at a population of 212,500 living on , It is also said that at one time, Moctezuma had rule over an empire of almost five million people in central and southern Mexico because he had extended his rule to surrounding territories to gain tribute and prisoners to sacrifice to the gods. The coming of Cortés When Cortés and his men arrived to Tenochtitlan, Moctezuma II, who precariously ruled over a large empire, chose to welcome Cortés as an honored guest, rather than risk a war which might quickly be joined by aggrieved indigenous people. The persistent myth that Cortés was seen as a god has been put to rest by historians such as Camilla Townsend. As
 
-### test_query56 · negative_test_query56_00003 · PARTIAL
+### test_query29 · negative_test_query29_00001 · PARTIAL
 
-Windows 185979 / 473431 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5729 passage 14
+Windows 185603 / 799701 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 14349 passage 0
 
-Bible has two sections and Protestant thirty-nine-book Old Testament
+Meiosis produces sexually distinct eggs and sperm
 
 Evaluation | Training
 ---|---
-প্রচলিত প্রোটেস্ট্যান্ট বাইবেল ৬৬টি পুস্তকের (বা অধ্যায়ের) একটি সংকলন, যা দুটি প্রধান পর্বে বিভক্ত — ৩৯টি পুস্তক সংবলিত পুরাতন নিয়ম বা ওল্ড টেস্টামেন্ট এবং ২৭টি পুস্তক সংবলিত নতুন নিয়ম বা নিউ টেস্টামেন্ট। তবে ক্যাথলিক বাইবেলে পুস্তকসংখ্যা প্রোটেস্ট্যান্টদের চেয়ে ৭টি বেশি, অর্থাৎ ৭৩টি। খ্রিস্টধর্ম মতে ১৬০০ বছরেরও বেশি সময় ধরে ৪০জন লেখক বাইবেল লিপিবদ্ধ করেছিলেন। বাইবেলের মুখ্য বিষয়বস্তু বা কেন্দ্রমণি | The Old Testament is the first section of the Christian Bible, based primarily upon the Hebrew Bible, a collection of religious writings by ancient Israelites believed by most Christians and Jews to be the sacred Word of God. It is the counterpart to the New Testament, the second portion of the Christian Bible. The Old Testament canon varies between Christian Churches; Protestants and Latter-Day Saints took out seven books, dividing them into 39 books, while the Catholic, Eastern Orthodox, and Oriental Orthodox Churches choose the Old Testament version with 49 books. The Old Testament consists of many distinct books written, compiled, and edited by various authors over a period of centuries. It is not entirely clear at what point the parameters of the Hebrew Bible, the basis for the Christian Old Testament, were fixed. Some scholars have opined that the canon of the Hebrew Bible was established already by about the 3rd century BC, or even later.McDonald &amp; Sanders, The Canon Debate, 2002, page 5, cited are Neusner&#x27;s Judaism and Christianity in the Age of Constantine, pages
+যৌন জনন: যৌন জননের জন্য একই প্রজাতির পরস্পর বিপরীত লিঙ্গের দু&#x27;টি জীবের সংশ্লিষ্টতার প্রয়োজন হয়&#124; এছাড়া, ক্লোনিং পদ্ধতিতেও জীবের বংশবিস্তার ঘটানো যায়&#124; অধিকাংশ উদ্ভিদ ও প্রাণিই এ প্রক্রিয়ায় প্রজননকর্ম সম্পাদন করে। এ ক্ষেত্রে পৃথক দুটি লিঙ্গের প্রাণিদেহে প্রজননের জন্য মিয়োসিস প্রক্রিয়ায় দুটি পৃথক ধরনের কোষ উৎপাদন প্রক্রিয়া ঘটে, পুংদেহে উৎপাদিত কোষকে শুক্রাণু এবং স্ত্রীদেহে উৎপাদিত কোষকে ডিম্বাণু বা | Sexual reproduction is a form of reproduction where two morphologically distinct types of specialized reproductive cells called gametes fuse together, involving a female&#x27;s large ovum (or egg) and a male&#x27;s smaller sperm. Each gamete contains half the number of chromosomes of normal cells. They are created by a specialized type of cell division, which only occurs in eukaryotic cells, known as meiosis. The two gametes fuse during fertilization to produce DNA replication and the creation of a single-celled zygote which includes genetic material from both gametes. In a process called genetic recombination, genetic material (DNA) joins up so that homologous chromosome sequences are aligned with each other, and this is followed by exchange of genetic information. Two rounds of cell division then produce four daughter cells with half the number of chromosomes from each original parent cell, and the same number of chromosomes as both parents, though self-fertilization can occur. For instance, in human reproduction each human cell contains 46 chromosomes, 23 pairs, except gamete cells, which
 
-### test_query56 · negative_test_query56_00003 · PARTIAL
+### test_query29 · negative_test_query29_00001 · PARTIAL
 
-Windows 185979 / 403040 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2117 passage 1
+Windows 185604 / 799701 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 14349 passage 0
 
-Protestant and Catholic Old Testament counts and shared New
+Sperm egg fusion produces zygote with parental material
 
 Evaluation | Training
 ---|---
-প্রচলিত প্রোটেস্ট্যান্ট বাইবেল ৬৬টি পুস্তকের (বা অধ্যায়ের) একটি সংকলন, যা দুটি প্রধান পর্বে বিভক্ত — ৩৯টি পুস্তক সংবলিত পুরাতন নিয়ম বা ওল্ড টেস্টামেন্ট এবং ২৭টি পুস্তক সংবলিত নতুন নিয়ম বা নিউ টেস্টামেন্ট। তবে ক্যাথলিক বাইবেলে পুস্তকসংখ্যা প্রোটেস্ট্যান্টদের চেয়ে ৭টি বেশি, অর্থাৎ ৭৩টি। খ্রিস্টধর্ম মতে ১৬০০ বছরেরও বেশি সময় ধরে ৪০জন লেখক বাইবেল লিপিবদ্ধ করেছিলেন। বাইবেলের মুখ্য বিষয়বস্তু বা কেন্দ্রমণি | in accord with the earlier Synods. With the benefit of hindsight it can be said that this process effectively set the New Testament canon, although there are examples of other canonical lists in use after this time. The Protestant Old Testament of today has a 39-book canon—the number of books (though not the content) varies from the Jewish Tanakh only because of a different method of division—while the Roman Catholic Church recognizes 46 books (51 books with some books combined into 46 books) as the canonical Old Testament. The Eastern Orthodox Churches recognise 3 Maccabees, 1 Esdras, Prayer of Manasseh and Psalm 151 in addition to the Catholic canon. Some include 2 Esdras. The Anglican Church also recognises a longer canon. The term &quot;Hebrew Scriptures&quot; is often used as being synonymous with the Protestant Old Testament, since the surviving scriptures in Hebrew include only those books, while Catholics and Orthodox include additional texts that have not survived in Hebrew. Both Catholics and Protestants (as well as Greek Orthodox) have the same 27-book New Testament Canon.
+হে উৎপাদিত কোষকে শুক্রাণু এবং স্ত্রীদেহে উৎপাদিত কোষকে ডিম্বাণু বা ডিম্ব বলে&#124; এই দুটি কোষ পরস্পর সম্মিলিত হয়ে নিষিক্ত হয় এবং তা থেকে জাইগোট বা গ্যামেট সৃষ্টি হয়&#124; এই জাইগোটই পরবর্তীকালে নতুন সন্তান হিসেবে আবির্ভূত হয়&#124; যে সকল প্রাণী একই দেহে পুং ও স্ত্রী উভয় প্রকারের জনন কোষ উৎপন্ন করে তাদের হারমাফ্রোডাইট বলে। উদ্ভিদ জগতে এটি ব্যাপকভাবে দেখা যায়। উদাহরণস্বরূপ, অধিকাংশ প্রজাতির শামুক এবং প্রায় সকল প্রজাতির | Sexual reproduction is a form of reproduction where two morphologically distinct types of specialized reproductive cells called gametes fuse together, involving a female&#x27;s large ovum (or egg) and a male&#x27;s smaller sperm. Each gamete contains half the number of chromosomes of normal cells. They are created by a specialized type of cell division, which only occurs in eukaryotic cells, known as meiosis. The two gametes fuse during fertilization to produce DNA replication and the creation of a single-celled zygote which includes genetic material from both gametes. In a process called genetic recombination, genetic material (DNA) joins up so that homologous chromosome sequences are aligned with each other, and this is followed by exchange of genetic information. Two rounds of cell division then produce four daughter cells with half the number of chromosomes from each original parent cell, and the same number of chromosomes as both parents, though self-fertilization can occur. For instance, in human reproduction each human cell contains 46 chromosomes, 23 pairs, except gamete cells, which
 
-### test_query56 · negative_test_query56_00007 · PARTIAL
+### test_query29 · negative_test_query29_00001 · PARTIAL
 
-Windows 185985 / 472895 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5698 passage 7
+Windows 185604 / 566160 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14559 passage 1
 
-Muslims consider original gospel of Jesus corrupted
+Male and female gametes merge into diploid offspring
 
 Evaluation | Training
 ---|---
-ইসলাম ধর্মে পবিত্র কুরআন ও হাদিস শরিফে &quot;বাইবেল&quot; বলে কোনো ধর্মগ্রন্থের উল্লেখ পাওয়া যায় না। উল্লেখ পাওয়া যায়, আল্লাহর বার্তাবাহক নবি ঈসা (আ.) এর উপর অবতীর্ণ &quot;ইঞ্জিল&quot; নামক ধর্মগ্রন্থের। কুরআনে বলা হয়েছে, খ্রিস্টানদের যীশুকেই পবিত্র কুরআনে ঈসা (আ.) বলা হয়েছে। তবে মুসলিমদের মতে খ্রিস্টান ধর্মযাজকরা আল্লাহর কিতাব &quot;ইঞ্জিল&quot; পরিবর্তন ও বিকৃত করেছে। তাই বর্তমান বাইবেলকে তারা আল্লাহর কিতাব হিসেবে মানে না, বরং আল্লাহর | , the others being the Scrolls of Abraham, the Scrolls of Moses, the Tawrat (the Torah), the Zabur (the Psalms), and the Qur&#x27;an. Muslims believe this original gospel to have been corrupted over time, and the teachings of Jesus lost and replaced with false teachings, often believed to be at the instigation of the Apostle Paul. Muslims believe that the four canonical gospels of Matthew, Mark, Luke and John and lost gospels, such as that of Saint Peter, contain fragments of Jesus
+হে উৎপাদিত কোষকে শুক্রাণু এবং স্ত্রীদেহে উৎপাদিত কোষকে ডিম্বাণু বা ডিম্ব বলে&#124; এই দুটি কোষ পরস্পর সম্মিলিত হয়ে নিষিক্ত হয় এবং তা থেকে জাইগোট বা গ্যামেট সৃষ্টি হয়&#124; এই জাইগোটই পরবর্তীকালে নতুন সন্তান হিসেবে আবির্ভূত হয়&#124; যে সকল প্রাণী একই দেহে পুং ও স্ত্রী উভয় প্রকারের জনন কোষ উৎপন্ন করে তাদের হারমাফ্রোডাইট বলে। উদ্ভিদ জগতে এটি ব্যাপকভাবে দেখা যায়। উদাহরণস্বরূপ, অধিকাংশ প্রজাতির শামুক এবং প্রায় সকল প্রজাতির | set from the mother and one from the father. Gametes, reproductive cells, are haploid [n]: They have one set of chromosomes. Gametes are produced by meiosis of a diploid germ line cell. During meiosis, the matching chromosomes of father and mother can exchange small parts of themselves (crossover), and thus create new chromosomes that are not inherited solely from either parent. When a male and a female gamete merge (fertilization), a new diploid organism is formed. Some animal and
 
-### test_query560 · negative_test_query560_00000 · PARTIAL
+### test_query29 · negative_test_query29_00001 · PARTIAL
 
-Windows 192080 / 934505 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 873 passage 7
+Windows 185604 / 444435 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4098 passage 8
 
-Two umpires adjudicate cricket with referee assistance
+Sperm and ovum fuse into developing zygote
 
 Evaluation | Training
 ---|---
-আম্পায়ার () একজন বিচারক ও কর্তৃপক্ষ হিসেবে ক্রিকেটের নিয়ম-কানুনের যথাযথ প্রয়োগপূর্বক খেলা পরিচালনা করে থাকেন। ম্যাচ রেফারি মাঠের বাইরে অবস্থানকারী কর্মকর্তা হিসেবে থাকেন। তিনি বিচারকরূপে ক্রিকেট খেলায় যাবতীয় নিয়ম-কানুনের যথাযথ প্রয়োগ এবং আইসিসি প্রণীত আচরণবিধি অপব্যবহারে জরিমানা নির্ধারণ করেন। কিন্তু মাঠে অবস্থানকারী দুই জন আম্পায়ারই ক্রিকেট খেলা পরিচালনায় প্রধান ভূমিকা রাখেন। তবে, | Cricket is a bat-and-ball game played between two teams of eleven players on a field at the centre of which is a pitch with a wicket at each end, each comprising two bails balanced on three stumps. The batting side scores runs by striking the ball bowled at one of the wickets with the bat and then running between the wickets, while the bowling and fielding side tries to prevent this (by preventing the ball from leaving the field, and getting the ball to either wicket) and dismiss each batter (so they are &quot;out&quot;). Means of dismissal include being bowled, when the ball hits the stumps and dislodges the bails, and by the fielding side either catching the ball after it is hit by the bat, but before it hits the ground, or hitting a wicket with the ball before a batter can cross the crease in front of the wicket. When ten batters have been dismissed, the innings ends and the teams swap roles. The game is adjudicated by two umpires, aided by a third umpire and match referee in international matches. They communicate with two off-field scorers who record the match&#x27;s statistical information.
+হে উৎপাদিত কোষকে শুক্রাণু এবং স্ত্রীদেহে উৎপাদিত কোষকে ডিম্বাণু বা ডিম্ব বলে&#124; এই দুটি কোষ পরস্পর সম্মিলিত হয়ে নিষিক্ত হয় এবং তা থেকে জাইগোট বা গ্যামেট সৃষ্টি হয়&#124; এই জাইগোটই পরবর্তীকালে নতুন সন্তান হিসেবে আবির্ভূত হয়&#124; যে সকল প্রাণী একই দেহে পুং ও স্ত্রী উভয় প্রকারের জনন কোষ উৎপন্ন করে তাদের হারমাফ্রোডাইট বলে। উদ্ভিদ জগতে এটি ব্যাপকভাবে দেখা যায়। উদাহরণস্বরূপ, অধিকাংশ প্রজাতির শামুক এবং প্রায় সকল প্রজাতির | Fertilization (also known as generative fertilization, conception, fecundation, syngamy and impregnation ) is the fusion of gametes to initiate the development of a new individual organism. In animals, the process involves the fusion of an ovum with a sperm, which first creates a zygote and then leads to the development of an embryo. Depending on the animal species, the process can occur within the body of the female in internal fertilization, or outside (external fertilization). The cycle of fertilization and development of new individuals is called sexual reproduction. During double fertilization in angiosperms the haploid male gamete combines with two haploid polar nuclei to form a triploid primary endosperm nucleus by the process of vegetative fertilization. History In 1784, Spallanzani established the need of interaction between the female&#x27;s ovum and male&#x27;s semen to form a zygote. Oscar Hertwig (1876), in Germany, described the fusion of nuclei of spermatozoa and of ova from sea urchin. Fertilization in plants The gametes that participate in fertilization of plants
 
-### test_query560 · negative_test_query560_00001 · PARTIAL
+### test_query29 · negative_test_query29_00001 · PARTIAL
 
-Windows 192083 / 1195476 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 270 passage 7
+Windows 185603 / 568248 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14698 passage 9
 
-Fourth umpire supplies new balls and drinks
+Male-female reproduction and cloning contrast in animals
 
 Evaluation | Training
 ---|---
-তার লক্ষ্যে মাঠের বাইরে একজন অতিরিক্ত আম্পায়ার থাকেন। তিনি তৃতীয় আম্পায়ার বা থার্ড আম্পায়ার নামে পরিচিত। এছাড়াও, খেলায় বল সংরক্ষণ, সরবরাহ, পরিবর্তন, মাঠে দায়িত্বপালনরত আম্পায়ারদ্বয়ের জন্য কোমল পানীয়, তাদের ভ্রমণের বন্দোবস্তসহ আহার-ভোজনের দায়িত্বে রয়েছেন চতুর্থ আম্পায়ার বা ফোর্থ আম্পায়ার। | The fourth umpire( sometimes referred to as the reserve umpire), is a cricket umpire. For all international matches a fourth umpire is required to perform duties like bringing on the new ball, carrying drinks on to the field for the umpires, checking the batteries in the light meter, observing the pitch during the lunch and tea intervals to make sure there is no interference, or bringing on new bails. The Fourth umpire will take over the Third umpire duties if something happens to one of the on- field umpires, as the rules state the third umpire will take over on- field duties. For Test matches, the fourth umpire is appointed by the home side&#x27;s Governing body from their nominees to the International Panel of ICC Umpires, so is the same nationality as the home side.
+যৌন জনন: যৌন জননের জন্য একই প্রজাতির পরস্পর বিপরীত লিঙ্গের দু&#x27;টি জীবের সংশ্লিষ্টতার প্রয়োজন হয়&#124; এছাড়া, ক্লোনিং পদ্ধতিতেও জীবের বংশবিস্তার ঘটানো যায়&#124; অধিকাংশ উদ্ভিদ ও প্রাণিই এ প্রক্রিয়ায় প্রজননকর্ম সম্পাদন করে। এ ক্ষেত্রে পৃথক দুটি লিঙ্গের প্রাণিদেহে প্রজননের জন্য মিয়োসিস প্রক্রিয়ায় দুটি পৃথক ধরনের কোষ উৎপাদন প্রক্রিয়া ঘটে, পুংদেহে উৎপাদিত কোষকে শুক্রাণু এবং স্ত্রীদেহে উৎপাদিত কোষকে ডিম্বাণু বা | monologue that expands upon the Green Porno films. The structure of the performance is in accordance with the types of reproductive systems: Some animals reproduce with male and female; some animals change sex – they start female and they end male or vice-versa. Some fish do that. Some animals are hermaphrodites – they don’t need anybody, they have both vaginas and penises. Then we have animals that don’t need sex at all, they just clone themselves.
 
-### test_query560 · negative_test_query560_00001 · PARTIAL
+### test_query29 · negative_test_query29_00003 · PARTIAL
 
-Windows 192082 / 579493 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15477 passage 8
+Windows 185607 / 406023 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2231 passage 3
 
-Bowler&#x27;s-end and square-leg positions for two umpires
+Segregation and combining parental chromosomes yield variation
 
 Evaluation | Training
 ---|---
-খেলা চলাকালীন মাঠে দুইজন আম্পায়ার অবস্থান করে খেলা পরিচালনা করে থাকেন। বোলিংপ্রান্তে অবস্থানরত আম্পায়ার পরিচিতি পান ফিল্ড আম্পায়ার হিসেবে এবং বল মোকাবেলায় নিয়োজিত ব্যাটসম্যানের সমান্তরালে থাকেন স্কয়ার লেগ আম্পায়ার। সিদ্ধান্ত গ্রহণে অক্ষমতাজনিত কারণে কিংবা বিতর্কিত সিদ্ধান্ত যাঁচাইকল্পে সর্বোপরি এ দু&#x27;জন আম্পায়ারকে সহযোগীতার লক্ষ্যে মাঠের বাইরে একজন অতিরিক্ত আম্পায়ার থাকেন। তিনি তৃতীয় | less predictable manner. During cricket matches, the quality of the ball changes to a point where it is no longer usable, and during this decline its properties alter and thus influence the match. Players will therefore attempt to changes the properties of the ball in order to influence its flight. Polishing the ball and wetting it with sweat or saliva is legal, even when the polishing is deliberately done on one side only to increase the ball&#x27;s swing, while rubbing other substances into the ball, scratching the surface or picking at the seam is illegal ball tampering. Umpires and scorers The game on the field is regulated by two umpires, one of whom stands behind the wicket at the bowler&#x27;s end, the other in a position called &quot;square leg&quot;, a position 15–20 metres to the side of the &quot;on strike&quot; batsman. The main role of the umpires is to adjudicate on whether a ball is correctly bowled (not a no ball or a wide), when a run is scored, and whether a batsman is out (the fielding side must appeal to the umpire, usually with the phrase How&#x27;s That?). Umpires also determine when
+যৌন পদ্ধতিতে জন্ম নেয়া জীব জিনগতভাবে তাঁর পিতামাতা থেকে কিছুটা আলাদা হয়, তারা পিতামাতা উভয়ের কাছ থেকে জিনগত বৈশিষ্ট্য লাভ করে। | ion and genetic recombination Meiosis results in a random segregation of the genes that each parent contributes. Each parent organism is usually identical save for a fraction of their genes; each gamete is therefore genetically unique. At fertilisation, parental chromosomes combine. In humans, (2²²)² 17.6x1012 chromosomally different
 
-### test_query560 · negative_test_query560_00003 · PARTIAL
+### test_query29 · negative_test_query29_00003 · PARTIAL
 
-Windows 192085 / 579493 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15477 passage 8
+Windows 185607 / 566160 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14559 passage 1
 
-Bowler&#x27;s-end umpire judges illegal deliveries and dismissals
+Two parental chromosome sets and meiotic recombination
 
 Evaluation | Training
 ---|---
-বোলিং প্রান্তে আম্পায়ারদ্বয়ের মধ্যে একজন দণ্ডায়মান থেকে বোলারের হাতের কনুই বাঁকানো, নো-বল, ওয়াইড বল, আচার-আচরণ, আবেদন, ব্যাটসম্যানের কর্মকাণ্ড, ফিল্ডারদের অবস্থানসহ বহুবিধ বিষয় পর্যবেক্ষণ করে থাকেন। এছাড়াও, ফিল্ডিং-ব্যাটিং সাইড নির্ধারণে টস, আবহাওয়ার গতিবিধি লক্ষ্য করা, ব্যাটসম্যানকে আউটের সিদ্ধান্ত প্রদান, চার, ছয়, লেগ-বাই, ডেড-বল, নতুন বল মাঠে নামানো, পাওয়ার প্লে ইত্যাদি বহুবিধ বিষয়ের প্রতি লক্ষ্য | less predictable manner. During cricket matches, the quality of the ball changes to a point where it is no longer usable, and during this decline its properties alter and thus influence the match. Players will therefore attempt to changes the properties of the ball in order to influence its flight. Polishing the ball and wetting it with sweat or saliva is legal, even when the polishing is deliberately done on one side only to increase the ball&#x27;s swing, while rubbing other substances into the ball, scratching the surface or picking at the seam is illegal ball tampering. Umpires and scorers The game on the field is regulated by two umpires, one of whom stands behind the wicket at the bowler&#x27;s end, the other in a position called &quot;square leg&quot;, a position 15–20 metres to the side of the &quot;on strike&quot; batsman. The main role of the umpires is to adjudicate on whether a ball is correctly bowled (not a no ball or a wide), when a run is scored, and whether a batsman is out (the fielding side must appeal to the umpire, usually with the phrase How&#x27;s That?). Umpires also determine when
+যৌন পদ্ধতিতে জন্ম নেয়া জীব জিনগতভাবে তাঁর পিতামাতা থেকে কিছুটা আলাদা হয়, তারা পিতামাতা উভয়ের কাছ থেকে জিনগত বৈশিষ্ট্য লাভ করে। | set from the mother and one from the father. Gametes, reproductive cells, are haploid [n]: They have one set of chromosomes. Gametes are produced by meiosis of a diploid germ line cell. During meiosis, the matching chromosomes of father and mother can exchange small parts of themselves (crossover), and thus create new chromosomes that are not inherited solely from either parent. When a male and a female gamete merge (fertilization), a new diploid organism is formed. Some animal and
 
-### test_query560 · negative_test_query560_00004 · PARTIAL
+### test_query292 · negative_test_query292_00004 · PARTIAL
 
-Windows 192087 / 548756 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13388 passage 0
+Windows 188752 / 1584225 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 18910 passage 1
 
-Umpires can stop play over light and weather
+Nilgiris groups include Badaga, Toda, Kota, Irula, Kurumba
 
 Evaluation | Training
 ---|---
-উভয় আম্পায়ারই খেলোয়াড় পরিবর্তনের লক্ষ্যে অতিরিক্ত খেলোয়াড় মাঠে নামানো, খেলা বন্ধের লক্ষ্যে প্রয়োজনীয় আলোকস্বল্পতা, কুয়াশা, বৃষ্টি, দূর্যোগপূর্ণ আবহাওয়া কিংবা অনুপযুক্ত পরিবেশের কথাও বিবেচনায় রাখেন। | pires can stop play in the event of bad light as it becomes too difficult for the batsmen to be able to see the ball coming at them, (and in extreme cases, members of the fielding team). On the other hand, in instances of good light, batsmen can use sight-screens which enable batsmen to have a white background against which they can pick out the red ball (or black background for white ball) with greater ease. The umpires always have the final decision on weather
+উদগমন্ডলম একটি উপজাতি প্রধান ও টোডা, বাডাগাসহ বিভিন্ন পাহাড়ি উপজাতি অধ্যুষিত অঞ্চল, যারা বহুবছর ধরে সহাবস্থান ও আন্তঃবাণিজ্যের মাধ্যমে বসবাস করে আসছে৷ নীলগিরি পার্বত্যঅঞ্চলের প্রধান উপজাতিগুলি হলো টোডা, কোটা, ইরুলা ও কুরুম্ব প্রভৃতি৷ বাডাগাদের বর্তমানে কন্নড়দের একটি অংশ বলে গণ্য করা হয়৷ | An ecosystem of the hill ranges of Nilgiris and its surrounding environments covering a tract of over 5000 square kilometers was constituted as Nilgiris Biosphere Reserve by UNESCO in September 1986 under Man and Biosphere Programme. Nilgiris Biosphere Reserve is India&#x27;s first and foremost biosphere reserves with a heritage, rich in flora and fauna. Tribal groups such as the Badagas, Toda, Kotas, Irulla, Kurumba, Paniya, Adiyan, Edanadan Chettis, Allar, and Malayan are native to the reserve.
 
-### test_query561 · negative_test_query561_00005 · PARTIAL
+### test_query296 · negative_test_query296_00004 · PARTIAL
 
-Windows 192099 / 385462 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 55 passage 0
+Windows 188796 / 1192697 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 10868 passage 15
 
-Germanic westward movements prompted Slavic settlement of Bohemia
+Foucault&#x27;s power technology targets entire populations
 
 Evaluation | Training
 ---|---
-খ্রিস্টীয় ৫ম শতকের শেষের দিকে পশ্চিম রোমান সাম্রাজ্যের পতনের পর মহা অভিবাসনকালে (great Migration Period) জার্মানিক উপজাতিগুলো বোহেমিয়া থেকে পশ্চিম দিকে সরে যায়, এবং সম্ভবত ৬ষ্ঠ শতকে স্ল্যাভিক উপজাতিরা (ভেনেদি) মধ্য বোহেমিয়া অঞ্চলে বসতি স্থাপন করে। পরের তিন শতাব্দীতে, চেক উপজাতিরা এলাকায় বেশ কয়েকটি সুরক্ষিত বসতি তৈরি করেছিল, বিশেষ করে শারকা উপত্যকা, বুটোভিস এবং লেভি হারাদেক। | According to eastern homeland theory, prior to becoming known to the Roman world, Slavic-speaking tribes were part of the many multi-ethnic confederacies of Eurasia – such as the Sarmatian, Hun and Gothic empires. The Slavs emerged from obscurity when the westward movement of Germans in the 5th and 6th centuries CE (thought to be in conjunction with the movement of peoples from Siberia and Eastern Europe: Huns, and later Avars and Bulgars) started the great migration of the Slavs, who settled the lands abandoned by Germanic tribes fleeing the Huns and their allies: westward into the country between the Oder and the Elbe-Saale line; southward into Bohemia, Moravia, much of present-day Austria, the Pannonian plain and the Balkans; and northward along the upper Dnieper river. Perhaps some Slavs migrated with the movement of the Vandals to Iberia and north Africa.
+ফুকো জৈবরাজনীতিকে &quot;ক্ষমতার একটি নতুন প্রযুক্তি&quot; হিসেবে বর্ণনা করেন, &quot;যা একটি ভিন্ন মাত্রায়, ভিন্ন মাপে পরিলক্ষিত হয়, যার একটি ভিন্ন পরিসর আছে, এবং যা খুব ভিন্নরকম সরঞ্জামকে ব্যবহার করে।&quot; ফুকো একে একটি বিষয়গত কৌশলের থেকেও বেশি মনে করতেন। ফুকোর জৈবরাজনীতি একটি জনসংখ্যার উপর নিয়ন্ত্রণ যন্ত্র হিসেবে কাজ করে, যাকে ফুকো &quot;এ গ্লোবাল মাস&quot; বলে উল্লেখ করেছিলেন। পরের বছরগুলোতে ফুকো জৈবরাজনীতি এর ধারণাকে বিকশিত করার | Biopolítica é o termo utilizado por Foucault para designar a forma na qual o poder tende a se modificar no final do século XIX e início do século XX. As praticas disciplinares utilizadas antes visavam governar o indivíduo. A biopolítica tem como alvo o conjunto dos indivíduos, a população. A biopolítica é a prática de biopoderes locais. No biopoder, a população é tanto alvo como instrumento em uma relação de poder. “Os instrumentos que o governo se dará para obter esses fins [atendimento as necessidades e desejos da população] que são, de algum modo, imanentes ao campo da população, serão essencialmente a população sobre o qual ele age” (Foucault, 1978) Biopoder é uma tecnologia de poder, um modo de exercer várias técnicas em uma única tecnologia. Ele permite o controle de populações inteiras. Em uma era onde o poder deve ser justificado racionalmente, o biopoder é utilizado pela ênfase na proteção de vida, na regulação do corpo, na proteção de outras tecnologias. Os biopoderes se ocuparão então da gestão da saúde, da higiene, da
 
-### test_query561 · negative_test_query561_00005 · PARTIAL
+### test_query297 · negative_test_query297_00002 · PARTIAL
 
-Windows 192099 / 1007973 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4952 passage 9
+Windows 188810 / 815331 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 1969 passage 6
 
-Slavs settled region in sixth century after Roman era
+Louis IX defeated with Baibars, Qutuz and Qalawun
 
 Evaluation | Training
 ---|---
-খ্রিস্টীয় ৫ম শতকের শেষের দিকে পশ্চিম রোমান সাম্রাজ্যের পতনের পর মহা অভিবাসনকালে (great Migration Period) জার্মানিক উপজাতিগুলো বোহেমিয়া থেকে পশ্চিম দিকে সরে যায়, এবং সম্ভবত ৬ষ্ঠ শতকে স্ল্যাভিক উপজাতিরা (ভেনেদি) মধ্য বোহেমিয়া অঞ্চলে বসতি স্থাপন করে। পরের তিন শতাব্দীতে, চেক উপজাতিরা এলাকায় বেশ কয়েকটি সুরক্ষিত বসতি তৈরি করেছিল, বিশেষ করে শারকা উপত্যকা, বুটোভিস এবং লেভি হারাদেক। | Roman rule lasted until the 5th century, and the region was conquered by the Sarmatians, Huns, Goths, Gepids, Lombards and Avars. In the 6th century, Slavic tribes settled in the region.
+৩রা সেপ্টেম্বর ১২৬০ খ্রিস্টাব্দে আইনে জালুতের যুদ্ধ সংঘটিত হয়। এটি ছিল ইতিহাসের মোড় পাল্টে দেয়া একটি অন্যতম গুরুত্বপূর্ণ যুদ্ধ। এদিকে যুদ্ধটির মাত্র দশ বছর পূর্বে ১২৫০ খ্রিস্টাব্দে একই বাহরি মামলুকরা (কুতুয, বাইবার্স এবং কালাউন) ফ্রান্সের রাজা নবম লুইয়ের সপ্তম ক্রুসেডের বিরুদ্ধে মিশরের নেতৃত্ব দিয়েছিল। যেই যুদ্ধে মামলুকরা সিদ্ধান্তমূলক বিজয় পেয়েছিল। অপরদিকে আইনে জালুতে মঙ্গোল সৈন্যদলের নেতৃত্বে | The Seventh Crusade was a crusade led by Louis IX of France from 1248 to 1254. Louis&#x27; troops were defeated by the Egyptian army led by Fakhr-Al Din Ibn Sheikh Al Shioukh, whose army was supported by the Bahriyya Mamluks led by Faris ad-Din Aktai, Baibars al-Bunduqdari, Qutuz, Aybak and Qalawun. Sheikh Al Shioukh was killed in the war, and Louis was captured, approximately 800,000 bezants were paid in ransom for his return.
 
-### test_query561 · negative_test_query561_00007 · PARTIAL
+### test_query299 · negative_test_query299_00000 · PARTIAL
 
-Windows 192102 / 1299887 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 7524 passage 8
+Windows 188831 / 1506618 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 7015 passage 0
 
-Libuše envisioned Prague and Přemysl founded Czech dynasty
+Nubian control collapsed before Psamtik I&#x27;s Egypt
 
 Evaluation | Training
 ---|---
-প্রাগ শহরের উৎপত্তি সম্পর্কিত কিংবদন্তিগুলো এর ভিত্তি স্থাপনের কৃতিত্ব আরোপ করে চেক ডাচেস ও ভবিষ্যদ্বক্তা লেবুশা ও তাঁর স্বামী প্রেমিসলের ওপর, যিনি প্রেমিস্লিড রাজবংশের প্রতিষ্ঠাতা ছিলেন। কিংবদন্তি বলে, লেবুশা ভুলটাবা নদী থেকে উচ্চে অবস্থিত একটি পাথুরে পাহাড়ের ওপর এসে দাঁড়িয়েছিলেন এবং ভবিষ্যদ্বাণী করেছিলেন: &quot;আমি একটি মহান শহর দেখছি যার মহিমা তারকাদের স্পর্শ করবে।&quot; তিনি ওই স্থানে একটি প্রাসাদ এবং প্রাহা | The Pagan Queen is a 2009 fantasy drama film directed by German director Constantin Werner. The film combines realism with fantasy elements and is based on the legend of Libuše, the Czech tribal queen of 8th century Bohemia who envisioned the city of Prague and founded the first Czech dynasty with a farmer called Přemysl, the Ploughman.
+তাহারকার উত্তরসূরি তান্তমণি মিশর পুনরুদ্ধারের চেষ্টা করেছিলেন, কিন্তু তাকে নুবিয়ায় তাড়া করা হয়েছিল। তবে উচ্চ মিশরের উপর তাঁর নিয়ন্ত্রণ ৬৫৬ খ্রিস্টপূর্ব পর্যন্ত স্থায়ী ছিল। এই তারিখে, নেচারোর এক নেটিভের পুত্র প্যাসামটিক প্রথম, একজন আদি মিশরীয় শাসক, যিনি প্রাথমিকভাবে আশুরবানীপালের প্রতিনিধি হিসাবে শাসন করেছিলেন, থিবেসের নিয়ন্ত্রণ নিয়েছিলেন. খ্রিস্টপূর্ব ৫৯০ এর দশকে সাইট রাজাদের সাথে শত্রুতার পরে | Atlanersa (also Atlanarsa) was a Kushite ruler of the Napatan kingdom of Nubia, reigning for about a decade in the mid-7th century BC. He was the successor of Tantamani, the last ruler of the 25th Dynasty of Egypt, and possibly a son of Taharqa or less likely of Tantamani, while his mother was a queen whose name is only partially preserved. Atlanersa&#x27;s reign immediately followed the collapse of Nubian control over Egypt, which witnessed the Assyrian conquest of Egypt and then the beginning of the Late Period under Psamtik I. The same period also saw the progressive cultural integration of Egyptian beliefs by the Kushite civilization.
 
-### test_query562 · negative_test_query562_00002 · PARTIAL
+### test_query299 · negative_test_query299_00001 · PARTIAL
 
-Windows 192106 / 1475015 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2892 passage 14
+Windows 188833 / 1506620 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 7015 passage 2
 
-Timor lies northwest of Australia in eastern Lesser Sundas
+592 BCE sack shifted Kushite capital to Meroë
 
 Evaluation | Training
 ---|---
-তিমুর অস্ট্রেলিয়ার উত্তরে অবস্থিত, এবং পূর্বাঞ্চলীয় সুন্দা দ্বীপপুঞ্জের দ্বীপগুলির মধ্যে একটি। সুম্বা, বাবর এবং সংশ্লিষ্ট ছোট দ্বীপগুলির সঙ্গে তিমুরের উত্তরের সুন্দা দ্বীপের দক্ষিণ দিকের বাইরের দ্বীপপুঞ্জটি ফ্লোরাস, আলোর এবং অভ্যন্তরের দ্বীপগুলির সাথে এবং তাদের পাশে সুলভিসী দ্বীপ মিলিত ভাবে একটি দ্বীপমালা গঠন করে। | The geography of East Timor exhibits a mountainous terrain on the eastern half of the island of Timor in Southeast Asia (or Oceania depending on definitions). East Timor includes the eastern half of Timor, the Ocussi-Ambeno region on the northwest portion of the island of Timor, and the islands of Atauro and Jaco. The country is located northwest of Australia in the Lesser Sunda Islands at the eastern end of the Indonesian Archipelago. &#x27;Timor&#x27; is a Portuguese derivation of &#x27;Timor&#x27;, the Malay word for &quot;Orient&quot;; the island of Timor is part of the Malay Archipelago and is the largest and easternmost of the Lesser Sunda Islands. East Timor is the only Asian nation to lie entirely within the Southern Hemisphere. The Loes River is the longest with a length of . This river system covers an area of . It is a small country with a land size of . The exclusive economic zone is .
+অব্যাহত ষড়যন্ত্রের কারণে, একটি মিশরীয় অভিযান ৫৯২ সালে কুশের রাজধানী নাপাতাকে পদচ্যুত করলে কুশির রাজধানীটি মেরোতে স্থানান্তরিত হয়, যেখানে কুশি রাজ্য আরও ৯০০ বছর টিকে ছিল। পার্সিয়ানরা নুবিয়া আক্রমণ করার চেষ্টা করেছিল বলে মনে করা হয়। | Statues of Senkamanisken have been found buried or hidden in the Jebel Barkal, presumably due to Psamtik II&#x27;s attack on Kush in 592 BC. A sphinx has also been found which was inscribed with his name. Objects bearing the name of this king have also been found in Meroë indicating that he placed a degree of importance to this site which would be the political capital of the Kushite kingdom after Psamtik II&#x27;s sack of Napata in 592 BC.
 
-### test_query563 · negative_test_query563_00002 · PARTIAL
+### test_query3 · negative_test_query3_00000 · PARTIAL
 
-Windows 192118 / 1488791 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4668 passage 10
+Windows 185291 / 557401 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13960 passage 12
 
-Japanese kanji are Chinese-derived characters still used
+Bovinae Bos taxonomy, livestock uses and religious role
 
 Evaluation | Training
 ---|---
-দুটি জাপানি পাঠ্যাংশই চীনা অক্ষর থেকে গৃহীত হয়েছে (কাতাকানা এবং হিরাগানা উভয় পাঠ্যাংশই কাঞ্জি নামে পরিচিত চীনা অক্ষরের পাশাপাশি দৈনন্দিন ব্যবহারে রয়েছে; কাঞ্জি, চীনা অক্ষরের সমান্তরালে বিকশিত হচ্ছে, তাদের নিজস্ব বৈশিষ্ট্য রয়েছে, কিন্তু চীনা এবং জাপানি ভাষা লিখন পদ্ধতি অনেকাংশে বোধগম্য, এমনকি ভাষাগুলোতে তাদের ব্যবহার একই না হলেও৷) | Chinese characters were historically adapted to write other languages spoken within the Sinosphere. Chinese characters in Japanese, Korean, and Vietnamese are known as kanji, hanja, and chữ Hán respectively. Of these, each also created their own characters for their internal use. These languages generally function very differently from Chinese, and belong to their own independent language families. In part due to this difference, Korean and Vietnamese are now written almost exclusively with alphabets designed to replace Chinese characters. This leaves Japanese as the sole major language unrelated to Chinese still written with Chinese characters.
+গরু গৃহপালিত &quot;রোমন্থক&quot; প্রাণীদের মধ্যে সবচেয়ে পরিচিত প্রাণী। এরা বোভিডি পরিবারের বোভিনি উপপরিবারের অন্তর্গত প্রাণী, যারা বস গণের বহুবিস্তৃত প্রজাতি। দুধ ও দুগ্ধজাত খাবার, মাংস (গোমাংস এবং বাছুরের মাংস) ও চামড়ার জন্য, এবং কৃষিকাজ ও গাড়ি টানার কাজে গরু ব্যবহৃত হয়। অন্যান্য পণ্যের মধ্যে চামড়া এবং সার বা জ্বালানীর জন্য গোবর অন্তর্ভুক্ত। ভারতের কিছু অঞ্চলে ধর্মীয় কারণে গরুকে গুরুত্ব ও মর্যাদা দেওয়া হয়ে | Cattle—colloquially cows—are the most common type of large domesticated ungulates. They are a prominent modern member of the subfamily Bovinae, are the most widespread species of the genus Bos, and are most commonly classified collectively as Bos taurus. Cattle are raised as livestock for meat (beef and veal), as dairy animals for milk and other dairy products, and as draft animals (oxen or bullocks that pull carts, plows and other implements). Other products include leather and dung for manure or fuel. In some regions, such as parts of India, cattle have significant religious meaning. From as few as 80 progenitors domesticated in southeast Turkey about 10,500 years ago, according to an estimate from 2011, there are 1.4 billion cattle in the world. In 2009, cattle became one of the first livestock animals to have a fully mapped genome. Some consider cattle the oldest form of wealth, and cattle raiding consequently one of the earliest forms of theft. Taxonomy Cattle were originally identified as three separate species: Bos taurus, the European or &quot;taurine&quot; cattle
 
-### test_query565 · negative_test_query565_00000 · PARTIAL
+### test_query3 · negative_test_query3_00000 · PARTIAL
 
-Windows 192139 / 1611977 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 23612 passage 7
+Windows 185292 / 557401 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13960 passage 12
 
-Toto speakers live in Totopara on Bhutan border
+Turkish domestication, early genome and wealth role
 
 Evaluation | Training
 ---|---
-টোটো ভারতের এক অতি ক্ষুদ্র জন গোষ্ঠী। পশ্চিমবঙ্গের আলিপুরদূয়ার জেলার উত্তর প্রান্তে ভুটান সীমান্তে তোর্ষা নদীর ধারে টোটোপাড়া গ্রামে এঁদের বাস। টোটোরা তাঁদের এই গ্রামের বাইরে অন্য কোথাও বাস করেননা। গত শতাব্দীর মাঝামাঝি একটি সমীক্ষায় দেখাগেলো টোটো উপজাতি প্রায় বিলুপ্ত হয়ে যাচ্ছে। ১৯৫১ সালের জনগণণায় এঁদের সংখ্যা কমে দাঁড়িয়ে ছিলো ৩২১-এ। পরবর্তী দশকগুলোতে টোটোদের রক্ষা করার জন্য সরকার কিছু কর্মসূচি | Toto (Bengali: , Toto: ) is a Sino-Tibetan language spoken on the border of India and Bhutan, by the tribal Toto people in Totopara, West Bengal along the border with Bhutan. It is also spoken in Subhapara, Dhunchipara, and Panchayatpara hillocks on India-Bhutan border in Jalpaiguri district, West Bengal (Ethnologue).
+ারতের কিছু অঞ্চলে ধর্মীয় কারণে গরুকে গুরুত্ব ও মর্যাদা দেওয়া হয়ে থাকে। ১০,৫০০ বছর পূর্বে দক্ষিণ-পূর্ব তুরস্কে ৮০টি বিভিন্ন বংশের গৃহপালিত পূর্বপুরুষ হিসেবে, ২০১১ সালের অনুমান অনুযায়ী সারা বিশ্বে প্রায় ১৩০ কোটি গরু রয়েছে। ২০০৯ সালে, গরু প্রথম প্রাণীসম্পদ প্রাণী যাদের সম্পূর্ণরূপে চিহ্ণিত জিনোম রয়েছে। কেউ কেউ গরুকে ধনসম্পদের প্রাচীনতম গঠন বিবেচনা করেন। অতি প্রাচীন কালে মানুষ যখন সভ্যতার ছোঁয়া পায়নি | Cattle—colloquially cows—are the most common type of large domesticated ungulates. They are a prominent modern member of the subfamily Bovinae, are the most widespread species of the genus Bos, and are most commonly classified collectively as Bos taurus. Cattle are raised as livestock for meat (beef and veal), as dairy animals for milk and other dairy products, and as draft animals (oxen or bullocks that pull carts, plows and other implements). Other products include leather and dung for manure or fuel. In some regions, such as parts of India, cattle have significant religious meaning. From as few as 80 progenitors domesticated in southeast Turkey about 10,500 years ago, according to an estimate from 2011, there are 1.4 billion cattle in the world. In 2009, cattle became one of the first livestock animals to have a fully mapped genome. Some consider cattle the oldest form of wealth, and cattle raiding consequently one of the earliest forms of theft. Taxonomy Cattle were originally identified as three separate species: Bos taurus, the European or &quot;taurine&quot; cattle
 
-### test_query565 · negative_test_query565_00002 · PARTIAL
+### test_query3 · negative_test_query3_00000 · PARTIAL
 
-Windows 192143 / 1611977 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 23612 passage 7
+Windows 185292 / 557398 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13960 passage 3
 
-Toto people live in Totopara near Bhutan
+Domestication approximately 10500 years ago by eighty progenitors
 
 Evaluation | Training
 ---|---
-মাত্র ২০০০ একর পরিসীমার টোটোপাড়া গ্রামটি টোটোদের একমাত্র বাসভূমি়। জলদাপাড়া অভয়ারণ্যের সন্নিকটে অবস্থিত এই গ্রামটির প্রাকৃতিক দৃশ্য অতি মনরম । ভুটান সীমান্ত বরাবর দাঁড়িয়ে আছে তাদিং পাহাড় । এই পাহাড়ের ঢালেই টোটোদের গ্রাম। পাহাড় ঘেরা এই গ্রামটি টোটো সংস্কৃতি এবং ধর্মের এক অবিছেদ্দ অঙ্গ। | Toto (Bengali: , Toto: ) is a Sino-Tibetan language spoken on the border of India and Bhutan, by the tribal Toto people in Totopara, West Bengal along the border with Bhutan. It is also spoken in Subhapara, Dhunchipara, and Panchayatpara hillocks on India-Bhutan border in Jalpaiguri district, West Bengal (Ethnologue).
+ারতের কিছু অঞ্চলে ধর্মীয় কারণে গরুকে গুরুত্ব ও মর্যাদা দেওয়া হয়ে থাকে। ১০,৫০০ বছর পূর্বে দক্ষিণ-পূর্ব তুরস্কে ৮০টি বিভিন্ন বংশের গৃহপালিত পূর্বপুরুষ হিসেবে, ২০১১ সালের অনুমান অনুযায়ী সারা বিশ্বে প্রায় ১৩০ কোটি গরু রয়েছে। ২০০৯ সালে, গরু প্রথম প্রাণীসম্পদ প্রাণী যাদের সম্পূর্ণরূপে চিহ্ণিত জিনোম রয়েছে। কেউ কেউ গরুকে ধনসম্পদের প্রাচীনতম গঠন বিবেচনা করেন। অতি প্রাচীন কালে মানুষ যখন সভ্যতার ছোঁয়া পায়নি | omesticated from wild aurochs (Bos primigenius) approximately 10,500 years ago. There were two major areas of domestication: one in the area that is now Turkey, giving rise to the taurine line, and a second in the area that is now Pakistan, resulting in the indicine line. Modern mitochondrial DNA variation indicates the taurine line may have arisen from as few as 80 aurochs tamed in the upper reaches of Mes
 
-### test_query566 · negative_test_query566_00000 · PARTIAL
+### test_query3 · negative_test_query3_00000 · PARTIAL
 
-Windows 192149 / 1090807 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 273 passage 12
+Windows 185291 / 477083 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5960 passage 3
 
-Chaklala airport renamed for Benazir Bhutto
+Beef, milk, hides and draft uses align
 
 Evaluation | Training
 ---|---
-রাওয়ালপিন্ডি হচ্ছে পাকিস্তানের সামরিক বাহিনীর কেন্দ্রীয় সদর দপ্তর। ১৯৬০-এর দশকে যখন রাজধানী হিসেবে ইসলামাবাদের গোড়াপত্তনের কাজ চলছিলো, তখন রাওয়ালপিন্ডি ছিলো পাকিস্তানের রাজধানী। বিভিন্ন প্রকার কল-কারখানার কেন্দ্রীয় সদরদপ্তর এখানে অবস্থিত। রাওয়ালপিন্ডিতে অবস্থিত প্রাক্তন চাকলালা বিমান বন্দর, পরবর্তীকালে যার নাম হয়েছিলো ইসলামাবাদ বিমান বন্দর; বর্তমানে &quot;বেনজির ভুট্টো আন্তর্জাতিক বিমান বন্দর&quot; নামে | Benazir Bhutto International Airport (, ) is a defunct airport which formerly served the Islamabad-Rawalpindi metropolitan area. It was the second-largest airport by air traffic in Pakistan, until 3 May 2018 when it was replaced by the new Islamabad International Airport. Also known as Chaklala Airbase, it was renamed after the late Pakistani prime minister Benazir Bhutto (1953–2007) in June 2008. The airport handled 4,767,860 passengers in 2015–16, compared to 3,610,566 in 2010–11.
+গরু গৃহপালিত &quot;রোমন্থক&quot; প্রাণীদের মধ্যে সবচেয়ে পরিচিত প্রাণী। এরা বোভিডি পরিবারের বোভিনি উপপরিবারের অন্তর্গত প্রাণী, যারা বস গণের বহুবিস্তৃত প্রজাতি। দুধ ও দুগ্ধজাত খাবার, মাংস (গোমাংস এবং বাছুরের মাংস) ও চামড়ার জন্য, এবং কৃষিকাজ ও গাড়ি টানার কাজে গরু ব্যবহৃত হয়। অন্যান্য পণ্যের মধ্যে চামড়া এবং সার বা জ্বালানীর জন্য গোবর অন্তর্ভুক্ত। ভারতের কিছু অঞ্চলে ধর্মীয় কারণে গরুকে গুরুত্ব ও মর্যাদা দেওয়া হয়ে | oxtail. Cattle also produce milk, and dairy cattle are specifically bred to produce the large quantities of milk processed and sold for human consumption. Cattle today are the basis of a multibillion-dollar industry worldwide. The international trade in beef for 2000 was over $30 billion and represented only 23% of world beef production. The production of milk, which is also made into cheese, butter, yogurt, and other dairy products, is comparable in economic size to beef production, and provides an important part of the food supply for many of the world&#x27;s people. Cattle hides, used for leather to make shoes, couches and clothing, are another widespread product. Cattle remain broadly used as draft animals in many developing countries, such as India. Cattle are also used in some sporting games, including rodeo and bullfighting. Cattle meat production Source: Helgi Library, World Bank, FAOSTAT About half the world&#x27;s meat comes from cattle. Dairy Certain breeds of cattle, such as the Holstein-Friesian, are used to produce milk, which can be processed into dairy products
 
-### test_query567 · negative_test_query567_00003 · PARTIAL
+### test_query3 · negative_test_query3_00007 · PARTIAL
 
-Windows 192165 / 1552086 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 13675 passage 1
+Windows 185300 / 780151 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 11503 passage 9
 
-Antiquities looted and sold globally to major institutions
+Yogananda&#x27;s Autobiography of a Yogi published in 1946
 
 Evaluation | Training
 ---|---
-যে সব পণ্যের ক্ষেত্রে আন্তর্জাতিক চোরাচালানী চক্র সক্রিয় তার মধ্যে অন্যতম হলো প্রত্নতত্ত্ব। স্বাভাবিক ভাবেই এসব পণ্যের রপ্তানী আইনতঃ নিষিদ্ধ। তাই চোরাচালানের মাধ্যমেই এ সব জিনিস দেশের বাইরে নেয়া হয় এবং উচ্চ মূল্যে বিক্রি করা হয়। পৃথিবীর বড় বড় জাদুঘরের সংগ্রহ গড়ে উঠেছে পাচারকৃত প্রত্নতত্ত্ব সংগ্রহের মাধ্যমে। বাংলাদেশ থেকে প্রায়শঃ কষ্ঠি পাথরের মূর্তি পাচারের ঘটনা পত্র-পত্রিকায় প্রকাশিত হয়ে থাকে। | For nearly 40 years, the group organised the systematic looting and theft of some of the most valuable Mediterranean artefacts ever found, &quot;laundering&quot; these stolen objects through corrupt international dealers and major auction houses, who then sold them on to major institutions and collectors around the world.
+Yogananda, P. 1946. The Autobiography of a Yogi. Los Angeles, California, USA: Self Realization Fellowship. . | Autobiography of a Yogi is an autobiography of Paramahansa Yogananda (January 5, 1893–March 7, 1952) first published in 1946. Yogananda was born Mukunda Lal Ghosh in Gorakhpur, India, into a Bengali family.
 
-### test_query568 · negative_test_query568_00000 · PARTIAL
+### test_query30 · negative_test_query30_00000 · PARTIAL
 
-Windows 192172 / 390476 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 748 passage 4
+Windows 185612 / 835532 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 11833 passage 15
 
-Legal age of consent varies by jurisdiction
+Fahrenheit freezing and boiling points at standard pressure
 
 Evaluation | Training
 ---|---
-আইনত, মানসিক পরিপক্কতা ও সুস্থতা সম্মতি প্রদানের অন্যতম শর্ত। দেশ ও রাষ্ট্রভেদে সম্মতি প্রদানের আইনগত বয়স ভিন্ন হয়ে থাকে। | Each U.S. state (and the District of Columbia) has its own age of consent. Currently state laws set the age of consent at 16, 17, or 18. The most common age is 16.
+আমেরিকা যুক্তরাষ্ট্রে তাপমাত্রা পরিমাপের জন্য ফারেনহাইট স্কেল ব্যবহৃত হয়।সমুদ্রতলে প্রমাণ বায়ুমন্ডলীয় চাপে বরফের হিমাঙ্ক 32°F এবং জলের স্ফুটনাঙ্ক 212°F। | The Fahrenheit scale is a temperature scale based on one proposed in 1724 by Dutch - German - Polish physicist Daniel Gabriel Fahrenheit (1686 -- 1736). It uses the degree Fahrenheit (symbol: ° F) as the unit. Several accounts of how he originally defined his scale exist. The lower defining point, 0 ° F, was established as the temperature of a solution of brine made from equal parts of ice, water and salt (ammonium chloride). Further limits were established as the melting point of ice (32 ° F) and his best estimate of the average human body temperature (96 ° F, about 2.6 ° F less than the modern value due to a later redefinition of the scale). The scale is now usually defined by two fixed points: the temperature at which water freezes into ice is defined as 32 ° F, and the boiling point of water is defined to be 212 ° F, a 180 ° F separation, as defined at sea level and standard atmospheric pressure.
 
-### test_query568 · negative_test_query568_00003 · PARTIAL
+### test_query30 · negative_test_query30_00003 · PARTIAL
 
-Windows 192175 / 1628866 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 26617 passage 13
+Windows 185616 / 559590 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14113 passage 0
 
-Informed medical consent requires understanding and applies beyond healthcare
+Absolute zero and SI temperature unit overlap
 
 Evaluation | Training
 ---|---
-জ্ঞাত সম্মতি চিকিৎসাক্ষেত্রে বহুল ব্যবহৃত। একজন রোগী সবকিছু জেনে বুঝে এবং ভবিষ্যতের সম্ভাব্য ফলাফল মাথায় রেখেই চিকিৎসার জন্য সম্মতি প্রদান করেন। অন্যান্য ক্ষেত্রেও এই সম্মতির ব্যবহার হয়। | Informed consent is a principle in medical ethics and medical law and media studies, that a patient must have sufficient information and understanding before making decisions about their medical care. Pertinent information may include risks and benefits of treatments, alternative treatments, the patient&#x27;s role in treatment, and their right to refuse treatment. In most systems, healthcare providers have a legal and ethical responsibility to ensure that a patient&#x27;s consent is informed. This principle applies more broadly than healthcare intervention, for example to conduct research and to disclose a person&#x27;s medical information.
+র্দিষ্ট।পরম শূন্য ব্যতীত এই স্কেলের কোনো সহায়ক তাপমাত্রা নেই। এটি কেলভিন স্কেল নামেই পরিচিত। বিজ্ঞান ও প্রযুক্তিতে ব্যাপকভাবে কেলভিন স্কেল ব্যবহৃত হয়। কেলভিন (এককটি ছোটো হাতের &quot;k&quot; দ্বারা প্রকাশ করা হয়) হল SI পদ্ধতিতে তাপমাত্রা পরিমাপের একক। তাপগতীয় ভারসাম্যের সময় একটি বস্তুর তাপমাত্রা সর্বদা পরম শূন্যের সাপেক্ষে ধনাত্মক হয়। আন্তর্জাতিকভাবে স্বীকৃত কেলভিন স্কেল ছাড়াও, লর্ড কেলভিন দ্বারা আবিষ্কৃত একটি | The kelvin is a unit of measure for temperature based upon an absolute scale. It is one of the seven base units in the International System of Units (SI) and is assigned the unit symbol K. The Kelvin scale is an absolute, thermodynamic temperature scale using as its null point absolute zero, the temperature at which all thermal motion ceases in the classical description of thermodynamics. The kelvin is defined as the fraction of the thermodynamic temperature of the triple point of water (exactly 0.01 °C or 32.018 °F). In other words, it is defined such that the triple point of water is exactly 273.16 K. The Kelvin scale is named after the Belfast-born, Glasgow University engineer and physicist William Lord Kelvin (1824–1907), who wrote of the need for an &quot;absolute thermometric scale&quot;. Unlike the degree Fahrenheit and degree Celsius, the kelvin is not referred to or typeset as a degree. The kelvin is the primary unit of temperature measurement in the physical sciences, but is often used in conjunction with the Celsius degree, which has the same magnitude. The definition
 
-### test_query568 · negative_test_query568_00003 · PARTIAL
+### test_query30 · negative_test_query30_00003 · PARTIAL
 
-Windows 192175 / 1169772 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 8216 passage 6
+Windows 185616 / 1617088 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 24503 passage 4
 
-Patients assess risks and expected consequences before consenting
+Kelvin absolute scale and SI unit match
 
 Evaluation | Training
 ---|---
-জ্ঞাত সম্মতি চিকিৎসাক্ষেত্রে বহুল ব্যবহৃত। একজন রোগী সবকিছু জেনে বুঝে এবং ভবিষ্যতের সম্ভাব্য ফলাফল মাথায় রেখেই চিকিৎসার জন্য সম্মতি প্রদান করেন। অন্যান্য ক্ষেত্রেও এই সম্মতির ব্যবহার হয়। | słości czy indywidualne interpretacje – mówi dr Piotr Lodziński z Kliniki Kardiologii Warszawskiego Uniwersytetu Medycznego, ekspert Sekcji Rytmu Serca Polskiego Towarzystwa Kardiologicznego. Zgoda na wykonanie procedury medycznej służy uświadomieniu pacjenta co do przygotowania, przebiegu, ryzyka i oczekiwanych efektów proponowanego badania i terapii, reguluje też kwestie odpowiedzialności z nimi związane. Eksperci wskazują dodatkowo na wartość kliniczną tego aktu. – Zgoda pacjenta jest niezmiernie istotnym narzędziem, ważnym zarówno dla pacjenta, jak i dla systemu ochrony zdrowia. Pozwala nie tylko uporządkować i uregulować procedurę, ale także pomóc pacjentowi lepiej przygotować się do badania i terapii, a lekarzowi dostarczyć wiele cennych informacji. Dzięki niej możemy precyzyjnie ustalić z pacjentem przebieg całej ścieżki diagnostyczno-terapeutycznej. Przez to cały proces leczenia przebiega sprawniej – mówi dr Piotr Lodziński. Kluczowe wywiady Jak przyznają eksperci, zdarza się, że pacjenci podczas wizyty w gabinecie lekarskim nie
+র্দিষ্ট।পরম শূন্য ব্যতীত এই স্কেলের কোনো সহায়ক তাপমাত্রা নেই। এটি কেলভিন স্কেল নামেই পরিচিত। বিজ্ঞান ও প্রযুক্তিতে ব্যাপকভাবে কেলভিন স্কেল ব্যবহৃত হয়। কেলভিন (এককটি ছোটো হাতের &quot;k&quot; দ্বারা প্রকাশ করা হয়) হল SI পদ্ধতিতে তাপমাত্রা পরিমাপের একক। তাপগতীয় ভারসাম্যের সময় একটি বস্তুর তাপমাত্রা সর্বদা পরম শূন্যের সাপেক্ষে ধনাত্মক হয়। আন্তর্জাতিকভাবে স্বীকৃত কেলভিন স্কেল ছাড়াও, লর্ড কেলভিন দ্বারা আবিষ্কৃত একটি | The kelvin, symbol K, is a unit of measurement for temperature. The Kelvin scale is an absolute scale, which is defined such that 0 K is absolute zero and a change of thermodynamic temperature by 1 kelvin corresponds to a change of thermal energy by . The Boltzmann constant was exactly defined in the 2019 redefinition of the SI base units such that the triple point of water is . The kelvin is the base unit of temperature in the International System of Units (SI), used alongside its prefixed forms. It is named after the Belfast-born and University of Glasgow-based engineer and physicist William Thomson, 1st Baron Kelvin (1824–1907).
 
-### test_query569 · negative_test_query569_00007 · PARTIAL
+### test_query30 · negative_test_query30_00004 · PARTIAL
 
-Windows 192188 / 860872 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 2850 passage 19
+Windows 185619 / 1617088 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 24503 passage 4
 
-Pointed arches direct forces downward, allowing greater height
+SI absolute scale redefined in 2019
 
 Evaluation | Training
 ---|---
-সূচ্যগ্র খিলান গথিক-শৈলী স্থাপত্যের নির্মাণকর্তা দ্বারা প্রায়ই ব্যবহৃত হয়। সূচ্যগ্র খিলান ব্যবহার করার সুবিধা, একটি বৃত্তাকার এর তুলনায় এটি বেসে বরং কম চাপ সৃষ্টি করে। এই উদ্ভাবনের জন্য গথিক স্থাপত্যের লম্বা এবং আরো ঘনিষ্ঠভাবে অবস্থানসূচক খোলার জন্য অনুমতি দেওয়া হয়েছে। | The Gothic vault, unlike the semi-circular vault of Roman and Romanesque buildings, can be used to roof rectangular and irregularly shaped plans such as trapezoids. The other structural advantage is that the pointed arch channels the weight onto the bearing piers or columns at a steep angle. This enabled architects to raise vaults much higher than was possible in Romanesque architecture. While, structurally, use of the pointed arch gave a greater flexibility to architectural form, it also gave Gothic architecture a very different and more vertical visual character than Romanesque.
+২০১৯ সালের মে মাস থেকে কেলভিনের মাত্রা পদার্থের অভ্যন্তরীন ঘটনার সঙ্গে সম্পর্কিত। পরিসংখ্যানগত বলবিদ্যার ক্ষেত্রে চিহ্নিতকরণ হয়েছে।এর আগে, 1954 সাল থেকে কেলভিন কে SI পদ্ধতিতে তাপগতীয় তাপমাত্রা হিসেবে সংজ্ঞায়িত করা হয়েছিল। দ্বিতীয় সহায়ক তাপমাত্রা হিসেবে জলের ত্রিবিন্দুর নির্ভরযোগ্য ও পুনরুৎপাদনযোগ্য তাপমাত্রা ব্যবহার করে, প্রথম সহায়ক বিন্দু হলো 0K বা পরম শূন্যে। ঐতিহাসিকভাবে জলের ত্রিবিন্দুর | The kelvin, symbol K, is a unit of measurement for temperature. The Kelvin scale is an absolute scale, which is defined such that 0 K is absolute zero and a change of thermodynamic temperature by 1 kelvin corresponds to a change of thermal energy by . The Boltzmann constant was exactly defined in the 2019 redefinition of the SI base units such that the triple point of water is . The kelvin is the base unit of temperature in the International System of Units (SI), used alongside its prefixed forms. It is named after the Belfast-born and University of Glasgow-based engineer and physicist William Thomson, 1st Baron Kelvin (1824–1907).
 
-### test_query569 · negative_test_query569_00007 · PARTIAL
+### test_query30 · negative_test_query30_00004 · PARTIAL
 
-Windows 192188 / 613434 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17966 passage 2
+Windows 185620 / 466857 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5336 passage 0
 
-Pointed Gothic vault lessens thrust and allows larger openings
+Absolute zero and 273.16 K triple point
 
 Evaluation | Training
 ---|---
-সূচ্যগ্র খিলান গথিক-শৈলী স্থাপত্যের নির্মাণকর্তা দ্বারা প্রায়ই ব্যবহৃত হয়। সূচ্যগ্র খিলান ব্যবহার করার সুবিধা, একটি বৃত্তাকার এর তুলনায় এটি বেসে বরং কম চাপ সৃষ্টি করে। এই উদ্ভাবনের জন্য গথিক স্থাপত্যের লম্বা এবং আরো ঘনিষ্ঠভাবে অবস্থানসূচক খোলার জন্য অনুমতি দেওয়া হয়েছে। | Chapelle, York Minster, Gloucester Cathedral. The increase in size between windows of the Romanesque and Gothic periods is related to the use of the ribbed vault, and in particular, the pointed ribbed vault which channeled the weight to a supporting shaft with less outward thrust than a semicircular vault. Walls did not need to be so weighty. A further development was the flying buttress which arched externally from the springing of the vault across the roof of the aisle to a large buttress pier projecting well beyond the line of the external wall. These piers were often surmounted by a pinnacle or statue, further adding to the downward weight, and counteracting the outward thrust of the vault and buttress arch as well as stress from wind loading. The internal columns of the arcade with their attached shafts, the ribs of the vault and the flying buttresses, with their associated vertical buttresses jutting at right-angles to the building, created a stone skeleton. Between these parts, the walls and the infill of the vaults could be of lighter construction. Between the narrow
+থম সহায়ক বিন্দু হলো 0K বা পরম শূন্যে। ঐতিহাসিকভাবে জলের ত্রিবিন্দুর তাপমাত্রা 273.16K নির্ধারিত হয়েছিল। বর্তমানে এটি একটি পরীক্ষামূলকভাবে পরিমাপিত পরিমাণ। সমুদ্রতলে প্রমাণ বায়ুমন্ডলীয় চাপে জলের হিমাঙ্ক 273.15K (0°C)এর খুব কাছাকাছি। | and the triple point of VSMOW (specially purified water). This definition also precisely relates the Celsius scale to the kelvin scale, which defines the SI base unit of thermodynamic temperature with symbol K. Absolute zero, the lowest temperature possible, is defined as being precisely 0 K and −273.15 °C. The temperature of the triple point of water is defined as precisely 273.16 K and 0.01 °C. This definition fixes the magnitude of both the degree Celsius and the kelvin as precisely 1 part in 273.16 (approximately 0.00366) of the difference between absolute zero and the triple point of water. Thus, it sets the magnitude of one degree Celsius and that of one kelvin as exactly the same. Additionally, it establishes the difference between the two scales&#x27; null points as being precisely 273.15 degrees Celsius ( and ). History In 1742, Swedish astronomer Anders Celsius (1701–1744) created a temperature scale which was the reverse of the scale now known by the name &quot;Celsius&quot;: 0 represented the boiling point of water, while 100 represented the freezing point of water.
 
-### test_query569 · negative_test_query569_00007 · PARTIAL
+### test_query30 · negative_test_query30_00004 · PARTIAL
 
-Windows 192188 / 613444 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17966 passage 8
+Windows 185619 / 1354132 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 21215 passage 5
 
-Pointed Gothic arches concentrate thrust and allow taller structures
+Historical Kelvin definition endpoints and replacement year
 
 Evaluation | Training
 ---|---
-সূচ্যগ্র খিলান গথিক-শৈলী স্থাপত্যের নির্মাণকর্তা দ্বারা প্রায়ই ব্যবহৃত হয়। সূচ্যগ্র খিলান ব্যবহার করার সুবিধা, একটি বৃত্তাকার এর তুলনায় এটি বেসে বরং কম চাপ সৃষ্টি করে। এই উদ্ভাবনের জন্য গথিক স্থাপত্যের লম্বা এবং আরো ঘনিষ্ঠভাবে অবস্থানসূচক খোলার জন্য অনুমতি দেওয়া হয়েছে। | 1093. Pointed arches also occur extensively in Romanesque decorative blind arcading, where semi-circular arches overlap each other in a simple decorative pattern, and the points are accidental to the design. Functions The Gothic vault, unlike the semi-circular vault of Roman and Romanesque buildings, can be used to roof rectangular and irregularly shaped plans such as trapezoids. The other structural advantage is that the pointed arch channels the weight onto the bearing piers or columns at a steep angle. This enabled architects to raise vaults much higher than was possible in Romanesque architecture. While, structurally, use of the pointed arch gave a greater flexibility to architectural form, it also gave Gothic architecture a very different and more vertical visual character than Romanesque. In Gothic architecture the pointed arch is used in every location where a vaulted shape is called for, both structural and decorative. Gothic openings such as doorways, windows, arcades and galleries have pointed arches. Gothic vaulting above spaces both large and small is usually
+২০১৯ সালের মে মাস থেকে কেলভিনের মাত্রা পদার্থের অভ্যন্তরীন ঘটনার সঙ্গে সম্পর্কিত। পরিসংখ্যানগত বলবিদ্যার ক্ষেত্রে চিহ্নিতকরণ হয়েছে।এর আগে, 1954 সাল থেকে কেলভিন কে SI পদ্ধতিতে তাপগতীয় তাপমাত্রা হিসেবে সংজ্ঞায়িত করা হয়েছিল। দ্বিতীয় সহায়ক তাপমাত্রা হিসেবে জলের ত্রিবিন্দুর নির্ভরযোগ্য ও পুনরুৎপাদনযোগ্য তাপমাত্রা ব্যবহার করে, প্রথম সহায়ক বিন্দু হলো 0K বা পরম শূন্যে। ঐতিহাসিকভাবে জলের ত্রিবিন্দুর | By international agreement, between 1954 and 2019 the unit and the Celsius scale were defined by absolute zero and the triple point of water. After 2007, it was clarified that this definition referred to Vienna Standard Mean Ocean Water (VSMOW), a precisely defined water standard. This definition also precisely related the Celsius scale to the scale of the kelvin, the SI base unit of thermodynamic temperature with symbol K. Absolute zero, the lowest temperature possible, is defined as being exactly 0 K and −273.15 °C. Until 19 May 2019, the temperature of the triple point of water was defined as exactly .
 
-### test_query57 · negative_test_query57_00000 · PARTIAL
+### test_query30 · negative_test_query30_00004 · PARTIAL
 
-Windows 185987 / 567785 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14666 passage 7
+Windows 185619 / 559592 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14113 passage 1
 
-Same observable universe counts and galaxy size extremes
+1954 triple-point definition and absolute zero
 
 Evaluation | Training
 ---|---
-জ্যোতির্বিদরা মনে করছেন দৃশ্যমান মহাবিশ্বে প্রায় ১০০ বিলিয়ন (১০+১১) গ্যালাক্সি আছে। এই গ্যালাক্সিরা খুব ছোট হতে পারে, যেমন মাত্র ১০ মিলিয়ন (বা ১ কোটি) তারা সংবলিত বামন গ্যালাক্সি অথবা খুব বড় হতে পারে, দৈত্যাকার গ্যালাক্সিগুলিতে ১০০০ বিলিয়ন তারা থাকতে পারে (আমাদের গ্যালাক্সি ছায়াপথের ১০ গুণ বেশি)। দৃশ্যমান মহাবিশ্বে আনুমানিক ৩ x ১০+২৩টি তারা থাকতে পারে। | . However, over shorter length-scales, matter tends to clump hierarchically; many atoms are condensed into stars, most stars into galaxies, most galaxies into clusters, superclusters and, finally, large-scale galactic filaments. The observable Universe contains approximately 300 sextillion (3) stars and more than 100 billion (1011) galaxies. Typical galaxies range from dwarfs with as few as ten million (107) stars up to giants with one trillion (1012) stars. Between the structures are voids, which are typically 10–150 Mpc (33 million–490 million ly) in diameter. The Milky Way is in the Local Group of galaxies, which in turn is in the Laniakea Supercluster. This supercluster spans over 500 million light years, while the Local Group spans over 10 million light years. The Universe also has vast regions of relative emptiness; the largest known void measures 1.8 billion ly (550 Mpc) across. The observable Universe is isotropic on scales significantly larger than superclusters, meaning that the statistical properties of the Universe are the same in all directions as observed
+২০১৯ সালের মে মাস থেকে কেলভিনের মাত্রা পদার্থের অভ্যন্তরীন ঘটনার সঙ্গে সম্পর্কিত। পরিসংখ্যানগত বলবিদ্যার ক্ষেত্রে চিহ্নিতকরণ হয়েছে।এর আগে, 1954 সাল থেকে কেলভিন কে SI পদ্ধতিতে তাপগতীয় তাপমাত্রা হিসেবে সংজ্ঞায়িত করা হয়েছিল। দ্বিতীয় সহায়ক তাপমাত্রা হিসেবে জলের ত্রিবিন্দুর নির্ভরযোগ্য ও পুনরুৎপাদনযোগ্য তাপমাত্রা ব্যবহার করে, প্রথম সহায়ক বিন্দু হলো 0K বা পরম শূন্যে। ঐতিহাসিকভাবে জলের ত্রিবিন্দুর | unit of temperature measurement in the physical sciences, but is often used in conjunction with the Celsius degree, which has the same magnitude. The definition implies that absolute zero (0 K) is equivalent to . History In 1848, Lord Kelvin wrote in his paper, On an Absolute Thermometric Scale, of the need for a scale whereby &quot;infinite cold&quot; (absolute zero) was the scale&#x27;s null point, and which used the degree Celsius for its unit increment. Kelvin calculated that absolute zero was equivalent to −273 °C on the air thermometers of the time. This absolute scale is known today as the Kelvin thermodynamic temperature scale. Kelvin&#x27;s value of &quot;−273&quot; was the negative reciprocal of 0.00366—the accepted expansion coefficient of gas per degree Celsius relative to the ice point, giving a remarkable consistency to the currently accepted value. In 1954, the Resolution 3 of the 10th CGPM gave the Kelvin scale its modern definition by designating the triple point of water as its second defining point and assigned its temperature to exactly 273.16 kelvins. In 1967/1968 Resolution 3
 
-### test_query57 · negative_test_query57_00001 · PARTIAL
+### test_query30 · negative_test_query30_00004 · PARTIAL
 
-Windows 185988 / 567777 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14666 passage 3
+Windows 185620 / 559592 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14113 passage 1
 
-Dark matter comprises most matter and inferred gravitationally
+Historical zero and water triple-point references
 
 Evaluation | Training
 ---|---
-বর্তমানের মহাজাগতিক মডেল অনুযায়ী মহাবিশ্বের মূল উপাদান মূলতঃ কৃষ্ণ বা অন্ধকার শক্তি। ধরা হচ্ছে যে এই শক্তি সারা মহাবিশ্বে ছড়িয়ে আছে এবং মহাবিশ্বের প্রসারণের পিছনে মূল ভূমিকা পালন করছে। কৃষ্ণ শক্তির পরিমাণ যেখানে ৭৪% ভাগ ধরা হয়, মোট বস্তুর পরিমাণ সেখানে ২৬%। কিন্তু এই বস্তুর মধ্যে ২২% কৃষ্ণ বস্তু ও ৪% দৃশ্যমান বস্তু। কৃষ্ণ বস্তুর অস্তিত্ব পরোক্ষভাবে গ্যালাক্সির ঘূর্ণন, গ্যালাক্সিপুঞ্জ, মহাকর্ষীয় লেন্সিং, | be equivalent to vacuum energy. Scalar fields having only a slight amont of spatial inhomogeneity would be difficult to distinguish from a cosmological constant. Dark matter Dark matter is a hypothetical kind of matter that is invisible to the entire electromagnetic spectrum, but which accounts for most of the matter in the Universe. The existence and properties of dark matter are inferred from its gravitational effects on visible matter, radiation, and the large-scale structure of the Universe. Other than neutrinos, a form of hot dark matter, dark matter has not been detected directly, making it one of the greatest mysteries in modern astrophysics. Dark matter neither emits nor absorbs light or any other electromagnetic radiation at any significant level. Dark matter is estimated to constitute 26.8% of the total mass–energy and 84.5% of the total matter in the Universe.Sean Carroll, Ph.D., Cal Tech, 2007, The Teaching Company, Dark Matter, Dark Energy: The Dark Side of the Universe, Guidebook Part 2 page 46, Accessed Oct. 7, 2013, &quot;...dark matter: An invisible, essentially
+থম সহায়ক বিন্দু হলো 0K বা পরম শূন্যে। ঐতিহাসিকভাবে জলের ত্রিবিন্দুর তাপমাত্রা 273.16K নির্ধারিত হয়েছিল। বর্তমানে এটি একটি পরীক্ষামূলকভাবে পরিমাপিত পরিমাণ। সমুদ্রতলে প্রমাণ বায়ুমন্ডলীয় চাপে জলের হিমাঙ্ক 273.15K (0°C)এর খুব কাছাকাছি। | unit of temperature measurement in the physical sciences, but is often used in conjunction with the Celsius degree, which has the same magnitude. The definition implies that absolute zero (0 K) is equivalent to . History In 1848, Lord Kelvin wrote in his paper, On an Absolute Thermometric Scale, of the need for a scale whereby &quot;infinite cold&quot; (absolute zero) was the scale&#x27;s null point, and which used the degree Celsius for its unit increment. Kelvin calculated that absolute zero was equivalent to −273 °C on the air thermometers of the time. This absolute scale is known today as the Kelvin thermodynamic temperature scale. Kelvin&#x27;s value of &quot;−273&quot; was the negative reciprocal of 0.00366—the accepted expansion coefficient of gas per degree Celsius relative to the ice point, giving a remarkable consistency to the currently accepted value. In 1954, the Resolution 3 of the 10th CGPM gave the Kelvin scale its modern definition by designating the triple point of water as its second defining point and assigned its temperature to exactly 273.16 kelvins. In 1967/1968 Resolution 3
 
-### test_query57 · negative_test_query57_00002 · PARTIAL
+### test_query30 · negative_test_query30_00004 · PARTIAL
 
-Windows 185990 / 446755 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4212 passage 4
+Windows 185619 / 559590 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14113 passage 0
 
-Baryons contain quarks and electron is a lepton
+Older definition uses zero and water triple point
 
 Evaluation | Training
 ---|---
-মহাবিশ্বের সংঙ্গে আমাদের পরিচয় দৃশ্যমান বস্তুর আঙ্গিকে। পরমাণু ও পরমাণু দ্বারা গঠিত যৌগ পদার্থ দিয়ে এই দৃশ্যমান বিশ্ব গঠিত। পরমাণুর কেন্দ্রে নিউক্লিয়াস প্রোটন ও নিউট্রন দিয়ে গঠিত। প্রোটন ও নিউট্রনকে ব্যারিয়ন বলা হয়। ব্যারিয়ন তিনটি কোয়ার্ক কণা দিয়ে গঠিত। অন্যদিকে দুটি কোয়ার্ক কণা দিয়ে গঠিত কণাদের মেজন বলা হয়। অন্যদিকে লেপটন কণা কোয়ার্ক দিয়ে গঠিত নয়। সবেচেয়ে পরিচিত লেপটন কণা হচ্ছে ইলেকট্রন। | ptons As seen in the above discussion, many early definitions of what can be called ordinary matter were based upon its structure or building blocks. On the scale of elementary particles, a definition that follows this tradition can be stated as: ordinary matter is everything that is composed of elementary fermions, namely quarks and leptons. The connection between these formulations follows. Leptons (the most famous being the electron), and quarks (of which baryons, such as protons and neutrons, are made) combine to form atoms, which in turn form molecules. Because atoms
+২০১৯ সালের মে মাস থেকে কেলভিনের মাত্রা পদার্থের অভ্যন্তরীন ঘটনার সঙ্গে সম্পর্কিত। পরিসংখ্যানগত বলবিদ্যার ক্ষেত্রে চিহ্নিতকরণ হয়েছে।এর আগে, 1954 সাল থেকে কেলভিন কে SI পদ্ধতিতে তাপগতীয় তাপমাত্রা হিসেবে সংজ্ঞায়িত করা হয়েছিল। দ্বিতীয় সহায়ক তাপমাত্রা হিসেবে জলের ত্রিবিন্দুর নির্ভরযোগ্য ও পুনরুৎপাদনযোগ্য তাপমাত্রা ব্যবহার করে, প্রথম সহায়ক বিন্দু হলো 0K বা পরম শূন্যে। ঐতিহাসিকভাবে জলের ত্রিবিন্দুর | The kelvin is a unit of measure for temperature based upon an absolute scale. It is one of the seven base units in the International System of Units (SI) and is assigned the unit symbol K. The Kelvin scale is an absolute, thermodynamic temperature scale using as its null point absolute zero, the temperature at which all thermal motion ceases in the classical description of thermodynamics. The kelvin is defined as the fraction of the thermodynamic temperature of the triple point of water (exactly 0.01 °C or 32.018 °F). In other words, it is defined such that the triple point of water is exactly 273.16 K. The Kelvin scale is named after the Belfast-born, Glasgow University engineer and physicist William Lord Kelvin (1824–1907), who wrote of the need for an &quot;absolute thermometric scale&quot;. Unlike the degree Fahrenheit and degree Celsius, the kelvin is not referred to or typeset as a degree. The kelvin is the primary unit of temperature measurement in the physical sciences, but is often used in conjunction with the Celsius degree, which has the same magnitude. The definition
 
-### test_query57 · negative_test_query57_00002 · PARTIAL
+### test_query30 · negative_test_query30_00004 · PARTIAL
 
-Windows 185990 / 446754 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4212 passage 4
+Windows 185620 / 390765 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 797 passage 14
 
-Atoms contain protons neutrons and electrons; nucleons quark-based
+Absolute zero triple point and freezing values
 
 Evaluation | Training
 ---|---
-মহাবিশ্বের সংঙ্গে আমাদের পরিচয় দৃশ্যমান বস্তুর আঙ্গিকে। পরমাণু ও পরমাণু দ্বারা গঠিত যৌগ পদার্থ দিয়ে এই দৃশ্যমান বিশ্ব গঠিত। পরমাণুর কেন্দ্রে নিউক্লিয়াস প্রোটন ও নিউট্রন দিয়ে গঠিত। প্রোটন ও নিউট্রনকে ব্যারিয়ন বলা হয়। ব্যারিয়ন তিনটি কোয়ার্ক কণা দিয়ে গঠিত। অন্যদিকে দুটি কোয়ার্ক কণা দিয়ে গঠিত কণাদের মেজন বলা হয়। অন্যদিকে লেপটন কণা কোয়ার্ক দিয়ে গঠিত নয়। সবেচেয়ে পরিচিত লেপটন কণা হচ্ছে ইলেকট্রন। | Based on protons, neutrons and electrons A definition of &quot;matter&quot; more fine-scale than the atoms and molecules definition is: matter is made up of what atoms and molecules are made of, meaning anything made of positively charged protons, neutral neutrons, and negatively charged electrons. This definition goes beyond atoms and molecules, however, to include substances made from these building blocks that are not simply atoms or molecules, for example white dwarf matter—typically, carbon and oxygen nuclei in a sea of degenerate electrons. At a microscopic level, the constituent &quot;particles&quot; of matter such as protons, neutrons, and electrons obey the laws of quantum mechanics and exhibit wave–particle duality. At an even deeper level, protons and neutrons are made up of quarks and the force fields (gluons) that bind them together (see Quarks and leptons definition below). Based on quarks and leptons As seen in the above discussion, many early definitions of what can be called ordinary matter were based upon its structure or building blocks. On the scale of elementary
+থম সহায়ক বিন্দু হলো 0K বা পরম শূন্যে। ঐতিহাসিকভাবে জলের ত্রিবিন্দুর তাপমাত্রা 273.16K নির্ধারিত হয়েছিল। বর্তমানে এটি একটি পরীক্ষামূলকভাবে পরিমাপিত পরিমাণ। সমুদ্রতলে প্রমাণ বায়ুমন্ডলীয় চাপে জলের হিমাঙ্ক 273.15K (0°C)এর খুব কাছাকাছি। | The Celsius scale was based on 0 ° C for the freezing point of water and 100 ° C for the boiling point of water at 1 atm pressure following a change introduced in 1743 by Jean - Pierre Christin to reverse the Celsius thermometer scale (from water boiling at 0 degrees and ice melting at 100 degrees). This scale is widely taught in schools today. By international agreement the unit ``degree Celsius &#x27;&#x27;and the Celsius scale are currently defined by two different temperatures: absolute zero, and the triple point of Vienna Standard Mean Ocean Water (VSMOW), a specially purified water. This definition also precisely relates the Celsius scale to the Kelvin scale, which defines the SI base unit of thermodynamic temperature with symbol K. Absolute zero, the lowest temperature possible, is defined as being exactly 0 K and − 273.15 ° C. The temperature of the triple point of water is defined as exactly 273.16 K (0.01 ° C; 32.02 ° F).
 
-### test_query57 · negative_test_query57_00002 · PARTIAL
+### test_query30 · negative_test_query30_00006 · PARTIAL
 
-Windows 185990 / 448397 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4299 passage 1
+Windows 185622 / 557921 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13990 passage 13
 
-Protons and neutrons are three-quark baryons
+Empirical thermometers depend on mercury thermal expansion
 
 Evaluation | Training
 ---|---
-মহাবিশ্বের সংঙ্গে আমাদের পরিচয় দৃশ্যমান বস্তুর আঙ্গিকে। পরমাণু ও পরমাণু দ্বারা গঠিত যৌগ পদার্থ দিয়ে এই দৃশ্যমান বিশ্ব গঠিত। পরমাণুর কেন্দ্রে নিউক্লিয়াস প্রোটন ও নিউট্রন দিয়ে গঠিত। প্রোটন ও নিউট্রনকে ব্যারিয়ন বলা হয়। ব্যারিয়ন তিনটি কোয়ার্ক কণা দিয়ে গঠিত। অন্যদিকে দুটি কোয়ার্ক কণা দিয়ে গঠিত কণাদের মেজন বলা হয়। অন্যদিকে লেপটন কণা কোয়ার্ক দিয়ে গঠিত নয়। সবেচেয়ে পরিচিত লেপটন কণা হচ্ছে ইলেকট্রন। | (such as protons or atomic nuclei) are bound states of two or more elementary particles. For example, a proton is made of two up quarks and one down quark, while the atomic nucleus of helium-4 is composed of two protons and two neutrons. The neutron is made of two down quarks and one up quark. Composite particles include all hadrons: these include baryons (such as protons and neutrons) and mesons (such as pions and kaons). By mass In special relativity, the energy of a particle at rest equals its mass times the speed of light squared, E = mc2. That is, mass can be expressed in terms of energy and vice versa. If a particle has a frame of reference where it lies at rest, then it has a positive rest mass and is referred to as massive. All composite particles are massive. Baryons (meaning &quot;heavy&quot;) tend to have greater mass than mesons (meaning &quot;intermediate&quot;), which in turn tend to be heavier than leptons (meaning &quot;lightweight&quot;), but the heaviest lepton (the tau particle) is heavier than the two lightest flavours of baryons (nucleons). It is also certain that any particle with an
+অভিজ্ঞতামূলক তাপমাত্রা পরিমাপের স্কেল গুলো পদার্থের ম্যাক্রোস্কোপিক (পদার্থের বাইরে থেকে দৃশ্যমান এমন) ভৌত ধর্মগুলোর পরিমাপের ওপর সরাসরি নির্ভরশীল। উদাহরণ স্বরূপ, পারদস্তম্ভের উচ্চতা যা একটি কাচের প্রাচীর দেওয়া কৈশিক নলের মধ্যে সীমাবদ্ধ, তা মূলত তাপমাত্রা নির্ভর এবং এটি পারদ থার্মোমিটারের মূল নীতি। এই ধরনের স্কেল শুধুমাত্র তাপমাত্রার নির্দিষ্ট পরিসীমার মধ্যে বৈধ। উদাহরণ স্বরূপ, পারদের স্ফূটনাঙ্কের ওপর | as the universal property of producing blackbody radiation. Thermometric materials There are various kinds of empirical thermometer based on material properties. Many empirical thermometers rely on the constitutive relation between pressure, volume and temperature of their thermometric material. For example, mercury expands when heated. If it is used for its relation between pressure and volume and temperature, a thermometric material must have three properties: (1) Its heating and cooling must be rapid. That is to say, when a quantity of heat enters or leaves a body of the material, the material must expand or contract to its final volume or reach its final pressure
 
-### test_query57 · negative_test_query57_00006 · PARTIAL
+### test_query300 · negative_test_query300_00003 · PARTIAL
 
-Windows 185997 / 1543147 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 12352 passage 5
+Windows 188845 / 533267 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12403 passage 3
 
-Galaxy structures cluster where soap-bubble boundaries intersect
+Skin, brain and kidney abscesses, spreading infection
 
 Evaluation | Training
 ---|---
-নের বুদবুদ দিয়ে এই ধরনের গ্যালাক্সিপুঞ্জ গঠনের মডেল করা যায়। দুটো বুদবুদের দেওয়াল যেখানে মেশে সেখানেই যেন গ্যালাক্সির ফিতা সৃষ্টি হয়েছে। | The luminous galaxies in the halo are concentrated in a small number of clouds (94% in 7 clouds). This distribution indicates that &quot;most of the volume of the supergalactic plane is a great void.&quot; A helpful analogy that matches the observed distribution is that of soap bubbles. Flattish clusters and superclusters are found at the intersection of bubbles, which are large, roughly spherical (on the order of 20–60 Mpc in diameter) voids in space. Long filamentary structures seem to predominate. An example of this is the Hydra–Centaurus Supercluster, the nearest supercluster to the LS, which starts at a distance of roughly 30 Mpc and extends to 60 Mpc.
+ফোড়া যে কোনও ধরনের টিস্যুতে দেখা যায়। তবে বেশিরভাগ ক্ষেত্রে ত্বকের পৃষ্ঠে, (যেখানে সেগুলি ফোড়া বা গভীর ত্বকের ফোড়া হিসাবে পরিচিত), ফুসফুস, মস্তিষ্ক, দাঁত, বৃক্ক এবং টনসিলে ফোড়া হতে দেখা যায়। বড় ধরনের জটিলতার মধ্যে রয়েছে ফোড়াযুক্ত স্থানে সৃষ্ট বিষাক্ত উপাদানগুলো সংলগ্ন বা দূরবর্তী টিস্যুতে ছড়িয়ে পড়ে। ক্ষেত্রবিশেষে বিস্তৃত আঞ্চলিক টিস্যুর মৃত্যু (গ্যাংগ্রিন) হতে পারে। | ativa (HS). Complications The most common complications of boils are scarring and infection or abscess of the skin, spinal cord, brain, kidneys, or other organs. Infections may also spread to the bloodstream (bacteremia) and become life-threatening. S. aureus strains first infect the skin and its structures (for example, sebaceous glands, hair follicles) or invade damaged skin (cuts, abrasions). Sometimes the infections are relatively limited (such as a stye, boil, furuncle,
 
-### test_query570 · negative_test_query570_00004 · PARTIAL
+### test_query301 · negative_test_query301_00000 · PARTIAL
 
-Windows 192193 / 1536943 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 11404 passage 15
+Windows 188851 / 1596062 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 20904 passage 9
 
-Mountain rain shadow yields dry Anatolian Plateau
+2020 disputed Karabakh conflict involved Armenia and Azerbaijan
 
 Evaluation | Training
 ---|---
-পর্বতশৃঙ্গ, উত্তর দিকের পন্টিক পর্বত এবং দক্ষিণ দিকের টেরাস পর্বত-এর দ্বারা অর্ধ-শুষ্ক বৃষ্টিচ্ছায় হ&#x27;ল আনাতোলিয়ান মালভূমি। | The Anatolian Plateau, which lies south of the range, has a considerably drier and more continental climate than the humid and mild coast, owing to the mountains&#x27; rain shadow effect.
+উল্লেখ্য বিতর্কিত নাগার্নো-কারাবাগ অঞ্চল নিয়ে আজারবাইজানের সাথে আর্মেনিয়ার ২৭ সেপ্টেম্বর ২০২০ থেকে সামরিক সংঘাত চলে আসছে।এতে এ পর্যন্ত দু দেশের প্রায় ৩০০ এর বেশি বেসামরিক লোকজন নিহতের ঘটনা ঘটেছে। | The Second Nagorno-Karabakh War was an armed conflict in 2020 that took place in the disputed region of Nagorno-Karabakh and the surrounding occupied territories. It was a major escalation of an unresolved conflict over the region, involving Azerbaijan, Armenia and the self-declared Armenian breakaway state of Artsakh. The war lasted for 44 days and resulted in Azerbaijani victory, with the defeat igniting anti-government protests in Armenia. Post-war skirmishes continued in the region, including substantial clashes in 2022.
 
-### test_query570 · negative_test_query570_00007 · PARTIAL
+### test_query301 · negative_test_query301_00000 · PARTIAL
 
-Windows 192196 / 389751 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 621 passage 5
+Windows 188851 / 1596063 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 20904 passage 14
 
-Andes generate dry rain shadow over eastern Patagonia
+September 27 fighting began in Nagorno-Karabakh
 
 Evaluation | Training
 ---|---
-ক্যুয়ো এবং পূর্ব পাটাগোনিয়া বৃষ্টিচ্ছায় অঞ্চল। আন্দিজ-এর উচ্চতা কমার সাথে সাথে, তার পূর্ব পাদদেশের পাশের জমির শুষ্কতাও দক্ষিণে হ্রাস পায়। ফলে আটলান্টিক উপকূলীয় জলবায়ুর নিদর্শন গঠনে অবদান রাখে। আর তারই ফলে প্যাটাগোনিয়ান মরুভূমি আরও পুরোপুরি বিকাশ লাভ করেছে, যা শুকনো ডায়াগোনাল নামে পরিচিত। ক্যুয়ো এবং উত্তর প্যাটাগোনিয়ার আর্জেন্টিনিয়ান ওয়াইন অঞ্চলটি পুরোপুরি সেচের উপর নির্ভরশীল। আন্দিজ-এর | cooling adiabactically. Most of the moisture is dropped on the Chilean side, causing abundant precipitation and cloudiness while on the Argentine side, the air warms adiabatically, causing it to become drier as it descends. Thus, an extensive rain -- shadow is present in much of Patagonia, causing it to receive very little precipitation. The Sierras Pampeanas influences the climate on a much smaller scale than the Andes.
+উল্লেখ্য বিতর্কিত নাগার্নো-কারাবাগ অঞ্চল নিয়ে আজারবাইজানের সাথে আর্মেনিয়ার ২৭ সেপ্টেম্বর ২০২০ থেকে সামরিক সংঘাত চলে আসছে।এতে এ পর্যন্ত দু দেশের প্রায় ৩০০ এর বেশি বেসামরিক লোকজন নিহতের ঘটনা ঘটেছে। | Fighting began on the morning of 27 September, with an Azerbaijani offensive along the line of contact established in the aftermath of the First Nagorno-Karabakh War (1988–1994). Clashes were particularly intense in the less mountainous districts of southern Nagorno-Karabakh. Turkey provided military support to Azerbaijan.
 
-### test_query571 · negative_test_query571_00007 · PARTIAL
+### test_query301 · negative_test_query301_00002 · PARTIAL
 
-Windows 192208 / 1526753 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 9908 passage 2
+Windows 188853 / 837750 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 13474 passage 5
 
-Srinagar highway and alternative Leh-Manali high-pass route
+Armenian post-Soviet economic difficulties linked to Karabakh war
 
 Evaluation | Training
 ---|---
-লেহ শহর আকাশ ও সড়কপথে দেশের অন্যান্য অংশের সাথে যুক্ত। জোজি, ফোতু, নামিকা প্রভৃতি উচ্চ গিরিবর্ত্মের ওপর দিয়ে নির্মিত ১ডি নং জাতীয় সড়ক শ্রীনগর, দ্রাস ও কার্গিল শহরের সঙ্গে লেহ শহরকে যুক্ত করেছে। অপরদিকে রোহটাং, তাংলাং প্রভৃতি উচ্চ গিরিবর্ত্মের ওপর দিয়ে নির্মিত লেহ-মানালি মহাসড়ক লেহকে হিমাচল প্রদেশের সঙ্গে যুক্ত করেছে। এই দুইটি সড়কপথ অতিরিক্ত তুষারপাতের কারণে শীতকালে বন্ধ থাকে। এছাড়াও এই শহরে অবস্থিত | NH 1 passes from Uri to Baramulla, Srinagar, Sonamarg, Zoji La, Dras, Kargil and Leh. The route passes through high mountain passes and most of the road clings to mountainsides. The NH is the lifeline of the Ladakh region. An alternative route, the Leh-Manali Highway, exists but it climbs over even higher mountain passes. NH 1 passes near the India-Pakistan border.
+১৯৯১ সালে সোভিয়েত ইউনিয়ন থেকে স্বাধীনতা লাভের পর আর্মেনিয়াতে অর্থনৈতক মন্দা দেখা দিলেও দেশটি ধীরে ধীরে তা কাটিয়ে উঠছে। তবে ১৯৮৮ সালের ভয়াবহ ভূমিকম্প এবং ১৯৯০-এর দশকে আজারবাইজানের সাথে নাগোর্নো-কারাবাখ নিয়ে যুদ্ধ আর্মেনিয়ার অর্থনীতিতে আজও প্রভাব রেখে চলেছে। | Ter-Petrosyan led Armenia alongside Defense Minister Vazgen Sargsyan through the Nagorno-Karabakh War with neighboring Azerbaijan. The initial post-Soviet years were marred by economic difficulties, which had their roots early in the Karabakh conflict when the Azerbaijani Popular Front managed to pressure the Azerbaijan SSR to instigate a railway and air blockade against Armenia. This move effectively crippled Armenia&#x27;s economy as 85% of its cargo and goods arrived through rail traffic. In 1993, Turkey joined the blockade against Armenia in support of Azerbaijan.
 
-### test_query571 · negative_test_query571_00007 · PARTIAL
+### test_query301 · negative_test_query301_00003 · PARTIAL
 
-Windows 192208 / 1526751 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 9908 passage 0
+Windows 188854 / 527854 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12049 passage 3
 
-Zoji La links Srinagar to Leh with snow blockages
+Gyumri second after Yerevan, damaged in 1988 earthquake
 
 Evaluation | Training
 ---|---
-লেহ শহর আকাশ ও সড়কপথে দেশের অন্যান্য অংশের সাথে যুক্ত। জোজি, ফোতু, নামিকা প্রভৃতি উচ্চ গিরিবর্ত্মের ওপর দিয়ে নির্মিত ১ডি নং জাতীয় সড়ক শ্রীনগর, দ্রাস ও কার্গিল শহরের সঙ্গে লেহ শহরকে যুক্ত করেছে। অপরদিকে রোহটাং, তাংলাং প্রভৃতি উচ্চ গিরিবর্ত্মের ওপর দিয়ে নির্মিত লেহ-মানালি মহাসড়ক লেহকে হিমাচল প্রদেশের সঙ্গে যুক্ত করেছে। এই দুইটি সড়কপথ অতিরিক্ত তুষারপাতের কারণে শীতকালে বন্ধ থাকে। এছাড়াও এই শহরে অবস্থিত | Zoji La (sometimes Zojila Pass) is a high mountain pass in the Himalayas. It is in the Kargil district, Indian Union territory of Ladakh. Located in the Dras subdivision, the pass connects the Kashmir Valley to its west with the Dras and Suru valleys to its northeast and the Indus valley further east. National Highway #1 between Srinagar and Leh in the western section of the Himalayan mountain range, traverses the pass. As of late 2022, an all-weather Zoji-la Tunnel is under construction to mitigate seasonal road blockages due to heavy snowfall.
+আর্মেনিয়াতে নগরায়নের হার উচ্চ। এখানে প্রায় দুই-তৃতীয়াংশ লোক শহরে বাস করে। নদী উপত্যকায়, বিশেষত হ্রাজদান নদীর তীরে বসতির ঘনত্ব বেশি। হ্রাজদান নদীর তীরেই আর্মেনিয়ার বৃহত্তম শহর ও রাজধানী ইয়েরেভান অবস্থিত। আর্মেনিয়ার দ্বিতীয় বৃহত্তম শহর হল গিয়ুম্‌রি। ১৯৮৮ সালে গিয়ুম্‌রি শহর এক ভয়াবহ ভূমিকম্পের শিকার হয়। | a major industrial centre in the Armenian Soviet Socialist Republic and its second-largest city, after the capital Yerevan. The city suffered major damage during the 1988 Spitak earthquake, which devastated many parts of the country. The earthquake occurred along a known thrust fault with a length of 60 km. Its strike was parallel to the Caucasus range and dipped to the north-northeast. Bruce Bolt, a seismologist and a professor of earth and planetary science at the University of California, Berkeley, walked the fault scarp in 1992 and found that the vertical displacement measured 1 m along most of the length with the southwest end reaching . The earthquake had a disastrous impact on the city, as many buildings are still not recovered. According to Armenian government sources, around 3,500 residents of Gyumri remain homeless. At the time of the breakup of the Soviet Union, the city was renamed Kumayri between in 1990 until 1992 when it was finally given the name Gyumri. The Russian 102nd Military Base is located in the city. Gyumri was celebrated as the Capital of Culture of
 
-### test_query572 · negative_test_query572_00002 · PARTIAL
+### test_query301 · negative_test_query301_00006 · PARTIAL
 
-Windows 192213 / 413196 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2529 passage 3
+Windows 188857 / 482092 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 2023 passage 14
 
-Amygdala handles fear and collaborates with hippocampus in memory
+Soviet Russian privilege and post-independence language reversal
 
 Evaluation | Training
 ---|---
-অ্যামিগডালা (যা উদ্বেগ এবং ভয়ের মতো আবেগগুলো নিয়ন্ত্রণ করে, এইচপিএ অক্ষ এবং সহানুভূতিশীল স্নায়ুতন্ত্রকে উদ্দীপিত করে) এবং হিপোক্যাম্পাস (যা অ্যামিগডালার সাথে মানসিক স্মৃতিতে জড়িত) জড়িত নিউরাল সার্কিটরি উদ্বেগকে আড়াল করে বলে মনে করা হয়। যাদের উদ্বেগ রয়েছে তারা অ্যামিগডালায় মানসিক উদ্দীপনার প্রতিক্রিয়ায় উচ্চ ক্রিয়াকলাপ দেখায়। কিছু লেখক বিশ্বাস করেন যে অতিরিক্ত উদ্বেগ লিম্বিক সিস্টেমের (যার | a smell or sound. Amygdala The amygdala is an almond shaped mass of nuclei that is located deep in the brain’s medial temporal lobe. It processes the events associated with fear and is being linked to anxiety disorders and social phobias. The amygdala&#x27;s ability to respond to fearful stimuli occurs through the process of fear conditioning. Similar to classical conditioning, the amygdala learns to associate a conditioned stimulus with a negative or avoidant stimulus, creating a conditioned fear response that is often seen in phobic individuals. In this way the amygdala is responsible for not only recognizing certain stimuli or cues as dangerous, but plays a role in the storage of threatening stimuli to memory. The basolateral nuclei (or basolateral amygdala) and the hippocampus interact with the amygdala in the storage of memory, which suggests why memories are often remembered more vividly if they have emotional significance. In addition to memory, the amygdala also triggers the secretion of hormones that affect fear and aggression. When the fear or aggression response is
+আর্মেনীয়দের ভাষার আরেকটি বৈশিষ্ট্য হল প্রায় ৯০% আর্মেনীয় আর্মেনীয় ও রুশ উভয় ভাষাতেই স্বচ্ছন্দে কথা বলতে পারেন। আর্মেনিয়া যখন সোভিয়েত ইউনিয়নের অংশ ছিল তখন রুশ ভাষার এখানে একটি বিশেষ অবস্থান ছিল। রুশ ভাষার সাথে তুলনায় আর্মেনীয় ভাষার মর্যাদা ছিল কম। তবে আর্মেনিয়ার স্বাধীনতার পর দৃশ্যপট বদলেছে। বর্তমানে আর্মেনীয় ভাষাই দেশের মূল ভাষা। | During the Soviet period, the policy toward the languages of the various other ethnic groups fluctuated in practice. Though each of the constituent republics had its own official language, the unifying role and superior status was reserved for Russian, although it was declared the official language only in 1990. Following the break-up of the USSR in 1991, several of the newly independent states have encouraged their native languages, which has partly reversed the privileged status of Russian, though its role as the language of post-Soviet national discourse throughout the region has continued.
 
-### test_query572 · negative_test_query572_00004 · PARTIAL
+### test_query302 · negative_test_query302_00000 · PARTIAL
 
-Windows 192217 / 1350827 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 20348 passage 7
+Windows 188859 / 575174 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 15176 passage 7
 
-CBT considered treatment of choice for anxiety disorders
+Fibrous roots lack hairs, spread shallow with anchors
 
 Evaluation | Training
 ---|---
-জ্ঞানীয় আচরণগত থেরাপি (সিবিটি) উদ্বেগজনিত ব্যাধিগুলির জন্য কার্যকর এবং এটি প্রথম সারির চিকিৎসা। ইন্টারনেটের মাধ্যমে পরিচালিত হলে সিবিটি সমানভাবে কার্যকর বলে মনে হয়। মানসিক স্বাস্থ্য অ্যাপ্লিকেশনগুলির পক্ষে প্রমাণগুলি আশাব্যঞ্জক হলেও এটি প্রাথমিক। | a de los fármacos se facilita a título meramente informativo, siendo responsabilidad de los profesionales facultados prescribir medicamentos y decidir, en cada caso concreto, el tratamiento más adecuado a las necesidades del paciente. Abordaje cognitivo comportamental en los diferentes cuadros de origen traumático. Autor/autores: E. De Rosa Fecha Publicación: 01/01/2002 Área temática: Trastornos de ansiedad . Tipo de trabajo: RESUMEN [ABSTRACT] We will start with a brief introduction of these therapies themselves, still not well known in our countries (eventhought much more referred). A note well be made about the different techniques useful with some particular symptoms of trauma.Las terapias cognitivas y comportamentales (CBT o TCC), son consideradas aquellas de elección en el tratamiento de los trastornos por ansiedad, y entre ellos el Trastorno por estrés postraumático (TPET o PTSD. Haremos una breve introducción a las terapias para luego abordar las diferentes técnicas seguidas en las diferentes manifestaciones del cuadro.Cognitive Behavior therapy is considered the
+এ গাছের শিকড় অন্যান্য গাছের মতো নয়, এর মূল এবং মূলের কেশ নেই, তবে তন্তুযুক্ত মূল সিস্টেম রয়েছে ৫০ মূল সিস্টেমটি পৃষ্ঠের কাছাকাছি উদ্ভিদ থেকে বাহ্যত বৃদ্ধি পাতলা শিকড়, একটি প্রাচুর্য নিয়ে গঠিত। স্থিতিশীলতার জন্য কেবল কয়েকটি শিকড় মাটির গভীর প্রবেশ করে। এই ধরনের রুট সিস্টেমটি তন্তুযুক্ত বা উদ্দীপনা হিসাবে পরিচিত এবং এটি ঘাসের প্রজাতির একটি বৈশিষ্ট্য। অন্যান্য ধরনের বড় বড় গাছগুলি একক নিম্নগামী-বর্ধমান | , the palm tree has neither a tap root nor root hairs, but has a fibrous root system. The coconut palm root system consists of an abundance of thin roots that grow outward from the plant near the surface. Only a few of the roots penetrate deep into the soil for stability. This type of root system is known as fibrous or adventitious
 
-### test_query572 · negative_test_query572_00005 · PARTIAL
+### test_query304 · negative_test_query304_00002 · PARTIAL
 
-Windows 192218 / 542417 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12960 passage 13
+Windows 188885 / 1468803 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2151 passage 4
 
-SSRIs common for anxiety; medication sometimes combined with CBT
+Chogyal monarchy and India&#x27;s 1950 Sikkim protectorate
 
 Evaluation | Training
 ---|---
-সাইকোফার্মাকোলজিকাল ট্রিটমেন্ট সিবিটির পাশাপাশি অথবা এককভাবেও ব্যবহার করা যেতে পারে। একটি সাধারণ নিয়ম হিসেবে, বেশিরভাগ উদ্বেগজনিত ব্যাধিগুলি প্রথম সারির প্রতিনিধিদের ভাল সাড়া দেয়। প্রথম সারির ওষুধগুলি হ&#x27;ল সিলেকটিভ সেরোটোনিন রিউপটেক ইনহিবিটার এবং সেরোটোনিন-নোরপাইনফ্রাইন রিউপটেক ইনহিবিটর। প্রাত্যহিক ব্যবহারের জন্য বেনজোডিয়াজেপাইনগুলি প্রস্তাবিত নয়। অন্যান্য চিকিৎসার বিকল্পগুলির মধ্যে রয়েছে | axation techniques are often useful skills for the agoraphobic to develop, as they can be used to stop or prevent symptoms of anxiety and panic. Medications Antidepressant medications most commonly used to treat anxiety disorders are mainly selective serotonin reuptake inhibitors. Benzodiazepines, MAO inhibitors, and tricyclic antidepressants are also sometimes prescribed for treatment of agoraphobia. Antidepressants are important because some have antipanic effects. Antidepressants should be used in conjunction with exposure as a form of self-help or with cognitive behaviour therapy. A combination of medication and cognitive behaviour therapy is sometimes the most effective treatment for agoraphobia. Benzodiazepines, antianxiety medications such as alprazolam and clonazepam, are used to treat anxiety and can also help control the symptoms of a panic attack. If taken in doses larger than those prescribed, or for too long, they can cause dependence. Side effects may include confusion, drowsiness, light-headedness, loss of balance, and memory loss. Alternative treatments Eye
+কিন্তু সেসময় ‘সিকিম স্টেট কংগ্রেস’ নামক একটি রাজনৈতিক দল তখন সিকিমে রাজতন্ত্র বিরোধী আন্দোলন শুরু করে। সিকিমের নেপালি বংশোদ্ভূতরা এই আন্দোলনে ব্যপকভাবে জড়িয়ে যায়। তাদের প্রবল চাপের মুখে ১৯৫০ সালে সিকিমের ১১তম চোগিয়াল (সিকিম ও লাদাখের রাজাদের উপাধি ছিল চোগিয়াল) থাসি নামগিয়াল ভারতের সাথে একটি চুক্তি করেন। এই চুক্তির ফলে স্বাধীন সিকিম রাষ্ট্র ভারতের একটি আশ্রিত রাজ্য হয়। | The Kingdom of Sikkim was founded by the Namgyal dynasty in the 17th century. It was ruled by Buddhist priest-kings known as the Chogyal. It became a princely state of India in 1890. Following Indian independence, Sikkim continued its protectorate status with the Union of India after 1947 and the Republic of India after 1950. It enjoyed the highest literacy rate and per capita income among Himalayan states. In 1973, anti-royalist riots took place in front of the Chogyal&#x27;s palace. In 1975, after the Indian Army took over the city of Gangtok, a referendum was held that led to the dissolution of the monarchy and Sikkim joining India as its 22nd state.
 
-### test_query574 · negative_test_query574_00000 · PARTIAL
+### test_query305 · negative_test_query305_00002 · PARTIAL
 
-Windows 192232 / 789514 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 12859 passage 3
+Windows 188893 / 606163 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17373 passage 0
 
-Tonsillar lymphoid tissue forms Waldeyer&#x27;s ring near pharynx
+Long ton equals 2,240 pounds
 
 Evaluation | Training
 ---|---
-টনসিল হলো পৌষ্টিকনালীর মুখোমুখি অবস্থিত লিম্ফয়েড অঙ্গগুলির একটি সেট, যা ওয়ালডায়ারের টনসিলার রিং নামেও পরিচিত। অ্যাডিনয়েড টনসিল, দুটি টিউবাল টনসিল, দুটি প্যালাটাইন টনসিল এবং লিঙ্গুয়াল টনসিলের সমন্বয়ে টনসিল গঠিত। এই অঙ্গগুলো অনাক্রম্যতন্ত্রে গুরুত্বপূর্ণ ভূমিকা পালন করে। | Waldeyer&#x27;s tonsillar ring (pharyngeal lymphoid ring or Waldeyer&#x27;s lymphatic ring) is an anatomical term collectively describing the annular arrangement of lymphoid tissue in the pharynx. Waldeyer&#x27;s ring circumscribes the naso- and oropharynx, with some of its tonsillar tissue located above and some below the soft palate (and to the back of the oral cavity).
+ইম্পেরিয়াল টন নামে যুক্তরাজ্যে একটি একক প্রচলিত ছিল। এক ইম্পেরিয়াল টন ২,২৪০ পাউন্ডের (১,০১৬ কিলোগ্রাম) সমান। ১৯৮৫ সালে প্রণীত যুক্তরাজ্যের পরিমাপ আইন কার্যকর হওয়ার পরে অনেক পূর্বে প্রচলিত একক বাতিল হয়ে যায়; এগুলোর মধ্যে ইম্পেরিয়াল টন এককটিও রয়েছে। ১৯৬৫ সাল থেকে যুক্তরাজ্যে মেট্রিক এককের প্রবর্তন শুরু হলে &quot;মেট্রিক টন&quot; নামে নতুন একটি একক ব্যবহারের সূচনা হয়। | The hundredweight (abbreviation: cwt), formerly also known as the centum weight or quintal, is an English, imperial, and US customary unit of weight or mass of various values. Its present value continues to differ between the American and imperial systems. The two values are distinguished in American English as the &quot;short&quot; and &quot;long&quot; hundredweight and in British English as the &quot;cental&quot; and the &quot;hundredweight&quot;. &#42; The short hundredweight or cental of 100 lb (45.359237 kg) is used in the US and Canada. &#42; The long or imperial hundredweight of 8 stone (112 lb or 50.802345 kg) sees informal use in the imperial system but according to Schedule 1, Part VI of the Weights and Measures Act 1985, no longer to be used for trade after the Act came into force. Under both conventions, there are 20 hundredweight in a ton, producing a &quot;short ton&quot; of 2000 lb and a &quot;long ton&quot; of 2240 lb. History The hundredweight has had many different values. In England in around 1300, various different &quot;hundreds&quot; (
 
-### test_query574 · negative_test_query574_00004 · PARTIAL
+### test_query305 · negative_test_query305_00003 · PARTIAL
 
-Windows 192236 / 789511 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 12859 passage 0
+Windows 188894 / 391186 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 878 passage 7
 
-Tonsillar tissue supports immune response against pathogens
+Short ton is 2,000 pounds in US
 
 Evaluation | Training
 ---|---
-টনসিলগুলো ইমিউনোকম্পেটিভ অঙ্গ যা হ্রাসকারী বা শ্বাসকষ্টকারী বিদেশী প্যাথোজেনগুলির বিরুদ্ধে প্রতিরোধ ব্যবস্থার প্রথম প্রতিরক্ষা হিসাবে কাজ করে এবং সাধারণ সর্দি-কাশির মতো সাধারণ অসুস্থতার প্রতিরোধ প্রতিক্রিয়াগুলিতে সহায়তা করার জন্য রক্তের সাথে প্রায়শই নিযুক্ত থাকে। টনসিলগুলোর পৃষ্ঠে মাইক্রোফোল্ড সেল (এম কোষ) নামক বিশেষায়িত অ্যান্টিজেন ক্যাপচার সেল রয়েছে যা রোগজীবাণু দ্বারা উৎপাদিত অ্যান্টিজেন | The lingual tonsils are two small mounds of lymphatic tissue located at the back of the base of the tongue, one on either side. They are composed of lymphatic tissue that functions to assist the immune system in the production of antibodies in response to invading pathogenic bacteria or viruses.
+২২৪০ পাউন্ড টন পরিমাপকে বলা হয় &quot;লম্বা টন &quot;(Long ton), যেখানে ২০০০ পাউন্ড টন &quot;খাটো টন&quot;(Short ton) নামে পরিচিত। ইংরেজি Tonne ও Ton উভয় শব্দের উচ্চারণই টন। প্রথমোক্ত শব্দটিকে দ্বিতীয় শব্দ থেকে স্বাতন্ত্র্য দানের লক্ষ্যে যুক্তরাষ্ট্রে মেট্রিক টন কথাটি ব্যবহৃত হয়। প্রথম শব্দের ক্ষেত্রে যুক্তরাজ্যে e বর্ণ উচ্চারণ করার নীতি প্রচলিত রয়েছে | The short ton is a unit of weight equal to 2,000 pounds (907.18474 kg). The term is most commonly used in the United States where it is known simply as the ton.
 
-### test_query575 · negative_test_query575_00003 · PARTIAL
+### test_query306 · negative_test_query306_00001 · PARTIAL
 
-Windows 192246 / 1453622 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 381 passage 12
+Windows 188901 / 1407183 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 38147 passage 9
 
-September 11 crane collapse at mosque; casualty estimates differ
+Allies divided Austria, independence restored in 1955
 
 Evaluation | Training
 ---|---
-১১ সেপ্টেম্বর - মসজিদ আল হারামের নির্মাণ কাজে ব্যবহৃত একটি ভ্রাম্যমাণ ক্রেন ভেঙে পড়ে যার ফলে ১০৭ জন মারা যান এবং ২৩৮ জন আহত হন। | A crawler crane collapsed over the Masjid al-Haram in Mecca, Saudi Arabia, around 5:10 p.m. on 11 September 2015, killing 111 people and injuring 394 others. The city was preparing for the Hajj pilgrimage. The collapse has been cited as the deadliest crane collapse in history, with the previous most deadly incident being the collapse of a construction crane in New York City in 2008, killing seven people.
+১৯৪৫ সালে জার্মানির পরাজয়ের পর মিত্রশক্তিরা অস্ট্রিয়াকে চারভাগে ভাগ করে। ১৯৫৫ সালের ২৫শে অক্টোবর নাগাদ এরা সবাই অস্ট্রিয়া ত্যাগ করে এবং অস্ট্রিয়া পূর্ণ স্বাধীনতা পায়। | Österreich und der Staatsvertrag In Deutschland endete der Zweite Weltkrieg 1945 mit der bedingungslosen Kapitulation im Mai. Österreich wurde schon Mitte April 1945 von der Nazi-Diktatur befreit. Der Befreiung vorausgegangen war eine Auseinandersetzung in Wien, die tausenden sowjetischen und deutschen Soldaten so kurz vor Kriegsende das Leben kostete. Besatzungszonen auch in Österreich Österreich wurde in vier Besatzungszonen unterteilt: eine britische, französische, amerikanische und sowjetische Zone. Diese Unterteilung galt auch für die Hauptstadt Wien. Die Grenzen Österreichs entsprachen den Grenzen vor dem &quot;Anschluss Österreichs&quot; im Jahr 1938. Österreich stand in den zehn Jahren der Besatzung unter der Verwaltung der Alliierten Kommission für Österreich. Erst zehn Jahre nach Ende des Zweiten Weltkrieges, im Jahr 1955, wurde Österreich zu einem unabhängigen Staat. Österreich als unabhängiger Staat Am 15. Mai 1955 unterzeichneten in Wien die Außenminister der USA, der UdSSR. Großbritanniens, Frankreichs und Österreichs den Staatsvertrag, der die staatliche
 
-### test_query575 · negative_test_query575_00006 · PARTIAL
+### test_query306 · negative_test_query306_00002 · PARTIAL
 
-Windows 192249 / 522615 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 11252 passage 9
+Windows 188902 / 580503 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15553 passage 3
 
-Mojaheed born 1948, 1971 crimes and death sentence
+Federal representative republic with chancellor heading government
 
 Evaluation | Training
 ---|---
-আলী আহসান মুহাম্মদ মুজাহিদ, বাংলাদেশের সাবেক রাজনীতিবীদ ও ১৯৭১ সালের বাংলাদেশের মুক্তিযুদ্ধের সময় মানবতাবিরোধী অপরাধের জন্য দোষী সাব্যস্ত ও সর্বোচ্চ আদালত কর্তৃক মৃত্যুদণ্ডপ্রাপ্ত যুদ্ধাপরাধী (জ. ১৯৪৮) | Ali Ahsan Mohammad Mojaheed (Bengali: ��লী ��হসান মোহাম্মদ মোজাহিদ ; 23 June 1948 – 22 November 2015) was a convicted war criminal and former Bangladeshi politician who served as a Member of Parliament and as the Minister of Social Welfare from 2001 to 2007 of Bangladesh. He received death penalty by the International Crimes Tribunal of Bangladesh on 22 November 2015, becoming one of the world&#x27;s first Ministers to be hanged. It is believed that he was second in command of the infamous paramilitary force, Al-Badr in 1971, which allegedly committed war crimes at that time. Until his death, he was the Secretary General of Bangladesh Jamaat-e-Islami. On 17 July 2013, Ali Ahsan Mohammad Mujaheed was found guilty of war crimes such as genocide, conspiracy in helping to kill intellectuals and abduction during the 1971 Liberation war of Bangladesh by the International Crimes Tribunal-2 and sentenced him to death for 2 of the 7 charges brought against him. High Court rejected his review petition on 18 November 2015. According to the jail
+অস্ট্রিয়ার রাজনীতি-র ভিত্তি একটি কেন্দ্রীয় সংসদীয় প্রতিনিধিত্বমূলক গণতন্ত্রী প্রজাতন্ত্র ব্যবস্থা, যেখানে চ্যান্সেলর হলেন সরকারপ্রধান। এটি একটি বহুদলীয় রাজনৈতিক ব্যবস্থা। সরকার নির্বাহী ক্ষমতার অধিকারী। আইন প্রণয়ন ক্ষমতা দ্বি-কাক্ষিক সংসদ (জাতীয় কাউন্সিল ও কেন্দ্রীয় কাউন্সিল) ও সরকার, উভয়ের হাতে ন্যস্ত। ১৯৪৯ সাল থেকে রক্ষণশীল দল Austrian People&#x27;s party ও সমাজবাদী গণতান্ত্রিক দল Social Democratic Party of Austria দেশটির রাজনৈতিক | nd capital. Austria became a federal, representative democratic republic through the Federal Constitution of 1920. The political system of the Second Republic with its nine states is based on the constitution of 1920, amended in 1929, which was reenacted on 1 May 1945. The head of state is the Federal President (Bundespräsident), who is directly elected by popular vote. The chairman of the Federal Government is the Federal Chancellor, who is appointed by the President. The government can be removed from office by either a presidential decree
 
-### test_query575 · negative_test_query575_00006 · PARTIAL
+### test_query306 · negative_test_query306_00002 · PARTIAL
 
-Windows 192249 / 809081 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 740 passage 8
+Windows 188902 / 1592802 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 20361 passage 6
 
-Same Bangladeshi politician, 1971 conviction and capital sentence
+Parliamentary representative democracy with chief executive chancellor
 
 Evaluation | Training
 ---|---
-আলী আহসান মুহাম্মদ মুজাহিদ, বাংলাদেশের সাবেক রাজনীতিবীদ ও ১৯৭১ সালের বাংলাদেশের মুক্তিযুদ্ধের সময় মানবতাবিরোধী অপরাধের জন্য দোষী সাব্যস্ত ও সর্বোচ্চ আদালত কর্তৃক মৃত্যুদণ্ডপ্রাপ্ত যুদ্ধাপরাধী (জ. ১৯৪৮) | Ali Ahsan Mohammad Mojaheed (; 23 June 1948 – 22 November 2015) was a former Bangladeshi politician who served as a Member of Parliament and as the Minister of Social Welfare from 2001 to 2007 of Bangladesh and was convicted of war crimes during the 1971 Liberation war of Bangladesh. He received death penalty by the International Crimes Tribunal of Bangladesh on 22 November 2015, becoming one of the world&#x27;s first Ministers to be hanged. He was second in command of the infamous paramilitary force, Al-Badr in 1971, which committed war crimes at that time. Until his death, he was the Secretary General of Bangladesh Jamaat-e-Islami. On 17 July 2013, Ali Ahsan Mohammad Mujaheed was found guilty of war crimes such as genocide, conspiracy in helping to kill intellectuals and abduction during the 1971 Liberation war of Bangladesh by the International Crimes Tribunal-2 and sentenced him to death for 2 of the 7 charges brought against him. High Court rejected his review petition on 18 November 2015.
+অস্ট্রিয়ার রাজনীতি-র ভিত্তি একটি কেন্দ্রীয় সংসদীয় প্রতিনিধিত্বমূলক গণতন্ত্রী প্রজাতন্ত্র ব্যবস্থা, যেখানে চ্যান্সেলর হলেন সরকারপ্রধান। এটি একটি বহুদলীয় রাজনৈতিক ব্যবস্থা। সরকার নির্বাহী ক্ষমতার অধিকারী। আইন প্রণয়ন ক্ষমতা দ্বি-কাক্ষিক সংসদ (জাতীয় কাউন্সিল ও কেন্দ্রীয় কাউন্সিল) ও সরকার, উভয়ের হাতে ন্যস্ত। ১৯৪৯ সাল থেকে রক্ষণশীল দল Austrian People&#x27;s party ও সমাজবাদী গণতান্ত্রিক দল Social Democratic Party of Austria দেশটির রাজনৈতিক | Austria is a parliamentary representative democracy with a popularly elected president as head of state and a chancellor as head of government and chief executive. Major cities include Vienna, Graz, Linz, Salzburg, and Innsbruck. Austria has the 17th highest nominal GDP per capita with high standards of living; it was ranked 25th in the world for its Human Development Index in 2021.
 
-### test_query576 · negative_test_query576_00004 · PARTIAL
+### test_query306 · negative_test_query306_00003 · PARTIAL
 
-Windows 192257 / 806112 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 278 passage 5
+Windows 188904 / 580508 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15553 passage 6
 
-Krishna&#x27;s wife Satyabhama embodies Bhumi and aids against Narakasura
+Alps cover 62%, eastern plains and northern granite
 
 Evaluation | Training
 ---|---
-বন লাভ করেছিলেন। পরবর্তীতে কৃষ্ণের ভার্যা সত্যভামাকে (নরকাসুরের মা ভূদেবীর অবতার) অদিতি নরকাসুরের কুকীর্তি বলে। সত্যভামা কৃষ্ণকে নরকাসুরের বিপক্ষে যুদ্ধের জন্য রাজি করান। কৃষ্ণ এবং সত্যভামা গরুড়ে উঠে নরকাসুরের রাজ্য আক্রমণ করেন। কৃষ্ণ‌ নরকাসুরের সেনাপতি &quot;মুরাসুর&quot;কে বধ করেন ও &quot;মুরারী&quot; বলে পরিচিত হন। অবশেষে সুদর্শন চক্র দ্বারা কৃষ্ণ‌ নরকাসুরকে বধ করেন এবং অদিতির সোনার কুণ্ডলের সঙ্গে ১৬০০০ জন স্ত্রীকে উদ্ধার | Satyabhama is the second most important wife of the God Krishna- the avatar of the god Vishnu. The third wife of Krishna after Rukmini and Jambavanti, Satyabhama is believed to be an avatar of Bhumī Devī, the Goddess of Earth. She aided Krishna in defeating the demon Narakasura.
+অস্ট্রিয়াকে তিনটি অসম ভৌগোলিক অঞ্চলে ভাগ করা যায়। এদের মধ্যে বৃহত্তম অংশটি (৬২%) হল আল্পস পর্বতমালার অপেক্ষাকৃত নবীন পাহাড়গুলি। এদের পূর্বে আছে পানোনীয় সমভূমি, এবং দানিউব নদীর উত্তরে আছে বোহেমীয় অরণ্য নামের একটি পুরানো কিন্তু অপেক্ষাকৃত নিচু গ্রানাইট পাথরে নির্মিত পার্বত্য অঞ্চল। | parliaments. Geography Austria is a largely mountainous country due to its location in the Alps. The Central Eastern Alps, Northern Limestone Alps and Southern Limestone Alps are all partly in Austria. Of the total area of Austria (84000 km2), only about a quarter can be considered low lying, and only 32% of the country is below 500 m. The Alps of western Austria give way somewhat into low lands and plains in the eastern part of the country. Austria lies between latitudes 46° and 49° N, and longitudes 9° and 18° E. It can be divided into five areas, the biggest being the Eastern Alps, which constitute 62% of the nation&#x27;s total area. The Austrian foothills at the base of the Alps and the Carpathians account for around 12% and the foothills in the east and areas surrounding the periphery of the Pannoni low country amount to about 12% of the total landmass. The second greater mountain area (much lower than the Alps) is situated in the north. Known as the Austrian granite plateau, it is located in the central area of the Bohemian Mass and accounts for 10% of Austria. The
 
-### test_query578 · negative_test_query578_00000 · PARTIAL
+### test_query306 · negative_test_query306_00004 · PARTIAL
 
-Windows 192271 / 1574593 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 17285 passage 6
+Windows 188905 / 580508 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15553 passage 6
 
-Mammootty birth date, profession and film languages align
+Three Alpine chains and roughly quarter lowland
 
 Evaluation | Training
 ---|---
-মামুট্টি (জন্ম মোহাম্মাদ কুট্টি ইসমাইল পানিপারামবিল; ৭ সেপ্টেম্বর ১৯৫১), হলেন একজন বিখ্যাত ভারতীয় চলচ্চিত্র অভিনেতা এবং চলচ্চিত্র প্রযোজক, যিনি প্রধানত মালায়ালাম ছবিতে কাজ করে থাকেন। এছাড়াও তিনি অসংখ্য তামিল, হিন্দি, তেলুগু, এবং কন্নড় সিমেমায় অভিনয় করেছেন। তার তিন যুগের অধিক সময়ে ধরে চলচ্চিত্র জীবনে তিনি ৩৬০টির বেশি ছবিতে অভিনয় করেছেন। তিনি মালায়ালম ছবিতে দ্বৈত ভূমিকায় (নয়টি) সর্বোচ্চ সংখ্যক | Muhammad Kutty Panaparambil Ismail (; born 7 September 1951), known mononymously by the hypocorism Mammootty ), is an Indian actor and film producer who works predominantly in Malayalam and Tamil language films. He has also appeared in Telugu, Kannada, Hindi, and English-language productions. In a career spanning five decades, he has acted in more than 400 films. He is the recipient of several accolades, including three National Film Awards, eight Kerala State Film Awards, eleven Kerala Film Critics Awards and thirteen Filmfare Awards South. For his contribution to film, the Government of India awarded him the Padma Shri in 1998. In 2022, he was honoured with Kerala Prabha Award, the second-highest honour given by the Government of Kerala.
+আল্পসের তিনটি প্রধান শাখা, উত্তর চুনাপাথরীয় আল্পস, কেন্দ্রীয় আল্পস, ও দক্ষিণ চুনাপাথরীয় আল্পস অস্ট্রিয়ার পশ্চিম থেকে পূর্ব জুড়ে বিস্তৃত। ৩৭৯৭ মিটার উচ্চতাবিশিষ্ট গ্রোস্‌গ্লকনার অস্ট্রিয়ার সর্বোচ্চ পর্বতশৃঙ্গ। অস্ট্রিয়ার মাত্র ২৮% অঞ্চল সমতল বা অপেক্ষাকৃত কম পাহাড়ি। | parliaments. Geography Austria is a largely mountainous country due to its location in the Alps. The Central Eastern Alps, Northern Limestone Alps and Southern Limestone Alps are all partly in Austria. Of the total area of Austria (84000 km2), only about a quarter can be considered low lying, and only 32% of the country is below 500 m. The Alps of western Austria give way somewhat into low lands and plains in the eastern part of the country. Austria lies between latitudes 46° and 49° N, and longitudes 9° and 18° E. It can be divided into five areas, the biggest being the Eastern Alps, which constitute 62% of the nation&#x27;s total area. The Austrian foothills at the base of the Alps and the Carpathians account for around 12% and the foothills in the east and areas surrounding the periphery of the Pannoni low country amount to about 12% of the total landmass. The second greater mountain area (much lower than the Alps) is situated in the north. Known as the Austrian granite plateau, it is located in the central area of the Bohemian Mass and accounts for 10% of Austria. The
 
-### test_query578 · negative_test_query578_00001 · PARTIAL
+### test_query307 · negative_test_query307_00001 · PARTIAL
 
-Windows 192274 / 1574593 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 17285 passage 6
+Windows 188910 / 599357 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16895 passage 2
 
-Three National Film Awards and 1998 Padma Shri
+Krishna and Kaveri tributaries drain east to Bengal
 
 Evaluation | Training
 ---|---
-তাকে সেরা অভিনেতা হিসেবে ৩ বার জাতীয় চলচ্চিত্র পুরস্কার (ভারত) ভূষিত করা হয়েছে। তিনি ৫ বার কেরালা পুরস্কার এবং ১১ বার ফিল্মফেয়ার পুরস্কার জিতেছেন। ১৯৯৮ সালে, তিনি শিল্পকলার প্রতি তার অসাধারন অবদানসমূহের জন্য পদ্মশ্রী পুরস্কার লাভ করেন। জানুয়ারি ২০১০ সালে কেরালা বিশ্ববিদ্যালয় থেকে তাকে &quot;ডক্টর অব লেটার&quot; পদক দিয়ে সম্মানিত করা হয় এবং ডিসেম্বর ২০১০ সালে &quot;কালিকুট বিশ্ববিদ্যালয়&quot; থেকে মামুট্টিতে ভারতীয় | Muhammad Kutty Panaparambil Ismail (; born 7 September 1951), known mononymously by the hypocorism Mammootty ), is an Indian actor and film producer who works predominantly in Malayalam and Tamil language films. He has also appeared in Telugu, Kannada, Hindi, and English-language productions. In a career spanning five decades, he has acted in more than 400 films. He is the recipient of several accolades, including three National Film Awards, eight Kerala State Film Awards, eleven Kerala Film Critics Awards and thirteen Filmfare Awards South. For his contribution to film, the Government of India awarded him the Padma Shri in 1998. In 2022, he was honoured with Kerala Prabha Award, the second-highest honour given by the Government of Kerala.
+কর্ণাটক দুটি প্রধান নদী অববাহিকায় অবস্থিত। রাজ্যের উত্তরে রয়েছে কৃষ্ণা ও তার উপনদীগুলির (ভীমা, ঘটপ্রভা, বেদবতী, মালপ্রভা ও তুঙ্গভদ্রা)। দক্ষিণে রয়েছে কাবেরী ও তার উপনদীগুলির (হেমাবতী, শিমশা, অর্কবতী, লক্ষ্মণতীর্থ ও কবিনী) অববাহিকা। এই নদীগুলি পূর্ববাহী। সব কটিই বঙ্গোপসাগরে পড়েছে। | aks Following is a list of some of the highest peaks of the Western Ghats: Water bodies The Western Ghats form one of the four watersheds of India, feeding the perennial rivers of India. The major river systems originating in the Western Ghats include Godavari, Kaveri, Krishna, Thamiraparani and Tungabhadra. Majority of streams draining the Western Ghats join these rivers and carry large volume of water during the monsoon months. These rivers flow to the east due to the gradient of the land and drain out into the Bay of Bengal. Major tributaries include Bhadra, Bhavani, Bhima, Malaprabha, Ghataprabha, Hemavathi and Kabini. Periyar, Bharathappuzha, Netravati, Sharavathi, Mandovi and Zuari rivers flow westwards towards the Western Ghats, draining into the Arabian Sea and are fast-moving, owing to the steeper gradient. The rivers have been dammed for hydroelectric and irrigation purposes with major reservoirs spread across the states. The reservoirs are important for their commercial and sport fisheries of rainbow trout, mahseer and common carp. There are about 50 major dams along
 
-### test_query579 · negative_test_query579_00000 · PARTIAL
+### test_query31 · negative_test_query31_00000 · PARTIAL
 
-Windows 192284 / 598619 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16837 passage 14
+Windows 185627 / 553373 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 13702 passage 4
 
-Xenon discovered in 1898 and named Greek stranger
+Four former names and their meanings correspond
 
 Evaluation | Training
 ---|---
-জেনন সর্বপ্রথম আবিষ্কার করেন স্কটল্যান্ডের বিজ্ঞানী উইলিয়াম র‍্যামসে ও ইংল্যান্ডের বিজ্ঞানী মরিস ট্র‍্যাভের্স ১৮৯৮ সালের সেপ্টেম্বর মাসে, ক্রিপ্টন ও নিয়ন আবিষ্কারের কয়েকদিন পরে। বাষ্পীভূত তরল গ্যাসের অবশিষ্টাংশ হিসেবে তাঁরা জেননকে আবিষ্কার করেন। র‍্যামসে গ্রিক শব্দ থেকে জেনন নামটি গ্রহণ করেন যার সমার্থক শব্দ ছিল &quot;বিদেশি&quot;, &quot; অতিথি&quot;, &quot;আগন্তুক&quot; ও এই নামটিই আবিষ্কৃত মৌলের নাম রাখার জন্য প্রস্তাব দেন। ১৯০২ | using the method of fractional distillation to separate liquid air into several components. In 1898, he discovered the elements krypton, neon, and xenon, and named them after the Greek words (&#x27;, &quot;hidden&quot;), (&#x27;, &quot;new&quot;), and (&#x27;, &quot;stranger&quot;), respectively. Radon was first identified in 1898 by Friedrich Ernst Dorn, and was named radium emanation, but was not considered a noble gas until 1904 when its characteristics were found to be similar to those of other noble gases. Rayleigh and Ramsay received the 1904 Nobel Prizes in Physics and in Chemistry, respectively, for their discovery of the noble gases; in the words of J. E. Cederblom, then president of the Royal Swedish Academy of Sciences, &quot;the discovery of an entirely new group of elements, of which no single representative had been known with any certainty, is something utterly unique in the history of chemistry, being intrinsically an advance in science of peculiar significance&quot;. The discovery of the noble gases aided in the development of a general understanding of atomic structure. In 1895, French chemist Henri Moissan
+ঐতিহাসিকভাবে বিভিন্ন সময়ে ভুটান বিভিন্ন নামে খ্যাত ছিলো। যেমন, লো মন (দক্ষিণের অন্ধকারাচ্ছন্ন রাজ্য), লো সেন্দেঞ্জং (সেন্দেন সাইপ্রেস বৃক্ষমন্ডিত দক্ষিণের রাজ্য), লোমেন খাঝি (দক্ষিণের রাজ্য যাতে চারটি প্রবেশ পথ রয়েছে), ও লো মেন জং (দক্ষিণের রাজ্য যেখানে ওষধি বৃক্ষ পাওয়া যায়। | The first time a separate Kingdom of Bhutan did appear on a western map, it did so under its local name as &quot;Broukpa&quot;. Others including Lho Mon (&quot;Dark Southland&quot;), Lho Tsendenjong (&quot;Southland of the Cypress&quot;), Lhomen Khazhi (&quot;Southland of the Four Approaches&quot;) and Lho Menjong ( &quot;Southland of the Herbs&quot;). History Stone tools, weapons, elephants, and remnants of large stone
 
-### test_query581 · negative_test_query581_00005 · PARTIAL
+### test_query31 · negative_test_query31_00000 · PARTIAL
 
-Windows 192310 / 567983 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14679 passage 3
+Windows 185627 / 1480728 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 3617 passage 11
 
-Gotthard Base Tunnel opened in 2016, world&#x27;s longest
+Three historical Bhutan names and glosses overlap
 
 Evaluation | Training
 ---|---
-সুইজারল্যান্ডের গোটহার্ড বেস সুড়ঙ্গ পৃথিবীর দীর্ঘতম ও গভীরতম রেলওয়ে সুড়ঙ্গ। এটির দৈর্ঘ্য ৫৭.১কি.মি.। ২০১৬ সালে এটি চালু হয়। | ollowed Gotthard Road Tunnel ( long) connecting the A2 motorway in Göschenen on the German-Swiss side with Airolo on the Italian-Swiss side, exactly like the railway tunnel. On 1 June 2016 the world&#x27;s longest railway tunnel, the Gotthard Base Tunnel will be opened, which connects Erstfeld in canton of Uri with Bodio in canton of Ticino by
+ঐতিহাসিকভাবে বিভিন্ন সময়ে ভুটান বিভিন্ন নামে খ্যাত ছিলো। যেমন, লো মন (দক্ষিণের অন্ধকারাচ্ছন্ন রাজ্য), লো সেন্দেঞ্জং (সেন্দেন সাইপ্রেস বৃক্ষমন্ডিত দক্ষিণের রাজ্য), লোমেন খাঝি (দক্ষিণের রাজ্য যাতে চারটি প্রবেশ পথ রয়েছে), ও লো মেন জং (দক্ষিণের রাজ্য যেখানে ওষধি বৃক্ষ পাওয়া যায়। | Stone tools, weapons, elephants, and remnants of large stone structures provide evidence that Bhutan was inhabited as early as 2000 BC, although there are no existing records from that time. Historians have theorised that the state of Lhomon (literally, &quot;southern darkness&quot;), or Monyul (&quot;Dark Land&quot;, a reference to the Monpa, an ethnic group in Bhutan and Arunachal Pradesh, India) may have existed between 500 BC and AD 600. The names Lhomon Tsendenjong (Sandalwood Country), and Lhomon Khashi, or Southern Mon (country of four approaches), have been found in ancient Bhutanese and Tibetan chronicles.
 
-### test_query582 · negative_test_query582_00002 · PARTIAL
+### test_query31 · negative_test_query31_00002 · PARTIAL
 
-Windows 192315 / 788990 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 12785 passage 5
+Windows 185630 / 1489787 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4793 passage 11
 
-Provisional testable hypotheses require further research
+Namgyal defeats three invasions and consolidates government
 
 Evaluation | Training
 ---|---
-একবিংশ শতাব্দীর সাধারণ ব্যবহারে, একটি অনুকল্প হলো একটি অস্থায়ী ধারণা, যার যোগ্যতার মূল্যায়ন প্রয়োজন। যথাযথ মূল্যায়নের জন্য, অনুকল্প গঠনকারীকে প্রায়োগিক অর্থে নির্দিষ্ট বৈশিষ্ট্যগুলো সংজ্ঞায়িত করতে হবে। গবেষণার দ্বারা নিশ্চিত বা অস্বীকার করার জন্য অনুকল্প নিয়ে আরও কাজ প্রয়োজন। যথাসময়ে, একটি কার্যকর অনুকল্প কোনো তত্ত্বের অংশ হতে পারে বা কখনো নিজেই একটি তত্ত্ব হয়ে উঠতে পারে। সাধারণত, বৈজ্ঞানিক | A hypothesis (plural hypotheses) is a proposed explanation for a phenomenon. For a hypothesis to be a scientific hypothesis, the scientific method requires that one can test it. Scientists generally base scientific hypotheses on previous observations that cannot satisfactorily be explained with the available scientific theories. Even though the words &quot;hypothesis&quot; and &quot;theory&quot; are often used synonymously, a scientific hypothesis is not the same as a scientific theory. A working hypothesis is a provisionally accepted hypothesis proposed for further research.
+১৬১৬ সালে নগাওয়ানা নামগিয়াল নামের এক তিব্বতি লামা তিনবার ভুটানের উপর তিব্বতের আক্রমণ প্রতিহত করলে ভুটান এলাকাটি একটি সংঘবদ্ধ দেশে পরিণত হতে শুরু করে। নামগিয়াল বিরোধী ধর্মীয় গোষ্ঠীগুলিকে পদানত করেন, একটি ব্যাপক ও সূক্ষ্ম বিবরণসমৃদ্ধ আইন ব্যবস্থা প্রচলন করেন এবং একটি ধর্মীয় ও সিভিল প্রশাসনের উপর নিজেকে একনায়ক বা শাবদ্রুং হিসেবে প্রতিষ্ঠা করেন। তার মৃত্যুর পর অন্তর্কোন্দল ও গৃহযুদ্ধের কারণে পরবর্তী | Bhutan and neighbouring Tibet experienced the spread of Buddhism, which originated in the Indian subcontinent during the lifetime of Gautama Buddha. In the first millennium, the Vajrayana school of Buddhism spread to Bhutan from the southern Pala Empire of Bengal. During the 16th century, Ngawang Namgyal unified the valleys of Bhutan into a single state. Namgyal defeated three Tibetan invasions, subjugated rival religious schools, codified the Tsa Yig legal system, and established a government of theocratic and civil administrators. Namgyal became the first Zhabdrung Rinpoche and his successors acted as the spiritual leaders of Bhutan like the Dalai Lama in Tibet. During the 17th century, Bhutan controlled large parts of northeast India, Sikkim and Nepal; it also wielded significant influence in Cooch Behar State. Bhutan ceded the Bengal Duars to British India during the Bhutan War in the 19th century. The House of Wangchuck emerged as the monarchy and pursued closer ties with the British in the subcontinent. In 1910, a treaty guaranteed British advice in foreign policy in exchange
 
-### test_query582 · negative_test_query582_00002 · PARTIAL
+### test_query31 · negative_test_query31_00002 · PARTIAL
 
-Windows 192315 / 634513 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 2132 passage 0
+Windows 185630 / 553383 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13702 passage 9
 
-Hypothesis must be testable and can be verified or refuted
+Namgyal counters Tibet and centralizes through legal code
 
 Evaluation | Training
 ---|---
-একবিংশ শতাব্দীর সাধারণ ব্যবহারে, একটি অনুকল্প হলো একটি অস্থায়ী ধারণা, যার যোগ্যতার মূল্যায়ন প্রয়োজন। যথাযথ মূল্যায়নের জন্য, অনুকল্প গঠনকারীকে প্রায়োগিক অর্থে নির্দিষ্ট বৈশিষ্ট্যগুলো সংজ্ঞায়িত করতে হবে। গবেষণার দ্বারা নিশ্চিত বা অস্বীকার করার জন্য অনুকল্প নিয়ে আরও কাজ প্রয়োজন। যথাসময়ে, একটি কার্যকর অনুকল্প কোনো তত্ত্বের অংশ হতে পারে বা কখনো নিজেই একটি তত্ত্ব হয়ে উঠতে পারে। সাধারণত, বৈজ্ঞানিক | s formulate a testable explanation or prediction (hypothesis) that can be verified or refuted through experimentation or further observation. 4. Experimentation: Scientists design experiments or conduct observations …
+১৬১৬ সালে নগাওয়ানা নামগিয়াল নামের এক তিব্বতি লামা তিনবার ভুটানের উপর তিব্বতের আক্রমণ প্রতিহত করলে ভুটান এলাকাটি একটি সংঘবদ্ধ দেশে পরিণত হতে শুরু করে। নামগিয়াল বিরোধী ধর্মীয় গোষ্ঠীগুলিকে পদানত করেন, একটি ব্যাপক ও সূক্ষ্ম বিবরণসমৃদ্ধ আইন ব্যবস্থা প্রচলন করেন এবং একটি ধর্মীয় ও সিভিল প্রশাসনের উপর নিজেকে একনায়ক বা শাবদ্রুং হিসেবে প্রতিষ্ঠা করেন। তার মৃত্যুর পর অন্তর্কোন্দল ও গৃহযুদ্ধের কারণে পরবর্তী | ibetan lama and military leader Ngawang Namgyal, who had fled religious persecution in Tibet. To defend the country against intermittent Tibetan forays, Namgyal built a network of impregnable dzongs or fortresses, and promulgated the Tsa Yig, a code of law that helped to bring local lords under centralized control. Many such dzong still exist and are active centers of religion and district administration. Portuguese Jesuits Estê
 
-### test_query582 · negative_test_query582_00003 · PARTIAL
+### test_query31 · negative_test_query31_00003 · PARTIAL
 
-Windows 192317 / 788991 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 12785 passage 6
+Windows 185632 / 1489788 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4793 passage 11
 
-Testable hypothesis generates predictions that evidence can falsify
+Wangchuck monarchy and 1910 internal autonomy guarantee
 
 Evaluation | Training
 ---|---
-যেকোনো কার্যকর অনুকল্প যুক্তি দ্বারা ভবিষ্যদ্বাণীর সুযোগ তৈরী করবে। এটি কোনও পরীক্ষাগারে কোনও পরীক্ষার ফলাফল বা প্রকৃতির কোনও ঘটনার পর্যবেক্ষণের পূর্বাভাস দিতে পারে। ভবিষ্যদ্বাণীটি পরিসংখ্যান আহ্বান করতে পারে এবং শুধুমাত্র সম্ভাবনার কথাও বলতে পারে। অন্য অনেকের মতই, কার্ল পপার বলেছেন, অনুকল্পের মিথ্যা প্রমাণিত হওয়ার ক্ষমতা থাকতে হবে এবং এই ক্ষমতা না থাকলে কোনো প্রস্তাবনা বা তত্ত্বকে বৈজ্ঞানিক বলা | The hypothetico-deductive model or method is a proposed description of scientific method. According to it, scientific inquiry proceeds by formulating a hypothesis in a form that could conceivably be falsified by a test on observable data. A test that could and does run contrary to predictions of the hypothesis is taken as a falsification of the hypothesis. A test that could but does not run contrary to the hypothesis corroborates the theory. It is then proposed to compare the explanatory value of competing hypotheses by testing how stringently they are corroborated by their predictions.
+১৯০৭ সালে উগিয়েন ওয়াংচুক ভুটানের রাজা নির্বাচিত হন এবং ঐ বছর ডিসেম্বরের ১৭ তারিখ সিংহাসনে আরোহণ করেন। তার উপাধি ছিল দ্রুক গিয়ালপো বা ড্রাগন রাজা। ১৯১০ সালে রাজা উগিয়েন ও ব্রিটিশ শক্তি পুনাখার চুক্তি স্বাক্ষর করে যেখানে ব্রিটিশ ভারত ভুটানের অভ্যন্তরীণ ব্যাপারে নাক না গলানোর প্রতিশ্রুতি দেয়। উগিয়েন ওয়াংচুক ১৯২৬ সালে মারা গেলে তার পুত্র জিগমে ওয়াংচুক পরবর্তী শাসক হন। ১৯৪৭ সালে ভারত স্বাধীনতা লাভের পর | House of Wangchuck emerged as the monarchy and pursued closer ties with the British in the subcontinent. In 1910, a treaty guaranteed British advice in foreign policy in exchange for internal autonomy in Bhutan. The arrangement continued under a new treaty with India in 1949 (signed at Darjeeling) in which both countries recognised each other&#x27;s sovereignty. Bhutan joined the United Nations in 1971. It has since expanded relations with 55 countries. While dependent on the Indian military, Bhutan maintains its own military units.
 
-### test_query582 · negative_test_query582_00003 · PARTIAL
+### test_query31 · negative_test_query31_00003 · PARTIAL
 
-Windows 192317 / 534985 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12502 passage 3
+Windows 185633 / 1489788 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4793 passage 11
 
-Testable predictions and falsifiability distinguish scientific claims
+1949 Indian treaty preserves sovereignty and autonomy
 
 Evaluation | Training
 ---|---
-যেকোনো কার্যকর অনুকল্প যুক্তি দ্বারা ভবিষ্যদ্বাণীর সুযোগ তৈরী করবে। এটি কোনও পরীক্ষাগারে কোনও পরীক্ষার ফলাফল বা প্রকৃতির কোনও ঘটনার পর্যবেক্ষণের পূর্বাভাস দিতে পারে। ভবিষ্যদ্বাণীটি পরিসংখ্যান আহ্বান করতে পারে এবং শুধুমাত্র সম্ভাবনার কথাও বলতে পারে। অন্য অনেকের মতই, কার্ল পপার বলেছেন, অনুকল্পের মিথ্যা প্রমাণিত হওয়ার ক্ষমতা থাকতে হবে এবং এই ক্ষমতা না থাকলে কোনো প্রস্তাবনা বা তত্ত্বকে বৈজ্ঞানিক বলা | th the greatest number of distinct proofs. Relation with scientific theories Theorems in mathematics and theories in science are fundamentally different in their epistemology. A scientific theory cannot be proved; its key attribute is that it is falsifiable, that is, it makes predictions about the natural world that are testable by experiments. Any disagreement between prediction and experiment demonstrates the incorrectness of the scientific theory, or at least limits its accuracy or domain of validity. Mathematical theorems, on the other hand, are purely abstract formal statements: the proof of a theorem cannot involve experiments or other empirical evidence in the same way such evidence is used to
+র জিগমে ওয়াংচুক পরবর্তী শাসক হন। ১৯৪৭ সালে ভারত স্বাধীনতা লাভের পর ভুটানকে একটি স্বাধীন দেশ হিসেবে গণ্য করে। ১৯৪৯ সালে ভুটান ও ভারত একটি চুক্তি স্বাক্ষর করে যেখানে ভুটান ভারতের কাছ থেকে বৈদেশিক সম্পর্কের ব্যাপারে পথনির্দেশনা নেবার ব্যাপারে সম্মত হয় এবং পরিবর্তে ভারত ভুটানের অভ্যন্তরীণ ব্যাপারে হস্তক্ষেপ না করার প্রতিশ্রুতি দেয়। ১৯৫২ সালে জিগমে ওয়াংচুকের ছেলে জিগমে দর্জি ওয়াংচুক ক্ষমতায় আসেন। তার | House of Wangchuck emerged as the monarchy and pursued closer ties with the British in the subcontinent. In 1910, a treaty guaranteed British advice in foreign policy in exchange for internal autonomy in Bhutan. The arrangement continued under a new treaty with India in 1949 (signed at Darjeeling) in which both countries recognised each other&#x27;s sovereignty. Bhutan joined the United Nations in 1971. It has since expanded relations with 55 countries. While dependent on the Indian military, Bhutan maintains its own military units.
 
-### test_query588 · negative_test_query588_00000 · PARTIAL
+### test_query31 · negative_test_query31_00003 · PARTIAL
 
-Windows 192373 / 1494660 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5438 passage 15
+Windows 185634 / 429214 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 1859 passage 15
 
-Quran attributes son-of-God claim about Uzair to Jews
+Jigme Dorji establishes Bhutan&#x27;s National Assembly
 
 Evaluation | Training
 ---|---
-ইহুদিরা বলে উজাইর ‘আল্লাহ&#x27;র পুত্র’ এবং খ্রিস্টানরা যিশুকে বলে ‘আল্লাহ&#x27;র পুত্র’। এটি তাদের মুখের কথা। এরা পূর্ববর্তী কাফিরদের মত কথা বলে। আল্লাহ তাদের ধ্বংস করুন। তারা কীভাবে সত্য থেকে বিভ্রান্ত হয়! () | Uzair (, ) is a figure who is mentioned in the Quran, Surah At-Tawba, verse , which states that he was revered by the Jews as &quot;the son of God&quot;. Uzair is most often identified with the biblical Ezra and according to some with the Egyptian deity Osiris. Modern historians have described the reference as &quot;enigmatic&quot;, since such views have not been found in Jewish sources. Islamic scholars have interpreted the Quranic reference in different ways, with some explaining that it alluded to a specific group of Jews.
+সালে জিগমে ওয়াংচুকের ছেলে জিগমে দর্জি ওয়াংচুক ক্ষমতায় আসেন। তার আমলে ভুটান পরিকল্পিত উন্নয়নের পথে এগোতে থাকে এবং ১৯৭১ সালে জাতিসংঘের একটি সদস্য রাষ্ট্রে পরিণত হয়। তার সময়েই ভুটানে একটি জাতীয় সংসদ, নতুন আইন ব্যবস্থা, রাজকীয় ভুটানি সেনাবাহিনী এবং একটি উচ্চ আদালত প্রতিষ্ঠা করা হয়। | The National Assembly was originally decreed in 1953 by King Jigme Dorji Wangchuck. The National Assembly began as a unicameral parliament within the King&#x27;s framework for democratization. In 1971, King Jigme Dorji empowered the National Assembly to remove him or any of his successors with a two-thirds majority. The procedure for abdication remains a part of Bhutan&#x27;s Constitution of 2008, with the addition of a three-fourth majority in a joint sitting of Parliament (i.e., including the National Council) to confirm the involuntary abdication as well as a national referendum to finalize it. (Art. 2)
 
-### test_query588 · negative_test_query588_00001 · PARTIAL
+### test_query31 · negative_test_query31_00004 · PARTIAL
 
-Windows 192374 / 1627115 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 26301 passage 6
+Windows 185635 / 1068081 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 9383 passage 10
 
-Qibla shifted from Jerusalem toward Kaaba under Muhammad
+Bhutan&#x27;s constitutional monarchy and religious leadership match
 
 Evaluation | Training
 ---|---
-৬২৪ সালের ফেব্রুয়ারিতে মসজিদ আল আকসা হতে কাবা&#x27;র দিকে কিবলা পরিবর্তনের পর, চারজন ইহুদি সালাম ইবনে মিশকাম, নু’মান ইবনে আওফা, শাস ইবনে কায়স ও মালেক ইবনুস সাইফ, মুহাম্মদকে প্রশ্ন করেছিলেন, আমরা কীভাবে আপনার অনুসরণ করতে পারি, আপনি আমাদের কিবলা ত্যাগ করেছেন, আপনি উজাইরকে আল্লাহর পুত্র বলে মেনে নেন না? মদিনার ইহুদি সম্প্রদায়ের সাথে ধর্মতাত্ত্বিক বিরোধের প্রসঙ্গে এই আয়াতটি অবতীর্ণ হয়েছিল। কুরআন আল্লাহ&#x27;র পরম ও একক | In early Islam, Muslims faced in the general direction of Jerusalem as the qibla in their prayers before changing the direction to face the Kaaba, believed by Muslims to be a result of a Quranic verse revelation to Muhammad.
+ভুটান হল একটি রাজতন্ত্র বিশিষ্ট দেশ। এখানে বর্তমানে রাজতন্ত্র বিদ্যমান। ভুটানে অতীতে একটি পরম রাজতন্ত্র প্রচলিত ছিল। বর্তমানে এটি একটি সাংবিধানিক রাজতন্ত্র। ভুটানের রাজা, যার উপাধি ড্রাগন রাজা, হলেন রাষ্ট্রের প্রধান। মন্ত্রীদের একটি কাউন্সিল রাষ্ট্রের নির্বাহী কার্য পরিচালনা করে। সরকার ও জাতীয় সংসদ উভয়ের হাতে আইন প্রণয়নের ক্ষমতা ন্যস্ত। এছাড়াও যে খেনপো উপাধিবিশিষ্ট দেশের সর্বোচ্চ ধর্মীয় নেতা রাজার | Bhutan ( ; ), officially the Kingdom of Bhutan (), is a landlocked South Asian country situated in the Eastern Himalayas, between China in the north and India in the south. A mountainous country, Bhutan is known locally as &quot;Druk Yul&quot; or &quot;Land of the Thunder Dragon&quot;, a name reflecting the cultural heritage of the country. The exonym Bhutan likely derives from the Prakrit hybrid word Bhŏṭṭaṃta, a name referring to its geographical proximity to Tibet (Bhŏṭṭa). Nepal and Bangladesh are located near Bhutan but do not share a border with it. The country has a population of over 727,145 and territory of and ranks 133rd in land area and 160th in population. Bhutan is a constitutional monarchy with a king (Druk Gyalpo) as the head of state and a prime minister as the head of government. Vajrayana Buddhism is the state religion and the Je Khenpo is the head of the state religion.
 
-### test_query588 · negative_test_query588_00004 · PARTIAL
+### test_query31 · negative_test_query31_00004 · PARTIAL
 
-Windows 192383 / 1494660 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5438 passage 15
+Windows 185635 / 553368 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13702 passage 2
 
-Uzair identified with Ezra and called God&#x27;s son
+Bhutan constitutional monarchy executive and legislative powers
 
 Evaluation | Training
 ---|---
-আপনাকে জনগণের জন্য সৃষ্টিকর্তা একটি &#x27;নিদর্শন&#x27; হিসাবে দেখাতে পারি&quot; এই বাক্যতে &#x27;নিদর্শন&#x27; হিসেবে তিনি তার সন্তানদের চেয়ে বয়সে ছোট হওয়ার বিষয়টি বোঝানো হয়েছে। এই অলৌকিক ঘটনার জন্য ইবনে কাসির লিখেছেন যে, ইহুদিরা ইজরা বা উজাইরকে &#x27;ঈশ্বরের পুত্র&#x27; দাবি করতে শুরু করেছিল। | Uzair (, ) is a figure who is mentioned in the Quran, Surah At-Tawba, verse , which states that he was revered by the Jews as &quot;the son of God&quot;. Uzair is most often identified with the biblical Ezra and according to some with the Egyptian deity Osiris. Modern historians have described the reference as &quot;enigmatic&quot;, since such views have not been found in Jewish sources. Islamic scholars have interpreted the Quranic reference in different ways, with some explaining that it alluded to a specific group of Jews.
+ভুটান হল একটি রাজতন্ত্র বিশিষ্ট দেশ। এখানে বর্তমানে রাজতন্ত্র বিদ্যমান। ভুটানে অতীতে একটি পরম রাজতন্ত্র প্রচলিত ছিল। বর্তমানে এটি একটি সাংবিধানিক রাজতন্ত্র। ভুটানের রাজা, যার উপাধি ড্রাগন রাজা, হলেন রাষ্ট্রের প্রধান। মন্ত্রীদের একটি কাউন্সিল রাষ্ট্রের নির্বাহী কার্য পরিচালনা করে। সরকার ও জাতীয় সংসদ উভয়ের হাতে আইন প্রণয়নের ক্ষমতা ন্যস্ত। এছাড়াও যে খেনপো উপাধিবিশিষ্ট দেশের সর্বোচ্চ ধর্মীয় নেতা রাজার | implemented an insurance scheme, begun constructing solar powered alarm fences, watch towers, and search lights, and has provided fodder and salt licks outside human settlement areas to encourage animals to stay away. The huge market value of the Ophiocordyceps sinensis fungus crop collected from the wild has also resulted in unsustainable exploitation which is proving very difficult to regulate. Government and politics Bhutan is a constitutional monarchy with a parliamentary form of government. The reigning monarch is Jigme Khesar Namgyel Wangchuck. The current Prime Minister of Bhutan is Tshering Tobgay, the leader of the People&#x27;s Democratic Party. The Druk Gyalpo (Dragon King) is the head of state. The political system grants universal suffrage. It consists of the National Council, an upper house with 25 elected members; and the National Assembly with 47 elected lawmakers from political parties. Executive power is exercised by the Council of Ministers led by the prime minister. Legislative power is vested in both the government and the National Assembly. Judicial power
 
-### test_query588 · negative_test_query588_00005 · PARTIAL
+### test_query31 · negative_test_query31_00004 · PARTIAL
 
-Windows 192384 / 1494660 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5438 passage 15
+Windows 185635 / 553369 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13702 passage 2
 
-Muslim scholars suggested a specific Jewish group revered Ezra
+Council executive and shared legislative authority match
 
 Evaluation | Training
 ---|---
-আহমদীয়া সম্প্রদায়ের মুহাম্মদ আলীর ভাষ্য অনুসারে, আরবে একদল ইহুদি&#x27;র উপস্থিতি ছিল যারা ঈশ্বরের পুত্র হিসাবে ইজরাকে শ্রদ্ধা করেছিল। শিহাবুদ্দীন আল কাস্তালানীর কিতান আল-নিকাহ গ্রন্থের বর্ণনা অনুসারে ইহুদিদের একটি দল ছিল যারা এই বিশ্বাস পোষণ করেছিল। | Uzair (, ) is a figure who is mentioned in the Quran, Surah At-Tawba, verse , which states that he was revered by the Jews as &quot;the son of God&quot;. Uzair is most often identified with the biblical Ezra and according to some with the Egyptian deity Osiris. Modern historians have described the reference as &quot;enigmatic&quot;, since such views have not been found in Jewish sources. Islamic scholars have interpreted the Quranic reference in different ways, with some explaining that it alluded to a specific group of Jews.
+ভুটান হল একটি রাজতন্ত্র বিশিষ্ট দেশ। এখানে বর্তমানে রাজতন্ত্র বিদ্যমান। ভুটানে অতীতে একটি পরম রাজতন্ত্র প্রচলিত ছিল। বর্তমানে এটি একটি সাংবিধানিক রাজতন্ত্র। ভুটানের রাজা, যার উপাধি ড্রাগন রাজা, হলেন রাষ্ট্রের প্রধান। মন্ত্রীদের একটি কাউন্সিল রাষ্ট্রের নির্বাহী কার্য পরিচালনা করে। সরকার ও জাতীয় সংসদ উভয়ের হাতে আইন প্রণয়নের ক্ষমতা ন্যস্ত। এছাড়াও যে খেনপো উপাধিবিশিষ্ট দেশের সর্বোচ্চ ধর্মীয় নেতা রাজার | . Executive power is exercised by the Council of Ministers led by the prime minister. Legislative power is vested in both the government and the National Assembly. Judicial power is vested in the courts of Bhutan. The legal system originates from the semi-theocratic Tsa Yig code and has been influenced by English common law during the 20th century. The chief justice is the administrative head of the judiciary. Political culture The first general elections for the National Assembly were held on 24 March 2008. The chief contestants were the Bhutan
 
-### test_query59 · negative_test_query59_00003 · PARTIAL
+### test_query31 · negative_test_query31_00005 · PARTIAL
 
-Windows 186017 / 1170425 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 8293 passage 5
+Windows 185637 / 553367 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13702 passage 1
 
-Biodiversity supports economic production medicine and recreation
+Thimphu capital and Himalayan-to-southern-plain geography
 
 Evaluation | Training
 ---|---
-জীববৈচিত্র্যের অর্থনৈতিক উপযোগিতা আছে। জীববৈচিত্র্য আছে বলে মানুষ খাদ্যের জোগান পায় শিল্পের কাঁচামাল পায়, বিনোদন ও পর্যটন শিল্প গড়ে তুলতে পারে। ওষুধ প্রস্তুত করার জন্য ভেষজ কাঁচামালের জোগান জীববৈচিত্র্যই সুনিশ্চিত করে। | agravando o efeito estufa e o conseqüente aquecimento global. Portanto, a biodiversidade é uma das propriedades fundamentais da natureza por ser responsável pelo equilíbrio e pela estabilidade dos ecossistemas. Além disso, a biodiversidade é fonte de imenso potencial econômico por ser a base das atividades agrícolas, pecuárias, pesqueiras, florestais e também a base da indústria da biotecnologia, ou seja, da fabricação de remédios, cosméticos, enzimas industriais, hormônios, sementes agrícolas. Portanto, a biodiversidade possui, além do seu valor intrínseco, valor ecológico, genético, social, econômico, científico, educacional, cultural, recreativo... Com tamanha importância, é preciso conhecer e evitar a perda da biodiversidade! Fatores que ameaçam a conservação da biodiversidade
+ভুটানের আয়তন ৪৬,৫০০ বর্গকিলোমিটার। থিম্পু এর রাজধানী শহর এবং এটি দেশের মধ্য-পশ্চিম অংশে অবস্থিত। অন্যান্য শহরের মধ্যে পারো, ফুন্টসলিং, পুনাখা ও বুমথং উল্লেখযোগ্য। ভুটানের ভূপ্রকৃতি পর্বতময়। উত্তরে সুউচ্চ হিমালয় পর্বতমালা, মধ্য ও দক্ষিণভাগে নিচু পাহাড় ও মালভূমি এবং দক্ষিণ প্রান্তসীমায় সামান্য কিছু সাভানা তৃণভূমি ও সমভূমি আছে। মধ্যভাগের মালভূমির মধ্যকার উপত্যকাগুলিতেই বেশির ভাগ লোকের বাস। ভুটানের | Bhutan ( or; Dzongkha Dru Ü,), officially the Kingdom of Bhutan, is a sovereign state in South Asia. A landlocked country in the Eastern Himalayas, Bhutan borders the People&#x27;s Republic of China to the north and India to the south, east and west. To the west, it is separated from Nepal by the Indian state of Sikkim; and further south it is separated from Bangladesh by the Indian states of Assam and West Bengal. Bhutan&#x27;s capital and largest city is Thimphu. Along with Mongolia, Bhutan is one of two countries where the Vajrayana sect of Buddhism is dominant. The King of Bhutan is known as the Druk Gyalpo, meaning the &quot;Thunder Dragon King&quot;. The country&#x27;s landscape ranges from subtropical plains in the south to the sub-alpine Himalayan mountains in the north, where there are peaks in excess of . The highest mountain in Bhutan is the Gangkhar Puensum. Bhutan enjoyed strong cultural links with Tibet and was located on the Silk Road between China and the Indian subcontinent. Its territory was composed of minor warring fiefs until the early 17th century. At
 
-### test_query59 · negative_test_query59_00003 · PARTIAL
+### test_query31 · negative_test_query31_00005 · PARTIAL
 
-Windows 186017 / 1170421 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 8293 passage 2
+Windows 185637 / 1410968 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 39529 passage 7
 
-Forest diversity supplies food medicines recreation and industry
+Thimphu capital with northern mountains and southern plains
 
 Evaluation | Training
 ---|---
-জীববৈচিত্র্যের অর্থনৈতিক উপযোগিতা আছে। জীববৈচিত্র্য আছে বলে মানুষ খাদ্যের জোগান পায় শিল্পের কাঁচামাল পায়, বিনোদন ও পর্যটন শিল্প গড়ে তুলতে পারে। ওষুধ প্রস্তুত করার জন্য ভেষজ কাঁচামালের জোগান জীববৈচিত্র্যই সুনিশ্চিত করে। | s florestas ajudam a manter o solo fértil, protegendo-o contra a erosão e evitando o assoreamento de rios e lagos; - Produção de alimentos e medicamentos: muitas das espécies vegetais encontradas nas florestas são utilizadas na produção de alimentos e medicamentos, sendo importantes fontes de subsistência e saúde para diversas comunidades; - Turismo e lazer: as florestas são locais de beleza natural e cultural, sendo importantes destinos turísticos e áreas de lazer para a população; - Economia: as florestas também são importantes fontes de renda e emprego para a população, seja por meio do manejo sustentável da madeira e de outros recursos florestais, seja por meio do ecoturismo e outras atividades relacionadas. Portanto, é fundamental que as florestas sejam preservadas e manejadas de forma sustentável, garantindo que esses benefícios sejam mantidos para as gerações presentes e futuras. Além dos benefícios mencionados anteriormente, as florestas também têm outras funções importantes, tais como:
+ভুটানের আয়তন ৪৬,৫০০ বর্গকিলোমিটার। থিম্পু এর রাজধানী শহর এবং এটি দেশের মধ্য-পশ্চিম অংশে অবস্থিত। অন্যান্য শহরের মধ্যে পারো, ফুন্টসলিং, পুনাখা ও বুমথং উল্লেখযোগ্য। ভুটানের ভূপ্রকৃতি পর্বতময়। উত্তরে সুউচ্চ হিমালয় পর্বতমালা, মধ্য ও দক্ষিণভাগে নিচু পাহাড় ও মালভূমি এবং দক্ষিণ প্রান্তসীমায় সামান্য কিছু সাভানা তৃণভূমি ও সমভূমি আছে। মধ্যভাগের মালভূমির মধ্যকার উপত্যকাগুলিতেই বেশির ভাগ লোকের বাস। ভুটানের | The subalpine Himalayan mountains in the north rise from the country&#x27;s lush subtropical plains in the south. In the Bhutanese Himalayas, there are peaks higher than above sea level. Gangkhar Puensum is Bhutan&#x27;s highest peak and is the highest unclimbed mountain in the world. The wildlife of Bhutan is notable for its diversity, including the Himalayan takin and golden langur. The capital and largest city is Thimphu, holding close to 1/7th of the population.
 
-### test_query59 · negative_test_query59_00005 · UNCERTAIN
+### test_query31 · negative_test_query31_00007 · PARTIAL
 
-Windows 186019 / 1070572 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 9591 passage 6
+Windows 185640 / 1499714 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 6107 passage 1
 
-Native suppression matches but invasive species unspecified
+Bhutanese ngultrum pegged to Indian rupee
 
 Evaluation | Training
 ---|---
-বিদেশ বা অন্য কোনো জায়গা থেকে আসা আগন্তুক জীবপ্রজাতির আগ্রাসনের কারণে। উল্লেখ্য যে কচুরিপানা (water hyacinth), ল্যানটানা (lantana), ইউক্যালিপটাস (eucalyptus) প্রভৃতি বিদেশি উদ্ভিদ প্রজাতির মধ্যে আগ্রাসী বৈশিষ্ট্য আছে। এরা স্থানীয় উদ্ভিদ প্রজাতিকে নষ্ট করে। | It can become an invasive plant and threaten natural ecosystems, especially in arid and semi-arid environments (South Africa and regions of South America for example), where it can inhibit native-plant recruitment.
+ভুটানের রাষ্ট্রীয় মুদ্রা গুলট্রাম এবং এর বিনিময় হার ভারতীয় রুপীর সাথে সম্পর্কিত । ভুটানে ভারতীয় রুপীরও প্রচলন রয়েছে। ভুটানের অর্থনীতি বিশ্বের সবচেয়ে ক্ষুদ্র অর্থনীতিগুলির একটি। | The ngultrum (; , symbol: Nu., code: BTN) is the currency of the Kingdom of Bhutan. It can be literally translated as &#x27;silver&#x27; for ngul and &#x27;coin&#x27; for trum. It is subdivided into 100 chhertum ( , spelled as chetrums on coins until 1979). The Royal Monetary Authority of Bhutan, the central bank of Bhutan is the minting authority of the ngultrum banknotes and coins. The ngultrum is currently pegged to the Indian rupee at parity.
 
-### test_query59 · negative_test_query59_00006 · PARTIAL
+### test_query310 · negative_test_query310_00002 · PARTIAL
 
-Windows 186020 / 1475012 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2892 passage 9
+Windows 188947 / 1097057 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 806 passage 7
 
-IUCN publishes threatened species inventory called Red Data Book
+Unpredictable accident losses, self-caused injury bars compensation
 
 Evaluation | Training
 ---|---
-আন্তর্জাতিক প্রকৃতি সংরক্ষণ সংস্থা (International Union for the Conservation Nature. IUCN) বিপন্ন বা লুপ্তপ্রায় জীবপ্রজাতির একটি বিশদ তালিকা প্রকাশ করে। এটি রেড ডাটা বুক (Red Data Book) নামে পরিচিত। ভারতে রেড ডাটা বুক IUCN-এর নিয় অনুযায়ী Zoological Survey of India এবং Botanical Survey of India প্রকাশ করে। | The International Union for Conservation of Nature (IUCN) Red List of Threatened Species, also known as the IUCN Red List or Red Data Book, founded in 1964, is an inventory of the global conservation status and extinction risk of biological species. A series of Regional Red Lists are produced by countries and organizations, which assess the risk of extinction to species within a political management unit.
+৩ দূর্ঘটনাজনিত ক্ষতিঃ অর্থাৎ যে পরিমাণ ক্ষয়ক্ষতি হবে তা অবশ্যই নিয়ন্ত্রনের বাইরে থাকবে। যদি গাফিলতির কারণে কোনো ক্ষয়ক্ষতি সাধিত হয় তাহলে এর ক্ষতিপূরণ নাও পাওয়া যেতে পারে। | al, doméstico, deportivo, vacacional, en definitiva, en cualquier momento o lugar. No se puede predecir que vayan a suceder, cuando uno se aparta de la práctica habitual diaria. Los accidentes son el presupuesto de una reclamación por daños y perjuicios frente al responsable. En los casos, que el propio lesionado ha provocado el infortunio, no procede la reclamación. Para determinar el autor de un evento adverso, es preciso probar el nexo causal entre la acción y las consecuencias. El vínculo que une al agente causal con los resultados.
 
-### test_query59 · negative_test_query59_00006 · PARTIAL
+### test_query310 · negative_test_query310_00005 · PARTIAL
 
-Windows 186020 / 1589613 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 19827 passage 1
+Windows 188950 / 1355684 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 21640 passage 9
 
-IUCN list categorizes biological species by extinction risk
+Death triggers family compensation under life insurance
 
 Evaluation | Training
 ---|---
-আন্তর্জাতিক প্রকৃতি সংরক্ষণ সংস্থা (International Union for the Conservation Nature. IUCN) বিপন্ন বা লুপ্তপ্রায় জীবপ্রজাতির একটি বিশদ তালিকা প্রকাশ করে। এটি রেড ডাটা বুক (Red Data Book) নামে পরিচিত। ভারতে রেড ডাটা বুক IUCN-এর নিয় অনুযায়ী Zoological Survey of India এবং Botanical Survey of India প্রকাশ করে। | The IUCN Red List provides the public with information regarding the conservation status of animal, fungi, and plant species. It divides various species into seven different categories of conservation that are based on habitat range, population size, habitat, threats, etc. Each category representing a different level of global extinction risk. Species that are considered to be Critically Endangered are placed within the &quot;threatened&quot; category.
+জীবন বীমা হল মানুষের মৃত্যুজনিত ঝুঁকি, ক্ষতি, বিপদ হস্তান্তরে বা এড়ানোর একটি কৌশল। বীমাগ্রহীতার মৃত্যু অথবা বার্ধক্য অবস্থায় বীমাগ্রহীতা অথবা তার পরিবার পরিজনদের আর্থিক ক্ষতি থেকে মুক্তি পাওয়ার জন্য আধুনিক যুগে জীবন বীমা একটি কার্যকর মাধ্যমে হিসেবে কাজ করে। | Nous avons souvent entendu le dicton commun selon lequel «la vie est imprévisible», ce qui implique que tout pourrait vous arriver, que ce soit un événement «heureux» ou «malheureux». Des incidents terribles tels que la maladie, l’invalidité, voire le décès, peuvent survenir à tout moment. Cela pourrait être dévastateur pour vous-même et pour les gens qui vous entourent, spécialement votre famille. C’est dans ces circonstances que l’assurance vie trouve son intérêt. Voici son concept. Assurance vie : définition et principes à retenir Le contrat assurance vie inclut une combinaison de deux termes «VIE» et «ASSURANCE» ce qui implique en cas de «décès» de la personne assurée, une compensation monétaire (préétablie) sera versée aux membres de la famille par la compagnie qui les aide à mener une vie financière indépendante. Ce dispositif est donc un contrat juridique entre la compagnie assureur et la personne qui souscrit. Cette dernière paie une prime pour obtenir cette couverture. Toutefois, il y a ce qu’on appelle « exonération de prime
 
-### test_query590 · negative_test_query590_00003 · PARTIAL
+### test_query310 · negative_test_query310_00005 · PARTIAL
 
-Windows 192406 / 572783 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15023 passage 2
+Windows 188950 / 1323093 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 13339 passage 6
 
-1624 fire forced Christiania rebuild near Akershus
+Life insurance protects dependents financially after death
 
 Evaluation | Training
 ---|---
-রাজা ক্রিস্টিয়ান চতুর্থের শাসনামলে ১৬২৪ সালে অগ্নিকাণ্ডে ধ্বংস হওয়ার পর, আকেরসুস দুর্গের কাছাকাছি একটি নতুন শহর তৈরি করা হয়েছিল এবং রাজার সম্মানে ক্রিশ্চিয়ানিয়া নামকরণ করা হয়েছিল। আকের নদীর পূর্বদিকের পুরানো স্থানটি কক্ষনই পরিত্যক্ত হয়নি এবং অসলো গ্রামটি শহরের বাইরে একটি উপশহর হিসেবে রয়ে গেছে। অসলো নামক উপশহরটি শেষ পর্যন্ত যথাযথভাবে শহরের অন্তর্ভুক্ত হয়। শহরতলির নামটি ১৯২৫ সালে পুরো শহরে নাম | 15th century. 17th century Over the years, fire destroyed major parts of the city many times, as many of the city&#x27;s buildings were built entirely of wood. After the last fire in 1624, which lasted for three days, King Christian IV decided that the old city should not be rebuilt again. His men built a network of roads in Akershagen near Akershus Castle. He demanded that all citizens should move their shops and workplaces to the newly built city of Christiania. The transformation of the city went slowly for the first hundred years. Outside the city, near Vaterland and Grønland near Old Town, Oslo, a new, unmanaged part of the city grew up filled with citizens of low class status. 18th century In the 18th century, after the Great Northern War, the city&#x27;s economy boomed with shipbuilding and trade. The strong economy transformed Christiania into a trading port. 19th century In 1814 the former provincial town of Christiania became the capital of the independent Kingdom of Norway, in a personal union with Sweden. Several state institutions were established and the city&#x27;s role
+জীবন বীমা হল মানুষের মৃত্যুজনিত ঝুঁকি, ক্ষতি, বিপদ হস্তান্তরে বা এড়ানোর একটি কৌশল। বীমাগ্রহীতার মৃত্যু অথবা বার্ধক্য অবস্থায় বীমাগ্রহীতা অথবা তার পরিবার পরিজনদের আর্থিক ক্ষতি থেকে মুক্তি পাওয়ার জন্য আধুনিক যুগে জীবন বীমা একটি কার্যকর মাধ্যমে হিসেবে কাজ করে। | As razões para fazer um seguro de vida estão intimamente relacionadas com a aliciante possibilidade de, através do pagamento de uma módica quantia mensal, garantir a segurança do património financeiro daqueles sobre quem possui responsabilidades, em caso de lhe acontecer uma fatalidade. Muitas são as situações em que, a morte de uma pessoa, poderá influenciar negativamente o futuro da qualidade de vida de muitas outras. Ao recorrer à contratação de um seguro de vida, estará a estabelecer medidas preventivas que garantam a estabilidade financeira daqueles que são importantes para si, o que faz deste um investimento extremamente sensato, particularmente indicado para todos aqueles que gostem de se manter muito bem prevenidos. Principais razões para fazer um seguro de vida Uma das mais importantes razões para fazer um seguro de vida é o facto dos mesmos poderem oferecer um nível de proteção financeira extremamente abrangente, que poderá atuar na liquidação das suas dívidas nas mais diversas áreas. Não sendo uma alternativa particularmente dispendiosa, a
 
-### test_query590 · negative_test_query590_00003 · PARTIAL
+### test_query310 · negative_test_query310_00006 · PARTIAL
 
-Windows 192406 / 436008 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 3122 passage 1
+Windows 188951 / 1355684 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 21640 passage 9
 
-1624 fire, Akershus relocation and 1925 Oslo restoration
+Contract specifies premium and predetermined death payment
 
 Evaluation | Training
 ---|---
-রাজা ক্রিস্টিয়ান চতুর্থের শাসনামলে ১৬২৪ সালে অগ্নিকাণ্ডে ধ্বংস হওয়ার পর, আকেরসুস দুর্গের কাছাকাছি একটি নতুন শহর তৈরি করা হয়েছিল এবং রাজার সম্মানে ক্রিশ্চিয়ানিয়া নামকরণ করা হয়েছিল। আকের নদীর পূর্বদিকের পুরানো স্থানটি কক্ষনই পরিত্যক্ত হয়নি এবং অসলো গ্রামটি শহরের বাইরে একটি উপশহর হিসেবে রয়ে গেছে। অসলো নামক উপশহরটি শেষ পর্যন্ত যথাযথভাবে শহরের অন্তর্ভুক্ত হয়। শহরতলির নামটি ১৯২৫ সালে পুরো শহরে নাম | Oslo ( , , ] ] ] ) is the capital and the most populous city in Norway. It constitutes both a county and a municipality. Founded in the year 1040, and established as a &quot;kaupstad&quot; or trading place in 1048 by Harald Hardrada, the city was elevated to a bishopric in 1070 and a capital under Haakon V of Norway around 1300. Personal unions with Denmark from 1397 to 1523 and again from 1536 to 1814 and with Sweden from 1814 to 1905 reduced its influence. After being destroyed by a fire in 1624, during the reign of King Christian IV, the city was moved closer to Akershus Fortress and renamed Christiania in the king&#x27;s honour. It was established as a municipality (&quot;formannskapsdistrikt&quot;) on 1 January 1838. Following a spelling reform, it was known as Kristiania from 1877 until 1925, in which year its original Norwegian name of Oslo was restored.
+বীমাগ্রহীতার নির্দিষ্ট হারে প্রিমিয়াম পরিশোধের বিনিময়ে বীমাকারী প্রতিষ্ঠান বা বীমা কোম্পানীর বা মেয়াদ শেষে একটি নির্দিষ্ট সময় পরে অথবা তার মৃত্যুর পর পূর্ব নির্ধারিত পরিমান অর্থ পরিশোধের যে প্রতিশ্রুতি দেয় এ চুক্তিগত ব্যবস্থাকে জীবন বীমা বলা হয়। সুতরাং জীবন বীমা হলো বীমাগ্রহীতা এবং বীমাকারী প্রতিষ্ঠানের মধ্যে সম্পাদিত একটি আধুনিক চুক্তি যাতে সুনির্দিষ্ট প্রিমিয়াম পরিশোধের প্রতিদান হিসেবে | Nous avons souvent entendu le dicton commun selon lequel «la vie est imprévisible», ce qui implique que tout pourrait vous arriver, que ce soit un événement «heureux» ou «malheureux». Des incidents terribles tels que la maladie, l’invalidité, voire le décès, peuvent survenir à tout moment. Cela pourrait être dévastateur pour vous-même et pour les gens qui vous entourent, spécialement votre famille. C’est dans ces circonstances que l’assurance vie trouve son intérêt. Voici son concept. Assurance vie : définition et principes à retenir Le contrat assurance vie inclut une combinaison de deux termes «VIE» et «ASSURANCE» ce qui implique en cas de «décès» de la personne assurée, une compensation monétaire (préétablie) sera versée aux membres de la famille par la compagnie qui les aide à mener une vie financière indépendante. Ce dispositif est donc un contrat juridique entre la compagnie assureur et la personne qui souscrit. Cette dernière paie une prime pour obtenir cette couverture. Toutefois, il y a ce qu’on appelle « exonération de prime
 
-### test_query590 · negative_test_query590_00003 · PARTIAL
+### test_query310 · negative_test_query310_00006 · PARTIAL
 
-Windows 192406 / 572780 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15023 passage 0
+Windows 188951 / 1189084 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 10434 passage 10
 
-Christian IV rebuilt and renamed city after 1624 fire
+Premiums paid for contractual death benefit
 
 Evaluation | Training
 ---|---
-রাজা ক্রিস্টিয়ান চতুর্থের শাসনামলে ১৬২৪ সালে অগ্নিকাণ্ডে ধ্বংস হওয়ার পর, আকেরসুস দুর্গের কাছাকাছি একটি নতুন শহর তৈরি করা হয়েছিল এবং রাজার সম্মানে ক্রিশ্চিয়ানিয়া নামকরণ করা হয়েছিল। আকের নদীর পূর্বদিকের পুরানো স্থানটি কক্ষনই পরিত্যক্ত হয়নি এবং অসলো গ্রামটি শহরের বাইরে একটি উপশহর হিসেবে রয়ে গেছে। অসলো নামক উপশহরটি শেষ পর্যন্ত যথাযথভাবে শহরের অন্তর্ভুক্ত হয়। শহরতলির নামটি ১৯২৫ সালে পুরো শহরে নাম | had an adverse effect on the development of the nation. Oslo was destroyed several times by fire, and after the fourteenth calamity, in 1624, King Christian IV of Denmark and Norway ordered it rebuilt at a new site across the bay, near Akershus Castle and given the name Christiania. Long before this, Christiania had started to establish its stature as a centre of commerce and culture in Norway. The part of the city built starting in 1624 is now often called Kvadraturen because of its orthogonal layout. The last plague outbreak in Oslo occurred in 1654. In 1814 Christiania once more became a real capital when the union with Denmark was dissolved. Many landmarks were built in the 19th century, including the Royal Palace (1825–1848), Stortinget (the Parliament) (1861–1866), the University, Nationaltheatret and the Stock Exchange. Among the world-famous artists who lived here during this period were Henrik Ibsen and Knut Hamsun (the latter was awarded the Nobel Prize for literature). In 1850, Christiania also overtook Bergen and became the most populous city in the country. In
+বীমাগ্রহীতার নির্দিষ্ট হারে প্রিমিয়াম পরিশোধের বিনিময়ে বীমাকারী প্রতিষ্ঠান বা বীমা কোম্পানীর বা মেয়াদ শেষে একটি নির্দিষ্ট সময় পরে অথবা তার মৃত্যুর পর পূর্ব নির্ধারিত পরিমান অর্থ পরিশোধের যে প্রতিশ্রুতি দেয় এ চুক্তিগত ব্যবস্থাকে জীবন বীমা বলা হয়। সুতরাং জীবন বীমা হলো বীমাগ্রহীতা এবং বীমাকারী প্রতিষ্ঠানের মধ্যে সম্পাদিত একটি আধুনিক চুক্তি যাতে সুনির্দিষ্ট প্রিমিয়াম পরিশোধের প্রতিদান হিসেবে | In today’s world, we need to have practical minds so that we will not be a burden to the people around us. The life in this modern world is so expensive and you have to catch up with it and sustain for your own. We really don’t know where and when life will bring us so it is better to be prepared. A life insurance can help you prepare yourself and the people who cares for you. But first, let us know what is a life insurance. Life insurance is a kind of contract between you and the insurance company that you engage to. Basically, you pay a premium amount to the insurance company and in return, they will pay an amount of death benefit to your beneficiaries after death. Whoever your beneficiaries are, can use the money for whatever intention they decide to do. It is also utilized to cover for your mortgage and the personal loans you have just like car loan, that is if you have any. The individual life insurance that you have follows during your retirement and when your employer no longer insures you. It is also imperative to look for the right insurance company for you. One thing
 
-### test_query590 · negative_test_query590_00003 · PARTIAL
+### test_query310 · negative_test_query310_00006 · PARTIAL
 
-Windows 192406 / 572782 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15023 passage 1
+Windows 188952 / 1321743 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 12933 passage 7
 
-1624 rebuilding near fortress; Christiania name until 1925
+Premiums buy benefit for named beneficiary upon death
 
 Evaluation | Training
 ---|---
-রাজা ক্রিস্টিয়ান চতুর্থের শাসনামলে ১৬২৪ সালে অগ্নিকাণ্ডে ধ্বংস হওয়ার পর, আকেরসুস দুর্গের কাছাকাছি একটি নতুন শহর তৈরি করা হয়েছিল এবং রাজার সম্মানে ক্রিশ্চিয়ানিয়া নামকরণ করা হয়েছিল। আকের নদীর পূর্বদিকের পুরানো স্থানটি কক্ষনই পরিত্যক্ত হয়নি এবং অসলো গ্রামটি শহরের বাইরে একটি উপশহর হিসেবে রয়ে গেছে। অসলো নামক উপশহরটি শেষ পর্যন্ত যথাযথভাবে শহরের অন্তর্ভুক্ত হয়। শহরতলির নামটি ১৯২৫ সালে পুরো শহরে নাম | Oslo (, , or, rarer or ) is the capital and the most populous city in Norway. Oslo constitutes both a county and a municipality. Founded in the year 1040, and established as a &quot;kaupstad&quot; or trading place in 1048 by King Harald III, the city was elevated to a bishopric in 1070 and a capital under Haakon V around 1300. Personal unions with Denmark from 1397 to 1523 and again from 1536 to 1814 and with Sweden from 1814 to 1905 reduced its influence. After being destroyed by a fire in 1624, the city was moved closer to Akershus Fortress during the reign of King Christian IV and renamed Christiania in his honour. It was established as a municipality (formannskapsdistrikt) on 1 January 1838. Following a spelling reform, it was known as Kristiania from 1877 to 1925, at which time its original Norwegian name was restored. Oslo is the economic and governmental centre of Norway. The city is also a hub of Norwegian trade, banking, industry and shipping. It is an important centre for maritime industries and maritime trade in Europe. The city is home to many companies within
+ধুনিক চুক্তি যাতে সুনির্দিষ্ট প্রিমিয়াম পরিশোধের প্রতিদান হিসেবে বীমাকারী প্রতিষ্ঠান বীমাগ্রহীতাকে অথবা তার উত্তরাধিকারীদের বা তার মনোনীত ব্যক্তিকে তার মৃত্যুর পর অথবা একটি নির্দিষ্ট মেয়াদ শেষে নির্ধারিত পরিমাণ অর্থ পরিশোধের প্রতিশ্রুতি প্রদান করে। | ance soins de longue durée, l assurance vie demeure le produit le plus populaire. En termes simples, lorsqu une personne souscrit une assurance-vie, elle conclut une entente avec une compagnie d assurance. En contrepartie de paiements réguliers (appelés primes), la compagnie d assurance versera une prestation au bénéficiaire s il y a décès pendant que la police est en vigueur. La prestation de décès est versée en franchise d impôt, en vertu de la loi canadienne actuelle, à un bénéficiaire désigné qui réside au Canada. Autrement dit, si le montant d assurance-vie correspond à $, le bénéficiaire désigné recevra la totalité de ce montant. La plupart des gens qui prennent une assurance-vie le font pour veiller à ce que leur décès prématuré n ait pas de conséquences graves sur la sécurité financière et affective de leurs proches.
 
-### test_query590 · negative_test_query590_00006 · PARTIAL
+### test_query310 · negative_test_query310_00006 · PARTIAL
 
-Windows 192411 / 572785 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15023 passage 3
+Windows 188951 / 1321743 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 12933 passage 7
 
-Stanley&#x27;s biography, 1800 school renovation and classical portico match
+Regular premiums buy contractual death benefit
 
 Evaluation | Training
 ---|---
-অসলোর স্থাপত্য খুবই বৈচিত্র্যময়। স্থপতি কার্ল ফ্রেডেরিক স্ট্যানলি (১৭৬৯-১৮০৫), যিনি কোপেনহেগেনে শিক্ষিত ছিলেন, তিনি ১৯তম শতকের দিকে নরওয়েতে কিছু বছর কাটিয়েছিলেন। তিনি অসলো ও তার আশেপাশে ধনী পৃষ্ঠপোষকদের জন্য ছোটখাটো কাজ করেছিলেন, কিন্তু তার প্রধান কৃতিত্ব ছিল অসলো ক্যাটেরালস্কোলের সংস্কার, যা ১৮০০ সালে সম্পন্ন হয়েছিল। তিনি একটি পুরানো কাঠামোর সামনে একটি ধ্রুপদী পোর্টিকো (বারান্দা), এবং একটি | Library. Most of the buildings in the city and in neighbouring communities are low in height with only the Plaza, Postgirobygget and the highrises at Bjørvika considerably taller. Architecture Oslo&#x27;s architecture is very diverse. The architect Carl Frederik Stanley (1769–1805), who was educated in Copenhagen, spent some years in Norway around the turn of the 19th century. He did minor works for wealthy patrons in and around Oslo, but his major achievement was the renovation of the Oslo Katedralskole, completed in 1800. He added a classical portico to the front of an older structure, and a semicircular auditorium that was sequestered by Parliament in 1814 as a temporary place to assemble, now preserved at Norsk Folkemuseum as a national monument. When Christiania was made capital of Norway in 1814, there were practically no buildings suitable for the many new government institutions. An ambitious building program was initiated, but realised very slowly because of economic constraints. The first major undertaking was the Royal Palace, designed by Hans Linstow and built
+বীমাগ্রহীতার নির্দিষ্ট হারে প্রিমিয়াম পরিশোধের বিনিময়ে বীমাকারী প্রতিষ্ঠান বা বীমা কোম্পানীর বা মেয়াদ শেষে একটি নির্দিষ্ট সময় পরে অথবা তার মৃত্যুর পর পূর্ব নির্ধারিত পরিমান অর্থ পরিশোধের যে প্রতিশ্রুতি দেয় এ চুক্তিগত ব্যবস্থাকে জীবন বীমা বলা হয়। সুতরাং জীবন বীমা হলো বীমাগ্রহীতা এবং বীমাকারী প্রতিষ্ঠানের মধ্যে সম্পাদিত একটি আধুনিক চুক্তি যাতে সুনির্দিষ্ট প্রিমিয়াম পরিশোধের প্রতিদান হিসেবে | ance soins de longue durée, l assurance vie demeure le produit le plus populaire. En termes simples, lorsqu une personne souscrit une assurance-vie, elle conclut une entente avec une compagnie d assurance. En contrepartie de paiements réguliers (appelés primes), la compagnie d assurance versera une prestation au bénéficiaire s il y a décès pendant que la police est en vigueur. La prestation de décès est versée en franchise d impôt, en vertu de la loi canadienne actuelle, à un bénéficiaire désigné qui réside au Canada. Autrement dit, si le montant d assurance-vie correspond à $, le bénéficiaire désigné recevra la totalité de ce montant. La plupart des gens qui prennent une assurance-vie le font pour veiller à ce que leur décès prématuré n ait pas de conséquences graves sur la sécurité financière et affective de leurs proches.
 
-### test_query590 · negative_test_query590_00007 · PARTIAL
+### test_query310 · negative_test_query310_00006 · PARTIAL
 
-Windows 192414 / 572786 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 15023 passage 3
+Windows 188951 / 1355685 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 21640 passage 9
 
-Linstow palace and avenue plans; only university realized
+Insurance contract and risk-based premium payments
 
 Evaluation | Training
 ---|---
-হয়েছিল এবং ১৮২৪ সাল থেকে ১৮৪৮ সালের মধ্যে নির্মিত হয়েছিল। এছাড়াও লিনস্টো প্রাসাদ ও শহরের সাথে সংযোগকারী সড়ক কার্ল জোহানস গেট, একটি স্মারক বর্গক্ষেত্রের সঙ্গে বিশ্ববিদ্যালয়ের জন্য ভবন দ্বারা বেষ্টিত অর্ধেক পথ, সংসদ (স্টরটিং) এবং অন্যান্য প্রতিষ্ঠানের জন্য ভবনের পরিকল্পনা করেছিলেন। এই পরিকল্পনা অনুযায়ী শুধু বিশ্ববিদ্যালয়ের ভবনগুলো বাস্তবায়িত হয়েছে। ক্রিশ্চিয়ান হেনরিখ গ্রোশ, নরওয়ের মধ্যে | ious building program was initiated, but realised very slowly because of economic constraints. The first major undertaking was the Royal Palace, designed by Hans Linstow and built between 1824 and 1848. Linstow also planned Karl Johans gate, the avenue connecting the Palace and the city, with a monumental square halfway to be surrounded by buildings for University, the Parliament (Storting) and other institutions. Only the university buildings were realised according to this plan. Christian Heinrich Grosch, one of the first architects educated
+বীমাগ্রহীতার নির্দিষ্ট হারে প্রিমিয়াম পরিশোধের বিনিময়ে বীমাকারী প্রতিষ্ঠান বা বীমা কোম্পানীর বা মেয়াদ শেষে একটি নির্দিষ্ট সময় পরে অথবা তার মৃত্যুর পর পূর্ব নির্ধারিত পরিমান অর্থ পরিশোধের যে প্রতিশ্রুতি দেয় এ চুক্তিগত ব্যবস্থাকে জীবন বীমা বলা হয়। সুতরাং জীবন বীমা হলো বীমাগ্রহীতা এবং বীমাকারী প্রতিষ্ঠানের মধ্যে সম্পাদিত একটি আধুনিক চুক্তি যাতে সুনির্দিষ্ট প্রিমিয়াম পরিশোধের প্রতিদান হিসেবে | ntre la compagnie assureur et la personne qui souscrit. Cette dernière paie une prime pour obtenir cette couverture. Toutefois, il y a ce qu’on appelle « exonération de prime », une fonctionnalité qui permet la dispense de paiement de la cotisation si l’assuré tombe gravement malade ou devient invalide. Fonctionnement du régime d’assurance vie Le contrat assurance vie est un document légal qui spécifie les accords entre une personne dont la vie est assurée (assuré) et une compagnie spécialisée (assureur). Les assureurs utilisent des classes de taux ou des catégories liées au risque pour déterminer le paiement de primes ; ces catégories n’affectent cependant pas la durée ou le montant de la couverture.
 
-### test_query590 · negative_test_query590_00007 · PARTIAL
+### test_query310 · negative_test_query310_00006 · PARTIAL
 
-Windows 192415 / 572791 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15023 passage 6
+Windows 188951 / 1120882 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 3094 passage 2
 
-Grosch&#x27;s four projects, dates and Schinkel assistance match
+Life insurance contract exchanges premiums for death payment
 
 Evaluation | Training
 ---|---
-গুলো বাস্তবায়িত হয়েছে। ক্রিশ্চিয়ান হেনরিখ গ্রোশ, নরওয়ের মধ্যে সম্পূর্ণভাবে শিক্ষিত প্রথম স্থপতিদের একজন, অসলো স্টক এক্সচেঞ্জ (১৮২৬–১৮২৮), ব্যাংক অব নরওয়ের স্থানীয় শাখা (১৮২৮), ক্রিশ্চিয়ানিয়া থিয়েটার (১৮৩৬–১৮৩৭) ও অসলো বিশ্ববিদ্যালয়ের প্রথম ক্যাম্পাস (১৮৪১–১৮৫৬) জন্য মূল ভবনের নকশা করেছিলেন। বিশ্ববিদ্যালয়ের ভবনের জন্য তিনি বিখ্যাত জার্মান স্থপতি কার্ল ফ্রেডরিখ শিঙ্কেলের সহায়তা চেয়েছিলেন। | the city, with a monumental square halfway to be surrounded by buildings for University, the Parliament (Storting) and other institutions. Only the university buildings were realised according to this plan. Christian Heinrich Grosch, one of the first architects educated completely within Norway, designed the original building for the Oslo Stock Exchange (1826–1828), the local branch of the Bank of Norway (1828), Christiania Theatre (1836–1837), and the first campus for the University of Oslo (1841–1856). For the university buildings, he sought the assistance of the renowned German architect Karl Friedrich Schinkel. German architectural influence persisted in Norway, and many wooden buildings followed the principles of Neoclassicism. In Oslo, the German architect Alexis de Chateauneuf designed Trefoldighetskirken, the first neo-gothic church, completed by von Hanno in 1858. A number of landmark buildings, particularly in Oslo, were built in the Functionalist style (better known in the US and Britain as Modernist), the first being Skansen restaurant (1925–1927) by Lars
+বীমাগ্রহীতার নির্দিষ্ট হারে প্রিমিয়াম পরিশোধের বিনিময়ে বীমাকারী প্রতিষ্ঠান বা বীমা কোম্পানীর বা মেয়াদ শেষে একটি নির্দিষ্ট সময় পরে অথবা তার মৃত্যুর পর পূর্ব নির্ধারিত পরিমান অর্থ পরিশোধের যে প্রতিশ্রুতি দেয় এ চুক্তিগত ব্যবস্থাকে জীবন বীমা বলা হয়। সুতরাং জীবন বীমা হলো বীমাগ্রহীতা এবং বীমাকারী প্রতিষ্ঠানের মধ্যে সম্পাদিত একটি আধুনিক চুক্তি যাতে সুনির্দিষ্ট প্রিমিয়াম পরিশোধের প্রতিদান হিসেবে | Une assurance vie est un placement financier qui permet de se prémunir contre certains risques tout en rapportant des intérêts. Elle peut être souscrite auprès d’une compagnie d’assurance ou d’un établissement bancaire. Il existe différents types d’assurances vie, chacune ayant ses propres caractéristiques. Qu’est-ce qu’une assurance vie ? Une assurance vie est un contrat entre une personne et une compagnie d’assurance, où la compagnie s’engage à payer une somme d’argent à la personne en cas de décès. La personne s’engage à payer des primes à la compagnie d’assurance pendant toute la durée du contrat. Les contrats d’assurance vie peuvent être cotés en bourse, ce qui signifie que les contrats peuvent être achetés et vendus par les investisseurs. Les contrats d’assurance vie ont généralement une durée de 10 à 20 ans. Comment fonctionne une assurance vie ? Une assurance vie est un placement financier à long terme qui peut être utilisé comme une source de revenu supplémentaire lorsque vous prenez votre retraite. Les fonds que vous
 
-### test_query590 · negative_test_query590_00007 · PARTIAL
+### test_query311 · negative_test_query311_00000 · PARTIAL
 
-Windows 192413 / 572784 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15023 passage 2
+Windows 188954 / 474930 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train2.jsonl` line 5827 passage 4
 
-Capital status created government building needs, including palace
+Protestant Denmark setting and four Wittenberg students
 
 Evaluation | Training
 ---|---
-যখন ক্রিশ্চিয়ানিয়াকে ১৮১৪ সালে নরওয়ের রাজধানী করা হয়, তখন সেখানে কার্যত অনেক নতুন সরকারী প্রতিষ্ঠানের জন্য উপযুক্ত কোনো ভবন ছিল না। একটি উচ্চাভিলাষী ভবন কার্যক্রম শুরু করা হয়েছিল, কিন্তু অর্থনৈতিক সীমাবদ্ধতার কারণে কার্যক্রমে খুব ধীরগতি পরিলক্ষিত হয়েছিল। প্রথম প্রধান উদ্যোগটি ছিল রয়্যাল প্যালেস, এটি হ্যান্স লিনস্টো দ্বারা নকশা করা হয়েছিল এবং ১৮২৪ সাল থেকে ১৮৪৮ সালের মধ্যে নির্মিত হয়েছিল। এছাড়াও | ncial town of Christiania became the capital of the independent Kingdom of Norway, in a personal union with Sweden. Several state institutions were established and the city&#x27;s role as a capital initiated a period of rapidly increasing population. The government of this new state needed buildings for its expanding administration and institutions. Several important buildings were erected – The Bank of Norway (1828), the Royal Palace (1848), and the Storting (1866).Large areas were incorporated in 1839, 1859
+নাটকের বেশিরভাগ প্রোটেস্ট্যান্ট সুরগুলি ডেনমার্কীয় কাঠামো থেকে উদ্ভূত হয়েছে - যা তৎকালে এবং এখনও প্রধানত একটি প্রোটেস্ট্যান্ট দেশ। যদিও নাটকের কাল্পনিক ডেনমার্ক এই অন্তর্নিহিত সত্যকে চিত্রিত করার উদ্দেশ্যে তৈরি হয়েছে কিনা তা এখনও স্পষ্ট নয়। সংলাপগুলো জার্মান শহর উইটেনবার্গের প্রতিই দৃষ্টি আকর্ষণ করে যেখানে হ্যামলেট, হোরেশিও, রোজেনক্র্যান্টজ এবং গিল্ডেনস্টার্ন বিশ্ববিদ্যালয়ের শিক্ষার্থী ছিলেন। | diction, since according to Catholic doctrine the strongest duty is to God and family. Hamlet&#x27;s conundrum, then, is whether to avenge his father and kill Claudius, or to leave the vengeance to God, as his religion requires. Much of the play&#x27;s Protestantism derives from its location in Denmark—both then and now a predominantly Protestant country, though it is unclear whether the fictional Denmark of the play is intended to mirror this fact. The play does mention Wittenberg, where Hamlet, Horatio, and Rosencrantz and Guildenstern attend university, and where Martin Luther
 
-### test_query590 · negative_test_query590_00007 · PARTIAL
+### test_query311 · negative_test_query311_00003 · PARTIAL
 
-Windows 192414 / 572791 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15023 passage 6
+Windows 188961 / 452444 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4508 passage 8
 
-Monumental square plan and university-only completion match
+Freud&#x27;s 1899 book connects Hamlet and Oedipus
 
 Evaluation | Training
 ---|---
-হয়েছিল এবং ১৮২৪ সাল থেকে ১৮৪৮ সালের মধ্যে নির্মিত হয়েছিল। এছাড়াও লিনস্টো প্রাসাদ ও শহরের সাথে সংযোগকারী সড়ক কার্ল জোহানস গেট, একটি স্মারক বর্গক্ষেত্রের সঙ্গে বিশ্ববিদ্যালয়ের জন্য ভবন দ্বারা বেষ্টিত অর্ধেক পথ, সংসদ (স্টরটিং) এবং অন্যান্য প্রতিষ্ঠানের জন্য ভবনের পরিকল্পনা করেছিলেন। এই পরিকল্পনা অনুযায়ী শুধু বিশ্ববিদ্যালয়ের ভবনগুলো বাস্তবায়িত হয়েছে। ক্রিশ্চিয়ান হেনরিখ গ্রোশ, নরওয়ের মধ্যে | the city, with a monumental square halfway to be surrounded by buildings for University, the Parliament (Storting) and other institutions. Only the university buildings were realised according to this plan. Christian Heinrich Grosch, one of the first architects educated completely within Norway, designed the original building for the Oslo Stock Exchange (1826–1828), the local branch of the Bank of Norway (1828), Christiania Theatre (1836–1837), and the first campus for the University of Oslo (1841–1856). For the university buildings, he sought the assistance of the renowned German architect Karl Friedrich Schinkel. German architectural influence persisted in Norway, and many wooden buildings followed the principles of Neoclassicism. In Oslo, the German architect Alexis de Chateauneuf designed Trefoldighetskirken, the first neo-gothic church, completed by von Hanno in 1858. A number of landmark buildings, particularly in Oslo, were built in the Functionalist style (better known in the US and Britain as Modernist), the first being Skansen restaurant (1925–1927) by Lars
+হ্যামলেট সম্পর্কিত সিগমুন্ড ফ্রয়েডের চিন্তা ভাবনা প্রথম প্রকাশিত হয়েছিল তাঁর &#x27;ইন্টারপ্রিটেশন অফ ড্রিমস (১৮৯৯) গ্রন্থে, &#x27;সফোক্লিস&#x27; ট্র্যাজেডির ইডিপাস রেক্সের পাদটীকা হিসাবে। এগুলি সবই নিউরোসিসের কারণ সম্পর্কে তাঁর বিবেচনার অংশ। ফ্রয়েড নাটকগুলির সম্পূর্ণ ব্যাখ্যা প্রদান করেন নি, তবে দুটি ট্র্যাজেডিকে তাঁর মনস্তাত্ত্বিক তত্ত্বগুলোর চিত্রায়ন ও সমর্থন তৈরি করতে ব্যবহার করেন, যা তার রোগীদের চিকিত্সার উপর | 80s and 1890s. The Austrian psychiatrist, Sigmund Freud (1856–1939), attended. In his book The Interpretation of Dreams first published in 1899, he proposed that an Oedipal desire is a universal, psychological phenomenon innate (phylogenetic) to human beings, and the cause of much unconscious guilt. He based this on his analysis of his feelings attending the play, his anecdotal observations of neurotic or normal children, and on the fact that Oedipus Rex was effective on both ancient and modern audiences. (He also claimed the play Hamlet “has its roots in the same soil as Oedipus Rex,” and that the differences between the two plays are revealing. “In [Oedipus Rex] the child’s wishful fantasy that underlies it is brought into the open and realized as it would be in a dream. In Hamlet it remains repressed; and — just as in the case of a neurosis — we only learn of its existence from its inhibiting consequences.”) However, in The Interpretation of Dreams, Freud makes it clear that the “primordial urges and fears” that are his concern and the basis of the
 
-### test_query590 · negative_test_query590_00007 · PARTIAL
+### test_query311 · negative_test_query311_00003 · PARTIAL
 
-Windows 192413 / 572786 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15023 passage 3
+Windows 188965 / 452444 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4508 passage 8
 
-Ambitious program slowed by finances; Linstow&#x27;s palace dates match
+Related Oedipal desires realized versus repressed in Hamlet
 
 Evaluation | Training
 ---|---
-যখন ক্রিশ্চিয়ানিয়াকে ১৮১৪ সালে নরওয়ের রাজধানী করা হয়, তখন সেখানে কার্যত অনেক নতুন সরকারী প্রতিষ্ঠানের জন্য উপযুক্ত কোনো ভবন ছিল না। একটি উচ্চাভিলাষী ভবন কার্যক্রম শুরু করা হয়েছিল, কিন্তু অর্থনৈতিক সীমাবদ্ধতার কারণে কার্যক্রমে খুব ধীরগতি পরিলক্ষিত হয়েছিল। প্রথম প্রধান উদ্যোগটি ছিল রয়্যাল প্যালেস, এটি হ্যান্স লিনস্টো দ্বারা নকশা করা হয়েছিল এবং ১৮২৪ সাল থেকে ১৮৪৮ সালের মধ্যে নির্মিত হয়েছিল। এছাড়াও | ious building program was initiated, but realised very slowly because of economic constraints. The first major undertaking was the Royal Palace, designed by Hans Linstow and built between 1824 and 1848. Linstow also planned Karl Johans gate, the avenue connecting the Palace and the city, with a monumental square halfway to be surrounded by buildings for University, the Parliament (Storting) and other institutions. Only the university buildings were realised according to this plan. Christian Heinrich Grosch, one of the first architects educated
+্লেক্স&#x27; হিসেবেও বিবেচনা করতে শুরু করেন। তাঁর মতে, হ্যামলেট আর ইডিপাস দুজনের মনজাগতিক সূত্র একই কিন্তু প্রকাশ ভিন্ন রকম। একই বিষয়কে সামলে নিতে সময় ও সভ্যতার পরিবর্তনে মানুষের আবেগ দমনের প্রক্রিয়াটি সুস্পষ্ট দেখা যায় দুটো নাটকেই। ইডিপাসে অজাচার এবং হত্যা দুটোই স্বপ্ন থেকে বাস্তবে রূপ নিয়েছিল কিন্তু হ্যামলেট এ সে ধরনের তাড়না দমিতই থেকে গেছে অথচ ভিন্ন ধরনের প্রেক্ষাপটে হ্যামলেটকে যথেষ্ট আগ্রাসী আচরণেও | 80s and 1890s. The Austrian psychiatrist, Sigmund Freud (1856–1939), attended. In his book The Interpretation of Dreams first published in 1899, he proposed that an Oedipal desire is a universal, psychological phenomenon innate (phylogenetic) to human beings, and the cause of much unconscious guilt. He based this on his analysis of his feelings attending the play, his anecdotal observations of neurotic or normal children, and on the fact that Oedipus Rex was effective on both ancient and modern audiences. (He also claimed the play Hamlet “has its roots in the same soil as Oedipus Rex,” and that the differences between the two plays are revealing. “In [Oedipus Rex] the child’s wishful fantasy that underlies it is brought into the open and realized as it would be in a dream. In Hamlet it remains repressed; and — just as in the case of a neurosis — we only learn of its existence from its inhibiting consequences.”) However, in The Interpretation of Dreams, Freud makes it clear that the “primordial urges and fears” that are his concern and the basis of the
 
-### test_query590 · negative_test_query590_00007 · PARTIAL
+### test_query313 · negative_test_query313_00000 · PARTIAL
 
-Windows 192415 / 1582642 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 18629 passage 13
+Windows 188981 / 587850 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16057 passage 7
 
-Grosch designed first campus with Schinkel, dates differ
+Toothed-whale sound reaches miles, up to 20,000 watts
 
 Evaluation | Training
 ---|---
-গুলো বাস্তবায়িত হয়েছে। ক্রিশ্চিয়ান হেনরিখ গ্রোশ, নরওয়ের মধ্যে সম্পূর্ণভাবে শিক্ষিত প্রথম স্থপতিদের একজন, অসলো স্টক এক্সচেঞ্জ (১৮২৬–১৮২৮), ব্যাংক অব নরওয়ের স্থানীয় শাখা (১৮২৮), ক্রিশ্চিয়ানিয়া থিয়েটার (১৮৩৬–১৮৩৭) ও অসলো বিশ্ববিদ্যালয়ের প্রথম ক্যাম্পাস (১৮৪১–১৮৫৬) জন্য মূল ভবনের নকশা করেছিলেন। বিশ্ববিদ্যালয়ের ভবনের জন্য তিনি বিখ্যাত জার্মান স্থপতি কার্ল ফ্রেডরিখ শিঙ্কেলের সহায়তা চেয়েছিলেন। | The faculty occupies the old university campus in the centre of Oslo, near the National Theatre, the Royal Palace, and the Parliament, constructed 1841–1851 by Christian Heinrich Grosch with the assistance of world-famous Prussian architect Karl Friedrich Schinkel in Schinkel&#x27;s neoclassical style, with strong similarities to Schinkel&#x27;s famous museums on the Museum Island in Berlin. The old campus includes three main buildings, called Domus Academica, Domus Media and Domus Bibliotheca, centered on the University Square and facing Karl Johans gate. It is complemented by the new building Domus Juridica in the opposite direction, located between the Old National Gallery and the Museum of Cultural History, facing the old campus.
+তিমিরা পরষ্পরের সাথে এক ধরনের সুরেলা শব্দ করে যোগাযোগ করে, যা তিমির গান নামে পরিচিত। তিমির বিশালতা ও শক্তিমত্ততার মতোই এদের গানও অনেক জোরালো (প্রজাতিভেদে); স্পার্ম তিমির গান মৃদু গুঞ্জনের মতো শোনায়, আবার সব শিকারী দাঁতযুক্ত তিমি (অডোন্টোসেটি) শব্দযোগাযোগ ব্যবহার করে, যা বহু মাইল দূর থেকেও শুনতে পাওয়া যায়। জানা গেছে তিমি ১৬৩ ডেসিবেল শব্দ তীব্রতায় ২০,০০০ একুস্টিক ওয়াটে শব্দ তৈরি করে। | the species. Humpback whales only have been heard making clicks, while toothed whales use sonar that may generate up to 20,000 watts of sound (+73 dBm or +43 dBw) and be heard for many miles. Captive whales have occasionally been known to mimic human speech. Scientists have suggested this indicates a strong desire on behalf of the whales to communicate with humans, as whales have a very different vocal mechanism, so imitate human speech likely takes considerable effort. Whales emit two distinct kinds of acoustic signals, which are called whistles and clicks: Clicks are quick broadband burst pulses, used for sonar, although some lower-frequency broadband vocalizations may serve a non-echolocative purpose such as communication; for example, the pulsed calls of belugas. Pulses in a click train are emitted at intervals of ~35–50 milliseconds, and in general these inter-click intervals are slightly greater than the round-trip time of sound to the target. Whistles are narrow-band frequency modulated (FM) signals, used for communicative purposes, such as contact calls.
 
-### test_query590 · negative_test_query590_00007 · PARTIAL
+### test_query313 · negative_test_query313_00006 · PARTIAL
 
-Windows 192413 / 572780 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15023 passage 0
+Windows 188989 / 466337 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5304 passage 4
 
-Christiania became capital in 1814; palace built by 1848
+Feeding ground may also be birthing site
 
 Evaluation | Training
 ---|---
-যখন ক্রিশ্চিয়ানিয়াকে ১৮১৪ সালে নরওয়ের রাজধানী করা হয়, তখন সেখানে কার্যত অনেক নতুন সরকারী প্রতিষ্ঠানের জন্য উপযুক্ত কোনো ভবন ছিল না। একটি উচ্চাভিলাষী ভবন কার্যক্রম শুরু করা হয়েছিল, কিন্তু অর্থনৈতিক সীমাবদ্ধতার কারণে কার্যক্রমে খুব ধীরগতি পরিলক্ষিত হয়েছিল। প্রথম প্রধান উদ্যোগটি ছিল রয়্যাল প্যালেস, এটি হ্যান্স লিনস্টো দ্বারা নকশা করা হয়েছিল এবং ১৮২৪ সাল থেকে ১৮৪৮ সালের মধ্যে নির্মিত হয়েছিল। এছাড়াও | had an adverse effect on the development of the nation. Oslo was destroyed several times by fire, and after the fourteenth calamity, in 1624, King Christian IV of Denmark and Norway ordered it rebuilt at a new site across the bay, near Akershus Castle and given the name Christiania. Long before this, Christiania had started to establish its stature as a centre of commerce and culture in Norway. The part of the city built starting in 1624 is now often called Kvadraturen because of its orthogonal layout. The last plague outbreak in Oslo occurred in 1654. In 1814 Christiania once more became a real capital when the union with Denmark was dissolved. Many landmarks were built in the 19th century, including the Royal Palace (1825–1848), Stortinget (the Parliament) (1861–1866), the University, Nationaltheatret and the Stock Exchange. Among the world-famous artists who lived here during this period were Henrik Ibsen and Knut Hamsun (the latter was awarded the Nobel Prize for literature). In 1850, Christiania also overtook Bergen and became the most populous city in the country. In
+তি করে, কিছু বিজ্ঞানী আর বিশ্বাস করেন না যে এই এলাকাটি শুধুমাত্র একটি খাদ্যের জায়গা; এই সাইট একটি জন্মভূমি হতে পারে, পাশাপাশি. তরুণ তিমি হাঙ্গর এবং গর্ভবতী মহিলা উভয়কেই দক্ষিণ আটলান্টিক মহাসাগরের সেন্ট হেলেনার জলে দেখা গেছে, যেখানে গ্রীষ্মকালে অসংখ্য তিমি হাঙর দেখা যায়। | cientists in the Philippines discovered what is believed to be the smallest living specimen of the whale shark. The young shark, measuring only 38 cm, was found with its tail tied to a stake at a beach in Pilar, Sorsogon, Philippines, and was released into the wild. Based on this discovery, some scientists no longer believe this area is just a feeding ground; this site may be a birthing ground, as well. Both young whale sharks and pregnant females have been seen in
 
-### test_query591 · negative_test_query591_00003 · PARTIAL
+### test_query315 · negative_test_query315_00000 · PARTIAL
 
-Windows 192422 / 855451 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 1064 passage 12
+Windows 189003 / 1526905 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 9935 passage 1
 
-Upper rings provide compression sealing; lower controls oil
+Adaptive B cells produce soluble and membrane antibodies
 
 Evaluation | Training
 ---|---
-। দুটি ধরনের রিং ব্যবহৃত হয়: উপরের রিংগুলিতে শক্ত মুখ থাকে এবং গ্যাস আদান-প্রদান প্রতিরোধ করে; তেল চাঁছনি হিসাবে কাজ করতে নীচের রিংগুলিতে সরু প্রান্ত এবং একটি ইউ-আকারের প্রোফাইল রয়েছে ।পিস্টন রিং এর ডিজাইনে আরও অনেক হিসাব-নিকাশ জড়িত থাকে। | Most automotive pistons have three rings: The top two, while also controlling oil, are primarily for compression sealing (compression rings). Meanwhile, the lower ring is for controlling the supply of oil to the liner, which lubricates the piston skirt and the compression rings (oil control rings). At least two piston rings are found on most piston and cylinder combinations. Typical compression ring designs will have an essentially rectangular cross section or a keystone (right angled trapezoidal) cross section. The periphery will then have either a barrel profile (for the top compression rings) or a taper napier form (for the second compression ring or scraper ring). There are some taper - faced top rings as well, and on some old engines simple plain - faced rings were used.
+বি-কোষগুলি অভিযোজনশীল অনাক্রম্যতন্ত্রের অংশ। বি-কোষ এবং অ্যান্টিবডি বা প্রতিরক্ষিকাগুলি একত্রে অনাক্রম্যতা বা রোগ প্রতিরোধের সবচেয়ে গুরুত্বপূর্ণ কাজগুলির একটি সম্পাদন করে থাকে: তারা দেহে অনুপ্রবেশকারী কোনও প্রত্যুৎপাদককে শনাক্ত করে ও বিপুল সংখ্যক প্রতিরক্ষামূলক প্রোটিন উৎপাদন করে। প্রতিরক্ষিকাগুলির ভৌত রূপ দুই ধরনের হয়। রক্তে দ্রাব্য প্রতিরক্ষিকাগুলি বি-কোষ থেকে ক্ষরিত হয়ে রক্ত ও কলারসের মাধ্যমে | B cells, also known as B lymphocytes, are a type of white blood cell of the lymphocyte subtype. They function in the humoral immunity component of the adaptive immune system. B cells produce antibody molecules which may be either secreted or inserted into the plasma membrane where they serve as a part of B-cell receptors. When a naïve or memory B cell is activated by an antigen, it proliferates and differentiates into an antibody-secreting effector cell, known as a plasmablast or plasma cell. Additionally, B cells present antigens (they are also classified as professional antigen-presenting cells (APCs)) and secrete cytokines. In mammals, B cells mature in the bone marrow, which is at the core of most bones. In birds, B cells mature in the bursa of Fabricius, a lymphoid organ where they were first discovered by Chang and Glick, which is why the &#x27;B&#x27; stands for bursa and not bone marrow as commonly believed.
 
-### test_query592 · negative_test_query592_00001 · PARTIAL
+### test_query315 · negative_test_query315_00000 · PARTIAL
 
-Windows 192430 / 561325 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14227 passage 6
+Windows 189003 / 1276349 · Qwen rank 5 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 2171 passage 15
 
-Four arms and two blessing mudras match
+Adaptive B cells detect antigens and secrete antibodies
 
 Evaluation | Training
 ---|---
-দেবীমাহাত্ম্যে তার ধ্যান শ্লোকে তার রূপ বর্ণনা করা হয়েছে। তার চার হাত, এক হাতে গ্রন্থ, একটিতে জপমালা, একটিতে অভয় মুদ্রা এবং অন্যটিতে বরদা মুদ্রা নিয়ে পদ্মের ওপর বসে আছেন। তিনি রক্তবর্ণ পোশাক পরিধান করেন এবং গলায় বিচ্ছিন্ন মুণ্ডের মালা পরিধান করেন। তার তিনটি চক্ষু আছে এবং তার মাথায় একটি অর্ধচন্দ্র সাজানো আছে। ভিন্ন রূপে তিনি একটি তরোয়াল এবং এক পাত্র রক্ত নিয়ে এবং ভিন্ন দুইহাতে অভয় তথা বরদা মুদ্রা আছে। | legorically, or mystically. Physical form There are many varied depictions of the different forms of Kali. The most common shows her with four arms and hands, showing aspects of creation and destruction. The two right hands are often held out in blessing, one in a mudra saying &quot;fear not&quot; (abhayamudra), the other conferring boons. Her left hands hold a severed head and blood-
+বি-কোষগুলি অভিযোজনশীল অনাক্রম্যতন্ত্রের অংশ। বি-কোষ এবং অ্যান্টিবডি বা প্রতিরক্ষিকাগুলি একত্রে অনাক্রম্যতা বা রোগ প্রতিরোধের সবচেয়ে গুরুত্বপূর্ণ কাজগুলির একটি সম্পাদন করে থাকে: তারা দেহে অনুপ্রবেশকারী কোনও প্রত্যুৎপাদককে শনাক্ত করে ও বিপুল সংখ্যক প্রতিরক্ষামূলক প্রোটিন উৎপাদন করে। প্রতিরক্ষিকাগুলির ভৌত রূপ দুই ধরনের হয়। রক্তে দ্রাব্য প্রতিরক্ষিকাগুলি বি-কোষ থেকে ক্ষরিত হয়ে রক্ত ও কলারসের মাধ্যমে | dliche Rollen haben, wirken sie im Allgemeinen bei der Bekämpfung einer Infektion zusammen. Adaptive ImmunitätDas adaptive oder spezifische Immunsystem greift hauptsächlich die spezifischen Eindringlinge an. Es besteht aus hochspezialisierten Zellen, die Thymus-abgeleitete T-Lymphozytenzellen und Knochenmark-abgeleitete B-Lymphozytenzellen genannt werden. Diese Zellen sind in der Lage, verschiedene fremde Antigene sehr genau zu erkennen und haben die Fähigkeit, immunologisches Gedächtnis zu generieren, so dass die erkannten Pathogene erkannt werden können. Die adaptive Immunität kann in zwei Typen unterteilt werden: humorale Immunität und zelluläre Immunität. Die humorale Immunität wird durch Antikörpermoleküle vermittelt, die von B-Lymphozyten sezerniert werden, die die Krankheitserreger außerhalb der Zellen neutralisieren können. Die zelluläre Immunität wird durch T-Lymphozyten vermittelt, die infizierte Zellen eliminieren und anderen Immunreaktionen helfen können. Was ist der Unterschied zwischen angeborener Immunität und adaptiver Immunität?• Das angeborene
 
-### test_query593 · negative_test_query593_00000 · PARTIAL
+### test_query315 · negative_test_query315_00001 · PARTIAL
 
-Windows 192441 / 1484231 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4065 passage 0
+Windows 189006 / 1526904 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 9935 passage 0
 
-1742 ditch, 1799 road, paving and Lottery Committee match
+Each B cell&#x27;s receptors recognize same epitope
 
 Evaluation | Training
 ---|---
-১৭৪২ সালে মারাঠা দস্যুদের সম্ভাব্য কলকাতা আক্রমণ প্রতিহত করার লক্ষ্যে তিন মাইল দীর্ঘ মারাঠা খাত খনন করা হয়। কিন্তু মারাঠারা কলকাতা আক্রমণ করেনি। ১৭৯৯ সালে এই খাতটি বুজিয়ে সার্কুলার রোড নির্মিত হয়। এই রাস্তাটি শ্যামবাজার থেকে ময়দান পর্যন্ত প্রসারিত ছিল। ঊনবিংশ শতাব্দীর প্রথম ভাগে এটিকে পাকা রাস্তায় উত্তীর্ণ করা হয়। একই সময় লটারি কমিটি উত্তর ও দক্ষিণ কলকাতার সংযোগরক্ষাকারী আরও কতকগুলি গুরুত্বপূর্ণ | The three-mile long Maratha Ditch was excavated in 1742 as a protection against the marauding Maratha soldiers then foraging in the countryside but who never came. It was filled up in 1799 to build the Circular Road, that ran from Shyambazar, right around old Kolkata, covering the southern end of the Maidan. It was metalled in the early 19th century. Around the same time, the most important axial thoroughfare from south to north — Wood Street (portion renamed Dr. Martin Luther King Sarani), Wellesley Street (renamed Rafi Ahmed Kidwai Road), Wellington Street (renamed Nirmal Chandra Sarani) and College Street — was built by the Lottery Committee. The new road to Barrackpore (now called Barrackpore Trunk Road), Cornwallis Street (now called Bidhan Sarani), Upper Circular Road (now called Acharya Prafulla Chandra Road) and the extension of Central Avenue (the Shyambazar end is now called Bhupendra Bose Avenue), which was built by the Kolkata Improvement Trust formed in 1911, also converged on the same point, making Shyambazar five-point crossing and one of the busiest street
+কিন্তু একটিমাত্র বি-কোষ এককভাবে কেবলমাত্র এক ধরনের প্রত্যুৎপাদকের সাথেই আবদ্ধ হতে পারে। কোনও নির্দিষ্ট বি-কোষের পৃষ্ঠে প্রাপ্ত সমস্ত প্রত্যুৎপাদক গ্রাহক অভিন্নরূপী হয়, আর ভিন্ন ভিন্ন বি-কোষের প্রত্যুৎপাদক গ্রাহকগুলিও ভিন্ন ভিন্ন হয়। | B cells, unlike the other two classes of lymphocytes, T cells and natural killer cells, express B cell receptors (BCRs) on their cell membrane. BCRs allow the B cell to bind to a foreign antigen, against which it will initiate an antibody response. B cell receptors are extremely specific, with all BCRs on a B cell recognizing the same epitope.
 
-### test_query593 · negative_test_query593_00000 · PARTIAL
+### test_query315 · negative_test_query315_00003 · PARTIAL
 
-Windows 192443 / 1484232 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4065 passage 0
+Windows 189011 / 1526905 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 9935 passage 1
 
-Improvement Trust extension created Shyambazar&#x27;s five-way junction
+Activated B cells proliferate into antibody-secreting plasma cells
 
 Evaluation | Training
 ---|---
-ান নাম বিধান সরণি)। ব্যারাকপুর পর্যন্ত একটি নতুন রাস্তা (যা বর্তমানে ব্যারাকপুর ট্রাঙ্ক রোড বা বিটি রোড ও বিধান সরণির কিয়দাংশ) ও আর. জি. কর রোডও এই সময়েই নির্মিত হয়েছিল। ১৯১১ সালে ক্যালকাটা ইমপ্রুভমেন্ট ট্রাস্ট সেন্ট্রাল অ্যাভেনিউ-এর একটি প্রসারিত অংশকে (যার শ্যামবাজারের দিকের অংশটির নাম ভূপেন বোস অ্যাভেনিউ) শ্যামবাজারের সঙ্গে যুক্ত করে। এইভাবে পাঁচটি রাস্তা একত্রিত হয়ে গড়ে ওঠে শ্যামবাজারের বিখ্যাত | ose Avenue), which was built by the Kolkata Improvement Trust formed in 1911, also converged on the same point, making Shyambazar five-point crossing and one of the busiest street crossings in Kolkata. Shyambazar is connected to Tala and Paikpara with Barrackpore Bridge (over a canal) and Hemanta Setu (Tala Rail Overbridge) along Barrackpore Trunk Road (B.T. Road). Tala Bridge was firstly inaugurated in 1936.
+একবার সক্রিয় হলে হলে বি-কোষগুলি বিভাজিত হয়ে বিশেষ ধরনের কিছু কোষগুচ্ছ উৎপন্ন করে যাদের নাম প্লাজমা কোষ বা রক্তরসকোষ। এই কোষগুলিই হল অ্যান্টিবডি বা প্রতিরক্ষিকা তৈরির কারখানা। এছাড়া বি-কোষগুলি আরও কিছু স্মৃতি বি-কোষের জন্ম দেয় যেগুলি দেহে অনেক দিন বেঁচে থাকে এবং একই প্রত্যুৎপাদক দেহে প্রবেশ করলে সেগুলিকে স্মরণ করতে পারে যাতে বি-কোষগুলি ভবিষ্যৎ বেশি দ্রুত এগুলির বিরুদ্ধে প্রতিক্রিয়া করতে পারে। বেশিরভাগ | B cells, also known as B lymphocytes, are a type of white blood cell of the lymphocyte subtype. They function in the humoral immunity component of the adaptive immune system. B cells produce antibody molecules which may be either secreted or inserted into the plasma membrane where they serve as a part of B-cell receptors. When a naïve or memory B cell is activated by an antigen, it proliferates and differentiates into an antibody-secreting effector cell, known as a plasmablast or plasma cell. Additionally, B cells present antigens (they are also classified as professional antigen-presenting cells (APCs)) and secrete cytokines. In mammals, B cells mature in the bone marrow, which is at the core of most bones. In birds, B cells mature in the bursa of Fabricius, a lymphoid organ where they were first discovered by Chang and Glick, which is why the &#x27;B&#x27; stands for bursa and not bone marrow as commonly believed.
 
-### test_query593 · negative_test_query593_00000 · PARTIAL
+### test_query315 · negative_test_query315_00004 · PARTIAL
 
-Windows 192444 / 1484232 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4065 passage 0
+Windows 189014 / 1597416 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 21129 passage 8
 
-Shyambazar is busy five-point junction in Kolkata
+IgM appears first after initial antigen exposure
 
 Evaluation | Training
 ---|---
-ে। এইভাবে পাঁচটি রাস্তা একত্রিত হয়ে গড়ে ওঠে শ্যামবাজারের বিখ্যাত পাঁচমাথার মোড়; যা বর্তমানে কলকাতার অন্যতম ব্যস্ত মোড়। | ose Avenue), which was built by the Kolkata Improvement Trust formed in 1911, also converged on the same point, making Shyambazar five-point crossing and one of the busiest street crossings in Kolkata. Shyambazar is connected to Tala and Paikpara with Barrackpore Bridge (over a canal) and Hemanta Setu (Tala Rail Overbridge) along Barrackpore Trunk Road (B.T. Road). Tala Bridge was firstly inaugurated in 1936.
+অঞ্চলের গঠনেই নয়, বরং কর্মস্থল অনুযায়ীও ভিন্ন হয়। যেমন IgG, যা কিনা সবচেয়ে সহজপ্রাপ্য প্রতিরক্ষিকা, প্রধানত রক্তে ও কলারসে অবস্থান করে। অন্যদিকে IgA প্রতিরক্ষিকাগুলি শ্বসননালী ও পরিপাকনালীকে আবৃতকারী মিউকাস স্তরগুলিতে পাওয়া যায়। নবজাতকদের দেহে প্রথম যে প্রতিরক্ষিকাটি তৈরি হয়, তা হল IgM। এছাড়া প্রথমবার কোনও রোগ সংক্রমণের সময়ও IgM উৎপন্ন হয়। কোনও প্রত্যুৎপাদকের সাথে দ্বিতীয়বার সংস্পর্শে আসলে দেহে IgG | Immunoglobulin M (IgM) is one of several isotypes of antibody (also known as immunoglobulin) that are produced by vertebrates. IgM is the largest antibody, and it is the first antibody to appear in the response to initial exposure to an antigen. This is why it is also called an acute phase antibody. In humans and other mammals that have been studied, plasmablasts residing in the spleen are the main source of specific IgM production.
 
-### test_query593 · negative_test_query593_00000 · PARTIAL
+### test_query315 · negative_test_query315_00004 · PARTIAL
 
-Windows 192443 / 1484231 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4065 passage 0
+Windows 189013 / 1274816 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 1800 passage 9
 
-Barrackpore road and Central Avenue extension converge at Shyambazar
+Five heavy-chain classes and differing immunoglobulin roles
 
 Evaluation | Training
 ---|---
-ান নাম বিধান সরণি)। ব্যারাকপুর পর্যন্ত একটি নতুন রাস্তা (যা বর্তমানে ব্যারাকপুর ট্রাঙ্ক রোড বা বিটি রোড ও বিধান সরণির কিয়দাংশ) ও আর. জি. কর রোডও এই সময়েই নির্মিত হয়েছিল। ১৯১১ সালে ক্যালকাটা ইমপ্রুভমেন্ট ট্রাস্ট সেন্ট্রাল অ্যাভেনিউ-এর একটি প্রসারিত অংশকে (যার শ্যামবাজারের দিকের অংশটির নাম ভূপেন বোস অ্যাভেনিউ) শ্যামবাজারের সঙ্গে যুক্ত করে। এইভাবে পাঁচটি রাস্তা একত্রিত হয়ে গড়ে ওঠে শ্যামবাজারের বিখ্যাত | The three-mile long Maratha Ditch was excavated in 1742 as a protection against the marauding Maratha soldiers then foraging in the countryside but who never came. It was filled up in 1799 to build the Circular Road, that ran from Shyambazar, right around old Kolkata, covering the southern end of the Maidan. It was metalled in the early 19th century. Around the same time, the most important axial thoroughfare from south to north — Wood Street (portion renamed Dr. Martin Luther King Sarani), Wellesley Street (renamed Rafi Ahmed Kidwai Road), Wellington Street (renamed Nirmal Chandra Sarani) and College Street — was built by the Lottery Committee. The new road to Barrackpore (now called Barrackpore Trunk Road), Cornwallis Street (now called Bidhan Sarani), Upper Circular Road (now called Acharya Prafulla Chandra Road) and the extension of Central Avenue (the Shyambazar end is now called Bhupendra Bose Avenue), which was built by the Kolkata Improvement Trust formed in 1911, also converged on the same point, making Shyambazar five-point crossing and one of the busiest street
+কাঠামোর অপরিবর্তনশীল অঞ্চলের গঠন অনুযায়ী এ পর্যন্ত প্রাপ্ত অ্যান্টিবডি বা প্রতিরক্ষিকাগুলিকে পাঁচটি শ্রেণীতে বিভক্ত করা হয়েছে। ইংরেজি শব্দ ইমিউনোগ্লোবিন (Immunoglobin)-এর সংক্ষিপ্ত রূপ Ig-এর সাথে একটি ইংরেজি বর্ণ যোগ করে একেকটি শ্রেণীকে নির্দেশ করা হয়। এই ৫টি শ্রেণী হল IgG, IgM, IgA, IgD, এবং IgE। এই পাঁচ শ্রেণীর প্রতিরক্ষিকা কেবল এদের কাঠামোর অপরিবর্তনশীল অঞ্চলের গঠনেই নয়, বরং কর্মস্থল অনুযায়ীও ভিন্ন হয়। যেমন IgG, যা কিনা | Diferentes tipos de mieloma Existem diferentes tipos e subtipos de mieloma. Eles são baseados no tipo de imunoglobulina (proteína) produzida pela célula do mieloma. Nor- malmente, as diversas imunoglobulinas têm diferentes funções no corpo. Cada imunoglobulina consiste de duas cadeias pesadas e duas cadeias leves. Existem cinco tipos de cadeias pesadas de proteína: G, A, D, E e M. Existem dois tipos de cadeias leves de proteína: kappa (κ) e lambda (λ). A tipagem do mieloma, feita com um teste chamado eletroforese por imunofixação(IFE), identifica as cadeias pesada e leve. A maioria dos pacientes com mieloma, cerca de 65%, tem mieloma IgG com cadeias leves κ ou λ. O próximo tipo mais comum é o mieloma IgA, também com cadeias leves κ ou λ. (ver Tabela 3.) Mielomas IgD, IgE e IgM são muito raros. INCLUIR TABELA 3 Aproximadamente 30% dos pacientes produzem cadeias leves livres (separadas das cadeias pesa- das) além da combinação de molécula inteira de cadeias leves mais cadeias pesadas. Em cerca de 15%–20% dos pacientes, as células do mieloma produzem apenas
 
-### test_query593 · negative_test_query593_00007 · PARTIAL
+### test_query315 · negative_test_query315_00005 · PARTIAL
 
-Windows 192456 / 728384 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 4671 passage 4
+Windows 189016 / 1357821 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 22251 passage 3
 
-Star Theatre relocated, burned and was restored
+Immune human or animal serum used therapeutically
 
 Evaluation | Training
 ---|---
-শ্যামবাজারের আকর্ষণের কেন্দ্রবিন্দু ছিল স্টার থিয়েটার। বিডন স্ট্রিটে স্টারের পূর্বতন জমিটি বিক্রয়ের পর ৭৬/৩, কর্নওয়ালিস স্ট্রিটে (বর্তমান বিধান সরণি) স্টারের বর্তমান ভবনটি গড়ে ওঠে। ১০০ বছরে ৮০ জন বিশিষ্ট নাট্যকারের ২৫০টি নাট্যপ্রযোজনা মঞ্চস্থ স্টারে। ১৯৯১ সালের ১৬ অক্টোবর এক ভয়াবহ অগ্নিকাণ্ডে স্টার ভস্মীভূত হয়। বর্তমানে অবশ্য স্টার থিয়েটার পুনর্নির্মাণ করা হয়েছে। এখন নাট্যপ্রযোজনার পাশাপাশি | The Star Theatre is a theatre in Kolkata, built in 1883. Initially situated in Beadon Street, the theatre later moved to Cornwallis Street - now called Bidhan Sarani. The Star, along with the Minerva Theatre, was one of the first institutions of commercial Bengali theatre. The Star, along with Minerva and The Classic Theatre, were also one of the places where the first motion pictures in Bengal, made by Hira Lala Sen, were screened. This is a heritage site of Calcutta (Kolkata) that was destroyed in a fire and thereafter restored by the local municipal corporation. The restored Star Theatre maintains the heritage facade; the interiors are contemporary. The property is maintained by a private company. At present, it is primarily a cinema hall; plays are staged on about two days per month. However, during winter (December and January) plays are staged here much more frequently, of the order of ten days per month. The auditorium has excellent acoustics. Star Theatre is close to the junction of Grey Street (Aurobindo Saranee) and Cornwallis Street (Bidhan Saranee); the area near this
+যেসব অ্যান্টিবডি বা প্রতিরক্ষিকা রোগ-সংক্রমিত মানুষ বা প্রাণীর রক্তরস থেকে আহরণ করা হয়, সেগুলিকে প্রাক-উৎপাদিত প্রতিরক্ষিকা বলে। এগুলিকে প্রায়শই আরেকজন মানুষের দেহে প্রতিরক্ষিকাসমৃদ্ধ রক্তাম্বুর মাধ্যমে প্রয়োগ করা হয়। এর ফলে দেহে দ্রুতগতিতে ক্রিয়াশীল বিষ বা জীবাণুদের বিরুদ্ধে (যেমন সর্পদষ্ট বা ধনুষ্টংকারে আক্রান্ত রোগীদের দেহে) ত্বরিত এবং পরোক্ষ অনাক্রম্যতা অর্জিত হয়। | Un traitement prometteur composé d’anticorps identifiés chez des patients s’étant remis d’une COVID-19 est en cours de préparation au Québec et ailleurs dans le monde. Cette approche thérapeutique ne date pas d’hier. « Anciennement, on transférait le sérum d’un individu immunisé à une personne en phase infectieuse. On utilisait même le sérum d’animaux, dont celui de chevaux qui avaient été immunisés et qui avaient beaucoup d’anticorps contre le virus qu’on voulait combattre », rappelle Alain Lamarre, expert en immunologie et virologie à l’Institut national de la recherche scientifique (INRS). « Des anticorps monoclonaux — c’est-à-dire tous identiques — sont déjà utilisés pour traiter plusieurs maladies infectieuses, comme la rage, pour lesquelles ils fonctionnent bien. » Au Centre de recherche en infectiologie de l’Université Laval, dirigé par Gary Kobinger, on a réussi à identifier 100 millions d’anticorps différents dirigés contre le SRAS-CoV-2 dans des échantillons sanguins prélevés chez des personnes ayant été
 
-### test_query596 · negative_test_query596_00003 · DIFFERENT
+### test_query315 · negative_test_query315_00005 · PARTIAL
 
-Windows 192482 / 544898 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13125 passage 0
+Windows 189016 / 1276345 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 2171 passage 14
 
-Dandelion nutrient profile versus spiny amaranth
+Antibodies from recovered donors provide passive immunity
 
 Evaluation | Training
 ---|---
-কাঁটানটে উন্নত মানের পুস্টি রয়েছে। আহার উপযোগী কাঁটানটে শাকে রয়েছে-প্রোটিন, ভিটামিন-এ, ভিটামিন-বি৬, ভিটামিন-সি, ভিটামিন-কে, থায়ামিন, রিভাফ্লাভিন, নিয়াসিন, Pantothenic acid, খনিজ উপাদানের মধ্যে রয়েছে: ক্যালসিয়াম, আইরন, ম্যানেসিয়াম, ফসফরাস, পটাশিয়াম, সোডিয়াম, জিঙ্ক, কপার, ম্যাঙ্গানিজ, সেলেনিয়াম, আরও রয়েছে Histidine, Isoleucine, Leucine, Threonine লাইসিন, ট্রিপটোফেন ইত্যাদি। | , mostly in salads and sandwiches. Dandelion leaves contain abundant vitamins and minerals, especially vitamins A, C, and K, and are good sources of calcium, potassium, iron, and manganese. Medicinal uses Historically, dandelion
+যেসব অ্যান্টিবডি বা প্রতিরক্ষিকা রোগ-সংক্রমিত মানুষ বা প্রাণীর রক্তরস থেকে আহরণ করা হয়, সেগুলিকে প্রাক-উৎপাদিত প্রতিরক্ষিকা বলে। এগুলিকে প্রায়শই আরেকজন মানুষের দেহে প্রতিরক্ষিকাসমৃদ্ধ রক্তাম্বুর মাধ্যমে প্রয়োগ করা হয়। এর ফলে দেহে দ্রুতগতিতে ক্রিয়াশীল বিষ বা জীবাণুদের বিরুদ্ধে (যেমন সর্পদষ্ট বা ধনুষ্টংকারে আক্রান্ত রোগীদের দেহে) ত্বরিত এবং পরোক্ষ অনাক্রম্যতা অর্জিত হয়। | Ihre Erkenntnisse zu Antikörpern könnten auch dazu beitragen, eine Therapie gegen Covid-19 zu entwickeln. Wie können wir Covid-19 wirkungsvoll behandeln? Mit dieser Frage beschäftigen sich derzeit Wissenschaftlerinnen und Wissenschaftler weltweit. Eine mögliche Antwort könnte die passive Immunisierung sein. Hier werden Erkrankten Antikörper gespritzt, die von Personen stammen, die die Erkrankung bereits durchlaufen haben oder durch eine Impfung vor ihr geschützt sind. Die Antikörper der Spenderinnen und Spender binden im Körper der Erkrankten an die Viren und verhindern so, dass weitere Zellen infiziert werden. Einen vielversprechenden Ansatz, Antikörper gegen das SARS-CoV-2-Virus in ausreichender Menge produzieren zu können, verfolgen die Wissenschaftlerinnen und Wissenschaftler um Professor Dr. Harald Prüß von der Berliner Charité und dem Berliner Standort des Deutschen Zentrums für Neurodegenerative Erkrankungen (DZNE). Sie konnten aus dem Blut von Covid-19-Patienten fast 600 verschiedene Antikörper gegen das Coronavirus gewinnen und vermehren. „Derzeit
 
-### test_query596 · negative_test_query596_00003 · DIFFERENT
+### test_query315 · negative_test_query315_00005 · DIFFERENT
 
-Windows 192482 / 582349 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15686 passage 11
+Windows 189016 / 844019 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 5664 passage 16
 
-Asparagus nutrient profile versus spiny amaranth
+Artificial passive serum transfer amid maternal immunity
 
 Evaluation | Training
 ---|---
-কাঁটানটে উন্নত মানের পুস্টি রয়েছে। আহার উপযোগী কাঁটানটে শাকে রয়েছে-প্রোটিন, ভিটামিন-এ, ভিটামিন-বি৬, ভিটামিন-সি, ভিটামিন-কে, থায়ামিন, রিভাফ্লাভিন, নিয়াসিন, Pantothenic acid, খনিজ উপাদানের মধ্যে রয়েছে: ক্যালসিয়াম, আইরন, ম্যানেসিয়াম, ফসফরাস, পটাশিয়াম, সোডিয়াম, জিঙ্ক, কপার, ম্যাঙ্গানিজ, সেলেনিয়াম, আরও রয়েছে Histidine, Isoleucine, Leucine, Threonine লাইসিন, ট্রিপটোফেন ইত্যাদি। | Only young asparagus shoots are commonly eaten: once the buds start to open (&quot;ferning out&quot;), the shoots quickly turn woody. Water makes up 93% of asparagus&#x27;s composition. Asparagus is low in calories and is very low in sodium. It is a good source of vitamin B6, calcium, magnesium, and zinc, and a very good source of dietary fibre, protein, beta-carotene, vitamin C, vitamin E, vitamin K, thiamin, riboflavin, rutin, niacin, folic acid, iron, phosphorus, potassium, copper, manganese, and selenium, as well as chromium, a trace mineral that enhances the ability of insulin to transport glucose from the bloodstream into cells. The amino acid asparagine gets its name from asparagus, as the asparagus plant is relatively rich in this compound. The shoots are prepared and served in a number of ways around the world, typically as an appetizer or vegetable side dish. In Asian-style cooking, asparagus is often stir-fried. Cantonese restaurants in the United States often serve asparagus stir-fried with chicken, shrimp, or beef. It may also be quickly grilled over charcoal or hardwood
+যেসব অ্যান্টিবডি বা প্রতিরক্ষিকা রোগ-সংক্রমিত মানুষ বা প্রাণীর রক্তরস থেকে আহরণ করা হয়, সেগুলিকে প্রাক-উৎপাদিত প্রতিরক্ষিকা বলে। এগুলিকে প্রায়শই আরেকজন মানুষের দেহে প্রতিরক্ষিকাসমৃদ্ধ রক্তাম্বুর মাধ্যমে প্রয়োগ করা হয়। এর ফলে দেহে দ্রুতগতিতে ক্রিয়াশীল বিষ বা জীবাণুদের বিরুদ্ধে (যেমন সর্পদষ্ট বা ধনুষ্টংকারে আক্রান্ত রোগীদের দেহে) ত্বরিত এবং পরোক্ষ অনাক্রম্যতা অর্জিত হয়। | Newborn infants have no prior exposure to microbes and are particularly vulnerable to infection. Several layers of passive protection are provided by the mother. During pregnancy, a particular type of antibody, called IgG, is transported from mother to baby directly across the placenta, so human babies have high levels of antibodies even at birth, with the same range of antigen specificities as their mother. Breast milk or colostrum also contains antibodies that are transferred to the gut of the infant and protect against bacterial infections until the newborn can synthesize its own antibodies. This is passive immunity because the fetus does not actually make any memory cells or antibodies—it only borrows them. This passive immunity is usually short-term, lasting from a few days up to several months. In medicine, protective passive immunity can also be transferred artificially from one individual to another via antibody-rich serum.
 
-### test_query597 · negative_test_query597_00000 · PARTIAL
+### test_query315 · negative_test_query315_00006 · PARTIAL
 
-Windows 192487 / 1589616 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 19827 passage 5
+Windows 189017 / 1120615 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 3078 passage 0
 
-Agriculture-driven habitat loss and invasive species threaten biodiversity
+Lupus autoantibodies attack healthy tissue
 
 Evaluation | Training
 ---|---
-ভূমির অবক্ষয় এবং অন্যান্য ভূমি ব্যবহারের রূপান্তর হল জীববৈচিত্র্যের জন্য প্রধান হুমকি, যার মধ্যে রয়েছে বৃক্ষরোপণ , কৃষি (আইনি এবং অবৈধ-দুভাবেই), গুল্ম পরিষ্কার করা, বিদেশী এবং আক্রমণাত্মক উদ্ভিদের বিস্তার এবং অ-টেকসই সম্পদ আহরণ‌। | Currently the biggest reason for species extinction is human interaction that results in habitat loss. Species rely on their habitat for the resources needed for their survival. If the habitat becomes destroyed, the population will see a decline in their numbers. Activities that cause loss of habitat include pollution, urbanization, and agriculture. Another reason for plants and animals to become endangered is due to the introduction of invasive species. Invasive species invade and exploit a new habitat for its natural resources as a method to outcompete the native organisms, eventually taking over the habitat. This can lead to either the native species&#x27; extinction or causing them to become endangered, which also eventually causes extinction. Plants and animals may also go extinct due to disease. The introduction of a disease into a new habitat can cause it to spread amongst the native species. Due to their lack of familiarity with the disease or little resistance, the native species can die off.
+স্বয়ং-অনাক্রম্য ব্যাধিগুলিতে যেমন বহুগণিত কঠিনীভবন (মালটিপল স্ক্লেরোসিস) এবং লুপাস (সিস্টেমিক লুপাস এরিথেমাটোসাস অর্থাৎ “সমগ্র দেহব্যাপী নেকড়ে-জাতীয় লালছোপ”) ব্যাধিতে দেহ ভুল করে স্বাভাবিক কলাকোষের উপাদানের বিরুদ্ধে অ্যান্টিবডি বা প্রতিরক্ষিকা উৎপাদন করে। কখনও কখনও ভাইরাসের কারণে এই অনাক্রম্য প্রক্রিয়াটি ব্যহত হতে পারে। | , entre otros. La entrevistada comentó que las personas con lupus pueden desarrollar otras afecciones, como ataques cardíacos, inflamación ocular, fiebre o pérdida de peso. Al explicar en qué consiste el lupus, la tanatóloga señaló que normalmente, el sistema autoinmune produce proteínas denominadas anticuerpos que protegen de invasores externos, como las bacterias y los virus. Sin embargo, con el lupus, el sistema inmunológico no puede apreciar la diferencia que existe entre estos invasores externos y los tejidos sanos del cuerpo. Al no haber esa diferenciación, el cuerpo produce autoanticuerpos que atacan y destruyen tejidos sanos. Estos autoanticuerpos provocan inflamación, dolor y daños en distintas partes del cuerpo, apuntó. De lo anterior, refirió, que el lupus requiera una atención adecuada y programas específicos en materia de salud, explicó.
 
-### test_query6 · negative_test_query6_00000 · PARTIAL
+### test_query315 · negative_test_query315_00006 · PARTIAL
 
-Windows 185318 / 397667 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 1743 passage 3
+Windows 189017 / 571082 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14894 passage 4
 
-Postwar Poland became a Soviet-controlled satellite
+Self-directed immune cells and antibodies in autoimmunity
 
 Evaluation | Training
 ---|---
-দ্বিতীয় বিশ্বযুদ্ধ শেষ হওয়ার পর, পোল্যান্ড সোভিয়েত ইউনিয়নের নিয়ন্ত্রণাধীন এক রাজ্য কমিউনিস্ট পিপলস রিপাবলিক পোল্যান্ড হিসেবে পরিচিতি পেতে থাকে। ফলে পোল্যান্ড তার বহু বছরের বিভিন্ন জাতিসত্ত্বার যে সম্মিলিত ঐতিহ্য ছিল, তা থেকে বিচ্যুত হতে থাকে। | Germany, but relations between Poles and Lithuanians remained hostile. Following the end of World War II, both Poland and Lithuania found themselves in the Eastern Bloc, Poland as a Soviet satellite state, Lithuania as a Soviet republic. With the fall of communism relations between the two countries were reestablished.
+স্বয়ং-অনাক্রম্য ব্যাধিগুলিতে যেমন বহুগণিত কঠিনীভবন (মালটিপল স্ক্লেরোসিস) এবং লুপাস (সিস্টেমিক লুপাস এরিথেমাটোসাস অর্থাৎ “সমগ্র দেহব্যাপী নেকড়ে-জাতীয় লালছোপ”) ব্যাধিতে দেহ ভুল করে স্বাভাবিক কলাকোষের উপাদানের বিরুদ্ধে অ্যান্টিবডি বা প্রতিরক্ষিকা উৎপাদন করে। কখনও কখনও ভাইরাসের কারণে এই অনাক্রম্য প্রক্রিয়াটি ব্যহত হতে পারে। | deficiency. AIDS and some types of cancer cause acquired immunodeficiency. Autoimmunity Overactive immune responses comprise the other end of immune dysfunction, particularly the autoimmune disorders. Here, the immune system fails to properly distinguish between self and non-self, and attacks part of the body. Under normal circumstances, many T cells and antibodies react with &quot;self&quot; peptides. One of the functions of specialized cells (located in the thymus and bone marrow) is to present young lymphocytes with self antigens produced throughout the body and to eliminate those cells that recognize self-anti
 
-### test_query6 · negative_test_query6_00000 · PARTIAL
+### test_query315 · negative_test_query315_00006 · PARTIAL
 
-Windows 185318 / 453643 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4579 passage 1
+Windows 189017 / 571078 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14894 passage 2
 
-Soviet support enabled Polish communist rule after WWII
+Normal tissues attacked in lupus and autoimmunity
 
 Evaluation | Training
 ---|---
-দ্বিতীয় বিশ্বযুদ্ধ শেষ হওয়ার পর, পোল্যান্ড সোভিয়েত ইউনিয়নের নিয়ন্ত্রণাধীন এক রাজ্য কমিউনিস্ট পিপলস রিপাবলিক পোল্যান্ড হিসেবে পরিচিতি পেতে থাকে। ফলে পোল্যান্ড তার বহু বছরের বিভিন্ন জাতিসত্ত্বার যে সম্মিলিত ঐতিহ্য ছিল, তা থেকে বিচ্যুত হতে থাকে। | st 1945 after the end of the war in Europe. Stalin was determined that Poland&#x27;s new government would become his tool towards making Poland a Soviet puppet state controlled by the communists. He had severed relations with the Polish government-in-exile in London in 1943, but to appease Roosevelt and Churchill he agreed at Yalta that a coalition government would be formed. The communists held a majority of key posts in this new government, and with Soviet support they soon gained almost total control of the country, rigging all elections. Their opponents,
+স্বয়ং-অনাক্রম্য ব্যাধিগুলিতে যেমন বহুগণিত কঠিনীভবন (মালটিপল স্ক্লেরোসিস) এবং লুপাস (সিস্টেমিক লুপাস এরিথেমাটোসাস অর্থাৎ “সমগ্র দেহব্যাপী নেকড়ে-জাতীয় লালছোপ”) ব্যাধিতে দেহ ভুল করে স্বাভাবিক কলাকোষের উপাদানের বিরুদ্ধে অ্যান্টিবডি বা প্রতিরক্ষিকা উৎপাদন করে। কখনও কখনও ভাইরাসের কারণে এই অনাক্রম্য প্রক্রিয়াটি ব্যহত হতে পারে। | either be the result of a genetic disease such as severe combined immunodeficiency, acquired conditions such as HIV/AIDS, or the use of immunosuppressive medication. In contrast, autoimmunity results from a hyperactive immune system attacking normal tissues as if they were foreign organisms. Common autoimmune diseases include Hashimoto&#x27;s thyroiditis, rheumatoid arthritis, diabetes mellitus type 1, and systemic lupus erythematosus. Immunology covers the study of all aspects of the immune system. History of immunology Immunology is a science that examines the structure and function of the immune system. It originates from medicine and early studies on
 
-### test_query6 · negative_test_query6_00001 · PARTIAL
+### test_query317 · negative_test_query317_00000 · PARTIAL
 
-Windows 185320 / 543309 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13020 passage 9
+Windows 189030 / 452425 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train2.jsonl` line 4507 passage 8
 
-Poland joined NATO 1999 and EU 2004
+Early Chinese rockets, twentieth-century spaceflight and modern uses
 
 Evaluation | Training
 ---|---
-প্রবেশ করে, প্রতিষ্ঠিত হয় উদার সংসদীয় গণতন্ত্র। ১৯৯৭ সালে দেশটির নতুন সংবিধান রচিত হয়। ১৯৯৯ সালে ন্যাটোর সদস্য হয় দেশটি এবং ২০০৪ সালে ইউরোপীয় ইউনিয়নে যোগদান করে। | cumentation for full membership in 1996, it formally joined the European Union in May 2004, along with the other members of the Visegrád group. In 1996, Poland achieved full OECD membership, and at the 1997 Madrid Summit was invited to join the North Atlantic Treaty Organisation (NATO) in the first wave of policy enlargement finally becoming a full member of NATO in March 1999. As changes since the fall of Communism in 1989 have redrawn the map of Europe, Poland has tried to forge strong and mutually beneficial relationships with its seven new neighbours, this has notably included signing &#x27;friendship treaties&#x27; to replace links severed by
+সামরিক ও বিনোদনের কাজে রকেটের ব্যবহার তের শতকে চীনে দেখা যায়। তবে গুরুত্যপূর্ন বৈজ্ঞানিক, আন্তগ্রহের, শিল্পের কাজে রকেটের ব্যবহার হয়েছে বিংশ শতাব্দীতে এসে । তখন রকেটের কারনে নভশ্চরন থেকে শুরু করে চাঁদে প্রথম পা রাখা সবই সম্ভব হয়েছে। বর্তমানে আতশবাজি, ক্ষেপণাস্ত্র আরও অস্ত্র, ইজেকশন সিট, কৃত্রিম উপগ্রহের উৎক্ষেপক যান, মানবজাতির মহাকাশ যাত্রা এবং মহাকাশ অনুসন্ধানের কাজে রকেট ব্যবহৃত হচ্ছে। | before use. Rocket engines work by action and reaction. Rocket engines push rockets forwards simply by throwing their exhaust backwards extremely fast. Rockets for military and recreational uses date back to at least 13th century China. Significant scientific, interplanetary and industrial use did not occur until the 20th century, when rocketry was the enabling technology of the Space Age, including setting foot on the moon. Rockets are used for fireworks, weaponry, ejection seats, launch vehicles for artificial satellites, human spaceflight and exploration of other planets. While comparatively
 
-### test_query6 · negative_test_query6_00001 · PARTIAL
+### test_query317 · negative_test_query317_00000 · PARTIAL
 
-Windows 185319 / 1224117 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 5687 passage 0
+Windows 189030 / 586230 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15943 passage 11
 
-Walesa led Solidarity and helped end Communist rule
+Moon landing and modern rocket applications list
 
 Evaluation | Training
 ---|---
-১৯৮০ সালে কমিউনিস্ট রাষ্ট্রগুলোতে প্রথম স্বাধীন ট্রেড ইউনিয়ন প্রতিষ্ঠিত হয়। এই সংস্কার আন্দোলনের নেতৃত্বে ছিলেন পোলিশ নেতা লেচ ওয়ালিসা। মূলত তার নেতৃত্বে পূর্ব ইউরোপে সোভিয়েত নিয়ন্ত্রণ ভেঙে পড়ে। ১৯৮৯ সালে তৃতীয় পোলিশ প্রজাতন্ত্রের প্রথম নির্বাচন অনুষ্ঠিত হয়। পোল্যান্ড সমাজতান্ত্রিক রাষ্ট্র থেকে পুঁজিবাদী অর্থনৈতিক ব্যবস্থায় প্রবেশ করে, প্রতিষ্ঠিত হয় উদার সংসদীয় গণতন্ত্র। ১৯৯৭ সালে দেশটির | Lech Wałęsa (born 29 September 1943) is a Polish statesman, dissident, union organizer, and Nobel Peace Prize laureate (1983). A shipyard electrician by trade, he became the leader of Solidarity (NSZZ &quot;Solidarność&quot;), a freedom-oriented social movement and trade union, and later served as the first democratically-elected President of Poland (1990-1995). His nonviolent struggle eventually brought the end to communist rule in Poland and ushered in the end of the Cold War. While working at the Lenin Shipyard (now Gdańsk Shipyard), Wałęsa, an electrician, became a trade-union activist, for which he was persecuted by the Communist authorities, placed under surveillance, fired in 1976, and arrested several times. In August 1980 he was instrumental in political negotiations that led to the ground-breaking Gdańsk Agreement between striking workers and the government. He co-founded the Solidarity trade-union movement which membership rose to over ten million people. After martial law was imposed in Poland and Solidarity was outlawed, Wałęsa was again arrested. Released from custody,
+সামরিক ও বিনোদনের কাজে রকেটের ব্যবহার তের শতকে চীনে দেখা যায়। তবে গুরুত্যপূর্ন বৈজ্ঞানিক, আন্তগ্রহের, শিল্পের কাজে রকেটের ব্যবহার হয়েছে বিংশ শতাব্দীতে এসে । তখন রকেটের কারনে নভশ্চরন থেকে শুরু করে চাঁদে প্রথম পা রাখা সবই সম্ভব হয়েছে। বর্তমানে আতশবাজি, ক্ষেপণাস্ত্র আরও অস্ত্র, ইজেকশন সিট, কৃত্রিম উপগ্রহের উৎক্ষেপক যান, মানবজাতির মহাকাশ যাত্রা এবং মহাকাশ অনুসন্ধানের কাজে রকেট ব্যবহৃত হচ্ছে। | rocketry was the enabling technology of the Space Age, including setting foot on the moon. Rockets are used for fireworks, weaponry, ejection seats, launch vehicles for artificial satellites, human spaceflight and exploration of other planets. While comparatively inefficient for low speed use, they are very lightweight and powerful, capable of generating large accelerations and of attaining extremely high speeds with reasonable efficiency. Chemical rockets are the most common type of rocket and they typically create their exhaust by the combustion of rocket propellant. Chemical rockets store a large amount of energy in an easily released form, and can be very dangerous. However, careful design, testing, construction and use minimizes risks.
 
-### test_query6 · negative_test_query6_00001 · PARTIAL
+### test_query317 · negative_test_query317_00003 · PARTIAL
 
-Windows 185319 / 387466 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 274 passage 4
+Windows 189033 / 489798 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 6160 passage 1
 
-Walesa led first independent Warsaw Pact union in 1980
+Von Braun developed German and American rockets
 
 Evaluation | Training
 ---|---
-১৯৮০ সালে কমিউনিস্ট রাষ্ট্রগুলোতে প্রথম স্বাধীন ট্রেড ইউনিয়ন প্রতিষ্ঠিত হয়। এই সংস্কার আন্দোলনের নেতৃত্বে ছিলেন পোলিশ নেতা লেচ ওয়ালিসা। মূলত তার নেতৃত্বে পূর্ব ইউরোপে সোভিয়েত নিয়ন্ত্রণ ভেঙে পড়ে। ১৯৮৯ সালে তৃতীয় পোলিশ প্রজাতন্ত্রের প্রথম নির্বাচন অনুষ্ঠিত হয়। পোল্যান্ড সমাজতান্ত্রিক রাষ্ট্র থেকে পুঁজিবাদী অর্থনৈতিক ব্যবস্থায় প্রবেশ করে, প্রতিষ্ঠিত হয় উদার সংসদীয় গণতন্ত্র। ১৯৯৭ সালে দেশটির | Solidarity (Polish: Solidarność, pronounced (sɔliˈdarnɔɕt͡ɕ) (listen); full name: Independent Self - governing Labour Union ``Solidarity &#x27;&#x27;-- Niezależny Samorządny Związek Zawodowy`` Solidarność&#x27;&#x27; (ɲezaˈlɛʐnɨ samɔˈʐɔndnɨ ˈzvjɔ̃zɛk zavɔˈdɔvɨ sɔliˈdarnɔɕt͡ɕ)) is a Polish labour union that was founded on 17 September 1980 at the Lenin Shipyard under the leadership of Lech Wałęsa. It was the first trade union in a Warsaw Pact country that was not controlled by a communist party. Its membership reached 9.5 million members before its September 1981 Congress (when it reached 10 million), which constituted one third of the total working - age population of Poland.
+জার্মান বিজ্ঞানী বার্নার ফন ব্রাউন সর্বপ্রথম তরল-জ্বালানি ব্যবহার উপযোগী রকেট আবিষ্কার করেন। দ্বিতীয় বিশ্বযুদ্ধের সময়কালে জার্মানির পক্ষে কাজ করেন; কিন্তু পরবর্তীকালে মার্কিন যুক্তরাষ্ট্রে স্থানান্তরিত হন। সেখানেই তিনি আমেরিকার মহাকাশ প্রকল্পে কাজ করেন ও চাঁদে নভোচারী প্রেরণে সহায়তা করেন। তাকে রকেট বিজ্ঞানের জনক নামে অভিহিত করা হয়। | Wernher Magnus Maximilian Freiherr von Braun (March 23, 1912 – June 16, 1977) was a German, later American, aerospace engineer and space architect credited with inventing the V-2 rocket for Nazi Germany and the Saturn V for the United States. He was the leading figure in the development of rocket technology in Germany and the father of rocket technology and space science in the United States.
 
-### test_query6 · negative_test_query6_00003 · DIFFERENT
+### test_query317 · negative_test_query317_00005 · PARTIAL
 
-Windows 185322 / 1313957 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 10925 passage 12
+Windows 189036 / 497494 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 7295 passage 8
 
-Opole shares regional chronology with different city Wroclaw
+Stored propellant and combustion illustrate Newton&#x27;s third law
 
 Evaluation | Training
 ---|---
-ওডার নদীর ধারে অবস্থিত পশ্চিম পোল্যান্ডের এক বৃহত্তম শহর রক্লো । শতাব্দী ধরে প্রিসিয়া, পোল্যান্ড, জার্মানি এবং বোহেমিয়াদের দ্বারা শাসিত হয়েছে এই শহর। কিন্তু ১৯৪৫ সালের পর থেকে শহরটি পোল্যান্ডের অংশ হয়ে গেছে। শহরটিতে রয়েছে অনন্যসাধারণ কিছু স্থাপত্য। তবে শহরের প্রধান আকর্ষণ মার্কেট স্কয়ার, ওল্ড টাউন হল ও সেন্ট এলিজাবেথ চার্চ। এই শহরটির চারপাশ দেখার জন্য চার্চের সাথে রয়েছে একটি অবজারভেশন টাওয়ার। | The city&#x27;s extensive heritage entails several cultures of Central Europe, as it was under periods of Polish, Bohemian (Czech), Prussian, and German rule. Opole formally became part of Poland again in 1945 after the end of World War II. Many German Upper Silesians and Poles of ethnic German ancestry still reside in the Opole region; but, following the 1945–46 expulsions, in the city of the 21st century, ethnic Germans make up less than 3% of the population.
+র জন্যে কখনো পর্যাবৃত্ত শক্তি ব্যবহার করেনা। রকেটের ইঞ্জিনগুলো হলো রি-একশন ইঞ্জিন। রকেটের নীতি এরকমঃ যে জ্বালানিটুকু রকেটের মধ্যে থাকে সেটুকু একটি রাসায়নিক বিক্রিয়ার মধ্য দিয়ে যায় এবং পেছন দিয়ে বেরিয়ে আসে। এই বিক্রিয়ার কারণেই রকেট সামনের দিকে চলতে শুরু করে। এটি স্যার আইজ্যাক নিউটনের গতির তৃতীয় সূত্রের একটি চমৎকার উদাহরণ। | A rocket engine is a type of jet engine that uses only stored rocket propellant mass for forming its high-speed propulsive jet. Rocket engines are reaction engines, obtaining thrust in accordance with Newton&#x27;s third law. Most rocket engines are internal combustion engines, although non-combusting forms (such as cold gas thrusters) also exist. Vehicles propelled by rocket engines are commonly called rockets. Since they need no external material to form their jet, rocket engines can perform in a vacuum and thus can be used to propel spacecraft and ballistic missiles.
 
-### test_query6 · negative_test_query6_00005 · PARTIAL
+### test_query317 · negative_test_query317_00005 · PARTIAL
 
-Windows 185325 / 825330 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 5472 passage 14
+Windows 189036 / 452425 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4507 passage 8
 
-Revered Marian Black Madonna at Jasna Gora monastery
+Reaction engines propel forward with rearward exhaust
 
 Evaluation | Training
 ---|---
-জাস্না গোরা মনেস্ট্রিতে অবস্থিত শহরটির গুরুত্বপূর্ণ দর্শনীয় স্থান ব্ল্যাক ম্যাডোনার স্থাপত্য।এটা পোল্যান্ডের জাতীয় ঐতিহাসিক মনুমেন্টগুলোর একটি। ব্ল্যাক ম্যাডোনা স্থাপত্যটিতে রয়েছে কুমারী মেরি এবং তার কোলে শিশু যীশু, দুজনেই কৃষ্ণাঙ্গ। পোলিশদের বিশ্বাস, ব্ল্যাক ম্যাডোনার কাছে কোনো কিছু তীব্রভাবে চাইলে তিনি তা পূরণ করেন। | The Black Madonna of Częstochowa ( or , ), also known as Our Lady of Częstochowa, is a revered icon of the Virgin Mary housed at the Jasna Góra Monastery in Częstochowa, Poland. Several Pontiffs have recognised the venerated icon, beginning with Pope Clement XI who issued a Canonical Coronation to the image on 8 September 1717 via the Vatican Chapter.
+র জন্যে কখনো পর্যাবৃত্ত শক্তি ব্যবহার করেনা। রকেটের ইঞ্জিনগুলো হলো রি-একশন ইঞ্জিন। রকেটের নীতি এরকমঃ যে জ্বালানিটুকু রকেটের মধ্যে থাকে সেটুকু একটি রাসায়নিক বিক্রিয়ার মধ্য দিয়ে যায় এবং পেছন দিয়ে বেরিয়ে আসে। এই বিক্রিয়ার কারণেই রকেট সামনের দিকে চলতে শুরু করে। এটি স্যার আইজ্যাক নিউটনের গতির তৃতীয় সূত্রের একটি চমৎকার উদাহরণ। | before use. Rocket engines work by action and reaction. Rocket engines push rockets forwards simply by throwing their exhaust backwards extremely fast. Rockets for military and recreational uses date back to at least 13th century China. Significant scientific, interplanetary and industrial use did not occur until the 20th century, when rocketry was the enabling technology of the Space Age, including setting foot on the moon. Rockets are used for fireworks, weaponry, ejection seats, launch vehicles for artificial satellites, human spaceflight and exploration of other planets. While comparatively
 
-### test_query6 · negative_test_query6_00005 · PARTIAL
+### test_query318 · negative_test_query318_00000 · PARTIAL
 
-Windows 185325 / 1322698 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 13254 passage 0
+Windows 189042 / 559523 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14109 passage 4
 
-Jasna Gora monastery houses Black Madonna shrine
+Pericles associated with Anaxagoras and Athenian inquiry
 
 Evaluation | Training
 ---|---
-জাস্না গোরা মনেস্ট্রিতে অবস্থিত শহরটির গুরুত্বপূর্ণ দর্শনীয় স্থান ব্ল্যাক ম্যাডোনার স্থাপত্য।এটা পোল্যান্ডের জাতীয় ঐতিহাসিক মনুমেন্টগুলোর একটি। ব্ল্যাক ম্যাডোনা স্থাপত্যটিতে রয়েছে কুমারী মেরি এবং তার কোলে শিশু যীশু, দুজনেই কৃষ্ণাঙ্গ। পোলিশদের বিশ্বাস, ব্ল্যাক ম্যাডোনার কাছে কোনো কিছু তীব্রভাবে চাইলে তিনি তা পূরণ করেন। | The city is known for the famous Pauline monastery of Jasna Góra, which is the home of the Black Madonna painting, a shrine to the Virgin Mary. Every year, millions of pilgrims from all over the world come to Częstochowa to see it. The city also was home to the Jewish Frankist movement in the late 18th and the 19th century.
+করাই প্রথম দাবি করেছিলেন যে প্রকৃতিকে অলৌকিকতা ছাড়াই ব্যাখ্যা করা যায়। আনাক্সাগোরাস দর্শনশাস্ত্র ও যুক্তিবাদী অনুসন্ধানকে আয়োনিয়া থেকে এথেন্সে আমদানি করেছিলেন। এথেন্সের নেতা পেরিক্লিস আনাক্সাগোরাসের গুণমুগ্ধ ছিলেন। প্রোতাগোরাস ও দেমোক্রিতোসও একই ঘরানার দার্শনিক। এসব দার্শনিকদের রচনাসমগ্র প্রায় পুরোটাই হারিয়ে গিয়েছে, প্লাতো এবং এরিস্টটলের কর্ম থেকেই মূলত এঁদের সম্পর্কে জানা গিয়েছে। | t Greek philosophy. Athens was a center of learning, with sophists and philosophers traveling from across Greece to teach rhetoric, astronomy, cosmology, geometry, and the like. The great statesman Pericles was closely associated with this new learning and a friend of Anaxagoras, however, and his political opponents struck at him by taking advantage of a conservative reaction against the philosophers; it became a crime to investigate the things above the heavens or below the earth, subjects considered impious. Anaxagoras
 
-### test_query6 · negative_test_query6_00005 · PARTIAL
+### test_query318 · negative_test_query318_00000 · PARTIAL
 
-Windows 185325 / 1607178 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22772 passage 14
+Windows 189041 / 472982 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5704 passage 5
 
-Madonna and infant Jesus depicted with dark skin
+Sixth-century Xenophanes criticized mythological gods
 
 Evaluation | Training
 ---|---
-জাস্না গোরা মনেস্ট্রিতে অবস্থিত শহরটির গুরুত্বপূর্ণ দর্শনীয় স্থান ব্ল্যাক ম্যাডোনার স্থাপত্য।এটা পোল্যান্ডের জাতীয় ঐতিহাসিক মনুমেন্টগুলোর একটি। ব্ল্যাক ম্যাডোনা স্থাপত্যটিতে রয়েছে কুমারী মেরি এবং তার কোলে শিশু যীশু, দুজনেই কৃষ্ণাঙ্গ। পোলিশদের বিশ্বাস, ব্ল্যাক ম্যাডোনার কাছে কোনো কিছু তীব্রভাবে চাইলে তিনি তা পূরণ করেন। | The term Black Madonna or Black Virgin tends to refer to statues or paintings in Western Christendom of the Blessed Virgin Mary and the Infant Jesus, where both figures are depicted with dark skin. Examples of the Black Madonna can be found both in Catholic and Orthodox countries.
+খ্রীষ্টপূর্ব ষষ্ঠ শতকের প্রাক-সক্রেটীয় দার্শনিক থেলিস এবং ক্সেনোফানিজ প্রথম পুরাণ ও প্রথার সাহায্য ছাড়া স্রেফ যুক্তি দিয়ে বস্তু জগতকে ব্যাখ্যা করার প্রয়াস নেন, অতএব, তাদেরকেই প্রথম গ্রিক মানবতাবাদী বলা যায়। থেলিস নরাত্বারুপ ঈশ্বরের ধারণাকে প্রশ্নবিদ্ধ করেছিলেন এবং থেলিস তার সময়কার ঈশ্বরদের প্রত্যাখ্যান করেছিলেন। এই আয়োনীয় গ্রিকরাই প্রথম দাবি করেছিলেন যে প্রকৃতিকে অলৌকিকতা ছাড়াই ব্যাখ্যা করা | rise of philosophy, history, prose and rationalism in the late 5th century BC, the fate of myth became uncertain, and mythological genealogies gave place to a conception of history which tried to exclude the supernatural (such as the Thucydidean history). While poets and dramatists were reworking the myths, Greek historians and philosophers were beginning to criticize them. A few radical philosophers like Xenophanes of Colophon were already beginning to label the poets&#x27; tales as blasphemous lies in the 6th century BC; Xenophanes had complained that Homer and Hesiod attributed to the gods &quot;all that is shameful and disgraceful among men; they steal, commit adultery, and deceive one another&quot;. This line of thought found its most sweeping expression in Plato&#x27;s Republic and Laws. Plato created his own allegorical myths (such as the vision of Er in the Republic), attacked the traditional tales of the gods&#x27; tricks, thefts and adulteries as immoral, and objected to their central role in literature. Plato&#x27;s criticism was the first serious challenge to the Homeric mythological tradition,
 
-### test_query60 · negative_test_query60_00004 · PARTIAL
+### test_query318 · negative_test_query318_00004 · PARTIAL
 
-Windows 186029 / 1580779 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 18307 passage 0
+Windows 189049 / 835002 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 11556 passage 5
 
-Murshidabad station previously known as Chhiruti
+Petrarch labeled post-Roman centuries a dark age
 
 Evaluation | Training
 ---|---
-ান পশ্চিমবঙ্গের মুর্শিদাবাদ জেলায় রাজবাড়িডাঙ্গার (রক্তমৃত্তিকা মহাবিহারের প্রত্নস্থল অথবা আধুনিক রাঙ্গামাটি) সন্নিকটে চিরুটি রেল স্টেশনের কাছে। | Karna Subarna railway station is a railway station on the Howrah–Azimganj line of Howrah railway division of Eastern Railway zone. It is located at Arazi Madhupur, Karnasuvarna of Murshidabad district in the Indian state of West Bengal. Earlier this station was known as Chhiruti.
+রেনেসাঁসের মানবতাবাদ হল মধ্যযুগের শেষ ভাগের এবং প্রাক-আধুনিক যুগের একটি বৌদ্ধিক আন্দোলন। ঊনবিংশ শতকের জার্মান ঐতিহাসিক জর্গ ভয়গত্(১৮২৭-৯১) পেত্রারককে প্রথম রেনেসাঁসের মানবতাবাদী হিসেবে চিহ্নিত করেন। পল জনসনও স্বীকার করেন যে পেত্রারক ছিলেন প্রথম ব্যক্তি যিনি বলেছিলেন যে রোমের পতন এবং আধুনিক যুগের মধ্যবর্তী শতকগুলো ছিল অন্ধকারের যুগ। পেত্রারকের মতে, বিশিষ্ট ধ্রুপদী লেখকদের কর্মকে অধ্যায়ন ও অনুশীলন করেই | The term employs traditional light - versus - darkness imagery to contrast the era&#x27;s ``darkness &#x27;&#x27;with earlier and later periods of`` light&#x27;&#x27;. The concept of a ``Dark Age &#x27;&#x27;originated in the 1330s with the Italian scholar Petrarch, who regarded the post-Roman centuries as`` dark&#x27;&#x27; compared to the light of classical antiquity. The phrase ``Dark Age &#x27;&#x27;itself derives from the Latin saeculum obscurum, originally applied by Caesar Baronius in 1602 to a tumultuous period in the 10th and 11th centuries. The concept thus came to characterize the entire Middle Ages as a time of intellectual darkness between the fall of Rome and the Renaissance; this became especially popular during the 18th - century Age of Enlightenment.
 
-### test_query601 · negative_test_query601_00000 · PARTIAL
+### test_query318 · negative_test_query318_00006 · PARTIAL
 
-Windows 192531 / 1180873 · Qwen rank 1 · Bison SAME · `final_mix/train/ctx_rrfull20b.jsonl` line 9460 passage 10
+Windows 189053 / 643237 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 3093 passage 0
 
-Deciduous definitions and shedding examples match, with extra qualification
+Salutati was Florentine chancellor defending city interests
 
 Evaluation | Training
 ---|---
-পর্ণমোচী () মানে “পরিপক্ব অবস্থায় ঝরে যাওয়া” অথবা “ঝরে যাওয়ার ঝোঁক” বোঝায়। যেসব বৃক্ষ অথবা গুল্ম ঋতুভেদে পাতা ঝরিয়ে দেয় সেসব ক্ষেত্রে, এবং উদ্ভিদের অন্যান্য অংশসমূহ (যেমন- ফুল ফোটার পর পাপড়ি বা পরিপক্ব হয়ে গেলে ফল) ঝরানোর ক্ষেত্রে আদর্শরূপে এটিকে ব্যবহার করা হয়। আরোও সাধারণ অর্থে বলা যায়, পর্ণমোচী মানে হল যে অঙ্গ আর প্রয়োজন নেই, অথবা যে অঙ্গের উদ্দেশ্য ফুরিয়ে গেছে, তার ঝরে যাওয়া। উদ্ভিদে এটি একটি | In the fields of horticulture and botany, the term deciduous () means &quot;falling off at maturity&quot; and &quot;tending to fall off&quot;, in reference to trees and shrubs that seasonally shed leaves, usually in the autumn; to the shedding of petals, after flowering; and to the shedding of ripe fruit. The antonym of deciduous in the botanical sense is evergreen.
+একজন মানবতাবাদীর মৌলিক প্রশিক্ষণ ছিল স্পষ্ট করে কথা বলায় এবং সুন্দর করে লেখায়। পেত্রারকের অন্যতম শিষ্য ছিলেন কলুচ্চিও স্যালুতাতি যাঁকে ফ্লোরেন্সের মুখ্যমন্ত্রী নিয়োগ দেওয়া হয়েছিল। তিনি তার সাহিত্যিক ক্ষমতা ব্যবহার করে তার স্বার্থ রক্ষা করতেন। মিলানের ভিসকন্ত দাবি করেছিলেন যে সালুতাতির কলম তিরিশ স্কোয়াড্রন অশ্বারোহী বাহিনীর চেয়ে বেশি ক্ষতি করেছিল। সাধারণত রেনেসাঁসের মানবতাবাদকে একটি দার্শনিক | User: I finally fixed my bike two days ago. does this answer this question? Question: 2. Who is Salutati? What was he trying to do? Answer: Coluccio Salutati was the chancellor of the Florentine Republic. His duty was to conduct diplomatic relations with other states in Italy such as Naples, Venice, and Milan. He had great pride for Florence, believing that it was “the heir to the republicanism on which ancient Roman greatness had been founded” (125), so he trained a group of young men including Poggio to continue his work as he got older.
 
-### test_query601 · negative_test_query601_00000 · PARTIAL
+### test_query319 · negative_test_query319_00000 · PARTIAL
 
-Windows 192532 / 1559470 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 14837 passage 10
+Windows 189056 / 391292 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 897 passage 0
 
-Natural shedding occurs in plant and animal organs
+Five BRICS economies, 2010 accession and emerging influence
 
 Evaluation | Training
 ---|---
-বা যে অঙ্গের উদ্দেশ্য ফুরিয়ে গেছে, তার ঝরে যাওয়া। উদ্ভিদে এটি একটি প্রাকৃতিক প্রক্রিয়া। বিভিন্ন প্রাণীর অঙ্গের ক্ষেত্রেও একই অর্থ নির্দেশ করা হয়, যেমন- হরিণের পর্ণমোচী শিং, অথবা মানুষসহ কিছু স্তন্যপায়ীর পর্ণমোচী দুধদাঁত। | Abscission () is the shedding of various parts of an organism, such as a plant dropping a leaf, fruit, flower, or seed. In zoology, abscission is the intentional shedding of a body part, such as the shedding of a claw, husk, or the autotomy of a tail to evade a predator. In mycology, it is the liberation of a fungal spore. In cell biology, abscission refers to the separation of two daughter cells at the completion of cytokinesis.
+ব্রিক্‌স পাঁচটি গুরুত্বপূর্ণ রাষ্ট্র: ব্রাজিল, রাশিয়া, ভারত, চীন এবং দক্ষিণ আফ্রিকার, আদ্যক্ষরের সমন্বয়ে গঠিত আঞ্চলিক অর্থনীতির একটি সংঘ। মূলত ২০১০ সালে দক্ষিণ আফ্রিকা অর্ন্তভূক্ত হবার পূর্বে এই সংঘটি &quot;ব্রিক&quot; নামে পরিচিত ছিল। ব্রিক্‌সে অন্তর্ভুক্ত সকল রাষ্ট্র উন্নয়নশীল অথবা সদ্য শিল্পোন্নত, কিন্তু তাদের বিশেষ বৈশিষ্ট্য হচ্ছে উচ্চ অর্থনৈতিক প্রবৃদ্ধি এবং আঞ্চলিক ও আন্তর্জাতিক ঘটনাবলির উপর উল্লেখযোগ্য | BRICS is the acronym for an association of five major emerging national economies: Brazil, Russia, India, China and South Africa. Originally the first four were grouped as ``BRIC &#x27;&#x27;(or`` the BRICs&#x27;&#x27;), before the induction of South Africa in 2010. The BRICS members are all leading developing or newly industrialized countries, but they are distinguished by their large, sometimes fast - growing economies and significant influence on regional affairs; all five are G - 20 members. Since 2009, the BRICS nations have met annually at formal summits. China hosted the 9th BRICS summit in Xiamen on September 3rd, 4th and 5th, 2017. The term does not include countries such as South Korea, Mexico and Turkey for which other acronyms and group associations were later created.
 
-### test_query601 · negative_test_query601_00000 · PARTIAL
+### test_query319 · negative_test_query319_00000 · PARTIAL
 
-Windows 192531 / 1559470 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 14837 passage 10
+Windows 189057 / 391292 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 897 passage 0
 
-Plant leaves, fruit and flowers can shed naturally
+G20 membership, annual summits and regional influence
 
 Evaluation | Training
 ---|---
-পর্ণমোচী () মানে “পরিপক্ব অবস্থায় ঝরে যাওয়া” অথবা “ঝরে যাওয়ার ঝোঁক” বোঝায়। যেসব বৃক্ষ অথবা গুল্ম ঋতুভেদে পাতা ঝরিয়ে দেয় সেসব ক্ষেত্রে, এবং উদ্ভিদের অন্যান্য অংশসমূহ (যেমন- ফুল ফোটার পর পাপড়ি বা পরিপক্ব হয়ে গেলে ফল) ঝরানোর ক্ষেত্রে আদর্শরূপে এটিকে ব্যবহার করা হয়। আরোও সাধারণ অর্থে বলা যায়, পর্ণমোচী মানে হল যে অঙ্গ আর প্রয়োজন নেই, অথবা যে অঙ্গের উদ্দেশ্য ফুরিয়ে গেছে, তার ঝরে যাওয়া। উদ্ভিদে এটি একটি | Abscission () is the shedding of various parts of an organism, such as a plant dropping a leaf, fruit, flower, or seed. In zoology, abscission is the intentional shedding of a body part, such as the shedding of a claw, husk, or the autotomy of a tail to evade a predator. In mycology, it is the liberation of a fungal spore. In cell biology, abscission refers to the separation of two daughter cells at the completion of cytokinesis.
+ৈতিক প্রবৃদ্ধি এবং আঞ্চলিক ও আন্তর্জাতিক ঘটনাবলির উপর উল্লেখযোগ্য প্রভাব। পাঁচটি রাষ্ট্রই জি-২০-এর সদস্য। ২০১০ সাল থেকে, ব্রিক্‌স রাষ্ট্রসমূহ প্রতিবছর আনুষ্ঠানিক সম্মেলনে একত্রিত হয়। বর্তমানে রাশিয়া ব্রিক্‌সের প্রধান হিসেবে কাজ করছে। ২০১৬ সালের অক্টোবর মাসে ব্রিকসের অষ্টম সম্মেলন অনুষ্ঠিত হয়। | BRICS is the acronym for an association of five major emerging national economies: Brazil, Russia, India, China and South Africa. Originally the first four were grouped as ``BRIC &#x27;&#x27;(or`` the BRICs&#x27;&#x27;), before the induction of South Africa in 2010. The BRICS members are all leading developing or newly industrialized countries, but they are distinguished by their large, sometimes fast - growing economies and significant influence on regional affairs; all five are G - 20 members. Since 2009, the BRICS nations have met annually at formal summits. China hosted the 9th BRICS summit in Xiamen on September 3rd, 4th and 5th, 2017. The term does not include countries such as South Korea, Mexico and Turkey for which other acronyms and group associations were later created.
 
-### test_query601 · negative_test_query601_00000 · PARTIAL
+### test_query319 · negative_test_query319_00000 · PARTIAL
 
-Windows 192532 / 1180873 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 9460 passage 10
+Windows 189056 / 1338132 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 16945 passage 12
 
-Botanical organs shed when mature or seasonally
+Five BRICS members and rapid emerging-market growth
 
 Evaluation | Training
 ---|---
-বা যে অঙ্গের উদ্দেশ্য ফুরিয়ে গেছে, তার ঝরে যাওয়া। উদ্ভিদে এটি একটি প্রাকৃতিক প্রক্রিয়া। বিভিন্ন প্রাণীর অঙ্গের ক্ষেত্রেও একই অর্থ নির্দেশ করা হয়, যেমন- হরিণের পর্ণমোচী শিং, অথবা মানুষসহ কিছু স্তন্যপায়ীর পর্ণমোচী দুধদাঁত। | In the fields of horticulture and botany, the term deciduous () means &quot;falling off at maturity&quot; and &quot;tending to fall off&quot;, in reference to trees and shrubs that seasonally shed leaves, usually in the autumn; to the shedding of petals, after flowering; and to the shedding of ripe fruit. The antonym of deciduous in the botanical sense is evergreen.
+ব্রিক্‌স পাঁচটি গুরুত্বপূর্ণ রাষ্ট্র: ব্রাজিল, রাশিয়া, ভারত, চীন এবং দক্ষিণ আফ্রিকার, আদ্যক্ষরের সমন্বয়ে গঠিত আঞ্চলিক অর্থনীতির একটি সংঘ। মূলত ২০১০ সালে দক্ষিণ আফ্রিকা অর্ন্তভূক্ত হবার পূর্বে এই সংঘটি &quot;ব্রিক&quot; নামে পরিচিত ছিল। ব্রিক্‌সে অন্তর্ভুক্ত সকল রাষ্ট্র উন্নয়নশীল অথবা সদ্য শিল্পোন্নত, কিন্তু তাদের বিশেষ বৈশিষ্ট্য হচ্ছে উচ্চ অর্থনৈতিক প্রবৃদ্ধি এবং আঞ্চলিক ও আন্তর্জাতিক ঘটনাবলির উপর উল্লেখযোগ্য | ています。BRICSの頭文字が国を表しており、B=ブラジル、R＝ロシア、I=インド、C＝中国、S＝南アフリカを指して、経済成長が著しい国という事、今後も成長拡大が見込める国として注目をされています。特長としては、天然資源がある事、人口が多く、若い世代が多く労働力がある事、労働単価が安いこと、人口が多い→需要が見込めるという事が特徴です。発展途上の為、金利も先進国に比べて高く、今後の成長も見込める事から余剰資金などの投資対象として新興国に投資資金が流入しやすくなります。 モディノミクスがインド経済に与える影響は？
 
-### test_query601 · negative_test_query601_00001 · PARTIAL
+### test_query319 · negative_test_query319_00000 · PARTIAL
 
-Windows 192533 / 1180873 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 9460 passage 10
+Windows 189056 / 387254 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 249 passage 11
 
-Deciduous plants shed leaves seasonally
+South Africa&#x27;s 2010 accession renamed BRIC
 
 Evaluation | Training
 ---|---
-উদ্ভিদবিদ্যা এবং উদ্যানবিদ্যায় বৃক্ষ, গুল্ম ও বিরুৎ বহুবর্ষজীবীসহ পর্ণমোচী উদ্ভিদ হল সেগুলো যারা বছরের একটি সময়ে তাদের সকল পাতা ঝরিয়ে দেয়। এই প্রক্রিয়াকে অ্যাবসিশন বলে। কিছু কিছু ক্ষেত্রে পত্রঝরার বিষয়টি শীতকালের সাথে কাকতালীয়ভাবে মিলে যায়- যেমন, শীতপ্রধান অথবা মেরু জলবায়ু। বিশ্বের অন্যান্য অংশে, যেমন ক্রান্তীয়, প্রায়-ক্রান্তীয়, এবং শুষ্ক অঞ্চলে, বৃষ্টিপাতের বৈচিত্রের উপর ভিত্তি করে শুষ্ক | In the fields of horticulture and botany, the term deciduous () means &quot;falling off at maturity&quot; and &quot;tending to fall off&quot;, in reference to trees and shrubs that seasonally shed leaves, usually in the autumn; to the shedding of petals, after flowering; and to the shedding of ripe fruit. The antonym of deciduous in the botanical sense is evergreen.
+ব্রিক্‌স পাঁচটি গুরুত্বপূর্ণ রাষ্ট্র: ব্রাজিল, রাশিয়া, ভারত, চীন এবং দক্ষিণ আফ্রিকার, আদ্যক্ষরের সমন্বয়ে গঠিত আঞ্চলিক অর্থনীতির একটি সংঘ। মূলত ২০১০ সালে দক্ষিণ আফ্রিকা অর্ন্তভূক্ত হবার পূর্বে এই সংঘটি &quot;ব্রিক&quot; নামে পরিচিত ছিল। ব্রিক্‌সে অন্তর্ভুক্ত সকল রাষ্ট্র উন্নয়নশীল অথবা সদ্য শিল্পোন্নত, কিন্তু তাদের বিশেষ বৈশিষ্ট্য হচ্ছে উচ্চ অর্থনৈতিক প্রবৃদ্ধি এবং আঞ্চলিক ও আন্তর্জাতিক ঘটনাবলির উপর উল্লেখযোগ্য | In 2010, South Africa began efforts to join the BRIC grouping, and the process for its formal admission began in August of that year. South Africa officially became a member nation on 24 December 2010, after being formally invited by China to join and subsequently accepted by other BRIC countries. The group was renamed BRICS – with the &quot;S&quot; standing for South Africa – to reflect the group&#x27;s expanded membership. In April 2011, the President of South Africa, Jacob Zuma, attended the 2011 BRICS summit in Sanya, China, as a full member.
 
-### test_query601 · negative_test_query601_00002 · PARTIAL
+### test_query319 · negative_test_query319_00000 · PARTIAL
 
-Windows 192535 / 394718 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 1390 passage 15
+Windows 189056 / 606037 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17365 passage 7
 
-Semi-deciduous and semi-evergreen foliage timing matches
+South Africa joined Brazil, Russia, India and China
 
 Evaluation | Training
 ---|---
-পর্ণমোচীর বিপরীত হল চিরহরিৎ, যার ক্ষেত্রে সারা বছর ধরে সবুজ পত্ররাজি বিরাজ করে। যেসব উদ্ভিদ এসবের মাঝামাঝি, তাদেরকে প্রায়-পর্ণমোচী বলা হয়; নতুন বৃদ্ধি শুরুর সাথে সাথে এরা পাতা ঝরিয়ে দেয়। অন্যসব উদ্ভিদ হল প্রায়-চিরহরিৎ যারা শীতঋতুতে অথবা শুষ্ক মৌসুমে কিছু পাতা ধরে রেখে পরবর্তী বৃদ্ধি মৌসুম আসার আগেই পাতা ঝরিয়ে দেয়। ওকের কিছু প্রজাতিসহ, কিছু বৃক্ষের শুষ্ক পাতা রয়েছে যা শীতকাল জুড়ে বৃক্ষে রয়ে যায়। এসব | Semi-deciduous or semi-evergreen is a botanical term which refers to plants that lose their foliage for a very short period, when old leaves fall off and new foliage growth is starting. This phenomenon occurs in tropical and sub-tropical woody species, for example in &quot;Mimosa bimucronata&quot;. Semi-deciduous or semi-evergreen may also describe some trees, bushes or plants that normally only lose part of their foliage in autumn/winter or during the dry season, but might lose all their leaves in a manner similar to deciduous trees in an especially cold autumn/winter or severe dry season (drought).
+ব্রিক্‌স পাঁচটি গুরুত্বপূর্ণ রাষ্ট্র: ব্রাজিল, রাশিয়া, ভারত, চীন এবং দক্ষিণ আফ্রিকার, আদ্যক্ষরের সমন্বয়ে গঠিত আঞ্চলিক অর্থনীতির একটি সংঘ। মূলত ২০১০ সালে দক্ষিণ আফ্রিকা অর্ন্তভূক্ত হবার পূর্বে এই সংঘটি &quot;ব্রিক&quot; নামে পরিচিত ছিল। ব্রিক্‌সে অন্তর্ভুক্ত সকল রাষ্ট্র উন্নয়নশীল অথবা সদ্য শিল্পোন্নত, কিন্তু তাদের বিশেষ বৈশিষ্ট্য হচ্ছে উচ্চ অর্থনৈতিক প্রবৃদ্ধি এবং আঞ্চলিক ও আন্তর্জাতিক ঘটনাবলির উপর উল্লেখযোগ্য | evated South Africa&#x27;s earlier &quot;strategic partnership&quot; with China to the higher level of &quot;comprehensive strategic partnership&quot; in both economic and political affairs, including the strengthening of exchanges between their respective ruling parties and legislatures. In April 2011, South Africa formally joined the Brazil-Russia-India-China (BRICS) grouping of countries, identified by President Zuma as the country&#x27;s largest trading partners, and also the largest trading partners with Africa as a whole. Zuma asserted that BRICS member countries would also work with each other through the UN, the Group of Twenty (G
 
-### test_query601 · negative_test_query601_00002 · PARTIAL
+### test_query32 · negative_test_query32_00007 · PARTIAL
 
-Windows 192535 / 856373 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 1309 passage 12
+Windows 185649 / 593350 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16455 passage 14
 
-Evergreen foliage persists year-round unlike seasonal deciduous loss
+Fertilizer phosphorus runoff leads blooms and oxygen depletion
 
 Evaluation | Training
 ---|---
-পর্ণমোচীর বিপরীত হল চিরহরিৎ, যার ক্ষেত্রে সারা বছর ধরে সবুজ পত্ররাজি বিরাজ করে। যেসব উদ্ভিদ এসবের মাঝামাঝি, তাদেরকে প্রায়-পর্ণমোচী বলা হয়; নতুন বৃদ্ধি শুরুর সাথে সাথে এরা পাতা ঝরিয়ে দেয়। অন্যসব উদ্ভিদ হল প্রায়-চিরহরিৎ যারা শীতঋতুতে অথবা শুষ্ক মৌসুমে কিছু পাতা ধরে রেখে পরবর্তী বৃদ্ধি মৌসুম আসার আগেই পাতা ঝরিয়ে দেয়। ওকের কিছু প্রজাতিসহ, কিছু বৃক্ষের শুষ্ক পাতা রয়েছে যা শীতকাল জুড়ে বৃক্ষে রয়ে যায়। এসব | In botany, an evergreen is a plant that has leaves throughout the year, always green. This is true even if the plant retains its foliage only in warm climates, and contrasts with deciduous plants, which completely lose their foliage during the winter or dry season. There are many different kinds of evergreen plants, both trees and shrubs. Evergreens include:
+কৃষিজনিত প্রবাহ মিঠা পানির জলাশয়সূহের ইউট্রোফিকেশনের জন্য সবচেয়ে বড় সহায়ক। উদাহরণ হিসেবে যুক্তরাষ্ট্রের হ্রদসমূহের প্রায় অর্ধেকই ইউট্রোফিকেট। ইউট্রোফিকেশনে সবচেয়ে বড় সহায়ক ফসফেট যেটা সাধারণত একটি দ্রুত শেষ হওয়ার মতো পুষ্টি উপাদান;উচ্চ ঘনত্বের জল শৈবাল এবং সায়ানোব্যাক্টেরিয়ার জন্মানোর ক্ষেত্রে সবচেয়ে বড় সহায়ক যারা পানিতে দ্রবীভূত অক্সিজেন শোষন করে দ্রবণীয় অক্সিজেনের মাত্রা কমিয়ে | , Eutrophication and the infamous dead zone An ongoing concern is that &quot;nutrient overloading from fertilizers, human and animal waste&quot;, known as eutrophication, in which additional nitrogen and phosphorus enter the lake, will cause plant life to &quot;run wild and multiply like crazy&quot;. Since there are fewer wetlands, which are like &quot;Nature&#x27;s kidneys&quot; by filtering nutrients, as well as greater &quot;channelization of waterways&quot;, nutrients in water can cause algal blooms to sprout as well as &quot;low-oxygen dead zones&quot; in a complex interaction of natural forces. As of the 2010s much of the phosphorus in the lake comes from fertilizer applied to no-till soybean and corn fields but washed into streams by heavy rains. The algal blooms result from growth of Microcystis, a toxic blue-green algae that the zebra mussels which infest the lake don&#x27;t eat. There periodically is a dead zone, or region of low oxygen, in the lake whose exact location varies. Scientists from the National Oceanic and Atmospheric Administration have been studying the lake&#x27;s blue-green algae blooms, and trying to find ways to
 
-### test_query601 · negative_test_query601_00002 · PARTIAL
+### test_query320 · negative_test_query320_00000 · PARTIAL
 
-Windows 192535 / 1180873 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 9460 passage 10
+Windows 189065 / 628552 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 1531 passage 14
 
-Evergreen is botanical opposite of deciduous
+Observable traits reflect genotype-environment interaction
 
 Evaluation | Training
 ---|---
-পর্ণমোচীর বিপরীত হল চিরহরিৎ, যার ক্ষেত্রে সারা বছর ধরে সবুজ পত্ররাজি বিরাজ করে। যেসব উদ্ভিদ এসবের মাঝামাঝি, তাদেরকে প্রায়-পর্ণমোচী বলা হয়; নতুন বৃদ্ধি শুরুর সাথে সাথে এরা পাতা ঝরিয়ে দেয়। অন্যসব উদ্ভিদ হল প্রায়-চিরহরিৎ যারা শীতঋতুতে অথবা শুষ্ক মৌসুমে কিছু পাতা ধরে রেখে পরবর্তী বৃদ্ধি মৌসুম আসার আগেই পাতা ঝরিয়ে দেয়। ওকের কিছু প্রজাতিসহ, কিছু বৃক্ষের শুষ্ক পাতা রয়েছে যা শীতকাল জুড়ে বৃক্ষে রয়ে যায়। এসব | In the fields of horticulture and botany, the term deciduous () means &quot;falling off at maturity&quot; and &quot;tending to fall off&quot;, in reference to trees and shrubs that seasonally shed leaves, usually in the autumn; to the shedding of petals, after flowering; and to the shedding of ripe fruit. The antonym of deciduous in the botanical sense is evergreen.
+একটি জীবের গঠন এবং আচরণের পর্যবেক্ষণযোগ্য বৈশিষ্ট্যগুলির সম্পূর্ণ সেটকে তার ফেনোটাইপ বলা হয়। এই বৈশিষ্ট্যগুলি পরিবেশের সাথে তার জেনোটাইপের মিথস্ক্রিয়া থেকে উদ্ভূত হয়। ফলস্বরূপ, একটি জীবের ফেনোটাইপের অনেক দিক উত্তরাধিকার সূত্রে প্রাপ্ত হয় না। উদাহরণস্বরূপ, সূর্যালোকযুক্ত ত্বক কোনও ব্যক্তির জেনোটাইপ এবং সূর্যালোকের মধ্যে মিথস্ক্রিয়া থেকে আসে; সুতরাং, সানট্যানগুলি মানুষের বাচ্চাদের কাছে প্রেরণ করা | Assistant: Phenotype and genotype are two different ways of referring to an organism&#x27;s genetic composition and how it is expressed. - Genotype: The genotype refers to an organism&#x27;s complete set of genetic material or inherited DNA sequence that they have inherited from their parents. It represents the genes and the specific allele combinations an individual carries, including those that may not be physically expressed. - Phenotype: The phenotype refers to an organism&#x27;s observable physical and functional traits and characteristics, such as height, eye color, hair color, and even behavioral traits. It is determined by an organism&#x27;s genotype in interaction with environmental factors. In summary, genotype refers to the genetic make-up of an organism, whereas phenotype refers to the visible or expressed traits and characteristics that result from an organism&#x27;s genotype and its interaction with the environment.
 
-### test_query601 · negative_test_query601_00005 · PARTIAL
+### test_query320 · negative_test_query320_00000 · PARTIAL
 
-Windows 192542 / 1545959 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 12749 passage 6
+Windows 189065 / 535099 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12509 passage 6
 
-Nitrogen recycled from aging foliage to growing and storage organs
+Phenotypes arise from genes interacting with environment
 
 Evaluation | Training
 ---|---
-বেশ কিছু সংখ্যক উদ্ভিদ পাতা ঝরানোর পূর্বে তা থেকে নাইট্রোজেন এবং কার্বন অপসারণ করে এবং প্রোটিন আকারে মূল ও অভ্যন্তরীন বাকলের প্যারেনকাইমা কোষের ভ্যাকুয়লে জমা রাখে। বসন্তকালে নতুন পাতা বা ফুল বৃদ্ধির সময় এসব প্রোটিন নাইট্রোজেনের উৎস হিসেবে ব্যবহৃত হয়। | Plant senescence is the process of aging in plants. Plants have both stress-induced and age-related developmental aging. Chlorophyll degradation during leaf senescence reveals the carotenoids, such as anthocyanin and xanthophylls, which are the cause of autumn leaf color in deciduous trees. Leaf senescence has the important function of recycling nutrients, mostly nitrogen, to growing and storage organs of the plant. Unlike animals, plants continually form new organs and older organs undergo a highly regulated senescence program to maximize nutrient export.
+একটি জীবের গঠন এবং আচরণের পর্যবেক্ষণযোগ্য বৈশিষ্ট্যগুলির সম্পূর্ণ সেটকে তার ফেনোটাইপ বলা হয়। এই বৈশিষ্ট্যগুলি পরিবেশের সাথে তার জেনোটাইপের মিথস্ক্রিয়া থেকে উদ্ভূত হয়। ফলস্বরূপ, একটি জীবের ফেনোটাইপের অনেক দিক উত্তরাধিকার সূত্রে প্রাপ্ত হয় না। উদাহরণস্বরূপ, সূর্যালোকযুক্ত ত্বক কোনও ব্যক্তির জেনোটাইপ এবং সূর্যালোকের মধ্যে মিথস্ক্রিয়া থেকে আসে; সুতরাং, সানট্যানগুলি মানুষের বাচ্চাদের কাছে প্রেরণ করা | these products fold into structures which are involved in critical cell functions (e.g. ribosomal RNA and transfer RNA). RNA can also have regulatory effects through hybridization interactions with other RNA molecules (e.g. microRNA). Nature and nurture Although genes contain all the information an organism uses to function, the environment plays an important role in determining the ultimate phenotypes an organism displays. This is the complementary relationship often referred to as &quot;nature and nurture&quot;. The phenotype of an organism depends on the interaction of genes and the environment. An interesting example is the coat coloration of the Siamese cat. In this case, the
 
-### test_query601 · negative_test_query601_00007 · PARTIAL
+### test_query320 · negative_test_query320_00001 · PARTIAL
 
-Windows 192545 / 1180873 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 9460 passage 10
+Windows 189067 / 535097 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12509 passage 5
 
-Deciduous trees shed leaves after growing season
+DNA replication duplicates inherited genetic information
 
 Evaluation | Training
 ---|---
-যেসব বনের অধিকাংশ বৃক্ষ বৈশিষ্ট্যপূর্ণ বৃদ্ধি মৌসুমের শেষে পাতা ঝরিয়ে দেয় সেসব বনকে পর্ণমোচী বন বলে। পৃথিবীর বিভিন্ন অঞ্চলে এসব বন দেখতে পাওয়া যায় যাদের রয়েছে নিজস্ব বাস্তুতন্ত্র, বনতলের বৃদ্ধি, এবং মৃত্তিকার গতিময়তা। | In the fields of horticulture and botany, the term deciduous () means &quot;falling off at maturity&quot; and &quot;tending to fall off&quot;, in reference to trees and shrubs that seasonally shed leaves, usually in the autumn; to the shedding of petals, after flowering; and to the shedding of ripe fruit. The antonym of deciduous in the botanical sense is evergreen.
+উত্তরাধিকারী বৈশিষ্ট্যগুলি ডিএনএর মাধ্যমে এক প্রজন্ম থেকে পরবর্তী প্রজন্মে প্রেরণ করা হয় বলে জানা যায়। ডিএনএ হল একটি দীর্ঘ পলিমার যা চার ধরনের বেসকে অন্তর্ভুক্ত করে, যা বিনিময়যোগ্য। নিউক্লিক অ্যাসিড ক্রম জেনেটিক তথ্য নির্দিষ্ট করে, এটি পাঠ্যের একটি অনুচ্ছেদ বানান করে অক্ষরের একটি ক্রমের সাথে তুলনীয়। একটি কোষ মাইটোসিসের মাধ্যমে বিভক্ত হওয়ার আগে, ডিএনএ অনুলিপি করা হয়, যাতে ফলস্বরূপ দুটি কোষের প্রতিটি | mation, redundant with its partner strand. This structure of DNA is the physical basis for inheritance: DNA replication duplicates the genetic information by splitting the strands and using each strand as a template for synthesis of a new partner strand. Genes are arranged linearly along long chains of DNA base-pair sequences. In bacteria, each cell usually contains a single circular genophore, while eukaryotic organisms (such as plants and animals) have their DNA arranged in multiple linear chromosomes. These DNA strands are often extremely long; the largest human chromosome,
 
-### test_query602 · negative_test_query602_00000 · PARTIAL
+### test_query320 · negative_test_query320_00001 · PARTIAL
 
-Windows 192546 / 687053 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 7668 passage 12
+Windows 189068 / 535097 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12509 passage 5
 
-Uncontrolled vegetation fire spreads readily and is difficult to contain
+DNA copied, genes are sequences, chromosomes package DNA
 
 Evaluation | Training
 ---|---
-দাবানল () হচ্ছে বনভূমি বা গ্রামীণ এলাকার বনাঞ্চলে সংঘটিত একটি অনিয়ন্ত্রিত আগুন। পাহাড়িয়া অঞ্চলে দাবানলের ইন্ধন কিছু বেশি। উষ্ণ তাপক-শিখা ক্রমশ ওপরের দিকে উঠতে থাকে আর পোড়াতে থাকে বন। উঁচু গাছের ক্যানপির আগুন অনায়াসে উড়তে থাকে যত্রতত্র। এসব আগুন নিয়ন্ত্রণ করাও কঠিন হয়ে পড়ে কারণ আগুন থামাবার জন্যে সহজে কোনো ব্ল্যাঙ্ক করিডোর তৈরি করা যায় না যেখান থেকে সরিয়ে ফেলা যায় ক্ষুপ, ঝরা পাতা, ভেষজ | Assistant: A wildfire, commonly known as a wildland fire or forest fire, is an uncontrolled fire that rapidly spreads across vegetation and consumes combustible materials in a natural environment. Wildfires can occur in forests, grasslands, shrublands, and other areas with abundant vegetation. They are typically initiated by natural causes, such as lightning strikes, but can also be caused by human activities, such as campfires, discarded cigarettes, or arson. Wildfires can spread rapidly and pose a significant threat to ecosystems, wildlife, homes, and human lives. They can be difficult to extinguish and can cause extensive damage to the environment and surrounding communities. Firefighters and emergency response teams work together to contain and control wildfires to minimize their impact.
+ত হওয়ার আগে, ডিএনএ অনুলিপি করা হয়, যাতে ফলস্বরূপ দুটি কোষের প্রতিটি ডিএনএ সিকোয়েন্সের উত্তরাধিকারী হবে। একটি ডিএনএ অণুর একটি অংশ যা একটি একক কার্যকরী ইউনিট নির্দিষ্ট করে তাকে জিন বলা হয়; বিভিন্ন জিনের বিভিন্ন ভিত্তির বিভিন্ন ক্রম রয়েছে। কোষের মধ্যে, ডিএনএর দীর্ঘ স্ট্র্যান্ডগুলি ক্রোমোজোম নামে ঘনীভূত কাঠামো গঠন করে। জীবগুলি সমজাতীয় ক্রোমোজোমের আকারে তাদের পিতামাতার কাছ থেকে জেনেটিক উপাদান | mation, redundant with its partner strand. This structure of DNA is the physical basis for inheritance: DNA replication duplicates the genetic information by splitting the strands and using each strand as a template for synthesis of a new partner strand. Genes are arranged linearly along long chains of DNA base-pair sequences. In bacteria, each cell usually contains a single circular genophore, while eukaryotic organisms (such as plants and animals) have their DNA arranged in multiple linear chromosomes. These DNA strands are often extremely long; the largest human chromosome,
 
-### test_query602 · negative_test_query602_00001 · PARTIAL
+### test_query320 · negative_test_query320_00001 · PARTIAL
 
-Windows 192549 / 973612 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 2864 passage 11
+Windows 189070 / 823231 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 4405 passage 13
 
-Campfires, discarded cigarettes and lightning can ignite fires
+Mutations create alleles that can change phenotype
 
 Evaluation | Training
 ---|---
-আমেরিকার বনাঞ্চলে বিভিন্ন উপায়ে আগুন লাগে বছরে প্রায় এক লক্ষ বার যে কারণে পুড়ে যায় ২০ লক্ষ হেক্টর জমি। ঘণ্টায় ২০ কিলোমিটার গতিতে চলতে সক্ষম এই আগুন সামনে যা কিছু পায় পুড়িয়ে নিঃশেষ করে গাছপালা ঘরবাড়ি মানুষসহ। বজ্রপাতসহ এই আগুন লাগবার পেছনে প্রাকৃতিক কারণ মাত্র পাঁচ ভাগের একভাগ। বাকী চারভাগের জন্যে দায়ী মানুষ। অযত্নে ফেলে রাখা ক্যাম্পফায়ারের আগুন, সিগারেটের অবশিষ্টাংশ ইত্যাদি থেকে যতটা আগুন লাগে | a diminuição significativa das chuvas, o que é conhecido como período de estiagem. Neste período o solo e os vegetais ficam mais secos, propiciando de forma mais facilitada o início de um foco de incêndio que pode ser provocado pela ação humana com fogueiras mal apagadas, descarte de cigarros em locais inapropriados, queima de entulho, descuido na queima para limpeza de terrenos, quedas de balões acesos e até mesmo o descarte de papéis de bala ou garrafas de vidro no meio ambiente que podem funcionar como uma lupa. Mas o início de um incêndio ambiental também pode ser provocado por fenômenos naturais tais como com a queda de raios e combustão espontânea. Por isso é extremamente importante termos consciência em nossas atitudes para que não ocorram incêndios cuidando assim da proteção da natureza. Como se extingue um incêndio ambiental?
+, তবে এই ক্রমের বিভিন্ন রূপকে অ্যালিল বলা হয়। ডিএনএ সিকোয়েন্সগুলি মিউটেশনের মাধ্যমে পরিবর্তিত হতে পারে, নতুন অ্যালিল তৈরি করতে পারে। যদি কোনও জিনের মধ্যে একটি মিউটেশন ঘটে, তবে নতুন অ্যালিল জিনটি যে বৈশিষ্ট্যটি নিয়ন্ত্রণ করে তা প্রভাবিত করতে পারে, যা জীবের ফেনোটাইপকে পরিবর্তন করে। | Genes can acquire mutations in their sequence, leading to different variants, known as alleles, in the population. These alleles encode slightly different versions of a protein, which cause different phenotype traits. Colloquial usage of the term &quot;having a gene&quot; (e.g., &quot;good genes,&quot; &quot;hair colour gene&quot;) typically refers to having a different allele of the gene. Genes evolve due to natural selection or survival of the fittest of the alleles.
 
-### test_query602 · negative_test_query602_00001 · PARTIAL
+### test_query320 · negative_test_query320_00001 · PARTIAL
 
-Windows 192550 / 687053 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 7668 passage 12
+Windows 189067 / 535096 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12509 passage 5
 
-Campfires and discarded cigarettes can start fast-spreading fires
+Four DNA nucleotides, sequence information and duplication
 
 Evaluation | Training
 ---|---
-ম্পফায়ারের আগুন, সিগারেটের অবশিষ্টাংশ ইত্যাদি থেকে যতটা আগুন লাগে ততটা লাগে না প্রকৃতি থেকে। কিন্তু যেভাবেই হোক একবার আগুন লাগলে প্রকৃতি তাকে ইন্ধন যোগায় পাগলের মতো। ফায়ার স্টর্ম, আগুনে-সাইক্লোন, অগ্নি-টর্নেডোর রূপ নিয়ে দিকবিদিক ছড়িয়ে পড়ে তার করাল গ্রাস। ক্যালফোর্নিয়াতে সান্টা অ্যানা শুষ্ক বায়ুপ্রবাহ অগ্নি স্ফূলিঙ্গকে মাইল মাইল দূরে অনায়াসে উড়িয়ে নিয়ে যেতে পারে। অতএব কেবল রাস্তার ওপাড়ে নয়, | Assistant: A wildfire, commonly known as a wildland fire or forest fire, is an uncontrolled fire that rapidly spreads across vegetation and consumes combustible materials in a natural environment. Wildfires can occur in forests, grasslands, shrublands, and other areas with abundant vegetation. They are typically initiated by natural causes, such as lightning strikes, but can also be caused by human activities, such as campfires, discarded cigarettes, or arson. Wildfires can spread rapidly and pose a significant threat to ecosystems, wildlife, homes, and human lives. They can be difficult to extinguish and can cause extensive damage to the environment and surrounding communities. Firefighters and emergency response teams work together to contain and control wildfires to minimize their impact.
+উত্তরাধিকারী বৈশিষ্ট্যগুলি ডিএনএর মাধ্যমে এক প্রজন্ম থেকে পরবর্তী প্রজন্মে প্রেরণ করা হয় বলে জানা যায়। ডিএনএ হল একটি দীর্ঘ পলিমার যা চার ধরনের বেসকে অন্তর্ভুক্ত করে, যা বিনিময়যোগ্য। নিউক্লিক অ্যাসিড ক্রম জেনেটিক তথ্য নির্দিষ্ট করে, এটি পাঠ্যের একটি অনুচ্ছেদ বানান করে অক্ষরের একটি ক্রমের সাথে তুলনীয়। একটি কোষ মাইটোসিসের মাধ্যমে বিভক্ত হওয়ার আগে, ডিএনএ অনুলিপি করা হয়, যাতে ফলস্বরূপ দুটি কোষের প্রতিটি | chromosomes The molecular basis for genes is deoxyribonucleic acid (DNA). DNA is composed of a chain of nucleotides, of which there are four types: adenine (A), cytosine (C), guanine (G), and thymine (T). Genetic information exists in the sequence of these nucleotides, and genes exist as stretches of sequence along the DNA chain. Viruses are the only exception to this rule—sometimes viruses use the very similar molecule, RNA, instead of DNA as their genetic material. Viruses cannot reproduce without a host and are unaffected by many genetic processes, so tend not to be considered living organisms. DNA normally exists as a double-stranded molecule, coiled into the shape of a double helix. Each nucleotide in DNA preferentially pairs with its partner nucleotide on the opposite strand: A pairs with T, and C pairs with G. Thus, in its two-stranded form, each strand effectively contains all necessary information, redundant with its partner strand. This structure of DNA is the physical basis for inheritance: DNA replication duplicates the genetic information by splitting the strands
 
-### test_query602 · negative_test_query602_00002 · PARTIAL
+### test_query320 · negative_test_query320_00001 · PARTIAL
 
-Windows 192552 / 850465 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 13420 passage 17
+Windows 189069 / 628551 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 1531 passage 13
 
-Amazon slash-and-burn shifts as soils lose fertility
+Alleles vary at same inherited chromosomal locus
 
 Evaluation | Training
 ---|---
-গত তিরিশ বছরে দক্ষিণ আমেরিকার আমাজন অরণ্য, আফ্রিকার কঙ্গো বর্ষাবন এলাকা এবং ইন্দোনেশিয়ার সুমাত্রা দ্বীপের মিলিয়ন মিলিয়ন একর এলাকার বৃক্ষ ধ্বংস করে জুম এবং নিয়মিত চাষাবাদের জমি বের করা হয়েছে। উর্বরা শক্তি কম হবার কারণে কয়েক বছর পরেই আবার নতুন করে পোড়াতে হচ্ছে বন-বনানী। যে কারণেই আগুন জ্বলুক, বড় ধরনের আগুনের কিছু উটকো আচরণও আমাদের চোখে পড়ে। দাবানলে পোড়া সাইবেরিয়ার তাইগা বনের ধোঁয়া ৩ হাজার মাইল দূরে | Deforestation is the conversion of forested areas to non-forested areas. The main sources of deforestation in the Amazon are human settlement and development of the land. Prior to the early 1960s, access to the forest&#x27;s interior was highly restricted, and the forest remained basically intact. Farms established during the 1960s were based on crop cultivation and the slash and burn method. However, the colonists were unable to manage their fields and the crops because of the loss of soil fertility and weed invasion. The soils in the Amazon are productive for just a short period of time, so farmers are constantly moving to new areas and clearing more land. These farming practices led to deforestation and caused extensive environmental damage. Deforestation is considerable, and areas cleared of forest are visible to the naked eye from outer space.
+মজাতীয় ক্রোমোজোমের আকারে তাদের পিতামাতার কাছ থেকে জেনেটিক উপাদান উত্তরাধিকারসূত্রে পায়, যার মধ্যে ডিএনএ সিকোয়েন্সগুলির একটি অনন্য সংমিশ্রণ রয়েছে যা জিনগুলির জন্য কোড করে। একটি ক্রোমোজোমের মধ্যে একটি ডিএনএ ক্রমের নির্দিষ্ট অবস্থানটি একটি লোকাস হিসাবে পরিচিত। যদি কোনও নির্দিষ্ট লোকাসের ডিএনএ সিকোয়েন্স ব্যক্তিদের মধ্যে পরিবর্তিত হয়, তবে এই ক্রমের বিভিন্ন রূপকে অ্যালিল বলা হয়। ডিএনএ সিকোয়েন্সগুলি | Assistant: An allele is an alternative version of a gene that is located at the same position on a chromosome where a gene is located. Alleles represent different variations of a trait or characteristic, such as eye color or blood type. Alleles can be dominant, meaning that the trait is expressed when present in one or both copies of the gene, or recessive, meaning that the trait is only expressed when present in both copies of the gene. Each individual has two alleles for each gene, one from each parent. The combination of alleles determines the phenotype or observable characteristics of an organism. User: phenotype vs genotype
 
-### test_query602 · negative_test_query602_00004 · PARTIAL
+### test_query320 · negative_test_query320_00001 · PARTIAL
 
-Windows 192556 / 605240 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17304 passage 3
+Windows 189067 / 535089 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12509 passage 1
 
-1666 fire damaged St Paul&#x27;s; six recorded deaths
+DNA is hereditary material with four nucleotide types
 
 Evaluation | Training
 ---|---
-১৬৬৫ সনে প্লেগের ভয়াবহ আক্রমণের পরে ১৬৬৬ সনে বেকারির আগুন থেকে সূত্রপাত হয় গ্রেট ফায়ার অব লন্ডনের। প্রচণ্ড তাপে তখন সেন্ট পল ক্যাথেড্রালের ছাদের সীসা গলে রাস্তায় স্রোত নেমেছিল। আশ্চর্য ব্যাপার হল, কবুতরগুলো কিছুতেই তাদের আবাস ছেড়ে যায়নি, পালক পুড়িয়ে তারা আত্মাহুতি দিয়েছিল আগুনে। আশ্চর্যজনক হলেও, এই অগ্নিকাণ্ডে মানুষের প্রাণহানি ঘটেছে মাত্র ৬ জনের, যার ভেতর একজন হলেন ভুল করে বেকারির ওভেন খোলা রেখে | The Great Fire of London was a major conflagration that swept through the central parts of the English city of London from Sunday, 2 September to Wednesday, 5 September 1666. The fire gutted the medieval City of London inside the old Roman city wall. It threatened but did not reach the aristocratic district of Westminster, Charles II&#x27;s Palace of Whitehall, and most of the suburban slums. It consumed 13,200 houses, 87 parish churches, St Paul&#x27;s Cathedral, and most of the buildings of the City authorities. It is estimated to have destroyed the homes of 70,000 of the City&#x27;s 80,000 inhabitants. The death toll is unknown but traditionally thought to have been small, as only six verified deaths were recorded. This reasoning has recently been challenged on the grounds that the deaths of poor and middle-class people were not recorded, while the heat of the fire may have cremated many victims, leaving no recognisable remains. A melted piece of pottery on display at the Museum of London found by archaeologists in Pudding Lane, where the fire started, shows that the temperature reached 1700
+উত্তরাধিকারী বৈশিষ্ট্যগুলি ডিএনএর মাধ্যমে এক প্রজন্ম থেকে পরবর্তী প্রজন্মে প্রেরণ করা হয় বলে জানা যায়। ডিএনএ হল একটি দীর্ঘ পলিমার যা চার ধরনের বেসকে অন্তর্ভুক্ত করে, যা বিনিময়যোগ্য। নিউক্লিক অ্যাসিড ক্রম জেনেটিক তথ্য নির্দিষ্ট করে, এটি পাঠ্যের একটি অনুচ্ছেদ বানান করে অক্ষরের একটি ক্রমের সাথে তুলনীয়। একটি কোষ মাইটোসিসের মাধ্যমে বিভক্ত হওয়ার আগে, ডিএনএ অনুলিপি করা হয়, যাতে ফলস্বরূপ দুটি কোষের প্রতিটি | rait with complex causes. It has a heritability of 89% in the United States. In Nigeria, however, where people experience a more variable access to good nutrition and health care, height has a heritability of only 62%. Molecular basis for inheritance DNA and chromosomes The molecular basis for genes is deoxyribonucleic acid (DNA). DNA is composed of a chain of nucleotides, of which there are four types: adenine (A), cytosine (C), guanine (G), and
 
-### test_query602 · negative_test_query602_00004 · PARTIAL
+### test_query320 · negative_test_query320_00003 · PARTIAL
 
-Windows 192556 / 605235 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17304 passage 0
+Windows 189073 / 1099499 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 1014 passage 1
 
-London fire followed devastating plague of 1665
+Heritable epigenetic changes without changing DNA code
 
 Evaluation | Training
 ---|---
-১৬৬৫ সনে প্লেগের ভয়াবহ আক্রমণের পরে ১৬৬৬ সনে বেকারির আগুন থেকে সূত্রপাত হয় গ্রেট ফায়ার অব লন্ডনের। প্রচণ্ড তাপে তখন সেন্ট পল ক্যাথেড্রালের ছাদের সীসা গলে রাস্তায় স্রোত নেমেছিল। আশ্চর্য ব্যাপার হল, কবুতরগুলো কিছুতেই তাদের আবাস ছেড়ে যায়নি, পালক পুড়িয়ে তারা আত্মাহুতি দিয়েছিল আগুনে। আশ্চর্যজনক হলেও, এই অগ্নিকাণ্ডে মানুষের প্রাণহানি ঘটেছে মাত্র ৬ জনের, যার ভেতর একজন হলেন ভুল করে বেকারির ওভেন খোলা রেখে | field. According to the inscription, it was evidence of God&#x27;s wrath on the City of London for the sin of gluttony that the fire started at Pudding Lane and stopped at Pye Corner. The Great Plague epidemic of 1665 is believed to have killed a sixth of London&#x27;s inhabitants, or 80,000 people, and it is sometimes suggested that the fire saved lives in the long run by burning down so much unsanitary housing with their rats and their fleas which transmitted the plague, as plague epidemics
+সাম্প্রতিক অনুসন্ধানগুলি বংশগত পরিবর্তনের গুরুত্বপূর্ণ উদাহরণগুলি নিশ্চিত করেছে যা ডিএনএ অণুর সরাসরি সংস্থা দ্বারা ব্যাখ্যা করা যায় না। এই ঘটনাগুলিকে এপিজেনেটিক উত্তরাধিকার সিস্টেম হিসাবে শ্রেণীবদ্ধ করা হয় যা জিনগুলির উপর কার্যকরী বা স্বাধীনভাবে বিকশিত হয়। এপিজেনেটিক উত্তরাধিকারের মোড এবং পদ্ধতির মধ্যে গবেষণা এখনও তার বৈজ্ঞানিক শৈশবে আছে, কিন্তু গবেষণার এই ক্ষেত্রটি অনেক সাম্প্রতিক কার্যকলাপকে | The answer lies beyond both nature and nurture. Bygren&#x27;s data--along with those of many other scientists working separately over the past 20 years--have given birth to a new science called epigenetics. At its most basic, epigenetics is the study of changes in gene activity that do not involve alterations to the genetic code but still get passed down to at least one successive generation. These patterns of gene expression are governed by the cellular material--the epigenome--that sits on top of the genome, just outside it (hence the prefix epi-, which means above). It is these epigenetic &quot;marks&quot; that tell your genes to switch on or off, to speak loudly or whisper. It is through epigenetic marks that environmental factors like diet, stress and prenatal nutrition can make an imprint on genes that is passed from one generation to the next. Epigenetics brings both good news and bad. Bad news first: there&#x27;s evidence that lifestyle choices like smoking and eating too much can change the epigenetic marks atop your DNA in ways that cause the genes for obesity to express themselves too
 
-### test_query602 · negative_test_query602_00004 · PARTIAL
+### test_query320 · negative_test_query320_00005 · PARTIAL
 
-Windows 192556 / 476940 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5953 passage 4
+Windows 189076 / 566161 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14559 passage 2
 
-Fire followed plague in 1666, started in bakehouse
+Chromosome packages DNA, sister chromatids meet at centromere
 
 Evaluation | Training
 ---|---
-১৬৬৫ সনে প্লেগের ভয়াবহ আক্রমণের পরে ১৬৬৬ সনে বেকারির আগুন থেকে সূত্রপাত হয় গ্রেট ফায়ার অব লন্ডনের। প্রচণ্ড তাপে তখন সেন্ট পল ক্যাথেড্রালের ছাদের সীসা গলে রাস্তায় স্রোত নেমেছিল। আশ্চর্য ব্যাপার হল, কবুতরগুলো কিছুতেই তাদের আবাস ছেড়ে যায়নি, পালক পুড়িয়ে তারা আত্মাহুতি দিয়েছিল আগুনে। আশ্চর্যজনক হলেও, এই অগ্নিকাণ্ডে মানুষের প্রাণহানি ঘটেছে মাত্র ৬ জনের, যার ভেতর একজন হলেন ভুল করে বেকারির ওভেন খোলা রেখে | , with his family and court, fled London in July to Salisbury; Parliament met in Oxford. All attempts by London public health officials to contain the disease failed, and the plague spread rapidly. Adding to London&#x27;s woes, but marking the end of the plague, was what later became known as the Great Fire of London, which started on 2 September 1666. The fire consumed about 13,200 houses and 87 churches, including St Paul&#x27;s Cathedral. Charles and his brother James joined and directed the fire-fighting effort. The public blamed Catholic conspirators for the fire, although it had actually started in a bakehouse in Pudding Lane. Foreign and colonial policy Since 1640, Portugal had been fighting a war against Spain to restore its independence after a dynastic union of sixty years between the crowns of Spain and Portugal. Portugal had been helped by France, but in the Treaty of the Pyrenees in 1659 Portugal was abandoned by its French ally. Negotiations with Portugal for Charles&#x27;s marriage to Catherine of Braganza began during his father&#x27;s reign and upon the restoration, Queen Luísa
+ক্রমোজোম হল ডিএনএ এর প্যাকেজ আকার যেখানে ডি.এন.এ সুস্থিত অবস্থায় থাকে। মানুষের দেহে ৪৬ টি ক্রমোজোম পাওয়া যায় যার মধ্যে ৪৪ টি অটোসোম এবং বাকি ২ টি সেক্স ক্রোমোজোম।দুটি ক্রোমাটিন জালিকা মিলিত হয়ে দিসুত্রক ক্রমোজোম গঠন করে। ক্রোমোজোমের যে স্থানে দুটি ক্রোমাটিন জালিকা মিলিত হয় তাকে সেন্ট্রমিয়ার বলে। প্রায় প্রতি কোষে ক্রোমাটিন থাকে কিন্তু কিছু ব্যতিক্রম যেমন, লোহিত রক্তকণিকায় ক্রোমাটিন থাকে না। | A chromosome (from color and body) is a packaged and organized structure containing most of the DNA of a living organism. DNA is not usually found on its own, but rather is structured by being wrapped around protein complexes called nucleosomes, which consist of proteins called histones. The DNA in chromosomes serves as the source for transcription. Most eukaryotic cells have a set of chromosomes (46 in humans) with the genetic material spread among them. During most of the duration of the cell cycle, a chromosome consists of one long double-helix DNA molecule (with associated proteins). During S phase, the chromosome gets replicated, resulting in an X-shaped structure called a metaphase chromosome. Both the original and the newly copied DNA are now called chromatids. The two &quot;sister&quot; chromatids are joined together at a protein junction called a centromere (forming the X-shaped structure). Chromosomes are normally visible under a light microscope only when the cell is undergoing mitosis (cell division). Even then, the full chromosome containing both joined sister chromatids
 
-### test_query603 · negative_test_query603_00000 · PARTIAL
+### test_query320 · negative_test_query320_00005 · PARTIAL
 
-Windows 192564 / 729712 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 4835 passage 3
+Windows 189076 / 566157 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14559 passage 0
 
-Tokyo Metropolis is Japanese capital, prefecture and population center
+Humans have 44 autosomes and two sex chromosomes
 
 Evaluation | Training
 ---|---
-টোকিও বা স্থানীয় জাপানি উচ্চারণে তৌকিঔ (জাপানি ভাষায়: 東京 তৌক্যৌ) পূর্ব এশিয়ার প্রশান্ত মহাসাগরীয় দ্বীপরাষ্ট্র জাপানের বৃহত্তম শহর ও রাজধানী। সরকারীভাবে এটি তৌকিঔ-তো (東京都) অর্থাৎ টোকিও মহানগরী নামে পরিচিত। এটিকে জাপানের ৪৭টি জেলার একটি হিসেবে গণ্য করা হয়। টোকিও বিশ্বের সবচেয়ে ঘনবসতিপূর্ণ শহরগুলির একটি। এর আয়তন প্রায় ২৪০ বর্গকিলোমিটার। মূল শহরে প্রায় ৯০ লক্ষ লোকের বাস। বৃহত্তর টোকিও মহানগর এলাকাতে | Tokyo (] , ), officially Tokyo Metropolis, is the capital of Japan and one of its 47 prefectures. The Greater Tokyo Area is the most populous metropolitan area in the world. It is the seat of the Emperor of Japan and the Japanese government. Tokyo is in the Kantō region on the southeastern side of the main island Honshu and includes the Izu Islands and Ogasawara Islands. Formerly known as Edo, it has been the de facto seat of government since 1603 when Shogun Tokugawa Ieyasu made the city his headquarters. It officially became the capital after Emperor Meiji moved his seat to the city from the old capital of Kyoto in 1868; at that time Edo was renamed Tokyo. Tokyo Metropolis was formed in 1943 from the merger of the former and the .
+ক্রমোজোম হল ডিএনএ এর প্যাকেজ আকার যেখানে ডি.এন.এ সুস্থিত অবস্থায় থাকে। মানুষের দেহে ৪৬ টি ক্রমোজোম পাওয়া যায় যার মধ্যে ৪৪ টি অটোসোম এবং বাকি ২ টি সেক্স ক্রোমোজোম।দুটি ক্রোমাটিন জালিকা মিলিত হয়ে দিসুত্রক ক্রমোজোম গঠন করে। ক্রোমোজোমের যে স্থানে দুটি ক্রোমাটিন জালিকা মিলিত হয় তাকে সেন্ট্রমিয়ার বলে। প্রায় প্রতি কোষে ক্রোমাটিন থাকে কিন্তু কিছু ব্যতিক্রম যেমন, লোহিত রক্তকণিকায় ক্রোমাটিন থাকে না। | osomes in humans can be divided into two types: autosomes (body chromosome(s)) and allosome (sex chromosome(s)). Certain genetic traits are linked to a person&#x27;s sex and are passed on through the sex chromosomes. The autosomes contain the rest of the genetic hereditary information. All act in the same way during cell division. Human cells have 23 pairs of chromosomes (22 pairs of autosomes and one pair of sex chromosomes), giving a total of 46 per cell. In addition to these, human cells have many hundreds of copies of the mitochondrial genome. Sequencing of the human genome has provided a great deal of information about each of the chromosomes. Below is a table compiling statistics for the chromosomes, based on the Sanger Institute&#x27;s human genome information in the Vertebrate Genome Annotation (VEGA) database. Number of genes is an estimate, as it is in part based on gene predictions. Total chromosome length is an estimate as well, based on the estimated size of unsequenced heterochromatin regions. Number in various organisms In eukaryotes These tables give the total number of
 
-### test_query603 · negative_test_query603_00000 · PARTIAL
+### test_query320 · negative_test_query320_00005 · PARTIAL
 
-Windows 192565 / 695228 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 755 passage 0
+Windows 189076 / 566158 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14559 passage 0
 
-Greater Tokyo is world&#x27;s most populous metropolitan area
+46 human chromosomes include two sex chromosomes
 
 Evaluation | Training
 ---|---
-ার। মূল শহরে প্রায় ৯০ লক্ষ লোকের বাস। বৃহত্তর টোকিও মহানগর এলাকাতে প্রায় ১ কোটি ৩০ লক্ষ লোকের বাস, যা জাপানের মোট জনসংখ্যার এক দশমাংশ; এটি বিশ্বের সবচেয়ে জনবহুল বৃহত্তর মহানগর এলাকা। টোকিও থেকে বন্দরনগরী ইয়োকোহামা পর্যন্ত অঞ্চলটি অবিচ্ছিন্নভাবে জন-অধ্যুষিত বলে কিছু বিশেষজ্ঞ টোকিও-ইয়োকোহামাকে একটিমাত্র মহানগর এলাকা হিসেবে গণ্য করেন, যার জনসংখ্যা প্রায় ৩ কোটি ৮০ লক্ষ। | The Greater Tokyo Area is the most populous metropolitan area in the world, consisting of the Kantō region of Japan, including the Tokyo Metropolis, as well as the prefecture of Yamanashi. In Japanese, it is referred to by various terms, one of the most common being National Capital Region (首都圏 , Shuto-ken ) .
+ক্রমোজোম হল ডিএনএ এর প্যাকেজ আকার যেখানে ডি.এন.এ সুস্থিত অবস্থায় থাকে। মানুষের দেহে ৪৬ টি ক্রমোজোম পাওয়া যায় যার মধ্যে ৪৪ টি অটোসোম এবং বাকি ২ টি সেক্স ক্রোমোজোম।দুটি ক্রোমাটিন জালিকা মিলিত হয়ে দিসুত্রক ক্রমোজোম গঠন করে। ক্রোমোজোমের যে স্থানে দুটি ক্রোমাটিন জালিকা মিলিত হয় তাকে সেন্ট্রমিয়ার বলে। প্রায় প্রতি কোষে ক্রোমাটিন থাকে কিন্তু কিছু ব্যতিক্রম যেমন, লোহিত রক্তকণিকায় ক্রোমাটিন থাকে না। | th is an estimate as well, based on the estimated size of unsequenced heterochromatin regions. Number in various organisms In eukaryotes These tables give the total number of chromosomes (including sex chromosomes) in a cell nucleus. For example, human cells are diploid and have 22 different types of autosome, each present as two copies, and two sex chromosomes. This gives 46 chromosomes in total. Other organisms have more than two copies of their chromosome types, such as bread wheat, which is hexaploid and has six copies of seven different chromosome types
 
-### test_query603 · negative_test_query603_00000 · PARTIAL
+### test_query320 · negative_test_query320_00006 · PARTIAL
 
-Windows 192564 / 458186 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4824 passage 0
+Windows 189078 / 839066 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 695 passage 3
 
-Japan is Pacific island nation; Tokyo capital with nine million
+DNA base pairing and purine-pyrimidine classes
 
 Evaluation | Training
 ---|---
-টোকিও বা স্থানীয় জাপানি উচ্চারণে তৌকিঔ (জাপানি ভাষায়: 東京 তৌক্যৌ) পূর্ব এশিয়ার প্রশান্ত মহাসাগরীয় দ্বীপরাষ্ট্র জাপানের বৃহত্তম শহর ও রাজধানী। সরকারীভাবে এটি তৌকিঔ-তো (東京都) অর্থাৎ টোকিও মহানগরী নামে পরিচিত। এটিকে জাপানের ৪৭টি জেলার একটি হিসেবে গণ্য করা হয়। টোকিও বিশ্বের সবচেয়ে ঘনবসতিপূর্ণ শহরগুলির একটি। এর আয়তন প্রায় ২৪০ বর্গকিলোমিটার। মূল শহরে প্রায় ৯০ লক্ষ লোকের বাস। বৃহত্তর টোকিও মহানগর এলাকাতে | Japan ( Nippon or Nihon; formally &#x27; or Nihon-koku, &quot;State of Japan&quot;) is an island country in East Asia. Located in the Pacific Ocean, it lies to the east of the Sea of Japan, the East China Sea, China, Korea and Russia, stretching from the Sea of Okhotsk in the north to the East China Sea and Taiwan in the south. The kanji that make up Japan&#x27;s name mean &quot;sun origin&quot;, and it is often called the &quot;Land of the Rising Sun&quot;. Japan is a stratovolcanic archipelago of 6,852 islands. The four largest are Honshu, Hokkaido, Kyushu and Shikoku, which make up about ninety-seven percent of Japan&#x27;s land area. The country is divided into 47 prefectures in eight regions. The population of 126 million is the world&#x27;s tenth largest. Japanese people make up 98.5% of Japan&#x27;s total population. Approximately 9.1 million people live in the core city of Tokyo, the capital city of Japan, which is the sixth largest city proper in the OECD and the fourth leading global city in the world. The Greater Tokyo Area, which includes Tokyo and several surrounding
+সুত্রক ৩&#x27;-৫&#x27; এবং অন্যটি ৫&#x27;-৩&#x27; পর্যন্ত বিস্তৃত। এতে পাঁচ কার্বন বিশিষ্ট শর্করা,নাইট্রোজেন গ্যাস, ও অজৈব ফসফেট দ্বারা গঠিত। নাইট্রোজেন বেস ২ প্রকার, পিউরিন ও পাইরিমিডিন। এডিনিন(A) ও গুয়ানিন(G) বেস হল পিউরিন থায়মিন(T) ও সাইটোসিন(C) হল পাইরিমিডিন। একটি সুত্রের এডিনিন অন্য সুত্রের থাইমিন এর সাথে ২ টি হাইড্রোজেন বন্ড দ্বারা যুক্ত এবং একটি সুত্রের গুয়ানিন অন্য সুত্রের সাইটোসিনের সাথে ৩ টি হাইড্রোজেন বন্ড দ্বারা যুক্ত।১৯৫৩ | In the biological sciences, nitrogenous bases are increasingly termed nucleobases because of their role in nucleic acids - their flat shape is particularly important when considering their roles as the building blocks of DNA and RNA. A set of five nitrogenous bases is used in the construction of nucleotides, which in turn build up nucleic acids like DNA and RNA. These nitrogenous bases are adenine (A), uracil (U), guanine (G), thymine (T), and cytosine (C). The nitrogenous bases form hydrogen bonds between opposing DNA strands to form the rungs of the ``twisted ladder &#x27;&#x27;or double helix of DNA or a biological catalyst that is found in the nucleotides. Adenine is always paired with thymine, and guanine is always paired with cytosine. These are known as base pairs. Uracil is only present in RNA, replacing thymine. Pyrimidines include thymine, cytosine, and uracil. They have a single ring structure. Purines include adenine and guanine. They have a double ring structure.
 
-### test_query603 · negative_test_query603_00001 · DIFFERENT
+### test_query320 · negative_test_query320_00006 · PARTIAL
 
-Windows 192567 / 1491989 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5076 passage 1
+Windows 189078 / 817158 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 2420 passage 15
 
-Okidaitō climate differs from Tokyo
+Phosphate, five-carbon sugar and four DNA bases
 
 Evaluation | Training
 ---|---
-ে। টোকিওর জলবায়ু আর্দ্র উপক্রান্তীয় ধরনের। এখানে গ্রীষ্মকালগুলি উষ্ম ও আর্দ্র এবং শীতকালগুলি মৃদু হয়। গ্রীষ্ম ও শরতের শুরুতে বৃষ্টিপাত হয়। সেপ্টেম্বর ও অক্টোবর মাসে সাধারণত দুই-তিনটি তাইফুন ঘূর্ণিঝড় হয়। | Okidaitō has a humid subtropical climate (Köppen climate classification Cfa) with very warm summers and mild winters. Precipitation is significant throughout the year; the wettest month is June and the driest month is February. The island is subject to frequent typhoons.
+সুত্রক ৩&#x27;-৫&#x27; এবং অন্যটি ৫&#x27;-৩&#x27; পর্যন্ত বিস্তৃত। এতে পাঁচ কার্বন বিশিষ্ট শর্করা,নাইট্রোজেন গ্যাস, ও অজৈব ফসফেট দ্বারা গঠিত। নাইট্রোজেন বেস ২ প্রকার, পিউরিন ও পাইরিমিডিন। এডিনিন(A) ও গুয়ানিন(G) বেস হল পিউরিন থায়মিন(T) ও সাইটোসিন(C) হল পাইরিমিডিন। একটি সুত্রের এডিনিন অন্য সুত্রের থাইমিন এর সাথে ২ টি হাইড্রোজেন বন্ড দ্বারা যুক্ত এবং একটি সুত্রের গুয়ানিন অন্য সুত্রের সাইটোসিনের সাথে ৩ টি হাইড্রোজেন বন্ড দ্বারা যুক্ত।১৯৫৩ | The vast majority of living organisms encode their genes in long strands of DNA (deoxyribonucleic acid). DNA consists of a chain made from four types of nucleotide subunits, each composed of: a five-carbon sugar (2&#x27;-deoxyribose), a phosphate group, and one of the four bases adenine, cytosine, guanine, and thymine.:2.1
 
-### test_query603 · negative_test_query603_00002 · PARTIAL
+### test_query320 · negative_test_query320_00006 · PARTIAL
 
-Windows 192568 / 531363 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12280 passage 0
+Windows 189077 / 817158 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 2420 passage 15
 
-Edo grew from fishing village and became shogunate capital
+Deoxyribonucleic acid widespread, contains five-carbon sugar
 
 Evaluation | Training
 ---|---
-টোকিও এখন যেখানে অবস্থিত, সেখানে প্রাচীন যুগ থেকেই জনবসতি ছিল। বহু শতাব্দী ধরেই এখানে মৎস্যশিকারীদের একটি ক্ষুদ্র গ্রাম বিদ্যমান ছিল, যার নাম ছিল এদো। জাপানের ইতিহাসের তোকুগাওয়া শোগুনাতে শাসনামলে (১৬০৩-১৮৬৭) এদো গ্রামটি শহরে পরিণত হয় এবং শেষ পর্যন্ত শোগুনদের রাজধানী হয়ে যায়। তবে জাপান সম্রাটের পরিবার তখনও প্রাচীন সাম্রাজ্যিক রাজধানী কিয়োটো বা কিঔতো শহরেই বাস করতেন। ১৮৬৮ সালে মেইজি পুনঃপ্রতিষ্ঠার সময় | , also romanized as Yedo or Yeddo, is the former name of Tokyo. It was the seat of power for the Tokugawa shogunate, which ruled Japan from 1603 to 1868. During this period, it grew to become one of the largest cities in the world and home to an urban culture centered on the notion of a &quot;floating world&quot;.Sansom, George. A History of Japan: 1615–1867, p. 114. History From the establishment of the Tokugawa bakufu headquarters at Edo, the town became the de facto capital and center of political power, although Kyoto remained the formal capital of the country. Edo grew from what had been a small, little-known fishing village in 1457 into the largest metropolis in the world with an estimated population of 1,000,000 by 1721. Edo was repeatedly devastated by fires, with the Great Fire of Meireki in 1657 being the most disastrous. An estimated 100,000 people died in the fire. During the Edo period, there were about 100 fires mostly begun by accident and often quickly escalating and spreading through neighborhoods of wooden machiya which were heated with
+ডিএনএ (DNA) হল ডিওক্সিরাইবো নিউক্লিক এসিড (Deoxyribo Nucleic Acid).প্রায় সকল প্রাণী,উদ্ভিদ,প্রোক্যারিওটে ডি.এন.এ পাওয়া যায়। ইউক্যারিওট এ ডিএনএ সাধারণত নিওক্লিয়াসে পাওয়া যায় ( কিছু ডি.এন.এ মাইটকন্ডিয়া এবং ক্লোরোপ্লাস্টে পাওয়া যায়)। এটি সাধারণত দ্বিসুত্রক পলিনিউক্লিওটাইড এর সর্পিলাকার গঠন।এর একটি সুত্র অন্যটির বিপরীত ও পরিপূরক।এর একটি সুত্রক ৩&#x27;-৫&#x27; এবং অন্যটি ৫&#x27;-৩&#x27; পর্যন্ত বিস্তৃত। এতে পাঁচ কার্বন বিশিষ্ট | The vast majority of living organisms encode their genes in long strands of DNA (deoxyribonucleic acid). DNA consists of a chain made from four types of nucleotide subunits, each composed of: a five-carbon sugar (2&#x27;-deoxyribose), a phosphate group, and one of the four bases adenine, cytosine, guanine, and thymine.:2.1
 
-### test_query603 · negative_test_query603_00002 · PARTIAL
+### test_query320 · negative_test_query320_00006 · PARTIAL
 
-Windows 192569 / 531364 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12280 passage 1
+Windows 189077 / 429027 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 1795 passage 13
 
-Shogunate ended in 1868, Edo renamed eastern capital
+Eukaryotic DNA mainly nuclear, also mitochondria and chloroplasts
 
 Evaluation | Training
 ---|---
-়োটো বা কিঔতো শহরেই বাস করতেন। ১৮৬৮ সালে মেইজি পুনঃপ্রতিষ্ঠার সময় কিয়োটো শহর থেকে দেশ শাসনকারী তোকুগাওয়া রাজবংশ (১৬০৩-১৮৬৭) ক্ষমতাচ্যুত হয়, শোগুনাতের পতন ঘটে এবং সাম্রাজ্যের রাজধানীকে এদোতে সরিয়ে নেওয়া হয়। ঐ বছরেই শহরটির আদি নাম “এদো” থেকে বদলে টোকিও রাখা হয়। “টোকিও” শব্দের অর্থ “পূর্বদিকের রাজধানী”। টোকিওতে নাম বদল হবার আগেই ১৭শ শতক থেকেই এদো জাপানের বৃহত্তম শহর ছিল। ১৯শ শতকের শেষে এসে শহরটির | the most disastrous. An estimated 100,000 people died in the fire. During the Edo period, there were about 100 fires mostly begun by accident and often quickly escalating and spreading through neighborhoods of wooden machiya which were heated with charcoal fires. Between 1600 and 1945, Edo/Tokyo was leveled every 25–50 years or so by fire, earthquakes, or war. In 1868, when the shogunate came to an end, the city was renamed Tokyo (&quot;eastern capital&quot;). The emperor moved his residence to Tokyo, making the city the formal capital of Japan: &#42; Keiō 4: On the 17th day of the 7th month (September 3, 1868), Edo was renamed Tokyo. &#42; Keiō 4: On the 27th day of the 8th month (October 12, 1868), Emperor Meiji was crowned in the Shishin-den in Kyoto. &#42; Keiō 4: On the eighth day of the ninth month (October 23, 1868), the nengō was formally changed from Keiō to Meiji and a general amnesty was granted. &#42; Meiji 2: On the 23rd day of the 10th month (1868), the emperor went to Tokyo and Edo castle became an imperial palace. Magistrate Ishimaru Sadatsuga was the magistrate of Edo in
+ডিএনএ (DNA) হল ডিওক্সিরাইবো নিউক্লিক এসিড (Deoxyribo Nucleic Acid).প্রায় সকল প্রাণী,উদ্ভিদ,প্রোক্যারিওটে ডি.এন.এ পাওয়া যায়। ইউক্যারিওট এ ডিএনএ সাধারণত নিওক্লিয়াসে পাওয়া যায় ( কিছু ডি.এন.এ মাইটকন্ডিয়া এবং ক্লোরোপ্লাস্টে পাওয়া যায়)। এটি সাধারণত দ্বিসুত্রক পলিনিউক্লিওটাইড এর সর্পিলাকার গঠন।এর একটি সুত্র অন্যটির বিপরীত ও পরিপূরক।এর একটি সুত্রক ৩&#x27;-৫&#x27; এবং অন্যটি ৫&#x27;-৩&#x27; পর্যন্ত বিস্তৃত। এতে পাঁচ কার্বন বিশিষ্ট | Mitochondrial DNA (mtDNA or mDNA) is the DNA located in mitochondria, cellular organelles within eukaryotic cells that convert chemical energy from food into a form that cells can use, adenosine triphosphate (ATP). Mitochondrial DNA is only a small portion of the DNA in a eukaryotic cell; most of the DNA can be found in the cell nucleus and, in plants and algae, also in plastids such as chloroplasts.
 
-### test_query603 · negative_test_query603_00002 · PARTIAL
+### test_query320 · negative_test_query320_00007 · PARTIAL
 
-Windows 192570 / 729712 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 4835 passage 3
+Windows 189080 / 535112 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12509 passage 15
 
-Tokyo Metropolis formed by 1943 merger
+Separated strands template new strands in semiconservative replication
 
 Evaluation | Training
 ---|---
-১৭শ শতক থেকেই এদো জাপানের বৃহত্তম শহর ছিল। ১৯শ শতকের শেষে এসে শহরটির জনসংখ্যা ১০ লক্ষ ছাড়িয়ে যায়। ১৯৪৩ সালে প্রাক্তন তৌকিঔ-ফু (東京府) অর্থাৎ টোকিও জেলা এবং তৌকিঔ-শি (東京市) অর্থাৎ টোকিও শহর - এই দুইটিকে একত্রিত করে তৌকিঔ-তো (東京都) অর্থাৎ টোকিও মহানগরী গঠন করা হয়। টোকিও তাই শহর ও জেলার মাঝামাঝি একটি বিশেষ প্রশাসনিক বিভাগ। টোকিও মহানগর সরকার মূল টোকিও শহরের ২৩টি বিশেষ এলাকা, এদের পশ্চিমে অবস্থিত ৩০টি পৌরসভা এবং টোকিও | Tokyo (] , ), officially Tokyo Metropolis, is the capital of Japan and one of its 47 prefectures. The Greater Tokyo Area is the most populous metropolitan area in the world. It is the seat of the Emperor of Japan and the Japanese government. Tokyo is in the Kantō region on the southeastern side of the main island Honshu and includes the Izu Islands and Ogasawara Islands. Formerly known as Edo, it has been the de facto seat of government since 1603 when Shogun Tokugawa Ieyasu made the city his headquarters. It officially became the capital after Emperor Meiji moved his seat to the city from the old capital of Kyoto in 1868; at that time Edo was renamed Tokyo. Tokyo Metropolis was formed in 1943 from the merger of the former and the .
+এই প্রক্রিয়ায় একটি DNA অণু থেকে আর একটি নতুন DNA অণু তৈরি হয়। DNA অর্ধ-রক্ষণশীল পদ্ধতিতে অনুলিপিত হয়। মাতৃ DNA এর একটি সুত্রে সাথে নতুন একটি সুত্র যুক্ত হয়ে নতুন দ্বি-সুত্রক DNA তৈরি হয় বলে একে অর্ধ-রক্ষণশীল বলে। এই পদ্ধতিতে DNA সূত্র দুটির হাইড্রোজেন বন্ধন ভেঙ্গে গিয়ে আলাদা হয় এবং তাদের পরিপূরক সূত্র তৈরি হয়। ১৯৫৬ সালে ওয়াটসন ও ক্রিক এ ধরনের ডি.এন.এ অনুলিপন পদ্ধতি বর্ণনা করেন। | like a corkscrew). Their double-helix model had two strands of DNA with the nucleotides pointing inward, each matching a complementary nucleotide on the other strand to form what looks like rungs on a twisted ladder. This structure showed that genetic information exists in the sequence of nucleotides on each strand of DNA. The structure also suggested a simple method for replication: if the strands are separated, new partner strands can be reconstructed for each based on the sequence of the old strand. This property is what gives DNA its semi-conservative nature where one
 
-### test_query603 · negative_test_query603_00002 · PARTIAL
+### test_query321 · negative_test_query321_00000 · PARTIAL
 
-Windows 192569 / 531363 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12280 passage 0
+Windows 189081 / 743460 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6574 passage 8
 
-Edo became Tokyo, shogunate ended, and Kyoto once capital
+Ficus carica fruit cultivation and southwest Asian origin
 
 Evaluation | Training
 ---|---
-়োটো বা কিঔতো শহরেই বাস করতেন। ১৮৬৮ সালে মেইজি পুনঃপ্রতিষ্ঠার সময় কিয়োটো শহর থেকে দেশ শাসনকারী তোকুগাওয়া রাজবংশ (১৬০৩-১৮৬৭) ক্ষমতাচ্যুত হয়, শোগুনাতের পতন ঘটে এবং সাম্রাজ্যের রাজধানীকে এদোতে সরিয়ে নেওয়া হয়। ঐ বছরেই শহরটির আদি নাম “এদো” থেকে বদলে টোকিও রাখা হয়। “টোকিও” শব্দের অর্থ “পূর্বদিকের রাজধানী”। টোকিওতে নাম বদল হবার আগেই ১৭শ শতক থেকেই এদো জাপানের বৃহত্তম শহর ছিল। ১৯শ শতকের শেষে এসে শহরটির | , also romanized as Yedo or Yeddo, is the former name of Tokyo. It was the seat of power for the Tokugawa shogunate, which ruled Japan from 1603 to 1868. During this period, it grew to become one of the largest cities in the world and home to an urban culture centered on the notion of a &quot;floating world&quot;.Sansom, George. A History of Japan: 1615–1867, p. 114. History From the establishment of the Tokugawa bakufu headquarters at Edo, the town became the de facto capital and center of political power, although Kyoto remained the formal capital of the country. Edo grew from what had been a small, little-known fishing village in 1457 into the largest metropolis in the world with an estimated population of 1,000,000 by 1721. Edo was repeatedly devastated by fires, with the Great Fire of Meireki in 1657 being the most disastrous. An estimated 100,000 people died in the fire. During the Edo period, there were about 100 fires mostly begun by accident and often quickly escalating and spreading through neighborhoods of wooden machiya which were heated with
+মধ্যপ্রাচ্যে যে ডুমুর (আঞ্জির) পাওয়া যায় (Ficus carica) তার ফল বড় আকারের; এটি জনপ্রিয় ফল হিসেবে খাওয়া হয়। বাণিজ্যিকভাবে এর চাষ হয়ে থাকে আফগানিস্তান থেকে পর্তুগাল পর্যন্ত। এর আরবি নাম &#x27;ত্বীন&#x27;; হিন্দি, উর্দু, ফার্সি ও মারাঠি ভাষায় একে &#x27;আঞ্জির&#x27; বলা হয়। এই গাছ ৬ মিটার পর্যন্ত লম্বা হয়। এর আদি নিবাস মধ্যপ্রাচ্য। | is a genus of about 850 species of woody trees, shrubs, vines, epiphytes and hemiepiphytes in the family Moraceae. Collectively known as fig trees or figs, they are native throughout the tropics with a few species extending into the semi-warm temperate zone. The common fig (&quot;F. carica&quot;) is a temperate species native to southwest Asia and the Mediterranean region (from Afghanistan to Portugal), which has been widely cultivated from ancient times for its fruit, also referred to as figs. The fruit of most other species are also edible though they are usually of only local economic importance or eaten as bushfood. However, they are extremely important food resources for wildlife. Figs are also of considerable cultural importance throughout the tropics, both as objects of worship and for their many practical uses.

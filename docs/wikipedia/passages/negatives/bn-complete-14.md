@@ -2,1502 +2,1502 @@
 
 [Review summary](README.md)
 
-### test_query652 · negative_test_query652_00003 · PARTIAL
+### test_query342 · negative_test_query342_00004 · SAME
 
-Windows 193175 / 773589 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 10578 passage 1
+Windows 189357 / 1493852 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 5329 passage 9
 
-Bound cyanide makes ferrocyanide comparatively low toxicity
+Sum of corresponding row and column products
 
 Evaluation | Training
 ---|---
-ায়ানাইড ও প্রুশীয় নীল। কেন্দ্রীয় আয়রন পরমাণুর সঙ্গে সায়ানাইড আয়ন দৃঢ়ভাবে যুক্ত থাকে বলে এগুলো তেমন বিষাক্ত নয়। ১৭০৬ সালে এক পরীক্ষায় কার্বন, নাইট্রোজেন এবং আয়রনযুক্ত যৌগ দুর্ঘটনাবশত মিশ্রিত করার ফলে উৎপন্ন প্রুশীয় নীলের ব্যবহার আজও প্রচলিত। | Sodium ferrocyanide is the sodium salt of the coordination compound of formula [Fe(CN)]. In its hydrous form, NaFe(CN)·10HO (sodium ferrocyanide decahydrate), it is sometimes known as yellow prussiate of soda. It is a yellow crystalline solid that is soluble in water and insoluble in alcohol. The yellow color is the color of ferrocyanide anion. Despite the presence of the cyanide ligands, sodium ferrocyanide has low toxicity (acceptable daily intake 0–0.025 mg/kg body weight). The ferrocyanides are less toxic than many salts of cyanide, because they tend not to release free cyanide. However, like all ferrocyanide salt solutions, addition of an acid can result in the production of hydrogen cyanide gas, which is toxic.
+১ম ম্যাট্রিক্সের ১ম সারির ভুক্তিসমূহ দিয়ে ২য় ম্যাট্রিক্সের ১ম কলামের অনুরুপ ভুক্তিসমূহকে গুণ করতে হবে এবং গুণফলগুলোকে সমষ্টিবদ্ধ আকারে লিখতে হবে। গুণফলগুলোর সমষ্টি হলো AB ম্যাট্রিক্সের ১ম সারির ১ম ভুক্তি। | That is, the entry of the product is obtained by multiplying term-by-term the entries of the th row of and the th column of , and summing these products. In other words, is the dot product of the th row of and the th column of .
 
-### test_query652 · negative_test_query652_00005 · PARTIAL
+### test_query342 · negative_test_query342_00007 · PARTIAL
 
-Windows 193177 / 513825 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9816 passage 9
+Windows 189360 / 1493849 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 5329 passage 5
 
-Both describe catalytic production of the same compound
+Inner dimensions match, product retains outer dimensions
 
 Evaluation | Training
 ---|---
-প্লাটিনাম প্রভাবক ও অক্সিজেনের উপস্থিতিতে মিথেন ও অ্যামোনিয়া বিক্রিয়া করে সায়ানাইড গ্যাস উৎপন্ন করে: | The BMA process or Degussa process is a chemical process developed by the German chemical company Degussa for the production of hydrogen cyanide from methane and ammonia in presence of a platinum catalyst. Hydrogen cyanide is used in the chemical industry for the production of intermediate chemicals like acrylonitrile, methyl methacrylate, and adiponitrile.
+যদি A(m×n) একটি m সংখ্যাক সারি এবং n সংখ্যাক কলাম বিশিষ্ট ম্যাট্রিক্স হয় এবং B(p×q) একটি p সংখ্যাক সারি এবং q সংখ্যাক কলাম বিশিষ্ট ম্যাট্রিক্স হয় তাহলে A এবং B ম্যাট্রিক্সটি গুনন যোগ্য হবে যদি যদি n=p হয় এবং গুনের পর ম্যাট্রিক্স AB পাওয়া গেলে এতে m সংখ্যাক সারি এবং q সংখ্যাক কলাম থাকবে। অর্থাৎ দুটি ম্যাট্রিক্সের গুনফল ম্যাট্রিক্সের সারি সংখ্যা হবে প্রথম ম্যাট্রিক্সের সারি সংখ্যার সমান এবং গুনফল ম্যট্রিক্সের কলাম সংখ্যা | In mathematics, particularly in linear algebra, matrix multiplication is a binary operation that produces a matrix from two matrices. For matrix multiplication, the number of columns in the first matrix must be equal to the number of rows in the second matrix. The resulting matrix, known as the matrix product, has the number of rows of the first and the number of columns of the second matrix. The product of matrices and is denoted as .
 
-### test_query653 · negative_test_query653_00006 · PARTIAL
+### test_query342 · negative_test_query342_00007 · PARTIAL
 
-Windows 193186 / 391946 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 1041 passage 0
+Windows 189361 / 1493849 · Qwen rank 2 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 5329 passage 5
 
-2022 Winter Olympic location and date range match
+Product retains first matrix rows and second columns
 
 Evaluation | Training
 ---|---
-৪ - ২০ ফেব্রুয়ারি- ২০২২ শীতকালীন অলিম্পিক চীনের বেইজিং-এ অনুষ্ঠিত হয়। এটি গ্রীষ্মকালীন অলিম্পিক এবং শীতকালীন উভয় অলিম্পিক আয়োজকারী প্রথম শহর। | The 2022 Winter Olympics, officially known as the XXIV Olympic Winter Games (French: Les XXIV Jeux olympiques d&#x27;hiver; Chinese: 第二十四届冬季奥林匹克运动会; pinyin: Dì Èrshísì Jiè Dōngjì Àolínpǐkè Yùndònghuì), and commonly known as Beijing 2022, is an international winter multi-sport event that will take place in Beijing and towns in the neighboring Hebei province, People&#x27;s Republic of China, from 4 to 20 February 2022.
+্যাট্রিক্সের সারি সংখ্যার সমান এবং গুনফল ম্যট্রিক্সের কলাম সংখ্যা হবে দ্বিতীয় ম্যাট্রিক্সের কলাম সংখ্যার সমান। AB ম্যাট্রিক্সের আকার হবে (m×q) অর্থাৎ এতে m সংখ্যাক সারি এবং q সংখ্যাক কলাম থাকবে। | In mathematics, particularly in linear algebra, matrix multiplication is a binary operation that produces a matrix from two matrices. For matrix multiplication, the number of columns in the first matrix must be equal to the number of rows in the second matrix. The resulting matrix, known as the matrix product, has the number of rows of the first and the number of columns of the second matrix. The product of matrices and is denoted as .
 
-### test_query653 · negative_test_query653_00006 · PARTIAL
+### test_query343 · negative_test_query343_00002 · PARTIAL
 
-Windows 193186 / 388100 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 368 passage 0
+Windows 189364 / 986338 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3588 passage 7
 
-Beijing hosted Winter Olympics on February 4–20 2022
+Extra body weight loads joints and accelerates degeneration
 
 Evaluation | Training
 ---|---
-৪ - ২০ ফেব্রুয়ারি- ২০২২ শীতকালীন অলিম্পিক চীনের বেইজিং-এ অনুষ্ঠিত হয়। এটি গ্রীষ্মকালীন অলিম্পিক এবং শীতকালীন উভয় অলিম্পিক আয়োজকারী প্রথম শহর। | The 2022 Winter Olympics, officially known as the XXIV Olympic Winter Games (French: Les XXIV Jeux olympiques d&#x27;hiver; Chinese: 第二十四届冬季奥林匹克运动会; pinyin: Dì Èrshísì Jiè Dōngjì Àolínpǐkè Yùndònghuì), and commonly known as Beijing 2022, is an international winter multi-sport event that is scheduled to take place from 4 to 20 February 2022, in Beijing and towns in the neighboring Hebei province, People&#x27;s Republic of China.
+অতিরিক্ত ওজনঃ অস্থিসন্ধি ক্ষয় খানিকটা শরীরের বাড়তি ওজনের সম্পর্কিত। অতিরিক্ত ওজন জয়েন্টগুলোর উপর অতিরিক্ত চাপ স্থাপন করে। তাই স্থূলকায় ব্যক্তিরা সাধারনত বাতরোগে বেশি ভুগে থাকেন। | wana aktywność, ponieważ wzmacnia ona mięśnie, stabilizuje stawy i wspomaga odżywianie chrząstki. Masa ciała Dodatkowy ciężar może zwiększać nacisk na stawy i często przyspiesza proces zwyrodnienia chrząstki, powodując chorobę zwyrodnieniową stawów. Utrzymanie prawidłowej masy ciała jest podstawowym sposobem na zmniejszenie ryzyka wystąpienia choroby zwyrodnieniowej stawów. Wiek
 
-### test_query654 · negative_test_query654_00001 · PARTIAL
+### test_query343 · negative_test_query343_00002 · DIFFERENT
 
-Windows 193189 / 539465 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12779 passage 15
+Windows 189364 / 1289414 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 5050 passage 11
 
-Chinese-bred ornamental goldfish descends from Prussian carp
+Obesity linked to osteoarthritis amid BMI advice
 
 Evaluation | Training
 ---|---
-গোল্ডফিশ কার্প পরিবারের অপেক্ষাকৃত ছোট সদস্য (এতে প্রুশিয়ান কার্প এবং ক্রুশিয়ান কার্পও রয়েছে )। গোল্ডফিশ পূর্ব এশিয়ার স্থানীয় মাছ। এক হাজার বছর আগে প্রাচীন চীনতে প্রথম প্রথমবারের মতো এই মাছ বেছে নেওয়া হয়েছিল এবং এর পরে বিভিন্ন স্বতন্ত্র জাতের বিকাশ হয়েছে। গোল্ডফিশের জাত আকার, দেহের আকৃতি এবং রঙে বিভিন্নভাবে পরিবর্তিত হয় (সাদা, হলুদ, কমলা, লাল, বাদামী এবং কালো রঙের বিভিন্ন সমন্বযয়ে পরিচিত)। | prinids have become important in the aquarium and fishpond hobbies, most famously the goldfish, which was bred in China from the Prussian carp (Carassius (auratus) gibelio). First imported into Europe around 1728, it was much fancied by Chinese nobility as early as 1150AD and after it arrived there in 1502, also in Japan. In the latter country, from the 18th century onwards, the common carp was bred into the ornamental variety known as koi – or more accurately nishiki
+অতিরিক্ত ওজনঃ অস্থিসন্ধি ক্ষয় খানিকটা শরীরের বাড়তি ওজনের সম্পর্কিত। অতিরিক্ত ওজন জয়েন্টগুলোর উপর অতিরিক্ত চাপ স্থাপন করে। তাই স্থূলকায় ব্যক্তিরা সাধারনত বাতরোগে বেশি ভুগে থাকেন। | D – Dieta – Nunca é demais enfatizar: Controlar o peso é fundamental. A obesidade, além de ser uma das principais causas de artrose, também agrava muito os sintomas. Se o seu índice de massa corpórea (IMC) for maior que 25, vc deve reduzir seu peso. Calcule da seguinte forma: multiplique sua altura por ela mesma. Depois divida seu peso pelo resultado obtido. Exemplo: 1,60m, 80 kg: 1,60×1,60 = 2,56; 80 dividido por 2,56 = 31,25. Portanto o IMC = 31,25, caracterizando obesidade (IMC maior que 30). Muitas pessoas desistem de emagrecer achando que não vão conseguir chegar a um peso “normal”, e acabam nem mesmo tentando. No entanto, está comprovado que emagrecer pelo menos 5% do peso corporal já melhora os sintomas da artrose. Ou seja, no exemplo citado acima, se uma pessoa de 80kg emagrecer 4kg já irá sentir melhora da artrose! E – Exercício – Todos os estudos comprovam: a atividade física melhora os sintomas da artrose. Muitas pessoas preferem ficar em repouso com medo da dor, o que atrofia os músculos e piora os sintomas. Por isso há necessidade de
 
-### test_query655 · negative_test_query655_00006 · PARTIAL
+### test_query343 · negative_test_query343_00003 · PARTIAL
 
-Windows 193214 / 487138 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 4969 passage 2
+Windows 189365 / 1494656 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5438 passage 11
 
-British victory at Plassey on June 23 1757
+Bacterial infection triggers inflammatory reactive arthritis
 
 Evaluation | Training
 ---|---
-আশ্রয় নেয়। ১৭৫৭ সালের ২৩ জুন পলাশীর যুদ্ধে জয়লাভের পর ব্রিটিশরা পুনরায় কলকাতা দখল করে। | The Battle of Plassey was a decisive victory of the British East India Company over the Nawab of Bengal and his French allies on 23 June 1757. The battle consolidated the Company&#x27;s presence in Bengal, which later expanded to cover much of India over the next hundred years.
+ব্যাকটেরিয়ার সংক্রমণঃ কতিপয় ব্যাকটেরিয়ার সংক্রমণ যেমন ক্লিবসেলা (klebsiella) ও এলার্জি স্বল্পমেয়াদী বাতব্যথার উদ্ভব ঘটাতে পারে। সংক্রমণের কারণে সংঘটিত বাতরোগকে রিএকটিভ আর্থ্রাইটিস (Reactive arthritis) বলে। | Reactive arthritis, also known as Reiter&#x27;s syndrome, is a form of inflammatory arthritis that develops in response to an infection in another part of the body (cross-reactivity). Coming into contact with bacteria and developing an infection can trigger the disease. By the time the patient presents with symptoms, often the &quot;trigger&quot; infection has been cured or is in remission in chronic cases, thus making determination of the initial cause difficult.
 
-### test_query655 · negative_test_query655_00006 · PARTIAL
+### test_query343 · negative_test_query343_00003 · PARTIAL
 
-Windows 193214 / 487137 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 4969 passage 1
+Windows 189365 / 1275836 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 2047 passage 15
 
-British won Plassey on June 23 1757
+Infection can trigger reactive arthritis and joint pain
 
 Evaluation | Training
 ---|---
-আশ্রয় নেয়। ১৭৫৭ সালের ২৩ জুন পলাশীর যুদ্ধে জয়লাভের পর ব্রিটিশরা পুনরায় কলকাতা দখল করে। | The Battle of Plassey was a decisive victory of the British East India Company over the Nawab of Bengal and his French allies on 23 June 1757, under the leadership of Robert Clive. The battle consolidated the Company&#x27;s presence in Bengal, which later expanded to cover much of India over the next hundred years.
+ব্যাকটেরিয়ার সংক্রমণঃ কতিপয় ব্যাকটেরিয়ার সংক্রমণ যেমন ক্লিবসেলা (klebsiella) ও এলার্জি স্বল্পমেয়াদী বাতব্যথার উদ্ভব ঘটাতে পারে। সংক্রমণের কারণে সংঘটিত বাতরোগকে রিএকটিভ আর্থ্রাইটিস (Reactive arthritis) বলে। | , aby zapobiec nadkażeniu bakteryjnemu). Wirusowe zapalenie rogówki może niestety powodować szacunku.Odczynowe, albo reaktywne zapalenie błony maziowej stawu to najczęściej powikłanie przebytej infekcji. Zazwyczaj wiąże się z przebytą wcześniej (lub nadal trwającą) infekcją układu moczowo-płciowego, biegunką bakteryjną lub zakażeniem borellią, która po pewnym czasie daje powikłania w postaci bólu i obrzęku
 
-### test_query657 · negative_test_query657_00000 · PARTIAL
+### test_query343 · negative_test_query343_00005 · PARTIAL
 
-Windows 193229 / 444211 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4086 passage 14
+Windows 189367 / 573772 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15088 passage 2
 
-One sperm forms zygote; another fertilizes central cell
+Cartilage covers bone, wears away causing movement pain
 
 Evaluation | Training
 ---|---
-়াম টিস্যুর অবশিষ্টাংশ (নিউসেলাস) মেগাগ্যামেটোফাইটকে ঘিরে রেখেছে। মেগা-গ্যামেটোফাইট আর্কিগোনিয়া (যা ফুল উদ্ভিদের কিছু গ্রুপে হারিয়ে গেছে), যা ডিম কোষ উৎপাদন করে।নিষেকের পর, ডিম্বাশয় একটি ডিপ্লয়েড জাইগোট ধারণ করে এবং তারপর, কোষ বিভাজন শুরু হওয়ার পর, পরবর্তী স্পোরোফাইট প্রজন্মের একটি ভ্রূণ ধারণ করে। ফুল উৎপাদনকারী উদ্ভিদে, একটি দ্বিতীয় শুক্রাণু নিউক্লিয়াস মেগাগ্যামেটোফাইট অন্যান্য নিউক্লিয়াস সঙ্গে | ules where the megagametophyte contains the egg cell. After double fertilization, these ovules will become seeds. The ovules are fertilized in a process that starts with pollination, which involves the movement of pollen from the stamens to the stigma of flowers. After pollination, a tube grows from the pollen through the stigma into the ovary to the ovule and two sperm are transferred from the pollen to the megagametophyte. Within the megagametophyte one of the two sperm unites with the egg, forming a zygote, and the second sperm enters the central cell forming the endosperm mother cell, which completes the double fertilization process. Later the zygote will give rise to the embryo of the seed, and the endosperm mother cell will give rise to endosperm, a nutritive tissue used by the embryo. As the ovules develop into seeds, the ovary begins to ripen and the ovary wall, the pericarp, may become fleshy (as in berries or drupes), or form a hard outer covering (as in nuts). In some multiseeded fruits, the extent to which the flesh develops is proportional to the number of
+শরীরের ভিতরের সচল অস্থিসন্ধিসমূহে যেমন হাত পায়ের আঙ্গুল,হাঁটু, কব্জি, গোড়ালি ইত্যাদিতে যে হাড়দ্বয় যুক্ত থাকে তাদের যুক্তপ্রান্তে তরুনাস্থি(Cartilage) থাকে। এই তরুনাস্থি হাড়দ্বয়ের সঞ্চালনজনিত ঘর্ষণ প্রতিহত করে। ফলে দৈনন্দিন জীবনে স্বাভাবিক অস্থিসন্ধি সঞ্চালন হয় বেদনাহীন। কোন কারণে তরুনাস্থির অবক্ষয় হলে তা অস্থিসন্ধির সঞ্চালনে যন্ত্রণা সৃষ্টি করে। | ge are listed below. &#42; Osteoarthritis: Osteoarthritis is a disease of the whole joint, however one of the most affected tissues is the articular cartilage. The cartilage covering bones (articular cartilage—a subset of hyaline cartilage) is thinned, eventually completely wearing away, resulting in a &quot;bone against bone&quot; within the joint, leading to reduced motion, and pain. Osteoarthritis affects the joints exposed to high stress and is therefore considered the result of &quot;wear and tear&quot; rather than a true disease. It is treated by arthroplasty, the replacement of the joint by a synthetic
 
-### test_query657 · negative_test_query657_00000 · PARTIAL
+### test_query343 · negative_test_query343_00005 · PARTIAL
 
-Windows 193230 / 562349 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14307 passage 12
+Windows 189367 / 1167457 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 7964 passage 2
 
-Second sperm fusion yields nutritious triploid endosperm
+Cartilage loss creates joint friction and pain
 
 Evaluation | Training
 ---|---
-ুক্রাণু নিউক্লিয়াস মেগাগ্যামেটোফাইট অন্যান্য নিউক্লিয়াস সঙ্গে ফিউজ করে সাধারণত একটি পলিপ্লয়েড (প্রায়ই ট্রিপলয়েড) এন্ডোস্পার্ম টিস্যু গঠন, যা তরুণ স্পোরোফাইটদের জন্য পুষ্টি হিসাবে কাজ করে। | flowering plants) in which two sperm from each pollen tube fertilise two cells in a female gametophyte (sometimes called an embryo sac) that is inside an ovule. After the pollen tube enters the gametophyte, the pollen tube nucleus disintegrates and the two sperm cells are released; one of the two sperm cells fertilises the egg cell (at the bottom of the gametophyte near the micropyle), forming a diploid (2n) zygote. This is the point when fertilisation actually occurs; pollination and fertilisation are two separate processes. The nucleus of the other sperm cell fuses with two haploid polar nuclei (contained in the central cell) in the centre of the gametophyte. The resulting cell is triploid (3n). This triploid cell divides through mitosis and forms the endosperm, a nutrient-rich tissue, inside the seed. The two central-cell maternal nuclei (polar nuclei) that contribute to the endosperm arise by mitosis from the single meiotic product that also gave rise to the egg. Therefore, maternal contribution to the genetic constitution of the triploid endosperm is double that of the embryo.
+শরীরের ভিতরের সচল অস্থিসন্ধিসমূহে যেমন হাত পায়ের আঙ্গুল,হাঁটু, কব্জি, গোড়ালি ইত্যাদিতে যে হাড়দ্বয় যুক্ত থাকে তাদের যুক্তপ্রান্তে তরুনাস্থি(Cartilage) থাকে। এই তরুনাস্থি হাড়দ্বয়ের সঞ্চালনজনিত ঘর্ষণ প্রতিহত করে। ফলে দৈনন্দিন জীবনে স্বাভাবিক অস্থিসন্ধি সঞ্চালন হয় বেদনাহীন। কোন কারণে তরুনাস্থির অবক্ষয় হলে তা অস্থিসন্ধির সঞ্চালনে যন্ত্রণা সৃষ্টি করে। | Arthrose L’arthrose, qu’est ce que c’est ? L’arthrose, aussi appelée « ostéoarthrite », est une maladie causée par l’usure du cartilage situé aux extrémités des os des articulations. Le frottement des os provoque des douleurs et parfois même des blocages. En vieillissant, elle peut toucher différentes parties du corps : genoux, hanches, doigts, chevilles, colonne vertébrale, cervicale… Des excroissances osseuses, appelées « ostéophytes », se développent en raison des morceaux de cartilage qui se détachent de l’os. Diagnostic L’arthrose du genou, appelée encore gonarthrose, correspond à la disparition du cartilage. L’usure peut intéresser soit une partie de l’articulation ou un seul des 3 compartiments du genou, on parle d’arthrose uni-compartimentale ; ou les 3 parties du genou, on parle alors d’arthrose tri-compartimentale ou globale. L’arthrose uni-compartimentale peut soit toucher le compartiment interne ou externe mais aussi plus rarement le compartiment fémoro-patellaire. Ces trois compartiments peuvent s’user de façon séparé
 
-### test_query657 · negative_test_query657_00000 · PARTIAL
+### test_query344 · negative_test_query344_00001 · PARTIAL
 
-Windows 193229 / 562349 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14307 passage 12
+Windows 189372 / 1619364 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 24895 passage 12
 
-Diploid zygote and second fertilization inside female gametophyte
+Mujib Year declared for 2020–21 with extended duration
 
 Evaluation | Training
 ---|---
-়াম টিস্যুর অবশিষ্টাংশ (নিউসেলাস) মেগাগ্যামেটোফাইটকে ঘিরে রেখেছে। মেগা-গ্যামেটোফাইট আর্কিগোনিয়া (যা ফুল উদ্ভিদের কিছু গ্রুপে হারিয়ে গেছে), যা ডিম কোষ উৎপাদন করে।নিষেকের পর, ডিম্বাশয় একটি ডিপ্লয়েড জাইগোট ধারণ করে এবং তারপর, কোষ বিভাজন শুরু হওয়ার পর, পরবর্তী স্পোরোফাইট প্রজন্মের একটি ভ্রূণ ধারণ করে। ফুল উৎপাদনকারী উদ্ভিদে, একটি দ্বিতীয় শুক্রাণু নিউক্লিয়াস মেগাগ্যামেটোফাইট অন্যান্য নিউক্লিয়াস সঙ্গে | flowering plants) in which two sperm from each pollen tube fertilise two cells in a female gametophyte (sometimes called an embryo sac) that is inside an ovule. After the pollen tube enters the gametophyte, the pollen tube nucleus disintegrates and the two sperm cells are released; one of the two sperm cells fertilises the egg cell (at the bottom of the gametophyte near the micropyle), forming a diploid (2n) zygote. This is the point when fertilisation actually occurs; pollination and fertilisation are two separate processes. The nucleus of the other sperm cell fuses with two haploid polar nuclei (contained in the central cell) in the centre of the gametophyte. The resulting cell is triploid (3n). This triploid cell divides through mitosis and forms the endosperm, a nutrient-rich tissue, inside the seed. The two central-cell maternal nuclei (polar nuclei) that contribute to the endosperm arise by mitosis from the single meiotic product that also gave rise to the egg. Therefore, maternal contribution to the genetic constitution of the triploid endosperm is double that of the embryo.
+২০১৮ সালের ৬ জুলাই আওয়ামী লীগের কেন্দ্রীয় কার্যালয়ে উপদেষ্টা পরিষদ ও কেন্দ্রীয় কার্যনির্বাহী সংসদের যৌথ সভার শুরুতে প্রধানমন্ত্রী শেখ হাসিনা ২০২০-২১ সালকে &#x27;মুজিববর্ষ&#x27; হিসেবে পালনের ঘোষণা দেন। প্রথম ঘোষণা অনুযায়ী, &#x27;মুজিববর্ষ&#x27; ২০২০ সালের ১৭ই মার্চে শুরু হয়ে ২০২১ সালের ২৬ই মার্চ পর্যন্ত পালন করার পরিকল্পনা ছিল। তবে পরবর্তীতে এর সময় ২০২১ সালের ১৬ই ডিসেম্বর পর্যন্ত বর্ধিত করা হয়। পরে সরকার পুনরায় মুজিব | Mujib Year () was the year declared to celebrate on the occasion of the centennial birth anniversary of the founding leader of Bangladesh, Sheikh Mujibur Rahman. The Government of Bangladesh had declared the year 2020-21 as the Mujib Year. This year was celebrated from March 17, 2020, to March 31, 2022 (extended to 1 year, from 17 March 2021 to 31 March 2022). Bangabandhu Mujib was born on March 17, 1920, in Bengal Presidency (now in Tungipara village of the Gopalganj district of Bangladesh).
 
-### test_query657 · negative_test_query657_00000 · PARTIAL
+### test_query344 · negative_test_query344_00006 · PARTIAL
 
-Windows 193229 / 413571 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2545 passage 11
+Windows 189379 / 1619364 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 24895 passage 12
 
-Megagametophyte contains egg; flowering plants double fertilize
+Mujib centennial observance began March 17, 2020
 
 Evaluation | Training
 ---|---
-়াম টিস্যুর অবশিষ্টাংশ (নিউসেলাস) মেগাগ্যামেটোফাইটকে ঘিরে রেখেছে। মেগা-গ্যামেটোফাইট আর্কিগোনিয়া (যা ফুল উদ্ভিদের কিছু গ্রুপে হারিয়ে গেছে), যা ডিম কোষ উৎপাদন করে।নিষেকের পর, ডিম্বাশয় একটি ডিপ্লয়েড জাইগোট ধারণ করে এবং তারপর, কোষ বিভাজন শুরু হওয়ার পর, পরবর্তী স্পোরোফাইট প্রজন্মের একটি ভ্রূণ ধারণ করে। ফুল উৎপাদনকারী উদ্ভিদে, একটি দ্বিতীয় শুক্রাণু নিউক্লিয়াস মেগাগ্যামেটোফাইট অন্যান্য নিউক্লিয়াস সঙ্গে | wer(s) forms all or part of the fruit. Inside the ovary/ovaries are one or more ovules where the megagametophyte contains the egg cell. After double fertilization, these ovules will become seeds. The ovules are fertilized in a process that starts with pollination, which involves the movement of pollen from the sta
+তে বলা হয়, &quot;স্বাধীন বাংলাদেশের মহান স্থপতি জাতির পিতা বঙ্গবন্ধু শেখ মুজিবুর রহমানের জন্মশতবার্ষিকী উদ্‌যাপনের লক্ষ্যে সরকার ২০২০ সালের ১৭ মার্চ থেকে ২০২১ সালের ২৬ মার্চ সময়কে মুজিববর্ষ হিসেবে ঘোষণা করে। কিন্তু মুজিববর্ষ উদ্‌যাপনের লক্ষ্যে গৃহীত কর্মসূচিগুলো কোভিড-১৯ বৈশ্বিক মহামারির কারণে নির্ধারিত সময়ে যথযাথভাবে করা সম্ভব হয়নি। সে কারণে মুজিববর্ষের সময়কাল ২০২০ সালের ১৭ মার্চ থেকে ২০২১ সালের ১৬ | Mujib Year () was the year declared to celebrate on the occasion of the centennial birth anniversary of the founding leader of Bangladesh, Sheikh Mujibur Rahman. The Government of Bangladesh had declared the year 2020-21 as the Mujib Year. This year was celebrated from March 17, 2020, to March 31, 2022 (extended to 1 year, from 17 March 2021 to 31 March 2022). Bangabandhu Mujib was born on March 17, 1920, in Bengal Presidency (now in Tungipara village of the Gopalganj district of Bangladesh).
 
-### test_query658 · negative_test_query658_00000 · PARTIAL
+### test_query344 · negative_test_query344_00007 · PARTIAL
 
-Windows 193240 / 561325 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14227 passage 6
+Windows 189382 / 1619364 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 24895 passage 12
 
-Kali&#x27;s four arms include a severed head
+March 2020 start and extension beyond March 2021
 
 Evaluation | Training
 ---|---
-তার সর্বাধিক পরিচিত মূর্তিটি তার চার হাত যুক্ত মূর্তি। মূর্তিটির চারটি হাতে থাকে তলোয়ার, ত্রিশূল, একটি কাটা মাথা এবং একটি বাটি বা মাথার খুলি থাকে। উপরের হাতে থাকা কাটা মাথার রক্ত এই বাটিতে বা খুলিতে &#x27;জমা হয়&#x27;। প্রচন্ড ক্রোধে তার চোখ লাল হয়ে থাকে; তার চুলগুলো থাকে অগোছালো। তার দীর্ঘ দাঁতগুলো কখনো কখনো মুখের বাইরে বেরিয়ে থাকে এবং জিহবা থেকে লালা &#x27;পড়তে থাকে&#x27;। এই মূর্তিতে মহাকালীর গলায় তার বধ করা অসুরদের মাথার | legorically, or mystically. Physical form There are many varied depictions of the different forms of Kali. The most common shows her with four arms and hands, showing aspects of creation and destruction. The two right hands are often held out in blessing, one in a mudra saying &quot;fear not&quot; (abhayamudra), the other conferring boons. Her left hands hold a severed head and blood-
+করোনা মহামারির কারণে সঠিক সময়ে অর্থাৎ ২০২০ সালের ১৭ই মার্চ হতে ২০২১ সাল পর্যন্ত মুজিববর্ষ উদযাপনের কোনো আয়োজন সুসম্পন্ন করা না গেলেও, ২০২১ সালের মার্চ মাস থেকে শুরু করে এ উপলক্ষ্যে বছরব্যাপী নানা আয়োজনের পরিকল্পনা করা হয়। মুজিববর্ষ উপলক্ষ্যে করা এই আয়োজনগুলোর মাঝে উল্লেখযোগ্য হলো:- | Mujib Year () was the year declared to celebrate on the occasion of the centennial birth anniversary of the founding leader of Bangladesh, Sheikh Mujibur Rahman. The Government of Bangladesh had declared the year 2020-21 as the Mujib Year. This year was celebrated from March 17, 2020, to March 31, 2022 (extended to 1 year, from 17 March 2021 to 31 March 2022). Bangabandhu Mujib was born on March 17, 1920, in Bengal Presidency (now in Tungipara village of the Gopalganj district of Bangladesh).
 
-### test_query658 · negative_test_query658_00000 · PARTIAL
+### test_query347 · negative_test_query347_00000 · PARTIAL
 
-Windows 193240 / 561337 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14227 passage 13
+Windows 189400 / 1289418 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 5050 passage 13
 
-Severed head, sword and conspicuous tongue match
+Obesity stigma and discrimination begin in childhood
 
 Evaluation | Training
 ---|---
-তার সর্বাধিক পরিচিত মূর্তিটি তার চার হাত যুক্ত মূর্তি। মূর্তিটির চারটি হাতে থাকে তলোয়ার, ত্রিশূল, একটি কাটা মাথা এবং একটি বাটি বা মাথার খুলি থাকে। উপরের হাতে থাকা কাটা মাথার রক্ত এই বাটিতে বা খুলিতে &#x27;জমা হয়&#x27;। প্রচন্ড ক্রোধে তার চোখ লাল হয়ে থাকে; তার চুলগুলো থাকে অগোছালো। তার দীর্ঘ দাঁতগুলো কখনো কখনো মুখের বাইরে বেরিয়ে থাকে এবং জিহবা থেকে লালা &#x27;পড়তে থাকে&#x27;। এই মূর্তিতে মহাকালীর গলায় তার বধ করা অসুরদের মাথার | creation and destruction. The two right hands are often held out in blessing, one in a mudra saying &quot;fear not&quot; (abhayamudra), the other conferring boons. Her left hands hold a severed head and blood-covered sword. The sword severs the bondage of ignorance and ego, represented by the severed head. One interpretation of Kali&#x27;s tongue is that the red tongue symbolizes the rajasic nature being conquered by the white (symbolizing sattvic) nature of the teeth. Her blackness represents that she is nirguna, beyond all qualities of nature, and transcendent. Many images of kali show her long tongue, caught in the act of licking the blood of demon Raktabija while defeating him. The demon could multiply himself into many if his blood drops touch the ground. Kali, with her long tunge, licks up his blood before it can reach the ground. Here Raktabija&#x27;s blood became a symbol of uncontrollable desires that agitate human minds and kali&#x27;s lounge symbolizes the power of yogic will to eat up desires and thoughts so that the brightness of human essential awareness can reveal itself. Kali is often
+তা সাধারণভাবেই বেশ কিছু নেতিবাচক একঘেয়েমির সঙ্গে জুড়ে আছে। সমস্ত বয়সের মানুষ এর জন্য সামাজিকভাবে কলঙ্কিত হিসেবে বিবেচিত হয়, এবং এরা টিটকিরির শিকার হতে পারে অথবা সতীর্থরা তাকে এড়িয়ে চলতে পারে। স্থূলতা আবার বৈষম্যেরও কারণ হয়। | A sociedade discrimina constantemente a pessoa obesa, como se ela fosse a única responsável pelo seu estado. Mas isso não condiz com a realidade. Na verdade, o obeso nada mais é do que vítima de uma série de factores orgânicos, ambientais e psicossociais que têm implicações fortes para o controle da doença, caracterizada pelo excesso de gordura no corpo. Entre tanta discriminação e preconceito, é muito difícil manter uma auto-imagem positiva, sem depressão e outras perturbações. O desprezo ao obeso e a preocupação com a magreza começam na infância. A discriminação contra pessoas obesas é tão generalizada quanto o preconceito. As estatísticas mostraram que as pessoas obesas apresentam menor probabilidade de completar o mesmo número de anos escolares, de serem aceites em escolas de prestígio e ingressar em profissões desejáveis. No entanto, o problema não termina com a Universidade. As pessoas obesas enfrentam discriminação ao procurar emprego e no ambiente de trabalho, onde encontram dificuldade de colocação no mercado de trabalho.
 
-### test_query658 · negative_test_query658_00000 · PARTIAL
+### test_query347 · negative_test_query347_00000 · PARTIAL
 
-Windows 193240 / 561330 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14227 passage 9
+Windows 189400 / 1398120 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 35118 passage 0
 
-Four arms, red eyes, disheveled hair and head garland
+Weight teasing and discrimination extend to young people
 
 Evaluation | Training
 ---|---
-তার সর্বাধিক পরিচিত মূর্তিটি তার চার হাত যুক্ত মূর্তি। মূর্তিটির চারটি হাতে থাকে তলোয়ার, ত্রিশূল, একটি কাটা মাথা এবং একটি বাটি বা মাথার খুলি থাকে। উপরের হাতে থাকা কাটা মাথার রক্ত এই বাটিতে বা খুলিতে &#x27;জমা হয়&#x27;। প্রচন্ড ক্রোধে তার চোখ লাল হয়ে থাকে; তার চুলগুলো থাকে অগোছালো। তার দীর্ঘ দাঁতগুলো কখনো কখনো মুখের বাইরে বেরিয়ে থাকে এবং জিহবা থেকে লালা &#x27;পড়তে থাকে&#x27;। এই মূর্তিতে মহাকালীর গলায় তার বধ করা অসুরদের মাথার | the foes of the devas. Kali consumes Raktabija and his duplicates, and dances on the corpses of the slain. In the Devi Mahatmya version of this story, Kali is also described as a Matrika and as a Shakti or power of Devi. She is given the epithet &#x27; (Chamunda), i.e. the slayer of the demons Chanda and Munda.Wangu (2003), p. 72. Chamunda is very often identified with Kali and is very much like her in appearance and habit. Iconography and forms Kali is portrayed mostly in two forms: the popular four-armed form and the ten-armed Mahakali form. In both of her forms, she is described as being black in colour but is most often depicted as blue in popular Indian art. Her eyes are described as red with intoxication, and in absolute rage, her hair is shown disheveled, small fangs sometimes protrude out of her mouth, and her tongue is lolling. She is often shown naked or just wearing a skirt made of human arms and a garland of human heads. She is also accompanied by serpents and a jackal while standing on the calm and prostrate Shiva, usually right foot forward to symbolize the more
+তা সাধারণভাবেই বেশ কিছু নেতিবাচক একঘেয়েমির সঙ্গে জুড়ে আছে। সমস্ত বয়সের মানুষ এর জন্য সামাজিকভাবে কলঙ্কিত হিসেবে বিবেচিত হয়, এবং এরা টিটকিরির শিকার হতে পারে অথবা সতীর্থরা তাকে এড়িয়ে চলতে পারে। স্থূলতা আবার বৈষম্যেরও কারণ হয়। | âquinées, blâmées, maltraîtées, ou discriminées. Nul n&#x27;échappe aujourd&#x27;hui à cette banalisation de la stigmatisation sociale liée au poids. Nombreux et nombreux sont ceux qui ont tiré la sonnette d&#x27;alarme. C&#x27;est notre regard de l&#x27;autre et la considération de l&#x27;autre que nous devons tous changer. LES MANNEQUINS GRANDE TAILLE FONT SENSATION DANS LES FASHION WEEK Cette reconfiguration doit s&#x27;opérer à tous les niveaux de la société : dans les écoles, dans les médias, sur les lieux de travail, les établissements de santé, etc… DEFILE DE MODE : COLLECTION MATTE PRINTEMPS/ETE MIAMI JE M&#x27;ASSUME ET JE ME SENS BIEN ! Les moqueries et les traitements injustes sur les réseaux sociaux ont des conséquences néfastes et renforcent ce préjugé persistant, enraciné dans la société actuelle et chez les plus jeunes, déjà, apparait des phrases bénissantes, les taquineries, au sujet de leur surpoids.
 
-### test_query658 · negative_test_query658_00001 · PARTIAL
+### test_query347 · negative_test_query347_00000 · PARTIAL
 
-Windows 193242 / 561334 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14227 passage 11
+Windows 189400 / 1398119 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 35118 passage 0
 
-Mahakali has ten faces, arms and feet
+Weight stigma includes teasing and discrimination
 
 Evaluation | Training
 ---|---
-তার দশ মাথাযুক্ত (দশমুখী) চিত্রটি দশ মহাবিদ্যা মহাকালী নামে পরিচিত এবং এই রূপে তিনি দশ মহাবিদ্যা বা &quot;মহাজ্ঞান&quot; এর প্রতিনিধিত্ব করেন। দশটি মাথা, দশ বাহু এবং দশ পা রয়েছে বলে তাকে এই দশ মহাবিদ্যার প্রতিনিধি রূপে চিত্রিত করা হয়েছে। তবে অন্যথায় সাধারণত তার চার হাত যুক্ত মূর্তি ব্যবহার করা হয় যেখানে চার হাতে চারটি অস্ত্র থাকে। তার দশ হাতের প্রত্যেকটির একটি আলাদা প্রয়োগ রয়েছে , তবে এগুলির প্রত্যেকটিই একেকটি দেবতার | al while standing on the calm and prostrate Shiva, usually right foot forward to symbolize the more popular Dakshinamarga or right-handed path, as opposed to the more infamous and transgressive Vamamarga or left-handed path. In the ten-armed form of Mahakali she is depicted as shining like a blue stone. She has ten faces, ten feet, and three eyes for each head. She has ornaments decked on all her limbs. There is no association with Shiva. The Kalika Purana describes Kali as possessing a soothing dark complexion, as perfectly beautiful, riding a lion, four-armed, holding a sword and blue lotuses, her hair unrestrained, body firm and youthful. In spite of her seemingly terrible form, Kali Ma is often considered the kindest and most loving of all the Hindu goddesses, as she is regarded by her devotees as the Mother of the whole Universe. And because of her terrible form, she is also often seen as a great protector. When the Bengali saint Ramakrishna once asked a devotee why one would prefer to worship Mother over him, this devotee rhetorically replied, &quot;Maharaj, when they are
+তা সাধারণভাবেই বেশ কিছু নেতিবাচক একঘেয়েমির সঙ্গে জুড়ে আছে। সমস্ত বয়সের মানুষ এর জন্য সামাজিকভাবে কলঙ্কিত হিসেবে বিবেচিত হয়, এবং এরা টিটকিরির শিকার হতে পারে অথবা সতীর্থরা তাকে এড়িয়ে চলতে পারে। স্থূলতা আবার বৈষম্যেরও কারণ হয়। | STOP A LA GROSSOPHOBIE - ÉLOGE DE LA DIFFÉRENCE GROSSOPHOBIE C&#x27;est quoi la grossophobie ? Ce phénomène néfaste et croissant dans nos sociétés se nourrit de la stigmatisation de certaines personnes en surpoids. C&#x27;est quoi ? La grossophobie est un néologisme désignant l&#x27;ensemble des attitudes et des comportements hostiles qui stigmatisent et discriminent les personnes grosses, en surpoids ou obèses. Rondelettes, potelées, grassouillettes ou grosses… peut-on expliquer le comportement irrationnel, voire méchant, de certains envers ceux ou celles qui ont un indice de masse corporelle (IMC) élevé ? S&#x27;ACCEPTER Notre société actuelle de la performance et de l&#x27;immédiateté, ne supporte plus, ou pire, stigmatize les mots attribués à tord aux personnes surpoids : manque d&#x27;autodiscipline, manque de motivation… Que ce soit aux États-unis ou en Europe, ne nombreuses personnes en surpoids sont tâquinées, blâmées, maltraîtées, ou discriminées. Nul n&#x27;échappe aujourd&#x27;hui à cette banalisation de la stigmatisation sociale liée au poids. Nombreux et nombreux sont ceux
 
-### test_query658 · negative_test_query658_00001 · PARTIAL
+### test_query347 · negative_test_query347_00003 · PARTIAL
 
-Windows 193243 / 561314 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14227 passage 1
+Windows 189405 / 549521 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13438 passage 2
 
-Divine implements, Brahman identification and one-headed alternative match
+Early Venus figures and leaner classical sculpture
 
 Evaluation | Training
 ---|---
-ির একটি আলাদা প্রয়োগ রয়েছে , তবে এগুলির প্রত্যেকটিই একেকটি দেবতার প্রতিনিধিত্ব করে এবং প্রায়ই এগুলো কোনও দেবতার শনাক্তকারী অস্ত্র হয়।এর অর্থ এই যে মহাকালী এই দেবদেবীদের অধিকারী শক্তিগুলির জন্য দায়বদ্ধ। তাই এটি এই ব্যাখ্যার সাথে সামঞ্জস্যপূর্ণ যে মহাকালী ব্রাহ্মণের সাথে অভিন্ন। যখন তার দশটি মাথা প্রদর্শন না করা হয়, তখন একটি &quot;একামুখী&quot; বা একটি মাথা ও দশ হাত যুক্ত অবস্থায় প্রদর্শিত হতে পারে। এটি একই | -&quot;. Mahakali, in Sanskrit, is etymologically the feminized variant of Mahakala or Great Time (which is interpreted also as Death), an epithet of the God Shiva in Hinduism. Mahakali is the presiding Goddess of the first episode of the Devi Mahatmya. Here she is depicted as Devi in her universal form as Shakti. Here Devi serves as the agent who allows the cosmic order to be restored. Kali is depicted in the Mahakali form as having ten heads, ten arms, and ten legs. Each of her ten hands is carrying a various implement which vary in different accounts, but each of these represent the power of one of the Devas or Hindu Gods and are often the identifying weapon or ritual item of a given Deva. The implication is that Mahakali subsumes and is responsible for the powers that these deities possess and this is in line with the interpretation that Mahakali is identical with Brahman. While not displaying ten heads, an &quot;ekamukhi&quot; or one headed image may be displayed with ten arms, signifying the same concept: the powers of the various Gods come only through Her grace. Daksinakali Daksinakali
+মানব দেহের ভাস্কর্য বিষয়ক প্রথম রূপায়ণ হয়েছিল ২০,০০০—৩৫,০০০বছর আগে, যেখানে ভীষণ মোটা এক মহিলাকে তুলে ধরা হয়েছিল। কেউ কেউ ভেনাস মূর্তিকেই মেদের বাড়বাড়ন্তের প্রবণতার জন্য দায়ী করেন, কেউ কেউ আবার মনে করেন সময়ের সাথে সাথেই মানুষের মধ্যে মুটিয়ে যাওয়া বেড়ে গেছে। গ্রিক ও রোমান শিল্পকলায় যদিও অত্যধিক স্থূলতা অনুপস্থিত, এবং তা সম্ভবত সংযম বা পরিমিতির আদর্শের কারণেই। খ্রীষ্ট ইউরোপীয় ইতিহাসের বেশিরভাগ | 193 ; Triangle: If (hips − bust) ≥ 3.6&quot; AND (hips − waist) [http://www.associationofmodelagents.org/become-a-model/getting-started-as-a-model.html &quot;Getting Started as a Model&quot;]. associationofmodelagents.org. Cultural perceptions The thin hourglass figure, seen as the bodily ideal of today by some, has not always been the desired body shape. The ideal body type as envisioned by members of society has changed throughout history. Stone age venus figurines show the earliest body type preference: dramatic steatopygia. The emphasis on protruding belly, breasts, and buttocks is likely a result of both the aesthetic of being well fed and aesthetic of being fertile, traits that were more difficult to achieve at the time. In the sculpture from Classical Greece and Ancient Rome the female bodies are more tubular and regularly proportioned. There is essentially no emphasis given to any particular body part, not the breasts, buttocks, or belly. Part of this may be due simply to the fact that the development of artistic technique had not reached the point that naturalistic humans could
 
-### test_query658 · negative_test_query658_00001 · PARTIAL
+### test_query348 · negative_test_query348_00003 · PARTIAL
 
-Windows 193242 / 561314 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14227 passage 1
+Windows 189417 / 1343965 · Qwen rank 5 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 18519 passage 7
 
-Mahakali&#x27;s ten limbs and god-specific implements match
+Engineering applies scientific and mathematical knowledge to problems
 
 Evaluation | Training
 ---|---
-তার দশ মাথাযুক্ত (দশমুখী) চিত্রটি দশ মহাবিদ্যা মহাকালী নামে পরিচিত এবং এই রূপে তিনি দশ মহাবিদ্যা বা &quot;মহাজ্ঞান&quot; এর প্রতিনিধিত্ব করেন। দশটি মাথা, দশ বাহু এবং দশ পা রয়েছে বলে তাকে এই দশ মহাবিদ্যার প্রতিনিধি রূপে চিত্রিত করা হয়েছে। তবে অন্যথায় সাধারণত তার চার হাত যুক্ত মূর্তি ব্যবহার করা হয় যেখানে চার হাতে চারটি অস্ত্র থাকে। তার দশ হাতের প্রত্যেকটির একটি আলাদা প্রয়োগ রয়েছে , তবে এগুলির প্রত্যেকটিই একেকটি দেবতার | -&quot;. Mahakali, in Sanskrit, is etymologically the feminized variant of Mahakala or Great Time (which is interpreted also as Death), an epithet of the God Shiva in Hinduism. Mahakali is the presiding Goddess of the first episode of the Devi Mahatmya. Here she is depicted as Devi in her universal form as Shakti. Here Devi serves as the agent who allows the cosmic order to be restored. Kali is depicted in the Mahakali form as having ten heads, ten arms, and ten legs. Each of her ten hands is carrying a various implement which vary in different accounts, but each of these represent the power of one of the Devas or Hindu Gods and are often the identifying weapon or ritual item of a given Deva. The implication is that Mahakali subsumes and is responsible for the powers that these deities possess and this is in line with the interpretation that Mahakali is identical with Brahman. While not displaying ten heads, an &quot;ekamukhi&quot; or one headed image may be displayed with ten arms, signifying the same concept: the powers of the various Gods come only through Her grace. Daksinakali Daksinakali
+পুরকৌশল হচ্ছে সমাজের বিভিন্ন সমাধানের নিমিত্তে প্রাকৃতিক এবং বৈজ্ঞানিক ধারণা এবং নীতিগুলোর প্রয়োগ। গণিত ও পদার্থবিজ্ঞানের সূত্রকে অধিকতর বাস্তবভিত্তিক সমস্যা সমাধানে ব্যবহারের মধ্য দিয়ে পুরকৌশল পেশা আজকের অবস্থানে আসতে সক্ষম হয়েছে। যেহুতু পুরকৌশলের বিস্তৃতি অনেক ব্যপক, এর জ্ঞান কাঠামোবিদ্যা, বস্তুবিদ্যা, ভূবিজ্ঞান, ভূতত্ত্ব, মাটি, জলবিজ্ঞান, পরিবেশবিদ্যা, বলবিদ্যা এবং বিজ্ঞানের আর শাখার সাথে | Pensando nisso, listamos 5 aplicativos ótimos voltados para engenharia e que consideramos essencial para facilitar a vida de todo engenheiro. De forma bem abrangente e superficial podemos definir a engenharia como a aplicação do conhecimento científico, econômico, social e prático, com o intuito de inventar, desenhar, construir, manter e melhorar estruturas, máquinas, aparelhos, sistemas, materiais e processos. O profissional da engenharia adquire e aplica conhecimentos matemáticos, técnicos e científicos na criação, aperfeiçoamento e implementação de utilidades que realizem uma determinada função ou objetivo. Durante os processos de criação, aperfeiçoamento e implementação, o engenheiro reúne vários conhecimentos especializados com o objetivo de viabilizar as utilidades, sempre levando em conta a sociedade, a técnica, a economia e o meio ambiente. Ao contrário do que muitos leigos pensam, a engenharia não é só relacionada à matemática, mas também está muitas vezes diretamente ligada à outras ciências, às artes, à biologia, à medicina e até a
 
-### test_query659 · negative_test_query659_00000 · PARTIAL
+### test_query348 · negative_test_query348_00004 · PARTIAL
 
-Windows 193253 / 478167 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 160 passage 0
+Windows 189419 / 1602621 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22001 passage 9
 
-Gibraltar rock and two candidate African pillars
+Archimedes applied mathematics to buoyancy and designed screw
 
 Evaluation | Training
 ---|---
-সের অনুমিত সমাধি ধারণ করেছিল; এই অঞ্চলটি দশম শতকের ঐতিহ্যবাহী স্থান ছিল, দানব গেরিয়নের গবাদি পশু প্রাপ্ত হয়েছিল।ঐতিহ্যগতভাবে, হারকিউলিসের স্তম্ভগুলি জিব্রাল্টার প্রণালীর পাশে রয়েছে।স্পষ্টতই, ইউরোপীয় স্তম্ভ হল জিব্রাল্টার শিলা ; আফ্রিকান স্তম্ভটি সম্ভবত সেউতার মন্টে হাচো বা মরক্কোর জেবেল মুসা ছিল।কাডিজ থেকে রোমে যাওয়ার রোমান রাস্তাটি বেশ কয়েকটি নামে পরিচিত ছিল, যার মধ্যে একটি হল ভায়া হারকিউলিয়া, | Monte Hacho is a low mountain that overlooks the Spanish city of Ceuta, on the north coast of Africa. Monte Hacho is positioned on the Mediterranean coast at the Strait of Gibraltar opposite Gibraltar, and along with the Rock of Gibraltar is claimed by some to be one of the Pillars of Hercules (the other candidate for the southern pillar being Jebel Musa). According to the legend Hercules pushed apart the two mountains and created a link between the Mediterranean and the Atlantic.
+পদার্থবিজ্ঞান এবং গণিতের সূত্রগুলিকে পুরকৌশলের জন্য ব্যবহার উপযোগী করে গড়ে তোলার প্রথম প্রচেষ্টাটি করেন আর্কিমিডিস তৃতীয় খ্রিস্টপূর্বাব্দ সালে, যার মধ্যে আর্কিমিডিসের তত্ত্ব অন্তর্গত ছিল, যা প্লবতা সম্পর্কে আমাদের ধারণা মজবুত করতে সাহায্য করে এবং আমাদেরকে বিভিন্ন ব্যবহারউপযোগী সমাধান যেমন আর্কিমিডিসের স্ক্রু বানাতে সাহায্য করে। ব্রহ্মগুপ্ত, একজন ভারতীয় গণিতবিদ, সপ্তম খ্রিস্টাব্দে হিন্দু-আরবিক | Archimedes&#x27; other mathematical achievements include deriving an approximation of pi, defining and investigating the Archimedean spiral, and devising a system using exponentiation for expressing very large numbers. He was also one of the first to apply mathematics to physical phenomena, working on statics and hydrostatics. Archimedes&#x27; achievements in this area include a proof of the law of the lever, the widespread use of the concept of center of gravity, and the enunciation of the law of buoyancy or Archimedes&#x27; principle. He is also credited with designing innovative machines, such as his screw pump, compound pulleys, and defensive war machines to protect his native Syracuse from invasion.
 
-### test_query659 · negative_test_query659_00006 · PARTIAL
+### test_query348 · negative_test_query348_00005 · PARTIAL
 
-Windows 193262 / 945720 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 1381 passage 3
+Windows 189421 / 387488 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train.jsonl` line 276 passage 10
 
-Mediterranean diet uses olive oil, grains, vegetables, fish and wine
+Civil engineering degrees, curriculum and advanced specialization
 
 Evaluation | Training
 ---|---
-আন্দালুসিয়ান ডায়েট পরিবর্তিত হয়, বিশেষ করে উপকূল এবং অভ্যন্তরের মধ্যে, তবে সাধারণভাবে একটি ভূমধ্যসাগরীয় খাদ্য যা জলপাইয়ের তেল, সিরিয়াল, লেবু, শাকসবজি, মাছ, শুকনো ফল এবং বাদাম এবং মাংসের উপর ভিত্তি করে; এছাড়াও মদ পান করার একটি মহান ঐতিহ্য আছে. | ad abdominal y a los efectos antioxidantes beneficiosos para el organismo humano. Esta cultura alimenticia se caracteriza por la abundancia de alimentos vegetales, tales como pan, pasta, arroz, verduras, hortalizas, legumbres, frutas y frutos secos; el empleo de aceite de oliva como fuente principal de grasa; un consumo moderado de pescado, marisco, aves de corral, productos lácteos (yogur, quesos) y huevos; el consumo de pequeñas cantidades de carnes rojas y aportes diarios de vino y vinagre de vino consumido generalmente durante las comidas. Estas son sus principales características - Abundancia de alimentos de origen vegetal frutas, verduras, pan, pasta, arroz, cereales, legumbres y patatas - Consumir alimentos de temporada en su estado natural, escogiendo siempre los más frescos - Utilizar el aceite de oliva como grasa principal, tanto para freir como para aderezar - Consumir diariamente una cantidad moderada de queso y yogur - Consumir semanalmente una cantidad moderada de pescado, preferentemente azul, aves y huevos - Consumir frutos secos, miel y aceitunas con moderación
+পুর-প্রকৌশলী সাধারণত পুরকৌশল এর উপর একটি একাডেমিক ডিগ্রী নিয়ে থাকেন। এর শিক্ষাবর্ষ ৩ থেকে ৫ বছর হয়ে থাকে, এবং সম্পন্ন ডিগ্রী প্রকৌশল স্নাতক, বা বিজ্ঞান স্নাতক হিসেবে মনোনীত করা হয়। পুরকৌশল পাঠ্যক্রমে সাধারণত পদার্থবিদ্যা, গণিত, প্রকল্প ব্যবস্থাপনা, নকশা এবং নির্দিষ্ট বিষয় অন্তর্ভুক্ত আছে। পুরকৌশলের প্রয়োজনীয় শাখায় প্রাথমিক কোর্স গ্রহণ করার পর, তারা উন্নতির সাপেক্ষে এক বা একাধিক শাখার উপর বিশেষত্ব লাভ | Civil engineers typically possess an academic degree in civil engineering. The length of study is three to five years, and the completed degree is designated as a bachelor of engineering, or a bachelor of science in engineering. The curriculum generally includes classes in physics, mathematics, project management, design and specific topics in civil engineering. After taking basic courses in most sub-disciplines of civil engineering, they move onto specialize in one or more sub-disciplines at advanced levels. While an undergraduate degree (BEng / BSc) normally provides successful students with industry - accredited qualification, some academic institutions offer post-graduate degrees (MEng / MSc), which allow students to further specialize in their particular area of interest.
 
-### test_query66 · negative_test_query66_00000 · PARTIAL
+### test_query35 · negative_test_query35_00000 · PARTIAL
 
-Windows 186102 / 386504 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 155 passage 14
+Windows 185672 / 551111 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13549 passage 0
 
-Jahangir born Salim to Akbar and Mariam
+Rock cycle transforms three classes over time
 
 Evaluation | Training
 ---|---
-শাহজাদা সেলিম, পরে জাহাঙ্গীর, ১৫৬৯ সালের ৩১ আগস্ট ফতেপুর সিক্রিতে আকবর এবং তার এক স্ত্রী, আম্বাররাজা ভর্মলের কন্যা মরিয়ম-উজ-জামানি গর্ভে জন্মগ্রহণ করেন। আকবরের পূর্ববর্তী ছেলেমেয়েরা শৈশবে মারা গিয়েছিল এবং তিনি একটি পুত্র সন্তানের জন্য পবিত্র লোকদের সাহায্য চেয়েছিলেন। সেলিমের নাম ছিল শেখ সেলিম, যদিও আকবর তাকে সবসময় শেখু বাবা বলে ডাকতেন। | Jahangir (born Salim, reigned 1605 -- 1627) was born to Akbar and his wife Mariam - uz - Zamani, an Indian Rajput princess. Jahangir ruled the empire at its peak, but he was addicted to opium, neglected the affairs of the state, and came under the influence of rival court cliques. Shah Jahan (reigned 1628 -- 1658) was born to Jahangir and his wife Jagat Gosaini, a Rajput princess. During the reign of Shah Jahan, the culture and splendour of the luxurious Mughal court reached its zenith as exemplified by the Taj Mahal. The maintenance of the court, at this time, began to cost more than the revenue.
+শিলাসমূহকে কিছু বৈশিষ্ট্যের ভিত্তিতে শ্রেণিতে বিভক্ত করা হয় যেমনঃ খনিজ ও রাসায়নিক গঠন, ভেদ্যতা, উপাদানের গঠনবিন্যাস এবং কণার আকৃতি। এই বাহ্যিক বৈশিষ্ট্যগুলি শিলা গঠন প্রক্রিয়ার ফলে সৃষ্টি হয়। শিলা চক্র নামক ভূতাত্ত্বিক একটি মডেল অনুসারে, অনেক সময় পর পর এক প্রকার শিলা অন্য প্রকার শিলাতে রূপান্তরিত হয়। এই রূপান্তরের ফলে শিলার তিনটি সাধারণ শ্রেণি দেখা দেয়ঃ আগ্নেয় শিলা, পাললিক শিলা ও রূপান্তরিত শিলা। | solid Earth materials. These typically fall into one of two categories: rock and unconsolidated material. Rock There are three major types of rock: igneous, sedimentary, and metamorphic. The rock cycle is an important concept in geology which illustrates the relationships between these three types of rock, and magma. When a rock crystallizes from melt (magma and/or lava), it is an igneous rock. This rock can be weathered and eroded, and then redeposited and lithified into a sedimentary rock, or be turned into a metamorphic rock due to heat and pressure that change the mineral content of the rock which gives it a characteristic fabric. The sedimentary rock can then be subsequently turned into a metamorphic rock due to heat and pressure and is then weathered, eroded, deposited, and lithified, ultimately becoming a sedimentary rock. Sedimentary rock may also be re-eroded and redeposited, and metamorphic rock may also undergo additional metamorphism. All three types of rocks may be re-melted; when this happens, a new magma is formed, from which an igneous rock may once again
 
-### test_query66 · negative_test_query66_00000 · PARTIAL
+### test_query35 · negative_test_query35_00000 · PARTIAL
 
-Windows 186102 / 723284 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 4041 passage 5
+Windows 185672 / 411777 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2467 passage 1
 
-Akbar&#x27;s son named Salim and later Jahangir
+Three rock classes and composition reflects formation
 
 Evaluation | Training
 ---|---
-শাহজাদা সেলিম, পরে জাহাঙ্গীর, ১৫৬৯ সালের ৩১ আগস্ট ফতেপুর সিক্রিতে আকবর এবং তার এক স্ত্রী, আম্বাররাজা ভর্মলের কন্যা মরিয়ম-উজ-জামানি গর্ভে জন্মগ্রহণ করেন। আকবরের পূর্ববর্তী ছেলেমেয়েরা শৈশবে মারা গিয়েছিল এবং তিনি একটি পুত্র সন্তানের জন্য পবিত্র লোকদের সাহায্য চেয়েছিলেন। সেলিমের নাম ছিল শেখ সেলিম, যদিও আকবর তাকে সবসময় শেখু বাবা বলে ডাকতেন। | The Tomb of Sheikh Salim Chishti is famed as one of the finest examples of Mughal architecture in India, built during the years 1580 and 1581, along with the imperial complex at Fatehpur Sikri near Zenana Rauza and facing south towards Buland Darwaza, within the quadrangle of the Jama Masjid which measures 350 ft. by 440 ft. It enshrines the burial place of the Sufi saint, Salim Chisti (1478 – 1572), a descendant of Khwaja Moinuddin Chishti of Ajmer, and who lived in a cavern on the ridge at Sikri. The mausoleum, constructed by Akbar as a mark of his respect for the Sufi saint, who foretold the birth of Akbar&#x27;s son, who was named Prince Salim after the Sufi Saint and later succeeded Akbar to the throne of the Mughal Empire, as Jahangir.
+শিলাসমূহকে কিছু বৈশিষ্ট্যের ভিত্তিতে শ্রেণিতে বিভক্ত করা হয় যেমনঃ খনিজ ও রাসায়নিক গঠন, ভেদ্যতা, উপাদানের গঠনবিন্যাস এবং কণার আকৃতি। এই বাহ্যিক বৈশিষ্ট্যগুলি শিলা গঠন প্রক্রিয়ার ফলে সৃষ্টি হয়। শিলা চক্র নামক ভূতাত্ত্বিক একটি মডেল অনুসারে, অনেক সময় পর পর এক প্রকার শিলা অন্য প্রকার শিলাতে রূপান্তরিত হয়। এই রূপান্তরের ফলে শিলার তিনটি সাধারণ শ্রেণি দেখা দেয়ঃ আগ্নেয় শিলা, পাললিক শিলা ও রূপান্তরিত শিলা। | In geology, rock or stone is a naturally occurring solid aggregate of one or more minerals or mineraloids. For example, the common rock granite is a combination of the quartz, feldspar and biotite minerals. The Earth&#x27;s outer solid layer, the lithosphere, is made of rock. Rocks have been used by mankind throughout history. From the Stone Age, rocks have been used for tools. The minerals and metals found in rocks have been essential to human civilization. Three major groups of rocks are defined: igneous, sedimentary, and metamorphic. The scientific study of rocks is called petrology, which is an essential component of geology. Classification At a granular level, rocks are composed of grains of minerals, which, in turn, are homogeneous solids formed from a chemical compound that is arranged in an orderly manner. The aggregate minerals forming the rock are held together by chemical bonds. The types and abundance of minerals in a rock are determined by the manner in which the rock was formed. Many rocks contain silica (SiO2); a compound of silicon and oxygen that forms 74.3% of the
 
-### test_query66 · negative_test_query66_00003 · PARTIAL
+### test_query35 · negative_test_query35_00000 · PARTIAL
 
-Windows 186107 / 783832 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 12042 passage 2
+Windows 185672 / 551114 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13549 passage 2
 
-Mansur renowned under Jahangir for animal paintings
+Three rock classes and rock cycle named
 
 Evaluation | Training
 ---|---
-জাহাঙ্গীর শিল্প, বিজ্ঞান এবং, স্থাপত্য সঙ্গে মুগ্ধ হয়ে তরুণ বয়স থেকেই চিত্রকলার প্রতি ঝোঁক দেখিয়েছেন এবং তার নিজের একটি কর্মশালায় ছিল। মুঘল চিত্রকলা শিল্প, জাহাঙ্গীর এর রাজত্বের অধীনে মহান উচ্চতায় পৌঁছেছিল। তার সময় উস্তাদ মনসুর জন্তু ও পাখির ছবি একে বিখ্যাত হন। জাহাঙ্গীর এর ছিল একটি বিশাল | Ustad Mansur (flourished 1590-1624) was a seventeenth-century Mughal painter and court artist. He grew in acclaim during the reign of Jahangir (r. 1605 - 1627) during which period he excelled at depicting plants and animals. He was the earliest artist to depict the dodo in colour, apart from being the first to illustrate the Siberian crane. Towards the end of Akbar&#x27;s reign, he gained the title of &quot;ustad&quot; (=master) and during the reign of Mughal Emperor Jahangir his masterpieces earned him the title of &quot;Nãdir-al-’Asr&quot; (&quot;Unequalled of the age&quot;). Although largely known for his natural history illustrations, he also portrayed people in various manuscript illustrations.
+শিলাসমূহকে কিছু বৈশিষ্ট্যের ভিত্তিতে শ্রেণিতে বিভক্ত করা হয় যেমনঃ খনিজ ও রাসায়নিক গঠন, ভেদ্যতা, উপাদানের গঠনবিন্যাস এবং কণার আকৃতি। এই বাহ্যিক বৈশিষ্ট্যগুলি শিলা গঠন প্রক্রিয়ার ফলে সৃষ্টি হয়। শিলা চক্র নামক ভূতাত্ত্বিক একটি মডেল অনুসারে, অনেক সময় পর পর এক প্রকার শিলা অন্য প্রকার শিলাতে রূপান্তরিত হয়। এই রূপান্তরের ফলে শিলার তিনটি সাধারণ শ্রেণি দেখা দেয়ঃ আগ্নেয় শিলা, পাললিক শিলা ও রূপান্তরিত শিলা। | mes from research on solid Earth materials. These typically fall into one of two categories: rock and unconsolidated material. Rock There are three major types of rock: igneous, sedimentary, and metamorphic. The rock cycle is an important concept in
 
-### test_query66 · negative_test_query66_00006 · PARTIAL
+### test_query35 · negative_test_query35_00000 · PARTIAL
 
-Windows 186110 / 515277 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 10054 passage 4
+Windows 185672 / 474540 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5803 passage 10
 
-Shah Jahan rebels then succeeds Jahangir in 1627
+Rock classes classified by composition and texture
 
 Evaluation | Training
 ---|---
-শেষ দিকে মুসলিম মনীষি আহমদ সিরহিন্দি (রহঃ) এর ইসলামিক আন্দলনের ফলশ্রুতিতে তিনি ইসলাম ধর্মে বিশ্বাসী হোন । ১৬২২ সালে তার পুত্র খুররাম প্রথম বিদ্রোহ করেন। কিন্তু ১৬২৬ সালে জাহাঙ্গীরের বিশাল সেনাবাহিনীর কাছে কোণঠাসা হয়ে তিনি নিঃশর্তভাবে আত্মসমর্পণ করেন। কিন্তু ১৬২৭ সালে তার মৃত্যুর পর ক্ষুরামই নিজেকে শাহ জাহান উপাধিতে ভূষিত করে সিংহাসন দখল করেন। জাহাঙ্গীরের মৃত্যুর পর বিভিন্ন গল্প , সিনেমা ও সাহিত্যে তার ও | next viceroy Mukarrab Khán, Jehangir toured Gujarat and received several local rulers. In 1618, he appointed his son prince Shah Jahan as the next viceroy. He rebelled in 1622-23 and he was replced by Sultán Dáwar Baksh. Shah Jahan resisted but later he managed the Jehangir&#x27;s new appointment, Khán Jahán as his own. Saif Khan had managed the province instead as Khan Jahan was sent as Shah Jahan&#x27;s ambassador to Jehangir. Jehangir died and Shah Jahan succeeded him as the emperor in 1627.
+শিলাসমূহকে কিছু বৈশিষ্ট্যের ভিত্তিতে শ্রেণিতে বিভক্ত করা হয় যেমনঃ খনিজ ও রাসায়নিক গঠন, ভেদ্যতা, উপাদানের গঠনবিন্যাস এবং কণার আকৃতি। এই বাহ্যিক বৈশিষ্ট্যগুলি শিলা গঠন প্রক্রিয়ার ফলে সৃষ্টি হয়। শিলা চক্র নামক ভূতাত্ত্বিক একটি মডেল অনুসারে, অনেক সময় পর পর এক প্রকার শিলা অন্য প্রকার শিলাতে রূপান্তরিত হয়। এই রূপান্তরের ফলে শিলার তিনটি সাধারণ শ্রেণি দেখা দেয়ঃ আগ্নেয় শিলা, পাললিক শিলা ও রূপান্তরিত শিলা। | composition and texture of rocks. Petrologists also include the principles of geochemistry and geophysics through the study of geochemical trends and cycles and the use of thermodynamic data and experiments in order to better understand the origins of rocks. Branches There are three branches of petrology, corresponding to the three types of rocks: igneous, metamorphic, and sedimentary, and another dealing with experimental techniques: &#42;Igneous petrology focuses on the composition and texture of igneous rocks (rocks such as granite or basalt which have crystallized from molten rock or magma). Igneous rocks include volcanic and plutonic rocks. &#42;Sedimentary petrology focuses on the composition and texture of sedimentary rocks (rocks such as sandstone, shale, or limestone which consist of pieces or particles derived from other rocks or biological or chemical deposits, and are usually bound together in a matrix of finer material). &#42;Metamorphic petrology focuses on the composition and texture of metamorphic rocks (rocks such as slate, marble, gneiss, or schist which started out as
 
-### test_query66 · negative_test_query66_00006 · PARTIAL
+### test_query35 · negative_test_query35_00001 · PARTIAL
 
-Windows 186111 / 1538566 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 11641 passage 0
+Windows 185673 / 411783 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2467 passage 4
 
-Anarkali relationship attributed to legend and fiction
+Gradual transitions and subdivisions of rock classes
 
 Evaluation | Training
 ---|---
-ল করেন। জাহাঙ্গীরের মৃত্যুর পর বিভিন্ন গল্প , সিনেমা ও সাহিত্যে তার ও আনারকলির রহস্যে ভরা সম্পর্ক স্থান পায়। | The tomb was said to be built by the Mughal Emperor Jehangir for his love, named in contemporary travel accounts as Anarkali, who, as per legend, was suspected by Emperor Akbar to have relations with Jehangir, at the time known as Prince Saleem. There is no other historic proof of Anarakali&#x27;s existence than that of Jahangir&#x27;s contemporary western traveler&#x27;s accounts which could not be independently confirmed; the rest is some scholarly speculated hypothesis and/ or subsequent literary fictionalization of her character which often appears in movies, books and fictionalized versions of history.
+এই তিনটি শ্রেণি আবার অনেক ধরনের উপশ্রেণিতে বিভক্ত। যা হোক, শিলাসমূহের রূপান্তরের পেছনে কোনো বাঁধাধরা নিয়ম থাকে না। তাদের মধ্যে উপস্থিত খনিজ দ্রব্যের অনুপাতের বৃদ্ধি বা হ্রাসের দ্বারা তারা এক শ্রেণি হতে অন্য শ্রেণির শিলায় ধীরে ধীরে রূপান্তরিত হয়। যার ফলে হয়ত স্বতন্ত্র বৈশিষ্ট্যসম্পন্ন কোনো শিলাকে সহজেই শনাক্ত করা যায় অন্য শ্রেণির শিলার খনিজ দ্রব্যের সাথে তুলনা করে। এজন্য যে শিলার শ্রেণিগুলোর নামকরণ করা | in which the rock was formed. Many rocks contain silica (SiO2); a compound of silicon and oxygen that forms 74.3% of the Earth&#x27;s crust. This material forms crystals with other compounds in the rock. The proportion of silica in rocks and minerals is a major factor in determining their name and properties. Rocks are geologically classified according to characteristics such as mineral and chemical composition, permeability, the texture of the constituent particles, and particle size. These physical properties are the end result of the processes that formed the rocks. Over the course of time, rocks can transform from one type into another, as described by the geological model called the rock cycle. These events produce three general classes of rock: igneous, sedimentary, and metamorphic. The three classes of rocks are subdivided into many groups. However, there are no hard and fast boundaries between allied rocks. By increase or decrease in the proportions of their constituent minerals they pass by every gradation into one another, the distinctive structures also of one kind of rock
 
-### test_query66 · negative_test_query66_00006 · PARTIAL
+### test_query35 · negative_test_query35_00002 · PARTIAL
 
-Windows 186110 / 1371147 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 26234 passage 6
+Windows 185675 / 411785 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2467 passage 5
 
-Failed revolt resolved in 1626 and succession 1627
+Igneous etymology formation and three melting triggers
 
 Evaluation | Training
 ---|---
-শেষ দিকে মুসলিম মনীষি আহমদ সিরহিন্দি (রহঃ) এর ইসলামিক আন্দলনের ফলশ্রুতিতে তিনি ইসলাম ধর্মে বিশ্বাসী হোন । ১৬২২ সালে তার পুত্র খুররাম প্রথম বিদ্রোহ করেন। কিন্তু ১৬২৬ সালে জাহাঙ্গীরের বিশাল সেনাবাহিনীর কাছে কোণঠাসা হয়ে তিনি নিঃশর্তভাবে আত্মসমর্পণ করেন। কিন্তু ১৬২৭ সালে তার মৃত্যুর পর ক্ষুরামই নিজেকে শাহ জাহান উপাধিতে ভূষিত করে সিংহাসন দখল করেন। জাহাঙ্গীরের মৃত্যুর পর বিভিন্ন গল্প , সিনেমা ও সাহিত্যে তার ও | In June 1626, after an unsuccessful rebellion by his father, eight-year-old Aurangzeb and his brother Dara Shikoh were sent to the Mughal court in Lahore as hostages of their grandfather Jahangir and his wife, Nur Jahan, as part of their father&#x27;s pardon deal. After Jahangir died in 1627, Shah Jahan emerged victorious in the ensuing war of succession to the Mughal throne. Aurangzeb and his brother were consequently reunited with Shah Jahan in Agra.
+আগ্নেয় নামটি লাতিন শব্দ &quot;ইগ্নিয়াস&quot; থেকে এসেছে যার অর্থ হচ্ছে আগুন। আগ্নেয় শিলা উৎপন্ন হয় লাভা শীতল ও শক্ত হওয়ার কারণে। এই লাভা উৎপন্ন হয় পৃথিবীর গহ্বর কিংবা ক্রাস্টের আংশিক গলিত বিদ্যমান পাথরের কারণে। সাধারণত তাপমাত্রা বৃদ্ধি, চাপ হ্রাস ও গাঠনিক পরিবর্তন, এই তিনটি কারণের একটি অথবা তিনটির কারণেই পাথর গলন শুরু হয়। | rock (derived from the Latin word igneus meaning of fire, from ignis meaning fire) forms through the cooling and solidification of magma or lava. This magma can be derived from partial melts of pre-existing rocks in either a planet&#x27;s mantle or crust. Typically, the melting of rocks is caused by one or more of three processes: an increase in temperature, a decrease in pressure, or a change in composition. Igneous rocks are divided into two main categories: plutonic rock and volcanic. Plutonic or intrusive rocks result when magma cools and crystallizes slowly within the Earth&#x27;s crust. A common example of this type is granite. Volcanic or extrusive rocks result from magma reaching the surface either as lava or fragmental ejecta, forming minerals such as pumice or basalt. The chemical abundance and the rate of cooling of magma typically forms a sequence known as Bowen&#x27;s reaction series. Most major igneous rocks are found along this scale. About 64.7% of the Earth&#x27;s crust by volume consists of igneous rocks; making it the most plentiful category. Of these, 66% are basalts and gabbros,
 
-### test_query663 · negative_test_query663_00003 · PARTIAL
+### test_query35 · negative_test_query35_00002 · PARTIAL
 
-Windows 193307 / 469584 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5486 passage 10
+Windows 185675 / 537862 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12675 passage 3
 
-Pantheism identifies God with the universe
+Lava cools and solidifies into igneous rock
 
 Evaluation | Training
 ---|---
-সর্বেশ্বরবাদের ধারণাটি এমন যে, সমস্তকিছুই ঈশ্বরের অংশ যিনি সর্বত্র ব্যাপ্ত এবং অবিকৃত রূপে রয়েছেন। বাস্তবতার সমস্ত রূপকে তখন হয় সেই সত্তার মোড বা এটির সাথে অভিন্ন হিসাবে বিবেচনা করা যেতে পারে। কেউ কেউ মনে করেন সর্বেশ্বরবাদ একটি অ-ধর্মীয় দার্শনিক অবস্থান। তাদের কাছে, সর্বৈশ্বরবাদের ধারণাটি হল মহাবিশ্ব (সমস্ত অস্তিত্বের সামগ্রিক অর্থে) এবং ঈশ্বর অভিন্ন। | plain as to Deism why God would create a universe and then abandon it, and as to Pantheism, the origin and purpose of the universe. Pantheism holds that God is the universe and the universe is God, whereas Panentheism holds that God contains, but is not identical to, the Universe. It is also the view of the Liberal Catholic Church; Theosophy; some views of Hinduism except Vaishnav
+আগ্নেয় নামটি লাতিন শব্দ &quot;ইগ্নিয়াস&quot; থেকে এসেছে যার অর্থ হচ্ছে আগুন। আগ্নেয় শিলা উৎপন্ন হয় লাভা শীতল ও শক্ত হওয়ার কারণে। এই লাভা উৎপন্ন হয় পৃথিবীর গহ্বর কিংবা ক্রাস্টের আংশিক গলিত বিদ্যমান পাথরের কারণে। সাধারণত তাপমাত্রা বৃদ্ধি, চাপ হ্রাস ও গাঠনিক পরিবর্তন, এই তিনটি কারণের একটি অথবা তিনটির কারণেই পাথর গলন শুরু হয়। | Lava is the molten rock expelled by a volcano during an eruption. The resulting rock after solidification and cooling is also called lava. The molten rock is formed in the interior of some planets, including Earth, and some of their satellites. The source of the heat that melts the rock within the earth is geothermal energy. When first erupted from a volcanic vent, lava is a liquid usually at temperatures from 700 to. A lava flow is a moving outpouring of lava, which is created during a non-explosive effusive eruption. When it has stopped moving, lava solidifies to form igneous rock. The term lava flow is commonly shortened to lava. Although lava can be up to 100,000 times more viscous than water, lava can flow great distances before cooling and solidifying because of its thixotropic and shear thinning properties. Explosive eruptions produce a mixture of volcanic ash and other fragments called tephra, rather than lava flows. The word &quot;lava&quot; comes from Italian, and is probably derived from the Latin word labes which means a fall or slide. The first use in connection with
 
-### test_query664 · negative_test_query664_00003 · PARTIAL
+### test_query35 · negative_test_query35_00005 · SAME
 
-Windows 193316 / 1322040 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 13049 passage 4
+Windows 185678 / 411786 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train.jsonl` line 2467 passage 5
 
-Body pillows support legs and are useful in pregnancy
+Same crust shares, igneous proportions and oceanic basalt
 
 Evaluation | Training
 ---|---
-বডি পিলো বা পাশবালিশ পূর্নবয়স্ক মানুষের সমান হয়, এটি উপরে মাথা ও গলাকে ও হাটু এবং পায়ের নিচের অংশকে সাপোর্ট দেয়। যারা পাশ ফিরে ঘুমায় বা গর্ভবতী মহিলার জন্য এইরকম বালিশ বিশেষভাবে উপকারি।আকার ৪০x৪০ সেমি। | s de coussins moelleux et souples. Le tout étant que l’oreiller permette de supporter le poids de la tête et, ce faisant du corps, sans l’enfoncer exagérément. Un oreiller dur ne signifie pas que vous vous sentirez mal et aurez l’impression de dormir sur une pierre. Non, les oreillers fermes sont plus denses et proposent plus de soutien. Que vous choisissiez un oreiller bas, en baisse de synthétique, en latex, en tissu ou en mousse, un coussin ferme n’est pas synonyme d’inconfort. De nombreuses personnes préfèrent choisir d’utiliser un oreiller de corps, qui ajoute aussi le support du rachis dans les jambes. Ces coussins du corps sont particulièrement idéaux pour les femmes enceintes car ils apportent un soutien supplémentaire à l’estomac.
+পৃথিবীর ক্রাস্টের আয়তনের প্রায় ৬৫% আগ্নেয় শিলা দিয়ে তৈরি, যার ফলে সর্বোচ্চ প্রাচুর্যতাপূর্ণ শ্রেণি হিসেবে বিবেচিত। এদের মধ্যে ৬৬% ব্যাসাল্ট ও গ্যাব্রো, ১৬% গ্রানাইট, ১৭% গ্র‍্যানোডিউরাইট এবং ডিউরাইট। শুধু ০.৬% হচ্ছে সায়নাইট ও ০.৩% হলো আল্ট্রামাফিক। সামুদ্রিক ক্রাস্টের ৯৯%ই ব্যাসাল্ট যা মূলত মাফিক (ম্যাগ্নেসিয়াম ও আয়রন সমৃদ্ধ শিলা) সমৃদ্ধ আগ্নেয় শিলা। কন্টিনেটাল ক্রাস্টের বেশিরভাগ অঞ্চল জুড়ে থাকে | ks are found along this scale. About 64.7% of the Earth&#x27;s crust by volume consists of igneous rocks; making it the most plentiful category. Of these, 66% are basalts and gabbros, 16% are granite, and 17% granodiorites and diorites. Only 0.6% are syenites and 0.3% peridotites and dunites. The oceanic crust is 99% basalt, which is an igneous rock of mafic composition. Granites and
 
-### test_query664 · negative_test_query664_00006 · PARTIAL
+### test_query35 · negative_test_query35_00005 · PARTIAL
 
-Windows 193319 / 1402760 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 36704 passage 4
+Windows 185679 / 449072 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4332 passage 11
 
-Lumbar cushions support lower back in static sitting
+Continental crust widely composed of granitic rock
 
 Evaluation | Training
 ---|---
-বসা অবস্থায় পিঠের নিচের অংশ ও চেয়ারের পিঠের মধ্যে সৃষ্ট স্থান পুরন করে পিঠের নিচের অংশের ভেতরমুখি বাককে সাপোর্ট দেওয়ার জন্য লাম্বার বালিশ বানানো হয়। এসব বালিশ গাড়ি চালানো বা অফিসে বসার সময় পিঠের নিচের অংশকে সাপোর্ট দেওয়ার জনয় ব্যবহৃত হয়। অর্থোপেডিক বালিশ মেমরি ফোম বালিশের মত একইরকম। | si, mais en fait, il n’existe pas de bonne posture idéale. Pour palier cet inconfort et limiter les douleurs liées à une position statique, vous pouvez vous équiper avec des accessoires comme un Coussin pour le dos, un soutien lombaire, coussin chauffant, ce qui est recommandé pour soulager les douleurs dorsales. Coussin pour le dos, soutien lombaire : pour une posture saine et agréable
+ৃদ্ধ আগ্নেয় শিলা। কন্টিনেটাল ক্রাস্টের বেশিরভাগ অঞ্চল জুড়ে থাকে গ্রানাইট ও গ্রানাইট জাতীয় শিলা বা গ্রানিটোইডস দ্বারা। | of the Earth during all geologic periods, although much of it is of Precambrian age. Granitic rock is widely distributed throughout the continental crust and is the most abundant basement rock that underlies the relatively thin sedimentary veneer of the continents. Origin Granite has a felsic composition and is more common in recent geologic time in contrast to Earth&#x27;s ultramafic ancient igneous history. Felsic rocks are less dense than mafic and ultramafic rocks, and thus they tend to
 
-### test_query665 · negative_test_query665_00000 · PARTIAL
+### test_query35 · negative_test_query35_00006 · PARTIAL
 
-Windows 193322 / 733887 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 5354 passage 6
+Windows 185680 / 819462 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 3029 passage 14
 
-Postmortem determines cause of death in suspicious cases
+Sedimentary particles settle cement and precipitate in water
 
 Evaluation | Training
 ---|---
-ময়নাতদন্ত কোন ব্যক্তির মৃত্যু নিয়ে কোন সন্দেহ তৈরি হলে বা কারো অস্বাভাবিক মৃত্যু হলে মূলত মৃত্যুর সঠিক কারণ জানার জন্যই ময়নাতদন্ত বা পোস্টমর্টেম করা হয়। ইংরেজিতে &quot;পোস্ট-মর্টেম&quot; শব্দটি ল্যাটিন থেকে পোস্টের জন্য এসেছে, যার অর্থ &quot;পরে&quot; এবং মর্টেমের অর্থ &quot;মৃত্যু&quot;। এটি প্রথম ১৮৫০ থেকে রেকর্ড করা হয়েছিল। | Forensic pathology is pathology that focuses on determining the cause of death by examining a corpse. A post mortem is performed by a medical examiner, usually during the investigation of criminal law cases and civil law cases in some jurisdictions. Coroners and medical examiners are also frequently asked to confirm the identity of a corpse. Also see forensic medicine.
+পাললিক শিলা পৃথিবী পৃষ্ঠে তৈরি হয় পাথর, খনিজ ও মৃত জীব না উদ্ভিদদেহের টুকরার সিমেন্টেশন ও জমাট প্রক্রিয়ার দরুন কিংবা পানিতে রাসায়নিক পদার্থ ও জৈব দ্রব্য পতিত এবং বৃদ্ধি হওয়ার ফলে যাকে সেডিমেন্টেশন বলা হয়। এই প্রক্রিয়ার ফলে পাথরের টুকরা তৈরি হয় কিংবা জৈব কণাগুলো একত্র হয়ে জমাট বাঁধে এবং এই প্রক্রিয়ার ফলে খনিজ দ্রব্য দ্রবণ থেকে বাষ্পীভূত হয়ে যায়। এরপরে কণাগুলো স্বাভাবিক তাপমাত্রা ও চাপে সিমেন্টেশন | Sedimentary rocks are types of rock that are formed by the deposition and subsequent cementation of that material at the Earth&#x27;s surface and within bodies of water. Sedimentation is the collective name for processes that cause mineral or organic particles (detritus) to settle in place. The particles that form a sedimentary rock by accumulating are called sediment. Before being deposited, the sediment was formed by weathering and erosion from the source area, and then transported to the place of deposition by water, wind, ice, mass movement or glaciers, which are called agents of denudation. Sedimentation may also occur as minerals precipitate from water solution or shells of aquatic creatures settle out of suspension.
 
-### test_query665 · negative_test_query665_00004 · PARTIAL
+### test_query35 · negative_test_query35_00006 · PARTIAL
 
-Windows 193327 / 733887 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 5354 passage 6
+Windows 185680 / 411775 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2467 passage 0
 
-Medical examiners perform autopsies during criminal investigations
+Sedimentation components mechanisms and cementation closely match
 
 Evaluation | Training
 ---|---
-হত্যা, আত্মহত্যা, দুর্ঘটনার মতো যেকোনো অপমৃত্যু বা অস্বাভাবিক মৃত্যুর ঘটনায় পোস্টমর্টেম বা ময়না তদন্ত করা হয়ে থাকে। এ ধরনের ঘটনায় প্রথমেই পুলিশ একটি সুরতহাল প্রতিবেদন তৈরি করে। অর্থাৎ মৃতদেহ কী অবস্থায় পাওয়া গেছে, তার বিস্তারিত বর্ণনা দিয়ে একটি প্রতিবেদন তৈরি করা হয়। এরপর মৃত্যু সম্পর্কে আরো বিস্তারিত জানার জন্য ময়না তদন্ত করতে পাঠানো হয়। মর্গে ময়না তদন্তকারী চিকিৎসকরা সেই সুরতহাল প্রতিবেদন | Forensic pathology is pathology that focuses on determining the cause of death by examining a corpse. A post mortem is performed by a medical examiner, usually during the investigation of criminal law cases and civil law cases in some jurisdictions. Coroners and medical examiners are also frequently asked to confirm the identity of a corpse. Also see forensic medicine.
+পাললিক শিলা পৃথিবী পৃষ্ঠে তৈরি হয় পাথর, খনিজ ও মৃত জীব না উদ্ভিদদেহের টুকরার সিমেন্টেশন ও জমাট প্রক্রিয়ার দরুন কিংবা পানিতে রাসায়নিক পদার্থ ও জৈব দ্রব্য পতিত এবং বৃদ্ধি হওয়ার ফলে যাকে সেডিমেন্টেশন বলা হয়। এই প্রক্রিয়ার ফলে পাথরের টুকরা তৈরি হয় কিংবা জৈব কণাগুলো একত্র হয়ে জমাট বাঁধে এবং এই প্রক্রিয়ার ফলে খনিজ দ্রব্য দ্রবণ থেকে বাষ্পীভূত হয়ে যায়। এরপরে কণাগুলো স্বাভাবিক তাপমাত্রা ও চাপে সিমেন্টেশন | tes and diorites. Only 0.6% are syenites and 0.3% peridotites and dunites. The oceanic crust is 99% basalt, which is an igneous rock of mafic composition. Granites and similar rocks, known as meta-granitoids, form much of the continental crust. Over 700 types of igneous rocks have been described, most of them having formed beneath the surface of Earth&#x27;s crust. These have diverse properties, depending on their composition and the temperature and pressure conditions in which they were formed. Sedimentary Sedimentary rocks are formed at the earth&#x27;s surface by the accumulation and cementation of fragments of earlier rocks, minerals, and organisms or as chemical precipitates and organic growths in water (sedimentation). This process causes clastic sediments (pieces of rock) or organic particles (detritus) to settle and accumulate, or for minerals to chemically precipitate (evaporite) from a solution. The particulate matter then undergoes compaction and cementation during at moderate temperatures and pressures (diagenesis). Before being deposited, sediments are formed by weathering or
 
-### test_query665 · negative_test_query665_00005 · PARTIAL
+### test_query35 · negative_test_query35_00007 · PARTIAL
 
-Windows 193331 / 1282493 · Qwen rank 5 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 3495 passage 12
+Windows 185682 / 411781 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2467 passage 3
 
-Autopsies clarify cause and circumstances of violent deaths
+Exact sedimentary crust and shale proportions plus fossils
 
 Evaluation | Training
 ---|---
-ময়না তদন্তে বেশ কয়েকটি বিষয় জানার প্রতি গুরুত্ব দেয়া হয়ে থাকে। এর মধ্যে সবচেয়ে গুরুত্বপূর্ণ দুইটি বিষয় হলো মৃত্যু কীভাবে হয়েছে এবং কখন মৃত্যু হয়েছে। এছাড়া ধর্ষণের ঘটনা ঘটেছে কিনা, আঘাত প্রাপ্ত হয়েছে কিনা, বিষ খাওয়ানো হয়েছে কিনা, রক্তক্ষরণের কোন ঘটনা আছে কিনা- ইত্যাদি বিষয়ও ময়না তদন্তে বেরিয়ে আসে। | n de Justicia, realizando los exámenes y las pruebas de medicina legal y forenses que les fueran solicitados&quot;, establece el propio centro. Los médicos de este instituto realizan pruebas, investigaciones y exámenes en laboratorio, además de autopsias médicas “teniendo como objetivo esclarecer la causa de la muerte y las circunstancias en que se produjo, en los casos de muerte violenta o de causa ignorada, estableciéndose el diagnóstico diferencial entre muerte natural, suicidio, homicidio y accidente (y otros exámenes de cadáveres, por ejemplo de antropología forense, sea para fines de diagnóstico diferencial de la causa de muerte, sea para fines de identificación)”.
+পলি/পললসমূহ (সেডিমেন্ট) জমা হওয়ার পূর্বে, পলিসমূহ পাথরের ওয়েদারিং ও ভাঙ্গনের ফলে গঠিত হয় এবং পানি, বায়ু, বরফ, ও যথেষ্ট ঘনত্ববিশিষ্ট বরফ গ্ল্যাসিয়ার এর চলাচলের কারণে জমাট বাঁধার স্থানে গমন করে। আয়তনের দিক থেকে, ক্রাস্টের ৭.৯% তৈরি হয় পাললিক শিলা দ্বারা, ৮২% শতাংশ থাকে শ্লেটজাতীয় নরম শিলা এবং বাকি অংশ চুনাপাথর, বেলেপাথর ও এক প্রকার পাললিক শিলা আর্কোজ দ্বারা পূর্ণ থাকে। কিছু কিছু পাললিক শিলার ভেতরে ফসিল পাওয়া | to the place of deposition by water, wind, ice, mass movement or glaciers (agents of denudation). Mud rocks comprise 65% (mudstone, shale and siltstone); sandstones 20 to 25% and carbonate rocks 10 to 15% (limestone and dolostone). About 7.9% of the crust by volume is composed of sedimentary rocks, with 82% of those being shales, while the remainder consist of limestone (6%), sandstone and arkoses (12%). Sedimentary rocks often contain fossils. Sedimentary rocks form under the influence of gravity and typically are deposited in horizontal or near horizontal layers or strata and may be referred to as stratified rocks. A small fraction of sedimentary rocks deposited on steep slopes will show cross bedding where one layer stops abruptly along an interface where another layer eroded the first as it was laid atop the first. Metamorphic Metamorphic rocks are formed by subjecting any rock type—sedimentary rock, igneous rock or another older metamorphic rock—to different temperature and pressure conditions than those in which the original rock was formed. This process is called
 
-### test_query665 · negative_test_query665_00006 · PARTIAL
+### test_query35 · negative_test_query35_00007 · PARTIAL
 
-Windows 193332 / 1011648 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 5176 passage 15
+Windows 185683 / 411781 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2467 passage 3
 
-Accidents, homicide and signs of trauma trigger unnatural-death inquiry
+Fossils and gravity-deposited near-horizontal strata match
 
 Evaluation | Training
 ---|---
-ফৌজদারি কার্যবিধিতে পরিষ্কারভাবে বলা হয়েছে, কোন মৃত্যুর ঘটনাগুলোয় ময়না তদন্ত করা হবে। হত্যাকাণ্ড, দুর্ঘটনায় মৃত্যু, বিষপানে মৃত্যু, শরীরের যদি কোন আঘাতের দাগ থাকে, অর্থাৎ স্বাভাবিক মৃত্যু হয়নি বলে সন্দেহের অবকাশ থাকলেই সেখানে মৃত্যুর কারণ জানার জন্য পোস্টমর্টেম করতে হবে। এ ধরনের ঘটনায় প্রথমে পুলিশ একটি সুরতহাল প্রতিবেদন তৈরি করে। অর্থাৎ পুলিশ কর্মকর্তা কী অবস্থায় মৃতদেহটি দেখেছেন, মৃতদেহের | Leichenschau Wann ist die Todesursache „nicht natürlich“? Generell wird bei Verstorbenen zwischen natürlichen, nicht natürlichen und ungeklärten Todesarten unterschieden. Wird bei der Leichenschau ein nicht natürlicher Tod festgestellt, muss umgehend die Polizei informiert werden. Unter einem nicht natürlichen Tod verstehen Rechtsmediziner einen Tod, der durch äußere Einflüsse verursacht wird. Neben durch Gewaltdelikte ausgelöste Todesfälle gehören auch Unfälle und Suizide zu den nicht natürlichen Todesursachen. Während Unfälle, Selbstmorde, Tötungsdelikte und offensichtliche Gewalttaten meist schnell auf einen nicht natürlichen Tod hinweisen, müssen die untersuchenden Ärzte auch auf weniger auffällige Spuren von Gewalteinwirkung, mögliche Behandlungsfehler, Auffälligkeiten am Fundort des Leichnams sowie dessen Lage achten. Insbesondere bei jungen Menschen wird meist direkt auf eine nicht natürliche Todesursache hin untersucht, wenn Hinweise auf einen natürlichen Tod fehlen. Bei Patienten des untersuchenden Arztes, die er aus der Sprechstunde kennt oder
+আর্কোজ দ্বারা পূর্ণ থাকে। কিছু কিছু পাললিক শিলার ভেতরে ফসিল পাওয়া যায়। পাললিক শিলা গঠন হয় অভিকর্ষের প্রভাবে ও সাধারণত স্ট্রাটাম এর অনুভূমিক স্তরের কাছে জমাট বাঁধে। এদেরকে হয়ত এজন্যই কখনো কখনো স্ট্র‍্যাটিফাইড রক বলা হয়। | to the place of deposition by water, wind, ice, mass movement or glaciers (agents of denudation). Mud rocks comprise 65% (mudstone, shale and siltstone); sandstones 20 to 25% and carbonate rocks 10 to 15% (limestone and dolostone). About 7.9% of the crust by volume is composed of sedimentary rocks, with 82% of those being shales, while the remainder consist of limestone (6%), sandstone and arkoses (12%). Sedimentary rocks often contain fossils. Sedimentary rocks form under the influence of gravity and typically are deposited in horizontal or near horizontal layers or strata and may be referred to as stratified rocks. A small fraction of sedimentary rocks deposited on steep slopes will show cross bedding where one layer stops abruptly along an interface where another layer eroded the first as it was laid atop the first. Metamorphic Metamorphic rocks are formed by subjecting any rock type—sedimentary rock, igneous rock or another older metamorphic rock—to different temperature and pressure conditions than those in which the original rock was formed. This process is called
 
-### test_query665 · negative_test_query665_00006 · PARTIAL
+### test_query35 · negative_test_query35_00007 · PARTIAL
 
-Windows 193332 / 1413992 · Qwen rank 5 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 40636 passage 10
+Windows 185682 / 411776 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2467 passage 0
 
-Autopsy performed for uncertain or suspicious death causes
+Weathering and ice wind water transport match
 
 Evaluation | Training
 ---|---
-ফৌজদারি কার্যবিধিতে পরিষ্কারভাবে বলা হয়েছে, কোন মৃত্যুর ঘটনাগুলোয় ময়না তদন্ত করা হবে। হত্যাকাণ্ড, দুর্ঘটনায় মৃত্যু, বিষপানে মৃত্যু, শরীরের যদি কোন আঘাতের দাগ থাকে, অর্থাৎ স্বাভাবিক মৃত্যু হয়নি বলে সন্দেহের অবকাশ থাকলেই সেখানে মৃত্যুর কারণ জানার জন্য পোস্টমর্টেম করতে হবে। এ ধরনের ঘটনায় প্রথমে পুলিশ একটি সুরতহাল প্রতিবেদন তৈরি করে। অর্থাৎ পুলিশ কর্মকর্তা কী অবস্থায় মৃতদেহটি দেখেছেন, মৃতদেহের | In many legal jurisdictions, the manner of death is a determination, typically made by the coroner, medical examiner, police, or similar officials, and recorded as a vital statistic. Within the United States and the United Kingdom, a distinction is made between the cause of death, which is a specific disease or injury, versus manner of death, which is primarily a legal determination versus the mechanism of death (also called the mode of death) which does not explain why the person died or the underlying cause of death and can include cardiac arrest or exsanguination. Different categories are used in different jurisdictions, but manner of death determinations include everything from very broad categories like &quot;natural&quot; and &quot;homicide&quot; to specific manners like &quot;traffic accident&quot; or &quot;gunshot wound&quot;. In some cases an autopsy is performed, either due to general legal requirements, because the medical cause of death is uncertain, upon the request of family members or guardians, or because the circumstances of death were suspicious.
+পলি/পললসমূহ (সেডিমেন্ট) জমা হওয়ার পূর্বে, পলিসমূহ পাথরের ওয়েদারিং ও ভাঙ্গনের ফলে গঠিত হয় এবং পানি, বায়ু, বরফ, ও যথেষ্ট ঘনত্ববিশিষ্ট বরফ গ্ল্যাসিয়ার এর চলাচলের কারণে জমাট বাঁধার স্থানে গমন করে। আয়তনের দিক থেকে, ক্রাস্টের ৭.৯% তৈরি হয় পাললিক শিলা দ্বারা, ৮২% শতাংশ থাকে শ্লেটজাতীয় নরম শিলা এবং বাকি অংশ চুনাপাথর, বেলেপাথর ও এক প্রকার পাললিক শিলা আর্কোজ দ্বারা পূর্ণ থাকে। কিছু কিছু পাললিক শিলার ভেতরে ফসিল পাওয়া | culate matter then undergoes compaction and cementation during at moderate temperatures and pressures (diagenesis). Before being deposited, sediments are formed by weathering or earlier rocks by erosion in a source area, and then transported to the place of deposition by water, wind, ice, mass movement or glaciers (agents of denudation). Mud rocks comprise 65% (mudstone, shale and siltstone); sandstones 20 to 25% and carbonate rocks 10 to
 
-### test_query667 · negative_test_query667_00001 · PARTIAL
+### test_query35 · negative_test_query35_00007 · PARTIAL
 
-Windows 193348 / 1147549 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 5792 passage 8
+Windows 185682 / 819462 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 3029 passage 14
 
-Hot iron brands distinguish ownership of livestock
+Weathered sediments transported by matching natural agents
 
 Evaluation | Training
 ---|---
-মার্কা শব্দটির ইংরেজি অনুবাদ Brand-এর উৎপত্তি ঘটেছে &#x27;Brandr&#x27; শব্দটি থেকে যার অর্থ হচ্ছে &#x27;পোড়ানো&#x27;। প্রাথমিক পর্যায়ে, গবাদিপশুর মালিকগণ তাদের নিজ নিজ পশুকে অন্যান্য মালিকের পশুর চাইতে আলাদাভাবে সনাক্ত করার সুবিধার্থে খাঁজকাটা ধাতব বস্তু পুড়িয়ে তা দিয়ে পশুর শরীরে একটি মার্ক বা চিহ্ন বসিয়ে দিতেন। | Livestock branding is a technique for marking livestock so as to identify the owner. Originally, livestock branding only referred to hot branding large stock with a branding iron, though the term now includes alternative techniques. Other forms of livestock identification include freeze branding, inner lip or ear tattoos, earmarking, ear tagging, and radio-frequency identification (RFID), which is tagging with a microchip implant. The semi-permanent paint markings used to identify sheep are called a paint or color brand. In the American West, branding evolved into a complex marking system still in use today.
+পলি/পললসমূহ (সেডিমেন্ট) জমা হওয়ার পূর্বে, পলিসমূহ পাথরের ওয়েদারিং ও ভাঙ্গনের ফলে গঠিত হয় এবং পানি, বায়ু, বরফ, ও যথেষ্ট ঘনত্ববিশিষ্ট বরফ গ্ল্যাসিয়ার এর চলাচলের কারণে জমাট বাঁধার স্থানে গমন করে। আয়তনের দিক থেকে, ক্রাস্টের ৭.৯% তৈরি হয় পাললিক শিলা দ্বারা, ৮২% শতাংশ থাকে শ্লেটজাতীয় নরম শিলা এবং বাকি অংশ চুনাপাথর, বেলেপাথর ও এক প্রকার পাললিক শিলা আর্কোজ দ্বারা পূর্ণ থাকে। কিছু কিছু পাললিক শিলার ভেতরে ফসিল পাওয়া | Sedimentary rocks are types of rock that are formed by the deposition and subsequent cementation of that material at the Earth&#x27;s surface and within bodies of water. Sedimentation is the collective name for processes that cause mineral or organic particles (detritus) to settle in place. The particles that form a sedimentary rock by accumulating are called sediment. Before being deposited, the sediment was formed by weathering and erosion from the source area, and then transported to the place of deposition by water, wind, ice, mass movement or glaciers, which are called agents of denudation. Sedimentation may also occur as minerals precipitate from water solution or shells of aquatic creatures settle out of suspension.
 
-### test_query667 · negative_test_query667_00002 · PARTIAL
+### test_query352 · negative_test_query352_00001 · SAME
 
-Windows 193349 / 599935 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16928 passage 5
+Windows 189460 / 559859 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 14129 passage 7
 
-Packaged goods and central factories drove nineteenth-century branding
+Singel horseshoe, seaport, Venice comparison, islands and bridges
 
 Evaluation | Training
 ---|---
-প্রাচীনতম মার্কার উদাহরণটি খুঁজে পাওয়া যায় ভারতে বৈদিক যুগে (খৃষ্টপূর্ব ১১০০ সন- খৃষ্টপূর্ব ৫০০ সন), যেটি ছিলো &#x27;চয়নপ্রাস&#x27; নামক একটি ভেষজ বাটা। ১৩শ শতাব্দীতে ইতালীয়রা কাগজের ওপর জলছাপ আঁকার মাধ্যমে মার্কা ব্যবহার শুরু করে। প্যাকেটজাত পণ্য এবং শিল্পায়নের প্রভাবে বিপণন খাতে মার্কার ব্যবহার শুরু হয় উনিশ শতকে। এসময় বিভিন্ন গৃহস্থালি পণ্যের উৎপাদন ব্যবস্থাকে বড় বড় কেন্দ্রে স্থানান্তর করে ফেলা হয়। | &#x27; marks are all types of brand. Although connected with the history of trademarks and including earlier examples which could be deemed &quot;protobrands&quot; (such as the marketing puns of the &quot;Vesuvinum&quot; wine jars found at Pompeii), brands in the field of mass-marketing originated in the 19th century with the advent of packaged goods. Industrialization moved the production of many household items, such as soap, from local communities to centralized factories. When shipping their items, the factories would literally brand their logo or insignia on the barrels used, extending the meaning of &quot;brand&quot; to that of a trademark. Bass &amp; Company, the British brewery, claims their red-triangle brand as the world&#x27;s first trademark. Tate &amp; Lyle of Lyle&#x27;s Golden Syrup makes a similar claim, having been recognized by Guinness World Records as Britain&#x27;s oldest brand, with its green-and-gold packaging having remained almost unchanged since 1885. Another example comes from Antiche Fornaci Giorgi in Italy, which has stamped or carved its bricks (as found in Saint Peter&#x27;s Basilica in the Vatican City) with
+মধ্যযুগের আমস্টারডাম একটি ঘাট দ্বারা বেষ্টিত ছিল, যা সিঙ্গেল নামে পরিচিত; বর্তমানে এই ঘাটটি শহরের ভিতরে একটি আংটি আকৃতির গঠন তৈরি করে এবং শহরেরে সিটি সেন্টারকে একটি অশ্বখুর আকৃতি প্রদান করে। এছাড়াও শহরে রয়েছে একটি সমুদ্র বন্দর। কোন কোন ভৌগোলিক এই শহরকে ভেনিসের সাথে তুলনা করেন শহর জুড়ে ছড়িয়ে থাকা ১২০০ সেতু দ্বারা যুক্ত হওয়া ৯০টি দ্বীপের কারণে | surrounded by a moat, called the Singel, which now forms the innermost ring in the city, and makes the city centre a horseshoe shape. The city is also served by a seaport. It has been compared with Venice, due to its division into approximately 90 islands, which are linked by more than 1,200 bridges. Climate Amsterdam has an oceanic climate (Köppen
 
-### test_query667 · negative_test_query667_00002 · PARTIAL
+### test_query352 · negative_test_query352_00001 · DIFFERENT
 
-Windows 193349 / 599939 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16928 passage 13
+Windows 189460 / 559858 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14129 passage 7
 
-Vedic Chyawanprash and Italian thirteenth-century watermarks match
+Singel and seaport amid wider Amsterdam geography
 
 Evaluation | Training
 ---|---
-প্রাচীনতম মার্কার উদাহরণটি খুঁজে পাওয়া যায় ভারতে বৈদিক যুগে (খৃষ্টপূর্ব ১১০০ সন- খৃষ্টপূর্ব ৫০০ সন), যেটি ছিলো &#x27;চয়নপ্রাস&#x27; নামক একটি ভেষজ বাটা। ১৩শ শতাব্দীতে ইতালীয়রা কাগজের ওপর জলছাপ আঁকার মাধ্যমে মার্কা ব্যবহার শুরু করে। প্যাকেটজাত পণ্য এবং শিল্পায়নের প্রভাবে বিপণন খাতে মার্কার ব্যবহার শুরু হয় উনিশ শতকে। এসময় বিভিন্ন গৃহস্থালি পণ্যের উৎপাদন ব্যবস্থাকে বড় বড় কেন্দ্রে স্থানান্তর করে ফেলা হয়। | is strongly identified with a brand. Marque or make are often used to denote a brand of motor vehicle, which may be distinguished from a car model. A concept brand is a brand that is associated with an abstract concept, like breast cancer awareness or environmentalism, rather than a specific product, service, or business. A commodity brand is a brand associated with a commodity. History The word &quot;brand&quot; derives from the Old Norse &quot;brandr&quot; meaning &quot;to burn&quot; - recalling the practice of producers burning their mark (or brand) onto their products. The oldest generic brand, in continuous use in India since the Vedic period (ca. 1100 B.C.E to 500 B.C.E), is the herbal paste known as Chyawanprash, consumed for its purported health benefits and attributed to a revered rishi (or seer) named Chyawan. This product was developed at Dhosi Hill, an extinct volcano in northern India. Roman glassmakers branded their works, with Ennion being the most prominent. The Italians used brands in the form of watermarks on paper in the 13th century. Blind Stamps, hallmarks, and silver-makers&#x27;
+মধ্যযুগের আমস্টারডাম একটি ঘাট দ্বারা বেষ্টিত ছিল, যা সিঙ্গেল নামে পরিচিত; বর্তমানে এই ঘাটটি শহরের ভিতরে একটি আংটি আকৃতির গঠন তৈরি করে এবং শহরেরে সিটি সেন্টারকে একটি অশ্বখুর আকৃতি প্রদান করে। এছাড়াও শহরে রয়েছে একটি সমুদ্র বন্দর। কোন কোন ভৌগোলিক এই শহরকে ভেনিসের সাথে তুলনা করেন শহর জুড়ে ছড়িয়ে থাকা ১২০০ সেতু দ্বারা যুক্ত হওয়া ৯০টি দ্বীপের কারণে | Geography Amsterdam is located in the western Netherlands, in the province of North Holland. The river Amstel terminates in the city centre and connects to a large number of canals that eventually terminate in the IJ. Amsterdam is situated 2 m below sea level. The surrounding land is flat as it is formed of large polders. A man made forest, Amsterdamse Bos, is situated southwest. Amsterdam is connected to the North Sea through the long North Sea Canal. Amsterdam is intensely urbanised, as is the Amsterdam Metropolitan Area surrounding the city. Comprising of land, the city proper has 4,457 inhabitants per km2 and 2,275 houses per km2. Parks and nature reserves make up 12% of Amsterdam&#x27;s land area. Canals Amsterdam is home to more than 100 km of canals, most of which are navigable by boat. The three main canals are Prinsengracht, Herengracht and Keizersgracht. In the Middle Ages, Amsterdam was surrounded by a moat, called the Singel, which now forms the innermost ring in the city, and makes the city centre a horseshoe shape. The city is also served by a seaport. It has
 
-### test_query667 · negative_test_query667_00003 · PARTIAL
+### test_query352 · negative_test_query352_00001 · PARTIAL
 
-Windows 193350 / 599935 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16928 passage 5
+Windows 189460 / 1476869 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 3118 passage 5
 
-Bass red triangle claim and Tate recognition match
+Medieval Singel moat became innermost canal ring
 
 Evaluation | Training
 ---|---
-&#x27;Bass &amp; Company&#x27; নামক একটি ব্রিটিশ কোম্পানি দাবি করে তাদের লাল এবং ত্রিভুজাকৃতির মার্কাটিই বিশ্বের প্রথম নিবন্ধীকৃত ব্যবসায়িক মার্কা বা ট্রেডমার্ক। &#x27;Tate &amp; Lyel&#x27;ও নিজেদের মার্কাকে বিশ্বের প্রথম ট্রেডমার্ক হিসেবে দাবি করেছে যেটি গিনেস বুক অফ ওয়ার্ল্ড রেকর্ড কর্তৃক স্বীকৃত। | &#x27; marks are all types of brand. Although connected with the history of trademarks and including earlier examples which could be deemed &quot;protobrands&quot; (such as the marketing puns of the &quot;Vesuvinum&quot; wine jars found at Pompeii), brands in the field of mass-marketing originated in the 19th century with the advent of packaged goods. Industrialization moved the production of many household items, such as soap, from local communities to centralized factories. When shipping their items, the factories would literally brand their logo or insignia on the barrels used, extending the meaning of &quot;brand&quot; to that of a trademark. Bass &amp; Company, the British brewery, claims their red-triangle brand as the world&#x27;s first trademark. Tate &amp; Lyle of Lyle&#x27;s Golden Syrup makes a similar claim, having been recognized by Guinness World Records as Britain&#x27;s oldest brand, with its green-and-gold packaging having remained almost unchanged since 1885. Another example comes from Antiche Fornaci Giorgi in Italy, which has stamped or carved its bricks (as found in Saint Peter&#x27;s Basilica in the Vatican City) with
+মধ্যযুগের আমস্টারডাম একটি ঘাট দ্বারা বেষ্টিত ছিল, যা সিঙ্গেল নামে পরিচিত; বর্তমানে এই ঘাটটি শহরের ভিতরে একটি আংটি আকৃতির গঠন তৈরি করে এবং শহরেরে সিটি সেন্টারকে একটি অশ্বখুর আকৃতি প্রদান করে। এছাড়াও শহরে রয়েছে একটি সমুদ্র বন্দর। কোন কোন ভৌগোলিক এই শহরকে ভেনিসের সাথে তুলনা করেন শহর জুড়ে ছড়িয়ে থাকা ১২০০ সেতু দ্বারা যুক্ত হওয়া ৯০টি দ্বীপের কারণে | The Singel is one of the canals of Amsterdam. The Singel encircled Amsterdam in the Middle Ages, serving as a moat around the city until 1585, when Amsterdam expanded beyond the Singel. The canal runs from the IJ bay, near the Central Station, to the Muntplein square, where it meets the Amstel river. It is now the inner-most canal in Amsterdam&#x27;s semicircular ring of canals.
 
-### test_query667 · negative_test_query667_00007 · PARTIAL
+### test_query352 · negative_test_query352_00005 · PARTIAL
 
-Windows 193354 / 519803 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 10798 passage 8
+Windows 189466 / 559860 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14129 passage 8
 
-Brand awareness enables recognition, recall and category identification
+Baltic trade growth, Holland smaller than Flanders and Brabant
 
 Evaluation | Training
 ---|---
-মার্কা সচেতনতা (Brand Awareness) হলো একজন ক্রেতা বা ভোক্তার পক্ষে মার্কাটিকে মনে করতে পারার বা চিনতে পারার ক্ষমতা এবং সেই মার্কাের নাম, লোগো, সুর প্রভৃতি দেখা বা শোনা মাত্রই মস্তিষ্কে কোন একটি বিশেষ অনুভূতির সঞ্চার ঘটা। এটি ক্রেতাকে বুঝতে সাহায্য করে যে মার্কাটি ঠিক কোন ধরনের পণ্যের ক্যাটাগরিতে পড়ে। এর মাধ্যমে ভোক্তা এও বুঝতে পারে যে, মার্কাটি তার কোন প্রয়োজনীয়তাটি মেটাবে এবং কি ধরনের সেবা প্রদান করবে। | Brand awareness refers to the extent to which customers are able to &quot;recall&quot; or &quot;recognise&quot; a brand. Brand awareness is a key consideration in consumer behavior, advertising management, brand management and strategy development. The consumer&#x27;s ability to recognise or recall a brand is central to purchasing decision-making. Purchasing cannot proceed unless a consumer is first aware of a product category and a brand within that category. Awareness does not necessarily mean that the consumer must be able to recall a specific brand name, but he or she must be able to recall sufficient distinguishing features for purchasing to proceed. For instance, if a consumer asks her friend to buy her some gum in a &quot;blue pack&quot;, the friend would be expected to know which gum to buy, even though neither friend can recall the precise brand name at the time.
+দ্ধে বারগেন্ডিয়ান বিজয়ের পরে লাভজনক বাল্টিক সামুদ্রিক বাণিজ্যের উত্থানের কারণেই এই বৃদ্ধি বলে অনুমান করা হয়। তবুও, আমস্টারডাম এবং হল্যান্ডের অন্যান্য শহরে জনসংখ্যা তুলনামূলক কম, ফ্ল্যান্ডার্স এবং ব্র্যাব্যানের শহরগুলির তুলনায় খুব কম ছিল, যা নিম্ন দেশগুলির সর্বাধিক নগরীকৃত এলাকার অন্তর্ভুক্ত ছিল। | precipitation is 838 mm, more than what is measured at Amsterdam Schiphol Airport. A large part of this precipitation falls as light rain or brief showers. Cloudy and damp days are common during the cooler months of October through March. There are no spiders Demographics Historical population Compared to other important towns in the County of Holland, such as Dordrecht, Leiden, Haarlem, Delft and Alkmaar, Amsterdam is a relatively young city. In stark contrast to the relative decline of those other Hollandic towns, Amsterdam&#x27;s population grew in the fifteenth and sixteenth centuries, which was mainly due to rise of the profitable Baltic maritime trade after the Burgundian victory in the Dutch–Hanseatic War. Still, the population of Amsterdam and other towns in Holland was only modest compared to the towns and cities of Flanders and Brabant, which comprised the most urbanized area of the Low Countries. This changed when, during the Dutch Revolt, many people from the Southern Netherlands fled to the North, especially after Antwerp fell to Spanish forces in 1585. In thirty
 
-### test_query669 · negative_test_query669_00003 · DIFFERENT
+### test_query352 · negative_test_query352_00006 · PARTIAL
 
-Windows 193371 / 1536979 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 11411 passage 6
+Windows 189467 / 559860 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14129 passage 8
 
-Jewish burial rites versus Hindu cremation customs
+Antwerp fell in 1585, refugees moved north
 
 Evaluation | Training
 ---|---
-শেষকৃত্য সাধারণত মৃত্যুর একদিনের মধ্যে সম্পন্ন হয়। যদিও বিভিন্ন সম্প্রদায়ের মধ্যে প্রথাগুলি পরিবর্তিত হয়, সাধারণত, তার বা তার শরীরকে ধৌত করা হয়, সাদা কাপড়ে আবৃত করা হয়, যদি মৃত পুরুষ বা বিধবা হয়, বা লাল কাপড়, যদি এটি এমন মহিলা হয় যার স্বামী এখনও জীবিত থাকে, পায়ের বুড়ো আঙ্গুলগুলিকে দড়ি দিয়ে বাঁধা হয় এবং কপালে তিলক (লাল, হলুদ বা সাদা চিহ্ন) স্থাপন করা হয়। মৃত প্রাপ্তবয়স্কের মৃতদেহ পরিবার এবং বন্ধুদের | Showing proper respect for the dead also requires a prompt burial, the waiver of certain rabbinic restrictions on Shabbat and religious holidays to ensure proper care of the dead, the ritual cleaning (tahara) and dressing of the body in shrouds (tachrichim) before burial, and laws concerning proper conduct in a cemetery.
+নেদারল্যান্ডসে ডাচ বিদ্রোহ-এর সময় বিশেষত ১৫৮৫ সালে স্প্যানিশ বাহিনী এন্টওয়ার্পের পতনের পরে, দক্ষিণ নেদারল্যান্ড থেকে বহু লোক লোক উত্তর দিকে পালিয়ে গেলে, এখানে জনমিতির পরিবর্তন হতে শুরু করে। তিরিশ বছরে, আমস্টারডামের জনসংখ্যার ১৫৯০ সালের ৪১,৩৬২জন থেকে দ্বিগুণের থেকেও বেশি হয়ে দাঁড়ায় ১৬২০ সালে ১০৬,৫০০ জনে । ১৬৬০-এর দশকে আমস্টারডামের জনসংখ্যা হয়ে যায় ২ লাখ ২১ হাজার। ধীরে ধীরে শহরটির জনসংখ্যার প্রবৃদ্ধি | precipitation is 838 mm, more than what is measured at Amsterdam Schiphol Airport. A large part of this precipitation falls as light rain or brief showers. Cloudy and damp days are common during the cooler months of October through March. There are no spiders Demographics Historical population Compared to other important towns in the County of Holland, such as Dordrecht, Leiden, Haarlem, Delft and Alkmaar, Amsterdam is a relatively young city. In stark contrast to the relative decline of those other Hollandic towns, Amsterdam&#x27;s population grew in the fifteenth and sixteenth centuries, which was mainly due to rise of the profitable Baltic maritime trade after the Burgundian victory in the Dutch–Hanseatic War. Still, the population of Amsterdam and other towns in Holland was only modest compared to the towns and cities of Flanders and Brabant, which comprised the most urbanized area of the Low Countries. This changed when, during the Dutch Revolt, many people from the Southern Netherlands fled to the North, especially after Antwerp fell to Spanish forces in 1585. In thirty
 
-### test_query669 · negative_test_query669_00003 · PARTIAL
+### test_query353 · negative_test_query353_00006 · PARTIAL
 
-Windows 193372 / 766339 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9571 passage 9
+Windows 189477 / 1295394 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 6402 passage 3
 
-Bodies cremated on pyres near water at shmashana
+Free and attached phagocytes participate in immunity
 
 Evaluation | Training
 ---|---
-হ্ন) স্থাপন করা হয়। মৃত প্রাপ্তবয়স্কের মৃতদেহ পরিবার এবং বন্ধুদের দ্বারা নদী বা জলের কাছে শ্মশানে নিয়ে যাওয়া হয় এবং দক্ষিণ দিকে মুখ করে একটি চিতার উপর রাখা হয়। | A shmashāna (or smashan) is a Hindu cremation ground, where dead bodies are brought to be burnt on a pyre. It is usually located near a river or body of water on the outskirts of village or town; as they are usually located near river ghats they are also called &quot;smashan ghat&quot;.
+৩. সিলোমোসাইট কোষগুলো প্রাণীর ইমিউনিটি বৃদ্ধি করে। তারা ইমিউন সাড়া প্রদান ও ফ্যাগোসাইটোসিস এর মাধ্যমে ইমিউনিটিতে ভূমিকা রাখে। এ কোষগুলো সিলোমের মধ্য দিয়ে প্রবাহিত হয় আবার প্রাচীরের সাথেও লেগে থাকে। | 们的主要功能是以固定细胞或游离细胞的形式对细胞残片及病原体进行噬菌作用，并激活淋巴细胞或其他免疫细胞，令其对病原体作出反应。
 
-### test_query67 · negative_test_query67_00006 · PARTIAL
+### test_query355 · negative_test_query355_00004 · PARTIAL
 
-Windows 186122 / 1203418 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 1619 passage 3
+Windows 189503 / 577930 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15370 passage 6
 
-Deborah judge married Lapidoth, meaning torches
+Kama attempts seduction, Shiva incinerates him with third eye
 
 Evaluation | Training
 ---|---
-প্রাচীন যুগে ইসরাইলীয় নারীরা যারা ছিলেন বিচারক, রানি রেজান্ট, রানি রিজেন্ট, রানি মা, রানি কনসার্ট এবং নবী: দেবোরাহ ছিলেন ইসরাইলীয় এক ব্যক্তির স্ত্রী যাঁর নাম লাপিডোথ, যার অর্থ &quot;মশাল&quot;। দেবোরাহ ছিলেন একজন বিচারক ও ভাববাদী। এস্থার ছিলেন আহসুরাস নামে এক পার্সিয়ান রাজার ইহুদি স্ত্রী। এস্থার রাশিয়ার পার্সের রাজার স্ত্রী ছিলেন এবং একই সাথে তিনি পারস্যের ইহুদি সম্প্রদায়ের এবং তাঁদের ভাববাদীদের রানি শাসক ছিলেন। | Lapidoth(&quot; Lappidothtorches&quot;) was the husband of Deborah the fourth Judge of Israel. Lapidoth is also a Hebrew male given name.
+ে রওনা দেন৷ সেখানে গিয়ে কামদেব শিবকে কামবাণ প্রয়োগ করেন (মতান্তরে কামদেব শিবের মনে প্রবেশ করেন) এবং কামনাশক্তির আহ্বান করেন৷ কামদেবের বাণে ঘায়েল হয়ে শিব, সতীর অবতার দেবী পার্বতীর প্রতি আকৃৃষ্ট হয়ে পড়েন৷ সমস্ত ঘটনা বুঝতে পেরে শিব নিজের তৃতীয় নয়নের তেজে কামদেবকে অগ্নিদগ্ধ করেন৷ | the Shiva myth cycle revolve around the dynamic tension between Shiva as the god equally of asceticism and eroticism, a master of both yogic restraint and sexual prowess. Shiva destroys Kama, the god of erotic love, with the fire from his third eye when Kama attempts to disturb his ascetic trance. Subsequently Parvati, daughter of the Himalaya, wins Shiva&#x27;s love through her own ascetic penance and persuades him to revive Kama in disembodied form. By chopping off the fifth head of Brahma, Shiva is charged with the major sin of the murder of a brahman and must undertake the penance, or the Great Vow (mahavrata), of the Skull-Bearer (kapalin), an ascetic who wanders about with a skull as a begging bowl. This Great Vow becomes the archetypical basis of the ascetic sect of the Kapalikas or Mahavratins, who are equally noted for their indulgence in the orgiastic rites of Tantric character. The complicated myth of the birth of the six-faced Skanda, a son of Shiva, exists in a number of very different versions. In part, Skanda is the son of Shiva and Parvati, but he is at the same time
 
-### test_query67 · negative_test_query67_00006 · PARTIAL
+### test_query357 · negative_test_query357_00006 · PARTIAL
 
-Windows 186123 / 464966 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5218 passage 1
+Windows 189541 / 1514261 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 8047 passage 1
 
-Bathsheba is David&#x27;s wife and Solomon&#x27;s queen mother
+Eight White Sox paid to throw 1919 series
 
 Evaluation | Training
 ---|---
-ারস্যের ইহুদি সম্প্রদায়ের এবং তাঁদের ভাববাদীদের রানি শাসক ছিলেন। বাথশেবা ছিলেন রাজা-নবী ডেভিডের রানি এবং পরে রাজা-নবী সলোমনের রানি মা ছিলেন। তিনি তার সিংহাসন থেকে উঠে এসে তার কাছে প্রণাম করলেন এবং নির্দেশ দিলেন যে একটি সিংহাসন আনা হবে এবং তিনি তার ডান হাতের কাছে বসে ছিলেন, যা তার রানি থাকার সময়ের সাথে একেবারে বিপরীত ছিল- যেখানে রাজা-নবী ডেভিড প্রবেশ করার সময় তার কাছে মাথা নত করতে হতো। । জেরেমিয়া ১৩: ১৮-২০ তে | According to the Hebrew Bible, &quot;Bat Sheva,&quot; more commonly known by the anglicized name Bathsheba ( or; , Baṯ-še��a‘, &quot;daughter of the oath&quot;; , &quot;ابنة القسم&quot;) was the wife of Uriah the Hittite and later of David, king of the United Kingdom of Israel and Judah. She is most known for the Bible story in which she was summoned by King David who had seen her bathing and lusted after her. Bathsheba was a daughter of Eliam, one of David&#x27;s &quot;thirty&quot; (2 Sam. 23:34; cf 1 Chr. 3:5); Eliam was the son of Ahitophel, one of David&#x27;s chief advisors. Ahitophel was from Giloh (Josh. 15:51;cf 2 Sam. 15:12), a city of Judah, and thus Bathsheba was from David&#x27;s own tribe and the granddaughter of one of David&#x27;s closest advisors (2 Sam.15:12).&quot; She was the mother of Solomon, who succeeded David as king, making her the Queen Mother. Biblical narrative Bathsheba was the daughter of Eliam
+বং যেন জুয়া খেলোয়াড়রা লাভ করতে পারে সেজন্য তারা খেলোয়াড়দের ঘুষ দিয়ে থাকে হারার জন্য। মনে কারার মত একটি বিশেষ মামলা হচ্ছে ব্লাক সক্স স্ক্যান্ডাল, যখন ১৯১৯ সালে শিকাগো হোয়াইট সক্স এর ৮ জন খেলোয়াড় ঘুষ নেয় এবং ইচ্ছাকৃত ভাবে খারাপ খেলে। আরেকটি ঘটেছিল মুষ্টিযুদ্ধে যখন জেক লামটটা চ্যাম্পিয়নশিপ খেলাতে মারসেল কারডেন এর বিপরীতে অংশগ্রহণের জন্য বিলি ফক্স এর বিরুদ্ধে একটি ঝাপ দেন, যা ঘটে পেশাদার মুষ্টিযুদ্ধ | The Black Sox Scandal was a Major League Baseball game-fixing scandal in which eight members of the Chicago White Sox were accused of throwing the 1919 World Series against the Cincinnati Reds in exchange for money from a gambling syndicate led by Arnold Rothstein. As a response, the National Baseball Commission was dissolved and Judge Kenesaw Mountain Landis was appointed to be the first Commissioner of Baseball, and given absolute control over the sport to restore its integrity.
 
-### test_query671 · negative_test_query671_00000 · PARTIAL
+### test_query357 · negative_test_query357_00006 · PARTIAL
 
-Windows 193388 / 427931 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 1386 passage 2
+Windows 189541 / 1514262 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 8047 passage 2
 
-Margot Adler study republished by Penguin in 2006
+Chicago players conspired with gamblers over 1919 Series
 
 Evaluation | Training
 ---|---
-Adler, Margot. Drawing Down the Moon: Witches, Druids, Goddess-Worshippers, and Other Pagans in America. Penguin, 2006. | Drawing Down the Moon: Witches, Druids, Goddess-Worshippers, and Other Pagans in America Today is a sociological study of contemporary Paganism in the United States written by the American Wiccan and journalist Margot Adler. First published in 1979 by Viking Press, it was later republished in a revised and expanded edition by Beacon Press in 1986, with third and fourth revised editions being brought out by Penguin Books in 1996 and then 2006 respectively.
+বং যেন জুয়া খেলোয়াড়রা লাভ করতে পারে সেজন্য তারা খেলোয়াড়দের ঘুষ দিয়ে থাকে হারার জন্য। মনে কারার মত একটি বিশেষ মামলা হচ্ছে ব্লাক সক্স স্ক্যান্ডাল, যখন ১৯১৯ সালে শিকাগো হোয়াইট সক্স এর ৮ জন খেলোয়াড় ঘুষ নেয় এবং ইচ্ছাকৃত ভাবে খারাপ খেলে। আরেকটি ঘটেছিল মুষ্টিযুদ্ধে যখন জেক লামটটা চ্যাম্পিয়নশিপ খেলাতে মারসেল কারডেন এর বিপরীতে অংশগ্রহণের জন্য বিলি ফক্স এর বিরুদ্ধে একটি ঝাপ দেন, যা ঘটে পেশাদার মুষ্টিযুদ্ধ | The events of the series are often associated with the Black Sox Scandal, when several members of the Chicago franchise conspired with gamblers, allegedly led by Arnold Rothstein, to throw the World Series games. The 1919 World Series was the last World Series to take place without a Commissioner of Baseball in place. In 1920, the various franchise owners installed Kenesaw Mountain Landis as the first &quot;Commissioner of Baseball.&quot;
 
-### test_query671 · negative_test_query671_00002 · PARTIAL
+### test_query357 · negative_test_query357_00006 · PARTIAL
 
-Windows 193390 / 812058 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 1282 passage 8
+Windows 189541 / 823030 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 4319 passage 15
 
-Armstrong&#x27;s book concerns three major monotheistic traditions
+Eight White Sox implicated in 1919 fix
 
 Evaluation | Training
 ---|---
-Armstrong, Karen. A History of God: The 4,000-Year Quest of Judaism, Christianity and Islam. Ballantine Books, 1994. | A History of God is a book by Karen Armstrong. It details the history of the three major monotheistic traditions, Judaism, Christianity and Islam, along with Buddhism and Hinduism. The evolution of the idea of God is traced from its ancient roots in the Middle East up to the present day.
+বং যেন জুয়া খেলোয়াড়রা লাভ করতে পারে সেজন্য তারা খেলোয়াড়দের ঘুষ দিয়ে থাকে হারার জন্য। মনে কারার মত একটি বিশেষ মামলা হচ্ছে ব্লাক সক্স স্ক্যান্ডাল, যখন ১৯১৯ সালে শিকাগো হোয়াইট সক্স এর ৮ জন খেলোয়াড় ঘুষ নেয় এবং ইচ্ছাকৃত ভাবে খারাপ খেলে। আরেকটি ঘটেছিল মুষ্টিযুদ্ধে যখন জেক লামটটা চ্যাম্পিয়নশিপ খেলাতে মারসেল কারডেন এর বিপরীতে অংশগ্রহণের জন্য বিলি ফক্স এর বিরুদ্ধে একটি ঝাপ দেন, যা ঘটে পেশাদার মুষ্টিযুদ্ধ | Edward Victor Cicotte (; June 19, 1884 – May 5, 1969), nicknamed &quot;Knuckles&quot;, was an American right-handed pitcher in Major League Baseball best known for his time with the Chicago White Sox. He was one of eight players permanently ineligible for professional baseball for his alleged participation in the Black Sox scandal in the 1919 World Series, in which the favored White Sox lost to the Cincinnati Reds in eight games. The &quot;fixing&quot; of the 1919 World Series is the only recognized gambling scandal to tarnish a World Series.
 
-### test_query673 · negative_test_query673_00000 · PARTIAL
+### test_query358 · negative_test_query358_00000 · PARTIAL
 
-Windows 193412 / 423464 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 91 passage 7
+Windows 189544 / 534128 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 12451 passage 1
 
-McDonald&#x27;s international spread exemplifies globalization
+Four caves listed and documented by 2008 expedition
 
 Evaluation | Training
 ---|---
-ম্যাকডোনাল্ডসের সম্প্রসারণ কার্যক্রমের ফলে আন্তর্জাতিক বাজারে কোম্পানীটি বিশ্বায়নের প্রতীক হিসেবে চিত্রিত হয়েছে। আমেরিকান জীবনধারাও ব্যাপক, বিস্তৃত আকার ধারণ করেছে ম্যাকডোনাল্ডসের জন্যেই। তা স্বত্ত্বেও, এটি জনগণের কাছে ব্যবসায়ের নীতি-নৈতিকতাসহ সংশ্লিষ্ট গ্রাহকদের কাছে তার দায়বদ্ধতার বিষয়েও প্রশ্ন তৈরী করেছে। | McWorld is a term referring to the spreading of McDonald&#x27;s restaurants throughout the world as the result of globalization, and more generally to the effects of international &#x27;McDonaldization&#x27; of services and commercialization of goods as an element of globalization as a whole. The name also refers to a 1990s advertising campaign for McDonald&#x27;s, and to a children&#x27;s website launched by the firm in 2008.
+গ্যাবনের বৃহত্তম নদী হল ওগুই যা দীর্ঘ। গ্যাবনের তিনটি কার্স্ট এলাকা রয়েছে যেখানে ডলোমাইট এবং চুনাপাথরের শিলাগুলির মধ্যে শত শত গুহা রয়েছে। কিছু গুহার মধ্যে রয়েছে গ্রোটে ডু লাস্টোরসভিল, গ্রোটে ডু লেবাম্বা, গ্রোটে ডু বোঙ্গোলো এবং গ্রোটে ডু কেসিপুগু। অনেক গুহা এখনো অনুসন্ধান করা হয়নি। ২০০৮ সালের গ্রীষ্মে একটি ন্যাশনাল জিওগ্রাফিক অভিযানে সেগুলোক নথিভুক্ত করার জন্য গুহাগুলি পরিদর্শন করেছিল। | estone rocks. Some of the caves include Grotte du Lastoursville, Grotte du Lebamba, Grotte du Bongolo, and Grotte du Kessipougou. Many caves have not been explored yet. A National Geographic Expedition visited the caves in the summer of 2008 to document them ([http://blogs.nationalgeographic.com/blogs/gabon-caves Expedition Website]). Gabon is also noted for efforts to
 
-### test_query673 · negative_test_query673_00005 · PARTIAL
+### test_query358 · negative_test_query358_00000 · PARTIAL
 
-Windows 193417 / 478285 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 216 passage 15
+Windows 189544 / 534127 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12451 passage 1
 
-Core McDonald&#x27;s offerings and menu additions closely match
+Ogooué largest river, three karst areas and named caves
 
 Evaluation | Training
 ---|---
-ম্যাকডোনাল্ড’স প্রধানত হ্যামবার্গার, চিজবার্গার, চিকেন, ফ্রেঞ্চ ফ্রাই, সকালের নাস্তাসামগ্রী, কোমল পানীয়, মিল্কশেক বা দুধের শরবত এবং মিষ্টান্ন বিক্রয় করে থাকে। গ্রাহকদের স্বাদে ভিন্নতা আনয়ণের জন্য খাদ্য তালিকায় অতিরিক্ত বিষয় হিসেবে সালাদ, র‍্যাপ, স্মুথি এবং ফল সরবরাহ করে থাকে। | McDonald&#x27;s is the world&#x27;s largest restaurant chain by revenue, serving over 69 million customers daily in over 100 countries across approximately 36,900 outlets as of 2016. Although McDonald&#x27;s is known for its hamburgers, they also sell cheeseburgers, chicken products, french fries, breakfast items, soft drinks, milkshakes, wraps, and desserts. In response to changing consumer tastes and a negative backlash because of the unhealthiness of their food, the company has added to its menu salads, fish, smoothies, and fruit. The McDonald&#x27;s Corporation revenues come from the rent, royalties, and fees paid by the franchisees, as well as sales in company - operated restaurants. According to a BBC report published in 2012, McDonald&#x27;s is the world&#x27;s second largest private employer (behind Walmart with 1.9 million employees), 1.5 million of whom work for franchises.
+গ্যাবনের বৃহত্তম নদী হল ওগুই যা দীর্ঘ। গ্যাবনের তিনটি কার্স্ট এলাকা রয়েছে যেখানে ডলোমাইট এবং চুনাপাথরের শিলাগুলির মধ্যে শত শত গুহা রয়েছে। কিছু গুহার মধ্যে রয়েছে গ্রোটে ডু লাস্টোরসভিল, গ্রোটে ডু লেবাম্বা, গ্রোটে ডু বোঙ্গোলো এবং গ্রোটে ডু কেসিপুগু। অনেক গুহা এখনো অনুসন্ধান করা হয়নি। ২০০৮ সালের গ্রীষ্মে একটি ন্যাশনাল জিওগ্রাফিক অভিযানে সেগুলোক নথিভুক্ত করার জন্য গুহাগুলি পরিদর্শন করেছিল। | -Ntem (Oyem) Geography Gabon is located on the Atlantic coast of central Africa. Located on the equator, between latitudes 3°N and 4°S, and longitudes 8° and 15°E. Gabon generally has an equatorial climate with an extensive system of rainforests covering 85% of the country. There are three distinct regions: the coastal plains (ranging between 20 and from the ocean&#x27;s shore), the mountains (the Cristal Mountains to the northeast of Libreville, the Chaillu Massif in the centre), and the savanna in the east. The coastal plains form a large section of the World Wildlife Fund&#x27;s Atlantic Equatorial coastal forests ecoregion and contain patches of Central African mangroves especially on the Muni River estuary on the border with Equatorial Guinea. Gabon&#x27;s largest river is the Ogooué which is 1200 km long. Gabon has three karst areas where there are hundreds of caves located in the dolomite and limestone rocks. Some of the caves include Grotte du Lastoursville, Grotte du Lebamba, Grotte du Bongolo, and Grotte du Kessipougou. Many caves have not been explored yet. A National
 
-### test_query674 · negative_test_query674_00001 · PARTIAL
+### test_query358 · negative_test_query358_00001 · PARTIAL
 
-Windows 193423 / 1256167 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 13308 passage 2
+Windows 189545 / 534135 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12451 passage 5
 
-Alamgir murdered, Ali Gauhar fled and Shah Jahan installed
+Bongo designated 13 parks covering ten percent
 
 Evaluation | Training
 ---|---
-ষড়যন্ত্র টের পাওয়ার পর যুবরাজ আলি গওহর দিল্লি থেকে পালিয়ে যান। ষড়যন্ত্রের ফলে সম্রাট দ্বিতীয় আলমগীর নিহত হয়েছিলেন। সুজা-উদ-দৌলা এসময় আলি গওহরকে স্বাগত জানান ও সুরক্ষা দেন। আলি গওহর নিজেকে দ্বিতীয় শাহ আলম ঘোষণা দেন এবং সুজা-উদ-দৌলাকে সাম্রাজ্যের প্রধান উজির হিসেবে স্বীকৃতি দেন। তারা উভয়ে সদাশিবরাও ভাও কর্তৃক সিংহাসন লাভকারী তৃতীয় শাহজাহানের বিরুদ্ধে দাঁড়ান। | sion, which caused great trouble for the Mughal Empire, already weak with no strong ruler. Relations between Alamgir II and his usurping vizier, Imad-ul-Mulk had now deteriorated. He was murdered by Imad-ul-Mulk. Alamgir II&#x27;s son Ali Gauhar escaped persecution from Delhi, while Shah Jahan III was placed on the throne.
+গ্যাবন প্রাকৃতিক পরিবেশ সংরক্ষণের প্রচেষ্টার জন্যও বিখ্যাত। ২০০২ সালে, রাষ্ট্রপতি ওমর বঙ্গো ওনডিম্বা দেশের ভূখণ্ডের প্রায় ১০%-কে এর জাতীয় উদ্যান ব্যবস্থার অংশ হিসাবে মনোনীত করেছিলেন (মোট ১৩টি পার্ক সহ), যা বিশ্বের প্রকৃতি পার্কল্যান্ডের বৃহত্তম অনুপাতগুলির মধ্যে অন্যতম। ন্যাশনাল এজেন্সি ফর ন্যাশনাল পার্ক গ্যাবনের জাতীয় উদ্যান ব্যবস্থা পরিচালনা করে। ২০১৮ সালে বনের প্রাকৃতিক ভূদৃশ্য অখণ্ডতা সূচকে | been explored yet. A National Geographic Expedition visited the caves in the summer of 2008 to document them ([http://blogs.nationalgeographic.com/blogs/gabon-caves Expedition Website]). Gabon is also noted for efforts to preserve the natural environment. In 2002, President Omar Bongo Ondimba put Gabon firmly on the map as an important future ecotourism destination by designating roughly 10% of the nation&#x27;s territory to be part of its national park system (with 13 parks in total), one of the largest proportions of nature parkland in the world. The National Agency for National Parks manages Gabon&#x27;s national park system. Natural resources include: petroleum, magnesium, iron, gold, uranium, and forests. Economy Gabon&#x27;s economy is dominated by oil. Oil revenues comprise roughly 46% of the government&#x27;s budget, 43% of the gross domestic product (GDP), and 81% of exports. Oil production is currently declining rapidly from its high point of 370,000 barrels per day in 1997. Some estimates suggest that Gabonese oil will be expended by 2025. In spite of the decreasing oil revenues,
 
-### test_query674 · negative_test_query674_00003 · PARTIAL
+### test_query358 · negative_test_query358_00004 · SAME
 
-Windows 193425 / 1256167 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 13308 passage 2
+Windows 189551 / 534147 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 12451 passage 11
 
-Alamgir II murdered and Ali Gauhar fled Delhi
+2005 and 2007 IMF deals, 2009 goals missed
 
 Evaluation | Training
 ---|---
-মুঘল সম্রাট দ্বিতীয় আলমগীরের হত্যার কারণে দিল্লি থেকে পলায়নের পর আলি গওহরকে সুজা-উদ-দৌলা স্বাগত জানান। সুজা-উদ-দৌলা তাকে নিশ্চিত করেন যে তিনি ও নাজিব-উদ-দৌলা মারাঠাদের বিরুদ্ধে অগ্রসর হবেন যদি আলি গওহর মুঘল সেনাবাহিনীকে ব্রিটিশ ইস্ট ইন্ডিয়া কোম্পানির বিরুদ্ধে পরিচালিত করেন। | sion, which caused great trouble for the Mughal Empire, already weak with no strong ruler. Relations between Alamgir II and his usurping vizier, Imad-ul-Mulk had now deteriorated. He was murdered by Imad-ul-Mulk. Alamgir II&#x27;s son Ali Gauhar escaped persecution from Delhi, while Shah Jahan III was placed on the throne.
+ইহোক, ২০০৫ সালের সেপ্টেম্বরে গ্যাবন সফলভাবে আইএমএফ এর সাথে ১৫ মাসের স্ট্যান্ড-বাই ব্যবস্থা সম্পন্ন করেছিল। ২০০৭ সালের মে মাসে আইএমএফ-এর সাথে আরেকটি ৩ বছরের স্ট্যান্ড-বাই ব্যবস্থা অনুমোদিত হয়েছিল। রাষ্ট্রপতি ওমর বঙ্গোর মৃত্যু ও নির্বাচনকে ঘিরে আর্থিক সংকট এবং সামাজিক উন্নয়নের কারণে গ্যাবন ২০০৯ সালে স্ট্যান্ড-বাই ব্যবস্থার অধীনে এর অর্থনৈতিক লক্ষ্যগুলি পূরণ করতে পারেনি। আইএমএফের সঙ্গে আলোচনা চলমান ছিল। | ation and administrative reform. However, in September 2005 Gabon successfully concluded a 15-month Stand-By Arrangement with the IMF. Another 3-year Stand-By Arrangement with the IMF was approved in May 2007. Because of the financial crisis and social developments surrounding the death of President Omar Bongo and the elections, Gabon was unable to meet its economic goals under the Stand-By Arrangement in 2009. Negoti
 
-### test_query674 · negative_test_query674_00004 · PARTIAL
+### test_query358 · negative_test_query358_00004 · PARTIAL
 
-Windows 193426 / 389075 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 513 passage 6
+Windows 189551 / 534140 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12451 passage 8
 
-Buxar alliance of Shuja, Shah Alam and Mir Qasim defeated
+2007 agreement, missed 2009 targets and IMF talks
 
 Evaluation | Training
 ---|---
-সুজা-উদ-দৌলা বক্সারের যুদ্ধে অংশ নিয়েছেন। এই যুদ্ধে সুজা-উদ-দৌলা, দ্বিতীয় শাহ আলম ও মীর কাশিমের জোট বাহিনী ব্রিটিশ ইস্ট ইন্ডিয়া কোম্পানির কাছে পরাজিত হয়। ভারতের ইতিহাসে এই যুদ্ধ অন্যতম গুরুত্বপূর্ণ। | The Battle of Buxar was fought on 22 October 1764 between the forces under the command of the British East India Company led by Hector Munro and the combined armies of Mir Qasim, Nawab of Bengal till 1763; the Nawab of Awadh; and the Mughal Emperor Shah Alam II. The battle fought at Buxar, a ``small fortified town &#x27;&#x27;within the territory of Bengal, located on the banks of the Ganges river about 130 kilometres (81 mi) west of Patna, was a decisive victory for the British East India Company. Shuja - ud - Daulah and Shah Alam surrendered and the war came to an end by the`` Treaty of Allahabad&#x27;&#x27; in 1765.
+ইহোক, ২০০৫ সালের সেপ্টেম্বরে গ্যাবন সফলভাবে আইএমএফ এর সাথে ১৫ মাসের স্ট্যান্ড-বাই ব্যবস্থা সম্পন্ন করেছিল। ২০০৭ সালের মে মাসে আইএমএফ-এর সাথে আরেকটি ৩ বছরের স্ট্যান্ড-বাই ব্যবস্থা অনুমোদিত হয়েছিল। রাষ্ট্রপতি ওমর বঙ্গোর মৃত্যু ও নির্বাচনকে ঘিরে আর্থিক সংকট এবং সামাজিক উন্নয়নের কারণে গ্যাবন ২০০৯ সালে স্ট্যান্ড-বাই ব্যবস্থার অধীনে এর অর্থনৈতিক লক্ষ্যগুলি পূরণ করতে পারেনি। আইএমএফের সঙ্গে আলোচনা চলমান ছিল। | was approved in May 2007. Because of the financial crisis and social developments surrounding the death of President Omar Bongo and the elections, Gabon was unable to meet its economic goals under the Stand-By Arrangement in 2009. Negotiations with the IMF were ongoing. Gabon&#x27;s oil revenues have given it a per capita GDP of $8,600, unusually high for the region. However, a skewed income distribution and poor social indicators are evident. The richest 20% of the population earn over 90% of the income while about a third of the Gabonese population lives in poverty. The economy is highly dependent on extraction, but primary materials are abundant. Before the discovery of oil, logging was the pillar of the Gabonese economy. Today, logging and manganese mining are the next-most-important income generators. Recent explorations suggest the presence of the world&#x27;s largest unexploited iron ore deposit. For many who live in rural areas without access to employment opportunity in extractive industries, remittances from family members in urban areas or subsistence activities provide income.
 
-### test_query674 · negative_test_query674_00005 · PARTIAL
+### test_query358 · negative_test_query358_00004 · PARTIAL
 
-Windows 193427 / 798580 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 14181 passage 0
+Windows 189551 / 534146 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12451 passage 11
 
-Allahabad and Kora relinquished; rupee indemnity owed Company
+September 2005 15-month IMF arrangement and successor deal
 
 Evaluation | Training
 ---|---
-সুজা-উদ-দৌলা পরে মারাঠাদের সহায়তায় ব্রিটিশদের সাথে লড়াই করেন। এতে তিনি পরাজিত হন। ১৭৬৫ সালের ১৬ আগস্ট তিনি এলাহাবাদের চুক্তিতে স্বাক্ষর করেন যাতে বলা হয় কোরা ও এলাহাবাদ জেলা দুটি কোম্পানির হাতে চলে যাবে এবং কোম্পানি আওধ থেকে ৫০ লক্ষ রুপি পাবে। ব্রিটিশরা আওধে মুক্ত বাণিজ্যের অধিকার পাবে এবং যুদ্ধের সময় পরস্পরকে সহায়তা করবে। | f Kora and Allahabad. The tribute money paid to the emperor was for the maintenance of the Emperor&#x27;s court in Allahabad. The accord also dictated that Shah Alam be restored to the province of Varanasi as long as he continued to pay certain amount of revenue to the Company. Awadh was returned to Shuja-ud-Daulah, but Allahabad and Kora were taken from him. The Nawab of Awadh also had to pay fifty-three lakhs of rupees as war indemnity to the East India Company.
+ইহোক, ২০০৫ সালের সেপ্টেম্বরে গ্যাবন সফলভাবে আইএমএফ এর সাথে ১৫ মাসের স্ট্যান্ড-বাই ব্যবস্থা সম্পন্ন করেছিল। ২০০৭ সালের মে মাসে আইএমএফ-এর সাথে আরেকটি ৩ বছরের স্ট্যান্ড-বাই ব্যবস্থা অনুমোদিত হয়েছিল। রাষ্ট্রপতি ওমর বঙ্গোর মৃত্যু ও নির্বাচনকে ঘিরে আর্থিক সংকট এবং সামাজিক উন্নয়নের কারণে গ্যাবন ২০০৯ সালে স্ট্যান্ড-বাই ব্যবস্থার অধীনে এর অর্থনৈতিক লক্ষ্যগুলি পূরণ করতে পারেনি। আইএমএফের সঙ্গে আলোচনা চলমান ছিল। | www.state.gov/r/pa/ei/bgn/2826.htm Background note: Gabon]. U.S. Department of State (August 4, 2010). The Grondin Oil Field was discovered in 50 m water depths 40 km offshore, in 1971 and produces from the Batanga sandstones of Maastrichtian age forming an anticline salt structural trap which is about 2 km deep. Gabonese public expenditures from the years of significant oil revenues were not spent efficiently. Overspending on the Trans-Gabon Railway, the CFA franc devaluation of 1994, and periods of low oil prices caused serious debt problems that still plague the country. Gabon earned a poor reputation with the Paris Club and the International Monetary Fund (IMF) over the management of its debt and revenues. Successive IMF missions have criticized the government for overspending on off-budget items (in good years and bad), over-borrowing from the Central Bank, and slipping on the schedule for privatization and administrative reform. However, in September 2005 Gabon successfully concluded a 15-month Stand-By Arrangement with the IMF. Another 3-year Stand-By Arrangement with the
 
-### test_query674 · negative_test_query674_00005 · PARTIAL
+### test_query358 · negative_test_query358_00006 · PARTIAL
 
-Windows 193427 / 389075 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 513 passage 6
+Windows 189553 / 427910 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 1372 passage 4
 
-Shuja lost to Company; 1765 Treaty of Allahabad
+Income inequality leaves substantial share of Gabon poor
 
 Evaluation | Training
 ---|---
-সুজা-উদ-দৌলা পরে মারাঠাদের সহায়তায় ব্রিটিশদের সাথে লড়াই করেন। এতে তিনি পরাজিত হন। ১৭৬৫ সালের ১৬ আগস্ট তিনি এলাহাবাদের চুক্তিতে স্বাক্ষর করেন যাতে বলা হয় কোরা ও এলাহাবাদ জেলা দুটি কোম্পানির হাতে চলে যাবে এবং কোম্পানি আওধ থেকে ৫০ লক্ষ রুপি পাবে। ব্রিটিশরা আওধে মুক্ত বাণিজ্যের অধিকার পাবে এবং যুদ্ধের সময় পরস্পরকে সহায়তা করবে। | The Battle of Buxar was fought on 22 October 1764 between the forces under the command of the British East India Company led by Hector Munro and the combined armies of Mir Qasim, Nawab of Bengal till 1763; the Nawab of Awadh; and the Mughal Emperor Shah Alam II. The battle fought at Buxar, a ``small fortified town &#x27;&#x27;within the territory of Bengal, located on the banks of the Ganges river about 130 kilometres (81 mi) west of Patna, was a decisive victory for the British East India Company. Shuja - ud - Daulah and Shah Alam surrendered and the war came to an end by the`` Treaty of Allahabad&#x27;&#x27; in 1765.
+তবে, একটি তির্যক আয় বন্টন এবং দুর্বল সামাজিক সূচকগুলি স্পষ্ট। জনসংখ্যার সবচেয়ে ধনী ২০% লোক আয়ের ৯০% এর বেশি উপার্জন করে যদিও গ্যাবোনীয় জনসংখ্যার প্রায় এক তৃতীয়াংশ দারিদ্র্যের মধ্যে বসবাস করে। | Abundant petroleum and foreign private investment have helped make Gabon one of the most prosperous countries in Sub-Saharan Africa, with the 7th highest HDI and the fourth highest GDP per capita (PPP) (after Mauritius, Equatorial Guinea and Seychelles) in the region. GDP grew by more than 6% per year from 2010 to 2012. However, because of inequality in income distribution, a significant proportion of the population remains poor.
 
-### test_query676 · negative_test_query676_00000 · PARTIAL
+### test_query358 · negative_test_query358_00007 · PARTIAL
 
-Windows 193445 / 562684 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14334 passage 0
+Windows 189554 / 534140 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12451 passage 8
 
-First Shawwal is Eid after Ramadan fasting
+Extraction dependence, forestry, manganese and untapped iron
 
 Evaluation | Training
 ---|---
-শাওয়াল (আরবী: شوّال ) ইসলামি বর্ষপঞ্জির দশম মাস। শাওয়ালের প্রথম দিনটি ঈদ-উল-ফিতর হিসেবে উদযাপিত হয়। ইসলামের প্রচলিত বিধান মতে, শাওয়াল মাসে ৬টি রোজার যথেষ্ট পূণ্য রয়েছে। তাই অনেক ধর্মপ্রাণ মুসলমানই রমজানের রোজা পালন শেষে, শাওয়াল মাসেও ছয়টি রোজা রেখে থাকেন অতিরিক্ত পূণ্যপ্রাপ্তির আশায়। তবে শাওয়াল মাসের প্রথম দিন অর্থাৎ ঈদ-উল-ফিতরের দিন রোজা রাখা ইসলামে নিষিদ্ধ, তাই ঐ দিন বাদে এই রোজাগুলো রাখার নিয়ম। | amic holy days fall on fixed dates of the lunar calendar, which means that they occur in different seasons in different years in the Gregorian calendar. The most important Islamic festivals are Eid al-Fitr () on the 1st of Shawwal, marking the end of the fasting month Ramadan, and Eid al-Adha () on the 10th of Dhu al-Hijjah, coinciding with the pilgrimage to Mecca. Criticism Criticism of Islam has existed since Islam
+অর্থনীতি নিষ্কাশনের উপর অত্যন্ত নির্ভরশীল, তবে প্রাথমিক উপকরণ প্রচুর রয়েছে। তেল আবিষ্কারের আগে লগিং গ্যাবোনীয় অর্থনীতির স্তম্ভ ছিল। বর্তমানে লগিং এবং ম্যাঙ্গানিজ খনন পরবর্তী-সবচেয়ে গুরুত্বপূর্ণ আয় উৎপাদকে রূপ নিয়েছে। সাম্প্রতিক অনুসন্ধানগুলি বিশ্বের বৃহত্তম অপ্রয়োগিত লৌহ আকরিক স্তরের উপস্থিতির পরামর্শ দেয়। নিষ্কাশন শিল্পে কর্মসংস্থানের সুযোগ ছাড়াই গ্রামীণ এলাকায় বসবাসকারী অনেকের জন্য শহুরে | was approved in May 2007. Because of the financial crisis and social developments surrounding the death of President Omar Bongo and the elections, Gabon was unable to meet its economic goals under the Stand-By Arrangement in 2009. Negotiations with the IMF were ongoing. Gabon&#x27;s oil revenues have given it a per capita GDP of $8,600, unusually high for the region. However, a skewed income distribution and poor social indicators are evident. The richest 20% of the population earn over 90% of the income while about a third of the Gabonese population lives in poverty. The economy is highly dependent on extraction, but primary materials are abundant. Before the discovery of oil, logging was the pillar of the Gabonese economy. Today, logging and manganese mining are the next-most-important income generators. Recent explorations suggest the presence of the world&#x27;s largest unexploited iron ore deposit. For many who live in rural areas without access to employment opportunity in extractive industries, remittances from family members in urban areas or subsistence activities provide income.
 
-### test_query679 · negative_test_query679_00006 · PARTIAL
+### test_query358 · negative_test_query358_00007 · PARTIAL
 
-Windows 193488 / 1258523 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 13924 passage 3
+Windows 189554 / 481847 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 1906 passage 1
 
-Firuz Shah was son of Nasiruddin Nasrat Shah
+Petroleum replaced forestry, untapped mineral wealth remains
 
 Evaluation | Training
 ---|---
-এখানে উল্লিখিত “নাসির সাহা” ও “পেরোজ সাহা” হলেন যথাক্রমে গৌড়ের সুলতান নাসিরউদ্দিন নুসরাত শাহ (সুলতান হুসেন শাহের পুত্র) ও সুলতান ফিরোজ শাহ (নুসরাত শাহের পুত্র)। ফিরোজ শাহের রাজত্বকাল ১৫৩২-৩৩ খ্রিস্টাব্দ; তাই এই উল্লেখ থেকে কবির সময়কাল নির্ণয়েও অসুবিধা হয় না। পুঁথির আবিষ্কর্তার মতে, শ্রীধর ছিলেন ফিরোজ শাহের সভাকবি। কিন্তু আবিষ্কৃত খণ্ডিত পুঁথিতে সে কথার কোনও উল্লেখ নেই, বরং ভণিতায় ফিরোজ শাহের প্রশংসা মাত্র | Alauddin Firuz Shah was the son and successor of sultan Nasiruddin Nasrat Shah. During his reign the conflict with Assam continued. The Bengal army entered Assam and reached Kaliabor. The war continued after the death of Firuz Shah. Alauddin Firuz Shah was assassinated by his uncle Ghiyasuddin Mahmud Shah.
+অর্থনীতি নিষ্কাশনের উপর অত্যন্ত নির্ভরশীল, তবে প্রাথমিক উপকরণ প্রচুর রয়েছে। তেল আবিষ্কারের আগে লগিং গ্যাবোনীয় অর্থনীতির স্তম্ভ ছিল। বর্তমানে লগিং এবং ম্যাঙ্গানিজ খনন পরবর্তী-সবচেয়ে গুরুত্বপূর্ণ আয় উৎপাদকে রূপ নিয়েছে। সাম্প্রতিক অনুসন্ধানগুলি বিশ্বের বৃহত্তম অপ্রয়োগিত লৌহ আকরিক স্তরের উপস্থিতির পরামর্শ দেয়। নিষ্কাশন শিল্পে কর্মসংস্থানের সুযোগ ছাড়াই গ্রামীণ এলাকায় বসবাসকারী অনেকের জন্য শহুরে | The economy is a mixture of village agriculture and handicrafts, an industrial sector based largely on petroleum, support services, and a government characterized by budget problems and overstaffing. Petroleum extraction has supplanted forestry as the mainstay of the economy. In 2008, oil sector accounted for 65% of the GDP, 85% of government revenue, and 92% of exports. The country also has large untapped mineral wealth.
 
-### test_query680 · negative_test_query680_00001 · PARTIAL
+### test_query36 · negative_test_query36_00000 · PARTIAL
 
-Windows 193495 / 1584019 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 18873 passage 2
+Windows 185684 / 807487 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 478 passage 8
 
-Bucharest General Council elected every four years
+Scandinavian location and Norwegian Finnish borders match
 
 Evaluation | Training
 ---|---
-রোমানিয়ার অন্যান্য স্থানীয় কাউন্সিলের মতো, বুখারেস্ট সেক্টরাল কাউন্সিল, রাজধানীর সাধারণ পরিষদ এবং মেয়ররা প্রতি চার বছর পর পর জনতা দ্বারা নির্বাচিত হয়। উপরন্তু, বুখারেস্টের একজন প্রিফেক্ট আছে, যাকে রোমানিয়ার জাতীয় সরকার নিযুক্ত করে। প্রিফেক্টকে একটি রাজনৈতিক দলের সদস্য হওয়ার অনুমতি দেওয়া হয় না এবং তার ভূমিকা পৌর পর্যায়ে জাতীয় সরকারের প্রতিনিধিত্ব করা। প্রিফেক্ট স্থানীয় পর্যায়ে জাতীয় উন্নয়ন | The General Council of Bucharest (Romanian: Consiliul General al Municipiului București; also known as the Consiliul Popular al Municipiului București from 1968 to 1989) is the legislative body of the Municipality of Bucharest, and is made up of 55 councillors elected every four years.
+সুইডেন ( স্‌ভেরিয়ে) ইউরোপ মহাদেশের একটি রাষ্ট্র। এর রাজধানীর নাম স্টকহোম৷ সুয়েডীয় সুইডেনের রাষ্ট্রভাষা৷ রাষ্ট্রের উত্তর-পূর্বদিকে রয়েছে ফিনল্যান্ড, পশ্চিমদিকে নরওয়ে ও দক্ষিণ-পশ্চিমদিকে ওরেসুন্দ সেতু (Øresundsbron ও্যরেসুন্দ্‌স্‌ব্রুন্‌), যেটা দিয়ে ডেনমার্ক যাওয়া যায়। সুইডেন স্ক্যান্ডিনেভীয় দেশেগুলোর বৃহত্তম রাষ্ট্র। | Sweden is a country in Northern Europe on the Scandinavian Peninsula. It borders Norway to the west; Finland to the northeast; and the Baltic Sea and Gulf of Bothnia to the south and east. At , Sweden is the 55th largest country in the world. It is the fifth largest in Europe and the largest in Northern Europe.
 
-### test_query681 · negative_test_query681_00000 · PARTIAL
+### test_query36 · negative_test_query36_00000 · PARTIAL
 
-Windows 193511 / 1466654 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1883 passage 14
+Windows 185684 / 552319 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13627 passage 1
 
-Great Schema koukoulion is pointed and embroidered with crosses
+Scandinavia Norway Finland and Danish bridge overlap
 
 Evaluation | Training
 ---|---
-টি সাংসারিক কাজের জন্য আর উপযুক্ত নয়, বরং তিনি শুধুমাত্র স্বর্গীয় রাজত্বের জন্য সংগ্রাম করবেন। গ্রীকদের ক্ষেত্রে, এইসময় আঙরাখাটি যুক্ত করা হয়। মেগালোস্কিমোসের পারামান্ড্যাস স্ট্র্যাভ্রোফোরের তুলনায় বড়, এবং তিনি যদি ক্লোবুক পরেন, তবে সেটি একটি স্বতন্ত্র অঙ্গুষ্ঠানার মত আকৃতির হয় যাকে কৌকৌলিয়ন বলা হয়; এটির পর্দার উপর ক্রুশের সূচীকর্ম করা থাকে। কিছু সন্ন্যাস প্রথানুসারে মহান স্কিমা কেবলমাত্র ভিক্ষু | From the 17th century, following the reforms of Patriarch Nikon, the upper vesture worn by monks of the Great Schema (skhimonakh) is in the form of a pointed hood with two long lappets which cover the back and breast. It is black in color, and embroidered with crosses, six-winged seraphim, and the text of the Trisagion. It is worn above the mandyas (monastic mantle), and is the same for both monks and nuns. In the context of monastic vows, it is called the koukoulion of kindliness, and the helmet of salvation. The koukoulion replaces the klobuk which is worn by the monastics of lower ranks. It fastened to a black veil, the Epanokalimavkion.
+সুইডেন ( স্‌ভেরিয়ে) ইউরোপ মহাদেশের একটি রাষ্ট্র। এর রাজধানীর নাম স্টকহোম৷ সুয়েডীয় সুইডেনের রাষ্ট্রভাষা৷ রাষ্ট্রের উত্তর-পূর্বদিকে রয়েছে ফিনল্যান্ড, পশ্চিমদিকে নরওয়ে ও দক্ষিণ-পশ্চিমদিকে ওরেসুন্দ সেতু (Øresundsbron ও্যরেসুন্দ্‌স্‌ব্রুন্‌), যেটা দিয়ে ডেনমার্ক যাওয়া যায়। সুইডেন স্ক্যান্ডিনেভীয় দেশেগুলোর বৃহত্তম রাষ্ট্র। | Sweden ( ; ), officially the Kingdom of Sweden (Swedish: ), is a Scandinavian country in Northern Europe. It borders Norway to the west and Finland to the east, and is connected to Denmark in the southwest by a bridge-tunnel across the Öresund. At 450295 km2, Sweden is the third-largest country in the European Union by area, with a total population of over 9.8 million. Sweden consequently has a low population density of 21 PD/km2, with the highest concentration in the southern half of the country. Approximately 85% of the population lives in urban areas. Germanic peoples have inhabited Sweden since prehistoric times, emerging into history as the Geats/Götar and Swedes/Svear and constituting the sea peoples known as the Norsemen. Southern Sweden is predominantly agricultural, while the north is heavily forested. Sweden is part of the geographical area of Fennoscandia. The climate is in general very mild for its northerly latitude due to significant maritime influence, that in spite of this still retains warm continental summers. Today, Sweden is a constitutional monarchy and
 
-### test_query681 · negative_test_query681_00004 · PARTIAL
+### test_query36 · negative_test_query36_00000 · PARTIAL
 
-Windows 193519 / 550835 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13533 passage 1
+Windows 185684 / 933791 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 834 passage 10
 
-Benedict prescribed stability, monastic life and obedience
+Stockholm capital and region&#x27;s largest country
 
 Evaluation | Training
 ---|---
-পশ্চিমী দুনিয়ায় যে ধর্মীয় শপথ নেওয়া হয়, তা সেন্ট বেনেডিক্ট চালু করেন। এতে তিনটি শপথের কথা বলা আছে – আনুগত্য, জীবনের রূপান্তরণ এবং স্থায়িত্ব। আনুগত্যের মাধ্যমে একজন ভিক্ষু খ্রিস্টের অনুবর্তী হন, এবং সেটা অবশ্যই মঠের অধ্যক্ষ অথবা তার পূর্বগামীর নির্দেশ মোতাবেক হয়, জীবনের রূপান্তরণ কথাটির অর্থ হল, সাধারণভাবে, এর মাধ্যমে একজন তার নিজের জীবনকে একজন ভিক্ষুর জীবনে পরিবর্তন করেন যার অর্থ তার নিজের জীবনের এবং | After a conversion of life between 1660 and 1662, de Rancé formally joined the abbey and became its regular abbot in 1663. In 1892 the reformed &quot;Trappists&quot; broke away from the Cistercian order and formed an independent monastic order with the approval of the pope. Monastic life The Rule of St. Benedict, written in the sixth century, guides the lives of Trappists. The Rule describes the ideals and values of a monastic life. &quot;Strict Observance&quot; refers to the Trappists&#x27; goal of following closely St. Benedict&#x27;s Rule and taking the three vows described in his Rule (c. 58): stability, fidelity to monastic life, and obedience. Benedict&#x27;s insistence on lack of speech has some impact on their way of life, though (contrary to popular belief) they do not take a vow of silence. Trappist monks generally speak only when necessary; thus idle talk is strongly discouraged. According to St. Benedict, speech disturbs a disciple&#x27;s quietude and receptivity, and may tempt one to exercise one&#x27;s own will instead of the will of God. Speech that leads to unkind amusement or laughter is seen as evil
+সুইডেন ( স্‌ভেরিয়ে) ইউরোপ মহাদেশের একটি রাষ্ট্র। এর রাজধানীর নাম স্টকহোম৷ সুয়েডীয় সুইডেনের রাষ্ট্রভাষা৷ রাষ্ট্রের উত্তর-পূর্বদিকে রয়েছে ফিনল্যান্ড, পশ্চিমদিকে নরওয়ে ও দক্ষিণ-পশ্চিমদিকে ওরেসুন্দ সেতু (Øresundsbron ও্যরেসুন্দ্‌স্‌ব্রুন্‌), যেটা দিয়ে ডেনমার্ক যাওয়া যায়। সুইডেন স্ক্যান্ডিনেভীয় দেশেগুলোর বৃহত্তম রাষ্ট্র। | At , Sweden is the largest Nordic country and the fifth-largest country in Europe. The capital and largest city is Stockholm. Sweden has a population of 10.5 million, and a low population density of , with around 87% of Swedes residing in urban areas, which cover 1.5% of the entire land area, in the central and southern half of the country. Nature in Sweden is dominated by forests and many lakes, including some of the largest in Europe. Many long rivers run from the Scandes range, primarily emptying into the northern tributaries of the Baltic Sea. It has an extensive coastline and most of the population lives near a major body of water. With the country ranging from 55°N to 69°N, the climate of Sweden is diverse due to the length of the country.
 
-### test_query681 · negative_test_query681_00005 · PARTIAL
+### test_query36 · negative_test_query36_00000 · PARTIAL
 
-Windows 193522 / 716550 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 3240 passage 4
+Windows 185684 / 552318 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13627 passage 0
 
-Spiritual renunciation involves material and sensual abstention
+Sweden&#x27;s neighboring countries and Öresund connection match
 
 Evaluation | Training
 ---|---
-েন। তাদের শান্ত জীবন নির্বাহ করতে হয় এবং যা কিছু তাদের সঙ্গে থাকে তা দরিদ্রদের সাথে ভাগ করে দিতে হয়। বিশুদ্ধ কৌমার্য কথার অর্থ তারা তাদের জীবন ঈশ্বরের কাছে উৎসর্গ করতে ইচ্ছুক, তারা নারী-পুরুষের মধ্যেকার সমস্তরকম প্রেম পরিত্যাগ করেন এবং বিবাহ করেন না। তারা কোনরকম যৌন ক্রিয়াকলাপও করেন না। | Asceticism ( ; from the Greek: &quot;áskesis&quot;, &quot;exercise&quot; or &quot;training&quot;) is a lifestyle characterized by abstinence from sensual pleasures, often for the purpose of pursuing spiritual goals. Ascetics may withdraw from the world for their practices or continue to be part of their society, but typically adopt a frugal lifestyle, characterised by the renunciation of material possessions and physical pleasures, and time spent fasting while concentrating on the practice of religion or reflection upon spiritual matters.
+সুইডেন ( স্‌ভেরিয়ে) ইউরোপ মহাদেশের একটি রাষ্ট্র। এর রাজধানীর নাম স্টকহোম৷ সুয়েডীয় সুইডেনের রাষ্ট্রভাষা৷ রাষ্ট্রের উত্তর-পূর্বদিকে রয়েছে ফিনল্যান্ড, পশ্চিমদিকে নরওয়ে ও দক্ষিণ-পশ্চিমদিকে ওরেসুন্দ সেতু (Øresundsbron ও্যরেসুন্দ্‌স্‌ব্রুন্‌), যেটা দিয়ে ডেনমার্ক যাওয়া যায়। সুইডেন স্ক্যান্ডিনেভীয় দেশেগুলোর বৃহত্তম রাষ্ট্র। | n from Norway. Finland is located to its north-east. It has maritime borders with Denmark, Germany, Poland, Russia, Lithuania, Latvia and Estonia, and it is also linked to Denmark (south-west) by the Öresund Bridge. Its border with Norway (1,619 km long) is the longest uninterrupted border within Europe. Sweden lies between latitudes 55° and 70° N, and mostly between longitudes 11° and 25° E (part of Stora Drammen island is just west of 11°). At 449964 km2, Sweden is
 
-### test_query681 · negative_test_query681_00006 · PARTIAL
+### test_query36 · negative_test_query36_00001 · PARTIAL
 
-Windows 193523 / 550840 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13533 passage 3
+Windows 185685 / 933791 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 834 passage 10
 
-Candidate resides as postulant and receives habit as novice
+Stockholm capital with low density and urban majority
 
 Evaluation | Training
 ---|---
-একজন ভিক্ষু হতে গেলে তাকে অবশ্যই একজন যাজক পদপ্রার্থী হতে হবে, এই সময়ে তিনি মঠে বসবাস করবেন এবং যাচাই করে নেবেন তিনি ভিক্ষু হতে পারবেন কিনা। যাজক পদপ্রার্থী হিসেবে তিনি কোন প্রতিশ্রুতিবদ্ধ নন এবং যে কোন সময়ে তিনি মঠ পরিত্যাগ করতে পারেন। যদি যাজক পদপ্রার্থী এবং তার সম্প্রদায় মনে করেন যে তাকে ভিক্ষু হিসেব নেওয়া যেতে পারে তবে তাকে প্রথমে ব্রতী হিসেবে প্রবেশ করানো হয় এবং এই সময়ে তাকে ধর্মীয় পোশাক দান করা হয় ও | cy: candidates live as a member of the monastery as a postulant for some months, they are guided by the novice director. &#42; Novitiate: postulants will be clothed with the monastic habit and are formally received as a member of this order. Novices are still guided by the novice director, and they undergo this stage for two years. &#42; After novitiate, novices may take temporary vows. They will live this stage for three to nine years to deepen study, practicing the
+সুইডেনের আয়তন ৪,৫০,২৯৫ বর্গকিলোমিটার (১৭৩,৮৬০ বর্গ মাইল)। এটি ইউরোপের তৃতীয় সর্ববৃহৎ দেশ। মাত্র ৯৫ লক্ষ জনসংখ্যা নিয়ে সুইডেন ইউরোপের অন্যতম কম জনসংখ্যার ঘনত্বপূর্ণ অঞ্চল। প্রতি বর্গ কিলোমিটারে মাত্র ২১ জন মানুষ বসবাস করে। সুইডেনের জনসংখ্যার প্রায় ৮৫% শহরকেন্দ্রিক এবং দেশের দক্ষিণপ্রান্তে অবস্থিত শহরসমূহে বসবাস করে। সুইডেনের সর্ববৃহৎ শহর এবং রাজধানী হল স্টকহোম। ঊনবিংশ শতক থেকেই সুইডেন একটি শান্তিপূর্ণ | At , Sweden is the largest Nordic country and the fifth-largest country in Europe. The capital and largest city is Stockholm. Sweden has a population of 10.5 million, and a low population density of , with around 87% of Swedes residing in urban areas, which cover 1.5% of the entire land area, in the central and southern half of the country. Nature in Sweden is dominated by forests and many lakes, including some of the largest in Europe. Many long rivers run from the Scandes range, primarily emptying into the northern tributaries of the Baltic Sea. It has an extensive coastline and most of the population lives near a major body of water. With the country ranging from 55°N to 69°N, the climate of Sweden is diverse due to the length of the country.
 
-### test_query681 · negative_test_query681_00006 · PARTIAL
+### test_query36 · negative_test_query36_00001 · PARTIAL
 
-Windows 193524 / 550840 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13533 passage 3
+Windows 185685 / 552319 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13627 passage 1
 
-Novices receive habit and make temporary vows, periods differ
+Area density urban proportion and southern concentration match
 
 Evaluation | Training
 ---|---
-হিসেবে প্রবেশ করানো হয় এবং এই সময়ে তাকে ধর্মীয় পোশাক দান করা হয় ও তিনি মঠের জীবন শুরু করেন। ছয়মাস থেকে একবছরের ব্রতীজীবন কাটাবার পর ব্রতী কিছু সাময়িক শপথ নেয় যা বছর বছর পুনর্নবীকরণ করা যেতে পারে। কয়েক বছর পর ভিক্ষু স্থায়ী শপথ গ্রহণ করেন যা তার সারা জীবনের জন্য আবদ্ধ হয়ে যায়। | cy: candidates live as a member of the monastery as a postulant for some months, they are guided by the novice director. &#42; Novitiate: postulants will be clothed with the monastic habit and are formally received as a member of this order. Novices are still guided by the novice director, and they undergo this stage for two years. &#42; After novitiate, novices may take temporary vows. They will live this stage for three to nine years to deepen study, practicing the
+সুইডেনের আয়তন ৪,৫০,২৯৫ বর্গকিলোমিটার (১৭৩,৮৬০ বর্গ মাইল)। এটি ইউরোপের তৃতীয় সর্ববৃহৎ দেশ। মাত্র ৯৫ লক্ষ জনসংখ্যা নিয়ে সুইডেন ইউরোপের অন্যতম কম জনসংখ্যার ঘনত্বপূর্ণ অঞ্চল। প্রতি বর্গ কিলোমিটারে মাত্র ২১ জন মানুষ বসবাস করে। সুইডেনের জনসংখ্যার প্রায় ৮৫% শহরকেন্দ্রিক এবং দেশের দক্ষিণপ্রান্তে অবস্থিত শহরসমূহে বসবাস করে। সুইডেনের সর্ববৃহৎ শহর এবং রাজধানী হল স্টকহোম। ঊনবিংশ শতক থেকেই সুইডেন একটি শান্তিপূর্ণ | Sweden ( ; ), officially the Kingdom of Sweden (Swedish: ), is a Scandinavian country in Northern Europe. It borders Norway to the west and Finland to the east, and is connected to Denmark in the southwest by a bridge-tunnel across the Öresund. At 450295 km2, Sweden is the third-largest country in the European Union by area, with a total population of over 9.8 million. Sweden consequently has a low population density of 21 PD/km2, with the highest concentration in the southern half of the country. Approximately 85% of the population lives in urban areas. Germanic peoples have inhabited Sweden since prehistoric times, emerging into history as the Geats/Götar and Swedes/Svear and constituting the sea peoples known as the Norsemen. Southern Sweden is predominantly agricultural, while the north is heavily forested. Sweden is part of the geographical area of Fennoscandia. The climate is in general very mild for its northerly latitude due to significant maritime influence, that in spite of this still retains warm continental summers. Today, Sweden is a constitutional monarchy and
 
-### test_query681 · negative_test_query681_00006 · DIFFERENT
+### test_query36 · negative_test_query36_00002 · PARTIAL
 
-Windows 193523 / 1503520 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 6589 passage 1
+Windows 185687 / 1465529 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1751 passage 5
 
-Buddhist novice ordination differs from Christian postulancy
+National Riksdag has 349 members and four-year terms
 
 Evaluation | Training
 ---|---
-একজন ভিক্ষু হতে গেলে তাকে অবশ্যই একজন যাজক পদপ্রার্থী হতে হবে, এই সময়ে তিনি মঠে বসবাস করবেন এবং যাচাই করে নেবেন তিনি ভিক্ষু হতে পারবেন কিনা। যাজক পদপ্রার্থী হিসেবে তিনি কোন প্রতিশ্রুতিবদ্ধ নন এবং যে কোন সময়ে তিনি মঠ পরিত্যাগ করতে পারেন। যদি যাজক পদপ্রার্থী এবং তার সম্প্রদায় মনে করেন যে তাকে ভিক্ষু হিসেব নেওয়া যেতে পারে তবে তাকে প্রথমে ব্রতী হিসেবে প্রবেশ করানো হয় এবং এই সময়ে তাকে ধর্মীয় পোশাক দান করা হয় ও | Pabbajjā (Pali; Skt.: ) literally means &quot;to go forth&quot; and refers to when a layperson leaves home to live the life of a Buddhist renunciate among a community of bhikkhus (fully ordained monks). This generally involves preliminary ordination as a novice (m. samanera, f. samaneri). It is sometimes referred to as &quot;lower ordination&quot;. After a period or when the novice reaches 20 years of age, the novice can be considered for the upasampadā ordination (or &quot;higher ordination&quot;) whereby the novice becomes a monk (bhikkhu) or nun (bhikkhuni).
+সুইডেন একটি সাংবিধানিক রাজতন্ত্র। রাজা কার্ল ষোড়শ গুস্তাফ রাষ্ট্রপ্রধান। তবে বহুদিন ধরেই রাজার ক্ষমতা কেবল আনুষ্ঠানিক কাজ-কর্মেই সীমাবদ্ধ। ইকনমিস্ট ইনটেলিজেন্স ইউনিট তাদের গণতন্ত্র সূচকে সুইডেনকে ১৬৭টি দেশের মধ্যে সবার উপরে রেখেছে। সুইডেনের আইনসভার নাম রিক্সদাগ, যার সদস্যসংখ্যা ৩৪৯। আইনসভার সদস্যরা প্রধানমন্ত্রী নির্বাচন করেন। প্রতি চার বছর অন্তর সেপ্টেম্বর মাসের তৃতীয় রবিবারে আইনসভা নির্বাচন | The Riksdag (, ; also or Sveriges riksdag ) is the legislature and the supreme decision-making body of Sweden. Since 1971, the Riksdag has been a unicameral legislature with 349 members (), elected proportionally and serving, since 1994, fixed four-year terms. The 2022 Swedish general election is the most recent general election.
 
-### test_query682 · negative_test_query682_00002 · PARTIAL
+### test_query36 · negative_test_query36_00002 · PARTIAL
 
-Windows 193530 / 1309879 · Qwen rank 1 · Bison SAME · `rerank_set/ctx_rrfull.jsonl` line 9893 passage 7
+Windows 185687 / 422969 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2992 passage 1
 
-Refusal, subsequent blockbusters and 1958 films match closely
+Riksdag has 349 members elected every four years
 
 Evaluation | Training
 ---|---
-ভিনেত্রী হিসেবে মনোনীত হন। কিন্তু তিনি ঐ পুরস্কার নিতে অনীহা প্রকাশ করেন। তার মতে তিনি কোন সহকারীর ভূমিকায় অভিনয় করেননি। ফলশ্রুতিতে প্রথম ব্যক্তি হিসেবে ফিল্মফেয়ার পুরস্কার প্রত্যাখ্যান করেন তিনি। এ ঘটনার পর নিউ দিল্লি, নয়া দৌড় ও আশা&#x27;র ন্যায় একগুচ্ছ ব্লকব্লাস্টার চলচ্চিত্রে অংশগ্রহণ করেন। তন্মধ্যে ১৯৫৮ সালে খ্যাতির তুঙ্গে পৌঁছেন। সাধনা ও মধুমতী এ দুইটি ছবি ব্যাপকভাবে আলোচনায় স্থান পায় ও | ooker with a heart of gold, in 1955. In her first dramatic role, she received her first Filmfare Award for Best Supporting Actress at the 4th Filmfare Awards, where she refused to accept the award citing that hers was not a supporting role, being the first person to refuse a Filmfare Award. Following that, Vyjayanthimala appeared in series of blockbuster films such as New Delhi, Naya Daur and Aasha. She reached the pinnacle of her success in 1958 when two of her films — Sadhna and Madhumati — became huge critical and commercial hits. She was nominated for two Filmfare Award for
+সুইডেন একটি সাংবিধানিক রাজতন্ত্র। রাজা কার্ল ষোড়শ গুস্তাফ রাষ্ট্রপ্রধান। তবে বহুদিন ধরেই রাজার ক্ষমতা কেবল আনুষ্ঠানিক কাজ-কর্মেই সীমাবদ্ধ। ইকনমিস্ট ইনটেলিজেন্স ইউনিট তাদের গণতন্ত্র সূচকে সুইডেনকে ১৬৭টি দেশের মধ্যে সবার উপরে রেখেছে। সুইডেনের আইনসভার নাম রিক্সদাগ, যার সদস্যসংখ্যা ৩৪৯। আইনসভার সদস্যরা প্রধানমন্ত্রী নির্বাচন করেন। প্রতি চার বছর অন্তর সেপ্টেম্বর মাসের তৃতীয় রবিবারে আইনসভা নির্বাচন | The Riksdag ( or Sveriges riksdag) is the national legislature and the supreme decision-making body of Sweden. Since 1971, the Riksdag has been a unicameral legislature with 349 members (), elected proportionally and serving, from 1994 onwards, on fixed four-year terms. The constitutional functions of the Riksdag are enumerated in the Instrument of Government (), and its internal workings are specified in greater detail in the Riksdag Act (). The seat of the Riksdag is at Parliament House (), on the island of Helgeandsholmen in the central parts of Stockholm. The Riksdag has its institutional roots in the feudal Riksdag of the Estates, by tradition thought to have first assembled in Arboga in 1435, and in 1866 following reforms of the 1809 Instrument of Government that body was transformed into a bicameral legislature with an upper chamber () and a lower chamber (). The most recent general election was held on 14 September 2014. Name The Swedish word riksdag, in definite form riksdagen, is a general term for &quot;parliament&quot; or &quot;assembly&quot;, but it is typically only used for
 
-### test_query682 · negative_test_query682_00002 · PARTIAL
+### test_query36 · negative_test_query36_00002 · PARTIAL
 
-Windows 193529 / 1309879 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 9893 passage 7
+Windows 185687 / 593484 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16467 passage 0
 
-First dramatic role earned fourth Filmfare supporting award she refused
+Carl XVI Gustaf and ceremonial constitutional monarchy
 
 Evaluation | Training
 ---|---
-১৯৫৪ সালে নাগিন চলচ্চিত্রে সফলতা লাভের পর বৈজয়ন্তীমালা নিজেকে বলিউডের অন্যতম শীর্ষস্থানীয় অভিনেত্রী হিসেবে গড়ে তোলেন। পাশাপাশি তামিল ও তেলুগু চলচ্চিত্রেও সফলতা পান। বাণিজ্যিকধর্মী চলচ্চিত্রে সফলতা লাভের পর দেবদাস চলচ্চিত্রে চন্দ্রমুখীর ভূমিকায় অবতীর্ণ হন। তার প্রথম নাটকীয় চরিত্রের জন্য ৪র্থ ফিল্মফেয়ার পুরস্কারের প্রথম সেরা সহ-অভিনেত্রী হিসেবে মনোনীত হন। কিন্তু তিনি ঐ পুরস্কার নিতে অনীহা প্রকাশ | ooker with a heart of gold, in 1955. In her first dramatic role, she received her first Filmfare Award for Best Supporting Actress at the 4th Filmfare Awards, where she refused to accept the award citing that hers was not a supporting role, being the first person to refuse a Filmfare Award. Following that, Vyjayanthimala appeared in series of blockbuster films such as New Delhi, Naya Daur and Aasha. She reached the pinnacle of her success in 1958 when two of her films — Sadhna and Madhumati — became huge critical and commercial hits. She was nominated for two Filmfare Award for
+সুইডেন একটি সাংবিধানিক রাজতন্ত্র। রাজা কার্ল ষোড়শ গুস্তাফ রাষ্ট্রপ্রধান। তবে বহুদিন ধরেই রাজার ক্ষমতা কেবল আনুষ্ঠানিক কাজ-কর্মেই সীমাবদ্ধ। ইকনমিস্ট ইনটেলিজেন্স ইউনিট তাদের গণতন্ত্র সূচকে সুইডেনকে ১৬৭টি দেশের মধ্যে সবার উপরে রেখেছে। সুইডেনের আইনসভার নাম রিক্সদাগ, যার সদস্যসংখ্যা ৩৪৯। আইনসভার সদস্যরা প্রধানমন্ত্রী নির্বাচন করেন। প্রতি চার বছর অন্তর সেপ্টেম্বর মাসের তৃতীয় রবিবারে আইনসভা নির্বাচন | The Monarchy of Sweden concerns the monarchical head of state of Sweden, which is a constitutional and hereditary monarchy with a parliamentary system. The Kingdom of Sweden () has been a monarchy since time immemorial. Originally an elective monarchy, it became an hereditary monarchy in the 16th century during the reign of Gustav Vasa, though virtually all monarchs before that belonged to a limited and small amount of families which are considered the royal dynasties of Sweden. Sweden in the present day is a representative democracy in a parliamentary system based on popular sovereignty, as defined in the current Instrument of Government (one of the four Fundamental Laws of the Realm which makes up the written constitution ). The Monarch and the members of the Royal Family undertake a variety of official, unofficial and other representational duties within Sweden and abroad. Carl XVI Gustaf became King on 15 September 1973 on the death of his grandfather, Gustaf VI Adolf. History Pre-16th century Sweden has been a kingdom since prehistoric times. As early as the 1st
 
-### test_query683 · negative_test_query683_00004 · PARTIAL
+### test_query36 · negative_test_query36_00002 · PARTIAL
 
-Windows 193550 / 422482 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2970 passage 1
+Windows 185687 / 934399 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 867 passage 10
 
-Professional wrestling is staged with predetermined match outcomes
+Constitutional monarchy and 349-member legislature match
 
 Evaluation | Training
 ---|---
-মুষ্টিযুদ্ধের মতো পেশাদার কুস্তিও একটি উঁচু রিং এ আয়োজিত হয়। প্রতিযোগিতা হিসেবে প্রচার করা হলেও, পেশাদার কুস্তির ম্যাচগুলো প্রকৃতপক্ষে শুধু মাত্র প্রদর্শনী এবং বিনোদনের স্বর্থে বিজয়ী আগে থেকেই নির্ধারণ করা থাকে। বিংশ শতাব্দির শেষের দিক পর্যন্ত কুস্তির ক্ষেত্রে প্রকৃত কুস্তির প্রতিভা একটি গুরুত্বপূর্ণ বিষয় ছিল। পেশাদার কুস্তির প্রথম দিকে শুট ম্যাচ আয়োজন করা হতো (সাধারণত ভেতরের ব্যক্তিগত বা কর্মজীবন | Professional wrestling (colloquially abbreviated to pro wrestling or wrestling) is an athletic form of entertainment based on a portrayal of a combat sport. Taking the form of live events held by touring promotions, it portrays a unique style of combat based on a combination of adopted styles, which include classical wrestling, catch wrestling and various forms of martial arts, as well as an innovative style based on grappling (holds/throws), striking, and aerialism. Various forms of weaponry are sometimes used. The content including match outcomes is choreographed and the combative actions and reactions are executed in special manners designed to both protect from, yet simulate, pain. These facts were once kept highly secret, but they are now openly declared as the truth. By and large, the true nature of the content is ignored by the performing promotion in official media in order to sustain and promote the willing suspension of disbelief for the audience by maintaining an aura of verisimilitude. Fan communications by individual wrestlers and promotions through outside media
+সুইডেন একটি সাংবিধানিক রাজতন্ত্র। রাজা কার্ল ষোড়শ গুস্তাফ রাষ্ট্রপ্রধান। তবে বহুদিন ধরেই রাজার ক্ষমতা কেবল আনুষ্ঠানিক কাজ-কর্মেই সীমাবদ্ধ। ইকনমিস্ট ইনটেলিজেন্স ইউনিট তাদের গণতন্ত্র সূচকে সুইডেনকে ১৬৭টি দেশের মধ্যে সবার উপরে রেখেছে। সুইডেনের আইনসভার নাম রিক্সদাগ, যার সদস্যসংখ্যা ৩৪৯। আইনসভার সদস্যরা প্রধানমন্ত্রী নির্বাচন করেন। প্রতি চার বছর অন্তর সেপ্টেম্বর মাসের তৃতীয় রবিবারে আইনসভা নির্বাচন | Sweden is a highly developed country ranked seventh in the Human Development Index, it is a constitutional monarchy and a parliamentary democracy, with legislative power vested in the 349-member unicameral . It is a unitary state, divided into 21 counties and 290 municipalities. Sweden maintains a Nordic social welfare system that provides universal health care and tertiary education for its citizens. It has the world&#x27;s 14th highest GDP per capita and ranks very highly in quality of life, health, education, protection of civil liberties, economic competitiveness, income equality, gender equality and prosperity. Sweden joined the European Union on 1 January 1995 but rejected Eurozone membership following a referendum. It is also a member of the United Nations, the Nordic Council, the Schengen Area, the Council of Europe, the World Trade Organization and the Organisation for Economic Co-operation and Development (OECD).
 
-### test_query684 · negative_test_query684_00002 · PARTIAL
+### test_query36 · negative_test_query36_00002 · PARTIAL
 
-Windows 193566 / 416051 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2656 passage 12
+Windows 185687 / 552327 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13627 passage 5
 
-Malawi Gold cultivation, reputation and police corruption overlap
+Constitutional monarch heads state and Riksdag legislates
 
 Evaluation | Training
 ---|---
-ং দুটি প্রকারের মধ্যে পার্থক্য করার অসুবিধার মাধ্যমে দেশে আরও অপরাধ আনবে। এই উদ্বেগটি বিশেষভাবে গুরুত্বপূর্ণ কারণ মাদক হিসেবে মালাউই গোল্ড নামে পরিচিত মালাউই গাঁজার চাষ উল্লেখযোগ্যভাবে বৃদ্ধি পেয়েছে। মালাউই বিনোদনমূলক ড্রাগ ব্যবহারের জন্য বিশ্বের &quot;সর্বোত্তম এবং সর্বোত্তম&quot; গাঁজা চাষের জন্য পরিচিত, সাম্প্রতিক বিশ্বব্যাংকের প্রতিবেদন অনুসারে, এবং ফসলের চাষ এবং বিক্রয় পুলিশ বাহিনীর মধ্যে দুর্নীতিতে অবদান | . This concern is especially important because the cultivation of Malawian cannabis, known as Malawi Gold, as a drug has increased significantly. Malawi is known for growing &quot;the best and finest&quot; cannabis in the world for recreational drug use, according to a recent World Bank report, and cultivation and sales of the crop may contribute to corruption within the police force. Other exported goods are cotton, peanuts, wood products and apparel. The main destination locations for the country&#x27;s exports are South Africa, Germany, Egypt, Zimbabwe, the United States, Russia and the Netherlands. Malawi currently imports an estimated US$1.625 billion in goods per year, with the main commodities being food, petroleum products, consumer goods and transportation equipment. The main countries that Malawi imports from are South Africa, India, Zambia, Tanzania, the US and China. In 2006, in response to disastrously low agricultural harvests, Malawi began a program of fertiliser subsidies that were designed to re-energize the land and boost crop production. It has been reported that this
+সুইডেন একটি সাংবিধানিক রাজতন্ত্র। রাজা কার্ল ষোড়শ গুস্তাফ রাষ্ট্রপ্রধান। তবে বহুদিন ধরেই রাজার ক্ষমতা কেবল আনুষ্ঠানিক কাজ-কর্মেই সীমাবদ্ধ। ইকনমিস্ট ইনটেলিজেন্স ইউনিট তাদের গণতন্ত্র সূচকে সুইডেনকে ১৬৭টি দেশের মধ্যে সবার উপরে রেখেছে। সুইডেনের আইনসভার নাম রিক্সদাগ, যার সদস্যসংখ্যা ৩৪৯। আইনসভার সদস্যরা প্রধানমন্ত্রী নির্বাচন করেন। প্রতি চার বছর অন্তর সেপ্টেম্বর মাসের তৃতীয় রবিবারে আইনসভা নির্বাচন | mild for its northerly latitude due to significant maritime influence, that in spite of this still retains warm continental summers. Today, Sweden is a constitutional monarchy and parliamentary democracy, with a monarch as head of state. The capital city is Stockholm, which is also the most populous city in the country. Legislative power is vested in the 349-member unicameral Riksdag. Executive power is exercised by the government chaired by the prime minister. Sweden is a unitary state, currently divided into 21 counties and 290 municipalities. Sweden emerged as an independent and unified country during the Middle Ages. In the 17th century, it expanded its territories to form the Swedish Empire, which became one of the great powers of Europe until the early 18th century. Swedish territories outside the Scandinavian Peninsula were gradually lost during the 18th and 19th centuries, ending with the annexation of present-day Finland by Russia in 1809. The last war in which Sweden was directly involved was in 1814, when Norway was militarily forced into personal union. Since then,
 
-### test_query684 · negative_test_query684_00006 · PARTIAL
+### test_query36 · negative_test_query36_00006 · PARTIAL
 
-Windows 193572 / 416043 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2656 passage 8
+Windows 185692 / 432006 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 2587 passage 2
 
-Malawi airport, railway and waterways counts correspond
+Swedish cinema prominent through Sjöström and Bergman
 
 Evaluation | Training
 ---|---
-২০১২ সালের হিসাবে, মালাউইতে ৩১টি বিমানবন্দর (দুটি আন্তর্জাতিক বিমানবন্দর ) সাতটি পাকা রানওয়ে সহ এবং ২৪টি কাঁচা রানওয়ে আছে। ২০০৮ সাল পর্যন্ত, দেশে ৭৯৭ কিলোমিটার (৪৯৫ মাইল) রেলপথ রয়েছে, সমস্ত ন্যারো-গেজ, এবং ২০০৩ সালের হিসাবে, বিভিন্ন পরিস্থিতিতে ২৪৮৬৬ কিলোমিটার (১৫৪৫১ মাইল) সড়কপথ রয়েছে, যার মধ্যে কাচা সড়ক ৬৯৫৬ কিলোমিটার (৪৩২২ মাইল)। মালাউইতে মালাউই হ্রদে এবং শায়ার নদী বরাবর ৭০০ কিলোমিটার (৪৩০ মাইল) জলপথ রয়েছে। | to nearby countries. Infrastructure , Malawi has 31 airports, 7 with paved runways and 24 with unpaved runways. , the country has 797 km of railways, all narrow-gauge, and, as of 2003, 15451 mi of roadways, 6956 km paved and 8495 km unpaved. Malawi also has 700 km of waterways on Lake Malawi and along the Shire River. , there were 3.952 million cell phones and 173,500 landline telephones in Malawi. There were 716,400 Internet users in 2009, and 1099 Internet hosts . there was one government-run radio station and approximately a dozen more owned by private enterprise. The one TV station was government owned. In the past, Malawi&#x27;s telecommunications system has been named as some of the poorest in Africa, but conditions are improving, with 130,000 land line telephones being connected between 2000 and 2007. Telephones are much more accessible in urban areas, with less than a quarter of land lines being in rural areas. Demographics Malawi has a population of over 15 million, with a growth rate of 2.75%, according to 2009 estimates. The population is forecast to grow to over
+সুইডিশ ২০ শতকের সংস্কৃতি সিনেমার প্রথম দিকের অগ্রণী কাজের দ্বারা উল্লেখ করা হয়েছে, মরিটজ স্টিলার এবং ভিক্টর সজোস্ট্রোম। ১৯২০-১৯৮০-এর দশকে, চলচ্চিত্র নির্মাতা ইংমার বার্গম্যান এবং অভিনেতা গ্রেটা গার্বো এবং ইনগ্রিড বার্গম্যান সিনেমার মধ্যে আন্তর্জাতিকভাবে বিখ্যাত ব্যক্তি হয়ে ওঠেন। | Swedish cinema is known for including many acclaimed movies; during the 20th century the industry was the most prominent of Scandinavia. This is largely due to the popularity and prominence of directors Victor Sjöström and Ingmar Bergman; and more recently Roy Andersson, Lasse Hallström and Lukas Moodysson.
 
-### test_query684 · negative_test_query684_00006 · PARTIAL
+### test_query360 · negative_test_query360_00001 · PARTIAL
 
-Windows 193572 / 416052 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2656 passage 12
+Windows 189566 / 503567 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 8218 passage 0
 
-Same airport counts and narrow-gauge railway length
+Millikan&#x27;s 1909 oil drops measured electron charge
 
 Evaluation | Training
 ---|---
-২০১২ সালের হিসাবে, মালাউইতে ৩১টি বিমানবন্দর (দুটি আন্তর্জাতিক বিমানবন্দর ) সাতটি পাকা রানওয়ে সহ এবং ২৪টি কাঁচা রানওয়ে আছে। ২০০৮ সাল পর্যন্ত, দেশে ৭৯৭ কিলোমিটার (৪৯৫ মাইল) রেলপথ রয়েছে, সমস্ত ন্যারো-গেজ, এবং ২০০৩ সালের হিসাবে, বিভিন্ন পরিস্থিতিতে ২৪৮৬৬ কিলোমিটার (১৫৪৫১ মাইল) সড়কপথ রয়েছে, যার মধ্যে কাচা সড়ক ৬৯৫৬ কিলোমিটার (৪৩২২ মাইল)। মালাউইতে মালাউই হ্রদে এবং শায়ার নদী বরাবর ৭০০ কিলোমিটার (৪৩০ মাইল) জলপথ রয়েছে। | usly low agricultural harvests, Malawi began a program of fertiliser subsidies that were designed to re-energize the land and boost crop production. It has been reported that this program, championed by the country&#x27;s president, is radically improving Malawi&#x27;s agriculture, and causing Malawi to become a net exporter of food to nearby countries. Infrastructure , Malawi has 31 airports, 7 with paved runways and 24 with unpaved runways. , the country has 797 km of railways, all narrow-gauge,
+1909 সালে, রবার্ট অ্যান্ড্রুজ মিলিকান একক ইলেক্ট্রন দ্বারা চালিত বৈদ্যুতিক চার্জ নির্ধারণের জন্য একাধিক পরীক্ষা-নিরীক্ষা (তেল ড্রপ পরীক্ষা দেখুন) শুরু করেন। | The oil drop experiment was performed by Robert A. Millikan and Harvey Fletcher in 1909 to measure the elementary electric charge (the charge of the electron).
 
-### test_query684 · negative_test_query684_00007 · PARTIAL
+### test_query360 · negative_test_query360_00004 · PARTIAL
 
-Windows 193573 / 416043 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2656 passage 8
+Windows 189569 / 468752 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5438 passage 15
 
-Cellphone, landline, internet and radio figures match
+Chlorine gains electron, opposite ions attract in salt
 
 Evaluation | Training
 ---|---
-২০১১ সালের হিসাবে, মালাউইতে ৩দশমিক৯৫২ মিলিয়ন মোবাইল ফোন এবং ১৭৩৫০০টি ল্যান্ডলাইন টেলিফোন ছিল। ২০০৯ সালে ৭১৬৪০০ ইন্টারনেট ব্যবহারকারী ছিল এবং ২০১২ সালের হিসাবে ১০৯৯ ইন্টারনেট হোস্ট ছিল। ২০০৭ সাল পর্যন্ত একটি সরকার পরিচালিত এবং প্রায় এক ডজন ব্যক্তি মালিকানাধীন রেডিও স্টেশন ছিল । | to nearby countries. Infrastructure , Malawi has 31 airports, 7 with paved runways and 24 with unpaved runways. , the country has 797 km of railways, all narrow-gauge, and, as of 2003, 15451 mi of roadways, 6956 km paved and 8495 km unpaved. Malawi also has 700 km of waterways on Lake Malawi and along the Shire River. , there were 3.952 million cell phones and 173,500 landline telephones in Malawi. There were 716,400 Internet users in 2009, and 1099 Internet hosts . there was one government-run radio station and approximately a dozen more owned by private enterprise. The one TV station was government owned. In the past, Malawi&#x27;s telecommunications system has been named as some of the poorest in Africa, but conditions are improving, with 130,000 land line telephones being connected between 2000 and 2007. Telephones are much more accessible in urban areas, with less than a quarter of land lines being in rural areas. Demographics Malawi has a population of over 15 million, with a growth rate of 2.75%, according to 2009 estimates. The population is forecast to grow to over
+উদাহরণস্বরূপ, যখন পারমাণবিক সোডিয়াম পারমাণবিক ক্লোরিনের সাথে প্রতিক্রিয়া দেখায়, সোডিয়াম একটি ইলেকট্রন দান করে এবং +1 এর একটি জারণ অবস্থা অর্জন করে। ক্লোরিন ইলেক্ট্রন গ্রহণ করে এবং এর জারণ স্থিতি হ্রাস করে −1 করা হয়। জারণ রাষ্ট্রের চিহ্ন (ধনাত্মক / negativeণাত্মক) আসলে প্রতিটি আয়নটির বৈদ্যুতিন চার্জের মানের সাথে মিলে যায়। বিভিন্ন চার্জযুক্ত সোডিয়াম এবং ক্লোরিন আয়নগুলির আকর্ষণ হ&#x27;ল কারণেই তারা আয়নিক বন্ড গঠন | ), a non-metal, gains this electron to become Cl−. The ions are held together due to electrostatic attraction, and that compound sodium chloride (NaCl), or common table salt, is formed. In a covalent bond, one or more pairs of valence electrons are shared by two atoms: the resulting electrically neutral group of bonded atoms is termed a molecule. Atoms will share valence electrons in such a way as to create a noble gas electron configuration (eight electrons in their outermost shell) for each atom.
 
-### test_query687 · negative_test_query687_00004 · PARTIAL
+### test_query361 · negative_test_query361_00005 · PARTIAL
 
-Windows 193604 / 543154 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13013 passage 0
+Windows 189583 / 852009 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 240 passage 12
 
-Twelve true foxes, red fox prevalence and folkloric cunning
+Thin Ethernet 10BASE2 used RG-58 coax
 
 Evaluation | Training
 ---|---
-মোট ৩৭টি প্রজাতির খেঁকশিয়াল পৃথিবীতে দেখা যায়। তন্মধ্যে মাত্র ১২ প্রজাতিই &#x27;প্রকৃত খেঁকশিয়াল&#x27; (&quot;ভুলপিস&quot; (Vulpes) গণের সদস্য) হিসেবে পরিগণিত হয়ে থাকে। বৈশ্বিক পর্যায়ে অতি সাধারণ খেঁকশিয়াল হিসেবে রয়েছে লাল শিয়াল (রেড ফক্স)। এরা খুবই ধূর্ত প্রকৃতির যা অতি প্রাচীনকাল থেকেই উপকথায় বর্ণিত রয়েছে। | Foxes are small-to-medium-sized, omnivorous mammals belonging to several genera of the family Canidae. Foxes are slightly smaller than a medium-size domestic dog, with a flattened skull, upright triangular ears, a pointed, slightly upturned snout, and a long bushy tail (or brush). Twelve species belong to the monophyletic group of Vulpes genus of &quot;true foxes&quot;. Approximately another 25 current or extinct species are always or sometimes called foxes; these foxes are either part of the paraphyletic group of the South American foxes, or of the outlying group, which consists of bat-eared fox, gray fox, and island fox. Foxes are found on every continent except Antarctica. By far the most common and widespread species of fox is the red fox (Vulpes vulpes) with about 47 recognized subspecies. The global distribution of foxes, together with their widespread reputation for cunning, has contributed to their prominence in popular culture and folklore in many societies around the world. The hunting of foxes with packs of hounds, long an established pursuit in Europe, especially in the British
+1980-এর দশকের প্রথমার্ধে, ইথারনেটের 10BASE5 বাস্তবায়নে 0.375 ইঞ্চি (9.5 মিমি) ব্যাসের একটি সমাক্ষীয় তারের ব্যবহার করা হয়েছিল, যাকে পরে পুরু ইথারনেট বা পুরুত্ব বলা হয়। এর উত্তরসূরী, 10BASE2, যাকে বলা হয় পাতলা ইথারনেট বা থিননেট, RG-58 সমাক্ষ তারের ব্যবহার করেছে। তারের ইনস্টলেশন সহজ এবং কম ব্যয়বহুল করার উপর জোর দেওয়া হয়েছিল। | RG - 58 in versions RG - 58A / U or RG - 58C / U was once widely used in ``thin &#x27;&#x27;Ethernet (10BASE2), for which it provides a maximum segment length of 185 meters. However, it has been almost completely replaced by twisted - pair cabling such as Cat 5, Cat 6, and similar cables in data networking applications.
 
-### test_query687 · negative_test_query687_00005 · DIFFERENT
+### test_query361 · negative_test_query361_00007 · PARTIAL
 
-Windows 193605 / 1612548 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 23722 passage 14
+Windows 189585 / 665167 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 5337 passage 4
 
-Crepuscular tapir habits versus fox hunting
+Simultaneous shared Ethernet transmissions collide and corrupt data
 
 Evaluation | Training
 ---|---
-নিশাচর প্রাণী হিসেবে এরা দিনের বেলা ঘন ঝোঁপ-ঝাড়ের আড়ালে লুকিয়ে থাকে ও ঘুমায় কিংবা বিশ্রাম নেয়। কিন্তু গোধূলীলগ্নে এরা সক্রিয় হয়ে ওঠে এবং শিকারের সন্ধানে বের হয়। | lopes. Tapirs are mainly active at night, though they are not exclusively nocturnal. They tend to eat soon after sunset or before sunrise, and they will often nap in the middle of the night. This behaviour characterizes them as crepuscular animals.
+একটি সংঘর্ষ ঘটে যখন দুটি স্টেশন একই সময়ে প্রেরণ করার চেষ্টা করে। তারা প্রেরিত ডেটা দূষিত করে এবং স্টেশনগুলিকে পুনরায় প্রেরণের প্রয়োজন হয়। হারিয়ে যাওয়া ডেটা এবং পুনরায় সংক্রমণ থ্রুপুট হ্রাস করে। সবচেয়ে খারাপ ক্ষেত্রে, যেখানে সর্বাধিক অনুমোদিত তারের দৈর্ঘ্যের সাথে সংযুক্ত একাধিক সক্রিয় হোস্ট অনেকগুলি ছোট ফ্রেম প্রেরণ করার চেষ্টা করে, অতিরিক্ত সংঘর্ষ নাটকীয়ভাবে থ্রুপুট হ্রাস করতে পারে। | Assistant: A collision domain and a broadcast domain are two separate concepts in networking: 1. Collision Domain: In Ethernet networking, a collision domain is the area where network devices contend for access to the shared network medium (such as a segment of a LAN). When two devices transmit data simultaneously on a shared medium, a collision occurs, and both transmissions are corrupted. In a collision domain, collisions are possible and can impact network performance. Traditionally, collision domains are associated with Ethernet hubs, where multiple devices are connected to a single shared medium. 2. Broadcast Domain: A broadcast domain, on the other hand, is a logical division of a computer network, within which all devices can receive broadcast messages. A broadcast message is sent to all devices within the same network segment. In simple terms, devices within a broadcast domain can directly communicate with each other using Layer 2 broadcast addresses (e.g., …
 
-### test_query687 · negative_test_query687_00005 · DIFFERENT
+### test_query366 · negative_test_query366_00000 · DIFFERENT
 
-Windows 193605 / 609263 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17620 passage 0
+Windows 189633 / 547811 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13334 passage 0
 
-Twilight reptile activity differs from fox behavior
+Meccan divine daughters amid unrelated goddess catalog
 
 Evaluation | Training
 ---|---
-নিশাচর প্রাণী হিসেবে এরা দিনের বেলা ঘন ঝোঁপ-ঝাড়ের আড়ালে লুকিয়ে থাকে ও ঘুমায় কিংবা বিশ্রাম নেয়। কিন্তু গোধূলীলগ্নে এরা সক্রিয় হয়ে ওঠে এবং শিকারের সন্ধানে বের হয়। | s in suburban areas is the domestic cat, against which it has no defence. Physical traits These reptiles are mostly active during the twilight and occasionally bask in the sun, but are more often found hiding beneath rocks and logs.
+লাত বা আল-লাত (আরবী: اللات) ছিলেন আরবের প্রাক-ইসলামী যুগের একজন দেবী। তিনি মক্কার তিনজন প্রধান দেবীর একজন। মুসলমানদের পবিত্র ধর্মগ্রন্থ কুরআন শরীফের ৫৩ নম্বর সুরা নজমের ১৯ নম্বর আয়াত বা বাক্যে লাতের কথা বর্ণিত হয়েছে যা থেকে জানা যায় ইসলাম পূর্ববর্তী সময়ে আরবের অধিবাসীগন মানাত ও উজ্জার সাথে লাতকে আল্লাহর মেয়ে হিসেবে বিবেচনা করত। | Ba`alat Gebal, Astarte, Anat. Anatolia &#42; Cybele: Her Hittite name was Kubaba, but her name changed to Cybele in Phrygian and Roman culture. Her effect can be also seen on Artemis as the Lady of Ephesus. &#42; Hebat: Mother Goddess of the Hittite pantheon and wife of the leader sky god, Teshub. She was the origin of the Hurrian cult. &#42; Arinniti: Hittite Goddess of the sun. She became patron of the Hittite Empire and monarchy. &#42; Leto: A mother Goddess figure in Lykia. She was also the main goddess of the capital city of Lykia League (Letoon) Pre-Islamic Arabia In pre-Islamic Mecca the goddesses Uzza, Manāt and al-Lāt were known as &quot;the daughters of god&quot;. Uzzā was worshipped by the Nabataeans, who equated her with the Graeco-Roman goddesses Aphrodite, Urania, Venus and Caelestis. Each of the three goddesses had a separate shrine near Mecca. Uzzā, was called upon for protection by the pre-Islamic Quraysh. &quot;In 624 at the battle called &quot;Uhud&quot;, the war cry of the Qurayshites was, &quot;O people of Uzzā, people of Hubal
 
-### test_query687 · negative_test_query687_00006 · PARTIAL
+### test_query366 · negative_test_query366_00000 · DIFFERENT
 
-Windows 193606 / 543161 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13013 passage 13
+Windows 189633 / 612482 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17877 passage 13
 
-UK dog-hunting ban and fox introduction to Australia
+Allat divine daughter within broad Arabian setting
 
 Evaluation | Training
 ---|---
-খেঁকশিয়াল পৃথিবীর সকল মহাদেশেই পাওয়া যায়। ব্যতিক্রম হিসেবে রয়েছে এন্টার্কটিকা মহাদেশ। অধিকাংশ প্রজাতিই বন-জঙ্গল, ঝোঁপ-ঝাড়, মরুভূমি এলাকায় এদের আবাসস্থল। অস্ট্রেলিয়ায় এদের আদি আবাসস্থল নয়; কিন্তু কোন না কোনভাবে এ মহাদেশে আবাস গেড়েছে। যুক্তরাজ্যে একসময় খুবই জনপ্রিয় ও সাধারণ খেলা হিসেবে খেঁকশিয়াল শিকার প্রচলিত ছিল। ঘোড়া ও কুকুর সহযোগে এ শিকার ক্রীড়াটি বর্তমানে নিষিদ্ধ ঘোষিত হয়েছে। | KoWpyAT8yoKQCg&amp;ved 0CEoQ6AEwBg#vonepage&amp;q fox%20introduced%20australia&amp;f=false Introduced Mammals of the World]. 2013. Fox hunting Fox hunting originated in the United Kingdom in the 16th century. Hunting with dogs is now banned in the United Kingdom, though hunting without dogs is still permitted. Red foxes were introduced into Australia in the early 19th century for sport, and have since become widespread through much of the country. They&#x27;ve caused population decline among many native species and prey on livestock, especially new lambs. Fox hunting is practiced as recreation in several other countries including Canada, France, Ireland, Italy, Russia and the United States. Domestication There are many records of domesticated red foxes and others, but rarely of sustained domestication. A recent and notable case is the Russian silver fox, which resulted in visible and behavioral changes, and is a case study of an animal population modeling according to human domestication needs. The current group of domesticated silver foxes are the result of nearly fifty years of
+লাত বা আল-লাত (আরবী: اللات) ছিলেন আরবের প্রাক-ইসলামী যুগের একজন দেবী। তিনি মক্কার তিনজন প্রধান দেবীর একজন। মুসলমানদের পবিত্র ধর্মগ্রন্থ কুরআন শরীফের ৫৩ নম্বর সুরা নজমের ১৯ নম্বর আয়াত বা বাক্যে লাতের কথা বর্ণিত হয়েছে যা থেকে জানা যায় ইসলাম পূর্ববর্তী সময়ে আরবের অধিবাসীগন মানাত ও উজ্জার সাথে লাতকে আল্লাহর মেয়ে হিসেবে বিবেচনা করত। | local tribes. Politically Arabia at the time was divided between two tribal confederations, the Banu Qais, loosely allied with Byzantium and who were originally powerful in Northern and Western Arabia, and the Banu Kalb, who had originally come from Yemen, and were loosely allied with Sassanid Persia. In pre-Islamic Arabia, gods or goddesses were viewed as protectors of individual tribes, their spirits being associated with sacred trees, stones, springs and wells. As well as being the site of an annual pilgrimage, the Kaaba shrine in Mecca housed 360 idols of tribal patron deities. Three goddesses were associated with Allah as his daughters: Allāt, Manāt and al-‘Uzzá. Monotheistic communities existed in Arabia, including Christians and Jews. Hanifs – native pre-Islamic Arabs who &quot;professed a rigid monotheism&quot; – are also sometimes listed alongside Jews and Christians in pre-Islamic Arabia, although their historicity is disputed among scholars. According to Muslim tradition, Muhammad himself was a Hanif and one of the descendants of Ishmael, son of Abraham. Life In
 
-### test_query688 · negative_test_query688_00000 · PARTIAL
+### test_query366 · negative_test_query366_00006 · PARTIAL
 
-Windows 193608 / 800363 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 14450 passage 4
+Windows 189639 / 1469273 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2201 passage 10
 
-Consenting parties collaborate to achieve a shared result
+Pre-Islamic goddess Allat worshipped in Mecca
 
 Evaluation | Training
 ---|---
-এর প্রয়োগকৃত অর্থে, &quot;(ক) সহযোগিতা হ&#x27;ল উদ্দেশ্যমূলক সম্পর্ক, যাতে অংশীদারি ফল অর্জনের জন্য সমস্ত পক্ষ কৌশলগতভাবে সহযোগিতা করতে বেছে নেয়।&quot; | Collaborative partnerships are agreements and actions made by consenting organizations to share resources to accomplish a mutual goal. Collaborative partnerships rely on participation by at least two parties who agree to share resources, such as finances, knowledge, and people. Organizations in a collaborative partnership share common goals. The essence of collaborative partnership is for all parties to mutually benefit from working together.
+হিশাস্ম ইবনে আল কালবি লিখিত কিতাব আল আসনাম (মূর্তি সম্পর্কিত বই) থেকে জানা যায় ইসলাম পূর্ববর্তী যুগে আরবগণ বিশ্বাস করতেন লাত কাবা শরীফে বাস করেন। এবং সেখানেও তার একটি মূর্তি স্থাপিত ছিলো। | al-Lat (, ), also spelled Allat, Allatu, and Alilat, is a pre-Islamic Arabian goddess, at one time worshipped under various associations throughout the entire Arabian Peninsula, including Mecca, where she was worshipped alongside Al-Uzza and Manat as one of the daughters of Allah. The word Allat or Elat has been used to refer to various goddesses in the ancient Near East, including the goddess Asherah-Athirat.
 
-### test_query688 · negative_test_query688_00007 · PARTIAL
+### test_query368 · negative_test_query368_00007 · PARTIAL
 
-Windows 193619 / 1133875 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 4390 passage 8
+Windows 189663 / 573615 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15078 passage 6
 
-Peer learners collaborate, share duties and alternate roles
+NASA pins and military astronaut qualification badge
 
 Evaluation | Training
 ---|---
-বে কাজ করে, ভূমিকা পরিবর্তন করে এবং কার্য ভাগ করে নেওয়ার কাজ করে। এই সম্প্রদায়গুলিতে, সহযোগিতার উপর জোর দেওয়া হয় এবং শিক্ষার্থী উদ্যোগ নিতে বিশ্বাসী। একটি কাজ করার সময়, অন্যজনআন্তরিকভাবে লক্ষ্য রাখে এবং সকলকে আরও জটিল অংশগুলি সম্পন্ন করার জন্য আরও অভিজ্ঞ পদক্ষেপের সাথে কাজ করার চেষ্টা করার অনুমতি দেওয়া হয়, আবার অন্যরাও খুব মনোযোগ দেয়। | Pour progresser sur les projets qui leur sont proposés, ils/elles doivent compter sur la force du groupe, donner et recevoir des informations, être tour à tour formateur/formatrice et apprenant.e. Ce mode d’apprentissage peer‐to‐peer ressemble au fonctionnement de l’entreprise. Chacun.e est le garant d’une partie de la réussite du projet mené à bien tous ensemble, c’est de l’intelligence collective. PEER-LEARNING Le travail collaboratif est la base du peer‐learning. Les confrontations sont nécessaires pour arriver à surmonter les difficultés des projets, qu’ils soient individuels comme collectifs. Les évidences de certains étudiant(e)s se confrontent aux doutes des autres. Est‐ce la meilleure façon de répondre à la problématique posée, peut‐on emprunter une autre voie, comment implémenter une solution de la façon la plus élégante ? Ces questions, les étudiant(e)s de 42 se les posent en permanence lorsqu’ils/elles travaillent en groupe. Elles leur permettent d’avancer et d’aiguiser leurs capacités, non pas en reproduisant ou apprenant
+NASA-তে, যারা মহাকাশচারী প্রার্থীর প্রশিক্ষণ সম্পূর্ণ করে তারা একটি সিলভার ল্যাপেল পিন পায়। একবার তারা মহাকাশে উড়ে গেলে, তারা একটি সোনার পিন পায়। মার্কিন মহাকাশচারী যাদের সক্রিয়-ডিউটি সামরিক মর্যাদা রয়েছে তারা একটি স্পেসফ্লাইটে অংশগ্রহণের পরে একটি বিশেষ যোগ্যতা ব্যাজ পায়, যা অ্যাস্ট্রোনট ব্যাজ নামে পরিচিত। মার্কিন যুক্তরাষ্ট্রের বিমান বাহিনী অতিক্রমকারী তার পাইলটদের একটি মহাকাশচারী ব্যাজও প্রদান করে | onauts were usually awarded the title Hero of the Soviet Union. At NASA, those who complete astronaut candidate training receive a silver lapel pin. Once they have flown in space, they receive a gold pin. U.S. astronauts who also have active-duty military status receive a special qualification badge, known as the Astronaut Badge, after participation on a spaceflight. The United States Air Force also presents an Astronaut Badge to its pilots who exceed 50 mi in altitude. Deaths Eighteen astronauts (fourteen men and four women) have lost their lives during four space flights. By nationality, thirteen were American (including one born in India), four were Russian (Soviet Union), and one was Israeli. Eleven people (all men) have lost their lives training for spaceflight: eight Americans and three Russians. Six of these were in crashes of training jet aircraft, one drowned during water recovery training, and four were due to fires in pure oxygen environments. The Space Mirror Memorial, which stands on the grounds of the John F. Kennedy Space Center Visitor Complex, commemorates the
 
-### test_query689 · negative_test_query689_00005 · PARTIAL
+### test_query368 · negative_test_query368_00007 · PARTIAL
 
-Windows 193626 / 1406616 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 37963 passage 1
+Windows 189663 / 573614 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15078 passage 5
 
-Four prenatal visits and qualified staff reduce maternal complications
+NASA silver training and gold flight pins
 
 Evaluation | Training
 ---|---
-ইউএনএফপিএর মতে, মাতৃ মৃত্যুর প্রতিরোধের জন্য চারটি উপাদান অপরিহার্য। প্রথমত, জন্মপূর্ব যত্ন।কোনো মহিলা সন্তানসম্ভ্যভা হলে স্বাস্থ্য পরীক্ষা এবং নিরীক্ষণের জন্য মায়েদের কমপক্ষে চারটি প্রসবকালীন চেক করতে যেতে হবে। দ্বিতীয়ত, এই সময় ডাক্তার, সেবিকা এবং ধাত্রীদের জরুরি অবস্থা যেনো উপস্থিতি থাকে সেই ব্যবস্থা নিশ্চিত করা, স্বাভাবিক প্রসব পরিচালনা করার এবং অনযনয জটিলতার সনাক্ত করা। তৃতীয়, মাতৃ মৃত্যুর প্রধান | Les décès après accouchement surviennent, en général, en cas d’hémorragie dont la prise en charge dépend en premier lieu d’un personnel qualifié : dépister les femmes à risque depuis les CPN, bien surveiller le travail et le postpartum pour dépister très tôt une hémorragie, une douleur et la prise en charge. Envisager ou décider en avance qui pourra donner du sang Le retard dans la prise en charge est souvent lié au plateau technique. Par exemple, ` n’est pas prise en charge dans un CSCOM où il n’existe pas de bloc opératoire. Ce qui nécessite une évacuation dans un Centre de santé de référence, et que retarde parfois la prise en charge, poursuit le gynécologue. Selon une sage-femme, il est conseillé aux femmes enceintes au minimum 4 consultations prénatales durant la grossesse et une dernière dans la dernière semaine pour les pronostics de l’accouchement, notamment pour celles vivant dans les zones difficiles d’accès. En ce qui concerne les femmes vivant dans les centres-villes et même dans les régions, il est impératif de faire une
+NASA-তে, যারা মহাকাশচারী প্রার্থীর প্রশিক্ষণ সম্পূর্ণ করে তারা একটি সিলভার ল্যাপেল পিন পায়। একবার তারা মহাকাশে উড়ে গেলে, তারা একটি সোনার পিন পায়। মার্কিন মহাকাশচারী যাদের সক্রিয়-ডিউটি সামরিক মর্যাদা রয়েছে তারা একটি স্পেসফ্লাইটে অংশগ্রহণের পরে একটি বিশেষ যোগ্যতা ব্যাজ পায়, যা অ্যাস্ট্রোনট ব্যাজ নামে পরিচিত। মার্কিন যুক্তরাষ্ট্রের বিমান বাহিনী অতিক্রমকারী তার পাইলটদের একটি মহাকাশচারী ব্যাজও প্রদান করে | e to only about three gallons (11 liters) per day. Insignia In Russia, cosmonauts are awarded Pilot-Cosmonaut of the Russian Federation upon completion of their missions, often accompanied with the award of Hero of the Russian Federation. This follows the practice established in the USSR where cosmonauts were usually awarded the title Hero of the Soviet Union. At NASA, those who complete astronaut candidate training receive a silver lapel pin. Once they have flown in space, they receive a gold pin. U.S. astronauts who
 
-### test_query69 · negative_test_query69_00002 · PARTIAL
+### test_query369 · negative_test_query369_00003 · PARTIAL
 
-Windows 186144 / 861215 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 2967 passage 9
+Windows 189671 / 1076994 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 10125 passage 12
 
-Ali earliest male convert and Muhammad&#x27;s defender
+Hippocrates rejected religious causation, emphasized diet and environment
 
 Evaluation | Training
 ---|---
-শিশু বয়স থেকেই আলী মুহাম্মদের কাছে লালিত-পালিত হন। ইসলামের ইতিহাসে তিনি সর্বপ্রথম নবুয়ত ডাকে সাড়া দিয়ে মাত্র ১০ বছর বয়সে ইসলাম গ্রহণ করেন। তিনিই প্রথম পুরুষ মানুষ যিনি ইসলাম ধর্মগ্রহণ করেছিলেন ও তিনি পুরুষদের মধ্যে সর্বপ্রথম যিনি মুহাম্মাদের সাথে নামাজ আদায় করেন। আলী শুরু থেকেই মুহাম্মদের সুরক্ষায় কাজ করেছিলেন এবং মুসলমানদের প্রায় সকল যুদ্ধে অংশ নিয়েছিলেন। অকুতোভয় যোদ্ধা হিসেবে তার খ্যাতি | Ali was born inside the sacred sanctuary of the Kaaba in Mecca, the holiest place in Islam, to Abu Talib and Fatimah bint Asad. He was the first male who accepted Islam, and, according to some authors, the first Muslim. Ali protected Muhammad from an early age and took part in almost all the battles fought by the nascent Muslim community. After migrating to Medina, he married Muhammad&#x27;s daughter Fatimah. He was appointed caliph by Muhammad&#x27;s companions in 656, after Caliph Uthman ibn Affan was assassinated. Ali&#x27;s reign saw civil wars and in 661, he was attacked and assassinated by a Kharijite while praying in the Great Mosque of Kufa, being martyred two days later.Ali is important to both Shias and Sunnis, politically and spiritually. The numerous biographical sources about Ali are often biased according to sectarian lines, but they agree that he was a pious Muslim, devoted to the cause of Islam and a just ruler in accordance with the Qur&#x27;an and the Sunnah. While Sunnis consider Ali the fourth and final of the Rashidun (rightly guided) caliphs, Shia Muslims regard Ali as the first
+হিপোক্রেটিসকে প্রথম ব্যক্তি হিসেবে গণ্য করা হয় যিনি বিশ্বাস করতেন যে, কুসংস্কার বা ঈশ্বর থেকে নয়, বরং প্রাকৃতিক উপায়ে রোগের প্রকোপ ঘটে পিথাগোরাসের শিষ্যদের মতে, হিপোক্রেটিস দর্শন ও চিকিৎসাশাস্ত্রের মধ্যে সংযোগ স্থাপন করেন কিন্তু বস্তুতঃ তিনি ধর্ম হতে চিকিৎসাবিদ্যাকে পৃথক করেন এবং মতপ্রকাশ করেন যে, রোগ দেবতাদের দ্বারা ঘটে না বরং, জীবনযাপনপদ্ধতি, খাদ্য ও প্রাকৃতিক পরিবেশের দ্বারা নিরূপিত হয়। এমনিকি কর্পাস | Seus ensinamentos quanto à postura do médico podem ser resumidos no próprio &quot;método hipocrático&quot;: rigorosa observação do doente, análise racional dos fatos clínicos observados, escrupulosa correlação das causas e seus efeitos. Ele atribuía a causa das doenças ao ar e aos resíduos da digestão. E ensinava como comer, quando comer e o que comer para ter saúde, prevenir enfermidades o obter a cura. O alimento integral era e continua sendo indicado como a base ou fundamento da medicina hipocrática, assim como a iridologia que ele usava como principal meio de diagnóstico tem como fundamento o estudo da embriologia. Uma notável característica dos textos &quot;hipocráticos&quot; é que nenhum deles se serve da magia ou da religião para explicar a causa das doenças. Essa era a convicção de Hipócrates, e continua sendo a convicção de todo terapeuta holístico. Ainda conforme os escritos &quot;hipocráticos&quot;, ele preferia usar recursos naturais para o tratamento das doenças em lugar de drogas. Era, também, obsessivamente honesto no trato com o doente, com seus familiares e
 
-### test_query692 · negative_test_query692_00000 · PARTIAL
+### test_query369 · negative_test_query369_00003 · PARTIAL
 
-Windows 193656 / 487509 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 5205 passage 0
+Windows 189671 / 825717 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 5684 passage 8
 
-Vijayanagara capital&#x27;s ruins and temples at Hampi, Karnataka
+Hippocratic medicine became distinct from religious healing
 
 Evaluation | Training
 ---|---
-হাম্পি (; ) ভারতের কর্ণাটক এর উত্তরে অবস্থিত একটি গ্রাম। হাম্পিতে অবস্থিত ভগ্নাবশেষসমূহের জন্যে জায়গাটি বিখ্যাত। হাম্পির স্মারকসমূহ হল উত্তর কৰ্ণাটকের মনোরম বিলাসবহুল হাম্পি নগরের স্মারকসমষ্টি। হাম্পিতে বিজয়নগর সাম্ৰাজ্যের অধুনালুপ্ত রাজধানী বিজয়নগরের ধ্বংসাবশেষ অবস্থিত। এই নগরের চারদিকে দ্ৰাবিড় স্থাপত্য মন্দির এবং প্ৰাসাদের ধ্বংসাবশেষে দেখা যায়। চতুৰ্দশ এবং ষোড়শ শতাব্দীর মধ্যবৰ্তী সময়ে যেসকল | Hampi, also referred to as the Group of Monuments at Hampi, is a UNESCO World Heritage Site located in east - central Karnataka, India. It became the centre of the Hindu Vijayanagara Empire capital in the 14th century. Chronicles left by Persian and European travellers, particularly the Portuguese, state Hampi was a prosperous, wealthy and grand city near the Tungabhadra River, with numerous temples, farms and trading markets. By 1500 CE, Hampi - Vijayanagara was the world&#x27;s second - largest medieval - era city after Beijing, and probably India&#x27;s richest at that time, attracting traders from Persia and Portugal. The Vijayanagara Empire was defeated by a coalition of Muslim sultanates; its capital was conquered, pillaged and destroyed by sultanate armies in 1565, after which Hampi remained in ruins.
+হিপোক্রেটিসকে প্রথম ব্যক্তি হিসেবে গণ্য করা হয় যিনি বিশ্বাস করতেন যে, কুসংস্কার বা ঈশ্বর থেকে নয়, বরং প্রাকৃতিক উপায়ে রোগের প্রকোপ ঘটে পিথাগোরাসের শিষ্যদের মতে, হিপোক্রেটিস দর্শন ও চিকিৎসাশাস্ত্রের মধ্যে সংযোগ স্থাপন করেন কিন্তু বস্তুতঃ তিনি ধর্ম হতে চিকিৎসাবিদ্যাকে পৃথক করেন এবং মতপ্রকাশ করেন যে, রোগ দেবতাদের দ্বারা ঘটে না বরং, জীবনযাপনপদ্ধতি, খাদ্য ও প্রাকৃতিক পরিবেশের দ্বারা নিরূপিত হয়। এমনিকি কর্পাস | The ancient Greeks also made important discoveries in the medical field. Hippocrates was a physician of the Classical period, and is considered one of the most outstanding figures in the history of medicine. He is referred to as the &quot;father of medicine&quot; in recognition of his lasting contributions to the field as the founder of the Hippocratic school of medicine. This intellectual school revolutionized medicine in ancient Greece, establishing it as a discipline distinct from other fields that it had traditionally been associated with (notably theurgy and philosophy), thus making medicine a profession.
 
-### test_query692 · negative_test_query692_00003 · DIFFERENT
+### test_query369 · negative_test_query369_00005 · PARTIAL
 
-Windows 193661 / 1485412 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4220 passage 15
+Windows 189675 / 951636 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 1679 passage 1
 
-Jabalpur Ashokan relics differ from Hampi archaeology
+Natural healing restores bodily equilibrium without direct intervention
 
 Evaluation | Training
 ---|---
-৩য় শতকে(যীশুখ্রীষ্টের জন্ম আগে) ঐসময়ে অশোক রাজার শাসনামল ছিল বলে প্ৰমাণ পাওয়া যায়। এই অঞ্চলটি খ্রিস্টপূর্ব তৃতীয় শতাব্দীতে মৌর্য সাম্রাজ্যের অংশ ছিল। একটি ব্রাহ্মী শিলালিপি এবং একটি পোড়ামাটির সীল যা খ্রিস্টীয় ২য় শতাব্দীর সময়কার স্থান খননের সময় পাওয়া গেছে। বাদামি চালুক্যের শিলালিপিতে এই শহরটিকে পাম্পাপুরা বলে উল্লেখ করা হয়েছে | Ashokan relics dating to 300 BCE have been found in Rupnath, north of the city, indicating the presence of the Mauryan Empire (322 to 185 BCE) in the region. When the empire fell, Jabalpur became a city-state before coming under the rule of the Satavahana dynasty (230 BCE to 220 CE). After their reign, the region was ruled locally by the Bodhis and the Senas, following which it became a vassal state of the Gupta Empire (320 to 550).
+হিপোক্রেটীয় চিকিৎসাপদ্ধতি একটি নিরীহ ও নিষ্ক্রিয় পদ্ধতি বিশেষ। প্রকৃতির নিরাময়শক্তির ওপর এই পদ্ধতি নির্ভর করত। এই তত্ত্বানুসারে, চারটি ধাতুর ভারসাম্য রক্ষা করার ক্ষমতা শরীরের রয়েছে যা নিরাময়ের জন্য প্রয়োজনীয়। সেই কারণে এই চিকিৎসাপদ্ধতি এই প্রাকৃতিক উপায়কে আরও সহজ করার দিকে মনোযোগ দেয়। | uém persuadi-lo a curar a mente sem primeiro ele ter dado a você a cura da alma. O grande erro dos nossos dias no tratamento do corpo humano é que os médicos separam a alma do corpo”. Também, na Grécia, Hipócrates ensinava que para manter a saúde era preciso manter o equilíbrio mental e químico do corpo. O equilíbrio se restabelece automaticamente pelos mecanismos naturais de cura - “vis medicatrix naturae”. O princípio de Hipócrates era não interferir com os sintomas, para que a Natureza tivesse oportunidade de curar a doença. “Cura-se doente, e não doença”. Segundo a história da Medicina, Hipócrates deu à profissão médica o impulso rumo ao diagnóstico, prognóstico e tratamento em bases científicas. Estabeleceu, além disso, um conjunto de normas de conduta que fundamenta até hoje a ética médica. Graças a Hipócrates — mediante os escritos a ele atribuídos — a Medicina é hoje considerada uma Ciência e uma Arte.
 
-### test_query692 · negative_test_query692_00003 · DIFFERENT
+### test_query369 · negative_test_query369_00005 · PARTIAL
 
-Windows 193661 / 1615375 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 24199 passage 11
+Windows 189675 / 1012247 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 5209 passage 7
 
-Andhra Mauryan evidence differs from Hampi finds
+Natural self-healing usually restores body&#x27;s equilibrium
 
 Evaluation | Training
 ---|---
-৩য় শতকে(যীশুখ্রীষ্টের জন্ম আগে) ঐসময়ে অশোক রাজার শাসনামল ছিল বলে প্ৰমাণ পাওয়া যায়। এই অঞ্চলটি খ্রিস্টপূর্ব তৃতীয় শতাব্দীতে মৌর্য সাম্রাজ্যের অংশ ছিল। একটি ব্রাহ্মী শিলালিপি এবং একটি পোড়ামাটির সীল যা খ্রিস্টীয় ২য় শতাব্দীর সময়কার স্থান খননের সময় পাওয়া গেছে। বাদামি চালুক্যের শিলালিপিতে এই শহরটিকে পাম্পাপুরা বলে উল্লেখ করা হয়েছে | The Assaka mahajanapada, one of the sixteen Vedic mahajanapadas, included Andhra Pradesh, Maharashtra, and Telangana. Archaeological evidence from places such as Bhattiprolu, Amaravati, Dharanikota, and Vaddamanu suggests that the Andhra region was part of the Mauryan empire. Amaravati might have been a regional centre under Mauryan rule. After the death of Emperor Ashoka, Mauryan rule weakened around 200 BCE and was replaced by several smaller kingdoms in the Andhra region. One of the earliest examples of the Brahmi script, the progenitor of several scripts, including Telugu, comes from Bhattiprolu, where the script was used on an urn containing the relics of Buddha.
+হিপোক্রেটীয় চিকিৎসাপদ্ধতি একটি নিরীহ ও নিষ্ক্রিয় পদ্ধতি বিশেষ। প্রকৃতির নিরাময়শক্তির ওপর এই পদ্ধতি নির্ভর করত। এই তত্ত্বানুসারে, চারটি ধাতুর ভারসাম্য রক্ষা করার ক্ষমতা শরীরের রয়েছে যা নিরাময়ের জন্য প্রয়োজনীয়। সেই কারণে এই চিকিৎসাপদ্ধতি এই প্রাকৃতিক উপায়কে আরও সহজ করার দিকে মনোযোগ দেয়। | Bereits Hippokrates, der wohl berühmteste Arzt der Antike, wusste um die Selbstheilungskräfte des Menschen. So vertrat er die Meinung, dass bei vorherrschenden Beschwerden nicht die Krankheit, sondern stets der ganze Mensch behandelt werden müsse – ein Grundsatz, der auch für die moderne Naturheilkunde gilt. Die Naturheilkunde erfasst den Menschen in seiner ganzen Komplexität und vertritt den Standpunkt, dass Gesundheit und Krankheit wie zwei Pole eines dynamischen Gleichgewichtes fungieren. Erkrankt der Mensch, so ist der Körper im Normalfall in der Lage, ohne zusätzliche Hilfe wieder zu genesen und dieses Gleichgewicht wiederherzustellen. Ist die Selbstregulation gestört, kann Hilfe von außen nötig sein. In unserer Praxis für Naturheilkunde und Osteopathie in Lübeck unterstützen wir Sie gerne dabei, die innere Balance wiederzufinden – ganzheitlich und individuell. Kontakt aufnehmen
 
-### test_query693 · negative_test_query693_00005 · PARTIAL
+### test_query37 · negative_test_query37_00002 · PARTIAL
 
-Windows 193677 / 1612159 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 23648 passage 14
+Windows 185701 / 399409 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 1966 passage 6
 
-British Army formed battalion-sized commandos in 1940
+Two suspensions of honors with corresponding dates
 
 Evaluation | Training
 ---|---
-১৯৪০ সালে ব্রিটিশ সেনাবাহিনী পরীক্ষামূলকভাবে স্বাধীন কোম্পানি ও পরবর্তিতে ব্যাটালিয়ন আকারে কমান্ডো ইউনিট গঠন করে যেখান থেকে এ শব্দের প্রসার হয়। | No. 12 Commando was a battalion-sized commando unit of the British Army during the Second World War. Formed in 1940 in Northern Ireland, they carried out a number of small-scale raids in Norway and France between 1941 and 1943 before being disbanded and its personnel dispersed to other commando units.
+১৯৭৭ সালের জুলাই মাস থেকে ১৯৮০ সালের জানুয়ারি মাস পর্যন্ত ভারতের প্রথম অকংগ্রেসী কেন্দ্রীয় সরকার অন্যান্য ব্যক্তিগত বেসামরিক সম্মাননার সঙ্গে ভারতরত্ন সম্মানও রদ করেছিল। এরপর ১৯৯২ সালের আগস্ট থেকে ১৯৯৫ সালের ডিসেম্বর মাস পর্যন্ত এই সম্মানের সাংবিধানিক বৈধতা-সংক্রান্ত কয়েকটি জনস্বার্থ মামলার পরিপ্রেক্ষিতে দ্বিতীয় বার এই সম্মান প্রদান বন্ধ ছিল। ১৯৯২ সালে সরকার সুভাষচন্দ্র বসুকে মরণোত্তর ভারতরত্ন | ma Shri. The Padma Bhushan, along with other personal civilian honours, was briefly suspended twice since its inception; for the first time in July 1977 and the suspension was annulled on 25 January 1980 by the then Prime Minister Indira Gandhi. The civilian awards were suspended again in mid-1992 for it being &quot;titles&quot; per an interpretation of of the Constitution of India. On 25 August 1992, the Madhya Pradesh High Court issued a notice temporarily suspending all civilian awards. On 15 December 1995, the Special Division Bench restored the awards and delivered a judgment that the &quot;Bharat Ratna and Padma awards are not titles under Article 18 of the Constitution of India&quot;.
 
-### test_query693 · negative_test_query693_00007 · PARTIAL
+### test_query37 · negative_test_query37_00005 · PARTIAL
 
-Windows 193679 / 1482600 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 3856 passage 15
+Windows 185708 / 399409 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 1966 passage 6
 
-Norwegian Independent Company 1 was British SOE unit
+July suspension January reinstatement and 1992 challenge
 
 Evaluation | Training
 ---|---
-এছাড়া যুদ্ধকালীন সময় ইউরোপ থেকে পালিয়ে আসা সৈন্যদের নিয়ে স্পেশাল অপারাশন এক্সেকিউটিভ গঠিত হয়। এরা যুদ্ধে নানা ভুমিকা রাখে। এর মধ্যে উল্লেখযোগ্য, ১ম নরওয়েজিয়ান ইডিপেন্ডেন্ট কোম্পানি,যারা জার্মানির ভারি পানি সরবরাহ বন্ধ করেছিল। | Norwegian Independent Company 1 (NOR.I.C.1, pronounced Norisén (approx. &quot;noor-ee-sehn&quot;) in Norwegian) was a British Special Operations Executive (SOE) group formed in March 1941 originally for the purpose of performing commando raids during the occupation of Norway by Nazi Germany. Organized under the leadership of Captain Martin Linge, it soon became a pool of talent for a variety of special operations in Norway.
+ভারতরত্ন সম্মাননা প্রদান ইতিহাসে দু-বার রদ করা হয়েছিল। ১৯৭৭ সালে মোরারজি দেসাই ভারতের চতুর্থ প্রধানমন্ত্রী হিসেবে শপথ গ্রহণের পর প্রথম বার ভারতরত্ন রদ করা হয়েছিল। ১৯৭৭ সালের ১৩ জুলাই তার সরকার সবকটি অসামরিক সম্মাননা প্রত্যাহার করে নিয়েছিল। ১৯৮০ সালের ২৫ জানুয়ারি ইন্দিরা গান্ধী পুনরায় ভারতের প্রধানমন্ত্রী হলে এই সম্মাননা আবার চালু হয়। ১৯৯২ সালের মধ্যভাগে দুটি জনস্বার্থ মামলার পরিপ্রেক্ষিতে অসামরিক | ma Shri. The Padma Bhushan, along with other personal civilian honours, was briefly suspended twice since its inception; for the first time in July 1977 and the suspension was annulled on 25 January 1980 by the then Prime Minister Indira Gandhi. The civilian awards were suspended again in mid-1992 for it being &quot;titles&quot; per an interpretation of of the Constitution of India. On 25 August 1992, the Madhya Pradesh High Court issued a notice temporarily suspending all civilian awards. On 15 December 1995, the Special Division Bench restored the awards and delivered a judgment that the &quot;Bharat Ratna and Padma awards are not titles under Article 18 of the Constitution of India&quot;.
 
-### test_query694 · negative_test_query694_00000 · PARTIAL
+### test_query37 · negative_test_query37_00005 · PARTIAL
 
-Windows 193680 / 609081 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17606 passage 8
+Windows 185709 / 399409 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 1966 passage 6
 
-Cakes are sweet flour-and-sugar breads with varied forms
+Constitutional challenge and 1995 restoration of awards
 
 Evaluation | Training
 ---|---
-কেক সাধারণত ময়দা, চিনি এবং অন্যান্য উপাদান থেকে তৈরি মিষ্টি খাবারের একটি ফর্ম যা সাধারণত বেক করা হয়। পূর্বে রুটিকে পরিবর্তিত করে কেক প্রস্তুত করা হত, কিন্তু এখন কেক এর সাথে অন্যান্য মিষ্টান্ন যেমন পেস্ট্রি, মেরিঙ্গুস, কাস্টার্ড এবং পাই এর বৈশিষ্ট্যগত মিল রয়েছে। | hese are some major categories in which desserts can be placed. Cakes Cakes are sweet tender breads made with sugar and delicate flour. Cakes can vary from light, airy sponge cakes to dense cakes with less flour. Common flavourings include dried, candied or fresh fruit, nuts, cocoa or extracts. They may be filled with fruit preserves or dessert sauces (like pastry cream), iced with buttercream or other icings, and decorated with mar
+। ১৯৯২ সালের মধ্যভাগে দুটি জনস্বার্থ মামলার পরিপ্রেক্ষিতে অসামরিক সম্মাননাগুলি আবার রদ হয়েছিল। উক্ত মামলা দুটির একটি কেরল হাইকোর্টে এবং অপরটি মধ্যপ্রদেশ হাইকোর্টে দায়ের করা হয়েছিল। এই মামলা দুটিতে সম্মাননাগুলির &quot;সাংবিধানিক যৌক্তিকতা&quot; নিয়ে প্রশ্ন তোলা হয়েছিল। ১৯৯৫ সালের ডিসেম্বর মাসে ভারতের সুপ্রিম কোর্টে এই মামলার পরিসমাপ্তির পর আদালতের রায়ের পরিপ্রেক্ষিতে আবার এই সম্মাননাগুলি চালু করা হয়। | ma Shri. The Padma Bhushan, along with other personal civilian honours, was briefly suspended twice since its inception; for the first time in July 1977 and the suspension was annulled on 25 January 1980 by the then Prime Minister Indira Gandhi. The civilian awards were suspended again in mid-1992 for it being &quot;titles&quot; per an interpretation of of the Constitution of India. On 25 August 1992, the Madhya Pradesh High Court issued a notice temporarily suspending all civilian awards. On 15 December 1995, the Special Division Bench restored the awards and delivered a judgment that the &quot;Bharat Ratna and Padma awards are not titles under Article 18 of the Constitution of India&quot;.
 
-### test_query694 · negative_test_query694_00006 · PARTIAL
+### test_query37 · negative_test_query37_00005 · PARTIAL
 
-Windows 193687 / 580063 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15517 passage 2
+Windows 185708 / 399410 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 1966 passage 7
 
-Sponge relies on egg aeration, using eggs sugar flour
+First suspension and 1980 return of awards
 
 Evaluation | Training
 ---|---
-স্পঞ্জ কেক (বা ফোম কেক) ঘন কোড়ে ফেটে নেওয়া ডিম, চিনি এবং ময়দা দিয়ে তৈরি করা হয়। ঐতিহ্যবাহী স্পঞ্জ কেক শুধুমাত্র ডিম দিয়ে খামির করা হয়। খামির প্রদানের জন্য তারা প্রাথমিকভাবে প্রোটিন আটকে থাকা বাতাসের উপর নির্ভর করে, কখনও কখনও কিছুটা বেকিং পাউডার বা অন্যান্য রাসায়নিক পদার্থ যোগ করা হয়। | &#42; In Turkey: kedi dili (&quot;cat&#x27;s tongue&quot;) &#42; In the United Kingdom: &quot;sponge-fingers&quot;, &quot;boudoir biscuits&quot;, &quot;baby biscuits&quot;, or &quot;boudoir fingers&quot; &#42; In the United States: &quot;ladyfingers&quot; &#42; In Uruguay: plantillas Preparation Like other sponge cakes, ladyfingers traditionally contain no chemical leavening agent, and rely on air incorporated into the eggs for their &quot;sponge&quot; texture. However, some brands are known to contain ammonium bicarbonate. The egg whites and egg yolks mixed with sugar are typically beaten separately and folded together with flour. They contain more flour than the average sponge cake. The mixture is piped through a pastry bag in short lines onto sheets, giving the biscuits their notable shape. Before baking, powdered sugar is usually sifted over the top to give a soft crust. The finished ladyfingers are usually layered into a dessert such as several forms of archetypal tiramisu or trifle.
+ভারতরত্ন সম্মাননা প্রদান ইতিহাসে দু-বার রদ করা হয়েছিল। ১৯৭৭ সালে মোরারজি দেসাই ভারতের চতুর্থ প্রধানমন্ত্রী হিসেবে শপথ গ্রহণের পর প্রথম বার ভারতরত্ন রদ করা হয়েছিল। ১৯৭৭ সালের ১৩ জুলাই তার সরকার সবকটি অসামরিক সম্মাননা প্রত্যাহার করে নিয়েছিল। ১৯৮০ সালের ২৫ জানুয়ারি ইন্দিরা গান্ধী পুনরায় ভারতের প্রধানমন্ত্রী হলে এই সম্মাননা আবার চালু হয়। ১৯৯২ সালের মধ্যভাগে দুটি জনস্বার্থ মামলার পরিপ্রেক্ষিতে অসামরিক | The Padma Bhushan is the third highest civilian honour of the Republic of India, preceded by the Padma Vibhushan and followed by the Padma Shri. Presented by the Government of India since 1954 for &quot;distinguished service of a high order&quot;, without distinction of race, occupation, position, or sex, the award consists of a certificate and a medallion and the recipient&#x27;s name is registered in &quot;The Gazette of India&quot;. When instituted, the Padma Bhushan was classified as &quot;Dusra Warg&quot;, a class-two award under the three-tier Padma Vibhushan awards, which were preceded by the Bharat Ratna in hierarchy. On 15January 1955, the Padma Vibhushan was reclassified into three different awards as the Padma Vibhushan, the highest of the three, followed by the Padma Bhushan and the Padma Shri. The Padma Bhushan, along with other personal civilian honours, was briefly suspended twice since its inception; for the first time in July 1977 and the suspension was annulled on 25 January 1980 by the then
 
-### test_query695 · negative_test_query695_00000 · PARTIAL
+### test_query372 · negative_test_query372_00002 · PARTIAL
 
-Windows 193689 / 1545791 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 12728 passage 13
+Windows 189712 / 1508608 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 7288 passage 2
 
-Alipore is West Bengal&#x27;s South 24 Parganas headquarters
+Pausanias title, Jones translation and 1918 publishers
 
 Evaluation | Training
 ---|---
-আলিপুর হল ভারতের পশ্চিমবঙ্গ রাজ্যের রাজধানী কলকাতার একটি অঞ্চল এবং দক্ষিণ চব্বিশ পরগনা জেলার সদর দপ্তর। আলিপুরের উত্তরসীমায় অবস্থিত টালির নালা, পূর্বে ভবানীপুর, পশ্চিমে ডায়মন্ড হারবার রোড এবং দক্ষিণে শিয়ালদহ দক্ষিণ শাখার বজবজ লাইনের রেলপথটি। | South 24 Parganas (Pron: pɔrɡɔnɔs; abbr. 24 PGS (S)), or sometimes South Twenty Four Parganas and Dakshin 24 Parganas, is a district in the Indian state of West Bengal, headquartered in Alipore. It is the largest district of West Bengal by area and second largest by population. It is the sixth most populous district in India (out of 640). On one side of the district there is the urban fringe of Kolkata, and on the other the remote riverine villages in the Sundarbans.
+Pausanias, Description of Greece, Books I-II, (Loeb Classical Library) translated by W. H. S. Jones; Cambridge, Massachusetts: Harvard University Press; London, William Heinemann Ltd. (1918). . . | Pausanias, Description of Greece with an English Translation by W.H.S. Jones, Litt.D., and H.A. Ormerod, M.A., in 4 Volumes. Cambridge, MA, Harvard University Press; London, William Heinemann Ltd. 1918. . Online version at the Perseus Digital Library
 
-### test_query695 · negative_test_query695_00002 · PARTIAL
+### test_query372 · negative_test_query372_00002 · PARTIAL
 
-Windows 193691 / 601471 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17049 passage 9
+Windows 189712 / 1498607 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5964 passage 12
 
-Governor-General used Belvedere until Government House was built
+Jones&#x27;s 1918 Harvard-Heinemann Pausanias translation
 
 Evaluation | Training
 ---|---
-অষ্টাদশ শতাব্দীর মধ্যভাগ থেকে ফোর্ট উইলিয়াম ও ডালহৌসি স্কোয়ারের বাইরে রেস কোর্সের ওপারে ইংরেজরা বসতি স্থাপন করতে শুরু করে। এই সময়ে নির্মিত বেলভেডর এস্টেট ছিল এই আলিপুর তথা এই শহরের প্রাচীনতম প্রতিষ্ঠানগুলির অন্যতম। তৎকালীন গভর্নর জেনারেল ওয়ারেন হেস্টিংস নিজের বসবাসের উদ্দেশ্যে এটি নির্মাণ করেন। গভর্নরস হাউস বা লাটভবন নির্মিত হওয়ার পূর্বাবধি এই বাড়িটিই ছিল ব্রিটিশ গভর্নর জেনারেলদের সরকারি বাসভবন। | ; it was also used by Governors, Lieutenant Governors, Chief Commissioners and other British officers in India. When at sea, only the Viceroy flew the flag from the mainmast, while other officials flew it from the foremast. From 1947 to 1950, the Governor-General of India used a dark blue flag bearing the royal crest (a lion standing on the Crown), beneath which was the word &#x27;India&#x27; in gold majuscules. The same design is still used by many other Commonwealth Realm Governors-General. This last flag was the personal flag of the Governor-General only. Residence The Governor-General of Fort William resided in Belvedere House, Calcutta, until the early nineteenth century, when Government House was constructed. In 1854, the Lieutenant Governor of Bengal took up residence there. Now, the Belvedere Estate houses the National Library of India. Lord Wellesley, who is reputed to have said that &#x27;India should be governed from a palace, not from a country house&#x27;, constructed a grand mansion, known as Government House, between 1799 and 1803. The mansion remained in use until the capital moved
+Pausanias, Description of Greece, Books I-II, (Loeb Classical Library) translated by W. H. S. Jones; Cambridge, Massachusetts: Harvard University Press; London, William Heinemann Ltd. (1918). . . | Pausanias, Description of Greece with an English Translation by W.H.S. Jones, Litt.D., and H.A. Ormerod, M.A., in 4 Volumes. Cambridge, MA, Harvard University Press; London, William Heinemann Ltd. 1918. . Online version at the Perseus Digital Library Pausanias, Graeciae Descriptio. 3 vols. Leipzig, Teubner. 1903. Greek text available at the Perseus Digital Library. Publius Ovidius Naso, Metamorphoses translated by Brookes More (1859-1942). Boston, Cornhill Publishing Co. 1922. Online version at the Perseus Digital Library. Publius Ovidius Naso, Metamorphoses. Hugo Magnus. Gotha (Germany). Friedr. Andr. Perthes. 1892. Latin text available at the Perseus Digital Library.
 
-### test_query696 · negative_test_query696_00005 · DIFFERENT
+### test_query374 · negative_test_query374_00004 · PARTIAL
 
-Windows 193704 / 1554660 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 14081 passage 7
+Windows 189740 / 1064751 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 9105 passage 6
 
-Chinese league promotion differs from Bundesliga
+Studies show hugging raises oxytocin and lowers pressure
 
 Evaluation | Training
 ---|---
-মৌসুম শেষে, বুন্দেসলিগার পয়েন্ট তালিকার নিচের দুই দল স্বয়ংক্রিয়ভাবে ২. বুন্দেসলিগায় অবনমিত হবে, অন্যদিকে ২. বুন্দেসলিগায় শীর্ষস্থান অর্জনকারী দুই দল ১. বুন্দেসলিগায় উন্নীত হবে। | The two lowest-placed teams by the end of the season are relegated to the China League One and the top two teams from the League One are promoted, taking their places.
+আলিঙ্গনের যে স্বাস্থ্যকর উপযোগিতা আছে, তা প্রমাণিত হয়েছে। একটি গবেষণা থেকে দেখা গিয়েছে আলিঙ্গন অক্সিটোসিন নিঃসরণের মাত্রা বাড়ায় এবং রক্তচাপ হ্রাস করে। | Que necesitamos recibir abrazos y caricias para sobrevivir es más que evidente durante los primeros años de vida. Estudios en bebés sugieren que en ausencia de contacto físico millones de neuronas mueren en sus cerebros. Sin gestos de afecto en la infancia tampoco se produce suficiente hormona del crecimiento, tal y como han demostrado científicos de la Universidad de Duke (EE UU), dando lugar a lo que se conoce como &quot;enanismo psicosocial&quot;. Además, investigaciones recientes revelan que el cerebro de un bebé que no recibe caricias es aproximadamente un 20% más pequeño. La importancia del contacto físico no disminuye cuando crecemos, sino todo lo contrario. Estudios realizados en la Universidad de Carolina del Norte revelan que cuando otras personas nos tocan o nos abrazan a cualquier edad aumentan los niveles sanguíneos de oxitocina, apodada la &quot;hormona del amor&quot;, y disminuyen la presión arterial y el ritmo cardíaco. &quot;Pasear de la mano de nuestra pareja durante diez minutos o, simplemente, un breve abrazo pueden tener un efecto protector sobre el corazón al comenzar una
 
-### test_query697 · negative_test_query697_00007 · PARTIAL
+### test_query374 · negative_test_query374_00004 · PARTIAL
 
-Windows 193717 / 820364 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 3290 passage 1
+Windows 189740 / 642532 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 3026 passage 10
 
-Atoms have unique types and resist chemical destruction
+Hugging raises oxytocin and may lower blood pressure
 
 Evaluation | Training
 ---|---
-চিরন্তন, এগুলি তৈরি বা ধ্বংস করা যায় না। প্রতিটি পরমানু (পরমাণু) তার নিজস্ব স্বতন্ত্র বিশেষ (স্বতন্ত্রতা) ধারণ করে এবং উত্তরাধিকারসূত্রে সম্পর্ক রয়েছে যা পরিবর্তন ও গতিশীলতার জন্য দায়ী। | Dalton proposed that each chemical element is composed of atoms of a single, unique type, and though they can not be altered or destroyed by chemical means, they can combine to form more complex structures (chemical compounds). This marked the first truly scientific theory of the atom, since Dalton reached his conclusions by experimentation and examination of the results in an empirical fashion.
+আলিঙ্গনের যে স্বাস্থ্যকর উপযোগিতা আছে, তা প্রমাণিত হয়েছে। একটি গবেষণা থেকে দেখা গিয়েছে আলিঙ্গন অক্সিটোসিন নিঃসরণের মাত্রা বাড়ায় এবং রক্তচাপ হ্রাস করে। | Assistant: The science behind a twenty-second hug primarily relates to the release of oxytocin, also known as the &quot;love hormone.&quot; Oxytocin is a neuropeptide produced in the hypothalamus and secreted by the pituitary gland. It plays a crucial role in social bonding, trust, and emotional well-being. When individuals engage in a twenty-second hug, the physical contact stimulates pressure receptors on the skin, initiating a cascade of physiological effects. Here are some key aspects of the science behind this phenomenon: 1. Release of oxytocin: Hugging triggers the release of oxytocin, promoting a feeling of connection, empathy, and affection. Oxytocin also helps lower cortisol levels, reducing stress and anxiety. 2. Activation of the parasympathetic nervous system: Hugs activate the parasympathetic nervous system, which counteracts the &quot;fight-or-flight&quot; response, leading to relaxation and reduced heart rate. 3. Decreased blood pressure: The release of oxytocin during a hug may lower blood pressure, potentially reducing the risk …
 
-### test_query7 · negative_test_query7_00001 · PARTIAL
+### test_query375 · negative_test_query375_00001 · PARTIAL
 
-Windows 185332 / 655926 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 4396 passage 11
+Windows 189759 / 721727 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 3857 passage 4
 
-Pharmacology defines drugs through physiological chemical effects
+Tommy Robinson led EDL from 2009 to 2013
 
 Evaluation | Training
 ---|---
-িজ্ঞানে ঔষধ এমন দ্রব্য যার আরোগ্য (cure) এবং প্রতিরোধের (prevention) ক্ষমতা আছে অথবা যা শারীরিক ও মানসিক সুস্থতা বজায় রাখতে সহায়তা করে। আবার ফার্মাকোলজিতে ঔষধ এমন রাসায়নিক দ্রব্য যা প্রাণিদেহের অথবা কলার জৈবরাসায়নিক এবং শারীরিক প্রক্রিয়াকে পরিবর্তন করতে সক্ষম। আবার সাধারণের মুখে ড্রাগ শব্দটির অর্থ অবৈধ দ্রব্য। যেমন: হেরোইন, ফেনসিডিল, মারিজুয়ানা, ইত্যাদি। | Assistant: Scientific and social definitions of drugs often differ in their scope and focus. Scientific definitions are typically rooted in pharmacology and physiology, considering substances that chemically alter the functioning of the human body. On the other hand, social definitions of drugs are influenced by cultural, legal, historical, and societal factors, often looking beyond purely physiological effects. Scientific definitions of drugs: 1. Pharmacological perspective: Scientifically, drugs are substances that interact with biological systems to produce a physiological effect. This includes prescription and over-the-counter medications, illicit drugs, and even substances like caffeine and nicotine. 2. Focus on chemical composition: Scientific definitions emphasize the chemical structure and properties of substances, categorizing them based on their actions in the body, such as stimulants, depressants, hallucinogens, etc. Social definitions of drugs: 1. Legal and cultural frameworks: The social definition of drugs is influenced by legal systems, cultural norms, and societal
+মনে করে তার বিরোধিতা করার জন্য 2009 সালে গঠিত হয়েছিল ইসলাম ধর্মইসলামী চরমপন্থার যুক্তরাজ্যে। ইডিএলের প্রাক্তন নেতা টমি রবিনসন 2013 সালে এই গ্রুপটি ছেড়ে দিয়েছিলেন বলেছিলেন যে এটি অত্যন্ত চরম হয়ে উঠেছে এবং রাস্তায় বিক্ষোভ অকার্যকর ছিল। | Stephen Christopher Yaxley-Lennon (born 27 November 1982), known by the pseudonym Tommy Robinson and also going by the names Andrew McMaster and Paul Harris, is a political activist and the co-founder and former spokesman and leader of the English Defence League (EDL) &quot;street protest&quot; movement. He also founded the European Defence League, and for a short time in 2012 was joint party vice-chairman of the British Freedom Party. He led the EDL from 2009 until 8 October 2013, when he was persuaded to leave the organisation and discuss alternative ways of tackling extremism with the think tank Quilliam. He continued as an activist, and in 2015 became involved with the development of Pegida UK, a British chapter of the German-based Pegida organisation, presenting a stated purpose to counter the &quot;Islamisation of our countries&quot;.
 
-### test_query70 · negative_test_query70_00000 · PARTIAL
+### test_query376 · negative_test_query376_00000 · PARTIAL
 
-Windows 186157 / 589400 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16166 passage 9
+Windows 189766 / 691446 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 321 passage 2
 
-Three weak bosons and beta decay products match
+Ontario capital, fourth-ranked city and largest Canadian metro
 
 Evaluation | Training
 ---|---
-অধিকাংশ তেজস্ক্রিয় ভাঙন বিক্রিয়া এই বলের কারণে ঘটে। যেমন— b ক্ষয়। এর পাল্লা 10−16 m। বোসন নামে কণার পারস্পরিক বিনিময়ের জন্য এই বল কার্যকর হয়। এ বলের ক্ষেত্রে বাহক কণাগুলো হচ্ছে W ও Z বোসন [W+, W-, Z0 বোসন] যা গেজ বোসন নামেও পরিচিত। b কণা এবং নিউট্রিনো কণার নির্গমন দুর্বল নিউক্লিয় বলের কারণে ঘটে। তেজস্ক্রিয় নিউক্লিয়াস থেকে নির্গত শক্তি ‘b’ কণার গতিশক্তির চেয়ে বেশি। কাজেই অবশিষ্ট শক্তি নিয়ে b কণার সঙ্গে নিউক্লিয়াস | combination, like mesons. The spin of bosons are integers instead of half integers. Gluons Gluons mediate the strong interaction, which join quarks and thereby form hadrons, which are either baryons (three quarks) or mesons (one quark and one antiquark). Protons and neutrons are baryons, joined by gluons to form the atomic nucleus. Like quarks, gluons exhibit colour and anticolour—unrelated to the concept of visual color—sometimes in combinations, altogether eight variations of gluons. Electroweak bosons There are three weak gauge bosons: W+, W−, and Z0; these mediate the weak interaction. The W bosons are known for their mediation in nuclear decay. The W− converts a neutron into a proton then decay into an electron and electron antineutrino pair. The Z0 does not convert charge but rather changes momentum and is the only mechanism for elastically scattering neutrinos. The weak gauge bosons were discovered due to momentum change in electrons from neutrino-Z exchange. The massless photon mediates the electromagnetic interaction. These four gauge bosons form the
+টরন্টো উত্তর আমেরিকা মহাদেশের রাষ্ট্র কানাডার দক্ষিণ-পূর্ব অংশে অবস্থিত অন্টারিও প্রদেশের রাজধানী শহর। এটি কানাডার বৃহত্তম মহানগর এলাকা (মোঁরেয়াল ২য় বৃহত্তম) ও গোটা উত্তর আমেরিকার ৪র্থ বৃহত্তম নগরী (মেক্সিকো সিটি, নিউ ইয়র্ক সিটি এবং লস অ্যাঞ্জেলেসের পরেই)। অর্থনৈতিকভাবে কানাডার সবচেয়ে সমৃদ্ধ প্রদেশ অন্টারিও-র সবচেয়ে গুরুত্বপূর্ণ শহর বলে এটি দেশটির আর্থিক ও ব্যবসায়িক প্রাণকেন্দ্র। টরন্টো শহরটি | Toronto ( , ] ) is the most populous city in Canada and the provincial capital of Ontario. With a population in 2016 of 2,731,571, it is the fourth most populous city in North America after Mexico City, New York City, and Los Angeles. Toronto is the centre of the Greater Toronto Area (GTA), the most populous metropolitan area in Canada, and anchors the Golden Horseshoe, an urbanized region that is home to 9.2 million people, or over 26% of the population of Canada. A global city, Toronto is an international centre of business, finance, arts, and culture.
 
-### test_query70 · negative_test_query70_00000 · PARTIAL
+### test_query376 · negative_test_query376_00000 · PARTIAL
 
-Windows 186157 / 420084 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2847 passage 3
+Windows 189767 / 691446 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 321 passage 2
 
-Weak W-mediated beta decay emits electron and antineutrino
+Toronto anchors urban Golden Horseshoe, business-finance center
 
 Evaluation | Training
 ---|---
-অধিকাংশ তেজস্ক্রিয় ভাঙন বিক্রিয়া এই বলের কারণে ঘটে। যেমন— b ক্ষয়। এর পাল্লা 10−16 m। বোসন নামে কণার পারস্পরিক বিনিময়ের জন্য এই বল কার্যকর হয়। এ বলের ক্ষেত্রে বাহক কণাগুলো হচ্ছে W ও Z বোসন [W+, W-, Z0 বোসন] যা গেজ বোসন নামেও পরিচিত। b কণা এবং নিউট্রিনো কণার নির্গমন দুর্বল নিউক্লিয় বলের কারণে ঘটে। তেজস্ক্রিয় নিউক্লিয়াস থেকে নির্গত শক্তি ‘b’ কণার গতিশক্তির চেয়ে বেশি। কাজেই অবশিষ্ট শক্তি নিয়ে b কণার সঙ্গে নিউক্লিয়াস | for flavor. For example, an up quark with a spin of + along the z axis is denoted by u↑. Weak interaction A quark of one flavor can transform into a quark of another flavor only through the weak interaction, one of the four fundamental interactions in particle physics. By absorbing or emitting a W boson, any up-type quark (up, charm, and top quarks) can change into any down-type quark (down, strange, and bottom quarks) and vice versa. This flavor transformation mechanism causes the radioactive process of beta decay, in which a neutron () &quot;splits&quot; into a proton (), an electron () and an electron antineutrino () (see picture). This occurs when one of the down quarks in the neutron () decays into an up quark by emitting a virtual boson, transforming the neutron into a proton (). The boson then decays into an electron and an electron antineutrino. Both beta decay and the inverse process of inverse beta decay are routinely used in medical applications such as positron emission tomography (PET) and in experiments involving neutrino detection. While the process of flavor
+ণ শহর বলে এটি দেশটির আর্থিক ও ব্যবসায়িক প্রাণকেন্দ্র। টরন্টো শহরটি অন্টারিও হ্রদের উত্তর-পশ্চিম তীরে অবস্থিত। শহরটি দক্ষিণ-মধ্য অন্টারিও প্রদেশে ও অন্টারিও হ্রদের পশ্চিম তীর ধরে বিস্তৃত গোল্ডেন হর্সশু (অর্থাৎ “সোনালী নাল”) নামক অত্যন্ত নগরায়িত ও শিল্পায়িত একটি অঞ্চলের অংশ। অন্টারিও হ্রদটি কানাডা-মার্কিন যুক্তরাষ্ট্রের সীমানার একটি অংশ গঠন করেছে। ফলে টরন্টো উত্তর আমেরিকার গ্রেট লেকস তথা বৃহৎ হ্রদগুলির | Toronto ( , ] ) is the most populous city in Canada and the provincial capital of Ontario. With a population in 2016 of 2,731,571, it is the fourth most populous city in North America after Mexico City, New York City, and Los Angeles. Toronto is the centre of the Greater Toronto Area (GTA), the most populous metropolitan area in Canada, and anchors the Golden Horseshoe, an urbanized region that is home to 9.2 million people, or over 26% of the population of Canada. A global city, Toronto is an international centre of business, finance, arts, and culture.
 
-### test_query70 · negative_test_query70_00001 · PARTIAL
+### test_query376 · negative_test_query376_00000 · PARTIAL
 
-Windows 186159 / 609960 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17678 passage 13
+Windows 189768 / 1124641 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 3486 passage 15
 
-Same physicists unify electromagnetic and weak interactions
+Great Lakes industrial trade contributed to Toronto&#x27;s growth
 
 Evaluation | Training
 ---|---
-ম্যাক্সওয়েল অনেক আগেই বৈদ্যুতিক এবং চুম্ব্বকীয় বলকে একসাথে করলেও তার প্রায় ১০০ বছর পর ১৯৬১ সালে শেলডন গ্ল্যাশো তড়িত-চুম্বকীয় এবং দূর্বল নিউক্লীয় বলকে একীভূত করার জন্য একটি তত্ত্ব উপস্থাপন করেন । তবে এটি ছিল অসম্পূর্ণ। পরবর্তীতে সালাম এবং ওয়েইনবার্গ নামক দু’জন বিজ্ঞানী এ তত্ত্বের পূর্ণতা প্রদান করেন। | fluctuations in the electromagnetic field play an important role, such as in the emission of photons by charged particles. Quantum field theories for the strong nuclear force and the weak nuclear force have also been developed. The quantum field theory of the strong nuclear force is called quantum chromodynamics, and describes the interactions of subnuclear particles such as quarks and gluons. The weak nuclear force and the electromagnetic force were unified, in their quantized forms, into a single quantum field theory (known as electroweak theory), by the physicists Abdus Salam, Sheldon Glashow and Steven Weinberg. These three men shared the Nobel Prize in Physics in 1979 for this work. It has proven difficult to construct quantum models of gravity, the remaining fundamental force. Semi-classical approximations are workable, and have led to predictions such as Hawking radiation. However, the formulation of a complete theory of quantum gravity is hindered by apparent incompatibilities between general relativity (the most accurate theory of gravity currently known) and some of
+গঠন করেছে। ফলে টরন্টো উত্তর আমেরিকার গ্রেট লেকস তথা বৃহৎ হ্রদগুলির মাধ্যমে প্রধান প্রধান মার্কিন শিল্পকেন্দ্রগুলির সাথে সংযুক্ত। অন্যদিকে সেন্ট লরেন্স নদীর মাধ্যমে এটি আটলান্টিক মহাসাগরগামী জাহাজগুলিকেও স্বাগত জানাতে পারে। এই দুই কারণে টরন্টো একটি গুরুত্বপূর্ণ আন্তর্জাতিক বাণিজ্যকেন্দ্র। বিংশ শতাব্দীর দ্বিতীয়ার্ধে শহরটির ব্যাপক প্রবৃদ্ধি সংঘটিত হয়েছে। তার আগে এটি একটি শান্ত প্রাদেশিক শহর ছিল। ২০শ | The Welland Canal passes about 3,000 ships which transport about of cargo a year. It was a major factor in the growth of the city of Toronto, Ontario. The original canal and its successors allowed goods from Great Lakes ports such as Cleveland, Detroit, Milwaukee, and Chicago, as well as other heavily industrialized areas of the United States and Ontario, to be shipped to the Port of Montreal or to Quebec City, where they were usually reloaded onto ocean-going vessels for international shipping.
 
-### test_query701 · negative_test_query701_00002 · PARTIAL
+### test_query376 · negative_test_query376_00000 · PARTIAL
 
-Windows 193751 / 462351 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5069 passage 5
+Windows 189769 / 990655 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3835 passage 7
 
-Diploblastic embryos have ectoderm and endoderm
+1998 amalgamation created modern City of Toronto
 
 Evaluation | Training
 ---|---
-দ্বিস্তরীয় (Diploblastic) প্রাণী অর্থাৎ এদের ভ্রূণ দ্বিস্তর বিশিষ্ট। বাহিরের স্তর এক্টোডার্ম (Ectoderm) এবং ভেতরের স্তর এন্ডোডার্ম (Endoderm)। এই দুই কোশস্তরের মধ্যে তরল জেলির মতো অকোশীয় মেসোগ্লিয়া (Mesoglea) নামে ধাত্র বা পদার্থ থাকে।। | l membrane formed of phospholipids, cytoplasm and a nucleus. All of the different cells of an animal are derived from the embryonic germ layers. Those simpler invertebrates which are formed from two germ layers of ectoderm and endoderm are called diploblastic and the more developed animals whose structures and organs are formed from three germ layers are called triploblastic. All of a triploblastic animal&#x27;s tissues and organs are derived from the three germ layers of the embryo, the ectoderm, mesoderm and endoderm.
+বৃদ্ধি সংঘটিত হয়েছে। তার আগে এটি একটি শান্ত প্রাদেশিক শহর ছিল। ২০শ শতকের শেষে এসে টরন্টো একটি প্রাণবন্ত আন্তর্জাতিক মহানগরীতে পরিণত হয়েছে। ১৯৯৮ সালে পার্শ্ববর্তী ইস্ট ইয়র্ক, এটোবিকোক, নর্থ ইয়র্ক এবং স্কারবোরো “বারো” বা উপশহরগুলিকে টরন্টোর সাথে একীভূত করে সিটি অফ টরন্টো গঠন করা হয়। আদি টরন্টোর আয়তন মাত্র ৯৭ বর্গকিলোমিটার হলেও বর্তমানে টরন্টো শহরের আয়তন ৬৩২ বর্গকিলোমিটার। মহানগর টরন্টো এলাকার আয়তন | Passage of the 1997 City of Toronto Act caused the 1998 amalgamation of Metropolitan Toronto and its constituents into the current City of Toronto. The boundaries of present-day Toronto are the same as those of Metropolitan Toronto upon its dissolution: Lake Ontario to the south, Etobicoke Creek and Highway 427 to the west, Steeles Avenue to the north, and the Rouge River to the east.
 
-### test_query703 · negative_test_query703_00000 · PARTIAL
+### test_query376 · negative_test_query376_00000 · PARTIAL
 
-Windows 193787 / 592471 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16392 passage 4
+Windows 189766 / 990656 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3835 passage 8
 
-Journalism definition, information methods and media list match
+Ontario capital, North America&#x27;s fourth and finance hub
 
 Evaluation | Training
 ---|---
-সাংবাদিকতা হল বিভিন্ন ঘটনাবলী, বিষয়, ধারণা, মানুষ, প্রকৃতি, পরিবেশ, সমাজ, রাষ্ট্র সম্পর্কিত প্রতিবেদন তৈরি ও পরিবেশন, যা উক্ত দিনের প্রধান সংবাদ এবং তা সমাজে প্রভাব বিস্তার করে। এই পেশায় শব্দটি দিয়ে তথ্য সংগ্রহের কৌশল ও সাহিত্যিক উপায় অবলম্বনকে বোঝায়। মুদ্রিত, টেলিভিশন, বেতার, ইন্টারনেট, এবং পূর্বে ব্যবহৃত নিউজরিল সংবাদ মাধ্যমের অন্তর্গত। | Journalism is the work and distribution of reports on the interaction of events, facts, ideas, and people that are the &quot;news of the day&quot; and that informs society to at least some degree. The word applies to the occupation (professional or not), the methods of gathering information, and the organizing literary styles. Journalistic media include: print, television, radio, Internet, and, in the past, newsreels. In some nations, the news media is controlled by government intervention, and is not a fully independent body. In others, the news media is independent from the government but the profit motive is in tension with constitutional protections of freedom of the press. Access to freely available information gathered by independent and competing journalistic enterprises with transparent editorial standards can enable citizens to effectively participate in the political processes. The role and status of journalism, along with that of the mass media, has undergone profound changes over the last two decades with the advent of digital technology and publication of news on the
+টরন্টো উত্তর আমেরিকা মহাদেশের রাষ্ট্র কানাডার দক্ষিণ-পূর্ব অংশে অবস্থিত অন্টারিও প্রদেশের রাজধানী শহর। এটি কানাডার বৃহত্তম মহানগর এলাকা (মোঁরেয়াল ২য় বৃহত্তম) ও গোটা উত্তর আমেরিকার ৪র্থ বৃহত্তম নগরী (মেক্সিকো সিটি, নিউ ইয়র্ক সিটি এবং লস অ্যাঞ্জেলেসের পরেই)। অর্থনৈতিকভাবে কানাডার সবচেয়ে সমৃদ্ধ প্রদেশ অন্টারিও-র সবচেয়ে গুরুত্বপূর্ণ শহর বলে এটি দেশটির আর্থিক ও ব্যবসায়িক প্রাণকেন্দ্র। টরন্টো শহরটি | Toronto is the most populous city in Canada and the capital city of the Canadian province of Ontario. With a recorded population of 2,794,356 in 2021, it is the fourth-most populous city in North America. The city is the anchor of the Golden Horseshoe, an urban agglomeration of 9,765,188 people (as of 2021) surrounding the western end of Lake Ontario, while the Greater Toronto Area proper had a 2021 population of 6,712,341. Toronto is an international centre of business, finance, arts, sports and culture, and is recognized as one of the most multicultural and cosmopolitan cities in the world.
 
-### test_query703 · negative_test_query703_00000 · PARTIAL
+### test_query376 · negative_test_query376_00000 · PARTIAL
 
-Windows 193787 / 980739 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3278 passage 2
+Windows 189767 / 990656 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3835 passage 8
 
-Reporting recent events across print, broadcast and web
+Toronto finance hub anchors western Lake Ontario region
 
 Evaluation | Training
 ---|---
-সাংবাদিকতা হল বিভিন্ন ঘটনাবলী, বিষয়, ধারণা, মানুষ, প্রকৃতি, পরিবেশ, সমাজ, রাষ্ট্র সম্পর্কিত প্রতিবেদন তৈরি ও পরিবেশন, যা উক্ত দিনের প্রধান সংবাদ এবং তা সমাজে প্রভাব বিস্তার করে। এই পেশায় শব্দটি দিয়ে তথ্য সংগ্রহের কৌশল ও সাহিত্যিক উপায় অবলম্বনকে বোঝায়। মুদ্রিত, টেলিভিশন, বেতার, ইন্টারনেট, এবং পূর্বে ব্যবহৃত নিউজরিল সংবাদ মাধ্যমের অন্তর্গত। | ニュース（英: news）とは、珍しい出来事や新しい情報のことである。 また、最近発生した政治や事件・事故・スポーツ・地域情報などの出来事や珍しい出来事などを伝えることである。 新聞やテレビ、ラジオ、電光掲示板、ウェブ（特にニュースサイト）などがメディアとして使われる。 テレビが普及する以前には、映画（ニュース映画）も使われた。 1990年代以降、ウェブ（インターネット）の普及で個人などでもニュースを発信することができるようになった。 この場合は専門的な情報のみのニュースが多い。 市場調査会社ピュー・リサーチセンターの2008年12月の調査によれば、ウェブを媒体としてニュースを知る人の割合が、ついに新聞を上回った。 調査は2008年12月上旬に米国内1,489名の成人に対して行われたもので、40%がウェブから国内外のニュースを得ることが多いと回答し、一方、新聞からという者
+ণ শহর বলে এটি দেশটির আর্থিক ও ব্যবসায়িক প্রাণকেন্দ্র। টরন্টো শহরটি অন্টারিও হ্রদের উত্তর-পশ্চিম তীরে অবস্থিত। শহরটি দক্ষিণ-মধ্য অন্টারিও প্রদেশে ও অন্টারিও হ্রদের পশ্চিম তীর ধরে বিস্তৃত গোল্ডেন হর্সশু (অর্থাৎ “সোনালী নাল”) নামক অত্যন্ত নগরায়িত ও শিল্পায়িত একটি অঞ্চলের অংশ। অন্টারিও হ্রদটি কানাডা-মার্কিন যুক্তরাষ্ট্রের সীমানার একটি অংশ গঠন করেছে। ফলে টরন্টো উত্তর আমেরিকার গ্রেট লেকস তথা বৃহৎ হ্রদগুলির | Toronto is the most populous city in Canada and the capital city of the Canadian province of Ontario. With a recorded population of 2,794,356 in 2021, it is the fourth-most populous city in North America. The city is the anchor of the Golden Horseshoe, an urban agglomeration of 9,765,188 people (as of 2021) surrounding the western end of Lake Ontario, while the Greater Toronto Area proper had a 2021 population of 6,712,341. Toronto is an international centre of business, finance, arts, sports and culture, and is recognized as one of the most multicultural and cosmopolitan cities in the world.
 
-### test_query703 · negative_test_query703_00001 · PARTIAL
+### test_query376 · negative_test_query376_00000 · PARTIAL
 
-Windows 193788 / 592471 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16392 passage 4
+Windows 189769 / 1477114 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 3152 passage 0
 
-Media independence, profit tensions and political participation overlap
+Scarborough joined City of Toronto in 1998
 
 Evaluation | Training
 ---|---
-সাংবাদিকতার যথোপযুক্ত নিয়মের ধারণা ভিন্ন ভিন্ন দেশে ভিন্ন রকম হয়ে থাকে। কিছু দেশে, সংবাদ মাধ্যমে সরকারি হস্তক্ষেপে নিয়ন্ত্রিত হয় এবং পুরোপুরি স্বাধীন সত্তা নয়। অন্যান্য দেশে, সংবাদ মাধ্যম সরকার থেকে স্বাধীন কিন্তু লাভ-লোকসান সাংবিধানিক নিরাপত্তার আওতায় থাকে। স্বাধীন ও প্রতিযোগিতামূলক সাংবাদিকতার মাধ্যমে সংগ্রহ করার মুক্ত উৎস থেকে প্রাপ্ত তথ্যে প্রবেশাধিকার জনগণকে রাজনৈতিক প্রক্রিয়ায় যোগ দিতে | Journalism is the work and distribution of reports on the interaction of events, facts, ideas, and people that are the &quot;news of the day&quot; and that informs society to at least some degree. The word applies to the occupation (professional or not), the methods of gathering information, and the organizing literary styles. Journalistic media include: print, television, radio, Internet, and, in the past, newsreels. In some nations, the news media is controlled by government intervention, and is not a fully independent body. In others, the news media is independent from the government but the profit motive is in tension with constitutional protections of freedom of the press. Access to freely available information gathered by independent and competing journalistic enterprises with transparent editorial standards can enable citizens to effectively participate in the political processes. The role and status of journalism, along with that of the mass media, has undergone profound changes over the last two decades with the advent of digital technology and publication of news on the
+বৃদ্ধি সংঘটিত হয়েছে। তার আগে এটি একটি শান্ত প্রাদেশিক শহর ছিল। ২০শ শতকের শেষে এসে টরন্টো একটি প্রাণবন্ত আন্তর্জাতিক মহানগরীতে পরিণত হয়েছে। ১৯৯৮ সালে পার্শ্ববর্তী ইস্ট ইয়র্ক, এটোবিকোক, নর্থ ইয়র্ক এবং স্কারবোরো “বারো” বা উপশহরগুলিকে টরন্টোর সাথে একীভূত করে সিটি অফ টরন্টো গঠন করা হয়। আদি টরন্টোর আয়তন মাত্র ৯৭ বর্গকিলোমিটার হলেও বর্তমানে টরন্টো শহরের আয়তন ৬৩২ বর্গকিলোমিটার। মহানগর টরন্টো এলাকার আয়তন | Scarborough, which was settled by Europeans in the 1790s, has grown from a collection of small rural villages and farms to become fully urbanized with a diverse cultural community. Incorporated in 1850 as a township, The district became part of Metropolitan Toronto in 1953 and was reconstituted as a borough in 1967. The borough rapidly developed as a suburb of Toronto over the next decade and became a city in 1983. In 1998, the city and the rest of Metropolitan Toronto were amalgamated into the present city of Toronto. The Scarborough Civic Centre – the former city&#x27;s last seat of government – is now used by the municipal government of Toronto.
 
-### test_query703 · negative_test_query703_00002 · PARTIAL
+### test_query376 · negative_test_query376_00000 · PARTIAL
 
-Windows 193790 / 592463 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16392 passage 0
+Windows 189767 / 428999 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 1788 passage 1
 
-Different journalistic forms serve different audiences
+Great Lake divides Canada and US, Toronto on shore
 
 Evaluation | Training
 ---|---
-বিভিন্ন ধরনের পাঠকের জন্য সাংবাদিকতার বিভিন্ন ধরন রয়েছে। একটি একক প্রকাশনায় (যেমন সংবাদপত্র) বিভিন্ন ধরনের সাংবাদিকতা উপাদান থাকে এবং প্রত্যেক উপাদান বিভিন্ন আঙ্গিকে উপস্থাপন করা হয়। সংবাদপত্র, ম্যাগাজিন বা ওয়েবসাইটের প্রত্যেকটি বিভাগ ভিন্ন ভিন্ন পাঠকের জন্য সংবাদ সরবরাহ করে থাকে। | of official and unofficial sources, instead of only from traditional media organizations. Forms There are several different forms of journalism, all with diverse audiences. In modern society, &quot;prestige&quot; journalism is said to serve the role of a &quot;fourth estate&quot;, acting as a watchdog on the workings of the government. Other forms of journalism feature in different formats and cater to different audiences. Some forms include: &#42; Advocacy journalism – writing to advocate particular viewpoints or influence the opinions of the audience. &#42; Broadcast journalism – written or spoken journalism for radio or television. &#42; Citizen journalism -- participatory journalism. &#42; Data journalism -- journalism done with data. &#42; Drone journalism – use of drones to capture journalistic footage. &#42; Gonzo journalism – first championed by Hunter S. Thompson, gonzo journalism is a &quot;highly personal style of reporting&quot;. &#42; Interactive journalism: a type of online journalism that is visual and allows readers to interact with the story through the web &#42; Investigative journalism: the use of
+ণ শহর বলে এটি দেশটির আর্থিক ও ব্যবসায়িক প্রাণকেন্দ্র। টরন্টো শহরটি অন্টারিও হ্রদের উত্তর-পশ্চিম তীরে অবস্থিত। শহরটি দক্ষিণ-মধ্য অন্টারিও প্রদেশে ও অন্টারিও হ্রদের পশ্চিম তীর ধরে বিস্তৃত গোল্ডেন হর্সশু (অর্থাৎ “সোনালী নাল”) নামক অত্যন্ত নগরায়িত ও শিল্পায়িত একটি অঞ্চলের অংশ। অন্টারিও হ্রদটি কানাডা-মার্কিন যুক্তরাষ্ট্রের সীমানার একটি অংশ গঠন করেছে। ফলে টরন্টো উত্তর আমেরিকার গ্রেট লেকস তথা বৃহৎ হ্রদগুলির | Lake Ontario is one of the five Great Lakes of North America. It is surrounded on the north, west, and southwest by the Canadian province of Ontario, and on the south and east by the American state of New York, whose water boundaries meet in the middle of the lake. Ontario, Canada&#x27;s most populous province, was named for the lake. Many of Ontario&#x27;s most populous cities, including Toronto, Canada&#x27;s most populous city, and Hamilton, are on the lake&#x27;s northern or western shores. In the Huron language, the name Ontarí&#x27;io means &quot;Lake of Shining Waters&quot;. Its primary inlet is the Niagara River from Lake Erie. The last in the Great Lakes chain, Lake Ontario serves as the outlet to the Atlantic Ocean via the Saint Lawrence River. It is the only Great Lake not to border the state of Michigan.
 
-### test_query703 · negative_test_query703_00005 · PARTIAL
+### test_query376 · negative_test_query376_00000 · PARTIAL
 
-Windows 193793 / 592465 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16392 passage 1
+Windows 189767 / 1562710 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 15350 passage 8
 
-Carolus, Daily Courant and Diário Carioca chronology matches
+Northwestern-shore Toronto within western Golden Horseshoe
 
 Evaluation | Training
 ---|---
-ইয়োহান কারোলাসের ১৬০৫ সালে স্ট্রাসবুর্গ থেকে প্রকাশিত রিলেশন অলার ফুর্নেমেন উন্ড গেডেনকভুর্ডিগেন হিস্টরিয়েনকে প্রথম সংবাদপত্র বলে অভিহিত করা হয়। প্রথম সফল ইংরেজি দৈনিক হল ১৭০২ থেকে ১৭৩৫ সালে প্রকাশিত ডেইলি ক্যুরান্ট। ১৯৫০ এর দশকে দিয়ারিও কারিওকা সংবাদপত্রের সংস্কার রূপকে ব্রাজিলে আধুনিক সাংবাদিকতার জন্ম বলে চিহ্নিত করা হয়। | . &#42; Tabloid journalism – writing that is light-hearted and entertaining. &#42; Yellow journalism (or sensationalism) – writing which emphasizes exaggerated claims or rumors. The recent rise of social media has resulted in arguments to reconsider journalism as a process rather than attributing it to particular news products. From this perspective, journalism is participatory, a process distributed among multiple authors and involving journalists as well as the socially mediating public. History Johann Carolus&#x27;s Relation aller Fürnemmen und gedenckwürdigen Historien, published in 1605 in Strassburg, is often recognized as the first newspaper. The first successful English daily, the Daily Courant, was published from 1702 to 1735. The reform of the Diário Carioca newspaper in the 1950s is usually referred to as the birth of modern journalism in Brazil. Role In the 1920s, as modern journalism was just taking form, writer Walter Lippmann and American philosopher John Dewey debated over the role of journalism in a democracy. Their differing philosophies still characterize a
+ণ শহর বলে এটি দেশটির আর্থিক ও ব্যবসায়িক প্রাণকেন্দ্র। টরন্টো শহরটি অন্টারিও হ্রদের উত্তর-পশ্চিম তীরে অবস্থিত। শহরটি দক্ষিণ-মধ্য অন্টারিও প্রদেশে ও অন্টারিও হ্রদের পশ্চিম তীর ধরে বিস্তৃত গোল্ডেন হর্সশু (অর্থাৎ “সোনালী নাল”) নামক অত্যন্ত নগরায়িত ও শিল্পায়িত একটি অঞ্চলের অংশ। অন্টারিও হ্রদটি কানাডা-মার্কিন যুক্তরাষ্ট্রের সীমানার একটি অংশ গঠন করেছে। ফলে টরন্টো উত্তর আমেরিকার গ্রেট লেকস তথা বৃহৎ হ্রদগুলির | The core of the Golden Horseshoe starts from Niagara Falls at the eastern end of the Niagara Peninsula and extends west, wrapping around the western end of Lake Ontario at Hamilton and then turning northeast to Toronto (on the northwestern shore of Lake Ontario), before finally terminating at Clarington in Durham Region. The term Greater Golden Horseshoe is used to describe a broader region that stretches inland from the core to the area of the Trent–Severn Waterway, such as Peterborough, in the northeast, to Barrie and Lake Simcoe in the north, and to the Grand River area, including centres such as Brantford, Waterloo Region, and Guelph to the west. The extended region&#x27;s area covers approximately , out of this, or approximately 22 percent of the area is covered by the environmentally protected Greenbelt. The Greater Golden Horseshoe forms the neck of the Ontario Peninsula.
 
-### test_query703 · negative_test_query703_00005 · PARTIAL
+### test_query377 · negative_test_query377_00006 · DIFFERENT
 
-Windows 193793 / 468055 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5400 passage 8
+Windows 189793 / 1393313 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 33414 passage 12
 
-Daily Courant first successful English daily, 1702–35
+Similar properties but printing ink versus lacquer
 
 Evaluation | Training
 ---|---
-ইয়োহান কারোলাসের ১৬০৫ সালে স্ট্রাসবুর্গ থেকে প্রকাশিত রিলেশন অলার ফুর্নেমেন উন্ড গেডেনকভুর্ডিগেন হিস্টরিয়েনকে প্রথম সংবাদপত্র বলে অভিহিত করা হয়। প্রথম সফল ইংরেজি দৈনিক হল ১৭০২ থেকে ১৭৩৫ সালে প্রকাশিত ডেইলি ক্যুরান্ট। ১৯৫০ এর দশকে দিয়ারিও কারিওকা সংবাদপত্রের সংস্কার রূপকে ব্রাজিলে আধুনিক সাংবাদিকতার জন্ম বলে চিহ্নিত করা হয়। | Kraków, Poland in 1661. The first successful English daily, The Daily Courant, was published from 1702 to 1735. Americas In Boston in 1690, Benjamin Harris published Publick Occurrences Both Forreign and Domestick. This is considered the first newspaper in the American colonies even though only one edition was published before the paper was suppressed by the
+স্বাস্থ্যগত এবং পরিবেশগত ঝুঁকির কারণে দ্রাবক-ভিত্তিক বার্ণিশের পরিবর্তে জল-ভিত্তিক বার্ণিশ উন্নয়নে অনেক কাজ হয়েছে। এই বার্ণিশগুলি যথেষ্ট কম বিষাক্ত এবং পরিবেশগতভাবে বন্ধুত্বপূর্ণ, এবং অনেক ক্ষেত্রে এর ফলাফলও হয় চমৎকার। যদিও জল-ভিত্তিক বার্ণিশের ধোঁয়াগুলি কম বিপজ্জনক এবং দ্রাবক ভিত্তিক বার্ণিশের মত দাহ্যতা সমস্যা নেই, বরং এর দ্বারা বার্ণিশ করা পণ্যও দ্রূত শুকিয়ে যায় এবং দুর্গন্ধও হয় কম, কিন্তু | DESCRIPCIÓN Y CARACTERÍSTICAS Beneficios - Crean un entorno de trabajo mejorado para los operarios de las impresoras. - No necesitan ventilación especial. - Se secan dentro de la impresora, permitiendo una mayor productividad. - No son inflamables ni combustibles. - No contienen contaminantes peligrosos del aire. - Satisfacen los requisitos químicos para las empresas de impresión. - Producen impresiones inodoras, brillantes, resistentes y duraderas. - Proporcionan muchas de las ventajas de la tecnología de tinta con disolventes sin imponer las típicas consideraciones ambientales, sanitarias y de seguridad. - Eliminan las bandas en la impresión - Utilizan tintas con base de agua, inocuas y respetuosas con el medio ambiente. ECO HIGHLIGHTS Beneficios Eco - Las nuevas tintas Látex innovadoras de HP. Basadas en agua, ofrecen muchas de las ventajas de la tecnología de tintas solventes, sin problemas para el medio ambiente, la salud y la seguridad. Las impresiones producidas con las tintas Látex de HP son inodoras y desprenden niveles extremadamente bajos de compuestos
 
-### test_query703 · negative_test_query703_00006 · PARTIAL
+### test_query379 · negative_test_query379_00000 · PARTIAL
 
-Windows 193794 / 592466 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16392 passage 1
+Windows 189808 / 1183650 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 9789 passage 7
 
-Lippmann and Dewey debated journalism&#x27;s democratic role
+Astika schools accept authority of Vedas
 
 Evaluation | Training
 ---|---
-১৯২০ এর দশকে যখন আধুনিক সাংবাদিকতা রূপ ধারণ করতে শুরু করে লেখক ওয়াল্টার লিপম্যান এবং মার্কিন দার্শনিক জন ডিউয়ি গণতন্ত্রে সাংবাদিকতার ভূমিকা নিয়ে বিভিন্ন যুক্তি-তর্ক উপস্থাপন করেন। তাদের এই ভিন্ন ভিন্ন দর্শন এখনো সমাজ ও রাষ্ট্রে সাংবাদিকতার ভূমিকা বিষয়ে যুক্তি প্রদর্শনে ব্যবহৃত হয়। | just taking form, writer Walter Lippmann and American philosopher John Dewey debated over the role of journalism in a democracy. Their differing philosophies still characterize a debate about the role of journalism in society and the nation-state. To Lippmann, the journalist fulfilled the role of mediator, or translator, between the general public and policy-making elites. Lippmann reasoned that the public could not assess modern society&#x27;s growingly complex flurry of facts; therefore, it needed an intermediary to filter its news. Journalists served as this
+এই দর্শনগুলো এই অর্থে &#x27;আস্তিক&#x27; যে এগুলো বেদে বিশ্বাস স্থাপন করে ও বেদকেই একমাত্র প্রামাণ্য বলে স্বীকার করে। এখানে আস্তিকতা অর্থে ঈশ্বরে বিশ্বাসের সাথে কোনও সম্পর্ক নেই। বস্তুত আস্তিক বলে পরিচিত এই ছ&#x27;টি দর্শনের অন্যতম সাংখ্য ও মীমাংসা জগতের স্রষ্টা হিসেবে ঈশ্বরের অস্তিত্বেই বিশ্বাস করে না; বৈশেষিক দর্শনেও সরাসরি ঈশ্বর সম্পর্কিত কোনও কথা বলা নেই। আবার ন্যায় দর্শন যদিও ঈশ্বর ও আত্মার অস্তিত্বে বিশ্বাসী, এই | These are also called the āstika philosophical traditions: those that accept the Vedas as an authoritative, important source of knowledge. Indian philosophy during the ancient and medieval periods of India also yielded philosophies that share philosophical concepts with these āstika philosophies but rejected the Vedas, and these have been called (heterodox or non-orthodox) Indian philosophies, including Buddhism, Jainism, Chārvāka, Ājīvika, and others, which are thus classified under Indian but not Hindu philosophy.
 
-### test_query704 · negative_test_query704_00000 · PARTIAL
+### test_query379 · negative_test_query379_00001 · PARTIAL
 
-Windows 193796 / 743358 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6559 passage 6
+Windows 189810 / 1183650 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 9789 passage 7
 
-Outer space definition and sparse plasma constituents match
+Buddhism, Jainism and Charvaka reject Vedic authority
 
 Evaluation | Training
 ---|---
-মহাকাশ বা মহাশূন্য বলতে পৃথিবীর বাইরে অবস্থিত এবং খ-বস্তুসমূহের মধ্যে প্রসারিত স্থানকে বোঝায়। মহাকাশ সম্পূর্ণরূপে ফাঁকা একটি শূন্যস্থান নয়। এটিতে খুবই কম ঘনত্বের কণা থাকে যাদের সিংহভাগই হাইড্রোজেন ও হিলিয়ামের প্লাজমা দিয়ে গঠিত। এছাড়াও মহাকাশে তড়িৎ-চুম্বকীয় বিকিরণ, চৌম্বক ক্ষেত্রসমূহ, নিউট্রিনো, মহাজাগতিক ধূলি ও মহাজাগতিক রশ্মিসমূহ বিদ্যমান। মহাকাশের ভূমিরেখা তাপমাত্রা , যা মহাবিস্ফোরণের পটভূমি | Outer space, or just space, is the void that exists between celestial bodies, including Earth. It is not completely empty, but consists of a hard vacuum containing a low density of particles, predominantly a plasma of hydrogen and helium as well as electromagnetic radiation, magnetic fields, neutrinos, dust, and cosmic rays. The baseline temperature, as set by the background radiation from the Big Bang, is 2.7 kelvins (K) (−270.45 °C; −454.81 °F). Plasma with a number density of less than one hydrogen atom per cubic metre and a temperature of millions of kelvins in the space between galaxies accounts for most of the baryonic (ordinary) matter in outer space; local concentrations have condensed into stars and galaxies. In most galaxies, observations provide evidence that 90% of the mass is in an unknown form, called dark matter, which interacts with other matter through gravitational but not electromagnetic forces. Data indicates that the majority of the mass-energy in the observable universe is a poorly understood vacuum energy of space which astronomers label dark energy.
+নাস্তিক দর্শনগুলোর সাথে এদের মূল পার্থক্য হল এই যে, নাস্তিক দর্শনগুলো জড়বাদী, আত্মা ও ঈশ্বরের অস্তিত্বে বিশ্বাস করে না এবং বেদকেও তারা কোনও প্রামাণ্যগ্রন্থ বলে স্বীকার করে না। চার্বাক, বৌদ্ধ ও জৈন দর্শন হল প্রাচীন ভারতে বিকশিত নাস্তিক দর্শনগুলোর মধ্যে অন্যতম। | These are also called the āstika philosophical traditions: those that accept the Vedas as an authoritative, important source of knowledge. Indian philosophy during the ancient and medieval periods of India also yielded philosophies that share philosophical concepts with these āstika philosophies but rejected the Vedas, and these have been called (heterodox or non-orthodox) Indian philosophies, including Buddhism, Jainism, Chārvāka, Ājīvika, and others, which are thus classified under Indian but not Hindu philosophy.
 
-### test_query704 · negative_test_query704_00000 · PARTIAL
+### test_query379 · negative_test_query379_00001 · PARTIAL
 
-Windows 193797 / 743358 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6559 passage 6
+Windows 189810 / 818379 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 2744 passage 5
 
-Baseline radiation, sparse intergalactic plasma and condensation match
+Non-Vedic movements include Buddhism, Jains and materialists
 
 Evaluation | Training
 ---|---
-ূহ বিদ্যমান। মহাকাশের ভূমিরেখা তাপমাত্রা , যা মহাবিস্ফোরণের পটভূমি বিকিরণ দ্বারা নির্ধারিত। ছায়াপথসমূহের মধ্যবর্তী প্লাজমা মহাবিশ্বের প্রায় অর্ধেক ব্যারিয়নজাত (সাধারণ) পদার্থ গঠন করেছে; এটির সংখ্যা ঘনত্ব প্রতি ঘনমিটারে একটি হাইড্রোজেন পরমাণু অপেক্ষাও কম এবং এটির তাপমাত্রা বহু লক্ষ কোটি কেলভিন। পদার্থের স্থানীয় কেন্দ্রীভূত রূপগুলি ঘনীভূত হয়ে নক্ষত্র ও ছায়াপথগুলি গঠন করেছে। গবেষণায় দেখা গেছে যে | Outer space, or just space, is the void that exists between celestial bodies, including Earth. It is not completely empty, but consists of a hard vacuum containing a low density of particles, predominantly a plasma of hydrogen and helium as well as electromagnetic radiation, magnetic fields, neutrinos, dust, and cosmic rays. The baseline temperature, as set by the background radiation from the Big Bang, is 2.7 kelvins (K) (−270.45 °C; −454.81 °F). Plasma with a number density of less than one hydrogen atom per cubic metre and a temperature of millions of kelvins in the space between galaxies accounts for most of the baryonic (ordinary) matter in outer space; local concentrations have condensed into stars and galaxies. In most galaxies, observations provide evidence that 90% of the mass is in an unknown form, called dark matter, which interacts with other matter through gravitational but not electromagnetic forces. Data indicates that the majority of the mass-energy in the observable universe is a poorly understood vacuum energy of space which astronomers label dark energy.
+নাস্তিক দর্শনগুলোর সাথে এদের মূল পার্থক্য হল এই যে, নাস্তিক দর্শনগুলো জড়বাদী, আত্মা ও ঈশ্বরের অস্তিত্বে বিশ্বাস করে না এবং বেদকেও তারা কোনও প্রামাণ্যগ্রন্থ বলে স্বীকার করে না। চার্বাক, বৌদ্ধ ও জৈন দর্শন হল প্রাচীন ভারতে বিকশিত নাস্তিক দর্শনগুলোর মধ্যে অন্যতম। | At the same time, these movements were influenced by, and in some respects continued, philosophical thought within the Vedic tradition as reflected e.g. in the Upanishads. These movements included, besides Buddhism, various skeptics (such as Sanjaya Belatthiputta), atomists (such as Pakudha Kaccayana), materialists (such as Ajita Kesakambali), antinomians (such as Purana Kassapa); the most important ones in the 5th century BCE were the Ajivikas, who emphasized the rule of fate, the Lokayata (materialists), the Ajnanas (agnostics) and the Jains, who stressed that the soul must be freed from matter. Many of these new movements shared the same conceptual vocabulary—atman (&quot;Self&quot;), buddha (&quot;awakened one&quot;), dhamma (&quot;rule&quot; or &quot;law&quot;), karma (&quot;action&quot;), nirvana (&quot;extinguishing&quot;), samsara (&quot;eternal recurrence&quot;) and yoga (&quot;spiritual practice&quot;).[note 24] The shramanas rejected the Veda, and the authority of the brahmans, who claimed they possessed revealed truths not knowable by any ordinary human means. Moreover, they declared that the entire Brahmanical system was fraudulent: a conspiracy
 
-### test_query704 · negative_test_query704_00000 · PARTIAL
+### test_query379 · negative_test_query379_00002 · PARTIAL
 
-Windows 193798 / 743359 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6559 passage 6
+Windows 189811 / 1183647 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 9789 passage 4
 
-Dark energy is poorly understood majority vacuum energy
+Six orthodox systems form the shad-darshana
 
 Evaluation | Training
 ---|---
-ঘনীভূত হয়ে নক্ষত্র ও ছায়াপথগুলি গঠন করেছে। গবেষণায় দেখা গেছে যে বেশিরভাগ ছায়াপথের ৯০% ভর একটি অজ্ঞাত রূপে বিদ্যমান, যার নাম দেওয়া হয়েছে তমোপদার্থ; এটি অন্যান্য পদার্থের সাথে তড়িৎ-চুম্বকীয় বলসমূহের সাহায্যে নয়, কিন্তু মহাকর্ষীয় বলের মাধ্যমে আন্তঃক্রিয়া সম্পাদন করে। পর্যবেক্ষণ থেকে অনুমান করা হয় যে পর্যবেক্ষণসম্ভব মহাবিশ্বের ভর-শক্তির সিংহভাগই হল তমোশক্তি নামের একপ্রকার শূন্যস্থান শক্তি, যার | omagnetic forces. Data indicates that the majority of the mass-energy in the observable universe is a poorly understood vacuum energy of space which astronomers label dark energy. Intergalactic space takes up most of the volume of the Universe, but even galaxies and star systems consist almost entirely of empty space.
+প্রত্যক্ষ বা পরোক্ষভাবে বেদ ও উপনিষদের প্রামাণ্যতার উপর নির্ভর করে ছয়টি সূত্র দর্শনের আবির্ভাব ঘটে। ব্রাহ্মণ্য-সংস্কৃত শিক্ষাবাদের মধ্যযুগে এই &quot;ষড়দর্শনকে&quot; আস্তিক্যবাদী দর্শনের স্বীকৃতি দিয়েছিল। এই সূত্র দর্শনের ক্রমবিকাশে তিনটি পর্যায় লক্ষ্য করা যায়। যথা— | Hindu philosophy or Vedic philosophy is the set of Indian philosophical systems developing alongside the religion of Hinduism and emerging in the Iron and Classical periods, which consists of six orthodox schools of thought (shad-darśana): Samkhya, Yoga, Nyaya, Vaisheshika, Mimamsa and Vedanta. In Indian tradition, the word used for philosophy is Darshana (viewpoint or perspective), from the Sanskrit root (&#x27;to see, to experience&#x27;).
 
-### test_query704 · negative_test_query704_00000 · SAME
+### test_query379 · negative_test_query379_00002 · PARTIAL
 
-Windows 193799 / 743359 · Qwen rank 1 · Bison SAME · `final_mix/train/ctx_hpq.jsonl` line 6559 passage 6
+Windows 189811 / 1006690 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4872 passage 10
 
-Dark energy dominance and mostly empty cosmic structures match
+Vedanta one of six orthodox schools, Upanishadic authority
 
 Evaluation | Training
 ---|---
-র-শক্তির সিংহভাগই হল তমোশক্তি নামের একপ্রকার শূন্যস্থান শক্তি, যার প্রকৃতি এখনও ভালমতো বোঝা যায়নি। মহাবিশ্বের আয়তনের বেশিরভাগই আন্তঃছায়াপথ স্থান দ্বারা গঠিত, কিন্তু ছায়াপথ ও নক্ষত্রব্যবস্থাগুলি নিজেরাও প্রায় সম্পূর্ণরূপে শূন্যস্থান দিয়েই গঠিত। | omagnetic forces. Data indicates that the majority of the mass-energy in the observable universe is a poorly understood vacuum energy of space which astronomers label dark energy. Intergalactic space takes up most of the volume of the Universe, but even galaxies and star systems consist almost entirely of empty space.
+প্রত্যক্ষ বা পরোক্ষভাবে বেদ ও উপনিষদের প্রামাণ্যতার উপর নির্ভর করে ছয়টি সূত্র দর্শনের আবির্ভাব ঘটে। ব্রাহ্মণ্য-সংস্কৃত শিক্ষাবাদের মধ্যযুগে এই &quot;ষড়দর্শনকে&quot; আস্তিক্যবাদী দর্শনের স্বীকৃতি দিয়েছিল। এই সূত্র দর্শনের ক্রমবিকাশে তিনটি পর্যায় লক্ষ্য করা যায়। যথা— | Vedanta (; , ), also known as Uttara Mīmāṃsā, is one of the six orthodox (āstika) schools of Hindu philosophy. The word &quot;Vedanta&quot; means &quot;conclusion of the Vedas&quot;, and encompasses the ideas that emerged from, or were aligned with, the speculations and enumerations contained in the Upanishads, with a focus on knowledge and liberation. Vedanta developed into many schools, all of which base their ideas on the authority of a common group of texts called the Prasthānatrayī , translated as &quot;the three sources&quot;: the Upanishads, the Brahma Sutras and the Bhagavad Gita.
 
-### test_query704 · negative_test_query704_00000 · DIFFERENT
+### test_query379 · negative_test_query379_00002 · PARTIAL
 
-Windows 193799 / 743358 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6559 passage 6
+Windows 189811 / 1183650 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 9789 passage 7
 
-Majority proposition shared amid substantially different space content
+Astika schools recognize Vedas as authoritative
 
 Evaluation | Training
 ---|---
-র-শক্তির সিংহভাগই হল তমোশক্তি নামের একপ্রকার শূন্যস্থান শক্তি, যার প্রকৃতি এখনও ভালমতো বোঝা যায়নি। মহাবিশ্বের আয়তনের বেশিরভাগই আন্তঃছায়াপথ স্থান দ্বারা গঠিত, কিন্তু ছায়াপথ ও নক্ষত্রব্যবস্থাগুলি নিজেরাও প্রায় সম্পূর্ণরূপে শূন্যস্থান দিয়েই গঠিত। | Outer space, or just space, is the void that exists between celestial bodies, including Earth. It is not completely empty, but consists of a hard vacuum containing a low density of particles, predominantly a plasma of hydrogen and helium as well as electromagnetic radiation, magnetic fields, neutrinos, dust, and cosmic rays. The baseline temperature, as set by the background radiation from the Big Bang, is 2.7 kelvins (K) (−270.45 °C; −454.81 °F). Plasma with a number density of less than one hydrogen atom per cubic metre and a temperature of millions of kelvins in the space between galaxies accounts for most of the baryonic (ordinary) matter in outer space; local concentrations have condensed into stars and galaxies. In most galaxies, observations provide evidence that 90% of the mass is in an unknown form, called dark matter, which interacts with other matter through gravitational but not electromagnetic forces. Data indicates that the majority of the mass-energy in the observable universe is a poorly understood vacuum energy of space which astronomers label dark energy.
+প্রত্যক্ষ বা পরোক্ষভাবে বেদ ও উপনিষদের প্রামাণ্যতার উপর নির্ভর করে ছয়টি সূত্র দর্শনের আবির্ভাব ঘটে। ব্রাহ্মণ্য-সংস্কৃত শিক্ষাবাদের মধ্যযুগে এই &quot;ষড়দর্শনকে&quot; আস্তিক্যবাদী দর্শনের স্বীকৃতি দিয়েছিল। এই সূত্র দর্শনের ক্রমবিকাশে তিনটি পর্যায় লক্ষ্য করা যায়। যথা— | These are also called the āstika philosophical traditions: those that accept the Vedas as an authoritative, important source of knowledge. Indian philosophy during the ancient and medieval periods of India also yielded philosophies that share philosophical concepts with these āstika philosophies but rejected the Vedas, and these have been called (heterodox or non-orthodox) Indian philosophies, including Buddhism, Jainism, Chārvāka, Ājīvika, and others, which are thus classified under Indian but not Hindu philosophy.
 
-### test_query704 · negative_test_query704_00000 · PARTIAL
+### test_query379 · negative_test_query379_00007 · PARTIAL
 
-Windows 193798 / 567777 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14666 passage 3
+Windows 189817 / 1006690 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4872 passage 10
 
-Dominant dark matter inferred gravitationally rather than electromagnetically
+Uttara Mimamsa based on Upanishads and Brahma Sutras
 
 Evaluation | Training
 ---|---
-ঘনীভূত হয়ে নক্ষত্র ও ছায়াপথগুলি গঠন করেছে। গবেষণায় দেখা গেছে যে বেশিরভাগ ছায়াপথের ৯০% ভর একটি অজ্ঞাত রূপে বিদ্যমান, যার নাম দেওয়া হয়েছে তমোপদার্থ; এটি অন্যান্য পদার্থের সাথে তড়িৎ-চুম্বকীয় বলসমূহের সাহায্যে নয়, কিন্তু মহাকর্ষীয় বলের মাধ্যমে আন্তঃক্রিয়া সম্পাদন করে। পর্যবেক্ষণ থেকে অনুমান করা হয় যে পর্যবেক্ষণসম্ভব মহাবিশ্বের ভর-শক্তির সিংহভাগই হল তমোশক্তি নামের একপ্রকার শূন্যস্থান শক্তি, যার | be equivalent to vacuum energy. Scalar fields having only a slight amont of spatial inhomogeneity would be difficult to distinguish from a cosmological constant. Dark matter Dark matter is a hypothetical kind of matter that is invisible to the entire electromagnetic spectrum, but which accounts for most of the matter in the Universe. The existence and properties of dark matter are inferred from its gravitational effects on visible matter, radiation, and the large-scale structure of the Universe. Other than neutrinos, a form of hot dark matter, dark matter has not been detected directly, making it one of the greatest mysteries in modern astrophysics. Dark matter neither emits nor absorbs light or any other electromagnetic radiation at any significant level. Dark matter is estimated to constitute 26.8% of the total mass–energy and 84.5% of the total matter in the Universe.Sean Carroll, Ph.D., Cal Tech, 2007, The Teaching Company, Dark Matter, Dark Energy: The Dark Side of the Universe, Guidebook Part 2 page 46, Accessed Oct. 7, 2013, &quot;...dark matter: An invisible, essentially
+বেদান্ত দর্শন: -প্রতিষ্ঠাতা ঋষি বাদরায়ণ; মূলগ্রন্থ - ব্রহ্মসূত্র। এই দর্শন উপনিষদের উপর অর্থাৎ বেদের জ্ঞানকাণ্ড বা উত্তরকাণ্ডের উপর সাক্ষাৎভাবে প্রতিষ্ঠিত। এজন্য একে ‘উত্তর-মীমাংসা’-ও বলা হয়। মধ্যযুগের পরবর্তী পর্যায়ে হিন্দুধর্মে বেদান্ত দর্শন প্রাধান্য বিস্তার করে। ব্রহ্মসূত্রের ভাষ্যকারের মধ্যে শঙ্করাচার্য, রামানুজ, বল্লভ, নিম্বার্ক ও মাধ্বাচার্য উল্লেখযোগ্য। শঙ্করাচার্যের বেদান্ত ভাষ্য | Vedanta (; , ), also known as Uttara Mīmāṃsā, is one of the six orthodox (āstika) schools of Hindu philosophy. The word &quot;Vedanta&quot; means &quot;conclusion of the Vedas&quot;, and encompasses the ideas that emerged from, or were aligned with, the speculations and enumerations contained in the Upanishads, with a focus on knowledge and liberation. Vedanta developed into many schools, all of which base their ideas on the authority of a common group of texts called the Prasthānatrayī , translated as &quot;the three sources&quot;: the Upanishads, the Brahma Sutras and the Bhagavad Gita.
 
-### test_query704 · negative_test_query704_00000 · PARTIAL
+### test_query380 · negative_test_query380_00004 · PARTIAL
 
-Windows 193799 / 846568 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 9479 passage 5
+Windows 189824 / 1211153 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 3060 passage 0
 
-Poorly understood dark energy fills space and dominates density
+Quranic prophet Isaac is Abraham and Sarah&#x27;s son
 
 Evaluation | Training
 ---|---
-র-শক্তির সিংহভাগই হল তমোশক্তি নামের একপ্রকার শূন্যস্থান শক্তি, যার প্রকৃতি এখনও ভালমতো বোঝা যায়নি। মহাবিশ্বের আয়তনের বেশিরভাগই আন্তঃছায়াপথ স্থান দ্বারা গঠিত, কিন্তু ছায়াপথ ও নক্ষত্রব্যবস্থাগুলি নিজেরাও প্রায় সম্পূর্ণরূপে শূন্যস্থান দিয়েই গঠিত। | The nature of dark energy is more hypothetical than that of dark matter, and many things about it remain in the realm of speculation. Dark energy is thought to be very homogeneous and not very dense, and is not known to interact through any of the fundamental forces other than gravity. Since it is quite rarefied and un-massive — roughly 10−27 kg/m3 — it is unlikely to be detectable in laboratory experiments. The reason dark energy can have such a profound effect on the universe, making up 68% of universal density in spite of being so dilute, is that it uniformly fills otherwise empty space.
+কুরআন বর্ণনা অব্রাহাম &quot;ইসহাকের সুসংবাদ পেয়েছে&quot;, একজন ভাববাদী, সে সৎকর্মীদের মধ্য থেকে, এবং ঈশ্বর তাদের উভয়কে আশীর্বাদ করে। একটি পূর্ণাঙ্গ বিবরণ মধ্যে, ফেরেশতা যখন ভবিষ্যতে শাস্তি সদোম ও ঘমোরা, তার স্ত্রী সারাহ উপর আরোপ করা নিয়ে তাকে জানাতে ইব্রাহীমের কাছে আগমন করল &quot;অপহসিত, এবং আমি তাকে ইসহাকের জন্মের সুখবর দিলাম এবং ইসহাকের (নাতি) পরের ইয়াকুবেরও&quot;; এবং এটা আরও ব্যাখ্যা করা হয় যে এই ঘটনা অব্রাহাম ও সারার | The biblical patriarch Isaac (or) is recognized as a patriarch, prophet and messenger of God by Muslims. In Islam, he is known as Isḥāq. As in Judaism and Christianity, Islam maintains that Isaac was the son of the patriarch and prophet Abraham from his wife Sarah. Muslims hold Isaac in deep veneration because they believe that both Isaac and his older half-brother Ishmael continued their father&#x27;s spiritual legacy through their subsequent preaching of the message of God after the death of Abraham. Isaac is mentioned in fifteen passages of the Qur&#x27;an. Along with being mentioned several times in the Qur&#x27;an Isaac is held up as one of Islam&#x27;s prophets.
 
-### test_query704 · negative_test_query704_00001 · PARTIAL
+### test_query380 · negative_test_query380_00004 · PARTIAL
 
-Windows 193800 / 743355 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6559 passage 3
+Windows 189825 / 732892 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 5225 passage 8
 
-No agreed space definition; Kármán line convention
+Isaac born to Abraham and Sarah in old age
 
 Evaluation | Training
 ---|---
-মহাকাশ ভূ-পৃষ্ঠের উপরে একটি নির্দিষ্ট উচ্চতা থেকে শুরু হয় না। প্রচলিত রীতি অনুযায়ী বিভিন্ন মহাকাশ-সংক্রান্ত চুক্তিতে ও বায়বান্তরীক্ষ-সংক্রান্ত নথিপত্র লিপিবদ্ধকরণের জন্য সমুদ্র সমতল থেকে উচ্চতায় অবস্থিত কার্মান রেখাকে মহাকাশের প্রারম্ভ বলে গণ্য করা হয়। ১৯৬৭ সালের ১০ই অক্টোবর বলবৎ হওয়া মহাকাশ চুক্তিটিতে আন্তর্জাতিক মহাকাশ আইনের পরিকাঠামোটি প্রতিষ্ঠিত হয়। এই চুক্তি অনুযায়ী মহাকাশের উপর কোনও | Space law encompasses national and international law governing activities in outer space. International lawyers have been unable to agree on a uniform definition of the term &quot;outer space&quot;, although most lawyers agree that outer space generally begins at the lowest altitude above sea level at which objects can orbit the Earth, approximately 100 km (the Kármán line).
+ইয়াকুবেরও&quot;; এবং এটা আরও ব্যাখ্যা করা হয় যে এই ঘটনা অব্রাহাম ও সারার বার্ধক্যে সত্ত্বেও সঞ্চালিত হবে। বেশ কিছু আয়াত অব্রাহামের কাছে একটি &quot;উপহার&quot; হিসাবে ইসহাকে বলে। কোরান, এটা পরে বর্ণনা করেন যে, নিশ্চয়ই ইব্রাহীম তাকে তার বৃদ্ধ বয়সে ইসমাইল ও ইসহাক দান জন্য ঈশ্বরের প্রশংসা করতে লাগলেন। | Abraham is known as the patriarch of the Jewish people through Isaac, the son born to him and Sarah in their old age and the patriarch of Islam through his son Ishmael, born to Abraham and his wife’s servant Hagar.
 
-### test_query704 · negative_test_query704_00001 · PARTIAL
+### test_query380 · negative_test_query380_00004 · PARTIAL
 
-Windows 193800 / 838016 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 13831 passage 14
+Windows 189824 / 599488 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16904 passage 4
 
-Kármán line is conventional aerospace boundary above sea level
+Visitor announces Sarah&#x27;s son, prompting laughter at age
 
 Evaluation | Training
 ---|---
-মহাকাশ ভূ-পৃষ্ঠের উপরে একটি নির্দিষ্ট উচ্চতা থেকে শুরু হয় না। প্রচলিত রীতি অনুযায়ী বিভিন্ন মহাকাশ-সংক্রান্ত চুক্তিতে ও বায়বান্তরীক্ষ-সংক্রান্ত নথিপত্র লিপিবদ্ধকরণের জন্য সমুদ্র সমতল থেকে উচ্চতায় অবস্থিত কার্মান রেখাকে মহাকাশের প্রারম্ভ বলে গণ্য করা হয়। ১৯৬৭ সালের ১০ই অক্টোবর বলবৎ হওয়া মহাকাশ চুক্তিটিতে আন্তর্জাতিক মহাকাশ আইনের পরিকাঠামোটি প্রতিষ্ঠিত হয়। এই চুক্তি অনুযায়ী মহাকাশের উপর কোনও | The Kármán line, or Karman line, lies at an altitude of 100 km (62 mi; 330,000 ft) above Earth&#x27;s sea level and commonly represents the boundary between Earth&#x27;s atmosphere and outer space. This definition is accepted by the Fédération Aéronautique Internationale (FAI), which is an international standard - setting and record - keeping body for aeronautics and astronautics.
+কুরআন বর্ণনা অব্রাহাম &quot;ইসহাকের সুসংবাদ পেয়েছে&quot;, একজন ভাববাদী, সে সৎকর্মীদের মধ্য থেকে, এবং ঈশ্বর তাদের উভয়কে আশীর্বাদ করে। একটি পূর্ণাঙ্গ বিবরণ মধ্যে, ফেরেশতা যখন ভবিষ্যতে শাস্তি সদোম ও ঘমোরা, তার স্ত্রী সারাহ উপর আরোপ করা নিয়ে তাকে জানাতে ইব্রাহীমের কাছে আগমন করল &quot;অপহসিত, এবং আমি তাকে ইসহাকের জন্মের সুখবর দিলাম এবং ইসহাকের (নাতি) পরের ইয়াকুবেরও&quot;; এবং এটা আরও ব্যাখ্যা করা হয় যে এই ঘটনা অব্রাহাম ও সারার | servant-boy to prepare a choice calf. When all was prepared, he set curds, milk and the calf before them, waiting on them, under a tree, as they ate. () One of the visitors told Abraham that upon his return next year, Sarah would have a son. While at the tent entrance, Sarah overheard what was said and she laughed to herself about the prospect of having a child at their ages.
 
-### test_query704 · negative_test_query704_00001 · PARTIAL
+### test_query380 · negative_test_query380_00005 · PARTIAL
 
-Windows 193800 / 473444 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5730 passage 8
+Windows 189826 / 1211153 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 3060 passage 0
 
-No sharp atmospheric boundary; conventional Kármán line
+Isaac is an Islamic prophet mentioned in Quran
 
 Evaluation | Training
 ---|---
-মহাকাশ ভূ-পৃষ্ঠের উপরে একটি নির্দিষ্ট উচ্চতা থেকে শুরু হয় না। প্রচলিত রীতি অনুযায়ী বিভিন্ন মহাকাশ-সংক্রান্ত চুক্তিতে ও বায়বান্তরীক্ষ-সংক্রান্ত নথিপত্র লিপিবদ্ধকরণের জন্য সমুদ্র সমতল থেকে উচ্চতায় অবস্থিত কার্মান রেখাকে মহাকাশের প্রারম্ভ বলে গণ্য করা হয়। ১৯৬৭ সালের ১০ই অক্টোবর বলবৎ হওয়া মহাকাশ চুক্তিটিতে আন্তর্জাতিক মহাকাশ আইনের পরিকাঠামোটি প্রতিষ্ঠিত হয়। এই চুক্তি অনুযায়ী মহাকাশের উপর কোনও | e quarters of which is within about 11 km of the surface. The atmosphere becomes thinner and thinner with increasing altitude, with no definite boundary between the atmosphere and outer space. The Kármán line, at 100 km, or 1.57% of Earth&#x27;s radius, is often used as the border between
+কুরআনে নবী এবং ঈশ্বরের একটি ন্যায়নিষ্ঠ মানুষ হিসেবে ইসহাক উল্লেখ করা হয়েছে। ইসহাক ও ইয়াকুব, ইব্রাহীমের উপর অর্পিত হয়েছে ঈশ্বরের উপহার হিসাবে, যিনি তখন আল্লাহর পথে শুধুমাত্র ঈশ্বরের উপাসনাই ব্যাস্ত। | The biblical patriarch Isaac (or) is recognized as a patriarch, prophet and messenger of God by Muslims. In Islam, he is known as Isḥāq. As in Judaism and Christianity, Islam maintains that Isaac was the son of the patriarch and prophet Abraham from his wife Sarah. Muslims hold Isaac in deep veneration because they believe that both Isaac and his older half-brother Ishmael continued their father&#x27;s spiritual legacy through their subsequent preaching of the message of God after the death of Abraham. Isaac is mentioned in fifteen passages of the Qur&#x27;an. Along with being mentioned several times in the Qur&#x27;an Isaac is held up as one of Islam&#x27;s prophets.
 
-### test_query704 · negative_test_query704_00002 · PARTIAL
+### test_query380 · negative_test_query380_00005 · PARTIAL
 
-Windows 193802 / 388508 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 426 passage 1
+Windows 189826 / 1211154 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 3060 passage 9
 
-Gagarin first human to orbit Earth in 1961
+Abraham-Isaac-Jacob genealogy and shared monotheistic faith
 
 Evaluation | Training
 ---|---
-খ্রিস্টীয় ২০শ শতকে অধিক-উচ্চতার বেলুন উড্ডয়নের আবির্ভাব হলে মানবজাতি সর্বপ্রথম মহাকাশ অনুসন্ধান শুরু করে। এরপরে মানববাহী রকেট উড্ডয়ন এবং তারও পরে মানব যাত্রীবাহী পৃথিবী আবর্তন (Earth orbit) সম্পন্ন হয়। ১৯৬১ সালে সোভিয়েত ইউনিয়নের ইউরি গ্যাগারিন প্রথম মানব হিসেবে মহাকাশে থেকে পৃথিবী আবর্তন করেন। শূন্যস্থান ও বিকিরণজনিত কারণে রক্তমাংসের মানুষের মাধ্যমে অনুসন্ধানের জন্য মহাকাশ অত্যন্ত প্রতিকূল একটি পরিবেশ। | Yuri Alekseyevich Gagarin (Russian: Ю́рий Алексе́евич Гага́рин; IPA: (ˈj��rjɪj ɐljɪˈksjejɪvjɪtɕ ɡɐˈɡarjɪn); 9 March 1934 -- 27 March 1968) was a Soviet pilot and cosmonaut. He was the first human to journey into outer space, when his Vostok spacecraft completed an orbit of the Earth on 12 April 1961.
+কুরআনে নবী এবং ঈশ্বরের একটি ন্যায়নিষ্ঠ মানুষ হিসেবে ইসহাক উল্লেখ করা হয়েছে। ইসহাক ও ইয়াকুব, ইব্রাহীমের উপর অর্পিত হয়েছে ঈশ্বরের উপহার হিসাবে, যিনি তখন আল্লাহর পথে শুধুমাত্র ঈশ্বরের উপাসনাই ব্যাস্ত। | Yāˈqub ibn Isḥāq ibn Ibrāhīm يَعْقُوب إِبْنُ إِسْحَٰق إِبْنُ إِبرَٰهِم (literal: Jacob, son of Isaac, son of Abraham ; also later &quot;Isra&#x27;il&quot; , Arabic: إِسْرَآئِیل [&quot;ˈisraāˈiyl&quot;]; Classical/ Qur&#x27;anic Arabic: إِسْرَآءِیْل [&quot;ˈisraāãˈiyl&quot;]), also known as Jacob, is a prophet in Islam. He is acknowledged as a patriarch of Islam. Muslims believe that he preached the same monotheistic faith as did his forefathers: Abraham (Ibrahim), Isaac (Ishaq) and Ishmael (Ismail). Jacob is mentioned 16 times in the Quran. Two further references to Isra&#x27;il are believed to be mentions of Jacob. In the majority of these references, Jacob is mentioned alongside fellow Hebrew prophets and patriarchs as an ancient and pious prophet who stayed in the &quot;company of the elect&quot;. Muslims hold that Jacob was the son of Isaac and that he preached the Oneness of God throughout his life. As in Christianity and Judaism, Islam holds that Jacob had twelve sons, each of which would go on to father the Twelve Tribes of Israel. Jacob plays a significant
 
-### test_query704 · negative_test_query704_00002 · PARTIAL
+### test_query382 · negative_test_query382_00000 · PARTIAL
 
-Windows 193802 / 558725 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14050 passage 14
+Windows 189838 / 601549 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17056 passage 4
 
-Gagarin first human in space and Earth orbit in 1961
+Four canonical accounts receive disputed historicity assessments
 
 Evaluation | Training
 ---|---
-খ্রিস্টীয় ২০শ শতকে অধিক-উচ্চতার বেলুন উড্ডয়নের আবির্ভাব হলে মানবজাতি সর্বপ্রথম মহাকাশ অনুসন্ধান শুরু করে। এরপরে মানববাহী রকেট উড্ডয়ন এবং তারও পরে মানব যাত্রীবাহী পৃথিবী আবর্তন (Earth orbit) সম্পন্ন হয়। ১৯৬১ সালে সোভিয়েত ইউনিয়নের ইউরি গ্যাগারিন প্রথম মানব হিসেবে মহাকাশে থেকে পৃথিবী আবর্তন করেন। শূন্যস্থান ও বিকিরণজনিত কারণে রক্তমাংসের মানুষের মাধ্যমে অনুসন্ধানের জন্য মহাকাশ অত্যন্ত প্রতিকূল একটি পরিবেশ। | ench space travelers, from the Latin word spatium for &quot;space&quot;, the Malay term angkasawan was used to describe participants in the Angkasawan program, and the Indian Space Research Organisation hope to launch a spacecraft in 2018 that would carry vyomanauts, coined from the Sanskrit word for space. Space travel milestones The first human in space was Soviet Yuri Gagarin, who was launched on April 12, 1961 aboard Vostok 1 and orbited around the Earth for 108 minutes. The first woman in space was Soviet Valentina Tereshkova, who launched on
+খ্রিস্টধর্মে ধর্মসম্মত সুসমাচারগুলিরই মর্যাদা বেশি। এগুলিকে ঈশ্বর-কর্তৃক প্রকাশিত মনে করা হয়। এগুলি খ্রিস্টধর্মের ধর্মীয় ব্যবস্থার কেন্দ্রবিন্দু। চারটি ধর্মসম্মত সুসমাচারে প্রকাশিত খ্রিস্টের জীবনকথাই যথাযথ ও প্রামাণ্য বলে খ্রিস্টানদের বিশ্বাস। তবে অনেক গবেষকের মতে, এই চারটি সুসমাচারের সবকিছু ঐতিহাসিকভাবে বিশ্বাসযোগ্য নয়। | Historicity The historicity of the gospels refers to the reliability and historic character of the four canonical New Testament gospels as historical documents. Historians subject the gospels to critical analysis, attempting to differentiate authentic, reliable information from what they judge to be inventions, exaggerations, and alterations. Some Christian scholars maintain that the gospels are inerrant descriptions of the life of Jesus. E. P. Sanders asserts that all four of the Gospels meet the five criteria for historical reliability, but Howard Teeple has concluded that the gospels provide no historical information about Jesus&#x27;s life since the first gospel account (Mark) may have appeared as much as forty years after Jesus&#x27;s death. There are positions between these extremes. Some biblical scholars consider the synoptic gospels to contain much reliable historical information about the historical Jesus as a Galilean teacher and of the religious movement he founded, but not everything contained in the gospels is considered to be historically reliable. The baptism of Jesus
 
-### test_query704 · negative_test_query704_00002 · PARTIAL
+### test_query382 · negative_test_query382_00000 · PARTIAL
 
-Windows 193802 / 524766 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 11609 passage 4
+Windows 189838 / 768745 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9910 passage 7
 
-Soviet Gagarin made first crewed spaceflight in 1961
+Historical reliability of four canonical gospels disputed
 
 Evaluation | Training
 ---|---
-খ্রিস্টীয় ২০শ শতকে অধিক-উচ্চতার বেলুন উড্ডয়নের আবির্ভাব হলে মানবজাতি সর্বপ্রথম মহাকাশ অনুসন্ধান শুরু করে। এরপরে মানববাহী রকেট উড্ডয়ন এবং তারও পরে মানব যাত্রীবাহী পৃথিবী আবর্তন (Earth orbit) সম্পন্ন হয়। ১৯৬১ সালে সোভিয়েত ইউনিয়নের ইউরি গ্যাগারিন প্রথম মানব হিসেবে মহাকাশে থেকে পৃথিবী আবর্তন করেন। শূন্যস্থান ও বিকিরণজনিত কারণে রক্তমাংসের মানুষের মাধ্যমে অনুসন্ধানের জন্য মহাকাশ অত্যন্ত প্রতিকূল একটি পরিবেশ। | Vostok 1 (Russian: Восто́к , &quot;East&quot; or &quot;Orient&quot; 1) was the first spaceflight of the Vostok programme and the first manned spaceflight in history. The Vostok 3KA space capsule was launched from Baikonur Cosmodrome on April 12, 1961, with Soviet cosmonaut Yuri Gagarin aboard, making him the first human to cross into outer space.
+খ্রিস্টধর্মে ধর্মসম্মত সুসমাচারগুলিরই মর্যাদা বেশি। এগুলিকে ঈশ্বর-কর্তৃক প্রকাশিত মনে করা হয়। এগুলি খ্রিস্টধর্মের ধর্মীয় ব্যবস্থার কেন্দ্রবিন্দু। চারটি ধর্মসম্মত সুসমাচারে প্রকাশিত খ্রিস্টের জীবনকথাই যথাযথ ও প্রামাণ্য বলে খ্রিস্টানদের বিশ্বাস। তবে অনেক গবেষকের মতে, এই চারটি সুসমাচারের সবকিছু ঐতিহাসিকভাবে বিশ্বাসযোগ্য নয়। | The historical reliability of the Gospels refers to the reliability and historic character of the four New Testament gospels as historical documents. Some believe that all four canonical gospels meet the five criteria for historical reliability; some say that little in the gospels is considered to be historically reliable. Almost all scholars of antiquity agree that Jesus existed, but scholars differ on the historicity of specific episodes described in the Biblical accounts of Jesus, and the only two events subject to &quot;almost universal assent&quot; are that Jesus was baptized by John the Baptist and was crucified by the order of the Roman Prefect Pontius Pilate. Elements whose historical authenticity is disputed include the two accounts of the Nativity of Jesus, the miraculous events including the resurrection, and certain details about the crucifixion.
 
-### test_query704 · negative_test_query704_00004 · PARTIAL
+### test_query382 · negative_test_query382_00001 · PARTIAL
 
-Windows 193807 / 600663 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16992 passage 0
+Windows 189839 / 472894 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5698 passage 7
 
-Galileo improved telescope from Lippershey&#x27;s model
+Injil is Jesus&#x27;s gospel revealed by God
 
 Evaluation | Training
 ---|---
-মধ্যযুগে দূরবীক্ষণ যন্ত্রর আবিষ্কারের ফলে এর ব্যাপক প্রসার ঘটে। হান্স লিপারশে (Hans Lippershey) এবং জাকারিয়াস জেন্সেন (Zacharias Janssen) এর নির্মিত দূরবীক্ষণ যন্ত্র আরও উন্নত করে তুলেন গ্যালিলিও গ্যালিলি। গ্যালিলি তার দুরবিনের মাধ্যমে বৃহস্পতি গ্রহর উপগ্রহ এবং শনি গ্রহর বলয় পর্যবেক্ষণ করতেপেরেছিলেন। ১৬১১ সালে ইয়োহানেস কেপলার একটি দূরবীক্ষণ যন্ত্র নির্মাণ করেন যা দ্বারা জ্যোতির্বিজ্ঞানএ নতুন যুগের সূচনা হয়। এ সময় | omy Based only on uncertain descriptions of the first practical telescope which Hans Lippershey tried to patent in the Netherlands in 1608, Galileo, in the following year, made a telescope with about 3x magnification. He later made improved versions with up to about 30x magnification. With a Galilean telescope, the observer could see magnified, upright images on the earth—it was what is commonly known as a terrestrial telescope or a spyglass. He could also use it to observe the sky; for a time he was one of those who could construct telescopes good enough for that purpose. On 25 August 1609, he demonstrated one of his early telescopes, with a magnification of about 8 or 9, to Venetian lawmakers. His telescopes were also a profitable sideline for Galileo, who sold them to merchants who found them useful both at sea and as items of trade. He published his initial telescopic astronomical observations in March 1610 in a brief treatise entitled Sidereus Nuncius (Starry Messenger). Kepler&#x27;s supernova Tycho and others had observed the supernova of 1572. Ottavio Brenzoni&#x27;s letter of
+ইসলামে ইঞ্জিল () নামে একটি আসমানী কিতাবের উল্লেখ আছে। ইসলাম মতে, এই বইটি আল্লাহ নবী ঈসার উপর নাজিল করেছিলেন। ইঞ্জিল শব্দটি কোনো কোনো অনুবাদে ‘গসপেল’ অর্থাৎ সুসমাচার হয়েছে। কুরআনে যে চারটি বইকে আল্লাহ্‌-কর্তৃক প্রকাশিত বলে উল্লেখ করা হয়েছে, এটি তার একটি। তবে ইসলাম অনুসারে, পরবর্তী যুগে ইঞ্জিলের কথা পাল্টে দেওয়া হয়েছিল। তাই আল্লাহ নবী মুহাম্মদকে পাঠিয়েছিলেন সর্বশেষ কিতাব কুরআন প্রকাশ করার জন্য। | was far less oriented towards the Jewish scriptures than the now canonical texts are. Marcion is said to have rejected all other gospels, including those of Matthew, Mark and especially John, which he allegedly rejected as having been forged by Irenaeus. Marcion&#x27;s critics alleged that he had edited out the portions he didn&#x27;t like from the then canonical version, though Marcion is said to have argued that his text was the more genuinely original one. The Gospel of the Lots of Mary Written in Coptic, it contains oracles that would have been used to provide support and reassurance to people seeking help for problems. It is not a gospel in the traditional sense, since it doesn’t predominantly teach about Christ. Islamic view The Injil () is the Arabic name for what Muslims believe to be the original gospel of Jesus. This Injil is one of the Islamic Holy Books the Qur&#x27;an records as revealed by God, the others being the Scrolls of Abraham, the Scrolls of Moses, the Tawrat (the Torah), the Zabur (the Psalms), and the Qur&#x27;an. Muslims believe this original gospel to have been
 
-### test_query704 · negative_test_query704_00004 · PARTIAL
+### test_query382 · negative_test_query382_00001 · PARTIAL
 
-Windows 193807 / 564160 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14421 passage 4
+Windows 189839 / 1324485 · Qwen rank 5 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 13650 passage 13
 
-Lippershey credited; Galileo improved telescope for celestial study
+Jesus&#x27;s earlier gospel and Muhammad&#x27;s final Quranic revelation
 
 Evaluation | Training
 ---|---
-মধ্যযুগে দূরবীক্ষণ যন্ত্রর আবিষ্কারের ফলে এর ব্যাপক প্রসার ঘটে। হান্স লিপারশে (Hans Lippershey) এবং জাকারিয়াস জেন্সেন (Zacharias Janssen) এর নির্মিত দূরবীক্ষণ যন্ত্র আরও উন্নত করে তুলেন গ্যালিলিও গ্যালিলি। গ্যালিলি তার দুরবিনের মাধ্যমে বৃহস্পতি গ্রহর উপগ্রহ এবং শনি গ্রহর বলয় পর্যবেক্ষণ করতেপেরেছিলেন। ১৬১১ সালে ইয়োহানেস কেপলার একটি দূরবীক্ষণ যন্ত্র নির্মাণ করেন যা দ্বারা জ্যোতির্বিজ্ঞানএ নতুন যুগের সূচনা হয়। এ সময় | developments in astronomy, not to pass himself off solemnly as an ambassador from heaven.&quot; Therefore, the correct English translation of the title is Sidereal Message (or often, Starry Message). A copy of the original edition is a valuable rare book and as of December 2010 has sold at auction for USD $662,500, including premium. Telescope Although it is unclear who built the first telescope, its invention is commonly credited to Hans Lippershey, a German-Dutch lensmaker. The telescope allows the user to view distant objects as if they were much closer and larger. Galileo was one of the first to use the telescope to view and describe celestial bodies. One of Galileo’s first &quot;Optical Canons,&quot; as he referred to them, had 8-10 enlargements (8x to 10x magnification) and was made out of lenses that he had ground himself. This increased to the 20-enlargement telescope that he used to make the observations in Sidereus Nuncius. Content Sidereus Nuncius contains more than seventy drawings and diagrams of the Moon, certain constellations such as Orion, Pleiades, and Taurus, and
+ইসলামে ইঞ্জিল () নামে একটি আসমানী কিতাবের উল্লেখ আছে। ইসলাম মতে, এই বইটি আল্লাহ নবী ঈসার উপর নাজিল করেছিলেন। ইঞ্জিল শব্দটি কোনো কোনো অনুবাদে ‘গসপেল’ অর্থাৎ সুসমাচার হয়েছে। কুরআনে যে চারটি বইকে আল্লাহ্‌-কর্তৃক প্রকাশিত বলে উল্লেখ করা হয়েছে, এটি তার একটি। তবে ইসলাম অনুসারে, পরবর্তী যুগে ইঞ্জিলের কথা পাল্টে দেওয়া হয়েছিল। তাই আল্লাহ নবী মুহাম্মদকে পাঠিয়েছিলেন সর্বশেষ কিতাব কুরআন প্রকাশ করার জন্য। | Muslims believe that Islam is the complete and universal version of a primordial faith that was revealed many times through earlier prophets, the most important being Adam (believed to be the first man), Noah (Nuh), Abraham (Ibrahim), Moses (Musa), and Jesus (Isa). Muslims consider the Quran to be the verbatim word of God and the unaltered, final revelation. Alongside the Quran, Muslims also believe in previous revelations, such as the Tawrat (the Torah; from ), the Zabur (Psalms), and the Injeel (Gospel). These earlier revelations are also associated with Judaism and Christianity, which are regarded by Muslims as earlier versions of Islam. They also consider Muhammad as the main and final Islamic prophet, through whom the religion was completed. The teachings and normative examples of Muhammad, called the sunnah, documented in accounts called the hadith, provide a constitutional model for Muslims. Islam teaches that God (Allah) is one and incomparable. It states that there will be a &quot;Final Judgment&quot; wherein the righteous will be rewarded in paradise (Jannah) and the unrighteous
 
-### test_query704 · negative_test_query704_00006 · PARTIAL
+### test_query382 · negative_test_query382_00002 · PARTIAL
 
-Windows 193810 / 754527 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 8014 passage 4
+Windows 189840 / 601551 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17056 passage 6
 
-First Moon landing on July 20 and crew match
+Old English good news, Messiah and redemption
 
 Evaluation | Training
 ---|---
-১৯৬৯ খ্রীস্টাব্দের ১৬ই জুলাই জ্যোতির্বিজ্ঞান ও মহাকাশ আবিষ্কারের ইতিহাসে সর্ববৃহৎ অভিযান, প্রথম মনুষ্যবাহী মহাকাশযান অ্যাপোলো ১১, যা ২০ জুলাই চাঁদে অবতরণ করে। এই অভিযানে অংশনেন দলপ্রধান নীল আর্মস্ট্রং, চালক মাইকেল কলিন্স, এডুইন অল্ড্রিন জুনিয়র এবং কমান্ড মডিউল। পরবর্তীতে আবিষ্কার হয়েছে প্লুটো সহ অন্যান্য বামন গ্রহ, নেহারিকা, ধূমকেতু, কৃষ্ণগহ্বর।বিজ্ঞান ও অত্যাধুনিক প্রযুক্তি কাজে লাগিয়ে তৈরি হয়েছে | Apollo 11 was the spaceflight that landed the first two humans on the Moon. Mission commander Neil Armstrong and pilot Buzz Aldrin, both American, landed the lunar module &quot;Eagle&quot; on July 20, 1969, at 20:18 UTC. Armstrong became the first to step onto the lunar surface six hours after landing on July 21 at 02:56:15 UTC; Aldrin joined him about 20 minutes later. They spent about two and a quarter hours together outside the spacecraft, and collected 47.5 lb of lunar material to bring back to Earth. Michael Collins piloted the command module &quot;Columbia&quot; alone in lunar orbit while they were on the Moon&#x27;s surface. Armstrong and Aldrin spent just under a day on the lunar surface before rejoining &quot;Columbia&quot; in lunar orbit.
+ইংরেজি &quot;Gospel&quot; শব্দটি এসেছে প্রাচীন ইংরেজি gōd-spell (বা অপেক্ষাকৃত কম ব্যবহৃত godspel) কথাটি থেকে। এর অর্থ &quot;শুভ সংবাদ&quot; বা &quot;আনন্দ তরঙ্গ&quot;। সুসমাচারকে মসিহার আসন্ন রাজ্যের &quot;শুভ আগমনবার্তা&quot; মনে করা হয়। এখানে খ্রিস্টানদের প্রধান মতবাদের কেন্দ্রবিন্দু যিশুর জীবন ও মৃত্যুর মাধ্যমে পাপমুক্তি ও শয়তানের হাত থেকে রক্ষা পাওয়ার কথা বলা হয়েছে। | resurrection narratives can be explained as attempts to fit Jesus’s life into the logic of Jewish expectation&quot;. However, New Testament scholar N. T. Wright holds firmly to the historical authenticity of the death and resurrection of Jesus, stating that of the whole Bible, this is the story with the most overwhelming historical evidence. Etymology The word gospel derives from the Old English gōd-spell (rarely godspel), meaning &quot;good news&quot; or &quot;glad tidings&quot;, and is a calque (word-for-word translation) of the Greek word , euangelion (eu- &quot;good&quot;, -angelion &quot;message&quot;) or in Aramaic (ܐ��������ܝ���� ewang&#x27;eliyawn). The gospel was considered the &quot;good news&quot; of the coming Kingdom of Messiah, and of redemption through the life and death and resurrection of Jesus, the central Christian message. The Greek word euangelion is also the source (via Latinised evangelium) of the terms &quot;evangelist&quot; and &quot;evangelism&quot; in English. The authors of the four canonical Christian gospels are known as the Four Evangelists. Usage Paul the Apostle used the term (gospel)
 
-### test_query704 · negative_test_query704_00006 · PARTIAL
+### test_query382 · negative_test_query382_00003 · PARTIAL
 
-Windows 193810 / 429747 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 2061 passage 10
+Windows 189841 / 601552 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17056 passage 6
 
-Apollo 11 landing date and crew roles match
+Evangelist and evangelism, four canonical gospel authors
 
 Evaluation | Training
 ---|---
-১৯৬৯ খ্রীস্টাব্দের ১৬ই জুলাই জ্যোতির্বিজ্ঞান ও মহাকাশ আবিষ্কারের ইতিহাসে সর্ববৃহৎ অভিযান, প্রথম মনুষ্যবাহী মহাকাশযান অ্যাপোলো ১১, যা ২০ জুলাই চাঁদে অবতরণ করে। এই অভিযানে অংশনেন দলপ্রধান নীল আর্মস্ট্রং, চালক মাইকেল কলিন্স, এডুইন অল্ড্রিন জুনিয়র এবং কমান্ড মডিউল। পরবর্তীতে আবিষ্কার হয়েছে প্লুটো সহ অন্যান্য বামন গ্রহ, নেহারিকা, ধূমকেতু, কৃষ্ণগহ্বর।বিজ্ঞান ও অত্যাধুনিক প্রযুক্তি কাজে লাগিয়ে তৈরি হয়েছে | Apollo 11 was the spaceflight that landed the first two humans on the Moon. Mission commander Neil Armstrong and pilot Buzz Aldrin, both American, landed the lunar module Eagle on July 20, 1969, at 20: 18 UTC. Armstrong became the first to step onto the lunar surface six hours after landing on July 21 at 02: 56: 15 UTC; Aldrin joined him about 20 minutes later. They spent about two and a quarter hours together outside the spacecraft, and collected 47.5 pounds (21.5 kg) of lunar material to bring back to Earth. Michael Collins piloted the command module Columbia alone in lunar orbit while they were on the Moon&#x27;s surface. Armstrong and Aldrin spent just under a day on the lunar surface before rejoining Columbia in lunar orbit.
+&quot;গসপেল&quot; কথাটি হল গ্রিক &quot;εὐαγγέλιον&quot; বা &quot;ইউয়ানজেলিয়ন&quot; (&quot;শুভ সংবাদ&quot;) অথবা আরামাইক &quot;ܐܘܢܓܠܝܘܢ&quot; বা &quot;ইউয়াংএলিয়াওন&quot; কথাটির আক্ষরিক অনুবাদ। গ্রিক &quot;ইউয়ানজেলিয়ন&quot; (এর এর লাতিন প্রতিরূপ evangelium বা &quot;ইভানগেলিয়াম&quot;) শব্দটি থেকে ইংরেজিতে &quot;এভানজেলিস্ট&quot; বা &quot;ইভানজেলিজম&quot;-এর উৎপত্তি। চারটি শাস্ত্রীয় খ্রিস্টান সুসমাচারের লেখকদের বলা হয় চার ইভানজেলিস্ট। | s &quot;evangelist&quot; and &quot;evangelism&quot; in English. The authors of the four canonical Christian gospels are known as the Four Evangelists. Usage Paul the Apostle used the term (gospel) when he reminded the people of the church at Corinth &quot;of the gospel I preached to you&quot;. The earliest extant use of &quot;gospel&quot; to denote a particular genre of literature dates to the 2nd
 
-### test_query704 · negative_test_query704_00006 · PARTIAL
+### test_query382 · negative_test_query382_00003 · PARTIAL
 
-Windows 193810 / 428934 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 1757 passage 11
+Windows 189841 / 471686 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5622 passage 2
 
-Armstrong, Aldrin and Collins participated in July 20 landing
+Euangelion means good news, source of evangelism
 
 Evaluation | Training
 ---|---
-১৯৬৯ খ্রীস্টাব্দের ১৬ই জুলাই জ্যোতির্বিজ্ঞান ও মহাকাশ আবিষ্কারের ইতিহাসে সর্ববৃহৎ অভিযান, প্রথম মনুষ্যবাহী মহাকাশযান অ্যাপোলো ১১, যা ২০ জুলাই চাঁদে অবতরণ করে। এই অভিযানে অংশনেন দলপ্রধান নীল আর্মস্ট্রং, চালক মাইকেল কলিন্স, এডুইন অল্ড্রিন জুনিয়র এবং কমান্ড মডিউল। পরবর্তীতে আবিষ্কার হয়েছে প্লুটো সহ অন্যান্য বামন গ্রহ, নেহারিকা, ধূমকেতু, কৃষ্ণগহ্বর।বিজ্ঞান ও অত্যাধুনিক প্রযুক্তি কাজে লাগিয়ে তৈরি হয়েছে | Apollo 11 was the spaceflight that landed the first two people on the Moon. Mission commander Neil Armstrong and pilot Buzz Aldrin, both American, landed the lunar module Eagle on July 20, 1969, at 20: 17 UTC. Armstrong became the first person to step onto the lunar surface six hours after landing on July 21 at 02: 56: 15 UTC; Aldrin joined him about 20 minutes later. They spent about two and a quarter hours together outside the spacecraft, and collected 47.5 pounds (21.5 kg) of lunar material to bring back to Earth. Michael Collins piloted the command module Columbia alone in lunar orbit while they were on the Moon&#x27;s surface. Armstrong and Aldrin spent 21.5 hours on the lunar surface before rejoining Columbia in lunar orbit.
+&quot;গসপেল&quot; কথাটি হল গ্রিক &quot;εὐαγγέλιον&quot; বা &quot;ইউয়ানজেলিয়ন&quot; (&quot;শুভ সংবাদ&quot;) অথবা আরামাইক &quot;ܐܘܢܓܠܝܘܢ&quot; বা &quot;ইউয়াংএলিয়াওন&quot; কথাটির আক্ষরিক অনুবাদ। গ্রিক &quot;ইউয়ানজেলিয়ন&quot; (এর এর লাতিন প্রতিরূপ evangelium বা &quot;ইভানগেলিয়াম&quot;) শব্দটি থেকে ইংরেজিতে &quot;এভানজেলিস্ট&quot; বা &quot;ইভানজেলিজম&quot;-এর উৎপত্তি। চারটি শাস্ত্রীয় খ্রিস্টান সুসমাচারের লেখকদের বলা হয় চার ইভানজেলিস্ট। | dead, in order to grant eternal life to those who believe in him and trust in him for the remission of their sins. The creeds further maintain that Jesus bodily ascended into heaven, where he reigns with God the Father in the unity of the Holy Spirit, and that he will return to judge the living and the dead and grant eternal life to his followers. His Incarnation, earthly ministry, Crucifixion, and Resurrection are often referred to as &quot;the gospel&quot;, meaning &quot;good news&quot;.&quot;Good news&quot; is a translation of the Ancient Greek term euangélion, from which the terms evangelical and evangelism derive. The term gospel also refers to written accounts of Jesus&#x27;s life and teaching, four of which—Matthew, Mark, Luke, and John—are considered canonical and included in the Christian Bible. Christianity began as a Second Temple Judaic sect in the mid-1st century. Originating in Judea, it quickly spread to Europe, Syria, Mesopotamia, Asia Minor, Egypt, Ethiopia, and India, and by the end of the 4th century had become the official state church of the Roman Empire. Following the Age of
 
-### test_query704 · negative_test_query704_00006 · PARTIAL
+### test_query382 · negative_test_query382_00004 · PARTIAL
 
-Windows 193810 / 605472 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17316 passage 0
+Windows 189842 / 472906 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5698 passage 13
 
-July 16 launch, July 20 landing and three crew match
+Early noncanonical gospels including nonnarrative Thomas circulated
 
 Evaluation | Training
 ---|---
-১৯৬৯ খ্রীস্টাব্দের ১৬ই জুলাই জ্যোতির্বিজ্ঞান ও মহাকাশ আবিষ্কারের ইতিহাসে সর্ববৃহৎ অভিযান, প্রথম মনুষ্যবাহী মহাকাশযান অ্যাপোলো ১১, যা ২০ জুলাই চাঁদে অবতরণ করে। এই অভিযানে অংশনেন দলপ্রধান নীল আর্মস্ট্রং, চালক মাইকেল কলিন্স, এডুইন অল্ড্রিন জুনিয়র এবং কমান্ড মডিউল। পরবর্তীতে আবিষ্কার হয়েছে প্লুটো সহ অন্যান্য বামন গ্রহ, নেহারিকা, ধূমকেতু, কৃষ্ণগহ্বর।বিজ্ঞান ও অত্যাধুনিক প্রযুক্তি কাজে লাগিয়ে তৈরি হয়েছে | Apollo 11 was the first spaceflight that landed humans on the Moon. Americans Neil Armstrong and Buzz Aldrin landed on July 20, 1969, at 20:18 UTC. Armstrong became the first to step onto the lunar surface six hours later on July 21 at 02:56:15 UTC; Aldrin joined him about 20 minutes later. They spent about two and a quarter hours together outside the spacecraft, and collected of lunar material for return to Earth. The third crew member, Michael Collins, piloted the Command Module Columbia alone in lunar orbit while they were on the Moon&#x27;s surface. Armstrong and Aldrin spent just under a day on the lunar surface before rendezvousing with Columbia in lunar orbit. Launched by a Saturn V rocket from Kennedy Space Center in Merritt Island, Florida, on July 16, Apollo 11 was the fifth manned mission of NASA&#x27;s Apollo program. The Apollo spacecraft had three parts: a Command Module (CM) with a cabin for the three astronauts, and the only part that landed back on Earth; a Service Module (SM), which supported the Command Module with propulsion, electrical power, oxygen, and water; and a
+সাধারণত, প্রাচীন খ্রিস্টীয় সাহিত্যে &quot;গসপেল&quot; ছিল একটি বিশেষ বর্গের নাম। যেগুলি শাস্ত্রীয় সুসমাচারের মর্যাদা পায়নি, সেগুলিও প্রাচীন খ্রিস্টধর্মের যুগে প্রচলিত ছিল। টমাসলিখিত সুসমাচার সহ এইরকম অনেকগুলি গসপেলেই সুসমাচারের পরিচিত কাঠামোটি দেখা যায় না। | the term (gospel) when he reminded the people of the church at Corinth &quot;of the gospel I preached to you&quot;. The earliest extant use of &quot;gospel&quot; to denote a particular genre of literature dates to the 2nd century. Justin Martyr (c. 155) in the Apology wrote of &quot;...the apostles, in the memoirs composed by them, which are called Gospels&quot;. More generally, gospels compose a genre of early Christian writings. Gospels that did not become canonical also circulated in Early Christianity. Many, such as the work known today as Gospel of Thomas, lack the narrative framework typical of a gospel. Development and composition Scholars hold a wide spectrum of views on the origins and composition of the gospels. Liberal scholar John Riches states, &quot;Many scholars doubt that the Gospels were written by eye-witnesses as their attributions seem to suggest: there is too much evidence of reworking oral traditions and of straight borrowing from other Gospels to make this likely.&quot; For example, the vast majority of material in Mark is also present in either Luke or Matthew or both, suggesting that
 
-### test_query704 · negative_test_query704_00006 · PARTIAL
+### test_query382 · negative_test_query382_00004 · PARTIAL
 
-Windows 193810 / 445213 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4138 passage 0
+Windows 189842 / 575197 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15177 passage 5
 
-Apollo 11 landed Armstrong and Aldrin while Collins orbited
+Noncanonical early Christian gospels include Thomas
 
 Evaluation | Training
 ---|---
-১৯৬৯ খ্রীস্টাব্দের ১৬ই জুলাই জ্যোতির্বিজ্ঞান ও মহাকাশ আবিষ্কারের ইতিহাসে সর্ববৃহৎ অভিযান, প্রথম মনুষ্যবাহী মহাকাশযান অ্যাপোলো ১১, যা ২০ জুলাই চাঁদে অবতরণ করে। এই অভিযানে অংশনেন দলপ্রধান নীল আর্মস্ট্রং, চালক মাইকেল কলিন্স, এডুইন অল্ড্রিন জুনিয়র এবং কমান্ড মডিউল। পরবর্তীতে আবিষ্কার হয়েছে প্লুটো সহ অন্যান্য বামন গ্রহ, নেহারিকা, ধূমকেতু, কৃষ্ণগহ্বর।বিজ্ঞান ও অত্যাধুনিক প্রযুক্তি কাজে লাগিয়ে তৈরি হয়েছে | an unmanned spacecraft around the Moon. On the next two missions docking maneuvers that were needed for the Moon landing were practiced and then finally the Moon landing was made on the Apollo 11 mission in July 1969. The first person to stand on the Moon was Neil Armstrong, who was followed by Buzz Aldrin, while Michael Collins orbited above. Five subsequent Apollo missions also landed astronauts on the Moon, the last in December 1972. Throughout these six Apollo spaceflights, twelve men walked on the Moon. These missions returned a wealth of scientific data and of lunar samples. Topics covered by experiments performed included soil mechanics, meteoroids, seismology, heat flow, lunar ranging, magnetic fields, and solar wind. The Moon landing marked the end of the space race; and as a gesture, Armstrong mentioned mankind when he stepped down on the Moon. Apollo set major milestones in human spaceflight. It stands alone in sending manned missions beyond low Earth orbit, and landing humans on another celestial body. Apollo 8 was the first manned spacecraft to orbit another
+সাধারণত, প্রাচীন খ্রিস্টীয় সাহিত্যে &quot;গসপেল&quot; ছিল একটি বিশেষ বর্গের নাম। যেগুলি শাস্ত্রীয় সুসমাচারের মর্যাদা পায়নি, সেগুলিও প্রাচীন খ্রিস্টধর্মের যুগে প্রচলিত ছিল। টমাসলিখিত সুসমাচার সহ এইরকম অনেকগুলি গসপেলেই সুসমাচারের পরিচিত কাঠামোটি দেখা যায় না। | erary interdependence. The Gospel of John is structured differently and includes stories of several miracles of Jesus and sayings not found in the other three. These four gospels that were eventually included in the New Testament were only a few among many other early Christian gospels. The existence of such texts is even mentioned at the beginning of the Gospel of Luke. Other early Christian gospels such as the so-called &quot;Jewish-Christian Gospels&quot; or the Gospel of Thomas, also offer both a window into the context
 
-### test_query707 · negative_test_query707_00004 · PARTIAL
+### test_query382 · negative_test_query382_00005 · PARTIAL
 
-Windows 193834 / 507436 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 8819 passage 3
+Windows 189843 / 472890 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5698 passage 5
 
-Anthology casts change while some actors return
+Oral traditions preceded written gospels, Luke acknowledges accounts
 
 Evaluation | Training
 ---|---
-প্রতিটি গল্পের জন্য ভিন্ন তারকা নেয়া হয়েছে। কখনও কখনও কিছু পর্বের অভিনয়ের মানুষ এক হলেও তারা অন্য পর্বের প্রদর্শিত হতে পারে। | An anthology series is a radio or television series that presents a different story and a different set of characters in each episode or season/series. These usually have a different cast each week, but several series in the past, such as &quot;Four Star Playhouse&quot;, employed a permanent troupe of character actors who would appear in a different drama each week. Some anthology series, such as &quot;Studio One&quot;, began on radio and then expanded to television.
+বাইবেল-বিশেষজ্ঞদের মতে, যিশু সম্পর্কে লোকমুখে প্রচলিত গল্প ও কয়েকটি বিবরণীর সংকলন শাস্ত্রীয় সুসমাচারগুলির আগেই রচিত হয়েছিল। লূকলিখিত সুসমাচারের উৎসর্গ পৃষ্ঠার ভূমিকাটি থেকে জানা যায়, উক্ত সুসমাচারটি রচনার আগেই যিশু সম্পর্কে অনেক গল্প রচিত হয়েছিল। লুক যে শব্দটি (διήγησις diēgēsis) ব্যবহার করেন, সেটি একটি প্রাচীন গ্রিক শব্দ। সেটি ব্যবহৃত হত ঐতিহাসিক আখ্যান অর্থে। | to previous &quot;attempts&quot; (επεχειρησαν) at writing an account of what Jesus said and did can be understood in canonical context as referring to the Gospels of Matthew and Mark. Goswell concludes by suggesting that the self-reference to &quot;this book&quot; in John 20:30, &quot;can be taken as an implicit acknowledgment of other books, namely the three preceding Gospels&quot;. Medieval copies of the four canonical gospels are known as Gospel Books or also simply as Gospels (in Greek as Tetraevangelia). Notable examples include the Lindisfarne Gospels (c. 700), the Barberini Gospels, Lichfield Gospels and the Vienna Coronation Gospels (8th century), the Book of Kells and the Ada Gospels (c. 800) or the Ebbo Gospels (9th century). Origin Biblical scholars generally agree that early oral traditions about Jesus, along with collections of accounts, preceded the canonical gospels. The dedicatory preface of the Gospel of Luke testifies to the existence of several accounts of the life of Jesus by the time of its composition. The term Luke uses (διήγησις diēgēsis) is a term used in
 
-### test_query707 · negative_test_query707_00005 · PARTIAL
+### test_query382 · negative_test_query382_00007 · PARTIAL
 
-Windows 193836 / 486901 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 4805 passage 0
+Windows 189845 / 414748 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2597 passage 3
 
-Named Aahat cast includes Puri, Bedi, Rana and Satham
+Matthew, Mark and Luke share synoptic content
 
 Evaluation | Training
 ---|---
-চিত্রের অনেক অভিনেতা ও অভিনেত্রী এর পর্বগুলোতে অভিনয় করেছেন, যেমন: শিবাজী সাতাম, ওমপুরি, মন্দিরা বেদী, আশুতোষ রানা এবং আর অনেক তারকার সমন্বয়। ২০০১ সালে আহটে পুনরার নামকরণ করে আহট: দাহশাত কে ৬ সাল রাখা হয়। আহট এর প্রথম সিরিজ ২০০১ সালে শেষ হয়। ২৫০ পর্বের অধিক পর্ব নিয়ে আহট এর প্রথম সিরিজ শেষ হয়। | Aahat (English: &quot;An approaching sound&quot;) is an Indian thriller/horror television anthology series created by B. P. Singh for Sony Entertainment Television. The series premiered on 12 October 1995. The episodes of first, second and fifth seasons were half-hourly, while episodes of third, fourth and sixth seasons were one-hourly. Om Puri, Mandira Bedi, Tom Alter, Ashutosh Rana, Shivaji Satham, Virendra Saxena have starred in the show. Canadian actor, Remi Kaler also worked in the series in 1999 and 2000. The sixth season premiered on Wednesday, 18 February 2015, starring Shakti Anand and ended on 4 August 2015.
+ম্যাথিউ, মার্ক ও লুকের সুসমাচারগুলিকে ঐক্যমূলক সুসমাচার বা সাইনপটিক মনে করা হয়। কারণ, এগুলির মধ্যে কিছু কিছু মিল পাওয়া যায় যা জনের সুসমাচারের মধ্যে পাওয়া যায় না। &quot;সাইনপটিক&quot; বলতে বোঝানো হয়েছে যা একসঙ্গে দেখা বা পড়া হয়েছে, যার অর্থ এই তিন সুসমাচারে অনেক ঘটনার মিল আছে। ঐক্যমূলক সুসমাচারগুলি অনেক জনপ্রিয় গল্প, উপকথা ও উপদেশের উৎস। এর মধ্যে উল্লেখযোগ্য যিশুর জন্ম, যিশুর শৈলোপদেশ, শেষ নৈশভোজ ইত্যাদি। | written by one of Jesus&#x27; disciples; Luke was written by a companion of Paul, someone mentioned in a few epistles; and John was written by another of Jesus&#x27; disciples, in fact part of an inner group of disciples, along with Peter and John&#x27;s brother James. Three of them, Matthew, Mark, and Luke, are known as the Synoptic Gospels, from the Greek σύν (syn &quot;together&quot;) and ��ψις (opsis &quot;view&quot;). They are similar in content, narrative arrangement, language and paragraph structure. Scholars generally agree that it is impossible to find any direct literary relationship between the Synoptic Gospels and the Gospel of John. While the flow of some events (such as Jesus&#x27; baptism, transfiguration, crucifixion and interactions with the apostles) are shared among the Synoptic Gospels, incidents such as the transfiguration do not appear in John, which also differs on other matters, such as the Cleansing of the Temple. Most scholars agree, following what is known as the &quot;Marcan hypothesis&quot;, that the authors of Matthew and Luke used Mark as a source when writing their gospels. Matthew and
 
-### test_query709 · negative_test_query709_00004 · PARTIAL
+### test_query382 · negative_test_query382_00007 · PARTIAL
 
-Windows 193863 / 1445396 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 52932 passage 1
+Windows 189845 / 575196 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15177 passage 5
 
-East-West connects Salt Lake and Howrah beneath Hooghly
+Synoptic gospels share stories, John is distinct
 
 Evaluation | Training
 ---|---
-২০০৮ সালে যাত্রা শুরু করেছিল কলকাতা মেট্রো রেল কর্পোরেশন বা কে এম আর সি; প্রকল্পটি ছিল যমজ শহর কলকাতা এবং হাওড়াকে যুক্ত করার উদ্যোগ। বিধাননগর পাঁচ নম্বর সেক্টর থেকে ১৬.৬ কিমি যাত্রাপথে মাটির ওপরে ও ভূগর্ভে ছ-টি করে স্টেশন থাকছে। এর মধ্যে দুঃসাহসিকভাবে কলকাতা থেকে গঙ্গার তলা দিয়ে এই রেল হাওড়ার মাটি ছুঁয়েছে। অনেক বাধাবিপত্তি অতিক্রম করে বিধাননগরের দিকে ফুলবাগান পর্যন্ত মাটির ওপরে পূর্ব-পশ্চিম মেট্রো চলাচল | Kolkata Metro Line 2, also known as the East-West Metro and Green Line, is a rapid transit line of the Kolkata Metro in the Indian state of West Bengal. It currently consists of an operational section between Salt Lake and Sealdah, and will eventually connect Howrah by going underneath the Hooghly River, with an eastern extension also planned for Teghoria. It would consist of 17 stations from Teghoria (Haldiram) in the east to Howrah Maidan in the west, of which 11 would be elevated and 6 would be underground, with a total distance of . It is expected to derive a very high ridership since it will connect India&#x27;s two largest commuter railway and long-distance railway terminals (Howrah and (Sealdah) along with two of its largest business districts (BBD Bagh and Salt Lake Sector V). It will also be connecting the industrial hub of Kolkata i.e. Howrah and the IT hub of Kolkata i.e. Sector 5. Line 2 has India&#x27;s biggest underwater metro tunnel along with the deepest metro shaft. In the deepest metro shaft, Howrah metro station will be the deepest metro station in India, which will be 33
+ম্যাথিউ, মার্ক ও লুকের সুসমাচারগুলিকে ঐক্যমূলক সুসমাচার বা সাইনপটিক মনে করা হয়। কারণ, এগুলির মধ্যে কিছু কিছু মিল পাওয়া যায় যা জনের সুসমাচারের মধ্যে পাওয়া যায় না। &quot;সাইনপটিক&quot; বলতে বোঝানো হয়েছে যা একসঙ্গে দেখা বা পড়া হয়েছে, যার অর্থ এই তিন সুসমাচারে অনেক ঘটনার মিল আছে। ঐক্যমূলক সুসমাচারগুলি অনেক জনপ্রিয় গল্প, উপকথা ও উপদেশের উৎস। এর মধ্যে উল্লেখযোগ্য যিশুর জন্ম, যিশুর শৈলোপদেশ, শেষ নৈশভোজ ইত্যাদি। | Gospel of Mark, ascribed to Mark the Evangelist. This gospel begins with the preaching of John the Baptist and the baptism of Jesus. Two different secondary endings were affixed to this gospel in the 2nd century. &#42; The Gospel of Luke, ascribed to Luke the Evangelist, who was not one of the Twelve Apostles, but was mentioned as a companion of the Apostle Paul and as a physician. This gospel begins with parallel stories of the birth and childhood of John the Baptist and Jesus and ends with appearances of the resurrected Jesus and his ascension into heaven. &#42; The Gospel of John, ascribed to John the Apostle. This gospel begins with a philosophical prologue and ends with appearances of the resurrected Jesus, it is about Jesus&#x27;s miracles. The first three gospels listed above are classified as the Synoptic Gospels. They contain similar accounts of the events in Jesus&#x27; life and his teaching, due to their literary interdependence. The Gospel of John is structured differently and includes stories of several miracles of Jesus and sayings not found in the other three. These four gospels
 
-### test_query71 · negative_test_query71_00001 · PARTIAL
+### test_query388 · negative_test_query388_00000 · DIFFERENT
 
-Windows 186167 / 445223 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4138 passage 5
+Windows 189920 / 741587 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6331 passage 5
 
-NASA replaces NACA in 1958 with scientific remit
+Scripted wrestling officiating lacks whistle or training
 
 Evaluation | Training
 ---|---
-১৯৫৮ সালে ন্যাশনাল অ্যাডভাইসরি কমিটি ফর অ্যারোনটিক্স (নাকা) এর পরিবর্তে একটি নতুন মহাকাশ গবেষণা সংস্থা গঠন করা হয়। যার নাম রাখা হয় নাসা। নবগঠিত সংস্থাটির জন্য একটি ভিন্ন ধরনের তত্ত্বাবধায়ন আশা করা হচ্ছিল, যা মহাকাশ বিজ্ঞান সম্পর্কিত গবেষণা ও প্রয়োগে উৎসাহিত করার মাধ্যমে মহাকাশ গবেষণার উন্নয়নে গুরুত্বপূর্ণ অবদান রাখবে। প্রতিষ্ঠার পর থেকেই মার্কিন যুক্তরাষ্ট্রের বেশিরভাগ মহাকাশ অনুসন্ধানের নেতৃত্বে | The National Aeronautics and Space Administration (NASA) is an independent agency of the executive branch of the United States federal government responsible for the civilian space program as well as aeronautics and aerospace research. President Dwight D. Eisenhower established NASA in 1958 with a distinctly civilian (rather than military) orientation encouraging peaceful applications in space science. The National Aeronautics and Space Act was passed on July 29, 1958, disestablishing NASA&#x27;s predecessor, the National Advisory Committee for Aeronautics (NACA). The new agency became operational on October 1, 1958. Since that time, most US space exploration efforts have been led by NASA, including the Apollo moon-landing missions, the Skylab space station, and later the Space Shuttle. Currently, NASA is supporting the International Space Station and is overseeing the development of the Orion Multi-Purpose Crew Vehicle, the Space Launch System and Commercial Crew vehicles. The agency is also responsible for the Launch Services Program (LSP) which provides oversight of launch
+যে-কোন ধরনের খেলায় রেফারী প্রধান বিচারকের ভূমিকায় অবতীর্ণ হন। খেলায় যথাযথ নিয়ম-কানুন অনুসরণ ও প্রয়োগের মাধ্যমে খেলা পরিচালনাসহ খেলোয়াড়দেরকে খেলোয়াড়ীসুলভ মনোভাবের মাধ্যমে খেলা প্রদর্শনে সচেষ্ট হন। তাঁর বাঁশি ফুৎকারের মাধ্যমে যেমন খেলা শুরু হয়; তেমনি ঐ বাঁশির দীর্ঘ ফুৎকারে খেলা শেষ হয়। প্রত্যেক রেফারীকেই খেলার যাবতীয় নিয়ম-কানুন সম্পর্কে সম্যক অবগত হবার জন্য প্রশিক্ষণ গ্রহণের প্রয়োজন পড়ে। | In professional wrestling, a referee is an authority figure present in or near the ring during matches. The referee&#x27;s on-stage (kayfabe) purpose is similar to that of referees in combat sports such as boxing or mixed martial arts, that is, as an arbiter of the rules and the person charged with rendering decisions. In reality, the referee is, like the wrestlers, a participant in executing a match in accordance with its script including its pre-determined outcome, and is responsible for controlling the flow of the match and for relaying information or instructions from backstage officials to the wrestlers. Like wrestlers, referees are also responsible for maintaining kayfabe, and must render decisions in accordance with the promotion&#x27;s kayfabe rules.
 
-### test_query71 · negative_test_query71_00001 · PARTIAL
+### test_query388 · negative_test_query388_00001 · PARTIAL
 
-Windows 186168 / 445223 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4138 passage 5
+Windows 189922 / 453696 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4581 passage 5
 
-NASA&#x27;s listed missions, Orion and launch services agree
+Cricket match referee enforces laws, third umpire assists
 
 Evaluation | Training
 ---|---
-েকেই মার্কিন যুক্তরাষ্ট্রের বেশিরভাগ মহাকাশ অনুসন্ধানের নেতৃত্বে নাসা ভূমিকা পালন করে, যার মধ্যে অ্যাপোলো মুন ল্যান্ডিং মিশন, স্কাইল্যাব স্পেস স্টেশন এবং স্পেস শাটল মিশন ছিল। নাসা ইন্টারন্যাশনাল স্পেস স্টেশনের উন্নয়নে সহযোগিতা করছে এবং ওরিয়ন স্পেসক্রাফট, স্পেস লঞ্চ সিস্টেমের বিকাশে তদারকি করছে। এজেন্সি লঞ্চ সার্ভিস প্রোগ্রামের জন্যও নাসা কাজ করে যাচ্ছে। নাসা আর্থ অবসার্ভিং সিস্টেমের মাধ্যমে পৃথিবীকে | The National Aeronautics and Space Administration (NASA) is an independent agency of the executive branch of the United States federal government responsible for the civilian space program as well as aeronautics and aerospace research. President Dwight D. Eisenhower established NASA in 1958 with a distinctly civilian (rather than military) orientation encouraging peaceful applications in space science. The National Aeronautics and Space Act was passed on July 29, 1958, disestablishing NASA&#x27;s predecessor, the National Advisory Committee for Aeronautics (NACA). The new agency became operational on October 1, 1958. Since that time, most US space exploration efforts have been led by NASA, including the Apollo moon-landing missions, the Skylab space station, and later the Space Shuttle. Currently, NASA is supporting the International Space Station and is overseeing the development of the Orion Multi-Purpose Crew Vehicle, the Space Launch System and Commercial Crew vehicles. The agency is also responsible for the Launch Services Program (LSP) which provides oversight of launch
+ম্যাচ রেফারী মাঠের বাইরে অবস্থানকারী কর্মকর্তা হিসেবে থাকেন। তিনি বিচারকরূপে ক্রিকেট খেলায় যাবতীয় নিয়ম-কানুনের যথাযথ প্রয়োগ এবং আইসিসি প্রণীত আচরণবিধি অপব্যবহারে জরিমানা নির্ধারণ করেন। কিন্তু মাঠে অবস্থানকারী দুই জন আম্পায়ারই প্রধান ক্রিকেট খেলা পরিচালনায় প্রধান ভূমিকা রাখেন। তবে, একান্ত প্রয়োজন পড়লে কিংবা নিখুঁত সিদ্ধান্ত প্রদানের জন্যে মাঠের বাইরে অবস্থানরত থার্ড আম্পায়ার তাঁকে যোগ্য সঙ্গ | interrupt or even abandon the match due to circumstances likely to endanger the players, such as a damp pitch or deterioration of the light. Off the field and in televised matches, there is often a third umpire who can make decisions on certain incidents with the aid of video evidence. The third umpire is mandatory under the playing conditions for Test matches and limited overs internationals played between two ICC full members. These matches also have a match referee whose job is to ensure that play is within the Laws of cricket and the spirit of the game. The match details, including runs and dismissals, are recorded by two official scorers, one representing each team. The scorers are directed by the hand signals of an umpire. For example, the umpire raises a forefinger to signal that the batsman is out (has been dismissed); he raises both arms above his head if the batsman has hit the ball for six runs. The scorers are required by the Laws of cricket to record all runs scored, wickets taken and overs bowled; in practice, they also note significant amounts of additional data
 
-### test_query71 · negative_test_query71_00001 · PARTIAL
+### test_query388 · negative_test_query388_00002 · DIFFERENT
 
-Windows 186167 / 805097 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 137 passage 0
+Windows 189924 / 540260 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12831 passage 13
 
-1958 NASA created from NACA as civilian agency
+Rugby officiating rather than association football
 
 Evaluation | Training
 ---|---
-১৯৫৮ সালে ন্যাশনাল অ্যাডভাইসরি কমিটি ফর অ্যারোনটিক্স (নাকা) এর পরিবর্তে একটি নতুন মহাকাশ গবেষণা সংস্থা গঠন করা হয়। যার নাম রাখা হয় নাসা। নবগঠিত সংস্থাটির জন্য একটি ভিন্ন ধরনের তত্ত্বাবধায়ন আশা করা হচ্ছিল, যা মহাকাশ বিজ্ঞান সম্পর্কিত গবেষণা ও প্রয়োগে উৎসাহিত করার মাধ্যমে মহাকাশ গবেষণার উন্নয়নে গুরুত্বপূর্ণ অবদান রাখবে। প্রতিষ্ঠার পর থেকেই মার্কিন যুক্তরাষ্ট্রের বেশিরভাগ মহাকাশ অনুসন্ধানের নেতৃত্বে | On April 2, 1958, President Eisenhower reacted to the Soviet space lead in launching the first satellite, by recommending to the US Congress that a civilian agency be established to direct nonmilitary space activities. Congress, led by Senate Majority Leader Lyndon B. Johnson, responded by passing the National Aeronautics and Space Act, which Eisenhower signed into law on July 29, 1958. This law turned the National Advisory Committee on Aeronautics into the National Aeronautics and Space Administration (NASA). It also created a Civilian-Military Liaison Committee, chaired by the President, responsible for coordinating the nation&#x27;s civilian and military space programs.
+একজন রেফারীর মাধ্যমে ফুটবল খেলা পরিচালিত হয়। ফুটবলের আইন-কানুনের ৫নং ধারার মাধ্যমে রেফারীকে খেলা পরিচালনার জন্য মনোনীত করা হয়। তিনি খেলায় মূল কর্তৃপক্ষ হিসেবে যাবতীয় আইন-কানুন প্রয়োগ করেন। দুইজন সহকারী রেফারী বা লাইন্সম্যান এবং কখনো কখনো চতুর্থ রেফারীও তাঁকে খেলায় সহায়তা করে থাকেন। তবে ইউইএফএ ফুটবল প্রতিযোগিতায় ৬জন রেফারী অংশগ্রহণ করেন। দুইজন গোলপোস্টের বাইরে থেকে বলের অবস্থান চিহ্নিত করেন যে তা | it is picked up either by the number 8 or by the scrum-half. Officials and offences There are three match officials: a referee, and two assistant referees. The latter, formerly known as touch judges, had the primary function of indicating when the ball had gone into &quot;touch&quot;; their role has been expanded and they are now expected to assist the referee in a number of areas, such as watching for foul play and checking offside lines. In addition, for matches in
 
-### test_query71 · negative_test_query71_00001 · PARTIAL
+### test_query388 · negative_test_query388_00003 · DIFFERENT
 
-Windows 186168 / 445224 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4138 passage 5
+Windows 189927 / 536473 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12589 passage 15
 
-Orion SLS launch services and Earth Observing System
+Rugby cards differ from football cautions and dismissals
 
 Evaluation | Training
 ---|---
-েকেই মার্কিন যুক্তরাষ্ট্রের বেশিরভাগ মহাকাশ অনুসন্ধানের নেতৃত্বে নাসা ভূমিকা পালন করে, যার মধ্যে অ্যাপোলো মুন ল্যান্ডিং মিশন, স্কাইল্যাব স্পেস স্টেশন এবং স্পেস শাটল মিশন ছিল। নাসা ইন্টারন্যাশনাল স্পেস স্টেশনের উন্নয়নে সহযোগিতা করছে এবং ওরিয়ন স্পেসক্রাফট, স্পেস লঞ্চ সিস্টেমের বিকাশে তদারকি করছে। এজেন্সি লঞ্চ সার্ভিস প্রোগ্রামের জন্যও নাসা কাজ করে যাচ্ছে। নাসা আর্থ অবসার্ভিং সিস্টেমের মাধ্যমে পৃথিবীকে | Purpose Crew Vehicle, the Space Launch System and Commercial Crew vehicles. The agency is also responsible for the Launch Services Program (LSP) which provides oversight of launch operations and countdown management for unmanned NASA launches. NASA science is focused on better understanding Earth through the Earth Observing System, advancing heliophysics through the efforts of the Science Mission
+দক্ষেপ গ্রহণ হিসেবে স্ট্রেচার আহ্বান করেন। মাঠে তিনি কোন খেলোয়াড়, এমনকি দলীয় কোচকে হলুদ কিংবা লাল কার্ডের প্রয়োগের মাধ্যমে যথাক্রমে সতর্কীকরণ, শাস্তি কিংবা বহিস্কার করতে পারেন। | oal line, and may also sin bin (temporary expulsion) or send off (permanent expulsion) the offending player(s). In Britain, the referee uses penalty cards to signal a sin-binning (yellow card) and a sending-off (red card). In games played in the southern hemisphere, the referee raises both arms straight out with fingers spread (to indicate 10 minutes) for a temporary expulsion and simply points sent-off players from the field of play.
 
-### test_query710 · negative_test_query710_00001 · PARTIAL
+### test_query388 · negative_test_query388_00007 · DIFFERENT
 
-Windows 193869 / 808574 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 653 passage 15
+Windows 189931 / 741587 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6331 passage 5
 
-Pāṇini&#x27;s fourth-century BCE Ashtadhyayi shaped grammatical study
+Wrestling referee draws generic analogy to boxing
 
 Evaluation | Training
 ---|---
-আধুনিক বাক্যতত্ত্ব আসার আগেই প্রাচীন ভারতে লিখিত ছিল পাণিনির অষ্টাধ্যায়ী (সি. চতুর্থ খ্রিস্টপূর্বাব্দ) যাকে আধুনিকোত্তর কাজের একটি উদাহরণ হিসাবে উল্লেখ করা হয় যা আধুনিক বাক্যতত্ত্বের জন্য অত্যন্ত গুরুত্বপূর্ণ। পশ্চিমে চিন্তার স্কুলটি &quot;প্রথাগত ব্যাকরণ&quot; নামে পরিচিত হয়ে উঠেছিল যা মূলত ডায়নোসিয়াস থ্র্যাক্সের কাজের মাধ্যমে শুরু হয়েছিল। | The history of phonology may be traced back to the Ashtadhyayi, the Sanskrit grammar composed by Pāṇini in the 4th century BC. In particular the Shiva Sutras, an auxiliary text to the Ashtadhyayi, introduces what can be considered a list of the phonemes of the Sanskrit language, with a notational system for them that is used throughout the main text, which deals with matters of morphology, syntax and semantics.
+মুষ্টিযুদ্ধ বা বক্সিং খেলায় রেফারী লড়াইয়ের নিয়ম-কানুন প্রতিপালন করেন। তিনি খেলোয়াড়দ্বয়কে প্রয়োজনীয় নির্দেশনা, খেলা শুরু কিংবা কোন প্রতিযোগীর ভূপাতিত হওয়া, স্বাস্থ্যজনিত সমস্যা খেলোয়াড়ের অসামর্থতাজনিত কারণে খেলা বন্ধ রাখাসহ বিজয়ী নির্ধারণে অংশগ্রহণ করেন। | In professional wrestling, a referee is an authority figure present in or near the ring during matches. The referee&#x27;s on-stage (kayfabe) purpose is similar to that of referees in combat sports such as boxing or mixed martial arts, that is, as an arbiter of the rules and the person charged with rendering decisions. In reality, the referee is, like the wrestlers, a participant in executing a match in accordance with its script including its pre-determined outcome, and is responsible for controlling the flow of the match and for relaying information or instructions from backstage officials to the wrestlers. Like wrestlers, referees are also responsible for maintaining kayfabe, and must render decisions in accordance with the promotion&#x27;s kayfabe rules.
 
-### test_query713 · negative_test_query713_00003 · PARTIAL
+### test_query388 · negative_test_query388_00007 · PARTIAL
 
-Windows 193909 / 1064622 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 9094 passage 2
+Windows 189931 / 604768 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17273 passage 3
 
-Leukocytosis means elevated white cells, often from inflammation
+Referee controls conduct and assesses ability to continue
 
 Evaluation | Training
 ---|---
-সংবহনতন্ত্রে শ্বেতকণিকার সংখ্যা স্বাভাবিকের তুলনায় বৃদ্ধি পেলে তাকে লিউকোসাইটোসিস (শ্বেতিকাধিক্য) বলে এই বৃদ্ধি সবচেয়ে বেশি ঘটে প্রদাহজনিত কারণে। চারটি প্রধান কারণ রয়েছে: অস্থিমজ্জাতে উৎপাদন বৃদ্ধি, অস্থিমজ্জার সঞ্চয় থেকে বেশি পরিমাণে অবমুক্ত হওয়া, ধমনি ও শিরাতে সংযুক্তির পরিমাণ হ্রাস পাওয়া, টিসুতে অনুপ্রবেশ কমে যাওয়া। লিউকোসাইটোসিস হলে এক বা একাধিক ধরনের কোষ আক্রান্ত হতে পারে, যেমন | níveis de leucócitos estão altos, com valores acima de 11.500 por milímetro cúbico de sangue, é um quadro denominado leucocitose. As causas desse aumento variam conforme as características da leucocitose e o tipo de leucócito que está alto. Quando o aumento do número de leucócitos ocorre devido a uma situação de estresse para o organismo, como atividade física intensa, gravidez ou uso de anestesia, a leucocitose é fisiológica. As infecções bacterianas, os processos inflamatórios e a gravidez causam as chamadas leucocitoses reativas. Doenças como leucemia e linfoma provocam um tipo de leucocitose denominada patológica.O que são leucócitos? Os leucócitos são células de proteção do nosso organismo contra agentes externos, tanto mico-organismo que podem provocar infecções, quanto substâncias que provocam alergias. Essas células de proteção são os glóbulos brancos do sangue e são divididos em 5 categorias: eosinófilos, basófilos, neutrófilos, linfócitos e monócitos. Cada um desempenha um papel diferente no sistema imune. O aumento dos
+মুষ্টিযুদ্ধ বা বক্সিং খেলায় রেফারী লড়াইয়ের নিয়ম-কানুন প্রতিপালন করেন। তিনি খেলোয়াড়দ্বয়কে প্রয়োজনীয় নির্দেশনা, খেলা শুরু কিংবা কোন প্রতিযোগীর ভূপাতিত হওয়া, স্বাস্থ্যজনিত সমস্যা খেলোয়াড়ের অসামর্থতাজনিত কারণে খেলা বন্ধ রাখাসহ বিজয়ী নির্ধারণে অংশগ্রহণ করেন। | attention from their coach and staff. The fight is controlled by a referee who works within the ring to judge and control the conduct of the fighters, rule on their ability to fight safely, count knocked-down fighters, and rule on fouls. Up to three judges are typically present at ringside to score the bout and assign points to the boxers, based on punches that connect, defense, knockdowns, and other, more subjective, measures. Because of the open-ended style of boxing judging, many fights have controversial results, in which one or both fighters believe they have been &quot;robbed&quot; or unfairly denied a victory. Each fighter has an assigned corner of the ring, where his or her coach, as well as one or more &quot;seconds&quot; may administer to the fighter at the beginning of the fight and between rounds. Each boxer enters into the ring from their assigned corners at the beginning of each round and must cease fighting and return to their corner at the signaled end of each round. A bout in which the predetermined number of rounds passes is decided by the judges, and is said to &quot;go the distance&quot;.
 
-### test_query715 · negative_test_query715_00007 · PARTIAL
+### test_query388 · negative_test_query388_00007 · PARTIAL
 
-Windows 193938 / 1573205 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 17049 passage 12
+Windows 189931 / 420587 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2871 passage 9
 
-IBOC digital radio simulcasts AM/FM chiefly in North America
+Boxing referee enforces rules, counts knockdowns, judges safety
 
 Evaluation | Training
 ---|---
-এইচডি রেডিও হল একটি বিকল্প ডিজিটাল রেডিও স্ট্যান্ডার্ড যা উত্তর আমেরিকায় ব্যাপকভাবে প্রয়োগ করা হয়। একটি ইন-ব্যান্ড অন-চ্যানেল প্রযুক্তি, এইচডি রেডিও একটি স্টেশনের এনালগ এফএম বা এএম সিগন্যালের একটি সাবক্যারিয়ারে একটি ডিজিটাল সংকেত সম্প্রচার করে। স্টেশনগুলি সাবক্যারিয়ারে একাধিক অডিও সিগন্যাল মাল্টিকাস্ট করতে সক্ষম, যা বিভিন্ন বিটরেটে একাধিক অডিও পরিষেবার সংক্রমণ সমর্থন করে। ডিজিটাল সিগন্যালটি HDC | HD Radio (HDR) is a trademark for an in-band on-channel (IBOC) digital radio broadcast technology. HD radio generally simulcasts an existing analog radio station in digital format with less noise and with additional text information. HD Radio is used primarily by AM and FM radio stations in the United States, U.S. Virgin Islands, Canada, Mexico and the Philippines, with a few implementations outside North America.
+মুষ্টিযুদ্ধ বা বক্সিং খেলায় রেফারী লড়াইয়ের নিয়ম-কানুন প্রতিপালন করেন। তিনি খেলোয়াড়দ্বয়কে প্রয়োজনীয় নির্দেশনা, খেলা শুরু কিংবা কোন প্রতিযোগীর ভূপাতিত হওয়া, স্বাস্থ্যজনিত সমস্যা খেলোয়াড়ের অসামর্থতাজনিত কারণে খেলা বন্ধ রাখাসহ বিজয়ী নির্ধারণে অংশগ্রহণ করেন। | of Queensberry rules have been the general rules governing modern boxing since their publication in 1867. A boxing match typically consists of a determined number of three-minute rounds, a total of up to 9 to 12 rounds. A minute is typically spent between each round with the fighters in their assigned corners receiving advice and attention from their coach and staff. The fight is controlled by a referee who works within the ring to judge and control the conduct of the fighters, rule on their ability to fight safely, count knocked-down fighters, and rule on fouls.
 
-### test_query715 · negative_test_query715_00007 · PARTIAL
+### test_query389 · negative_test_query389_00000 · PARTIAL
 
-Windows 193938 / 1573204 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 17049 passage 11
+Windows 189932 / 1596063 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 20904 passage 14
 
-HD Radio alongside analog supports digital multicasting
+27 September Nagorno-Karabakh fighting began
 
 Evaluation | Training
 ---|---
-এইচডি রেডিও হল একটি বিকল্প ডিজিটাল রেডিও স্ট্যান্ডার্ড যা উত্তর আমেরিকায় ব্যাপকভাবে প্রয়োগ করা হয়। একটি ইন-ব্যান্ড অন-চ্যানেল প্রযুক্তি, এইচডি রেডিও একটি স্টেশনের এনালগ এফএম বা এএম সিগন্যালের একটি সাবক্যারিয়ারে একটি ডিজিটাল সংকেত সম্প্রচার করে। স্টেশনগুলি সাবক্যারিয়ারে একাধিক অডিও সিগন্যাল মাল্টিকাস্ট করতে সক্ষম, যা বিভিন্ন বিটরেটে একাধিক অডিও পরিষেবার সংক্রমণ সমর্থন করে। ডিজিটাল সিগন্যালটি HDC | The term &quot;on channel&quot; is a misnomer because the system actually broadcasts on the ordinarily unused channels adjacent to an existing radio station&#x27;s allocation. This leaves the original analog signal intact, allowing enabled receivers to switch between digital and analog as required. In most FM implementations, from 96 to 128 kbit/s of capacity is available. High-fidelity audio requires only 48 kbit/s so there is ample capacity for additional channels, which HD Radio refers to as &quot;multicasting&quot;.
+২৭ সেপ্টেম্বর - নাগর্নো-কারাবাখ অঞ্চলে আর্মেনিয়া ও আজারবাইজানের সেনাবাহিনীর মধ্যে সংঘর্ষের সূত্রপাত ঘটে, যার ফলশ্রুতিতে আর্মেনিয়া, আজারবাইজান ও আর্টসখ প্রজাতন্ত্রে সামরিক শাসন জারি করে সেনা মোতায়েন করা হয়। | Fighting began on the morning of 27 September, with an Azerbaijani offensive along the line of contact established in the aftermath of the First Nagorno-Karabakh War (1988–1994). Clashes were particularly intense in the less mountainous districts of southern Nagorno-Karabakh. Turkey provided military support to Azerbaijan.
 
-### test_query716 · negative_test_query716_00000 · SAME
+### test_query389 · negative_test_query389_00002 · PARTIAL
 
-Windows 193940 / 1629715 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 26750 passage 5
+Windows 189934 / 1037626 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 7019 passage 14
 
-Plasma removal, treatment and reintegration define plasmapheresis
+December 5 Eluru outbreak, hundreds hospitalized, one death
 
 Evaluation | Training
 ---|---
-প্লাজমাফেরেসিস হল একধরনের মেডিকেল থেরাপি যার মধ্যে আছে রক্তরস এক্সট্রেকশন, চিকিৎসা এবং রিইনটিগ্রেশন। | Plasmapheresis (from the Greek πλάσμα, plasma, something molded, and ἀφαίρεσις aphairesis, taking away) is the removal, treatment, and return or exchange of blood plasma or components thereof from and to the blood circulation. It is thus an extracorporeal therapy, a medical procedure performed outside the body.
+৫ ডিসেম্বর - ভারতের অন্ধ্র প্রদেশের এলুরু শহরে একটি অজানা রোগের প্রাদুর্ভাব শুরু হয়, যাতে ৪৫০ এর অধিক লোক হাসপাতালে ভর্তি হন এবং একজন মারা যান। | Doença misteriosa deixa mais de 500 hospitalizados na Índia Sintomas que vão desde náuseas e ansiedade até perda de consciência foram relatados em 546 pacientes internados em hospitais. Autoridades e especialistas em saúde estão preocupados com uma doença misteriosa que deixou mais de 500 pessoas hospitalizadas e causou uma morte no estado de Andhra Pradesh, no sul da Índia. A doença foi detectada pela primeira vez na noite de sábado, 5, em Eluru, a capital do estado. Muitas pessoas começaram a ter convulsões sem motivos específicos, informou Geeta Prasadini, diretora de saúde pública Desde então, sintomas que vão desde náuseas e ansiedade até perda de consciência foram relatados em 546 pacientes internados em hospitais. Apesar de que muitos se recuperaram e voltaram para casa, enquanto 148 ainda estão em tratamento, disse Dasari Nagarjuna, porta-voz do governo na região. Equipes de especialistas do Instituto de Ciências Médicas da Índia chegaram à cidade para auxiliar na identificação do problema. Diferentes teorias foram sugeridas e estão sendo
 
-### test_query716 · negative_test_query716_00005 · PARTIAL
+### test_query389 · negative_test_query389_00002 · PARTIAL
 
-Windows 193947 / 576331 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15254 passage 10
+Windows 189934 / 1037604 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 7019 passage 0
 
-Fresh frozen plasma, packed cells and universal AB recipients
+Unidentified Eluru outbreak hospitalized hundreds and killed one
 
 Evaluation | Training
 ---|---
-রক্তরস একধরণের রক্ত উপাদান এবং রক্তদান কর্মসূচীর মাধ্যমে রক্ত থেকে প্রস্তুত করা হয়। রক্ত পরিব্যপ্তির জন্য, সাধারণত তাজা হিমশীতল রক্তরস (ফ্রেশ ফ্রোজেন প্লাজমা বা এফএফপি)-র জন্য ব্যবহৃত হয় এ রস। যখন সম্পূর্ণ রক্তদান করা হয় বা প্যাকড লোহিত রক্তকণিকা (প্যাকড রেড ব্লাড সেল বা পিআরবিসি) পরিব্যপ্ত হয়, তখন ও- সবচেয়ে আকাঙ্খিত রক্তগ্রুপ কারণ তারা বিশ্বদাতা। এবি+ গ্রুপের ব্যক্তিরা হলেন বিশ্বগ্রহীতা। তবে রক্তরস | , platelets, cryoprecipitate, and fresh frozen plasma (FFP). FFP is quick-frozen to retain the labile clotting factors V and VIII, which are usually administered to patients who have a potentially fatal clotting problem caused by a condition such as advanced liver disease, overdose of anticoagulant, or disseminated intravascular coagulation (DIC). Units of packed red cells are made by removing as much of the plasma as possible from whole blood units. Clotting factors synthesized by modern recombinant methods are now in routine clinical use for hemophilia, as the risks of infection transmission that occur with pooled blood products are avoided. Red blood cell compatibility &#42;Blood group AB individuals have both A and B antigens on the surface of their RBCs, and their blood plasma does not contain any antibodies against either A or B antigen. Therefore, an individual with type AB blood can receive blood from any group (with AB being preferable), but cannot donate blood to any group other than AB. They are known as universal recipients. &#42;Blood group A individuals have the A
+৫ ডিসেম্বর - ভারতের অন্ধ্র প্রদেশের এলুরু শহরে একটি অজানা রোগের প্রাদুর্ভাব শুরু হয়, যাতে ৪৫০ এর অধিক লোক হাসপাতালে ভর্তি হন এবং একজন মারা যান। | Autoridades do estado de Andhra Pradesh, no sul da Índia, relacionam a morte de um homem na cidade de Eluru a uma doença ainda não identificada. Segundo informações do jornal local The Hindu, até esta segunda-feira (7), 315 outras pessoas já haviam sido hospitalizadas na mesma região com sintomas semelhantes – incluindo 46 crianças e 70 mulheres. De acordo com relatos de médicos, os pacientes apresentaram desmaios, tonturas, dores de cabeça e sintomas de epilepsia. Após testes, está descartada qualquer ligação entre as hospitalizações com o novo coronavírus, que causa a Covid-19. Parte dos pacientes já recebeu alta e a maioria dos infectados se encontra em condição estável de saúde. Originalmente, as principais hipóteses investigadas eram contaminações massivas pela água ou pela poluição do ar. No entanto, análises preliminares de amostras de sangue não detectaram infecções virais. “Descartamos a contaminação da água ou poluição do ar como causa depois que as autoridades visitaram as áreas onde as pessoas adoeceram”, disse o ministro da
 
-### test_query716 · negative_test_query716_00005 · PARTIAL
+### test_query39 · negative_test_query39_00001 · PARTIAL
 
-Windows 193948 / 576323 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15254 passage 6
+Windows 185730 / 814881 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 1868 passage 7
 
-O-negative universal donor and AB-positive universal recipient
+Indian claim, Chinese control and 1963 transition
 
 Evaluation | Training
 ---|---
-রা বিশ্বদাতা। এবি+ গ্রুপের ব্যক্তিরা হলেন বিশ্বগ্রহীতা। তবে রক্তরস সংগ্রহের সময় বিষয়টি সম্পূর্ণ বিপরীত। রক্তরস সংগ্রহের জন্য রক্তসংগ্রহকারী প্রতিষ্ঠানগুলো কেবলমাত্র এবি দাতাদের কাছ থেকেই অ্যাফেরেসিস প্রক্রিয়ায় রক্তরস সংগ্রহ করে থাকে কারণ তাদের রক্তরসে এমন কোন অ্যান্টিবডি থাকে না যা গ্রহীতার সাথে মিলবে না। কাজেই রক্তরস দানের ক্ষেত্রে এবি হল বিশ্বদাতা। শুধুমাত্র পুরুষ এবি রক্তরস দানের ক্ষেত্রে আলাদা | If a potential donor is found to have anti-D antibodies or any strong atypical blood group antibody by antibody screening in the blood bank, they would not be accepted as a donor (or in some blood banks the blood would be drawn but the product would need to be appropriately labeled); therefore, donor blood plasma issued by a blood bank can be selected to be free of D antibodies and free of other atypical antibodies, and such donor plasma issued from a blood bank would be suitable for a recipient who may be D positive or D negative, as long as blood plasma and the recipient are ABO compatible. Universal donors and universal recipients With regard to transfusions of packed red blood cells, individuals with type O Rh D negative blood are often called universal donors, and those with type AB Rh D positive blood are called universal recipients; however, these terms are only generally true with respect to possible reactions of the recipient&#x27;s anti-A and anti-B antibodies to transfused red blood cells, and also possible sensitization to Rh D antigens. One exception is individuals with
+যদিও এই অঞ্চলগুলি তাদের নিজ নিজ দাবিদারদের দ্বারা শাসিত হয়, ভারত বা পাকিস্তান কেউই আনুষ্ঠানিকভাবে অন্যের দাবিকৃত অঞ্চলগুলির যোগদানকে স্বীকৃতি দেয়নি। ভারত দাবি করে যে, ১৯৬৩ সালে ট্রান্স-কারাকোরাম ট্র্যাক্টে পাকিস্তান কর্তৃক চীনকে &quot;অর্পণ করা&quot; এলাকা সহ, এটি তার ভূখণ্ডের একটি অংশ, যেখানে পাকিস্তান আকসাই চিন এবং ট্রান্স-কারাকোরাম ট্র্যাক্ট ব্যতীত সমগ্র অঞ্চলকে দাবি করে। দুই দেশ এই ভূখণ্ড নিয়ে বেশ কয়েকটি ঘোষিত | The Trans-Karakoram Tract (, , ); also known as Shaksgam or the Shaksgam Tract, is an area of more than north of the Karakoram, including the Shaksgam valley and Raskam (Yarkand river valley). The tract is administered by the People&#x27;s Republic of China as a part of Kargilik County and Taxkorgan Tajik Autonomous County in the Kashgar Prefecture of Xinjiang Autonomous Region, but it was regarded by Pakistan as part of Kashmir until 1963. It is claimed by India as part of the state of Jammu and Kashmir.
 
-### test_query718 · negative_test_query718_00000 · PARTIAL
+### test_query39 · negative_test_query39_00001 · PARTIAL
 
-Windows 193967 / 1053876 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8254 passage 7
+Windows 185731 / 1488505 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4637 passage 3
 
-Classroom experiments spur interest and support practical learning
+First Kashmir war ends via UN ceasefire line
 
 Evaluation | Training
 ---|---
-একজন শিশু মাধ্যাকর্ষণকে বোঝার জন্য কিছু সাধারণ পরীক্ষা করতে পারে, যেথায় বিজ্ঞানীদের দল কয়েক বছর ধরে শৃঙ্খলাবদ্ধ অনুসন্ধানের মাধ্যমে ঘটনাটিকে আরও ভালোভাবে বুঝতে পারে। পরীক্ষা এবং অন্যোন্য হাতে-কলমে কার্যক্রম শ্রেণীকক্ষে শিক্ষার্থীদের বিজ্ঞান শিক্ষায় অতি গুরুত্বপূর্ণ। পরীক্ষা ফলাফলের মান বাড়ায় এবং একটি শিক্ষার্থীকে উক্ত বিষয়ে আরও নিয়জিত ও আগ্রহী করে; বিশেষ করে যখন এটি দীর্ঘ সময় ধরে ব্যবহৃত হয়। | La aplicación del enfoque investigativo se facilita mediante un procedimiento que tenga en cuenta la utilización de las tareas experimentales, en este artículo hacemos referencia al tratamiento teórico de las mismas, su relación con las formas del experimento químico docente y su tipología. Para clasificar las tareas experimentales consideramos como invariantes pedagógicas: objetivos, información, vías de solución, variables a controlar y objeto químico. En la enseñanza de las ciencias naturales el experimento docente desempeña un papel fundamental ya que, además de despertar el interés por el aprendizaje y de crear incentivos para la mejor asimilación del contenido, de permitir a los alumnos el trabajo colectivo y práctico como fuente de adquisición de los conocimientos, también contribuye a que ellos aprendan a ver en la práctica la confirmación de las teorías y postulados científicos. El estudio de los fenómenos en las condiciones propias del aula y de los laboratorios, separándose de la naturaleza circundante, constituye un arma valiosa del poderoso
+ীত সমগ্র অঞ্চলকে দাবি করে। দুই দেশ এই ভূখণ্ড নিয়ে বেশ কয়েকটি ঘোষিত যুদ্ধ করেছে। ১৯৪৭ সালের ভারত-পাকিস্তান যুদ্ধ আজকের রুক্ষ সীমানা প্রতিষ্ঠা করে, যেখানে পাকিস্তান প্রায় এক-তৃতীয়াংশ কাশ্মীর এবং ভারতের এক অর্ধেক অধিকার করে, জাতিসংঘ কর্তৃক প্রতিষ্ঠিত একটি বিভাজক নিয়ন্ত্রণ রেখা। ১৯৬৫ সালের ভারত-পাকিস্তান যুদ্ধের ফলে একটি অচলাবস্থা এবং জাতিসংঘ-আলোচনায় যুদ্ধবিরতি ঘটে। | After the partition of India, present-day India and Pakistan contested the princely state of Jammu and Kashmir – India because of the ruler&#x27;s accession to the country, and Pakistan by virtue of the state&#x27;s Muslim-majority population. The First Kashmir War in 1947 lasted more than a year until a ceasefire was arranged through UN mediation. Both sides agreed on a ceasefire line.
 
-### test_query718 · negative_test_query718_00000 · PARTIAL
+### test_query39 · negative_test_query39_00001 · PARTIAL
 
-Windows 193967 / 1053865 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8254 passage 0
+Windows 185731 / 451906 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4482 passage 0
 
-Direct student experimentation improves understanding and educational value
+Two Kashmir war dates and territorial proportions overlap
 
 Evaluation | Training
 ---|---
-একজন শিশু মাধ্যাকর্ষণকে বোঝার জন্য কিছু সাধারণ পরীক্ষা করতে পারে, যেথায় বিজ্ঞানীদের দল কয়েক বছর ধরে শৃঙ্খলাবদ্ধ অনুসন্ধানের মাধ্যমে ঘটনাটিকে আরও ভালোভাবে বুঝতে পারে। পরীক্ষা এবং অন্যোন্য হাতে-কলমে কার্যক্রম শ্রেণীকক্ষে শিক্ষার্থীদের বিজ্ঞান শিক্ষায় অতি গুরুত্বপূর্ণ। পরীক্ষা ফলাফলের মান বাড়ায় এবং একটি শিক্ষার্থীকে উক্ত বিষয়ে আরও নিয়জিত ও আগ্রহী করে; বিশেষ করে যখন এটি দীর্ঘ সময় ধরে ব্যবহৃত হয়। | , el control de las variables extrañas y la aleatorización del resto. Sin embargo, los experimentos adquieren características muy diferentes de acuerdo a cada ciencia. La tarea de un especialista en química difiere del experimento que pueda realizar un sociólogo, por ejemplo. El resultado de un experimento aporta validez a una teoría. Cada vez que el experimento es replicado por otros científicos y se obtienen los mismos resultados, dicha validez se incrementa. Cabe destacar que, si bien los experimentos resultan atractivos para muchas personas que tienen curiosidad y desean descubrir cosas nuevas, algunos de ellos sólo pueden ser realizados por expertos y en lugares apropiados. Ciertas sustancias pueden resultar peligrosas si son manipuladas por manos inexpertas. Fuera de esta salvedad, los educadores suelen resaltar que es bueno que los niños y los estudiantes experimenten con aquello que estudian para incrementar sus conocimientos. Al tener un acercamiento directo con el objeto de estudio, la formación resulta más completa y provechosa. Definiciones web
+ীত সমগ্র অঞ্চলকে দাবি করে। দুই দেশ এই ভূখণ্ড নিয়ে বেশ কয়েকটি ঘোষিত যুদ্ধ করেছে। ১৯৪৭ সালের ভারত-পাকিস্তান যুদ্ধ আজকের রুক্ষ সীমানা প্রতিষ্ঠা করে, যেখানে পাকিস্তান প্রায় এক-তৃতীয়াংশ কাশ্মীর এবং ভারতের এক অর্ধেক অধিকার করে, জাতিসংঘ কর্তৃক প্রতিষ্ঠিত একটি বিভাজক নিয়ন্ত্রণ রেখা। ১৯৬৫ সালের ভারত-পাকিস্তান যুদ্ধের ফলে একটি অচলাবস্থা এবং জাতিসংঘ-আলোচনায় যুদ্ধবিরতি ঘটে। | include Operation Black Thunderstorm and Operation Rah-e-Nijat. Kashmir conflict The Kashmir– the most northwesterly region of South Asia– is a primary territorial dispute that hindered the relations between India and Pakistan. Two nations have fought at least three large-scale conventional wars in successive years of 1947, 1965, and 1971. The conflict in 1971 witnessed Pakistan&#x27;s unconditional surrender and a treaty that subsequently led to the independence of Bangladesh. Other serious military engagements and skirmishes included the armed contacts in Siachen Glacier (1984) and Kargil (1999). Approximately 45.1% of the Kashmir region is controlled by India while claiming the entire state of Jammu and Kashmir, including most of Jammu, the Kashmir Valley, Ladakh, and the Siachen. The claim is contested by Pakistan, which approximately controls the 38.2% of the Kashmir region, known as the Azad Kashmir and Gilgit–Baltistan. India claims the Kashmir on the basis of the Instrument of Accession— a legal agreement with Kashmir&#x27;s leaders executed by Maharaja Hari Singh who
 
-### test_query718 · negative_test_query718_00000 · PARTIAL
+### test_query39 · negative_test_query39_00003 · PARTIAL
 
-Windows 193967 / 1053871 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8254 passage 4
+Windows 185737 / 711985 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 2695 passage 8
 
-Hands-on experiments lie at center of science learning
+K2 second-highest at 8611 meters in Karakoram
 
 Evaluation | Training
 ---|---
-একজন শিশু মাধ্যাকর্ষণকে বোঝার জন্য কিছু সাধারণ পরীক্ষা করতে পারে, যেথায় বিজ্ঞানীদের দল কয়েক বছর ধরে শৃঙ্খলাবদ্ধ অনুসন্ধানের মাধ্যমে ঘটনাটিকে আরও ভালোভাবে বুঝতে পারে। পরীক্ষা এবং অন্যোন্য হাতে-কলমে কার্যক্রম শ্রেণীকক্ষে শিক্ষার্থীদের বিজ্ঞান শিক্ষায় অতি গুরুত্বপূর্ণ। পরীক্ষা ফলাফলের মান বাড়ায় এবং একটি শিক্ষার্থীকে উক্ত বিষয়ে আরও নিয়জিত ও আগ্রহী করে; বিশেষ করে যখন এটি দীর্ঘ সময় ধরে ব্যবহৃত হয়। | Experimentos guiadas a equipamiento científico auténtico Potencial de impacto: medio Escala de tiempo: en marcha Las experiencias de laboratorio ofrecen oportunidades para que los estudiantes experimentan directamente con el mundo material, o los datos de la misma, utilizando las herramientas, equipos de recolección de datos, modelos y teorías de la ciencia. Esa fue la conclusión de un informe de la Academia Nacional de Ciencias de EE.UU., se hizo eco de una declaración del Consejo Británico de Ciencia y Tecnología que &quot;el trabajo de laboratorio práctico es la esencia de la ciencia y debe estar en el centro de aprendizaje de la ciencia.&quot; Sin embargo, el valor del trabajo en el laboratorio de la escuela también ha sido criticada, ya que la experiencia de dirigir un experimento en un laboratorio de la escuela puede destacar aspectos prácticos y aprendizaje profundo abandono.
+ে বিশ্বের দ্বিতীয় এবং তৃতীয় দীর্ঘতম হিমবাহ হিসাবে স্থান পেয়েছে। কারাকোরামে K2 সহ চারটি আট-হাজার পর্বত শৃঙ্গ রয়েছে, যা বিশ্বের দ্বিতীয় সর্বোচ্চ চূড়া ৮,৬১১ মিটার (২৮,২৫১ ফুট)। | K2 (Urdu: ‎ ), also known as Mount Godwin-Austen or Chhogori (Balti and Urdu: ‎ ), is the second highest mountain in the world, after Mount Everest, at 8611 m above sea level. It is located on the China-Pakistan border between Baltistan, in the Gilgit-Baltistan region of northern Pakistan, and the Taxkorgan Tajik Autonomous County of Xinjiang, China. K2 is the highest point of the Karakoram range and the highest point in both Pakistan and Xinjiang.
 
-### test_query718 · negative_test_query718_00000 · PARTIAL
+### test_query39 · negative_test_query39_00003 · PARTIAL
 
-Windows 193967 / 874030 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_msc.jsonl` line 1531 passage 0
+Windows 185737 / 434688 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 2951 passage 5
 
-Hands-on science experiments engage children and aid learning
+Karakoram has four eight-thousanders including second-ranked K2
 
 Evaluation | Training
 ---|---
-একজন শিশু মাধ্যাকর্ষণকে বোঝার জন্য কিছু সাধারণ পরীক্ষা করতে পারে, যেথায় বিজ্ঞানীদের দল কয়েক বছর ধরে শৃঙ্খলাবদ্ধ অনুসন্ধানের মাধ্যমে ঘটনাটিকে আরও ভালোভাবে বুঝতে পারে। পরীক্ষা এবং অন্যোন্য হাতে-কলমে কার্যক্রম শ্রেণীকক্ষে শিক্ষার্থীদের বিজ্ঞান শিক্ষায় অতি গুরুত্বপূর্ণ। পরীক্ষা ফলাফলের মান বাড়ায় এবং একটি শিক্ষার্থীকে উক্ত বিষয়ে আরও নিয়জিত ও আগ্রহী করে; বিশেষ করে যখন এটি দীর্ঘ সময় ধরে ব্যবহৃত হয়। | Speaker 1: 7th grade science. I get to do fun experiments for the kids. they learn better when they are engaged with stuff like that versus just books. Speaker 2: Oh, I can imagine. They love that hands-on stuff.
+ে বিশ্বের দ্বিতীয় এবং তৃতীয় দীর্ঘতম হিমবাহ হিসাবে স্থান পেয়েছে। কারাকোরামে K2 সহ চারটি আট-হাজার পর্বত শৃঙ্গ রয়েছে, যা বিশ্বের দ্বিতীয় সর্বোচ্চ চূড়া ৮,৬১১ মিটার (২৮,২৫১ ফুট)। | The Karakoram, or Karakorum is a large mountain range spanning the borders of Pakistan, India, and China, with the northwest extremity of the range extending to Afghanistan and Tajikistan. It is located in the regions of Gilgit–Baltistan (Pakistan), Ladakh (India), and southern Xinjiang (China), and reaches the Wakhan Corridor (Afghanistan). A part of the complex of ranges from the Hindu Kush to the Himalayan Range, it is one of the Greater Ranges of Asia. The Karakoram is home to the four most closely located peaks over 8000m in height on earth: K2, the second highest peak in the world at 8611 m , Gasherbrum I, Broad Peak and Gasherbrum II.
 
-### test_query718 · negative_test_query718_00001 · PARTIAL
+### test_query39 · negative_test_query39_00003 · PARTIAL
 
-Windows 193969 / 1053864 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8254 passage 0
+Windows 185737 / 776063 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 10921 passage 7
 
-Experiments manipulate relevant variables and control extraneous ones
+K2 height and neighboring three eight-thousanders match
 
 Evaluation | Training
 ---|---
-পরীক্ষায় সাধারণত নিয়ন্ত্রণাবলি থাকে, যা একমাত্র স্বাধীন চলক বাদে অন্যান্য চলকের প্রভাব হ্রাস করার জন্য তৈরি করা হয়। এটি সচরাচর নিয়ন্ত্রিত পরিমাপ এবং অন্যান্য পরিমাপের মধ্যে তুলনার মাধ্যমে ফলাফলের নির্ভরযোগ্যতা বাড়িয়ে দেয়। বৈজ্ঞানিক নিয়ন্ত্রণাবলি বৈজ্ঞানিক পদ্ধতির অংশ। আদর্শভাবে, একটি পরীক্ষায় সকল চলক নিয়ন্ত্রিত থাকে (নিয়ন্ত্রিত পরিমাপের মাধ্যমে দায়ী) এবং কোন চলকই অনিয়ন্ত্রিত থাকে না। এ | - m. Prueba o examen práctico que se realiza para probar la eficacia de una cosa o examinar sus propiedades: en clase hicimos un experimento de química. - Acción o efecto de experimentar - Procedimiento mediante el cual se trata de refutar una hipótesis o de explorar algo. Del latín experimentum, experimento es la acción y efecto de experimentar (realizar acciones destinadas a descubrir o comprobar ciertos fenómenos). El procedimiento es muy habitual en el marco de la labor científica para tratar de ratificar una hipótesis. La realización de un experimento implica la manipulación de distintas variables que, según presume el científico, constituyen la causa del fenómeno que se pretende confirmar. Gracias a los experimentos, las teorías suelen encontrar sustento fáctico y explicaciones causales. La base de un experimento está en la manipulación de las variables que se consideran relevantes, el control de las variables extrañas y la aleatorización del resto. Sin embargo, los experimentos adquieren características muy diferentes de acuerdo a cada ciencia. La tarea
+ে বিশ্বের দ্বিতীয় এবং তৃতীয় দীর্ঘতম হিমবাহ হিসাবে স্থান পেয়েছে। কারাকোরামে K2 সহ চারটি আট-হাজার পর্বত শৃঙ্গ রয়েছে, যা বিশ্বের দ্বিতীয় সর্বোচ্চ চূড়া ৮,৬১১ মিটার (২৮,২৫১ ফুট)। | The Baltoro Glacier (Urdu: ‎ ), at 63 km in length, is one of the longest glaciers outside the polar regions. It is located in the Gilgit-Baltistan region (the northernmost political entity of Pakistan). It runs through part of the Karakoram mountain range. The Baltoro Muztagh lies to the south and east of the glacier, while the Masherbrum Mountains lie to the south. At 8,611 m (28,251 ft), K2 is the highest mountain in the region, and three others within 20 km top 8,000 m.
 
-### test_query718 · negative_test_query718_00001 · PARTIAL
+### test_query390 · negative_test_query390_00000 · PARTIAL
 
-Windows 193969 / 1010525 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 5107 passage 12
+Windows 189940 / 576098 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15235 passage 8
 
-Control comparisons isolate effects of manipulated variables
+Tropical hot humid summer, mild winter and monsoon
 
 Evaluation | Training
 ---|---
-পরীক্ষায় সাধারণত নিয়ন্ত্রণাবলি থাকে, যা একমাত্র স্বাধীন চলক বাদে অন্যান্য চলকের প্রভাব হ্রাস করার জন্য তৈরি করা হয়। এটি সচরাচর নিয়ন্ত্রিত পরিমাপ এবং অন্যান্য পরিমাপের মধ্যে তুলনার মাধ্যমে ফলাফলের নির্ভরযোগ্যতা বাড়িয়ে দেয়। বৈজ্ঞানিক নিয়ন্ত্রণাবলি বৈজ্ঞানিক পদ্ধতির অংশ। আদর্শভাবে, একটি পরীক্ষায় সকল চলক নিয়ন্ত্রিত থাকে (নিয়ন্ত্রিত পরিমাপের মাধ্যমে দায়ী) এবং কোন চলকই অনিয়ন্ত্রিত থাকে না। এ | rzeprowadzeniem eksperymentów. Porównanie to pozwala stwierdzić, czy i w jakim stopniu różnice występujące między grupą eksperymentalną a kontrolną zostały spowodowane właśnie przez eksperyment, tzn. ściślej mówiąc, są następstwem działania zmiennej lub zmiennych modyfikowanych w czasie eksperymentu. Zasadniczą sprawą w omawianym rodzaju eksperymentu jest objęcie kontrolą istotnych zmiennych
+ক্রান্তীয় মণ্ডলে অবস্থিত হওয়ায় এই অঞ্চলের আবহাওয়া গরমকালে উষ্ম ও আর্দ্র ,শীতকালে শুষ্ক।গরমকালে গড় তাপমাত্রা থাকে ৪০ ডিগ্রী সেলসিয়াস।শীতকালে গড় তাপমাত্রা থাকে ৮ ডিগ্রী সেলসিয়াস।বরষাকালে বঙ্গোপসাগর থেকে জলীয় বাষ্প সংগ্রহ করে মেঘ বৃষ্টি ঘটায়। | morning Keokaradang (6830453822).jpg&#124;thumb&#124;Keokradong, one of the highest peaks in Bangladesh File:Cox&#x27;s Bazar boats.jpg&#124;Boats on the Cox&#x27;s Bazar Beach, the longest natural beach in the world File:Lawachara National Park03.jpg&#124;Lawachara National Park, a subtropical rainforest in Sylhet Division File:Madhupur shal forest.JPG&#124;Sal forests in Gazipur District Climate Straddling the Tropic of Cancer, Bangladesh&#x27;s climate is tropical with a mild winter from October to March, and a hot, humid summer from March to June. The country has never recorded an air temperature below 0 °C, with a record low of 1.1 °C in the north west city of Dinajpur on 3 February 1905. A warm and humid monsoon season lasts from June to October and supplies most of the country&#x27;s rainfall. Natural calamities, such as floods, tropical cyclones, tornadoes, and tidal bores occur almost every year, combined with the effects of deforestation, soil degradation and erosion. The cyclones of 1970 and 1991 were particularly devastating. A cyclone that struck Bangladesh in 1991 killed some 140,000 people. In
 
-### test_query718 · negative_test_query718_00002 · PARTIAL
+### test_query390 · negative_test_query390_00006 · PARTIAL
 
-Windows 193971 / 1053864 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8254 passage 0
+Windows 189947 / 1489344 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4740 passage 1
 
-Experiments can corroborate or refute scientific hypotheses
+Bankim wrote Durgeshnandini and held two deputy offices
 
 Evaluation | Training
 ---|---
-বৈজ্ঞানিক পদ্ধতিতে, পরীক্ষা একটি গবেষণামূলক প্রক্রিয়া যা প্রতিযোগী আদর্শ বা ধারণাগুলোর মধ্যে নিষ্পত্তি করে। এছাড়া গবেষকরা পরীক্ষার ব্যবহার করে বিদ্যমান তত্ত্ব বা নতুন ধারণাকে যাচাইয়ের মাধ্যমে সমর্থন করে বা ভুল প্রমাণিত করে। | - m. Prueba o examen práctico que se realiza para probar la eficacia de una cosa o examinar sus propiedades: en clase hicimos un experimento de química. - Acción o efecto de experimentar - Procedimiento mediante el cual se trata de refutar una hipótesis o de explorar algo. Del latín experimentum, experimento es la acción y efecto de experimentar (realizar acciones destinadas a descubrir o comprobar ciertos fenómenos). El procedimiento es muy habitual en el marco de la labor científica para tratar de ratificar una hipótesis. La realización de un experimento implica la manipulación de distintas variables que, según presume el científico, constituyen la causa del fenómeno que se pretende confirmar. Gracias a los experimentos, las teorías suelen encontrar sustento fáctico y explicaciones causales. La base de un experimento está en la manipulación de las variables que se consideran relevantes, el control de las variables extrañas y la aleatorización del resto. Sin embargo, los experimentos adquieren características muy diferentes de acuerdo a cada ciencia. La tarea
+উনিশ শতকের নবজাগরনের অন্যতম রূপকার এবং বাংলা সাহিত্যে উপন্যাস স্বরূপটি যার হাতে প্রথম জনপ্রিয় রূপ পায়, তিনি বঙ্কিমচন্দ্র চট্টোপাধ্যায়। তার জন্মও ১৮৩৮ খ্রিষ্টাব্দের ২৬শে জুন এই নৈহাটি শহরে। উনি ওনার বাবার মত সরকারী চাকরি করতেন। ডেপুটি ম্যাজিস্ট্রেট ও ডেপুটি কালেক্টর পদে নিযুক্ত ছিলেন দীর্ঘদিন। ওনার লেখা বিখ্যাত উপন্যাসগুলি হল- রাজসিংহ, দুর্গেশনন্দিনী, বিষবৃক্ষ, ইন্দিরা। এছাড়াও কমলাকান্তের মতো চরিত্রও | Kapalkundala () is a Bengali romance novel by Indian writer Bankim Chandra Chattopadhyay. Published in 1866, it is a story of a forest-dwelling girl named Kapalkundala, who fell in love with and married Nabakumar, a young gentleman from Saptagram, but eventually found that she is unable to adjust herself with the city life. Following the success of Chattopadhyay&#x27;s first novel Durgeshnandini, he decided to write about a girl who is brought up in a remote forest by a Kapalika (Tantrik sage) and never saw anyone but her foster-father. The story is set in Dariapur, Contai in modern-day Purba Medinipur district, Paschimbanga (West Bengal) where Chattopadhyay served as a Deputy Magistrate and Deputy Collector.
 
-### test_query718 · negative_test_query718_00002 · PARTIAL
+### test_query391 · negative_test_query391_00002 · PARTIAL
 
-Windows 193971 / 1053867 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8254 passage 2
+Windows 189953 / 534938 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12494 passage 15
 
-Experiments verify hypotheses with observed facts
+Mediterranean rain shadow, 395 mm and 58% humidity
 
 Evaluation | Training
 ---|---
-বৈজ্ঞানিক পদ্ধতিতে, পরীক্ষা একটি গবেষণামূলক প্রক্রিয়া যা প্রতিযোগী আদর্শ বা ধারণাগুলোর মধ্যে নিষ্পত্তি করে। এছাড়া গবেষকরা পরীক্ষার ব্যবহার করে বিদ্যমান তত্ত্ব বা নতুন ধারণাকে যাচাইয়ের মাধ্যমে সমর্থন করে বা ভুল প্রমাণিত করে। | b) Hipótesis. Ensayo de explicación de los fenómenos que investigamos, es un intento previo de solución de los problemas a que nos enfrentamos. Tiene como función primordial orientar la investigación. Sin embargo, au siendo errónea puede ser algunas veces muy productiva. Varios de estos ejemplos se encuentran en la historia de la ciencia. c) Experimentación. Es la detenida y meticulosa observación de fenómenos producidos intencionalmente y en forma repetida por el observador, ya sea en el laboratorio o al aire libre. La experimentación permite precisar variaciones en los factores involucrados en el determinismo de los fenómenos que se estudian, además permite obtener nuevos datos significativos y permite verificar las hipótesis con los hechos observados durante los experimentos. Sin la experimentación es imposible comprobar las hipótesis científicas y también es imposible la formulación de leyes y principios científicos verdaderos y de carácter general. 2. EL METODO DE LA CRIMINALISTICA APLICADA. La Criminalística, en cuanto a técnica o ciencia aplicada,
+আলেপ্পোর জলবায়ু প্রধানত উষ্ণ। ভূমধ্যসাগরের তীড় ঘেষে অবস্থিত আলাভিত ও আমানুস পর্বত আলেপ্পোকে ভূমধ্যসাগরীয় জলবায়ু হতে প্রতিহত করে। আলেপ্পোর গড় তাপমাত্রা ১৮ থেকে ২০ ডিগ্রী সেলসিয়াস। গড় বৃষ্টিপাত ৩৯৫ মিমি। ৮০ শতাংশ বৃষ্টিপাত অক্টোবর থেকে মার্চ মাসের মধ্যে হয়ে থাকে। তুষারপাত খুব কম হয়। গড় আদ্রতা ৫৮%। | nus, largely block the effects of the Mediterranean on climate (rain shadow effect). The average temperature is 18 to. The average precipitation is 395 mm. 80% of precipitation occurs between October and March. Snow is rare. Average humidity is 58%. Demographics History According to the Aleppine historian Sheikh Kamel Al-Ghazzi (1853–1933), the population of Aleppo was around 400,000 before the disastrous earthquake of 1822. Followed by cholera and plague attacks in 1823 and 1827 respectively, the population of the city declined to 110,000 by the end of the 19th century. In 1901, the total population of Aleppo was 108,143 of which Muslims were 76,329 (70.58%), Christians – mostly Catholics – 24,508 (22.66%) and Jews 7,306 (6.76%). Aleppo&#x27;s large Christian population swelled with the influx of Armenian and Assyrian-Syriac Christian refugees during the early 20th-century and after the Armenian Genocide and Assyrian Genocide of 1915. After the arrival of the first groups of Armenian refugees (1915–1922) the population of Aleppo in 1922 counted 156,748 of which Muslims
 
-### test_query718 · negative_test_query718_00003 · PARTIAL
+### test_query391 · negative_test_query391_00004 · PARTIAL
 
-Windows 193972 / 1053864 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8254 passage 0
+Windows 189955 / 1450787 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 36 passage 11
 
-Experiments are used to explore or test hypotheses
+Aleppo is Syria&#x27;s largest city
 
 Evaluation | Training
 ---|---
-একটি পরীক্ষা সাধারণত একটি ধারণাকে যাচাই করে। ধারণা হল একটি নির্দিষ্ট প্রক্রিয়া বা ঘটনার কার্যপদ্ধতির প্রত্যাশিত রূপ। যাহোক, একটি পরীক্ষার উদ্দেশ্য &quot;কি হবে যদি&quot; প্রশ্নের উত্তর দেওয়া হতে পারে। এ ধরনের পরীক্ষায় ফলাফল সম্পর্কে নির্দিষ্ট কোন প্রত্যাশা থাকে না বা আগের কোন ফলাফলকে নিশ্চিত করতে হয় না। যদি একটি পরীক্ষা সতর্কতার সাথে পরিচালিত হয়, তাহলে ফলাফল সাধারণত ধারণাকে সমর্থন বা খণ্ডন করে। কিছু কিছু | - m. Prueba o examen práctico que se realiza para probar la eficacia de una cosa o examinar sus propiedades: en clase hicimos un experimento de química. - Acción o efecto de experimentar - Procedimiento mediante el cual se trata de refutar una hipótesis o de explorar algo. Del latín experimentum, experimento es la acción y efecto de experimentar (realizar acciones destinadas a descubrir o comprobar ciertos fenómenos). El procedimiento es muy habitual en el marco de la labor científica para tratar de ratificar una hipótesis. La realización de un experimento implica la manipulación de distintas variables que, según presume el científico, constituyen la causa del fenómeno que se pretende confirmar. Gracias a los experimentos, las teorías suelen encontrar sustento fáctico y explicaciones causales. La base de un experimento está en la manipulación de las variables que se consideran relevantes, el control de las variables extrañas y la aleatorización del resto. Sin embargo, los experimentos adquieren características muy diferentes de acuerdo a cada ciencia. La tarea
+আলেপ্পো সিরিয়ার সবচেয়ে বড় নগর। এর অর্থনীতি তৈরি পোশাক, রাসায়নিক পণ্য, ওষুধ শিল্প, কৃষিজাত পণ্য প্রক্রিয়া, ইলেকট্রনিক যন্ত্রাংশ, পানীয়, প্রকৌশল এবং পর্যটনের উপর নির্ভরশীল। আলেপ্পো দেশটির প্রধান উৎপাদন কেন্দ্র। এখানে দেশের উৎপাদিত পণ্যের ৫০ শতাংশের বেশি উৎপাদিত হয় এবং দেশটির মোট রপ্তানির ৫০% এরও বেশি আলেপ্পোর অবদান। | Aleppo ( ; , ALA-LC: , ) is a city in Syria, which serves as the capital of the Aleppo Governorate, the most populous governorate of Syria. With an estimated population of 2,098,000 residents it is Syria&#x27;s largest city and also one of the largest cities in the Levant region.
 
-### test_query718 · negative_test_query718_00003 · PARTIAL
+### test_query393 · negative_test_query393_00000 · PARTIAL
 
-Windows 193973 / 1053864 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8254 passage 0
+Windows 189969 / 720223 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 3677 passage 7
 
-Experiments test hypotheses and control extraneous factors
+Physical description, synonyms and historical industrial uses
 
 Evaluation | Training
 ---|---
-ালিত হয়, তাহলে ফলাফল সাধারণত ধারণাকে সমর্থন বা খণ্ডন করে। কিছু কিছু বিজ্ঞানের দর্শনের মতে, পরীক্ষা কখনো একটি ধারণাকে প্রমাণিত করতে পারবে না, এটি কেবল সমর্থন বাড়াতে পারে। অন্যদিকে, একটি পরীক্ষা অভ্যুদাহরণের মাধ্যমে কোনো তত্ত্ব বা ধারণাকে ভুল প্রমাণিত করতে পারে। একটি পরীক্ষায় অবশ্যই সম্ভাব্য বিভ্রান্তিকর কারণগুলিকে নিয়ন্ত্রণ করতে হবে- কোনো কারণ যা পরীক্ষার যথার্থতা বা পুনরাবৃত্ত ক্ষমতা অথবা ফলাফল | - m. Prueba o examen práctico que se realiza para probar la eficacia de una cosa o examinar sus propiedades: en clase hicimos un experimento de química. - Acción o efecto de experimentar - Procedimiento mediante el cual se trata de refutar una hipótesis o de explorar algo. Del latín experimentum, experimento es la acción y efecto de experimentar (realizar acciones destinadas a descubrir o comprobar ciertos fenómenos). El procedimiento es muy habitual en el marco de la labor científica para tratar de ratificar una hipótesis. La realización de un experimento implica la manipulación de distintas variables que, según presume el científico, constituyen la causa del fenómeno que se pretende confirmar. Gracias a los experimentos, las teorías suelen encontrar sustento fáctico y explicaciones causales. La base de un experimento está en la manipulación de las variables que se consideran relevantes, el control de las variables extrañas y la aleatorización del resto. Sin embargo, los experimentos adquieren características muy diferentes de acuerdo a cada ciencia. La tarea
+নাইট্রোগ্লিসারিন (NG) হলো নাইট্রেটিং গ্লিসারল সমৃদ্ধ একটি ভারী, বর্ণহীন, এবং তৈলাক্ত বিস্ফোরক পদার্থ। এটি ট্রাইনাইট্রোগ্লিসারিন, ১,২,৩-ট্রাইনাইট্রোক্সিপ্রোপেন এবং গ্লিসারিল ট্রাইনাইট্রেট ইত্যাদি নামেও পরিচিত। ১৮৬০-এর দশক থেকে এটি বিস্ফোরক উৎপাদনের জন্য কনস্ট্রাকশন এবং ডিমোলিশন শিল্পকারখানায় একটি কার্যকরী পদার্থ হিসেবে ব্যবহৃত হয়ে আসছে। একই সাথে ১৮৮০’র দশক থেকে এটি সশস্ত্র বাহিনীতেও বিস্ফোরক তৈরিতে ও | Nitroglycerin (NG), also known as nitroglycerine, trinitroglycerin (TNG), trinitroglycerine, nitro, glyceryl trinitrate (GTN), or 1,2,3-trinitroxypropane, is a heavy, colorless, oily, explosive liquid most commonly produced by nitrating glycerol with white fuming nitric acid under conditions appropriate to the formation of the nitric acid ester. Chemically, the substance is an organic nitrate compound rather than a nitro compound, yet the traditional name is often retained. Invented in 1847, nitroglycerin has been used as an active ingredient in the manufacture of explosives, mostly dynamite, and as such it is employed in the construction, demolition, and mining industries. Since the 1880s, it has been used by the military as an active ingredient, and a gelatinizer for nitrocellulose, in some solid propellants, such as cordite and ballistite.
 
-### test_query718 · negative_test_query718_00003 · PARTIAL
+### test_query393 · negative_test_query393_00000 · PARTIAL
 
-Windows 193972 / 1020136 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 5741 passage 5
+Windows 189970 / 720223 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 3677 passage 7
 
-Experiments can support or falsify a theory
+Military use since 1880s and glyceryl trinitrate name
 
 Evaluation | Training
 ---|---
-একটি পরীক্ষা সাধারণত একটি ধারণাকে যাচাই করে। ধারণা হল একটি নির্দিষ্ট প্রক্রিয়া বা ঘটনার কার্যপদ্ধতির প্রত্যাশিত রূপ। যাহোক, একটি পরীক্ষার উদ্দেশ্য &quot;কি হবে যদি&quot; প্রশ্নের উত্তর দেওয়া হতে পারে। এ ধরনের পরীক্ষায় ফলাফল সম্পর্কে নির্দিষ্ট কোন প্রত্যাশা থাকে না বা আগের কোন ফলাফলকে নিশ্চিত করতে হয় না। যদি একটি পরীক্ষা সতর্কতার সাথে পরিচালিত হয়, তাহলে ফলাফল সাধারণত ধারণাকে সমর্থন বা খণ্ডন করে। কিছু কিছু | Eksperyment Eksperyment (łac. experimentum - doświadczenie, badanie) – w naukach przyrodniczych i społecznych zbiór działań wzbudzających w obiektach materialnych określone reakcje i zjawiska w warunkach pozwalających kontrolować wszelkie istotne czynniki, które poddaje się dokładnej obserwacji. Spis treści Cele i efekty eksperymentów[edytuj &#124; edytuj kod] Eksperymenty wykonuje się w celu potwierdzenia lub sfalsyfikowania określonej teorii. Teoria z jednej strony określa ściśle warunki eksperymentu a z drugiej nadaje sens poczynionej w wyniku eksperymentu obserwacji i w ogóle decyduje, co w danym eksperymencie jest właściwą obserwacją, a co tylko nieistotnym jego zakłóceniem. Jak twierdził Immanuel Kant eksperyment jest swojego rodzaju pytaniem jakie teoria zadaje naturze. Nauki przyrodnicze rozwijają się głównie poprzez świadome eksperymenty, spora część wiedzy tych nauk pochodzi też z bezpośrednich obserwacji zjawisk zachodzących naturalnie. Dotyczy to zwłaszcza nauk biologicznych i medycznych i w mniejszym stopniu fizyki i chemii. Techniki
+ে। একই সাথে ১৮৮০’র দশক থেকে এটি সশস্ত্র বাহিনীতেও বিস্ফোরক তৈরিতে ও কিছু কঠিন প্রপেলান্ট যেমন, করডাইট ও ব্যালিসটাইট-এ নাইট্রোসেলুলোজের গ্যালানটিনাইজার হিসেবে ব্যবহৃত হয়ে আসছে। চিকিৎসাশাস্ত্রে হৃদপিণ্ডের বিভিন্ন সুরক্ষায়, যেমন এনজাইনা এবং ক্রনিক হার্ট ফেইলুর-এর ক্ষেত্রেও এর ব্যবহার আছে। ফার্মাকোলজিতে নাইট্রোগ্লিসারিন গ্লিসারিল ট্রাইনাইট্রেট নামে পরিচিত। | Nitroglycerin (NG), also known as nitroglycerine, trinitroglycerin (TNG), trinitroglycerine, nitro, glyceryl trinitrate (GTN), or 1,2,3-trinitroxypropane, is a heavy, colorless, oily, explosive liquid most commonly produced by nitrating glycerol with white fuming nitric acid under conditions appropriate to the formation of the nitric acid ester. Chemically, the substance is an organic nitrate compound rather than a nitro compound, yet the traditional name is often retained. Invented in 1847, nitroglycerin has been used as an active ingredient in the manufacture of explosives, mostly dynamite, and as such it is employed in the construction, demolition, and mining industries. Since the 1880s, it has been used by the military as an active ingredient, and a gelatinizer for nitrocellulose, in some solid propellants, such as cordite and ballistite.
 
-### test_query718 · negative_test_query718_00003 · PARTIAL
+### test_query393 · negative_test_query393_00002 · PARTIAL
 
-Windows 193973 / 534985 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12502 passage 3
+Windows 189973 / 486779 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 4713 passage 0
 
-Counterexamples falsify theories that experiments cannot prove
+Alfred&#x27;s brother Emil died in 1864 Heleneborg explosion
 
 Evaluation | Training
 ---|---
-ালিত হয়, তাহলে ফলাফল সাধারণত ধারণাকে সমর্থন বা খণ্ডন করে। কিছু কিছু বিজ্ঞানের দর্শনের মতে, পরীক্ষা কখনো একটি ধারণাকে প্রমাণিত করতে পারবে না, এটি কেবল সমর্থন বাড়াতে পারে। অন্যদিকে, একটি পরীক্ষা অভ্যুদাহরণের মাধ্যমে কোনো তত্ত্ব বা ধারণাকে ভুল প্রমাণিত করতে পারে। একটি পরীক্ষায় অবশ্যই সম্ভাব্য বিভ্রান্তিকর কারণগুলিকে নিয়ন্ত্রণ করতে হবে- কোনো কারণ যা পরীক্ষার যথার্থতা বা পুনরাবৃত্ত ক্ষমতা অথবা ফলাফল | th the greatest number of distinct proofs. Relation with scientific theories Theorems in mathematics and theories in science are fundamentally different in their epistemology. A scientific theory cannot be proved; its key attribute is that it is falsifiable, that is, it makes predictions about the natural world that are testable by experiments. Any disagreement between prediction and experiment demonstrates the incorrectness of the scientific theory, or at least limits its accuracy or domain of validity. Mathematical theorems, on the other hand, are purely abstract formal statements: the proof of a theorem cannot involve experiments or other empirical evidence in the same way such evidence is used to
+সোবেরোর একজন ফেলো ছাত্র ছিলেন আলফ্রেড নোবেল, যিনি ফর্মুলাটি তার বাড়ি সুইডেনে নিয়ে যান এবং এই বিপজ্জনক পদার্থটিকে কীভাবে নাড়াচাড়া করতে হবে সেই পরীক্ষা করতে থাকেন। ১৮৬৪ সালে হেলেনবোর্গের একটি পারিবারিক অস্ত্র কারখানায় এক নাইট্রোগ্লিসারিন বিস্ফোরণে তার ছোটো ভাই এমিলসহ এবং বেশ কয়েকজন শ্রমিক মারা যান। এক বছর পরে নোবেল আলফ্রেড নোবেল এন্ড কোম্পানির গোঁড়াপত্তন করেন। এ ফ্যাক্টরিতে তিনি নাইট্রোগ্লিসারিন ও | Emil Oskar Nobel (; ; also Oscar; 1843 – 3 September 1864) was a member of the Nobel family, the youngest son of Immanuel Nobel, and of his wife Caroline Andrietta Ahlsell. He was the brother of Robert Nobel, Ludvig Nobel and Alfred Nobel. He was the only one of the Nobel family to go to college, going to the Swedish University of Uppsala. Emil died on September 3, 1864, the victim of an explosion while experimenting with nitroglycerine in his father&#x27;s factory in Heleneborg, Stockholm. His brother Alfred later managed to stabilize dynamite with a diatomaceous earth called kieselguhr. Alfred was not in the factory at the time of Emil’s death.
 
-### test_query718 · negative_test_query718_00006 · PARTIAL
+### test_query393 · negative_test_query393_00002 · PARTIAL
 
-Windows 193978 / 864034 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 4201 passage 16
+Windows 189974 / 1511986 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 7746 passage 8
 
-Ibn al-Haytham pioneered empirical method through optics experiments
+Nobel&#x27;s explosive transport was especially dangerous
 
 Evaluation | Training
 ---|---
-বর্তমান ধারণা অনুযায়ী প্রথমবার পরীক্ষার সুশৃঙ্খল ব্যবহারের মধ্যে আরব গণিতজ্ঞ এবং পণ্ডিত ইবনে আল-হাইসামের কাজ প্রকাশিত পায়। তিনি আলোক বিজ্ঞানে পরীক্ষা পরিচালিত করেন- স্ব-নিবিড়তা, পরীক্ষার দৃশ্যমান ফলাফলের উপর নির্ভরতা এবং পূর্বের ফলাফলের পরিপ্রেক্ষিতে একটি সমালোচনামূলক দৃষ্টিভঙ্গির মতো উপাদানের দ্বারা পরীক্ষা নিয়ন্ত্রণের মাধ্যমে টলেমির দৃষ্টিসম্পর্কীয় এবং গাণিতিক সমস্যার কাজগুলিতয়ে ফিরে | Muslim scientists contributed to advances in the sciences. They placed far greater emphasis on experiment than had the Greeks. This led to an early scientific method being developed in the Muslim world, where progress in methodology was made, beginning with the experiments of Ibn al-Haytham (Alhazen) on optics from circa 1000, in his Book of Optics. The most important development of the scientific method was the use of experiments to distinguish between competing scientific theories set within a generally empirical orientation, which began among Muslim scientists. Ibn al-Haytham is also regarded as the father of optics, especially for his empirical proof of the intromission theory of light. Some have also described Ibn al-Haytham as the &quot;first scientist.&quot; al-Khwarzimi&#x27;s invented the log base systems that are being used today, he also contributed theorems in trigonometry as well as limits. Recent studies show that it is very likely that the Medieval Muslim artists were aware of advanced decagonal quasicrystal geometry (discovered half a millennium later in the 1970s and 1980s in the
+কোম্পানির গোঁড়াপত্তন করেন। এ ফ্যাক্টরিতে তিনি নাইট্রোগ্লিসারিন ও গানপাউডারের তরল মিশ্রণ তৈরি উৎপাদন করতেন যার নাম তিনি দেন “ব্লাসটিং ওয়েল” বা বিষ্ফোরক তেল। এটা পরিবহন করা ছিলো খুবই ঝুকিপূর্ণ। এমনকি ক্রুমেলের এই কারাখানাটিও দুই বার মারাত্নক ভাবে ক্ষতিগ্রস্ত হয়েছিলো। | Nobel wanted to produce nitroglycerine on several sites in Europe because the transportation of explosives was very dangerous due to its well-known sensitivity to shocks.
 
-### test_query718 · negative_test_query718_00007 · PARTIAL
+### test_query394 · negative_test_query394_00003 · PARTIAL
 
-Windows 193981 / 1301075 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 7825 passage 6
+Windows 189988 / 791251 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 13107 passage 7
 
-Careful impartial judgment weighs evidence without favoritism
+Coastal circuit, Tasmania&#x27;s Hobart and Launceston links
 
 Evaluation | Training
 ---|---
-র্তনীয়, স্পষ্ট এবং সন্দেহের বিষয়বস্তু নয়। যার পরে আমাদের তদন্ত ও যুক্তি আহরণ করা উচিত, ধীরে ধীরে ও সুশৃঙ্খলভাবে, পূর্ব ধারণাকে পর্যালোচনা এবং সাবধানতার মাধ্যমে পরিনামে পৌঁছাতে হবে, আমাদের উদ্দেশ্য হল আমরা বিষয়বস্তুটি তদন্ত করবো এবং পর্যালোচনা করে ন্যায়বিচার প্রতিষ্ঠা করবো, কুসংস্কারকে অমান্য করে, আমাদের সকল বিবেচনার এবং সমালোচনার যত্ন নিয়ে আমরা সেই সত্যটি খুজব এবং মতামত দ্বারা প্রভাবিত হবো না। আমরা | , pero está en el camino y en el esfuerzo la recompensa. Dentro de este apartado se incluye el juicio imparcial, que no se inclina por razones sentimentales o por favoritismos de cualquier tipo. Es la verdad la luz del juicio, no saciar los deseos y anhelos secundarios de nadie. Por esto un juez debe oír a las partes del litigio sin privilegiar a ninguna, y cerciorarse de que ha comprendido correctamente lo que la persona ha expresado. Si es un juicio interno personal, una reflexión, uno debe tomar en cuenta tanto los pro como los contra, sopesarlos con mesura, usar el intelecto para hallar la luz de la verdad, y no dejarse llevar por ansías o afanes. &quot;No harás injusticia en el juicio. No favorecerás al pobre, ni tratarás con deferencia al poderoso. Juzgarás a tu prójimo con justicia.&quot;
+অস্ট্রেলিয়ার হাইওয়ে ১ এর দৈর্ঘ্য এর বেশি। এটি এই মহাদেশের সমগ্র উপকূলরেখা জুড়ে বিস্তৃত। অভ্যন্তরীণ অংশে অবস্থিত ফেডেরাল ক্যাপিটাল অফ ক্যানবেরা ছাড়া হাইওয়ে ১ অস্ট্রেলিয়ার সকল প্রধান শহরগুলোকে যুক্ত করে। যদিও ব্রিসবেন ও ডারউইন সরাসরি যুক্ত না হয়ে কিছুদূর বাইপাস দ্বারা সংযুক্ত। এছাড়াও, দ্বীপরাজ্য তাসমানিয়ার সাথে এর একটি ফেরি সংযোগ রয়েছে। এরপর হাইওয়ে ১ এর একটি দীর্ঘ শাখা লন্সেস্টন ও হোবার্টের | In Tasmania, Highway 1 is a 336 km long route that connects Hobart to the state&#x27;s north coast, and to Launceston via a 3.8 km long spur. Highway 1 also exists on the mainland of Australia, linking the state capitals via a circular route around the coastline. All roads within the Highway 1 system are allocated a road route numbered 1, M1, A1, or B1, depending on the state route numbering system. In Tasmania the highway is designated as National Highway 1, though all other routes in the state are alphanumeric.
 
-### test_query719 · negative_test_query719_00002 · PARTIAL
+### test_query394 · negative_test_query394_00003 · PARTIAL
 
-Windows 193986 / 745701 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6868 passage 3
+Windows 189988 / 791249 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 13107 passage 5
 
-Impersonal Brahman, Paramatma and manifest Bhagavan distinguished
+Highway 1 circles Australia, connects capitals and Tasmania
 
 Evaluation | Training
 ---|---
-ভাগবত ধর্মে, এটি নারায়ণ বাসুদেবের চারটি ব্যুহ গঠনকে নির্দেশ করে। ঈশ্বর বা ঈশ্বরকে ভগবান বলা হয় এবং ভগবানকে উৎসর্গ করা ব্যক্তিকে ভগবত বলা হয়। ভাগবত পুরাণ (১.৩.২৮) কৃষ্ণকে নারায়ণ, বাসুদেব, বিষ্ণু, হরি ও ভগবান হিসাবে মানুষের রূপে শনাক্ত করে। ভগবান হল ঈশ্বরের সম্পূর্ণ প্রকাশ; ব্রহ্ম, নৈর্ব্যক্তিক পরম, অযোগ্য এবং তাই কখনো প্রকাশ করা হয় না। প্রকৃতি ও জীবের সম্পর্কের ক্ষেত্রে পরমাত্মা হলেন ভগবান। ভক্তি যোগ বলতে | Mahavishnu (Devanāgarī : महाविष्णु) is an aspect of Vishnu, the Absolute which is beyond human comprehension and is beyond all attributes. In Gauḍīya Vaishnavism, a school of Vaiṣṇavism, the Sātvata-tantra describes three different forms, or aspects, of Vishnu as Mahavishnu, Garbhodakśayī-Viṣṇu and Kṣīrodakaśāyī Vishnu. The term Mahavishnu is similar to Brahman and Almighty Absolute Supreme Personality of Godhead. This means that the Absolute truth is realized first as Brahman (impersonal aspect) then as Paramatma (personal aspect) and finally as Bhagavan (incarnate perfection). So bhakti (loving devotion) goes to Bhagavan, Krishna or Rama for instance (avatars or incarnations of Vishnu, Narayana). In this way, bhakti surpasses even yoga, which is aimed at the Supersoul, Paramatma. Mahavishnu is the Supersoul of all living beings (jivaatmas) in all material universes. It is also often used interchangeably with Vishnu to indicate reverence, as the prefix &quot;Mahā&quot; exalts the noun to which it is attached. It is believed that Adi Parashakti has
+অস্ট্রেলিয়ার হাইওয়ে ১ এর দৈর্ঘ্য এর বেশি। এটি এই মহাদেশের সমগ্র উপকূলরেখা জুড়ে বিস্তৃত। অভ্যন্তরীণ অংশে অবস্থিত ফেডেরাল ক্যাপিটাল অফ ক্যানবেরা ছাড়া হাইওয়ে ১ অস্ট্রেলিয়ার সকল প্রধান শহরগুলোকে যুক্ত করে। যদিও ব্রিসবেন ও ডারউইন সরাসরি যুক্ত না হয়ে কিছুদূর বাইপাস দ্বারা সংযুক্ত। এছাড়াও, দ্বীপরাজ্য তাসমানিয়ার সাথে এর একটি ফেরি সংযোগ রয়েছে। এরপর হাইওয়ে ১ এর একটি দীর্ঘ শাখা লন্সেস্টন ও হোবার্টের | In Western Australia, Highway 1 is a 5305 km long route around the state, from the South Australian border near Eucla to the Northern Territory border near Kununurra. Highway 1 continues around the rest of Australia, joining all mainland state capitals, and connecting major centres in Tasmania. All roads within the Highway 1 system are allocated a road route numbered 1, M1, A1, or B1, depending on the state route numbering system. In Western Australia, most of the highway is designated as National Route 1; however, the sections in the north-east and south-east of the state that are concurrent with the National Highway routes linking Perth to Adelaide and Darwin are designated as National Highway 1.
 
-### test_query72 · negative_test_query72_00000 · PARTIAL
+### test_query394 · negative_test_query394_00003 · PARTIAL
 
-Windows 186179 / 598400 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16821 passage 5
+Windows 189988 / 791252 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 13107 passage 9
 
-Islands, orientations, main area and maritime zone match
+Darwin spur, nationwide circuit and Tasmania connections
 
 Evaluation | Training
 ---|---
-দেশটিতে মরিশাস নামের একটি বৃহৎ দ্বীপ (আয়তন ১৮৬৫ বর্গকিলোমিটার) আছে, যার পূর্বে রোদ্রিগেস নামের আরেকটি দ্বীপ (১০৪ বর্গকিলোমিটার), উত্তর-পূর্বে কার্গাদোস কারাজোস (সেন্ট ব্র্যান্ডন) নামের কিছু চড়া এবং ৫০০ কিলোমিটার উত্তরে আগালেগা নামের ক্ষুদ্র দ্বীপপুঞ্জ আছে। সব মিলিয়ে দেশটির আয়তন প্রায় ২০৪০ বর্গকিলোমিটার (ঢাকা নগরীর প্রায় ৭ গুণ বা কলকাতা নগরীর প্রায় ১০ গুণ)। এছাড়া দ্বীপটি ২৩ লক্ষ বর্গকিলোমিটার | nation in the world by size. The Republic of Mauritius is constituted of the main island of Mauritius and several outlying islands. The second largest island is Rodrigues with an area of 108 km2 and situated 560 km to the east of Mauritius, the twin island of Agalega with a total land area of 2,600 hectares and situated some 1,000 km to the north of Mauritius. Saint Brandon is an archipelago comprising a number of sand-banks, shoals and islets. It is situated some 430 km to the north-east of Mauritius and is mostly used as a fishing base. The nation&#x27;s exclusive economic zone (EEZ) cover about 2.3 million km2 of the Indian Ocean, including approximately 400,000 km2 jointly managed with the Seychelles. Mauritius island Mauritius is some 2,000 km (1,242 miles) off the southeast coast of Africa, between latitudes 19°58.8&#x27; and 20°31.7&#x27; south and longitudes 57°18.0&#x27; and 57°46.5&#x27; east. It is 65 km long and 45 km wide. Its land area is 1,864.8 km2. The island is surrounded by more than 150 km (93 miles) of white sandy beaches and the lagoons are protected from the
+অস্ট্রেলিয়ার হাইওয়ে ১ এর দৈর্ঘ্য এর বেশি। এটি এই মহাদেশের সমগ্র উপকূলরেখা জুড়ে বিস্তৃত। অভ্যন্তরীণ অংশে অবস্থিত ফেডেরাল ক্যাপিটাল অফ ক্যানবেরা ছাড়া হাইওয়ে ১ অস্ট্রেলিয়ার সকল প্রধান শহরগুলোকে যুক্ত করে। যদিও ব্রিসবেন ও ডারউইন সরাসরি যুক্ত না হয়ে কিছুদূর বাইপাস দ্বারা সংযুক্ত। এছাড়াও, দ্বীপরাজ্য তাসমানিয়ার সাথে এর একটি ফেরি সংযোগ রয়েছে। এরপর হাইওয়ে ১ এর একটি দীর্ঘ শাখা লন্সেস্টন ও হোবার্টের | In the Northern Territory, Highway 1 is a 1414 km long route with a 316 km long spur, that connects Darwin to northern Western Australia and Queensland. The route traverses the territory, from the Western Australian border near Kununurra, to Katherine, and then across to the Queensland border near Wollogorang, with a spur section linking Katherine to Darwin. Highway 1 continues around the rest of Australia, joining all mainland state capitals, and connecting major centres in Tasmania. All roads within the Highway 1 system are allocated a road route numbered 1, M1, A1, or B1, depending on the state route numbering system. In the Northern Territory, the highway is designated as National Highway 1 where it is concurrent with the National Highway routes linking Darwin to Adelaide and Perth. The eastern section from Daly Waters to Queensland is designated as National Route 1.
 
-### test_query72 · negative_test_query72_00000 · PARTIAL
+### test_query394 · negative_test_query394_00003 · PARTIAL
 
-Windows 186179 / 767300 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9707 passage 8
+Windows 189988 / 1469752 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2261 passage 2
 
-Mauritius island composition and country area match
+Mainland capitals and Tasmania linked by Highway 1
 
 Evaluation | Training
 ---|---
-দেশটিতে মরিশাস নামের একটি বৃহৎ দ্বীপ (আয়তন ১৮৬৫ বর্গকিলোমিটার) আছে, যার পূর্বে রোদ্রিগেস নামের আরেকটি দ্বীপ (১০৪ বর্গকিলোমিটার), উত্তর-পূর্বে কার্গাদোস কারাজোস (সেন্ট ব্র্যান্ডন) নামের কিছু চড়া এবং ৫০০ কিলোমিটার উত্তরে আগালেগা নামের ক্ষুদ্র দ্বীপপুঞ্জ আছে। সব মিলিয়ে দেশটির আয়তন প্রায় ২০৪০ বর্গকিলোমিটার (ঢাকা নগরীর প্রায় ৭ গুণ বা কলকাতা নগরীর প্রায় ১০ গুণ)। এছাড়া দ্বীপটি ২৩ লক্ষ বর্গকিলোমিটার | Mauritius ( or ; French: &quot;Maurice&quot; ), officially the Republic of Mauritius (French: &quot;République de Maurice&quot; ), is an island nation in the Indian Ocean about 2000 km off the southeast coast of the African continent. The country includes the islands of Mauritius and Rodrigues, 560 km east of Mauritius, and the outer islands (Agaléga, St. Brandon and two disputed territories). The islands of Mauritius and Rodrigues form part of the Mascarene Islands, along with nearby Réunion, a French overseas department. The area of the country is 2,040 km2 . The capital and largest city is Port Louis.
+অস্ট্রেলিয়ার হাইওয়ে ১ এর দৈর্ঘ্য এর বেশি। এটি এই মহাদেশের সমগ্র উপকূলরেখা জুড়ে বিস্তৃত। অভ্যন্তরীণ অংশে অবস্থিত ফেডেরাল ক্যাপিটাল অফ ক্যানবেরা ছাড়া হাইওয়ে ১ অস্ট্রেলিয়ার সকল প্রধান শহরগুলোকে যুক্ত করে। যদিও ব্রিসবেন ও ডারউইন সরাসরি যুক্ত না হয়ে কিছুদূর বাইপাস দ্বারা সংযুক্ত। এছাড়াও, দ্বীপরাজ্য তাসমানিয়ার সাথে এর একটি ফেরি সংযোগ রয়েছে। এরপর হাইওয়ে ১ এর একটি দীর্ঘ শাখা লন্সেস্টন ও হোবার্টের | In Western Australia, Highway 1 is a long route around the state, from the South Australian border near Eucla to the Northern Territory border near Kununurra. Highway 1 continues around the rest of Australia, joining all mainland state capitals, and connecting major centres in Tasmania. All roads within the Highway 1 system are allocated a road route numbered 1, M1, A1, or B1, depending on the state route numbering system. In Western Australia, most of the highway is designated as National Route 1; however, the sections in the north-east and south-east of the state that are concurrent with the National Highway routes linking Perth to Adelaide and Darwin are designated as National Highway 1.
 
-### test_query72 · negative_test_query72_00000 · PARTIAL
+### test_query396 · negative_test_query396_00003 · PARTIAL
 
-Windows 186179 / 1475017 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2894 passage 2
+Windows 190011 / 539945 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12809 passage 12
 
-Main Mauritius island area 1865 square kilometers
+Kama is one of Hinduism&#x27;s four life goals
 
 Evaluation | Training
 ---|---
-দেশটিতে মরিশাস নামের একটি বৃহৎ দ্বীপ (আয়তন ১৮৬৫ বর্গকিলোমিটার) আছে, যার পূর্বে রোদ্রিগেস নামের আরেকটি দ্বীপ (১০৪ বর্গকিলোমিটার), উত্তর-পূর্বে কার্গাদোস কারাজোস (সেন্ট ব্র্যান্ডন) নামের কিছু চড়া এবং ৫০০ কিলোমিটার উত্তরে আগালেগা নামের ক্ষুদ্র দ্বীপপুঞ্জ আছে। সব মিলিয়ে দেশটির আয়তন প্রায় ২০৪০ বর্গকিলোমিটার (ঢাকা নগরীর প্রায় ৭ গুণ বা কলকাতা নগরীর প্রায় ১০ গুণ)। এছাড়া দ্বীপটি ২৩ লক্ষ বর্গকিলোমিটার | Mauritius is located 900 km east of Madagascar. It has an area of 1865 km2. The highest point is 828 meters. Mauritius is the most populous of the Mascarene Islands, with a population of 1,252,964.
+কাম বলতে হিন্দু ও বৌদ্ধ সাহিত্য উভয় ক্ষেত্রেই ইন্দ্রিয়সুখ, কামেচ্ছা ও আকাঙ্ক্ষাকে বোঝায়। কাম হল মানব জীবনের চারটি লক্ষ্যের একটি এবং এটিকে হিন্দু ঐতিহ্য অনুযায়ী জীবনের পর্যায়গুলিতে পূরণ করার জন্য প্রাথমিক প্রয়োজনগুলির মধ্যে একটি হিসাবে বিবেচনা করা হয়। | esia; Volume 22, page 5-11 Similarly, like Hindus in India, Balinese Hindu believe that there are four proper goals of human life, calling it Catur Purusartha - dharma (pursuit of moral and ethical living), artha (pursuit of wealth and creative activity), kama (pursuit of joy and love) and moksha (pursuit of self-knowledge and liberation).

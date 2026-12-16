@@ -1,8 +1,6 @@
 # Wikipedia relevant passage review
 
-[Passage review overview](../README.md)
-
-Snapshot `1f7bda6cda98b1ef-269500` includes all 24,000 relevant passages. Questions are counted once per language and ID, even if several training windows match.
+Snapshot `1f7bda6cda98b1ef-697500` includes all 24,000 relevant passages. Questions are counted once per language and ID, even if several training windows match.
 
 Qwen3-Embedding-8B retrieved five training windows per evaluation window. Raw flags include all Bison SAME and PARTIAL pairs. Review covered all SAME pairs and PARTIAL pairs with confidence above 0.80. AI reviewers estimated the fraction of shared claims relative to the window with more claims. SAME starts at 90% and PARTIAL at 20%. The counts exclude uncertain and rejected pairs. Each new pair received one review. A window may cover only part of the passage.
 
@@ -30,14 +28,13 @@ TOTAL | 24,000 | 7,772 | 3,326 | 24 | 3,096 | 3,120 | 13.00%
 
 Scope | SAME | PARTIAL | DIFFERENT | UNCERTAIN
 ---|---:|---:|---:|---:
-New positive-only pairs | 12 | 1,908 | 81 | 21
 All relevant pairs | 26 | 5,090 | 262 | 76
 
 ## Questions with all eight distractors screened
 
-Only 2,566 questions have complete coverage for both roles. Of these, 42 have relevant matches only, 1,101 have distractor matches only, 328 have both and 1,095 have neither. The combined rate is 57.33% for this subset.
+12,419 questions have complete coverage for both roles. Of these, 251 have relevant matches only, 5,079 have distractor matches only, 1,331 have both and 5,758 have neither. The combined rate is 53.64% for this subset.
 
-[New pairs](new.csv) · [All relevant pairs](pairs.csv) · [Queries](queries.csv) · [Summary](summary.csv) · [Distractor review](../negatives/README.md)
+[New relevant pairs from the earlier 269,500-decision snapshot](new.csv) · [All relevant pairs](pairs.csv) · [Queries](queries.csv) · [Summary](summary.csv) · [Distractor review](../negatives/README.md)
 
 ## Side-by-side passages
 

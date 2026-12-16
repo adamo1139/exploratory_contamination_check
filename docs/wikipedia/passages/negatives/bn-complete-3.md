@@ -2,1502 +2,1502 @@
 
 [Review summary](README.md)
 
-### test_query147 · negative_test_query147_00002 · PARTIAL
+### test_query1122 · negative_test_query1122_00002 · PARTIAL
 
-Windows 187072 / 735670 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 5579 passage 6
+Windows 198780 / 1064306 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 9066 passage 9
 
-Citizenship acquisition varies by country and may require application
+Both advise against use during pregnancy and nursing, while evaluation adds testing and milk data and training adds physician advice.
 
 Evaluation | Training
 ---|---
-প্রত্যেক দেশেরই নিজস্ব নীতি, বিধান এবং মানদন্ড রয়েছে যার মাধ্যমে একজন ব্যক্তিকে নাগরিক হিসেবে আখ্যায়িত করা যায়। একজন ব্যক্তিকে কয়েকটি বিষয়ের ভিত্তিতে নাগরিক হিসেবে অভিহিত করা যায় বা তাকে নাগরিকত্ব দেয়া যায়। সাধারণত একজন ব্যক্তি জন্মের মাধ্যমে সরাসরি একটি দেশের নাগরিক হয়ে যায়, আর অন্যান্য বিষয়গুলোর ক্ষেত্রে আবেদন করার প্রয়োজন পড়ে। | Naturalization (or naturalisation) is the legal act or process by which a non-citizen in a country may acquire citizenship or nationality of that country. It may be done by a statute, without any effort on the part of the individual, or it may involve an application and approval by legal authorities. The rules of naturalization vary from country to country and typically include a minimum legal residency requirement, and may specify other requirements such as knowledge of the national dominant language or culture, a promise to obey and uphold that country&#x27;s laws. An oath or pledge of allegiance is also sometimes required. Some countries also require that the person renounce any other citizenship that they currently hold, forbidding dual citizenship, but whether this renunciation actually causes loss of the person&#x27;s original citizenship, as seen by the host country and by the original country, will again depend on the laws of the countries involved.
+এটি গর্ভবতী মহিলাদের বা গর্ভবতী পশুদের মধ্যে পরীক্ষা করা হয়নি তাই গর্ভবতী মহিলাদের এটি গ্রহণ করা উচিত নয়; এটি বুকের দুধে কম মাত্রায় তৈরি হয়, যদিও শিশুদের মধ্যে কোন প্রতিকূল প্রভাব রিপোর্ট করা হয়নি। স্তন্যপান করানো মহিলাদের এই ওষুধটি গ্রহণ করা উচিত নয়। | oże zażywać lek? Jakie środki ostrożności należy zachować? Bez zalecenia lekarza nie należy stosować leku podczas ciąży lub gdy pacjentka przypuszcza, że może być w ciąży i podczas karmienia piersią. Jeśli pacjentka planuje mieć dziecko, powinna poradzić się lekarza lub farmaceuty przed zastosowaniem tego leku.
 
-### test_query147 · negative_test_query147_00003 · PARTIAL
+### test_query1123 · negative_test_query1123_00000 · PARTIAL
 
-Windows 187073 / 783623 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 12009 passage 9
+Windows 198786 / 1474053 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2777 passage 6
 
-Citizenship by parentage or ancestral identity
+Both identify Vithoba as a form of Vishnu, with distinct legends and iconographic details.
 
 Evaluation | Training
 ---|---
-জন্মসুত্রে (jus sanguinis)- যদি কোনো ব্যক্তির পিতা-মাতার যে কোনো একজন বা উভয়ই যদি কোনো একটি দেশের নাগরিক হন, তবে সেই ব্যক্তির সেই দেশের নাগরিক হওয়ার অধিকার থাকতে পারে। পূর্বে এটি শুধুমাত্র পিতার দিক থেকে বিবেচনা করা হত, কিন্তু বিংশ শতকের লিঙ্গ সমতার ফলে এটি এখন সবার ক্ষেত্রেই প্রযোজ্য। নাগরিকত্ব দেয়া হয় কোনো ব্যক্তির পূর্বপুরুষ বা তার জাতিগত পরিচয়ের উপর ভিত্তি করে। এই বিষয়টি ইউরোপের জাতি-রাষ্টের ধারণার সাথে | Jus sanguinis (Latin: &quot;right of blood&quot; ) is a principle of nationality law by which citizenship is not determined by place of birth but by having one or both parents who are citizens of the state. Children at birth may automatically be citizens if their parents have state citizenship or national identities of ethnic, cultural, or other origins. Citizenship can also apply to children whose parents belong to a diaspora and were not themselves citizens of the state conferring citizenship. This principle contrasts with &quot;jus soli&quot; (Latin: &quot;right of soil&quot;).
+পুণ্ডলিক () বা পুণ্ডরীক হলেন হিন্দু দেবতা বিঠোবার কিংবদন্তিগুলির এক কেন্দ্রীয় চরিত্র। বিঠোবাকে একজন বৈষ্ণব দেবতা এবং বিষ্ণু বা কৃষ্ণের একটি রূপ মনে করা হয়। মনে করা হয়, পুণ্ডলিকই বিঠোবাকে পণ্ঢরপুরে নিয়ে আসেন। এখানেই বর্তমানে বিঠোবার প্রধান মন্দিরটি অবস্থিত। পুণ্ডলিককে বিঠোবা উপাসনা-কেন্দ্রিক বারকরী সম্প্রদায়ের ঐতিহাসিক প্রতিষ্ঠাতাও মনে করা হয়। | Vithoba (IAST: viṭhōbā), also known as Vitthala (IAST: viṭṭhala), and Panduranga (IAST: pāṇḍraṅga), is a Hindu god predominantly worshipped in the Indian state of Maharashtra and Karnataka. He is a form of the god Vishnu. Vithoba is often depicted as a dark young boy, standing arms akimbo on a brick, sometimes accompanied by his consort Rakhumai.
 
-### test_query147 · negative_test_query147_00003 · PARTIAL
+### test_query1123 · negative_test_query1123_00000 · PARTIAL
 
-Windows 187074 / 783623 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 12009 passage 9
+Windows 198786 / 1474048 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2777 passage 1
 
-Right of blood grants descent regardless of birthplace
+Both link Vithoba, Pundalik, Pandharpur and the Varkaris, while training adds other traditions, literature and festivals.
 
 Evaluation | Training
 ---|---
-রিচয়ের উপর ভিত্তি করে। এই বিষয়টি ইউরোপের জাতি-রাষ্টের ধারণার সাথে সম্পর্কিত। রক্তের সম্পর্ক থাকলে যদি কোনো ব্যক্তির পিতা-মাতার একটি দেশের নাগরিকত্ব থাকে এবং সে যদি সেই দেশের বাইরে জন্মগ্রহণ করে তবে সেও নাগরিক বলে গন্য হবে। কিছু দেশ (মার্কিন যুক্তরাষ্ট্র, কানাডা, যুক্তরাজ্য) এই নাগরিকত্বের অধিকারকে কয়েকটি প্রজন্মের মাঝেই সিমাবদ্ধ করে দিয়েছে। আবার কিছু দেশ (জার্মানি, আয়ারল্যান্ড) শুধু মাত্র তাদেরকেই | Jus sanguinis (Latin: &quot;right of blood&quot; ) is a principle of nationality law by which citizenship is not determined by place of birth but by having one or both parents who are citizens of the state. Children at birth may automatically be citizens if their parents have state citizenship or national identities of ethnic, cultural, or other origins. Citizenship can also apply to children whose parents belong to a diaspora and were not themselves citizens of the state conferring citizenship. This principle contrasts with &quot;jus soli&quot; (Latin: &quot;right of soil&quot;).
+পুণ্ডলিক () বা পুণ্ডরীক হলেন হিন্দু দেবতা বিঠোবার কিংবদন্তিগুলির এক কেন্দ্রীয় চরিত্র। বিঠোবাকে একজন বৈষ্ণব দেবতা এবং বিষ্ণু বা কৃষ্ণের একটি রূপ মনে করা হয়। মনে করা হয়, পুণ্ডলিকই বিঠোবাকে পণ্ঢরপুরে নিয়ে আসেন। এখানেই বর্তমানে বিঠোবার প্রধান মন্দিরটি অবস্থিত। পুণ্ডলিককে বিঠোবা উপাসনা-কেন্দ্রিক বারকরী সম্প্রদায়ের ঐতিহাসিক প্রতিষ্ঠাতাও মনে করা হয়। | Vithoba is the focus of an essentially monotheistic, non-ritualistic bhakti-driven Varkari faith in Maharashtra and the Brahminical Haridasa sect established in Dvaita Vedanta in Karnataka. Vithoba Temple, Pandharpur is his main temple. Vithoba legends revolve around his devotee Pundalik who is credited for bringing the deity to Pandharpur, and around Vithoba&#x27;s role as a saviour to the poet-saints of the Varkari faith. The Varkari poet-saints are known for their unique genre of devotional lyric, the abhang, dedicated to Vithoba and composed in Marathi. Other devotional literature dedicated to Vithoba includes the Kannada hymns of the Haridasa and the Marathi versions of the generic aarti songs associated with rituals of offering light to the deity. The most important festivals of Vithoba are held on Shayani Ekadashi in the month of Ashadha, and Prabodhini Ekadashi in the month of Kartika.
 
-### test_query147 · negative_test_query147_00003 · PARTIAL
+### test_query1124 · negative_test_query1124_00001 · PARTIAL
 
-Windows 187073 / 1521146 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 9063 passage 4
+Windows 198801 / 1514586 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 8093 passage 5
 
-Jus sanguinis bases nationality on parental nationality
+Both identify Dasharatha&#x27;s wife Kaikeyi as being from Kekeya, while adding different genealogical or political history.
 
 Evaluation | Training
 ---|---
-জন্মসুত্রে (jus sanguinis)- যদি কোনো ব্যক্তির পিতা-মাতার যে কোনো একজন বা উভয়ই যদি কোনো একটি দেশের নাগরিক হন, তবে সেই ব্যক্তির সেই দেশের নাগরিক হওয়ার অধিকার থাকতে পারে। পূর্বে এটি শুধুমাত্র পিতার দিক থেকে বিবেচনা করা হত, কিন্তু বিংশ শতকের লিঙ্গ সমতার ফলে এটি এখন সবার ক্ষেত্রেই প্রযোজ্য। নাগরিকত্ব দেয়া হয় কোনো ব্যক্তির পূর্বপুরুষ বা তার জাতিগত পরিচয়ের উপর ভিত্তি করে। এই বিষয়টি ইউরোপের জাতি-রাষ্টের ধারণার সাথে | In some countries (primarily in the Americas), the place of birth automatically determines the nationality of the baby, a practice often referred to by the Latin phrase jus soli. Almost all countries outside the Americas instead attribute nationality based on the nationality(-ies) of the baby&#x27;s parents (referred to as jus sanguinis).
+এই বংশেরই এক রাজা ছিলেন উশীনর [ইনি একবার এক পায়রাকে বাজপাখির শিকার থেকে বাঁচানোর জন্য নিজেই নিজেকে বাজপাখির খাদ্য হতে চেয়েছিলেন]। এই উশীনরের পুত্র শিবি চারটি জনজাতির সৃষ্টি করেন। তাঁর মধ্যে বিখ্যাত দুটি। মদ্র ও কেকয়। রামায়ণের দশরথ পত্নী কৈকেয়ী কেকয় দেশের এবং মহাভারতে নকুল-সহাদেবের মা মাদ্রী মদ্র দেশের মেয়ে। | Kekeya Kingdom (also known as Kekaya, Kaikaya, Kaikeya etc.) was a kingdom mentioned in the ancient Indian epic Mahabharata among the western kingdoms of then India. The epic Ramayana mentions one of the wives of Dasharatha, the king of Kosala and father of Rama, was from Kekeya kingdom and was known as Kaikeyi. Her son Bharata conquered the neighbouring kingdom of Gandhara and built the city of Takshasila. Later the sons and descendants of Bharata ruled this region from Takshasila in modern day Pakistan.
 
-### test_query147 · negative_test_query147_00003 · PARTIAL
+### test_query1125 · negative_test_query1125_00000 · PARTIAL
 
-Windows 187074 / 850173 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 13092 passage 9
+Windows 198809 / 410870 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2431 passage 12
 
-British parent confers nationality abroad limited to generation
+Both describe Hanuman&#x27;s five faces, five lamps and rescue, while evaluation adds capture context and training identifies the faces.
 
 Evaluation | Training
 ---|---
-রিচয়ের উপর ভিত্তি করে। এই বিষয়টি ইউরোপের জাতি-রাষ্টের ধারণার সাথে সম্পর্কিত। রক্তের সম্পর্ক থাকলে যদি কোনো ব্যক্তির পিতা-মাতার একটি দেশের নাগরিকত্ব থাকে এবং সে যদি সেই দেশের বাইরে জন্মগ্রহণ করে তবে সেও নাগরিক বলে গন্য হবে। কিছু দেশ (মার্কিন যুক্তরাষ্ট্র, কানাডা, যুক্তরাজ্য) এই নাগরিকত্বের অধিকারকে কয়েকটি প্রজন্মের মাঝেই সিমাবদ্ধ করে দিয়েছে। আবার কিছু দেশ (জার্মানি, আয়ারল্যান্ড) শুধু মাত্র তাদেরকেই | lex soli: By birth in the UK or a qualified British Overseas Territory to a parent who is a British citizen at the time of the birth, or to a parent who is settled in the UK or that Overseas Territory lex sanguinis: By birth abroad, which constitutes ``by descent &#x27;&#x27;if one of the parents is a British citizen otherwise than by descent (for example by birth, adoption, registration or naturalisation in the UK). British citizenship by descent is only transferable to one generation down from the parent who is a British citizen otherwise than by descent, if the child is born abroad. By naturalisation By registration By adoption
+ে বিদ্যমান বলে বিবেচিত হয় না এবং এটি প্রাথমিকভাবে শুধুমাত্র ১৫ শতক খ্রিস্টাব্দ থেকে তন্ত্র ঐতিহ্যে প্রদর্শিত হয়েছে। রামায়ণের আঞ্চলিক ঐতিহ্যে দেবতার এই রূপটি দেখা যায়। একটি সংস্করণে, বলি হিসেবে দেবীর কাছে নিবেদন করতে অহীরাবণ রাম ও লক্ষ্মণকে পাতালে বন্দী করে। দেবীকে হত্যা করে, হনুমান তার ভাইদের উদ্ধার করেন, এবং অহীরাবণকে পরাজিত করে তার পাঁচটি মুখ প্রকাশ করে একই সাথে পাঁচটি প্রদীপ নিভিয়ে দেয়। | , he must simultaneously extinguish five lamps burning in different directions. Hanuman assumes the Panchamukha or five-faced form of Sri Varaha facing north, Sri Narasimha facing south, Sri Garuda facing west, Sri Hayagriva facing the sky and his own facing the east, and blows out the lamps. Hanuman then rescues Rama and Lak
 
-### test_query147 · negative_test_query147_00003 · PARTIAL
+### test_query1125 · negative_test_query1125_00000 · PARTIAL
 
-Windows 187073 / 1479797 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 3501 passage 2
+Windows 198809 / 410869 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2431 passage 12
 
-Brunei passes citizenship through parents, historically fathers
+Both describe the capture in Patala and Hanuman&#x27;s five-faced rescue technique, while training adds Makardhwaja.
 
 Evaluation | Training
 ---|---
-জন্মসুত্রে (jus sanguinis)- যদি কোনো ব্যক্তির পিতা-মাতার যে কোনো একজন বা উভয়ই যদি কোনো একটি দেশের নাগরিক হন, তবে সেই ব্যক্তির সেই দেশের নাগরিক হওয়ার অধিকার থাকতে পারে। পূর্বে এটি শুধুমাত্র পিতার দিক থেকে বিবেচনা করা হত, কিন্তু বিংশ শতকের লিঙ্গ সমতার ফলে এটি এখন সবার ক্ষেত্রেই প্রযোজ্য। নাগরিকত্ব দেয়া হয় কোনো ব্যক্তির পূর্বপুরুষ বা তার জাতিগত পরিচয়ের উপর ভিত্তি করে। এই বিষয়টি ইউরোপের জাতি-রাষ্টের ধারণার সাথে | According to the amended nationality law of 1984, one method of acquiring Bruneian nationality is via jus sanguinis (Citizenship by right of blood). This means one may acquire citizenship regardless of whether they were born on Bruneian sovereign territory or not, under certain conditions. Citizenship is automatically conferred if the minor is a member of the aforementioned indigenous groups or, born overseas to a Bruneian father who registers the minors birth within 6 months at a Bruneian diplomatic mission. The father has to be in the service of the government of Brunei or employed by any company registered in Brunei to be eligible. The 2002 amendment of the Bruneian nationality law allowed for citizenship to be conferred through not only the father of the child but also, the mother.
+ে বিদ্যমান বলে বিবেচিত হয় না এবং এটি প্রাথমিকভাবে শুধুমাত্র ১৫ শতক খ্রিস্টাব্দ থেকে তন্ত্র ঐতিহ্যে প্রদর্শিত হয়েছে। রামায়ণের আঞ্চলিক ঐতিহ্যে দেবতার এই রূপটি দেখা যায়। একটি সংস্করণে, বলি হিসেবে দেবীর কাছে নিবেদন করতে অহীরাবণ রাম ও লক্ষ্মণকে পাতালে বন্দী করে। দেবীকে হত্যা করে, হনুমান তার ভাইদের উদ্ধার করেন, এবং অহীরাবণকে পরাজিত করে তার পাঁচটি মুখ প্রকাশ করে একই সাথে পাঁচটি প্রদীপ নিভিয়ে দেয়। | , and he continued his journey with his injured leg. Patala incident In another incident during the war, Rama and Lakshmana are captured by the rakshasa Mahiravana and Ahiravan, brother of Ravana, who held them captive in their palace in Patala (or Patalpuri) --the netherworld. Mahiravana keeps them as offerings to his deity. Searching for them, Hanuman reaches Patala, the gates of which are guarded by a young creature called Makardhwaja (known also as Makar-Dhwaja or Magar Dhwaja), who is part reptile and part Vanara. The story of Makardhwaja&#x27;s birth is said to be that when Hanuman extinguished his burning tail in the ocean, a drop of his sweat fell into the waters, eventually becoming Makardhwaja, who perceives Hanuman as his father. When Hanuman introduces himself to Makardhwaja, the latter asks his blessings. Hanuman enters Patala. Upon entering Patala, Hanuman discovers that to kill Mahiravana, he must simultaneously extinguish five lamps burning in different directions. Hanuman assumes the Panchamukha or five-faced form of Sri Varaha facing north, Sri Narasimha facing
 
-### test_query147 · negative_test_query147_00004 · PARTIAL
+### test_query1128 · negative_test_query1128_00000 · PARTIAL
 
-Windows 187076 / 783623 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 12009 passage 9
+Windows 198837 / 697924 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 1056 passage 4
 
-Territorial and parental citizenship principles both identified
+Both identify songpyeon as a Chuseok rice cake, while evaluation lists fillings and preparation.
 
 Evaluation | Training
 ---|---
-অনেক ক্ষেত্রে, ভূখণ্ড অথবা পিতামাতার সম্পর্ক কিংবা উভয়টির মাধ্যমেই দেশে জন্মানোর মাধ্যমে প্রাপ্ত (jus soli) এবং জন্মসূত্রে প্রাপ্ত(jus sanguinis) নাগরিকত্ব দেওয়া হয়ে থাকে। | Jus sanguinis (Latin: &quot;right of blood&quot; ) is a principle of nationality law by which citizenship is not determined by place of birth but by having one or both parents who are citizens of the state. Children at birth may automatically be citizens if their parents have state citizenship or national identities of ethnic, cultural, or other origins. Citizenship can also apply to children whose parents belong to a diaspora and were not themselves citizens of the state conferring citizenship. This principle contrasts with &quot;jus soli&quot; (Latin: &quot;right of soil&quot;).
+চুসোক ছুটির দিনে প্রস্তুত এবং খাওয়া অন্যতম প্রধান খাবার হ&#x27;ল &#x27;সংপ্যেওন&#x27; (হান্‌গল্: 송편), একটি কোরিয়ান ঐতিহ্যবাহী সনাতনী চালের পিঠা। এটিতে তিল, কালো মটরশুটি, মুগ ডাল, দারুচিনি, পাইন বাদাম, আখরোট, চেস্টনাট, জুজুব এবং মধু এর সহযোগে তৈরি স্টাফিং রয়েছে। সংপ্যেওন তৈরি করার সময়, পাইন-সূঁচের একটি জালিকা ন্যায় স্তরের উপর তাদের বাষ্পয়িত করা গুরুত্বপূর্ণ ও কঠিন কাজ। সংপ্যেওন শব্দে সং শব্দটির অর্থ কোরিয়ান ভাষায় একটি পাইন | Songpyeon (송편 ) is a traditional Korean food made of glutinous rice. It is a type of &quot;tteok&quot;, small rice cakes, traditionally eaten during the Korean autumn harvest festival, Chuseok. It became a popular symbol of traditional Korean culture. The earliest records of songpyeon date from the Goryeo period.
 
-### test_query147 · negative_test_query147_00006 · PARTIAL
+### test_query1128 · negative_test_query1128_00003 · PARTIAL
 
-Windows 187080 / 735670 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 5579 passage 6
+Windows 198844 / 1502272 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 6439 passage 2
 
-Naturalization requires legal residence and possible language knowledge
+Both identify dasik as hangwa served with tea, while the other confections and preparation details differ.
 
 Evaluation | Training
 ---|---
-রাষ্ট্র প্রদত্ত নাগরিকত্ব- একটি দেশে আইনানুযায়ী প্রবেশকৃত এবং সে দেশে বসবাসের অনুমতি প্রাপ্ত অথবা রাজনৈতিক আশ্রয় প্রাপ্ত ব্যক্তিকে রাষ্ট্র সাধারণত নাগরিকত্ব দিয়ে থাকে। তারা সাধারণত সেখানে একটি নির্দিষ্ট সময়ের জন্য বসবয়াস করে। অনেক রাষ্ট্র এধরনের নাগরিকত্ব দেওয়ার জন্য কিছু শর্তারোপ করে। যেমন, তার ভাষাজ্ঞান যাচাই, পূর্বের দেশের জীবনযাপন, ভাল আচারণ (কোনো গুরুতর অপরাধের দলিল না থাকা), নৈতিক চরিত্র (যেমন, | Naturalization (or naturalisation) is the legal act or process by which a non-citizen in a country may acquire citizenship or nationality of that country. It may be done by a statute, without any effort on the part of the individual, or it may involve an application and approval by legal authorities. The rules of naturalization vary from country to country and typically include a minimum legal residency requirement, and may specify other requirements such as knowledge of the national dominant language or culture, a promise to obey and uphold that country&#x27;s laws. An oath or pledge of allegiance is also sometimes required. Some countries also require that the person renounce any other citizenship that they currently hold, forbidding dual citizenship, but whether this renunciation actually causes loss of the person&#x27;s original citizenship, as seen by the host country and by the original country, will again depend on the laws of the countries involved.
+হ্যাঙ্গওয়ার সর্বাধিক বিখ্যাত ধরণগুলি হ&#x27;ল ইয়াকগওয়া, ইউগওয়া এবং দাশিক। ইয়াকগওয়া হ&#x27;ল ঔষধি কুকি যা ভাজা চালের ময়দার বল দ্বারা তৈরি হয় এবং ইউগওয়া একটি ভাজা কুকি যা ফুলকেও বোঝায়। দাশিক একটি চায়ের পিঠা যা মানুষ চায়ের সাথে উপভোগ করে। | Dasik (; lit. &quot;tea food&quot;) is a bite-size hangwa that is normally accompanied by tea. It can be made by kneading grain or other edible seed flour or pollen with honey, then pressing them into a decorative mould called dasikpan (). A dasik plate usually consists of an assortment of dasik of different colours, including green, yellow, pink, black, and white. Typical ingredients include: rice flour, pine pollen, black sesame, chestnut, and soybean.
 
-### test_query148 · negative_test_query148_00000 · PARTIAL
+### test_query1129 · negative_test_query1129_00001 · PARTIAL
 
-Windows 187084 / 991408 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3873 passage 6
+Windows 198851 / 766221 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9557 passage 7
 
-CPU electronics execute arithmetic logical and control operations
+Both identify Dhivehi as the Maldivian national language and Mahl as spoken on Minicoy, while adding different linguistic history.
 
 Evaluation | Training
 ---|---
-মাইক্রোপ্রসেসর বা “অণুপ্রক্রিয়াজাতকারক” বলতে এক শ্রেণীর অতিক্ষুদ্র ইলেকট্রনীয় যন্ত্র বা যন্ত্রাংশকে বোঝায়, যেটি ডিজিটাল কম্পিউটার তথা ইলেকট্রনীয় পরিগণকযন্ত্রের কেন্দ্রীয় প্রক্রিয়াজাতকরণ অংশের কাজগুলি সম্পাদন করার জন্য প্রয়োজনীয় গাণিতিক, যুক্তিভিত্তিক ও নিয়ন্ত্রণমূলক ইলেকট্রনীয় বর্তনী ধারণ করে রাখে। এটি এক ধরনের সমন্বিত বর্তনী যা উচ্চতর ভাষাতে লিখিত প্রোগ্রাম তথা নির্দেশনাক্রম যান্ত্রিক | A central processing unit (CPU)—also called a central processor or main processor—is the most important processor in a given computer. Its electronic circuitry executes instructions of a computer program, such as arithmetic, logic, controlling, and input/output (I/O) operations. This role contrasts with that of external components, such as main memory and I/O circuitry, and specialized coprocessors such as graphics processing units (GPUs).
+মিনিকয় স্থানীয় ধিবেহী ভাষায় মালিকু নামে পরিচিত৷ ভাষাটি মালদ্বীপ রাষ্ট্রের জাতীয় ও সরকারী ভাষা৷ ভাষাটি এসেছে এলু প্রাকৃত ভাষা থেকে পরিবর্তিত হতে হতে, যা সিংহলি ভাষার সাথে মিল থাকলেও একে অপরের সাথে পুরোপুরিভাবে বোধগম্য নয়৷ লাক্ষাদ্বীপ প্রশাসনের নিকট এই ধিবেহী ভাষাটি মাহল নামে নির্দেশিত৷ এর কারণ ১৯০০তে আসা ব্রিটিশ দূতের ভুল বোঝাবুঝি৷ ব্রিটিশ আধিকারিক স্থানীয় একজনকে তাদের ভাষা জিজ্ঞাসা করলে তিনি বলেন | Maldivian, also known as Dhivehi or Divehi&lt;ref name=&quot;ISO 639-2/RA&quot;&gt; &lt;/ref&gt;&lt;ref name=&quot;ISO 639-3/RA&quot;&gt; &lt;/ref&gt; (ދިވެހި , &quot;dhivehi &quot; or ދިވެހިބަސް , &quot;dhivehi-bas &quot;), is an Indo-Aryan language predominantly spoken by about 350,000 people in the Maldives, where it is the national language. It is also the first language of nearly 10,000 people on the island of Minicoy in the Union territory of Lakshadweep, India, where the Mahl dialect of the Maldivian language is spoken. The ethnic autonym for the language, &quot;Divehi&quot;, is occasionally found in English as &quot;Dhivehi&quot; (spelled according to the locally used Malé Latin for romanization of the Maldivian language), which is the official spelling as well as the common usage in the Maldives. Maldivian is written in the Thaana script.
 
-### test_query148 · negative_test_query148_00000 · PARTIAL
+### test_query1129 · negative_test_query1129_00007 · PARTIAL
 
-Windows 187086 / 595388 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16602 passage 5
+Windows 198858 / 1457932 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 871 passage 5
 
-Input data processed by CPU then sent to output
+Both cite 2011 Minicoy literacy near 82 percent, while evaluation adds demographic and language data.
 
 Evaluation | Training
 ---|---
-াইক্রোপ্রসেসরে প্রবেশ করে, এবং মাইক্রোপ্রসেসরটি তথ্য-উপাত্তগুলিকে প্রদত্ত নির্দেশনাক্রম অনুযায়ী প্রক্রিয়াজাত করে ফলাফলগুলিকে তথ্য-উপাত্ত নির্গতকারী যন্ত্রাংশে (আউটপুট) প্রেরণ করে, যাতে সেগুলিকে মানুষের জন্য বোধগম্য রূপে প্রদর্শন (ডিসপ্লে) করা হয় বা মুদ্রণ (প্রিন্ট) করা হয়। | ni Computer &#42; Mainframe computer &#42; Super computer Input devices When unprocessed data is sent to the computer with the help of input devices, the data is processed and sent to output devices. The input devices may be hand-operated or automated. The act of processing is mainly regulated by the CPU. Some examples of hand-operated input devices are: &#42; Overlay keyboard &#42; Trackball &#42; Joystick &#42; Digital camera &#42; Microphone &#42; Touchscreen &#42; Digital video &#42; Image scanner &#42; Graphics tablet
+২০১১ খ্রিস্টাব্দে ভারতের জনগণনা অনুসারে মিনিকয় দ্বীপের জনসংখ্যা ছিল ৯,৪৯৫ জন, যার মধ্যে ৪৯ শতাংশ পুরুষ এবং ৫১ শতাংশ নারী। মিনিকয়ে মোট সাক্ষরতার হার ৮২ শতাংশ যা জাতীয় গড় সাক্ষরতা হারের তুলনায় বেশি।দ্বীপটিতে পুরুষ সাক্ষরতার হার ৮৪ শতাংশ এবং নারী সাক্ষরতার হার ৮০ শতাংশ। ছয় বৎসর অনূর্ধ্ব শিশুর সংখ্যা মোট জনসংখ্যার ১২ শতাংশ। মিনিকয় স্থানীয় লোকেরা ধিবেহী, যা স্থানীয়ভাবে মাহল নামে পরিচিত। স্থানীয় লোকেরা | The 2011 census indicated a relatively high literacy rate. Although there are different numbers with a declining trend, the official census in 2011 reported that 81.8% of the local residents were literate.
 
-### test_query148 · negative_test_query148_00000 · PARTIAL
+### test_query113 · negative_test_query113_00002 · DIFFERENT
 
-Windows 187086 / 839209 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 808 passage 16
+Windows 186707 / 601409 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17044 passage 14
 
-Processor follows instructions and peripherals handle data results
+Colonial interpretations concern Hinduism generally rather than Tantra
 
 Evaluation | Training
 ---|---
-াইক্রোপ্রসেসরে প্রবেশ করে, এবং মাইক্রোপ্রসেসরটি তথ্য-উপাত্তগুলিকে প্রদত্ত নির্দেশনাক্রম অনুযায়ী প্রক্রিয়াজাত করে ফলাফলগুলিকে তথ্য-উপাত্ত নির্গতকারী যন্ত্রাংশে (আউটপুট) প্রেরণ করে, যাতে সেগুলিকে মানুষের জন্য বোধগম্য রূপে প্রদর্শন (ডিসপ্লে) করা হয় বা মুদ্রণ (প্রিন্ট) করা হয়। | Conventionally, a computer consists of at least one processing element, typically a central processing unit (CPU), and some form of memory. The processing element carries out arithmetic and logic operations, and a sequencing and control unit can change the order of operations in response to stored information. Peripheral devices allow information to be retrieved from an external source, and the result of operations saved and retrieved.
+াস্ত্র, প্রাচীন বিজ্ঞান ইত্যাদির বিশ্বকোষও বলা যেতে পারে। ইউরোপীয় পণ্ডিতেরা তাঁদের ঔপনিবেশিকতাবাদী উদ্দেশ্যসাধনে তন্ত্রকে &#x27;গুহ্য সাধনা&#x27; (esoteric practice) বা &#x27;সাম্প্রদায়িক কার্যকলাপ&#x27; আখ্যা দিয়ে দিগভ্রান্ত করার চেষ্টা করেন। | perial times, when proselytizing missionaries and colonial officials sought to understand and portray Hinduism from their interests. Hinduism was construed as emanating not from a reason of spirit but fantasy and creative imagination, not conceptual but symbolical, not ethical but emotive, not rational or spiritual but of cognitive mysticism. This stereotype followed and fit, states Inden, with the imperial imperatives of the era, providing the moral justification
 
-### test_query148 · negative_test_query148_00000 · PARTIAL
+### test_query1134 · negative_test_query1134_00001 · PARTIAL
 
-Windows 187084 / 830804 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 8768 passage 9
+Windows 198903 / 577774 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15358 passage 0
 
-Microprocessor integrates CPU control and arithmetic logic circuitry
+Both derive the bite-sized food names from Arabic terms for a mouthful, while adding different usage and ingredient history.
 
 Evaluation | Training
 ---|---
-মাইক্রোপ্রসেসর বা “অণুপ্রক্রিয়াজাতকারক” বলতে এক শ্রেণীর অতিক্ষুদ্র ইলেকট্রনীয় যন্ত্র বা যন্ত্রাংশকে বোঝায়, যেটি ডিজিটাল কম্পিউটার তথা ইলেকট্রনীয় পরিগণকযন্ত্রের কেন্দ্রীয় প্রক্রিয়াজাতকরণ অংশের কাজগুলি সম্পাদন করার জন্য প্রয়োজনীয় গাণিতিক, যুক্তিভিত্তিক ও নিয়ন্ত্রণমূলক ইলেকট্রনীয় বর্তনী ধারণ করে রাখে। এটি এক ধরনের সমন্বিত বর্তনী যা উচ্চতর ভাষাতে লিখিত প্রোগ্রাম তথা নির্দেশনাক্রম যান্ত্রিক | The control unit, ALU, and registers are collectively known as a central processing unit (CPU). Early CPUs were composed of many separate components but since the mid-1970s CPUs have typically been constructed on a single integrated circuit called a microprocessor.
+আরবি শব্দ () (বহুবচন এবং তুর্কি শব্দ যা খাবারটির আকারের কারণের করা হয়েছে৷ এটা একবারে মুখে দেয়া যায় বলে একে এক গাল খাবার বলা হয়। বাংলাতেও মুখে একবার যে খাবার দেয়া যায় তাকে এক লোকমা খাবার বলা হয়ে থাকে। | flavors (red, yellow and green). Hacı Bekir introduced the use of glucose in 1811, shortly after it had been discovered by Gottlieb Kirchhoff. Name The Turkish names lokma and lokum are derived from the Arabic word luqma(t) and its plural luqūm meaning &quot;morsel&quot; and &quot;mouthful&quot; and
 
-### test_query148 · negative_test_query148_00000 · DIFFERENT
+### test_query1135 · negative_test_query1135_00000 · PARTIAL
 
-Windows 187084 / 1343518 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 18422 passage 1
+Windows 198913 / 800361 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 14450 passage 2
 
-Generic processor description without integrated circuit or operations
+Both define polyphyletic groups by independently evolved similarities, while adding different formal definitions and terminology.
 
 Evaluation | Training
 ---|---
-মাইক্রোপ্রসেসর বা “অণুপ্রক্রিয়াজাতকারক” বলতে এক শ্রেণীর অতিক্ষুদ্র ইলেকট্রনীয় যন্ত্র বা যন্ত্রাংশকে বোঝায়, যেটি ডিজিটাল কম্পিউটার তথা ইলেকট্রনীয় পরিগণকযন্ত্রের কেন্দ্রীয় প্রক্রিয়াজাতকরণ অংশের কাজগুলি সম্পাদন করার জন্য প্রয়োজনীয় গাণিতিক, যুক্তিভিত্তিক ও নিয়ন্ত্রণমূলক ইলেকট্রনীয় বর্তনী ধারণ করে রাখে। এটি এক ধরনের সমন্বিত বর্তনী যা উচ্চতর ভাষাতে লিখিত প্রোগ্রাম তথা নির্দেশনাক্রম যান্ত্রিক | Qué es procesador – Definición, Significado y Concepto Cuando hablamos de procesador, delimitamos la posibilidad de recabar información del exterior y llegar a almacenarla de forma ordenada para uso del usuario en cualquier momento, por lo que debes tener en cuenta Qué es un procesado Definición, Significado y Concepto. El procesador ofrece funcionalidad al ordenador, es decir, le provee de herramienta para realizar el trabajo de una manera rápida o lenta según sea la capacidad del mismo y por lo tanto se requiere de un conocimiento avanzado para llegar a tener contacto directo con él. El procesador viene a ser el sistema central del ordenador, puesto que sin él no se tendría los comandos u órdenes que se requieren para establecer una actividad dentro de del mismo y no solo de estos aparatos, sino de muchos más como los móviles, Tablet, entre otros. Que Necesitas - Memoria interna. - Pantalla. - PC. - Intel. - AMD. - Importante elemento. - Trabajo o actividad. - Núcleos. - Caché. - Controlador. - Tarjeta gráfica o inalámbrica. Instrucciones El procesador es la
+বিবর্তনের আলাদা আলাদা ধারায় আবির্ভূত কিছু বাহ্যিক বৈশিষ্ট্যের সাদৃশ্যের ভিত্তিতে যে সমস্ত গোষ্ঠীকে চিহ্নিত করা হয় তারা হল পলিফাইলেটিক (গ্রিক πολύς [পলিস্]/&#x27;বহু&#x27;)। বৃহত্তর অর্থে এমন যে কোনো ট্যাক্সন বা গোষ্ঠী যা মনোফাইলেটিকও নয় আবার প্যারাফাইলেটিকও নয়, তাদের পলিফাইলেটিক বলা যায়। | A polyphyletic (Greek for &quot;of many races&quot;) group is a set of organisms, or other evolving elements, that have been grouped together but do not share an immediate common ancestor. The term is often applied to groups that share characteristics that appear to be similar but have not been inherited from common ancestors; these characteristics are known as homoplasies, and the development and phenomenon of homoplasies is known as convergent evolution. The arrangement of the members of a polyphyletic group is called a polyphyly.
 
-### test_query148 · negative_test_query148_00000 · PARTIAL
+### test_query1135 · negative_test_query1135_00002 · PARTIAL
 
-Windows 187084 / 651417 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 3924 passage 5
+Windows 198915 / 604590 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17258 passage 9
 
-Processor executes instructions via arithmetic logic and control
+Both describe paraphyly in traditional vertebrate classification, while training discusses molecular methods and taxonomic change.
 
 Evaluation | Training
 ---|---
-মাইক্রোপ্রসেসর বা “অণুপ্রক্রিয়াজাতকারক” বলতে এক শ্রেণীর অতিক্ষুদ্র ইলেকট্রনীয় যন্ত্র বা যন্ত্রাংশকে বোঝায়, যেটি ডিজিটাল কম্পিউটার তথা ইলেকট্রনীয় পরিগণকযন্ত্রের কেন্দ্রীয় প্রক্রিয়াজাতকরণ অংশের কাজগুলি সম্পাদন করার জন্য প্রয়োজনীয় গাণিতিক, যুক্তিভিত্তিক ও নিয়ন্ত্রণমূলক ইলেকট্রনীয় বর্তনী ধারণ করে রাখে। এটি এক ধরনের সমন্বিত বর্তনী যা উচ্চতর ভাষাতে লিখিত প্রোগ্রাম তথা নির্দেশনাক্রম যান্ত্রিক | Assistant: The processor, also known as the central processing unit (CPU), is the brain of a computer or electronic device. It is responsible for executing instructions and carrying out calculations. The processor is made up of several parts that work together to ensure the smooth functioning of the device. Firstly, the control unit oversees the entire operation of the processor. It retrieves and interprets instructions from memory and directs the ALU (Arithmetic logic unit) to perform calculations. The ALU performs the arithmetic and logical operations that the processor needs to carry out, such as addition, subtraction, and comparison. Secondly, the memory unit stores data and instructions that the CPU will need to access in order to execute programs. There are two types of memory included; cache memory and RAM. Cache memory is used for temporarily storing high-speed access to frequently used data and instructions, whereas RAM (Random Access Memory) stores the …
+পুরোনো শ্রেণীবিন্যাস ব্যবস্থায় চিহ্নিত অনেক গোষ্ঠীই প্যারাফাইলেটিক, এবং এদের মধ্যে প্রথাগত রাজ্য নির্ভর তত্ত্বটিও পড়ে। এছাড়া মেরুদন্ডীদের প্রথাগত বিভাগগুলোতেও প্যারাফাইলির উপস্থিতি চোখে পড়ার মত। পরিচিত কয়েকটা প্যারাফাইলেটিক গোষ্ঠীর উদাহরণ হলː | es is poor, only molecular phylogenetics offers a reasonable prospect of dating their emergence. However, the use of molecular phylogenetics for dating evolutionary transitions is controversial. It has also proved difficult to produce a detailed classification within the living chordates. Attempts to produce evolutionary &quot;family trees&quot; shows that many of the traditional classes are paraphyletic. While this has been well known since the 19th century, an insistence on only monophyletic taxa has resulted in vertebrate classification being in a state of flux.
 
-### test_query148 · negative_test_query148_00002 · PARTIAL
+### test_query1135 · negative_test_query1135_00005 · PARTIAL
 
-Windows 187089 / 828905 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 7553 passage 5
+Windows 198919 / 864069 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 4212 passage 8
 
-Affordable microprocessor made compact capable microcomputer practical
+Both cover the domains and their relationships, while evaluation adds the history of the prokaryote distinction.
 
 Evaluation | Training
 ---|---
-স্বল্পমূল্যের মাইক্রোপ্রসেসর উদ্ভাবনের ফলে কম্পিউটার প্রকৌশলীরা &quot;মাইক্রোকম্পিউটার&quot; অর্থাৎ অণু-পরিগণকযন্ত্র (অতিক্ষুদ্র পরিগণকযন্ত্র) নির্মাণে সফল হন। এই কম্পিউটার ব্যবস্থাগুলি আকারে ছোট হলেও বিভিন্ন ব্যবসা, শিল্প, স্বাস্থ্যসেবা ও বৈজ্ঞানিক কাজের জন্য প্রয়োজনীয় গণন ক্ষমতার অধিকারী। বর্তমানে আধুনিক সমাজের বহুক্ষেত্রে মাইক্রোপ্রসেসর ব্যবহৃত হচ্ছে। গৃহস্থালি ও দৈনন্দিন বিভিন্ন ইলেকট্রনীয় যন্ত্রপাতি | The invention of the Intel 8080 microprocessor chip in April 1974 made practical the development of the (relatively) affordable mass - market microcomputer. In the USA this first appeared in early 1975 in the form of an unassembled kit, the Altair 8800; shortly afterward pre-assembled Altairs were offered. The sudden popularity of desktop computers happened because the 8080 CPU could represent and manipulate 256 discrete values in its 8 - bit registers. Thus the 7 - bit ASCII standard for the representation of alphanumeric data became feasible for the first time in a machine much smaller and less expensive than the furniture - size minicomputers, with their processors that occupied entire circuit boards. This new class of computer was practical for serious work because it could input, process, and output alphanumeric information. It also enabled sophisticated programs such as database managers and BASIC interpreters to become available to a larger market consisting of people possessing lesser technical skills.
+ইউক্যারিওটদের বাদ দিলে প্রোক্যারিওটরা প্যারাফাইলেটিক, কারণ ইউক্যারিওটরা তাদেরই উত্তরসূরী। ব্যাক্টেরিয়া ও আর্কিয়া প্রোক্যারিওট, কিন্তু আর্কিয়া ও ইউক্যারিওটরা এক সাধারণ পূর্বপুরুষ থেকে বিবর্তিত যাদের ব্যাক্টেরিয়ার সাথে কোনো সম্পর্ক নেই। প্রোক্যারিওট/ইউক্যারিওট বিভাজনের ধারণাটির উদ্ভাবক এডুয়ার্ড চ্যাটন, এবং ১৯৩৭ খ্রিঃ তিনি এর প্রবর্তন করার পর ১৯৬২ খ্রিঃ রজার স্ট্যানিয়ার ও সি. বি. ভান নীল কর্তৃক এটি | The term &quot;bacteria&quot; was traditionally applied to all microscopic, single-cell prokaryotes. However, molecular systematics showed prokaryotic life to consist of two separate domains, originally called Eubacteria and Archaebacteria, but now called Bacteria and Archaea that evolved independently from an ancient common ancestor. The archaea and eukaryotes are more closely related to each other than either is to the bacteria. These two domains, along with Eukarya, are the basis of the three-domain system, which is currently the most widely used classification system in microbiolology. However, due to the relatively recent introduction of molecular systematics and a rapid increase in the number of genome sequences that are available, bacterial classification remains a changing and expanding field. For example, a few biologists argue that the Archaea and Eukaryotes evolved from Gram-positive bacteria.
 
-### test_query148 · negative_test_query148_00003 · PARTIAL
+### test_query1135 · negative_test_query1135_00005 · PARTIAL
 
-Windows 187091 / 387829 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 327 passage 0
+Windows 198919 / 594748 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16563 passage 0
 
-Intel 4004 and Garrett Central Air Data Computer
+Both distinguish bacterial and archaeal prokaryotes and the closer archaeal-eukaryote relationship, while adding different classification and historical details.
 
 Evaluation | Training
 ---|---
-১৯৬০এর দশকের শেষে ও ১৯৭০ এর দশকের শুরুর দিকের ৩টি প্রকল্প হতে মাইক্রোপ্রসেসরের সূচনা হয়। এগুলি হলো, ইন্টেলের ৪০০৪, টেক্সাস ইন্সট্রুমেন্টসের টিএমএসে ১০০০ এবং গ্যারেট এআইরিসার্চ এর সেন্ট্রাল এয়ার ডাটা কম্পিউটার। | By the late 1960s, designers were striving to integrate the central processing unit (CPU) functions of a computer onto a handful of MOS LSI chips, called microprocessor unit (MPU) chipsets. Building on an earlier Busicom design from 1969, Intel introduced the first commercial microprocessor, the 4 - bit Intel 4004, in 1971, followed by its 8 - bit microprocessor 8008 in 1972. In 1969, Lee Boysel, b 8 - bit arithmetic logic units (3800 / 3804) he designed earlier at Fairchild, created the Four - Phase Systems Inc. AL - 1, an 8 - bit CPU slice that was expandable to 32 - bits. In 1970, Steve Geller and Ray Holt of Garrett AiResearch designed the MP944 chipset to implement the F - 14A Central Air Data Computer on six metal-gate chips fabricated by AMI.
+ইউক্যারিওটদের বাদ দিলে প্রোক্যারিওটরা প্যারাফাইলেটিক, কারণ ইউক্যারিওটরা তাদেরই উত্তরসূরী। ব্যাক্টেরিয়া ও আর্কিয়া প্রোক্যারিওট, কিন্তু আর্কিয়া ও ইউক্যারিওটরা এক সাধারণ পূর্বপুরুষ থেকে বিবর্তিত যাদের ব্যাক্টেরিয়ার সাথে কোনো সম্পর্ক নেই। প্রোক্যারিওট/ইউক্যারিওট বিভাজনের ধারণাটির উদ্ভাবক এডুয়ার্ড চ্যাটন, এবং ১৯৩৭ খ্রিঃ তিনি এর প্রবর্তন করার পর ১৯৬২ খ্রিঃ রজার স্ট্যানিয়ার ও সি. বি. ভান নীল কর্তৃক এটি | tes. However, molecular systematics showed prokaryotic life to consist of two separate domains, originally called Eubacteria and Archaebacteria, but now called Bacteria and Archaea that evolved independently from an ancient common ancestor. The archaea and eukaryotes are more closely related to each other than either is to the bacteria. These two domains, along with Eukarya, are the basis of the three-domain system, which is currently the most widely used classification system in microbiolology. However, due to the relatively recent introduction of molecular systematics and a rapid increase in the number of genome sequences that are available, bacterial classification remains a changing and expanding field. For example, a few biologists argue that the Archaea and Eukaryotes evolved from gram-positive bacteria. The identification of bacteria in the laboratory is particularly relevant in medicine, where the correct treatment is determined by the bacterial species causing an infection. Consequently, the need to identify human pathogens was a major impetus for the development of
 
-### test_query148 · negative_test_query148_00005 · PARTIAL
+### test_query1135 · negative_test_query1135_00006 · PARTIAL
 
-Windows 187093 / 387829 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 327 passage 0
+Windows 198921 / 598867 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16854 passage 11
 
-Intel four-bit 1971 and eight-bit 1972 processors
+Both list the divisions of bony fish and explain tetrapod ancestry, while training lists other fish groups.
 
 Evaluation | Training
 ---|---
-১৯৭১ সালে ইন্টেল দ্বারা নির্মিত ৪-বিটের মাইক্রোপ্রসেসরগুলোকে ১ম প্রজন্মের মাইক্রোপ্রসেসর বলা হতো, যেগুলোর অস্তিত্ব ছিলো ১৯৭১-৭২ পর্যন্ত। এই মাইক্রোপ্রসেসরকে বিদায় জানাতে ইন্টেল ১৯৭২ সালে নিয়ে আসে ৮-বিটের এক উন্নত ও শক্তিশালী মাইক্রোপ্রসেসর যার নাম ছিলো ইন্টেল-৮০০৮, একে পরে পুনর্গঠন করে রুপ দেওয়া হয় ৮০৮৮ নামে। এগুলো ৮-বিটের ডাটা নিয়ে কাজ করতে পারে। ৮০০৮এর কিছু সমস্যাকে সমাধান করে ১৯৭৪ সালে ইন্টেল পরিচয় | By the late 1960s, designers were striving to integrate the central processing unit (CPU) functions of a computer onto a handful of MOS LSI chips, called microprocessor unit (MPU) chipsets. Building on an earlier Busicom design from 1969, Intel introduced the first commercial microprocessor, the 4 - bit Intel 4004, in 1971, followed by its 8 - bit microprocessor 8008 in 1972. In 1969, Lee Boysel, b 8 - bit arithmetic logic units (3800 / 3804) he designed earlier at Fairchild, created the Four - Phase Systems Inc. AL - 1, an 8 - bit CPU slice that was expandable to 32 - bits. In 1970, Steve Geller and Ray Holt of Garrett AiResearch designed the MP944 chipset to implement the F - 14A Central Air Data Computer on six metal-gate chips fabricated by AMI.
+অস্থিবিশিষ্ট মাছ বা অস্টিক্‌থিসরা প্যারাফাইলেটিক, কারণ অ্যাক্টিনোপ্টেরিজিয়াই ও সার্কোপ্টেরিজিয়াই - এই দুই গোষ্ঠী নিয়ে অস্টিক্‌থিস গঠিত, এবং চতুষ্পদরা এদের সাধারণ পূর্বপুরুষ থেকে উদ্ভূত হলেও অস্টিক্‌থিসদের মধ্যে চতুষ্পদদের গণ্য করা হয় না। | that is, any clade containing all fish also contains the tetrapods, which are not fish. For this reason, groups such as the &quot;Class Pisces&quot; seen in older reference works are no longer used in formal classifications. Traditional classification divide fish into three extant classes, and with extinct forms sometimes classified within the tree, sometimes as their own classes: &#42; Class Agnatha (jawless fish) &#42;&#42; Subclass Cyclostomata (hagfish and lampreys) &#42;&#42; Subclass Ostracodermi (armoured jawless fish) † &#42; Class Chondrichthyes (cartilaginous fish) &#42;&#42; Subclass Elasmobranchii (sharks and rays) &#42;&#42; Subclass Holocephali (chimaeras and extinct relatives) &#42; Class Placodermi (armoured fish) † &#42; Class Acanthodii (&quot;spiny sharks&quot;, sometimes classified under bony fishes)† &#42; Class Osteichthyes (bony fish) &#42;&#42; Subclass Actinopterygii (ray finned fishes) &#42;&#42; Subclass Sarcopterygii (fleshy finned fishes, ancestors of tetrapods) The above scheme is the one most commonly encountered in non-specialist and general works. Many of the above groups are paraphyletic, in that they have given
 
-### test_query149 · negative_test_query149_00000 · PARTIAL
+### test_query1136 · negative_test_query1136_00002 · PARTIAL
 
-Windows 187098 / 1343445 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 18380 passage 12
+Windows 198927 / 1626133 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 26114 passage 4
 
-B2B constitutes eighty percent of electronic commerce
+Both divide the Quaternary into Pleistocene and Holocene, while training gives start dates.
 
 Evaluation | Training
 ---|---
-ব্যবসা-থেকে-ব্যবসা ইলেকট্রনিক কমার্স সম্পাদিত হয় একাধিক ব্যবসা প্রতিষ্ঠানের মধ্যে। ৮০ শতাংশের (৮০%) মত ইলেকট্রনিক কমার্স ব্যবসা-থেকে-ব্যবসা প্রকার এর অন্তর্ভুক্ত। | o, el llamado bussines to consumers B2C, la venta a los consumidores. Esto sólo representa el 20% del total de las transacciones electrónicas comerciales en Internet. El 80% son transacciones de empresa a empresa para relaciones comerciales entre las empresas y esto se está acentuando en estos momentos (B2B). Es decir, que el volumen crece y, por tanto, al crecer el volumen global, también crece el número de transacciones hacia los consumidores. El volumen que crece mucho más, en términos absolutos y relativos, es el de relación de empresa a empresa. ¿Qué está ocurriendo? Que casi todo el trabajo interior de empresa, de relación con los proveedores y de relación con los clientes se está haciendo por la red.
+কোয়াটারনারি পর্যায় শুরু হয় নিওজিন পর্যায়ের পর, এবং আজও এই পর্যায়টি চলছে। কোয়াটারনারি পর্যায়ে হিমায়ন এবং আন্তঃহিমায়ন সময়কাল অন্তর্ভুক্ত যেগুলো যথাক্রমে প্লাইস্টোসিন এবং হলোসিন নামে পরিচিত। | The Quaternary Period is a geologic time period that can be separated into two epochs, the Pleistocene (&quot;most recent&quot;) Epoch, generally defined as beginning about 2.58 million years ago, and the Holocene (&quot;wholly modern&quot;) Epoch, which began about 11,700 years ago.
 
-### test_query149 · negative_test_query149_00001 · PARTIAL
+### test_query1136 · negative_test_query1136_00002 · PARTIAL
 
-Windows 187099 / 1449134 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 54447 passage 0
+Windows 198927 / 1626130 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 26114 passage 1
 
-B2C direct business-to-consumer electronic sales
+Both identify the current period and its two epochs, while training gives the science&#x27;s goals and history.
 
 Evaluation | Training
 ---|---
-ব্যবসা-থেকে-গ্রাহক (B2C) ব্যবসা-থেকে-গ্রাহক ইলেকট্রনিক কমার্স সম্পাদিত হয় ব্যবসা প্রতিষ্ঠান ও গ্রাহকের মধ্যে। এই প্রকারে দ্বিতীয় সর্বাপেক্ষা বেশি ইলেকট্রনিক বাণিজ্য সম্পাদন হয়ে থাকে। | B2C (pronuncia-se bí-tchu-ci), é uma sigla em inglês que significa business to consumer, que em português pode ser traduzido como um tipo de relação comercial direta entre empresas (business) e consumidores (consumers). Nesse modelo, é bastante comum que as relações financeiras aconteçam na internet, ou seja, através de plataformas de e-commerce, ou seja, sites de venda. O modelo B2C envolve um produto ou serviço sendo vendido por uma empresa em troca de dinheiro do consumidor. O comprador do seu produto é o seu consumidor final, e não um intermediário como uma distribuidora, por exemplo. Como usar a expressão B2C: Exemplo 1 “A ideia do meu negócio é oferecer serviços online de aulas particulares em um formato B2C.” Exemplo 2 “Eu conheço bem o meu cliente final porque o meu negócio é B2C .”
+কোয়াটারনারি পর্যায় শুরু হয় নিওজিন পর্যায়ের পর, এবং আজও এই পর্যায়টি চলছে। কোয়াটারনারি পর্যায়ে হিমায়ন এবং আন্তঃহিমায়ন সময়কাল অন্তর্ভুক্ত যেগুলো যথাক্রমে প্লাইস্টোসিন এবং হলোসিন নামে পরিচিত। | Quaternary science is the subfield of geology which studies the Quaternary Period commonly known as the ice age. The Quaternary Period is a time period that started around 2.58 million years ago and continues today. This period is divided into two epochs – the Pleistocene Epoch and the Holocene Epoch. The aim of Quaternary science is to understand everything that happened during the Pleistocene Epoch and the Holocene Epoch to be able to acquire fundamental knowledge about Earth&#x27;s environment, ecosystem, climate changes, etc. Quaternary science was first studied during the nineteenth century by Georges Cuvier, a French scientist. Most Quaternary scientists have studied the history of the Quaternary to predict future changes in climate.
 
-### test_query150 · negative_test_query150_00005 · PARTIAL
+### test_query1136 · negative_test_query1136_00002 · PARTIAL
 
-Windows 187111 / 580592 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15557 passage 2
+Windows 198927 / 487550 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 5231 passage 3
 
-Kosher and halal use cutting and blood drainage
+Both give the Quaternary&#x27;s two epochs and interglacial character, with different contextual dates and boundaries.
 
 Evaluation | Training
 ---|---
-তিনটি পদ্ধতিই ধারালো ছুরি ব্যবহার করে। কোশার, শেচিতা ও হালাল পদ্ধতিতে, প্রাণীটিকে দ্রুত গতিতে বধ করা হয়, নিরবচ্ছিন্নভাবে শ্বাসনালি, খাদ্যনালী, ক্যারোটিড ধমনী, জাগুলার শিরা ও ভ্যাগাস স্নায়ু বিচ্ছিন্ন করা হয়, এর পরে একটি সময় যেখানে পশুর রক্ত ​​বের হয় বাইরে। ঝাটকা পদ্ধতিতে, একটি দ্রুত নিরবচ্ছিন্ন কাটা মাথা এবং মেরুদণ্ড বিচ্ছিন্ন করে। হালাল ও শেচিতা উভয় পদ্ধতিতে, বধ প্রক্রিয়া শুরু করার সময় ঈশ্বরের কাছে | exsanguination is mandated by Judaic kashrut (kosher) and Islamic dhabihah (halal) dietary laws. The double edged pointed knife is prohibited. Instead, a long knife with a squared off end is used that in Jewish law must be at least twice the width of the animal&#x27;s neck. The operation of sticking or exsanguination is executed faster than when using the pointed knife, as four large blood vessels in the neck are severed simultaneously. A 1978 study at the University of Veterinary Medicine Hanover indicates
+কোয়াটারনারি পর্যায় শুরু হয় নিওজিন পর্যায়ের পর, এবং আজও এই পর্যায়টি চলছে। কোয়াটারনারি পর্যায়ে হিমায়ন এবং আন্তঃহিমায়ন সময়কাল অন্তর্ভুক্ত যেগুলো যথাক্রমে প্লাইস্টোসিন এবং হলোসিন নামে পরিচিত। | The Holocene (/ ˈhɒləˌsiːn, ˈhoʊ - /) is the current geological epoch. It began approximately 11,650 years before present, after the last glacial period. The Holocene and the preceding Pleistocene together form the Quaternary period. The Holocene has been identified with the current warm period, known as MIS 1, and is considered by some to be an interglacial period.
 
-### test_query151 · negative_test_query151_00000 · PARTIAL
+### test_query1136 · negative_test_query1136_00002 · PARTIAL
 
-Windows 187115 / 1354351 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 21260 passage 10
+Windows 198927 / 697662 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 1028 passage 5
 
-Olympic gold and bronze rank conventions match
+Both describe ongoing Quaternary glacial and interglacial cycles, while training distinguishes the last glacial episode.
 
 Evaluation | Training
 ---|---
-শীর্ষস্থান বা চ্যাম্পিয়ন এবং তৃতীয় স্থানের অধিকারী খেলোয়াড় বা দলকে সনাতনী ধারায় যথাক্রমে স্বর্ণপদক এবং ব্রোঞ্জপদক প্রদান করা হয়ে থাকে। | An Olympic medal is awarded to successful competitors at one of the Olympic Games. There are three classes of medal to be won: gold, silver, and bronze, awarded to first, second, and third place, respectively. The granting of awards is laid out in detail in the Olympic protocols.
+কোয়াটারনারি পর্যায় শুরু হয় নিওজিন পর্যায়ের পর, এবং আজও এই পর্যায়টি চলছে। কোয়াটারনারি পর্যায়ে হিমায়ন এবং আন্তঃহিমায়ন সময়কাল অন্তর্ভুক্ত যেগুলো যথাক্রমে প্লাইস্টোসিন এবং হলোসিন নামে পরিচিত। | The last glacial period, popularly known as the Ice Age, was the most recent glacial period, which occurred from years ago. This most recent glacial period is part of a larger pattern of glacial and interglacial periods known as the Quaternary glaciation ( years ago to present). From this point of view, scientists consider this &quot;ice age&quot; to be merely the latest glaciation event in a much larger ice age, one that dates back over two million years and is still ongoing.
 
-### test_query151 · negative_test_query151_00000 · PARTIAL
+### test_query1136 · negative_test_query1136_00006 · PARTIAL
 
-Windows 187115 / 451219 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4443 passage 9
+Windows 198931 / 1502652 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 6483 passage 6
 
-Bronze conventionally awarded to third-place finisher
+Both propose a roughly industrial-era Anthropocene onset from human environmental impacts, while supplying different evidence and status details.
 
 Evaluation | Training
 ---|---
-শীর্ষস্থান বা চ্যাম্পিয়ন এবং তৃতীয় স্থানের অধিকারী খেলোয়াড় বা দলকে সনাতনী ধারায় যথাক্রমে স্বর্ণপদক এবং ব্রোঞ্জপদক প্রদান করা হয়ে থাকে। | o the next place finishers, has been adopted in other competitive fields, such as music and writing, as well as some competitive games. Typically bronze medals are awarded only to third place, but in some contests there is some variety, such as International barbershop music contests where bronze medals are awarded for third, fourth, and fifth place.
+প্রায় ২০০ বছর আগে শিল্প বিপ্লবের মধ্য দিয়ে শুরু হওয়া বৈশ্বিক পরিবেশে মানবসৃষ্ট প্রভাবের চিহ্ন হিসেবে তৃতীয় যুগ হিসেবে অ্যানথ্রোপসিনকে প্রস্তাব করা হয়। অ্যানথ্রোপসিন আনুষ্ঠানিকভাবে আইসিএস দ্বারা মনোনীত করা হয় নি, তবে একটি কার্যনির্বাহী গোষ্ঠী এটিকে একটি যুগ বা উপ-পর্যায় হিসেবে প্রতিষ্ঠিত করার প্রস্তাব নিয়ে কাজ করে চলেছে। | To assign a more specific date to the onset of the &quot;anthropocene&quot; seems somewhat arbitrary, but we propose the latter part of the 18th century, although we are aware that alternative proposals can be made (some may even want to include the entire holocene). However, we choose this date because, during the past two centuries, the global effects of human activities have become clearly noticeable. This is the period when data retrieved from glacial ice cores show the beginning of a growth in the atmospheric concentrations of several &quot;greenhouse gases&quot;, in particular CO2 and CH4. Such a starting date also coincides with James Watt&#x27;s invention of the steam engine in 1784.
 
-### test_query151 · negative_test_query151_00000 · PARTIAL
+### test_query1137 · negative_test_query1137_00001 · DIFFERENT
 
-Windows 187115 / 1024720 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 6063 passage 12
+Windows 198935 / 984727 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3493 passage 4
 
-Gold for first and bronze for third
+The accounts apply the same Avestan list to different regions, Bactria and Varena.
 
 Evaluation | Training
 ---|---
-শীর্ষস্থান বা চ্যাম্পিয়ন এবং তৃতীয় স্থানের অধিকারী খেলোয়াড় বা দলকে সনাতনী ধারায় যথাক্রমে স্বর্ণপদক এবং ব্রোঞ্জপদক প্রদান করা হয়ে থাকে। | Three medals are awarded: gold for first place, silver for second place, and bronze for third place. Tie breakers have not been used in every year. In the event of a tie between two gymnasts, both names are listed, and the following position (second for a tie for first, third for a tie for second) is left empty because a medal was not awarded for that position. If three gymnastics tied for a position, the following two positions are left empty.
+আবেস্তায় অঞ্চলটিকে &quot;অনিন্দ্য ব্যাকট্রিয়া, পতাকাসমেত মুকুটপরিহিত&quot; এবং সর্বোচ্চ দেবতা আহুরা মাজদা যে ষোলটি নিখুঁত ইরানি ভূমি তৈরি করেছিলেন সেগুলির মধ্যে একটি বলে উল্লেখ করা হয়েছে। এটি জরাথুস্ট্রবাদের প্রাথমিক কেন্দ্রগুলির একটি এবং ইরানের কিংবদন্তি কায়ানীয় রাজত্বের রাজধানী। ব্যাকট্রিয়াকে মহান দারিয়াস-এর বেহিসতুন শিলালিপিতে হাখমানেশি সাম্রাজ্যের অন্যতম সত্রপ হিসাবে উল্লেখ করা হয়েছে; এটি ছিলো একটি | The sacred texts of Zend Avesta and Vendidad mentions Varəna, the Avestan predecessor of the name for Bannu, as one of the sixteen most beautiful and perfect lands created by Ahura Mazda. Bannu is the homeland and birthplace of Fereydun;
 
-### test_query151 · negative_test_query151_00002 · PARTIAL
+### test_query114 · negative_test_query114_00004 · PARTIAL
 
-Windows 187118 / 421677 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2926 passage 15
+Windows 186719 / 1466690 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1888 passage 14
 
-Gold for commander, silver officers and foreign parallels
+Biological phosphates comprise ATP and nucleic acids
 
 Evaluation | Training
 ---|---
-প্রেসিডেন্ট সংশ্লিষ্ট ও মনোনীত সামরিক ব্যক্তিকে স্বর্ণপদক প্রদান করবেন। এতে আরো বলা হয়, কমান্ডিং অফিসারকে স্বর্ণপদক এবং তার অধীনস্থ কর্মকর্তাকে রৌপ্যপদক প্রদান করা হবে। অন্যান্য দেশগুলোও তাদের সামরিক এবং নৌ-বিজয়ে একই ধরনের সম্মাননা প্রদানের চর্চা করতে শুরু করে। | d with 24 carat gold. Before 1980 they were struck in 23 carat gold. Military origins Before the establishment of standard military awards, e.g., the Medal of Honor, it was common practice to have a medal specially created to provide national recognition for a significant military or naval victory or accomplishment. In the United States, Congress would enact a resolution asking the President to reward those responsible. The commanding officer would receive a gold medal and his officers silver medals. Other countries similarly honored their military and naval victors in a similar fashion. Competition medals Medals have historically been given as prizes in various types of competitive activities, especially athletics. Traditionally, medals are made of the following metals: # Gold (or another yellow metal, e.g., brass) # Silver (or another grey metal, e.g., steel) # Bronze Occasionally, Platinum medals can be awarded. These metals designate the first three Ages of Man in Greek mythology: the Golden Age, when men lived among the gods, the Silver Age, where youth lasted a
+ফসফরাস জীবনধারনের জন্য গুরুত্বপূর্ণ। আমাদের জীবনধারনের অত্যাবশ্যকীয় উপাদান DNA,RNA ও ATP এর কম্পোনেন্ট হিসেবে কাজ করে ফসফেট। আবার,,কোষ ঝিল্লির অন্যতম উপাদান ফসফোলিপিড হিসেবেও এটির গুরুত্ব অপরিসীম। জীবন ও ফসফরাসের মধ্যে সংযোগ খুঁজতে গিয়ে সর্বপ্রথম এটি #ইউরিনে পাওয়া যায়।একসময় #হাড়ের_ভস্ম ছিল গুরুত্বপূর্ণ ফসফেটের উৎস। | Alkyl phosphates belong to a group of organic compounds called organophosphates. They are esters of phosphoric acid H3PO4 and corresponding alcohol. For example, the formula of methyl phosphate is CH3-H2PO4, dimethyl phosphate – (CH3)2HPO4 and trimethyl phosphate – (CH3)3PO4. Alkyl phosphates are widely distributed in nature, and form the basis of most biological processes. For example, high energy metabolites such as ATP and PEP are alkyl phosphates, as are nucleic acids such as DNA and RNA. Alkyl phosphates are also important medicinally, for example the HIV drug AZT is inactive until it becomes an alkyl phosphate in vivo.
 
-### test_query151 · negative_test_query151_00002 · PARTIAL
+### test_query114 · negative_test_query114_00004 · PARTIAL
 
-Windows 187117 / 524293 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 11532 passage 6
+Windows 186719 / 590398 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16245 passage 14
 
-Highest decoration awarded by President for Congress
+Phosphorus constituents of DNA RNA and ATP
 
 Evaluation | Training
 ---|---
-সামরিক বাহিনীতে পুরস্কার প্রদানের সুনির্দিষ্ট মানদণ্ড প্রবর্তনের পূর্বে সর্বোচ্চ সামরিক সম্মাননা হিসেবে মেডেল অব অনার প্রদান করা হতো। উল্লেখযোগ্য সামরিক সফলতা অথবা নৌ বিজয় অথবা অর্জিত গুণাবলীকে জাতীয় পর্যায়ে স্বীকৃতি প্রদানের লক্ষ্যে স্বর্ণপদক দেয়া হয়। মার্কিন যুক্তরাষ্ট্রের কংগ্রেস আইনসভায় এ সংক্রান্ত অধ্যাদেশ জারী করা হয় যাতে প্রেসিডেন্ট সংশ্লিষ্ট ও মনোনীত সামরিক ব্যক্তিকে স্বর্ণপদক প্রদান | The Medal of Honor is the United States of America&#x27;s highest and most prestigious personal military decoration that may be awarded to recognize U.S. military service members who distinguished themselves by acts of valor. The medal is normally awarded by the President of the United States in the name of the U.S. Congress. There are three versions of the medal, one for the Army, one for the Navy, and one for the Air Force. Personnel of the Marine Corps and Coast Guard receive the Navy version. U.S. awards, including the Medal of Honor, do not have post-nominal titles, and while there is no official abbreviation, the most common abbreviations are &quot;MOH&quot; and &quot;MH&quot;. The Medal of Honor is the oldest continuously issued combat decoration of the United States armed forces.
+ফসফরাস জীবনধারনের জন্য গুরুত্বপূর্ণ। আমাদের জীবনধারনের অত্যাবশ্যকীয় উপাদান DNA,RNA ও ATP এর কম্পোনেন্ট হিসেবে কাজ করে ফসফেট। আবার,,কোষ ঝিল্লির অন্যতম উপাদান ফসফোলিপিড হিসেবেও এটির গুরুত্ব অপরিসীম। জীবন ও ফসফরাসের মধ্যে সংযোগ খুঁজতে গিয়ে সর্বপ্রথম এটি #ইউরিনে পাওয়া যায়।একসময় #হাড়ের_ভস্ম ছিল গুরুত্বপূর্ণ ফসফেটের উৎস। | , carbon can form many groups of important biological compounds including sugars, lignans, chitins, alcohols, fats, and aromatic esters, carotenoids and terpenes. With nitrogen it forms alkaloids, and with the addition of sulfur also it forms antibiotics, amino acids, and rubber products. With the addition of phosphorus to these other elements, it forms DNA and RNA, the chemical-code carriers of life, and adenosine triphosphate (ATP), the most important energy-transfer molecule in all living cells. Inorganic compounds Commonly carbon-containing compounds which are associated
 
-### test_query151 · negative_test_query151_00002 · PARTIAL
+### test_query114 · negative_test_query114_00004 · PARTIAL
 
-Windows 187117 / 421677 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2926 passage 15
+Windows 186719 / 599665 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16912 passage 0
 
-Congressional medals recognize military and naval accomplishments
+Phosphates occur in ATP and nucleic acid backbone
 
 Evaluation | Training
 ---|---
-সামরিক বাহিনীতে পুরস্কার প্রদানের সুনির্দিষ্ট মানদণ্ড প্রবর্তনের পূর্বে সর্বোচ্চ সামরিক সম্মাননা হিসেবে মেডেল অব অনার প্রদান করা হতো। উল্লেখযোগ্য সামরিক সফলতা অথবা নৌ বিজয় অথবা অর্জিত গুণাবলীকে জাতীয় পর্যায়ে স্বীকৃতি প্রদানের লক্ষ্যে স্বর্ণপদক দেয়া হয়। মার্কিন যুক্তরাষ্ট্রের কংগ্রেস আইনসভায় এ সংক্রান্ত অধ্যাদেশ জারী করা হয় যাতে প্রেসিডেন্ট সংশ্লিষ্ট ও মনোনীত সামরিক ব্যক্তিকে স্বর্ণপদক প্রদান | d with 24 carat gold. Before 1980 they were struck in 23 carat gold. Military origins Before the establishment of standard military awards, e.g., the Medal of Honor, it was common practice to have a medal specially created to provide national recognition for a significant military or naval victory or accomplishment. In the United States, Congress would enact a resolution asking the President to reward those responsible. The commanding officer would receive a gold medal and his officers silver medals. Other countries similarly honored their military and naval victors in a similar fashion. Competition medals Medals have historically been given as prizes in various types of competitive activities, especially athletics. Traditionally, medals are made of the following metals: # Gold (or another yellow metal, e.g., brass) # Silver (or another grey metal, e.g., steel) # Bronze Occasionally, Platinum medals can be awarded. These metals designate the first three Ages of Man in Greek mythology: the Golden Age, when men lived among the gods, the Silver Age, where youth lasted a
+ফসফরাস জীবনধারনের জন্য গুরুত্বপূর্ণ। আমাদের জীবনধারনের অত্যাবশ্যকীয় উপাদান DNA,RNA ও ATP এর কম্পোনেন্ট হিসেবে কাজ করে ফসফেট। আবার,,কোষ ঝিল্লির অন্যতম উপাদান ফসফোলিপিড হিসেবেও এটির গুরুত্ব অপরিসীম। জীবন ও ফসফরাসের মধ্যে সংযোগ খুঁজতে গিয়ে সর্বপ্রথম এটি #ইউরিনে পাওয়া যায়।একসময় #হাড়ের_ভস্ম ছিল গুরুত্বপূর্ণ ফসফেটের উৎস। | Of the organic compounds with biological relevance, carbohydrates contain the largest proportion by mass of oxygen. All fats, fatty acids, amino acids, and proteins contain oxygen (due to the presence of carbonyl groups in these acids and their ester residues). Oxygen also occurs in phosphate () groups in the biologically important energy-carrying molecules ATP and ADP, in the backbone and the purines (except adenine) and pyrimidines of RNA and DNA, and in bones
 
-### test_query151 · negative_test_query151_00003 · PARTIAL
+### test_query1140 · negative_test_query1140_00001 · PARTIAL
 
-Windows 3991 / 421677 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2926 passage 15
+Windows 198968 / 548080 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13350 passage 7
 
-Athletic competition medals historically use several metals
+Both describe 1920s axial research and Whittle&#x27;s centrifugal design, while training adds Jendrassik&#x27;s development.
 
 Evaluation | Training
 ---|---
-জয়-পরাজয় নির্ধারণী প্রতিযোগিতায় পদক প্রদান অনেক পূর্ব থেকেই প্রবর্তিত হয়েছে। ক্রীড়া প্রতিযোগিতা বিশেষতঃ এথলেটিক্সে বিভিন্ন ধরনের পদক প্রদান করা হয়। ঐতিহ্যগতভাবে পদকে বিভিন্ন ধরনের ধাতব পদার্থ ব্যবহার করা হয়। তন্মধ্যে - | d with 24 carat gold. Before 1980 they were struck in 23 carat gold. Military origins Before the establishment of standard military awards, e.g., the Medal of Honor, it was common practice to have a medal specially created to provide national recognition for a significant military or naval victory or accomplishment. In the United States, Congress would enact a resolution asking the President to reward those responsible. The commanding officer would receive a gold medal and his officers silver medals. Other countries similarly honored their military and naval victors in a similar fashion. Competition medals Medals have historically been given as prizes in various types of competitive activities, especially athletics. Traditionally, medals are made of the following metals: # Gold (or another yellow metal, e.g., brass) # Silver (or another grey metal, e.g., steel) # Bronze Occasionally, Platinum medals can be awarded. These metals designate the first three Ages of Man in Greek mythology: the Golden Age, when men lived among the gods, the Silver Age, where youth lasted a
+অ্যালান আর্নল্ড গ্রিফিথ 1926 সালে কম্প্রেসর(সংক্ষেপক) ডিজাইনের উপর একটি কাগজ প্রকাশ করেছিলেন। রয়্যাল এয়ারক্র্যাফ্ট প্রতিষ্ঠান পরবর্তীতে অ্যাক্সিয়াল(অক্ষীয়) কম্প্রেসর-ভিত্তিক ডিজাইনগুলি অনুসন্ধান করে যা একটি প্রপেলারকে চালাতে পারবে। 1929 সাল থেকে, ফ্রাঙ্ক হিটল কেন্দ্রবিমুখ (সেন্ট্রিফুগাল) কম্প্রেসর-ভিত্তিক ডিজাইনের কাজ শুরু করেন যা ইঞ্জিন দ্বারা উৎপাদিত সমস্ত গ্যাস শক্তি জেট থ্রাস্টের জন্য ব্যবহার করবে। | design in 1926. Subsequent work at the Royal Aircraft Establishment investigated axial turbine designs that could be used to supply power to a shaft and thence a propeller. From 1929, Frank Whittle began work on centrifugal turbine designs that would deliver pure jet thrust. The world&#x27;s first turboprop was designed by the Hungarian mechanical engineer György Jendrassik. Jendrassik published a turboprop idea in 1928, and on 12 March 1929 he patented his invention. In 1938, he built a small-scale (100 Hp; 74.6 kW) experimental gas turbine. The larger Jendrassik Cs-1, with a predicted output of 1,000 bhp, was produced and tested at the Ganz Works in Budapest between 1937 and 1941. It was of axial-flow design with 15 compressor and 7 turbine stages, annular combustion chamber and many other modern features. First run in 1940, combustion problems limited its output to 400 bhp. In 1941,the engine was abandoned due to war, and the factory was turned over to conventional engine production. The world&#x27;s first turboprop engine that went into mass production was designed by a German
 
-### test_query151 · negative_test_query151_00004 · PARTIAL
+### test_query1140 · negative_test_query1140_00002 · PARTIAL
 
-Windows 187119 / 1354351 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 21260 passage 10
+Windows 198969 / 548080 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13350 passage 7
 
-First three ranks receive gold silver bronze
+Both credit Jendrassik and describe his early experiment and Cs-1, with a different patent year and extra engine details.
 
 Evaluation | Training
 ---|---
-পুরস্কার প্রদানের ক্ষেত্রে ধারাবাহিকভাবে শীর্ষস্থান অর্জনকারীকে স্বর্ণ, রৌপ্য এবং ব্রোঞ্জ পদকের মাধ্যমে কমপক্ষে ঊনবিংশ শতক থেকে প্রদান করা হচ্ছে। | An Olympic medal is awarded to successful competitors at one of the Olympic Games. There are three classes of medal to be won: gold, silver, and bronze, awarded to first, second, and third place, respectively. The granting of awards is laid out in detail in the Olympic protocols.
+বিশ্বের প্রথম টার্বোপ্রপ ডিজাইন(নকশা) করেছিলেন হাঙ্গেরিয়ান মেকানিকাল ইঞ্জিনিয়ার গাইরিগিরি জেন্দ্রাসিক । জেন্ড্রাসিক ১৯২৮ সালে একটি টার্বোপ্রপ আইডিয়া(পরিকল্পনা) প্রকাশ করেছিলেন এবং ১৯২২ সালের ১২ মার্চ তিনি তার আবিষ্কার উন্মুক্ত করেন। ১৯৩৮সালে, তিনি একটি ছোট-পাল্লার(১০০হর্সপাওয়ার; ৭৪.৬কিলোওয়াট) পরীক্ষামূলক গ্যাস টারবাইন তৈরি করেছিলেন। বৃহত্তর জেন্দ্রাসিক সিএস -১, আনুমানিক এক হাজার বিএইচপি(ব্রেক হর্স | design in 1926. Subsequent work at the Royal Aircraft Establishment investigated axial turbine designs that could be used to supply power to a shaft and thence a propeller. From 1929, Frank Whittle began work on centrifugal turbine designs that would deliver pure jet thrust. The world&#x27;s first turboprop was designed by the Hungarian mechanical engineer György Jendrassik. Jendrassik published a turboprop idea in 1928, and on 12 March 1929 he patented his invention. In 1938, he built a small-scale (100 Hp; 74.6 kW) experimental gas turbine. The larger Jendrassik Cs-1, with a predicted output of 1,000 bhp, was produced and tested at the Ganz Works in Budapest between 1937 and 1941. It was of axial-flow design with 15 compressor and 7 turbine stages, annular combustion chamber and many other modern features. First run in 1940, combustion problems limited its output to 400 bhp. In 1941,the engine was abandoned due to war, and the factory was turned over to conventional engine production. The world&#x27;s first turboprop engine that went into mass production was designed by a German
 
-### test_query151 · negative_test_query151_00004 · PARTIAL
+### test_query1140 · negative_test_query1140_00002 · PARTIAL
 
-Windows 187119 / 421678 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2926 passage 15
+Windows 198970 / 548080 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 13350 passage 7
 
-Medal sequence established by nineteenth century
+Both describe the Cs-1 specifications and combustion problems, while training adds earlier turbine developments.
 
 Evaluation | Training
 ---|---
-পুরস্কার প্রদানের ক্ষেত্রে ধারাবাহিকভাবে শীর্ষস্থান অর্জনকারীকে স্বর্ণ, রৌপ্য এবং ব্রোঞ্জ পদকের মাধ্যমে কমপক্ষে ঊনবিংশ শতক থেকে প্রদান করা হচ্ছে। | medals can be awarded. These metals designate the first three Ages of Man in Greek mythology: the Golden Age, when men lived among the gods, the Silver Age, where youth lasted a hundred years, and the Bronze Age, the era of heroes. The custom of awarding the sequence of gold, silver, and bronze medals for the first three highest achievers dates from at least the 19th century, with the National Association of Amateur Athletes in the United States awarding such medals as early as 1884. This standard was adopted for Olympic competition at the
+ন। বৃহত্তর জেন্দ্রাসিক সিএস -১, আনুমানিক এক হাজার বিএইচপি(ব্রেক হর্স পাওয়ার) আউটপুট সহ, ১৯৩৭ থেকে ১৯৪১ সালের মধ্যে বুদাপেস্টের গাঞ্জ ওয়ার্কসে উৎপাদিত ও পরীক্ষিত হয়েছিল। এটি ১৫টি কম্প্রেসর এবং ৭সারি টারবাইন, বলয়াকার দাহ কুঠরিযুক্ত অক্ষীয়-প্রবাহের ডিজাইনের ছিল। প্রথম ১৯৪০সালে চালানো এই ইঞ্জিনের দহন সমস্যাগুলি আউটপুট ৪০০বিএইচপি এ সীমাবদ্ধ করে ফেলে। ১৯৪১সালে, যুদ্ধের কারণে ইঞ্জিনটি পরিত্যক্ত হয়ে যায় এবং | design in 1926. Subsequent work at the Royal Aircraft Establishment investigated axial turbine designs that could be used to supply power to a shaft and thence a propeller. From 1929, Frank Whittle began work on centrifugal turbine designs that would deliver pure jet thrust. The world&#x27;s first turboprop was designed by the Hungarian mechanical engineer György Jendrassik. Jendrassik published a turboprop idea in 1928, and on 12 March 1929 he patented his invention. In 1938, he built a small-scale (100 Hp; 74.6 kW) experimental gas turbine. The larger Jendrassik Cs-1, with a predicted output of 1,000 bhp, was produced and tested at the Ganz Works in Budapest between 1937 and 1941. It was of axial-flow design with 15 compressor and 7 turbine stages, annular combustion chamber and many other modern features. First run in 1940, combustion problems limited its output to 400 bhp. In 1941,the engine was abandoned due to war, and the factory was turned over to conventional engine production. The world&#x27;s first turboprop engine that went into mass production was designed by a German
 
-### test_query151 · negative_test_query151_00005 · PARTIAL
+### test_query1140 · negative_test_query1140_00003 · PARTIAL
 
-Windows 187121 / 533636 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12422 passage 9
+Windows 198972 / 548067 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13350 passage 0
 
-First three medal tiers began at 1904 Olympics
+Both describe the 1944 publication and the converted Rolls-Royce Trent, while training continues through later developments.
 
 Evaluation | Training
 ---|---
-া হয়। পরবর্তীতে ১৯০৪ সালের গ্রীষ্মকালীন অলিম্পিকে প্রথম তিন স্থান অধিকারীকে স্বর্ণপদক, রৌপ্যপদক এবং ব্রোঞ্জপদক প্রদান করা হয়। এ ধারাটি পরবর্তীকালে বিভিন্ন ক্রীড়া প্রতিযোগিতায় অনুসরণ করা হয়। পদক হিসেবে স্বাগতিক দেশের টাকশাল বা কোষাগার থেকে প্রদানের দায়িত্ব অর্পণ করা হয়। ১৯২৮ গ্রীষ্মকালীন অলিম্পিক্‌সের আসর থেকে শুরু করে ১৯৬৮ গ্রীষ্মকালীন অলিম্পিক্‌সের আসর পর্যন্ত ফ্লোরেন্সে জন্মগ্রহণকারী বিখ্যাত | e noted that the use of &#x27;Gold medals&#x27; did not occur until the 1904 St. Louis, Missouri Olympic Games to represent a First place finish. The &#x27;Silver medal&#x27; did not represent Second place until the 1904 Games. In 1896, Silver was given to the winner. &#x27;Bronze medals&#x27; were not given for Third place initially. In 1896, they were given to the Second place (&quot;runner-up&quot;) finisher. In 1904, they were first given as Third place medals (&quot;second runner-up&quot;).
+সাধারণ পাবলিক প্রেসে টার্বোপ্রপ ইঞ্জিনগুলির প্রথম উল্লেখ করা হয়েছিল ১৯৪৪ সালের ফেব্রুয়ারি মাসে ব্রিটিশ বিমান চালনা প্রকাশনার ফ্লাইটের সংখ্যায়, যাতে ভবিষ্যতের টার্বোপ্রপ ইঞ্জিনটি কী হতে পারে তার বিশদ বিস্তৃত চিত্র অঙ্কন করা হয়েছিল। অঙ্কনটি ভবিষ্যতের রোলস-রইস ট্রেন্ট দেখতে কেমন হবে তার খুব কাছাকাছি ছিল। প্রথম ব্রিটিশ টার্বোপ্রপ ইঞ্জিন ছিল রোলস রইস আরবি.50 ট্রেন্ট, একটি রূপান্তরিত ডারওয়েন্ট II যা | engineer, Max Adolf Mueller, in 1942. The first public mention of turboprop engine in a general public press, was in the British aviation publication, Flight, in February 1944 issue, which included a detailed cutaway drawing of what a possible future turboprop engine could look like. The drawing was very close to what the future Rolls-Royce Trent would look like. The first British turboprop engine was the Rolls-Royce RB.50 Trent, a converted Derwent II fitted with reduction gear and a Rotol 7-ft, 11-in five-bladed propeller. Two Trents were fitted to Gloster Meteor EE227 — the sole &quot;Trent-Meteor&quot; — which thus became the world&#x27;s first turboprop-powered aircraft, albeit a test-bed not intended for production. It first flew on 20 September 1945. From their experience with the Trent, Rolls-Royce developed the Rolls-Royce Clyde, the first turboprop engine to be fully type certificated for military and civil use, and the Dart, which became one of the most reliable turboprop engines ever built. Dart production continued for more than fifty years. The Dart-powered Vickers
 
-### test_query151 · negative_test_query151_00005 · PARTIAL
+### test_query1140 · negative_test_query1140_00003 · PARTIAL
 
-Windows 187122 / 599510 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16905 passage 0
+Windows 198975 / 548068 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 13350 passage 0
 
-Host name, triumphant athlete and 1928–1968 design
+Both describe Dart production and the Viscount milestones, while evaluation adds the Boulton Paul Balliol flight.
 
 Evaluation | Training
 ---|---
-কালীন অলিম্পিক্‌সের আসর পর্যন্ত ফ্লোরেন্সে জন্মগ্রহণকারী বিখ্যাত চিত্রকর ও ভাস্কর গিউসেপ্পি ক্যাসিওলি&#x27;র অঙ্কিত নকশার একপার্শ্বে স্বাগতিক শহরের নাম ও অন্যপার্শ্বে অলিম্পিক চ্যাম্পিয়নের প্রতিকৃতি সংবলিত পদকের প্রচলন ছিল। লক্ষ্যণীয় যে, ক্যাসিওলি&#x27;র অঙ্কিত নকশায় রোমানদের রঙ্গস্থলের দৃশ্য তুলে ধরা হয়েছে যা গ্রীক নাম থেকে উদ্ভূত। ১৯৭২ সালের গ্রীষ্মকালীন অলিম্পিক্‌স থেকে ২০০০ সালের গ্রীষ্মকালীন | top right section of the medal a space was left for the name of the Olympic host and the Games numeral. The reverse features a crowd of people carrying a triumphant athlete. His winning design was first presented at the 1928 Summer Olympics in Amsterdam. The competition saw this design used for 40 years until the 1972 Summer Olympics in Munich became the first Games with a different design for the reverse side of the medal. Cassioli&#x27;s design continued to inspire the obverse of the
+্যে পরিণত হয়েছিল। ডার্ট উৎপাদন পঞ্চাশ বছরেরও বেশি সময় ধরে অব্যাহত ছিল। ডার্ট-চালিত ভিকার্স ভিসকাউন্টটি প্রথম টার্বোপ্রপ বিমান ছিল যা উৎপাদনে যায় এবং প্রচুর পরিমাণে বিক্রি হয়। এটি প্রথম চার ইঞ্জিনযুক্ত টার্বোপ্রপও ছিল। ১৯৪৮সালের ১৬জুলাই এর প্রথম বিমানটি উড্ডয়ন করেছিল। বিশ্বের প্রথম একক ইঞ্জিনযুক্ত টার্বোপ্রপ বিমানটি ছিল আর্মস্ট্রং সিডলে এমবা- চালিত বোল্টন পল বলিওল, যা ১৯৪৮ সালের ২৪ শে মার্চ প্রথম | ry and civil use, and the Dart, which became one of the most reliable turboprop engines ever built. Dart production continued for more than fifty years. The Dart-powered Vickers Viscount was the first turboprop aircraft of any kind to go into production and sold in large numbers. It was also the first four-engined turboprop. Its first flight was on 16 July 1948. The world&#x27;s first
 
-### test_query151 · negative_test_query151_00005 · PARTIAL
+### test_query1140 · negative_test_query1140_00003 · PARTIAL
 
-Windows 187121 / 599523 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16905 passage 9
+Windows 198974 / 548068 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13350 passage 0
 
-1904 introduces gold silver bronze for top three
+Both cover the Dart&#x27;s reliability and long production, while giving different earlier and later milestones.
 
 Evaluation | Training
 ---|---
-া হয়। পরবর্তীতে ১৯০৪ সালের গ্রীষ্মকালীন অলিম্পিকে প্রথম তিন স্থান অধিকারীকে স্বর্ণপদক, রৌপ্যপদক এবং ব্রোঞ্জপদক প্রদান করা হয়। এ ধারাটি পরবর্তীকালে বিভিন্ন ক্রীড়া প্রতিযোগিতায় অনুসরণ করা হয়। পদক হিসেবে স্বাগতিক দেশের টাকশাল বা কোষাগার থেকে প্রদানের দায়িত্ব অর্পণ করা হয়। ১৯২৮ গ্রীষ্মকালীন অলিম্পিক্‌সের আসর থেকে শুরু করে ১৯৬৮ গ্রীষ্মকালীন অলিম্পিক্‌সের আসর পর্যন্ত ফ্লোরেন্সে জন্মগ্রহণকারী বিখ্যাত | history The olive wreath was the prize for the winner at the Ancient Olympic Games. It was an olive branch, of the wild-olive tree that grew at Olympia, intertwined to form a circle or a horse-shoe. According to Pausanias it was introduced by Heracles as a prize for the winner of the running race to honour Zeus. When the modern Olympic Games began in 1896 medals started to be given to successful olympan competitors. However, gold medals were not awarded at the inaugural Olympics in 1896 in Athens, Greece. The winners were instead given a silver medal and an olive branch, while runners-up received a laurel branch and a copper or bronze medal. In 1900, most winners received cups or trophies instead of medals. The custom of the sequence of gold, silver, and bronze for the first three places dates from the 1904 Summer Olympics in St. Louis, Missouri in the United States. The International Olympic Committee (IOC) has retroactively assigned gold, silver and bronze medals to the three best placed athletes in each event of the 1896 and 1900 Games. If there is a tie for any of
+ন হয়ে উঠেছিল, যদিও পরীক্ষাটি উৎপাদনের উদ্দেশ্যে ছিল না। ১৯৪৫সালের ২০সেপ্টেম্বর এটি প্রথম আকাশে উড়েছিল। ট্রেন্টের সাথে তাদের অভিজ্ঞতা থেকে, রোলস রয়স রোলস-রইস ক্লাইড তৈরি করেছিল, যা সামরিক ও বেসামরিক ব্যবহারের জন্য সম্পূর্ণরূপে সনদপ্রাপ্ত প্রথম টার্বোপ্রপ ইঞ্জিন, এবং ডার্ট, যা তখনকার নির্মিত সবচেয়ে নির্ভরযোগ্য টার্বোপ্রপ ইঞ্জিনগুলির মধ্যে পরিণত হয়েছিল। ডার্ট উৎপাদন পঞ্চাশ বছরেরও বেশি সময় ধরে অব্যাহত | ry and civil use, and the Dart, which became one of the most reliable turboprop engines ever built. Dart production continued for more than fifty years. The Dart-powered Vickers Viscount was the first turboprop aircraft of any kind to go into production and sold in large numbers. It was also the first four-engined turboprop. Its first flight was on 16 July 1948. The world&#x27;s first
 
-### test_query151 · negative_test_query151_00005 · PARTIAL
+### test_query1140 · negative_test_query1140_00003 · PARTIAL
 
-Windows 187122 / 451218 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4443 passage 9
+Windows 198975 / 548067 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13350 passage 0
 
-Cassioli design uses host name and Roman amphitheater
+Both discuss the Dart&#x27;s reliability and production, while training covers the Trent and evaluation details the Viscount and Balliol.
 
 Evaluation | Training
 ---|---
-কালীন অলিম্পিক্‌সের আসর পর্যন্ত ফ্লোরেন্সে জন্মগ্রহণকারী বিখ্যাত চিত্রকর ও ভাস্কর গিউসেপ্পি ক্যাসিওলি&#x27;র অঙ্কিত নকশার একপার্শ্বে স্বাগতিক শহরের নাম ও অন্যপার্শ্বে অলিম্পিক চ্যাম্পিয়নের প্রতিকৃতি সংবলিত পদকের প্রচলন ছিল। লক্ষ্যণীয় যে, ক্যাসিওলি&#x27;র অঙ্কিত নকশায় রোমানদের রঙ্গস্থলের দৃশ্য তুলে ধরা হয়েছে যা গ্রীক নাম থেকে উদ্ভূত। ১৯৭২ সালের গ্রীষ্মকালীন অলিম্পিক্‌স থেকে ২০০০ সালের গ্রীষ্মকালীন | in the background and text naming the host city; the reverse showed another generic design of Nike saluting an Olympic champion. From the 1972 Summer Olympics through 2000, Cassioli&#x27;s design (or a slight modification) remained on the obverse with a custom design by the host city on the reverse. Noting that Cassioli&#x27;s design showed a Roman amphitheater for what originally were Greek games, a new obverse design was commissioned for the 2004 Summer Olympics in Athens. For the 2008 Beijing Olympics medals had a diameter of 70mm and were 6mm thick, with the front displaying a winged figure of victory and the back showed a Beijing Olympics symbol surrounded by an inset jade circle. Winter Olympics medals have been of more varied design. The silver and bronze medals have always borne the same designs. Other gold medal awards The award of a gold medal, often coupled with the award of silver and bronze medals to the next place finishers, has been adopted in other competitive fields, such as music and writing, as well as some competitive games. Typically bronze medals are awarded only to
+্যে পরিণত হয়েছিল। ডার্ট উৎপাদন পঞ্চাশ বছরেরও বেশি সময় ধরে অব্যাহত ছিল। ডার্ট-চালিত ভিকার্স ভিসকাউন্টটি প্রথম টার্বোপ্রপ বিমান ছিল যা উৎপাদনে যায় এবং প্রচুর পরিমাণে বিক্রি হয়। এটি প্রথম চার ইঞ্জিনযুক্ত টার্বোপ্রপও ছিল। ১৯৪৮সালের ১৬জুলাই এর প্রথম বিমানটি উড্ডয়ন করেছিল। বিশ্বের প্রথম একক ইঞ্জিনযুক্ত টার্বোপ্রপ বিমানটি ছিল আর্মস্ট্রং সিডলে এমবা- চালিত বোল্টন পল বলিওল, যা ১৯৪৮ সালের ২৪ শে মার্চ প্রথম | engineer, Max Adolf Mueller, in 1942. The first public mention of turboprop engine in a general public press, was in the British aviation publication, Flight, in February 1944 issue, which included a detailed cutaway drawing of what a possible future turboprop engine could look like. The drawing was very close to what the future Rolls-Royce Trent would look like. The first British turboprop engine was the Rolls-Royce RB.50 Trent, a converted Derwent II fitted with reduction gear and a Rotol 7-ft, 11-in five-bladed propeller. Two Trents were fitted to Gloster Meteor EE227 — the sole &quot;Trent-Meteor&quot; — which thus became the world&#x27;s first turboprop-powered aircraft, albeit a test-bed not intended for production. It first flew on 20 September 1945. From their experience with the Trent, Rolls-Royce developed the Rolls-Royce Clyde, the first turboprop engine to be fully type certificated for military and civil use, and the Dart, which became one of the most reliable turboprop engines ever built. Dart production continued for more than fifty years. The Dart-powered Vickers
 
-### test_query151 · negative_test_query151_00005 · PARTIAL
+### test_query1140 · negative_test_query1140_00003 · PARTIAL
 
-Windows 187120 / 472585 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5677 passage 12
+Windows 198975 / 548071 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13350 passage 2
 
-1896 rankings and 1900 prizes precede 1904 standard
+Both describe the Viscount and Balliol milestones, while training adds Soviet turboprop history.
 
 Evaluation | Training
 ---|---
-১৮৯৬ সালের গ্রীষ্মকালীন অলিম্পিক্‌সের আসরে বিজয়ী বা চ্যাম্পিয়ন প্রতিযোগীদেরকে স্বর্ণপদক প্রদান করা হয়নি। বিজয়ীকে রূপার পদক ও জলপাই পাতার মুকুট প্রদান করার মাধ্যমে সম্মানিত করা হয়েছিল। দ্বিতীয় স্থান অধিকারীকে তামা বা ব্রোঞ্জের পদক ও লরেল পাতার মুকুট প্রদান করা হয়। ১৯০০ সালে অধিকাংশ বিজয়ীকে পদকের পরিবর্তে কাপ কিংবা ট্রফি দেয়া হয়। পরবর্তীতে ১৯০৪ সালের গ্রীষ্মকালীন অলিম্পিকে প্রথম তিন স্থান | the first three highest achievers dates from at least the 19th century, with the National Association of Amateur Athletes in the United States awarding such medals as early as 1884. This standard was adopted for Olympic competition at the 1904 Summer Olympics. At the 1896 event, silver was awarded to winners and bronze to runners-up, while at 1900 other prizes were given, not medals. Olympic Games At the modern Olympic Games, winners of a sporting discipline receive a gold medal in recognition of their achievement. At the Ancient Olympic Games only one winner per event was crowned with kotinos, an olive wreath made of wild olive leaves from a sacred tree near the temple of Zeus at Olympia. Aristophanes in Plutus makes a remark why victorious athletes are crowned with wreath made of wild olive instead of gold. Herodotus describes a story that explains why there were only a few Greek men at the Battle of Thermopylae since &quot;all other men were participating in the Olympic Games&quot; and that the prize for the winner was &quot;an olive-wreath&quot;. When Tigranes, an Armenian general learned
+্যে পরিণত হয়েছিল। ডার্ট উৎপাদন পঞ্চাশ বছরেরও বেশি সময় ধরে অব্যাহত ছিল। ডার্ট-চালিত ভিকার্স ভিসকাউন্টটি প্রথম টার্বোপ্রপ বিমান ছিল যা উৎপাদনে যায় এবং প্রচুর পরিমাণে বিক্রি হয়। এটি প্রথম চার ইঞ্জিনযুক্ত টার্বোপ্রপও ছিল। ১৯৪৮সালের ১৬জুলাই এর প্রথম বিমানটি উড্ডয়ন করেছিল। বিশ্বের প্রথম একক ইঞ্জিনযুক্ত টার্বোপ্রপ বিমানটি ছিল আর্মস্ট্রং সিডলে এমবা- চালিত বোল্টন পল বলিওল, যা ১৯৪৮ সালের ২৪ শে মার্চ প্রথম | kers Viscount was the first turboprop aircraft of any kind to go into production and sold in large numbers. It was also the first four-engined turboprop. Its first flight was on 16 July 1948. The world&#x27;s first single engined turboprop aircraft was the Armstrong Siddeley Mamba-powered Boulton Paul Balliol, which first flew on 24 March 1948. The Soviet Union built on German World War II development by Junkers Motorenwerke, while BMW, Heinkel-Hirth and Daimler-Benz also developed and partially tested designs. While the Soviet Union had the technology to create the airframe for a jet-powered strategic bomber comparable to Boeing&#x27;s B-52 Stratofortress, they instead produced the Tupolev Tu-95 Bear, powered with four Kuznetsov NK-12 turboprops, mated to eight contra-rotating propellers (two per nacelle) with supersonic tip speeds to achieve maximum cruise speeds in excess of 575 mph, faster than many of the first jet aircraft and comparable to jet cruising speeds for most missions. The Bear would serve as their most successful long-range combat and surveillance aircraft and symbol
 
-### test_query151 · negative_test_query151_00005 · PARTIAL
+### test_query1140 · negative_test_query1140_00003 · PARTIAL
 
-Windows 187122 / 599515 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16905 passage 3
+Windows 198973 / 605770 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17341 passage 8
 
-Cassioli obverse and Roman rather than Greek imagery
+Both identify the twin-Trent Meteor as the first turboprop aircraft, with different supplemental engine and timeline details.
 
 Evaluation | Training
 ---|---
-কালীন অলিম্পিক্‌সের আসর পর্যন্ত ফ্লোরেন্সে জন্মগ্রহণকারী বিখ্যাত চিত্রকর ও ভাস্কর গিউসেপ্পি ক্যাসিওলি&#x27;র অঙ্কিত নকশার একপার্শ্বে স্বাগতিক শহরের নাম ও অন্যপার্শ্বে অলিম্পিক চ্যাম্পিয়নের প্রতিকৃতি সংবলিত পদকের প্রচলন ছিল। লক্ষ্যণীয় যে, ক্যাসিওলি&#x27;র অঙ্কিত নকশায় রোমানদের রঙ্গস্থলের দৃশ্য তুলে ধরা হয়েছে যা গ্রীক নাম থেকে উদ্ভূত। ১৯৭২ সালের গ্রীষ্মকালীন অলিম্পিক্‌স থেকে ২০০০ সালের গ্রীষ্মকালীন | Amsterdam. The competition saw this design used for 40 years until the 1972 Summer Olympics in Munich became the first Games with a different design for the reverse side of the medal. Cassioli&#x27;s design continued to inspire the obverse of the medal for many more years, though recreated each time, with the Olympic host and numeral updated. The obverse remained true to the Trionfo design until the 1992 Summer Olympics in Barcelona, Spain, where the IOC allowed an updated version to be created. For the next few events they mandated the use of the Nike motif but allowed other aspects to change. The trend ended in 2004 due to the negative publicity in reaction to the design of medal for the 2000 Summer Olympics in Sydney. Wojciech Pietranik, the designer of the medal, along with the organisers of the Games were criticised by the Greek press for using the Roman Colosseum rather than the Greek Parthenon. Pietranik&#x27;s original design had featured the Sydney Opera House on the obverse but the IOC concluded that it should be replaced by the Colosseum and a chariot rider. He made the
+প ইঞ্জিন ছিল রোলস রইস আরবি.50 ট্রেন্ট, একটি রূপান্তরিত ডারওয়েন্ট II যা রিডাকশন(রূপান্তরকরণ) গিয়ার এবং একটি রোটল(রো=রোলস রয়েস, টোল=ব্রিস্টল) পাঁচ-ব্লেড প্রোপেলার এর সাথে লাগানো হয়েছিল। গ্লোস্টার মেটিয়র (প্রথম ব্রিটিশ জেট ফাইটার) ইই ২২৭—একমাত্র &quot;ট্রেন্ট- মেটিয়র &quot; -তে দুটি ট্রেন্ট লাগানো হয়েছিল যা এইভাবে বিশ্বের প্রথম টার্বোপ্রপপ চালিত বিমান হয়ে উঠেছিল, যদিও পরীক্ষাটি উৎপাদনের উদ্দেশ্যে ছিল না। ১৯৪৫সালের | turbofan runs &#42; 1944: Messerschmitt Me 163B Komet, the world&#x27;s first rocket-propelled combat aircraft deployed. &#42; 1945: First turboprop powered aircraft flies, a Gloster Meteor with two Rolls-Royce Trent engines. &#42; 1947: Bell X
 
-### test_query151 · negative_test_query151_00005 · PARTIAL
+### test_query1140 · negative_test_query1140_00004 · PARTIAL
 
-Windows 187120 / 533635 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12422 passage 9
+Windows 198977 / 548069 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13350 passage 1
 
-1896 medals branches and 1904 gold timing
+Both describe the XT31, XP-81 and progression to the T56, with different model text and extra aircraft in training.
 
 Evaluation | Training
 ---|---
-১৮৯৬ সালের গ্রীষ্মকালীন অলিম্পিক্‌সের আসরে বিজয়ী বা চ্যাম্পিয়ন প্রতিযোগীদেরকে স্বর্ণপদক প্রদান করা হয়নি। বিজয়ীকে রূপার পদক ও জলপাই পাতার মুকুট প্রদান করার মাধ্যমে সম্মানিত করা হয়েছিল। দ্বিতীয় স্থান অধিকারীকে তামা বা ব্রোঞ্জের পদক ও লরেল পাতার মুকুট প্রদান করা হয়। ১৯০০ সালে অধিকাংশ বিজয়ীকে পদকের পরিবর্তে কাপ কিংবা ট্রফি দেয়া হয়। পরবর্তীতে ১৯০৪ সালের গ্রীষ্মকালীন অলিম্পিকে প্রথম তিন স্থান | is also sometimes included because of Dionysios Kasdaglis&#x27; participation. Belgium and Russia had entered the names of competitors, but withdrew. Medal count Ten of the 14 participating nations earned medals, in addition to three medals won by mixed teams, i.e. teams made up of athletes from multiple nations. The United States won the most gold medals&#42; (11), while host nation Greece won the most medals overall (46) as well as the most silver&#42; (17) and bronze&#42; (19) medals, finishing with one fewer gold medal than the United States. During these inaugural Olympics, winners were given a silver medal, an olive branch, and a diploma, while runners-up received a copper medal, laurel branch, and diploma. The IOC has retroactively assigned gold, silver and bronze medals to the three best placed athletes in each event to comport with more recent traditions. &#42;As stated in the previous paragraph, it should be noted that the use of &#x27;Gold medals&#x27; did not occur until the 1904 St. Louis, Missouri Olympic Games to represent a First place finish. The &#x27;Silver medal&#x27; did not represent Second
+প্রথম আমেরিকান টার্বোপ্রপ ইঞ্জিনটি ছিল জেনারেল ইলেকট্রিক এক্সটি 31, যা প্রথম পরীক্ষামূলক কন্সোলিডেটেড(একত্রিত) ভল্টি এক্সপি -১১ এ ব্যবহার করা হয়েছিল। এক্সপি -১১ উড়োজাহাজটি প্রথম ১৯৪৫ সালের ডিসেম্বরে উড়েছিল, যা ছিল টার্বোপ্রপ এবং টার্বোজেট এর শক্তির সংমিশ্রণে প্রথম বিমান। অ্যালিসনের পূর্বের টি 38 ডিজাইনের প্রযুক্তিটি অ্যালিসন টি 56-তে বিবর্ধিত হয়েছিল, যা লকহিড ইলেক্ট্রা বিমান, এর উপকূলবর্তী সামরিক টহল থেকে | projection throughout the end of the 20th century. The USA would incorporate contra-rotating turboprop engines, such as the ill-fated twin-turbine Allison T40 — essentially a twinned up pair of Allison T38 turboprop engines driving contra-rotating propellers — into a series of experimental aircraft during the 1950s, with aircraft powered with the T40, like the Convair R3Y Tradewind flying boat never entering U.S. Navy service. The first American turboprop engine was the General Electric XT31, first used in the experimental Consolidated Vultee XP-81. The XP-81 first flew in December 1945, the first aircraft to use a combination of turboprop and turbojet power. The technology of the Allison&#x27;s earlier T38 design evolved into the Allison T56, with quartets of the T56s being used to power the Lockheed Electra airliner, its military maritime patrol derivative the P-3 Orion, and the widely produced C-130 Hercules military transport aircraft. One of the most produced turboprop engines used in civil aviation is the Pratt &amp; Whitney Canada PT6 engine. The first turbine-powered,
 
-### test_query151 · negative_test_query151_00005 · PARTIAL
+### test_query1140 · negative_test_query1140_00005 · PARTIAL
 
-Windows 187123 / 419155 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2800 passage 15
+Windows 198979 / 446698 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4210 passage 6
 
-Cassioli obverse retained from 1972 through 2000
+Both give the K-225 milestone and date, while training adds later turbine helicopter firsts.
 
 Evaluation | Training
 ---|---
-১৯৭২ সালের গ্রীষ্মকালীন অলিম্পিক্‌স থেকে ২০০০ সালের গ্রীষ্মকালীন অলিম্পিক্‌স পর্যন্ত ক্যাসিওলি&#x27;র অঙ্কিত নকশায় অল্প পরিবর্তন করা হয়। কিন্তু সম্মুখ পার্শ্বের নকশা ২০০৪ সালের এথেন্স অলিম্পিকে পরিবর্তিত হয়। | ting the medals is the responsibility of the Olympic host. From 1928 through 1968 the design was always the same: the obverse showed a generic design by Florentine artist Giuseppe Cassioli of Greek goddess Nike with Rome&#x27;s Colloseum in the background and text naming the host city; the reverse showed another generic design of Nike saluting an Olympic champion. From the 1972 Summer Olympics through 2000, Cassioli&#x27;s design (or a slight modification) remained on the ob
+প্রথম টারবাইনচালিত, শ্যাফট চালিত হেলিকপ্টারটি ছিল কামান কে -২২৫, এটি ছিল চার্লস কামানের কে -১৫৫ সিঙ্ক্রোপটারের বিকাশ, যা ১৯৫১ সালের ১১ ই ডিসেম্বর একটি বোয়িং টি-50 টার্বোশ্যাফ্ট ইঞ্জিনকে শক্তির উৎস হিসেবে ব্যবহার করেছিল। | blocks and auxiliary components. On 11 December 1951, the Kaman K-225 became the first turbine-powered helicopter in the world. Two years later, on 26 March 1954, a modified Navy HTK-1, another Kaman helicopter, became the first twin-turbine helicopter to fly. However, it was the Sud Aviation Alouette II that would become the first helicopter to be produced with a turbine-engine. Reliable helicopters capable of stable hover flight were developed decades after fixed-wing aircraft.
 
-### test_query152 · negative_test_query152_00000 · UNCERTAIN
+### test_query1140 · negative_test_query1140_00005 · PARTIAL
 
-Windows 187127 / 587806 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16055 passage 10
+Windows 198979 / 446697 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4210 passage 6
 
-Similar edge habitat but plant identity uncertain
+Both describe the K-225&#x27;s 1951 turbine-powered milestone, while training adds rotor and helicopter development.
 
 Evaluation | Training
 ---|---
-ক্ত স্থান এবং বনের প্রান্ত পছন্দ করে, তবে খোলা, রৌদ্রোজ্জ্বল স্থানেও স্থাপন করতে পারে। এটি স্থানীয় প্রজাতির সাথে দৃঢ়ভাবে প্রতিদ্বন্দ্বিতা করে নীরবচ্ছিন্ন গুল্মভূমিতে আক্রমণ করতে পারে। অন্যান্য গাছপালা বাদ দিয়ে পুরো পাহাড়ি এলাকা ঢেকে রাখা যেতে পারে। | ies. It is normally found in wooded areas, especially along edge areas where the tree line breaks and allows sunshine to filter through. It also grows in exposed rocky areas, open fields and disturbed areas. It may grow as a forest understory plant, although it is only somewhat shade-tolerant. The plant is extremely common in suburban and exurban areas of New England, the Mid-Atlantic, and southeastern United States. The similar species T. diversilo
+প্রথম টারবাইনচালিত, শ্যাফট চালিত হেলিকপ্টারটি ছিল কামান কে -২২৫, এটি ছিল চার্লস কামানের কে -১৫৫ সিঙ্ক্রোপটারের বিকাশ, যা ১৯৫১ সালের ১১ ই ডিসেম্বর একটি বোয়িং টি-50 টার্বোশ্যাফ্ট ইঞ্জিনকে শক্তির উৎস হিসেবে ব্যবহার করেছিল। | rotor design, which used a weighted stabilizer bar placed at a 90° angle to the rotor blades. The subsequent Model 30 helicopter showed the design&#x27;s simplicity and ease of use. The Model 30 was developed into the Bell 47, which became the first helicopter certified for civilian use in the United States. Produced in several countries, the Bell 47 was the most popular helicopter model for nearly 30 years. Turbine age In 1951, at the urging of his contacts at the Department of the Navy, Charles Kaman modified his K-225 synchropter — a design for a twin-rotor helicopter concept first pioneered by Anton Flettner in 1939, with the aforementioned Fl 265 piston-engined design in Germany — with a new kind of engine, the turboshaft engine. This adaptation of the turbine engine provided a large amount of power to Kaman&#x27;s helicopter with a lower weight penalty than piston engines, with their heavy engine blocks and auxiliary components. On 11 December 1951, the Kaman K-225 became the first turbine-powered helicopter in the world. Two years later, on 26 March 1954, a modified Navy
 
-### test_query153 · negative_test_query153_00000 · SAME
+### test_query1140 · negative_test_query1140_00006 · PARTIAL
 
-Windows 187139 / 1477294 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 3176 passage 15
+Windows 198980 / 548076 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13350 passage 5
 
-Same attic location synonyms rafters and difficult corners
+Both compare turboprop speed and fuel economy with jets, while training adds remote uses and technical detail.
 
 Evaluation | Training
 ---|---
-একটি চিলেকোঠা (কখনও কখনও একটি মাচা হিসাবে উল্লেখ করা হয়) হল একটি স্থান যা একটি বাড়ি বা অন্য ভবনের ঢালু ছাদের নীচে পাওয়া যায়; একটি চিলেকোঠাকে স্কাই পার্লার বা একটি গ্যারেটও বলা যেতে পারে। যেহেতু চিলেকোঠা একটি ভবনের উপরের তলার সিলিং এবং ঢালু ছাদের মধ্যে স্থান পূরণ করে, সেগুলি উন্মুক্ত ভেলার মতো এবং কোণগুলিতে পৌঁছান কষ্টসাধ্য স্থান হিসাবে পরিচিত। | An attic (sometimes referred to as a loft) is a space found directly below the pitched roof of a house or other building; an attic may also be called a sky parlor or a garret. Because attics fill the space between the ceiling of the top floor of a building and the slanted roof, they are known for being awkwardly shaped spaces with difficult-to-reach corners and often exposed rafters.
+টার্বোফ্যানের তুলনায় টার্বোপ্রপ ৭২৫কিঃমিঃ প্রতি ঘণ্টা এর কম উড্ডয়ন গতিতে সবচেয়ে দক্ষ (৪৫০মাইল প্রতি ঘণ্টা; ৩৯০নট) কারণ প্রোপেলারের জেট বেগ (এবং নির্গমন বেগ) তুলনামূলকভাবে কম। আধুনিক টার্বোপ্রপ বিমানগুলি ছোট আঞ্চলিক জেট বিমানগুলির মতো প্রায় একই গতিতে চালিত হয় তবে যাত্রী প্রতি জ্বালানীর দুই-তৃতীয়াংশ খরচ করে। তবে একটি টার্বোজেটের সাথে তুলনা করলে (যা বর্ধিত গতি এবং জ্বালানী দক্ষতার সাথে উচ্চ উচ্চতায় | most common application of turboprop engines in civilian aviation is in small commuter aircraft, where their greater power and reliability over reciprocating engines offsets their higher initial cost and fuel consumption. Turboprop airliners now operate at near the same speed as small turbofan-powered aircraft but burn two-thirds of the fuel per passenger. However, compared to a turbojet (which can fly at high altitude for enhanced speed and fuel efficiency) a propeller aircraft has a much lower ceiling. Turboprop-powered aircraft have become popular for bush airplanes such as the Cessna Caravan and Quest Kodiak as jet fuel is easier to obtain in remote areas than is aviation-grade gasoline (avgas). Technological aspects Exhaust thrust in a turboprop is sacrificed in favor of shaft power, which is obtained by extracting additional power (up to that necessary to drive the compressor) from turbine expansion. Owing to the additional expansion in the turbine system, the residual energy in the exhaust jet is low.&quot;[http://www.grc.nasa.gov/WWW/K-12/airplane/aturbp.html Turboprop
 
-### test_query156 · negative_test_query156_00000 · PARTIAL
+### test_query1140 · negative_test_query1140_00006 · PARTIAL
 
-Windows 187173 / 743127 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6529 passage 7
+Windows 198980 / 548079 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13350 passage 6
 
-Many Markdown implementations emerged to fill gaps
+Both discuss low exhaust velocity and comparable commuter speeds, while adding different efficiency and operating details.
 
 Evaluation | Training
 ---|---
-মার্কডাউনের জনপ্রিয়তা দ্রুত বৃদ্ধির সাথে সাথে, অনেক মার্কডাউন বাস্তবায়ন আবির্ভূত হয়েছে, যা মূলত অতিরিক্ত বৈশিষ্ট্য যেমন টেবিল, পাদটীকা, সংজ্ঞা তালিকা, এবং এইচটিএমএল ব্লকের মধ্যে মার্কডাউনের প্রয়োজনীয়তার দ্বারা চালিত হয়েছে। | Markdown is a lightweight markup language with plain text formatting syntax. It is designed so that it can be converted to HTML and many other formats using a tool by the same name. Markdown is often used to format readme files, for writing messages in online discussion forums, and to create rich text using a plain text editor. As the initial description of Markdown contained ambiguities and unanswered questions, many implementations and extensions of Markdown appeared over the years to answer these issues.
+টার্বোফ্যানের তুলনায় টার্বোপ্রপ ৭২৫কিঃমিঃ প্রতি ঘণ্টা এর কম উড্ডয়ন গতিতে সবচেয়ে দক্ষ (৪৫০মাইল প্রতি ঘণ্টা; ৩৯০নট) কারণ প্রোপেলারের জেট বেগ (এবং নির্গমন বেগ) তুলনামূলকভাবে কম। আধুনিক টার্বোপ্রপ বিমানগুলি ছোট আঞ্চলিক জেট বিমানগুলির মতো প্রায় একই গতিতে চালিত হয় তবে যাত্রী প্রতি জ্বালানীর দুই-তৃতীয়াংশ খরচ করে। তবে একটি টার্বোজেটের সাথে তুলনা করলে (যা বর্ধিত গতি এবং জ্বালানী দক্ষতার সাথে উচ্চ উচ্চতায় | s) because the jet velocity of the propeller (and exhaust) is relatively low. Due to the high price of turboprop engines, they are mostly used where high-performance short-takeoff and landing (STOL) capability and efficiency at modest flight speeds are required. The most common application of turboprop engines in civilian aviation is in small commuter aircraft, where their greater power and reliability over reciprocating engines offsets their higher initial cost and fuel consumption. Turboprop airliners now operate at near the same speed as small turbo
 
-### test_query157 · negative_test_query157_00000 · PARTIAL
+### test_query1140 · negative_test_query1140_00007 · PARTIAL
 
-Windows 187184 / 1486428 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4358 passage 2
+Windows 198982 / 548076 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13350 passage 5
 
-Actor dancer voice artist and language filmography match
+Both contrast turboprops with piston engines and mention fuel availability for bush planes, while training adds other technology and comparisons.
 
 Evaluation | Training
 ---|---
-ভানুপ্রিয়া হলেন একজন ভারতীয় চলচ্চিত্র অভিনেত্রী, কুচিপুড়ি নৃত্যশিল্পী এবং কণ্ঠশিল্পী। তিনি মূলত তামিল ও তেলুগু চলচ্চিত্রে অভিনয় করেন। এছাড়াও তিনি কয়েকটি বলিউড, মালায়ালাম ও কন্নড় চলচ্চিত্রে এবং টেলিভিশনের বিভিন্ন অনুষ্ঠানে অভিনয় করেছেন। তামিল চলচ্চিত্র মেলা পেসুঙ্গাল (১৯৮৩) দিয়ে তার অভিনয় জীবনের শুরু হয়। তারপরে তিনি বিখ্যাত তেলুগু চলচ্চিত্র সিতারাতে অভিনয় করেন। চলচ্চিত্রটি সে বছর শ্রেষ্ঠ | Bhanupriya (born Mangabhanu; 15 January 1967) is an Indian actress, Kuchipudi dancer, and voice artiste. In a career spanning over 4 decades, Bhanupriya has appeared in 155 feature films- predominantly in Tamil &amp; Telugu, in addition to occasional performances in Malayalam, Kannada and Hindi films. She has starred in a variety of roles, ranging from slapstick comedy to epic dramas. She has won three state Nandi Awards, two Tamil Nadu State Film Awards, two Filmfare Awards South and two Cinema Express Awards.
+পিস্টন ইঞ্জিনগুলির তুলনায়, টার্বোপ্রপের বৃহত্তর পাওয়ার-টু-ওয়েট অনুপাত (যা অল্পতেই উড্ডয়ন করার সুবিধা দেয়) এবং নির্ভরযোগ্যতা তাদের অধিকতর প্রাথমিক ব্যয়, রক্ষণাবেক্ষণ এবং জ্বালানী খরচে ভারসাম্য রক্ষা করতে পারে। যেহেতু দুর্গম অঞ্চলে জেট জ্বালানী, অ্যাভগাসের(এভিয়েশন গ্যাসোলিন--উড্ডয়নের জন্য বিশেষ জ্বালানী) চেয়ে পাওয়া সহজ, তাই সেসনা কারভান এবং কোয়েস্ট কোডিয়াকের মতো টার্বোপ্রপ চালিত বিমানগুলি ছোট | most common application of turboprop engines in civilian aviation is in small commuter aircraft, where their greater power and reliability over reciprocating engines offsets their higher initial cost and fuel consumption. Turboprop airliners now operate at near the same speed as small turbofan-powered aircraft but burn two-thirds of the fuel per passenger. However, compared to a turbojet (which can fly at high altitude for enhanced speed and fuel efficiency) a propeller aircraft has a much lower ceiling. Turboprop-powered aircraft have become popular for bush airplanes such as the Cessna Caravan and Quest Kodiak as jet fuel is easier to obtain in remote areas than is aviation-grade gasoline (avgas). Technological aspects Exhaust thrust in a turboprop is sacrificed in favor of shaft power, which is obtained by extracting additional power (up to that necessary to drive the compressor) from turbine expansion. Owing to the additional expansion in the turbine system, the residual energy in the exhaust jet is low.&quot;[http://www.grc.nasa.gov/WWW/K-12/airplane/aturbp.html Turboprop
 
-### test_query157 · negative_test_query157_00002 · PARTIAL
+### test_query1140 · negative_test_query1140_00007 · PARTIAL
 
-Windows 187188 / 1486428 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4358 passage 2
+Windows 198982 / 548079 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13350 passage 6
 
-Over 150 films and several matching awards
+Both mention power and reliability offsetting higher costs, while evaluation gives bush-plane examples and training discusses the airflow and speed.
 
 Evaluation | Training
 ---|---
-তেত্রিশ বছর ব্যাপী কর্মজীবনে, ভানুপ্রিয়া বিভিন্ন চরিত্রে একশত পঞ্চাশেরও বেশি পূর্ণদৈর্ঘ্য চলচ্চিত্রে অভিনয় করেছেন এবং তিনটি রাজ্য নন্দী পুরস্কার, তিনটি তামিলনাড়ু রাজ্য চলচ্চিত্র পুরস্কার, দুটি সিনেমা এক্সপ্রেস পুরস্কার (দক্ষিণ), দুটি ফিল্মফেয়ার পুরস্কার অর্জন করেছেন। এছাড়াও দক্ষিণ ভারতীয় চলচ্চিত্রে তাঁর অবদানের জন্য তিনি সাউথ ইন্ডিয়া এওয়ার্ডসের জেএফডাব্লিউ দিবস পুরস্কার, টেলিভিশনে আজীবন | Bhanupriya (born Mangabhanu; 15 January 1967) is an Indian actress, Kuchipudi dancer, and voice artiste. In a career spanning over 4 decades, Bhanupriya has appeared in 155 feature films- predominantly in Tamil &amp; Telugu, in addition to occasional performances in Malayalam, Kannada and Hindi films. She has starred in a variety of roles, ranging from slapstick comedy to epic dramas. She has won three state Nandi Awards, two Tamil Nadu State Film Awards, two Filmfare Awards South and two Cinema Express Awards.
+পিস্টন ইঞ্জিনগুলির তুলনায়, টার্বোপ্রপের বৃহত্তর পাওয়ার-টু-ওয়েট অনুপাত (যা অল্পতেই উড্ডয়ন করার সুবিধা দেয়) এবং নির্ভরযোগ্যতা তাদের অধিকতর প্রাথমিক ব্যয়, রক্ষণাবেক্ষণ এবং জ্বালানী খরচে ভারসাম্য রক্ষা করতে পারে। যেহেতু দুর্গম অঞ্চলে জেট জ্বালানী, অ্যাভগাসের(এভিয়েশন গ্যাসোলিন--উড্ডয়নের জন্য বিশেষ জ্বালানী) চেয়ে পাওয়া সহজ, তাই সেসনা কারভান এবং কোয়েস্ট কোডিয়াকের মতো টার্বোপ্রপ চালিত বিমানগুলি ছোট | s) because the jet velocity of the propeller (and exhaust) is relatively low. Due to the high price of turboprop engines, they are mostly used where high-performance short-takeoff and landing (STOL) capability and efficiency at modest flight speeds are required. The most common application of turboprop engines in civilian aviation is in small commuter aircraft, where their greater power and reliability over reciprocating engines offsets their higher initial cost and fuel consumption. Turboprop airliners now operate at near the same speed as small turbo
 
-### test_query159 · negative_test_query159_00000 · SAME
+### test_query1142 · negative_test_query1142_00000 · PARTIAL
 
-Windows 187205 / 1600435 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 21643 passage 2
+Windows 198999 / 1383457 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 30165 passage 0
 
-Same three schools, named proponents and mendicant order
+Both place Durgapur near the Damodar, coalfields and forests, while evaluation adds the Ajay and industrial history.
 
 Evaluation | Training
 ---|---
-দর্শনটি বেদান্তের অন্য দুটি প্রধান উপ-দর্শনের সাথে বিপরীত, আদি শঙ্করের অদ্বৈত অনুসারে ব্রহ্ম ও মানব আত্মা (আত্মা) অভিন্ন, এবং রামানুজের বিশিষ্টাদ্বৈত অনুসারে ব্রহ্ম ও মানব আত্মা ভিন্ন কিন্তু অভিন্ন হওয়ার সম্ভাবনা রয়েছে। দ্বৈতবেদান্তের সন্ন্যাসী একদন্ডী ঐতিহ্যের অন্তর্গত। | The Dvaita school contrasts with the other two major sub-schools of Vedanta, the Advaita Vedanta of Adi Shankara which posits nondualism—that ultimate reality (Brahman) and human soul (Ātman) are identical and all reality is interconnected oneness, and Vishishtadvaita of Ramanuja which posits qualified nondualism—that ultimate reality (Brahman) and human soul are different but with the potential to be identical. Sanyasi&#x27;s of the Dvaita Vedanta tradition belong to the ēkadaṇḍi order.
+অণ্ডাল -এর মধ্যে অবস্থিত। আসানসোল-দুর্গাপুর অঞ্চল ল্যাটেরাইট মৃত্তিকাতে গঠিত। এই অঞ্চল দুটি শক্তিশালী নদী দামোদর এবং অজয়ের মাঝে অবস্থিত। এ অঞ্চলে নদী দুটি একে অপরের সাথে সমান্তরালভাবে প্রবাহিত হয়। দুটি নদীর মাঝখানে দূরত্ব প্রায় ৩০ কিলোমিটার। যুগে যুগে অঞ্চলটি ব্যাপকভাবে বনভূমি দ্বারা আবৃত ছিল এবং লুণ্ঠনকারী ও ডাকাতদের মুক্ত অঞ্চল ছিল। অষ্টাদশ শতাব্দীতে কয়লা আবিষ্কারের ফলে এই অঞ্চলটি শিল্পায়নের দিকে | Durgapur is in the Paschim Bardhaman district of West Bengal, on the bank of the Damodar River, just before it enters the alluvial plains of Bengal. The topography is undulating. The coal-bearing area of the Raniganj coalfields lies just beyond Durgapur; some parts intrude into the area. The area was deeply forested until recent times, and some streaks of the original sal and eucalyptus forests can still be seen.
 
-### test_query159 · negative_test_query159_00000 · PARTIAL
+### test_query1142 · negative_test_query1142_00004 · PARTIAL
 
-Windows 187205 / 1006695 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4872 passage 15
+Windows 199004 / 1527118 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 9968 passage 1
 
-Advaita and Vishishtadvaita views of Atman Brahman match
+Both link NH 19 to the Grand Trunk and Delhi–Kolkata route, while adding different local or network details.
 
 Evaluation | Training
 ---|---
-দর্শনটি বেদান্তের অন্য দুটি প্রধান উপ-দর্শনের সাথে বিপরীত, আদি শঙ্করের অদ্বৈত অনুসারে ব্রহ্ম ও মানব আত্মা (আত্মা) অভিন্ন, এবং রামানুজের বিশিষ্টাদ্বৈত অনুসারে ব্রহ্ম ও মানব আত্মা ভিন্ন কিন্তু অভিন্ন হওয়ার সম্ভাবনা রয়েছে। দ্বৈতবেদান্তের সন্ন্যাসী একদন্ডী ঐতিহ্যের অন্তর্গত। | Summarizing the Upanishadic conceptions of God, the Gita posits the existence of an individual self (Atman) and the supreme self (Brahman) within each being. The dialogue between the prince and his charioteer has been interpreted as a metaphor for an immortal dialogue between the human self and God. Commentators of Vedanta read varying notions in the Bhagavad Gita about the relationship between the Atman (individual Self) and Brahman (supreme Self); Advaita Vedanta affirms on the non-dualism of Atman and Brahman, Vishishtadvaita asserts qualified non-dualism with Atman and Brahman being related but different in certain aspects, while Dvaita Vedanta declares the complete duality of Atman and Brahman.
+অণ্ডাল শহরের মধ্যদিয়ে কলকাতা ও দিল্লিকে সংযোগকারী গ্র্যান্ড ট্রাঙ্ক রোড বা জাতীয় সড়ক ১৯ অগ্রসর হয়েছে, যা সোনালী চতুর্ভুজের অংশ। এই সড়ক দ্বারা অন্যান্য নগর এবং শহরগুলি থেকে সহজেই অণ্ডালে পৌঁছনো যায়। | National Highway 19 (NH 19) is a national highway in India. It was previously referred to as Delhi–Kolkata Road and is one of the busiest national highways in India. After renumbering of national highways, Delhi to Agra route is now national highway 44 and Agra to Kolkata route is numbered national highway 19. It constitutes a major portion of the historical Grand Trunk Road. It is also part of AH1 of Asian Highway Network, that traverses from Japan to Turkey.
 
-### test_query159 · negative_test_query159_00002 · PARTIAL
+### test_query1143 · negative_test_query1143_00006 · PARTIAL
 
-Windows 187207 / 480808 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 1357 passage 14
+Windows 199017 / 492570 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 6560 passage 14
 
-Dvaita two realities and Vishnu sole independent reality
+Both discuss the 2007 strike against Conté and Camara&#x27;s appointment, while training gives detailed negotiations and evaluation provides earlier context.
 
 Evaluation | Training
 ---|---
-দ্বৈত বেদান্ত হল বেদের দ্বৈতবাদী ব্যাখ্যা যা দুটি পৃথক বাস্তবতার অস্তিত্বের তত্ত্ব দিয়ে দ্বৈতবাদকে সমর্থন করে। দ্বৈত দর্শন বলে, প্রথম ও একমাত্র স্বাধীন বাস্তবতা (স্বতন্ত্র-তত্ত্ব), বিষ্ণু ব্রহ্মরূপে। বিষ্ণু হচ্ছেন সর্বোত্তম স্বয়ং, অন্যান্য প্রধান ধর্মে একেশ্বরবাদী ঈশ্বরের অনুরূপ। তিনি সর্বশক্তিমান, শাশ্বত, সর্বদা বিদ্যমান, চিরস্থায়ী, সর্বজ্ঞানী ও করুণাময় বলে বিশ্বাস করা হয়। দ্বিতীয় বাস্তবতা হল | Dvaita Vedanta is a dualistic interpretation of the Vedas, espouses dualism by theorizing the existence of two separate realities. The first and the only independent reality, states the Dvaita school, is that of Vishnu or Brahman. Vishnu is the supreme Self, in a manner similar to monotheistic God in other major religions. The distinguishing factor of Dvaita philosophy, as opposed to monistic Advaita Vedanta, is that God takes on a personal role and is seen as a real eternal entity that governs and controls the universe. Like Vishishtadvaita Vedanta subschool, Dvaita philosophy also embraced Vaishnavism, with the metaphysical concept of Brahman in the Vedas identified with Vishnu and the one and only Supreme Being. However, unlike Vishishtadvaita which envisions ultimate qualified nondualism, the dualism of Dvaita was permanent.
+কোনাক্রির সংকটের কারণে জনপ্রিয় রাষ্ট্রপতি লানসানা কনটের শাসনামলের বিরুদ্ধে সরকার বিরোধী বিক্ষোভ, ধর্মঘট, এবং সহিংসতার হয়েছিল এবং এপ্রিল ২০০৪ সালে প্রধানমন্ত্রী ফ্রাঙ্কো লনসোনি পল এর পদত্যাগের পর পরবর্তী প্রধানমন্ত্রী সেলু ডালিন ডায়ালো এবং ইউজেন ক্যামারা নিয়োগ পায়। ২০০৭ সালের জানুয়ারী-ফেব্রুয়ারিতে একটি সাধারণ ধর্মঘটে সহিংসতা পৌঁছেছিল, যেটিতে সেনাবাহিনী প্রতিবাদকারীদের মুখোমুখি হওয়ায় একশত এর | The 2007 Guinean general strike began on January 10, 2007. Guinea&#x27;s trade unions and opposition parties called on President Lansana Conté to resign, accusing him of mismanaging the economy and abusing his authority. The strikers also accused Conté of personally securing the release of Mamadou Sylla and Fode Soumah, both accused of corruption, from prison. The strike ended on January 27 with an agreement between Conté and the unions, according to which Conté would appoint a new prime minister; however, Conté&#x27;s choice of Eugène Camara as prime minister was deemed unacceptable by the unions, and the strike resumed on February 12. Martial law was imposed on the same day. Nearly two weeks later, Conté agreed to choose a prime minister acceptable to the unions, and on February 26 he named Lansana Kouyaté as prime minister. The strike ended on February 27, and Kouyaté was sworn in on March 1.
 
-### test_query159 · negative_test_query159_00002 · PARTIAL
+### test_query1143 · negative_test_query1143_00006 · PARTIAL
 
-Windows 187208 / 480808 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 1357 passage 14
+Windows 199017 / 1614508 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 24058 passage 5
 
-Personal eternal deity distinguished from Advaita monism
+Both relate Camara and Diallo to Conté&#x27;s premiership appointments and strikes, while giving different dates and consequences.
 
 Evaluation | Training
 ---|---
-়ী, সর্বজ্ঞানী ও করুণাময় বলে বিশ্বাস করা হয়। দ্বিতীয় বাস্তবতা হল নির্ভরশীল (অশ্বতন্ত্র-তত্ত্ব) কিন্তু সমানভাবে বাস্তব মহাবিশ্ব যা তার নিজস্ব স্বতন্ত্র সারাংশ নিয়ে বিদ্যমান। দ্বিতীয় বাস্তবতা দ্বারা গঠিত সমস্ত কিছু, যেমন স্বতন্ত্র আত্মা, পদার্থ এবং এর মতো তাদের নিজস্ব পৃথক বাস্তবতার সাথে বিদ্যমান। অদ্বৈত বেদান্তের বিপরীতে এই দর্শনের বিশিষ্ট গুণক হল যে ঈশ্বর ব্যক্তিগত ভূমিকা গ্রহণ করেন এবং তাকে বাস্তব | Dvaita Vedanta is a dualistic interpretation of the Vedas, espouses dualism by theorizing the existence of two separate realities. The first and the only independent reality, states the Dvaita school, is that of Vishnu or Brahman. Vishnu is the supreme Self, in a manner similar to monotheistic God in other major religions. The distinguishing factor of Dvaita philosophy, as opposed to monistic Advaita Vedanta, is that God takes on a personal role and is seen as a real eternal entity that governs and controls the universe. Like Vishishtadvaita Vedanta subschool, Dvaita philosophy also embraced Vaishnavism, with the metaphysical concept of Brahman in the Vedas identified with Vishnu and the one and only Supreme Being. However, unlike Vishishtadvaita which envisions ultimate qualified nondualism, the dualism of Dvaita was permanent.
+কোনাক্রির সংকটের কারণে জনপ্রিয় রাষ্ট্রপতি লানসানা কনটের শাসনামলের বিরুদ্ধে সরকার বিরোধী বিক্ষোভ, ধর্মঘট, এবং সহিংসতার হয়েছিল এবং এপ্রিল ২০০৪ সালে প্রধানমন্ত্রী ফ্রাঙ্কো লনসোনি পল এর পদত্যাগের পর পরবর্তী প্রধানমন্ত্রী সেলু ডালিন ডায়ালো এবং ইউজেন ক্যামারা নিয়োগ পায়। ২০০৭ সালের জানুয়ারী-ফেব্রুয়ারিতে একটি সাধারণ ধর্মঘটে সহিংসতা পৌঁছেছিল, যেটিতে সেনাবাহিনী প্রতিবাদকারীদের মুখোমুখি হওয়ায় একশত এর | He was appointed as Prime Minister by President Conté on 9 February 2007, following a general strike in January that ended with Conté agreeing to appoint a new prime minister who would be head of government. The position of Prime Minister had been vacant since the dismissal of Cellou Dalein Diallo in April 2006; prior to Camara, prime ministers in Guinea had not been heads of government.
 
-### test_query159 · negative_test_query159_00002 · PARTIAL
+### test_query1143 · negative_test_query1143_00007 · PARTIAL
 
-Windows 187207 / 1600442 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 21643 passage 9
+Windows 199019 / 1255032 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 13026 passage 6
 
-Vishnu is independent and distinct from individual souls
+Both describe Conakry airport and West African and European service, while training adds facilities and location.
 
 Evaluation | Training
 ---|---
-দ্বৈত বেদান্ত হল বেদের দ্বৈতবাদী ব্যাখ্যা যা দুটি পৃথক বাস্তবতার অস্তিত্বের তত্ত্ব দিয়ে দ্বৈতবাদকে সমর্থন করে। দ্বৈত দর্শন বলে, প্রথম ও একমাত্র স্বাধীন বাস্তবতা (স্বতন্ত্র-তত্ত্ব), বিষ্ণু ব্রহ্মরূপে। বিষ্ণু হচ্ছেন সর্বোত্তম স্বয়ং, অন্যান্য প্রধান ধর্মে একেশ্বরবাদী ঈশ্বরের অনুরূপ। তিনি সর্বশক্তিমান, শাশ্বত, সর্বদা বিদ্যমান, চিরস্থায়ী, সর্বজ্ঞানী ও করুণাময় বলে বিশ্বাস করা হয়। দ্বিতীয় বাস্তবতা হল | Dvaita Vedanta (); (originally known as Tattvavada; IAST: Tattvavāda), is a sub-school in the Vedanta tradition of Hindu philosophy. The term Tattvavada literally means &quot;arguments from a realist viewpoint&quot;. The Tattvavada (Dvaita) Vedanta sub-school was founded by the 13th-century Indian philosopher-saint Madhvacharya. Madhvacharya believed in three entities: God, jiva (soul), and jada (maya, matter). The Dvaita Vedanta school believes that God and the individual souls (jīvātman) exist as independent realities, and these are distinct, being said that Vishnu (Narayana) is independent (svatantra), and souls are dependent (paratantra) on him.
+কোনাক্রি কোনাক্রি আর্ন্তজার্তিক বিমানবন্দর দ্বারা বিমান পরিবহন সেবা পরিবেশন করে থাকে যেটির পশ্চিম আফ্রিকা ও ইউরোপের বিভিন্ন শহরে ফ্লাইটে রয়েছে। | Conakry International Airport, also known as Gbessia International Airport, is an airport serving Conakry, capital of the Republic of Guinea in West Africa. It parallels the south shore of the Kaloum Peninsula approximately five kilometers from its tip. Autoroute Fidel Castro connects the airport to Conakry proper. The airport is divided into domestic and international terminals. A number of West African, North African and European airlines serve Conakry. The Conakry VOR/ DME( Ident: GIA) and Conakry non-directional beacon( Ident: CY) are located on the field.
 
-### test_query159 · negative_test_query159_00002 · PARTIAL
+### test_query1144 · negative_test_query1144_00001 · PARTIAL
 
-Windows 187208 / 1600442 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 21643 passage 9
+Windows 199021 / 703463 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 1690 passage 1
 
-Dependent souls and matter possess distinct reality
+Both describe Ashoka&#x27;s royal visit and construction, while giving different structures and inscription details.
 
 Evaluation | Training
 ---|---
-়ী, সর্বজ্ঞানী ও করুণাময় বলে বিশ্বাস করা হয়। দ্বিতীয় বাস্তবতা হল নির্ভরশীল (অশ্বতন্ত্র-তত্ত্ব) কিন্তু সমানভাবে বাস্তব মহাবিশ্ব যা তার নিজস্ব স্বতন্ত্র সারাংশ নিয়ে বিদ্যমান। দ্বিতীয় বাস্তবতা দ্বারা গঠিত সমস্ত কিছু, যেমন স্বতন্ত্র আত্মা, পদার্থ এবং এর মতো তাদের নিজস্ব পৃথক বাস্তবতার সাথে বিদ্যমান। অদ্বৈত বেদান্তের বিপরীতে এই দর্শনের বিশিষ্ট গুণক হল যে ঈশ্বর ব্যক্তিগত ভূমিকা গ্রহণ করেন এবং তাকে বাস্তব | Dvaita Vedanta (); (originally known as Tattvavada; IAST: Tattvavāda), is a sub-school in the Vedanta tradition of Hindu philosophy. The term Tattvavada literally means &quot;arguments from a realist viewpoint&quot;. The Tattvavada (Dvaita) Vedanta sub-school was founded by the 13th-century Indian philosopher-saint Madhvacharya. Madhvacharya believed in three entities: God, jiva (soul), and jada (maya, matter). The Dvaita Vedanta school believes that God and the individual souls (jīvātman) exist as independent realities, and these are distinct, being said that Vishnu (Narayana) is independent (svatantra), and souls are dependent (paratantra) on him.
+তবে সম্রাট অশোক খ্রিস্টপূর্ব তৃতীয় শতাব্দীতে এই স্থানটি পরিদর্শন করেছিলেন এবং পাহাড়ের উপরে একটি মন্দির তৈরি করেছিলেন যা পরে ধ্বংস হয়ে যায়। | d Lumbini and constructed four stupas and a stone pillar. Ashoka&#x27;s Pillar bears an inscription that translates as: &quot;King Piyadasi (Ashoka), beloved of devas, in the 20 year of the coronation, himself made a royal visit, Buddha Sakyamuni having been born here, a stone railing was built and a stone pillar erected to the Bhagavan [&quot;blessed one&quot;] having been born here. Lumbini village was taxed reduced and entitled to the eight part (only)&quot;.
 
-### test_query159 · negative_test_query159_00003 · PARTIAL
+### test_query1146 · negative_test_query1146_00000 · PARTIAL
 
-Windows 187210 / 1600440 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 21643 passage 8
+Windows 199045 / 1553257 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 13863 passage 6
 
-Madhva personal saguna deity and sole Vishnu referent
+Both give premiere and finale details, the Doctor Strange continuation and Hahn&#x27;s spin-off, while training adds reception and awards.
 
 Evaluation | Training
 ---|---
-রামানুজের মত, মধ্বাচার্যও বৈষ্ণবধর্ম গ্রহণ করেছিলেন। মধ্বাচার্য ঈশ্বরকে ব্যক্তিগত ও সগুণ বলে মনে করেন, যা গুণাবলী ও গুণাবলী দ্বারা সমৃদ্ধ (মানুষের পরিভাষায়, যা ঈশ্বরকে সম্পূর্ণরূপে বর্ণনা করতে সক্ষম বলে বিশ্বাস করা হয় না)। মধ্বাচার্যের কাছে, বেদে ব্রহ্মের আধিভৌতিক ধারণা ছিল বিষ্ণু। তিনি &quot;ব্রহ্মশব্দশ্চ বিষ্ণবেব&quot; বলেছেন, যে ব্রহ্ম শুধুমাত্র বিষ্ণুকে উল্লেখ করতে পারেন। যে ধর্মগ্রন্থগুলি ভিন্ন বলে তা তাঁর | Like Ramanuja, Madhvacharya also embraced Vaishnavism. Madhvacharya posits God as being personal and saguna, that is endowed with attributes and qualities (in human terms, which are not believed to be able to fully describe God). To Madhvacharya, the metaphysical concept of Brahman in the Vedas was Vishnu. He stated: &quot;Brahmaśabdaśca Viṣṇaveva&quot;, that Brahman can only refer to Vishnu. Scriptures which say different are declared as non-authoritative by him. To him, Vishnu was not just any other deva, but rather the one and only Supreme Being. According to him, the devas are souls of deceased persons who were rewarded for good deeds by being reincarnated into the heavenly worlds and becoming following organs of God&#x27;s will, which would also be the case with Vayu and Lakshmi. He also believes that they are mortal, and that some of them could sink into lower stages of existence after death. Therefore, he believes that only God shall be worshipped through them, and that worshipping them on their own behalf is an apostasy which emerged during Treta Yuga, and did not yet exist during
+ওয়ান্ডাভিশনের প্রথম দুই পর্ব ২০২১ এর ১৫ জানুয়ারি মুক্তি পায়। এটি ৯ পর্ব ধরে চলে মার্চের ৫ তারিখ শেষ হয়। এর কাহিনী ডক্টর স্ট্রেইঞ্জ ইন দ্য মাল্টিভার্স অব ম্যাডনেসের সাথে সম্পর্কিত যেখানে ওয়ান্ডা চরিত্রে এলিজাবেথ ওলসেন প্রত্যাবর্তন করবেন। ধারাবাহিকটির একটি স্পিন-অফ ধারাবাহিক আগাথা: হাউজ অফ হার্কনেস নির্মাণাধীন রয়েছে যাতে আগাথা হার্কনেস চরিত্রে ক্যাথরিন হান প্রত্যাবর্তন করবেন। | WandaVision premiered with its first two episodes on January 15, 2021, and ran for nine episodes, concluding on March 5. It is the first series, and beginning, of Phase Four of the MCU. The series received praise from critics for its homages to past sitcoms and for the performances of its cast, especially those of Olsen, Bettany, and Hahn, though there was criticism for the finale. It was widely discussed and analyzed by fans based on various popular theories, as well as by commentators for its exploration of grief and nostalgia. The series received numerous accolades, including 23 Primetime Emmy Award nominations, winning three. Olsen reprised her role in the film Doctor Strange in the Multiverse of Madness (2022), which continues Wanda&#x27;s story from WandaVision, while two spin-off series are in development: Agatha: Darkhold Diaries focusing on Hahn&#x27;s Agatha Harkness and Vision Quest focusing on Bettany&#x27;s Vision.
 
-### test_query159 · negative_test_query159_00003 · PARTIAL
+### test_query1146 · negative_test_query1146_00001 · PARTIAL
 
-Windows 187210 / 480808 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 1357 passage 14
+Windows 199046 / 1553251 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 13863 passage 0
 
-Ramanuja and Madhva embrace personal Vishnu as Brahman
+Both describe post-Endgame suburban life moving across decades, while training gives creators and production context.
 
 Evaluation | Training
 ---|---
-রামানুজের মত, মধ্বাচার্যও বৈষ্ণবধর্ম গ্রহণ করেছিলেন। মধ্বাচার্য ঈশ্বরকে ব্যক্তিগত ও সগুণ বলে মনে করেন, যা গুণাবলী ও গুণাবলী দ্বারা সমৃদ্ধ (মানুষের পরিভাষায়, যা ঈশ্বরকে সম্পূর্ণরূপে বর্ণনা করতে সক্ষম বলে বিশ্বাস করা হয় না)। মধ্বাচার্যের কাছে, বেদে ব্রহ্মের আধিভৌতিক ধারণা ছিল বিষ্ণু। তিনি &quot;ব্রহ্মশব্দশ্চ বিষ্ণবেব&quot; বলেছেন, যে ব্রহ্ম শুধুমাত্র বিষ্ণুকে উল্লেখ করতে পারেন। যে ধর্মগ্রন্থগুলি ভিন্ন বলে তা তাঁর | Dvaita Vedanta is a dualistic interpretation of the Vedas, espouses dualism by theorizing the existence of two separate realities. The first and the only independent reality, states the Dvaita school, is that of Vishnu or Brahman. Vishnu is the supreme Self, in a manner similar to monotheistic God in other major religions. The distinguishing factor of Dvaita philosophy, as opposed to monistic Advaita Vedanta, is that God takes on a personal role and is seen as a real eternal entity that governs and controls the universe. Like Vishishtadvaita Vedanta subschool, Dvaita philosophy also embraced Vaishnavism, with the metaphysical concept of Brahman in the Vedas identified with Vishnu and the one and only Supreme Being. However, unlike Vishishtadvaita which envisions ultimate qualified nondualism, the dualism of Dvaita was permanent.
+অ্যাভেঞ্জার্স: এন্ডগেম এর ঘটনার তিন সপ্তাহ পর, ওয়ান্ডা এবং ভিশন তাদের যাবতীয় জাদুকরী শক্তি লুকিয়ে শান্তিপূর্ণ শহুরে জীবনযাপন করার চেষ্টা করে। কিন্তু যতই তারা নতুন নতুন দশকের দিকে অগ্রসর হয় ততই বিষয়বস্তু জটিলতর হয়ে ওঠে। | WandaVision is an American television miniseries created by Jac Schaeffer for the streaming service Disney+, based on Marvel Comics featuring the characters Wanda Maximoff / Scarlet Witch and Vision. It is the first television series in the Marvel Cinematic Universe (MCU) produced by Marvel Studios, sharing continuity with the films of the franchise, and is set after the events of the film Avengers: Endgame (2019). It follows Wanda Maximoff and Vision as they live an idyllic suburban life in the town of Westview, New Jersey, until their reality starts moving through different decades of sitcom homages and television tropes. Schaeffer served as head writer for the series, which was directed by Matt Shakman.
 
-### test_query16 · negative_test_query16_00001 · PARTIAL
+### test_query1146 · negative_test_query1146_00002 · PARTIAL
 
-Windows 185458 / 565406 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14497 passage 9
+Windows 199047 / 1553258 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 13863 passage 8
 
-Brahe saw new stars; Bruno proposed other solar systems
+Both describe Wanda&#x27;s powers, comics alignment and Scarlet Witch naming, while training adds character and cast discussion.
 
 Evaluation | Training
 ---|---
-তারাকে স্বর্গীয় অপরিবর্তনীয় বস্তুরূপে কল্পনা করলেও চৈনিক জ্যোতির্বিদরা বুঝতে পেরেছিলেন, নতুন তারার উদ্ভব হতে পারে। টাইকো ব্রাহের মত আদি ইউরোপীয় জ্যোতির্বিজ্ঞানীরা রাতের আকাশে নতুন তারার উদ্ভব দেখতে পান। এ থেকে তারা প্রস্তাব করেন, স্বর্গ অপরিবর্তনীয় নয়। ১৫৮৪ সালে জর্দানো ব্রুনো বলেন, তারাগুলো মূলত অন্যান্য সূর্য যাদের পৃথিবীর মত বা একটু অন্যরকম গ্রহও থাকতে পারে। | oor, in the 11th century, the Persian polymath scholar Abu Rayhan Biruni described the Milky Way galaxy as a multitude of fragments having the properties of nebulous stars, and also gave the latitudes of various stars during a lunar eclipse in 1019. According to Josep Puig, the Andalusian astronomer Ibn Bajjah proposed that the Milky Way was made up of many stars that almost touched one another and appeared to be a continuous image due to the effect of refraction from sublunary material, citing his observation of the conjunction of Jupiter and Mars on 500 AH (1106/1107 AD) as evidence. Early European astronomers such as Tycho Brahe identified new stars in the night sky (later termed novae), suggesting that the heavens were not immutable. In 1584 Giordano Bruno suggested that the stars were like the Sun, and may have other planets, possibly even Earth-like, in orbit around them, an idea that had been suggested earlier by the ancient Greek philosophers, Democritus and Epicurus, and by medieval Islamic cosmologists such as Fakhr al-Din al-Razi. By the following century, the
+ওয়ান্ডা ম্যাক্সিমফ/স্কারলেট উইচ চরিত্রে এলিজাবেথ ওলসেন:একজন অ্যাভেঞ্জার যে বিশৃঙ্খল জাদু প্রয়োগ, টেলিপ্যাথি, টেলিকিনিসিস ও দৃশ্যজগৎ পরিবর্তনের ক্ষমতাপ্রাপ্ত। ওলসেন বলেন, ধারাবাহিকে চরিত্রটির কমিক বইয়ের সংস্করণের সাথে অনেকটাই মিল রয়েছে, যাতে তার মানসিক অসুস্থতা অন্তর্ভুক্ত এবং প্রথমবারের মতো চরিত্রটিকে &quot;স্কারলেট উইচ&quot; নামে উপস্থাপন করা হবে। নির্বাহী প্রযোজক কেভিন ফাইগি যোগ করেন, ধারাবাহিকটিতে | Elizabeth Olsen as Wanda Maximoff / Scarlet Witch:An Avenger who can harness chaos magic, engage in telepathy and telekinesis, and alter reality. Olsen said the series brings the character more in line with the comic book version, including depicting her mental illness, while introducing the &quot;Scarlet Witch&quot; moniker to the Marvel Cinematic Universe (MCU). Executive producer Kevin Feige said the series explores the extent and origin of Wanda&#x27;s powers. Olsen felt her &quot;ownership&quot; of Wanda was strengthened during development of the series, which allowed her to explore new parts of the character&#x27;s personality such as her humor and sassiness. She was thrilled that WandaVision focuses on Wanda rather than making her a supporting character as in the films, and was sold on joining the series when Feige mentioned specific Scarlet Witch comic storylines that inspired WandaVision. Olsen was influenced by Mary Tyler Moore, Elizabeth Montgomery, and Lucille Ball for her performance. Michaela Russell portrays a young Wanda. Paul Bettany as Vision:An android and former Avenger created using the
 
-### test_query16 · negative_test_query16_00002 · PARTIAL
+### test_query1146 · negative_test_query1146_00002 · PARTIAL
 
-Windows 185460 / 565407 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14497 passage 9
+Windows 199048 / 1553258 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 13863 passage 8
 
-Bentley prompted Newton&#x27;s uniformly distributed star proposal
+Both describe Feige&#x27;s exploration of Wanda&#x27;s powers and Olsen&#x27;s expanding character ownership, with other details in training.
 
 Evaluation | Training
 ---|---
-ন বলেন, তারা আসলে মহাবিশ্বে সমানভাবে বন্টিত। ধর্মতাত্ত্বিক রিচার্ড বেন্টলি সমরূপতার এই ধারণাটি প্রথম উল্লেখ করেছিলেন। | n suggested earlier by the ancient Greek philosophers, Democritus and Epicurus, and by medieval Islamic cosmologists such as Fakhr al-Din al-Razi. By the following century, the idea of the stars being the same as the Sun was reaching a consensus among astronomers. To explain why these stars exerted no net gravitational pull on the Solar System, Isaac Newton suggested that the stars were equally distributed in every direction, an idea prompted by the theologian Richard Bentley
+্থাপন করা হবে। নির্বাহী প্রযোজক কেভিন ফাইগি যোগ করেন, ধারাবাহিকটিতে ওয়ান্ডার ক্ষমতার সীমা ও উৎস উন্মোচন করা হবে। ওলসেন অনুভব করেন তার চরিত্রটির &quot;স্বত্ব&quot; ধারাবাহিকটির উন্নয়নের সময়ে শক্তিশালী হয়, যা তাকে চরিত্রটির কৌতুকরসবোধ ও চনমনে বৈশিষ্ট্যের মতো ব্যক্তিত্বের বিভিন্ন নতুন অংশকে উন্মোচন করতে পারেন। চলচ্চিত্রগুলিতে &quot;অন্যদের গল্পকাহিনির দ্বারা&quot; ওয়ান্ডার কাহিনিটিকে প্রকাশের বদলে ওয়ান্ডাভিশনে | Elizabeth Olsen as Wanda Maximoff / Scarlet Witch:An Avenger who can harness chaos magic, engage in telepathy and telekinesis, and alter reality. Olsen said the series brings the character more in line with the comic book version, including depicting her mental illness, while introducing the &quot;Scarlet Witch&quot; moniker to the Marvel Cinematic Universe (MCU). Executive producer Kevin Feige said the series explores the extent and origin of Wanda&#x27;s powers. Olsen felt her &quot;ownership&quot; of Wanda was strengthened during development of the series, which allowed her to explore new parts of the character&#x27;s personality such as her humor and sassiness. She was thrilled that WandaVision focuses on Wanda rather than making her a supporting character as in the films, and was sold on joining the series when Feige mentioned specific Scarlet Witch comic storylines that inspired WandaVision. Olsen was influenced by Mary Tyler Moore, Elizabeth Montgomery, and Lucille Ball for her performance. Michaela Russell portrays a young Wanda. Paul Bettany as Vision:An android and former Avenger created using the
 
-### test_query16 · negative_test_query16_00003 · PARTIAL
+### test_query1146 · negative_test_query1146_00002 · PARTIAL
 
-Windows 185461 / 565404 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14497 passage 8
+Windows 199049 / 1553258 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 13863 passage 8
 
-Montanari&#x27;s Algol and Halley&#x27;s proper motion discoveries
+Both describe Olsen&#x27;s enthusiasm for the focus and comic inspiration and identify young Wanda&#x27;s actress, while training adds further context.
 
 Evaluation | Training
 ---|---
-ইতালীয় জ্যোতির্বিজ্ঞানী জেমিনিয়ানো মোন্তানারি ১৬৬৭ সালে আলগল নামক তারার জ্যোতির পরিবর্তন পর্যবেক্ষণ করেন। এডমন্ড হ্যালি সর্বপ্রথম আমাদের কাছাকাছি অবস্থিত এক জোড়া স্থির তারার সঠিক গতি পরিমাপ করে তা প্রকাশ করেছিলেন। এর মাধ্যমে তিনি দেখান প্রাচীন গ্রিক জ্যোতির্বিজ্ঞানী টলেমি এবং হিপ্পার্কুসের সময়ে এটি যে অবস্থানে ছিল, এখন সেখানে নেই। পৃথিবী থেকে একটি তারার দূরত্ব প্রথম সঠিকভাবে পরিমাপ করেন ফ্রিডরিক | as the Sun was reaching a consensus among astronomers. To explain why these stars exerted no net gravitational pull on the Solar System, Isaac Newton suggested that the stars were equally distributed in every direction, an idea prompted by the theologian Richard Bentley. The Italian astronomer Geminiano Montanari recorded observing variations in luminosity of the star Algol in 1667. Edmond Halley published the first measurements of the proper motion of a pair of nearby &quot;fixed&quot; stars, demonstrating that they had changed positions since the time of the ancient Greek astronomers Ptolemy and Hipparchus. William Herschel was the first astronomer to attempt to determine the distribution of stars in the sky. During the 1780s he established a series of gauges in 600 directions and counted the stars observed along each line of sight. From this he deduced that the number of stars steadily increased toward one side of the sky, in the direction of the Milky Way core. His son John Herschel repeated this study in the southern hemisphere and found a corresponding increase in the same
+পকাহিনির দ্বারা&quot; ওয়ান্ডার কাহিনিটিকে প্রকাশের বদলে ওয়ান্ডাভিশনে চরিত্রটির উপর কেন্দ্র করার জন্য তিনি রোমাঞ্চিত বোধ করেন এবং ধারাবাহিকটির জন্য ফাইগির স্কার্লেট উইচ কমিক বইয়ের কাহিনিগুলি থেকে ওয়ান্ডাভিশনের অনুপ্রেরণার উল্লেখ করার পর নিশ্চিত হন। ওয়ান্ডার বাল্যকালের সংস্করণে অভিনয় করেন মিশেলা রাসেল। | Elizabeth Olsen as Wanda Maximoff / Scarlet Witch:An Avenger who can harness chaos magic, engage in telepathy and telekinesis, and alter reality. Olsen said the series brings the character more in line with the comic book version, including depicting her mental illness, while introducing the &quot;Scarlet Witch&quot; moniker to the Marvel Cinematic Universe (MCU). Executive producer Kevin Feige said the series explores the extent and origin of Wanda&#x27;s powers. Olsen felt her &quot;ownership&quot; of Wanda was strengthened during development of the series, which allowed her to explore new parts of the character&#x27;s personality such as her humor and sassiness. She was thrilled that WandaVision focuses on Wanda rather than making her a supporting character as in the films, and was sold on joining the series when Feige mentioned specific Scarlet Witch comic storylines that inspired WandaVision. Olsen was influenced by Mary Tyler Moore, Elizabeth Montgomery, and Lucille Ball for her performance. Michaela Russell portrays a young Wanda. Paul Bettany as Vision:An android and former Avenger created using the
 
-### test_query16 · negative_test_query16_00003 · PARTIAL
+### test_query115 · negative_test_query115_00001 · PARTIAL
 
-Windows 185462 / 843712 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 5275 passage 4
+Windows 186726 / 513455 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9758 passage 4
 
-Bessel&#x27;s 1838 parallax yields 11.4 light-years
+Heterosexuality denotes opposite-sex romantic or sexual relations
 
 Evaluation | Training
 ---|---
-। পৃথিবী থেকে একটি তারার দূরত্ব প্রথম সঠিকভাবে পরিমাপ করেন ফ্রিডরিক বেসেল, ১৮৩৮ সালে। লম্বন কৌশল ব্যবহার করে তিনি এই দূরত্ব পরিমাপ করেছিলেন। তিনি পৃথিবী থেকে ৬১ সিগনি নামক তারাটির দূরত্ব ১১.৪ আলোকবর্ষ নির্ণয় করেছিলেন। লম্বন পরিমাপের মাধ্যমেই বোঝা গিয়েছিল স্বর্গীয় স্থির তারাগুলো আসলে একে অপর থেকে কতো দূরে দূরে অবস্থান করছে। | The first direct measurement of the distance to a star (61 Cygni at 11.4 light-years) was made in 1838 by Friedrich Bessel using the parallax technique. Parallax measurements demonstrated the vast separation of the stars in the heavens. Observation of double stars gained increasing importance during the 19th century. In 1834, Friedrich Bessel observed changes in the proper motion of the star Sirius and inferred a hidden companion. Edward Pickering discovered the first spectroscopic binary in 1899 when he observed the periodic splitting of the spectral lines of the star Mizar in a 104-day period. Detailed observations of many binary star systems were collected by astronomers such as Friedrich Georg Wilhelm von Struve and S. W. Burnham, allowing the masses of stars to be determined from computation of orbital elements. The first solution to the problem of deriving an orbit of binary stars from telescope observations was made by Felix Savary in 1827.
+হেটারোসেক্সুয়াল বিশেষণটি নারী ও পুরুষের মাঝে আন্তরিক সম্পর্ক বা যৌন সম্পর্ককে বোঝাতে ব্যবহৃত হয়। i | Heterosexuality is romantic attraction, sexual attraction or sexual behavior between persons of the opposite sex or gender. As a sexual orientation, heterosexuality is &quot;an enduring pattern of emotional, romantic, and/or sexual attractions&quot; to persons of the opposite sex; it &quot;also refers to a person&#x27;s sense of identity based on those attractions, related behaviors, and membership in a community of others who share those attractions.&quot;
 
-### test_query16 · negative_test_query16_00003 · PARTIAL
+### test_query115 · negative_test_query115_00005 · PARTIAL
 
-Windows 185462 / 768736 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9909 passage 6
+Windows 186732 / 568248 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14698 passage 9
 
-Bessel first reliably measured stellar distance by parallax
+Animals reproduce with sexes or asexually by cloning
 
 Evaluation | Training
 ---|---
-। পৃথিবী থেকে একটি তারার দূরত্ব প্রথম সঠিকভাবে পরিমাপ করেন ফ্রিডরিক বেসেল, ১৮৩৮ সালে। লম্বন কৌশল ব্যবহার করে তিনি এই দূরত্ব পরিমাপ করেছিলেন। তিনি পৃথিবী থেকে ৬১ সিগনি নামক তারাটির দূরত্ব ১১.৪ আলোকবর্ষ নির্ণয় করেছিলেন। লম্বন পরিমাপের মাধ্যমেই বোঝা গিয়েছিল স্বর্গীয় স্থির তারাগুলো আসলে একে অপর থেকে কতো দূরে দূরে অবস্থান করছে। | Friedrich Wilhelm Bessel (] ; 22 July 1784 – 17 March 1846) was a German astronomer, mathematician, physicist and geodesist. He was the first astronomer who determined reliable values for the distance from the sun to another star by the method of parallax. A special type of mathematical functions were named Bessel functions after Bessel&#x27;s death, though they had originally been discovered by Daniel Bernoulli and then generalised by Bessel.
+প্রাণীজগতের অধিকাংশ প্রজননই বিপরীতকামী যৌনতার মাধ্যমে ঘটে থাকে&#124; এছাড়া কিছু কিছু প্রাণীর প্রজনন অযৌন প্রক্রিয়ায় ঘটে থাকে, যেমন কিছু প্রোটোজোয়া ও ব্যাকটেরিয়া। | monologue that expands upon the Green Porno films. The structure of the performance is in accordance with the types of reproductive systems: Some animals reproduce with male and female; some animals change sex – they start female and they end male or vice-versa. Some fish do that. Some animals are hermaphrodites – they don’t need anybody, they have both vaginas and penises. Then we have animals that don’t need sex at all, they just clone themselves.
 
-### test_query16 · negative_test_query16_00003 · PARTIAL
+### test_query1150 · negative_test_query1150_00000 · PARTIAL
 
-Windows 185462 / 412376 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2494 passage 10
+Windows 199087 / 1517489 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 8520 passage 10
 
-Bessel&#x27;s 1838 parallax measured distance to 61 Cygni
+Both describe Andijan&#x27;s location and regional role, while evaluation adds age and training adds population and district status.
 
 Evaluation | Training
 ---|---
-। পৃথিবী থেকে একটি তারার দূরত্ব প্রথম সঠিকভাবে পরিমাপ করেন ফ্রিডরিক বেসেল, ১৮৩৮ সালে। লম্বন কৌশল ব্যবহার করে তিনি এই দূরত্ব পরিমাপ করেছিলেন। তিনি পৃথিবী থেকে ৬১ সিগনি নামক তারাটির দূরত্ব ১১.৪ আলোকবর্ষ নির্ণয় করেছিলেন। লম্বন পরিমাপের মাধ্যমেই বোঝা গিয়েছিল স্বর্গীয় স্থির তারাগুলো আসলে একে অপর থেকে কতো দূরে দূরে অবস্থান করছে। | of Newton&#x27;s theory, explaining the longer period of oscillation of a pendulum at the equator and the differing size of a degree of latitude, gradually became available over the period 1673–1738. In addition, stellar aberration was observed by Robert Hooke in 1674 and tested in a series of observations by Jean Picard over ten years finishing in 1680. However, it was not explained until 1729 when James Bradley provided an approximate explanation in terms of the earth&#x27;s rotation about the sun. In 1838, astronomer Friedrich Wilhelm Bessel measured the parallax of the star 61 Cygni successfully, and disproved Ptolemy&#x27;s claim that parallax motion did not exist. This finally confirmed the assumptions made by Copernicus, provided accurate, dependable scientific observations, and displayed truly how far away stars were from Earth. A geocentric frame is useful for many everyday activities and most laboratory experiments, but is a less appropriate choice for solar-system mechanics and space travel. While a heliocentric frame is most useful in those cases, galactic and extra-galactic
+আন্দিজান (; ; ) উজবেকিস্তানের একটি বিখ্যাত শহর। আন্দিজান অঞ্চলের প্রশাসনিক, অর্থনৈতিক ও সাংস্কৃতিক কেন্দ্রস্থল হিসেবে এটি পরিচিত। উজবেকিস্তান-কিরগিজস্তানের সীমান্তবর্তী ফারগানা উপত্যকার দক্ষিণ-পূর্বাংশে আন্দিজান অবস্থিত। ফারগানা উপত্যকার অন্যতম প্রাচীন শহর হিসেবে এর সবিশেষ পরিচিতি রয়েছে। | Andijan (sometimes spelled Andijon or Andizhan in English) ( / ئەندىجان; , Andijân/Andīǰān; , Andižan) is a city in Uzbekistan. It is the administrative, economic, and cultural center of Andijan Region. Andijan is a district-level city with an area of . Andijan is the most densely populated city and it had 547,800 inhabitants in 2022. Andijan is located in the south-eastern edge of the Fergana Valley near Uzbekistan&#x27;s border with Kyrgyzstan.
 
-### test_query16 · negative_test_query16_00004 · PARTIAL
+### test_query1150 · negative_test_query1150_00000 · PARTIAL
 
-Windows 185463 / 565405 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14497 passage 8
+Windows 199087 / 1517492 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 8520 passage 13
 
-Fraunhofer and Secchi pioneered comparative stellar spectroscopy
+Both call Andijan one of the Fergana Valley&#x27;s oldest cities, while training names archaeological evidence and the Silk Road.
 
 Evaluation | Training
 ---|---
-নাক্ষত্রিক বর্ণালিবিক্ষণ বিজ্ঞানের উন্নয়ন ঘটান জোসেফ ফন ফ্রাউনহফার এবং অ্যাঞ্জেলো সেচি তারাসমূহের বর্ণালীর তুলনা করে তারা তাদের শক্তি এবং তাদের বর্ণালীতে উপস্থিত বিশোষণ রেখার সংখ্যায় পার্থক্য দেখতে পান। বিশোষণ রেখা বলতে নাক্ষত্রিক বর্ণালিতে উপস্থিত এমন সব কালো রেখাকে বোঝায়, তারাটির পরিবেশে আলোর নির্দিষ্ট কিছু কম্পাঙ্কের শোষণের কারণে যার সৃষ্টি হয়। ১৮৬৫ সালে Secchi তারাগুলোকে বর্ণালী ধরনে বিভক্ত করা | rd one side of the sky, in the direction of the Milky Way core. His son John Herschel repeated this study in the southern hemisphere and found a corresponding increase in the same direction. In addition to his other accomplishments, William Herschel is also noted for his discovery that some stars do not merely lie along the same line of sight, but are also physical companions that form binary star systems. The science of stellar spectroscopy was pioneered by Joseph von Fraunhofer and Angelo Secchi. By comparing the spectra of stars such as Sirius to the Sun, they found differences in the strength and number of
+আন্দিজান (; ; ) উজবেকিস্তানের একটি বিখ্যাত শহর। আন্দিজান অঞ্চলের প্রশাসনিক, অর্থনৈতিক ও সাংস্কৃতিক কেন্দ্রস্থল হিসেবে এটি পরিচিত। উজবেকিস্তান-কিরগিজস্তানের সীমান্তবর্তী ফারগানা উপত্যকার দক্ষিণ-পূর্বাংশে আন্দিজান অবস্থিত। ফারগানা উপত্যকার অন্যতম প্রাচীন শহর হিসেবে এর সবিশেষ পরিচিতি রয়েছে। | Andijan is one of the oldest cities in the Fergana Valley. In some parts of the city, archeologists have found items dating back to the 7th and 8th centuries. Historically, Andijan was an important city on the Silk Road.
 
-### test_query16 · negative_test_query16_00005 · PARTIAL
+### test_query1150 · negative_test_query1150_00004 · PARTIAL
 
-Windows 185465 / 843712 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 5275 passage 4
+Windows 199091 / 1517492 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 8520 passage 13
 
-Bessel infers unseen Sirius companion in 1834
+Both give seventh- and eighth-century finds and the Silk Road role, while evaluation adds Babur and the Timurid period.
 
 Evaluation | Training
 ---|---
-ঊনবিংশ শতাব্দীতে যুগল তারা নিয়ে গবেষণার গুরুত্ব বৃদ্ধি পায়। ১৮৩৪ সালে ফ্রিডরিক বেসেল লুব্ধক তারার প্রকৃত গতিতে বিবর্তন লক্ষ করেন এবং এর একটি গুপ্ত সাথী রয়েছে বলে সিদ্ধান্তে আসেন। | The first direct measurement of the distance to a star (61 Cygni at 11.4 light-years) was made in 1838 by Friedrich Bessel using the parallax technique. Parallax measurements demonstrated the vast separation of the stars in the heavens. Observation of double stars gained increasing importance during the 19th century. In 1834, Friedrich Bessel observed changes in the proper motion of the star Sirius and inferred a hidden companion. Edward Pickering discovered the first spectroscopic binary in 1899 when he observed the periodic splitting of the spectral lines of the star Mizar in a 104-day period. Detailed observations of many binary star systems were collected by astronomers such as Friedrich Georg Wilhelm von Struve and S. W. Burnham, allowing the masses of stars to be determined from computation of orbital elements. The first solution to the problem of deriving an orbit of binary stars from telescope observations was made by Felix Savary in 1827.
+শহরের কিছু অংশে প্রত্নতত্ত্ববিদগণ সপ্তম ও অষ্টম শতকের নিদর্শন খুঁজে পেয়েছেন। ঐতিহাসিক প্রেক্ষাপটে আন্দিজান প্রাচীন বাণিজ্য পথ হিসেবে রেশম পথের কারণে গুরুত্বতা পেয়েছে। শহরটির অন্যতম পরিচিতি হচ্ছে ভারত উপমহাদেশে মুঘল সাম্রাজ্যের প্রতিষ্ঠাতা সম্রাট বাবরের জন্ম এখানে হয়েছে। তিমুরীয় আমলে বিশেষতঃ বাবরের রাজত্বকালে আন্দিজান এ অঞ্চলে বিশাল ও গুরুত্বপূর্ণ শহরের মর্যাদা পায়। ঐ সময়ে শহরে শিল্পকলা ও | Andijan is one of the oldest cities in the Fergana Valley. In some parts of the city, archeologists have found items dating back to the 7th and 8th centuries. Historically, Andijan was an important city on the Silk Road.
 
-### test_query16 · negative_test_query16_00007 · PARTIAL
+### test_query1156 · negative_test_query1156_00001 · PARTIAL
 
-Windows 185467 / 814567 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 1791 passage 0
+Windows 199148 / 1172994 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 8566 passage 1
 
-Astronomical unit equals about 150 million kilometers
+Both explain kidney excretion and loss of function, while evaluation discusses blood purification and training lists other functions.
 
 Evaluation | Training
 ---|---
-বড় দৈর্ঘ্যের (যেমনঃ দৈত্যাকার তারার ব্যাসার্ধ বা দৈত্য নক্ষত্রব্যবস্থার অর্ধ-মুখ্য অক্ষ) পরিমাপে জ্যোতির্বিদ্যা-একক (AU) ব্যবহৃত হয় -যা প্রায় পৃথিবী ও সূর্যের মধ্যকার গড় দূরত্বের সমান (১৫ কোটি কিলোমিটার বা ৯.৩ কোটি মাইল)। | The distance from Earth to the Sun is 1 astronomical unit (150,000,000 km), or AU. For comparison, the radius of the Sun is 0.0047 AU (700,000 km). Thus, the Sun occupies 0.00001% (10%) of the volume of a sphere with a radius the size of Earth&#x27;s orbit, whereas Earth&#x27;s volume is roughly one millionth (10) that of the Sun. Jupiter, the largest planet, is 5.2 astronomical units (780,000,000 km) from the Sun and has a radius of 71,000 km (0.00047 AU), whereas the most distant planet, Neptune, is 30 AU (4.5 × 10 km) from the Sun.
+মানুষের রক্ত থেকে নাইট্রোজেনঘটিত দূষিত পদার্থ বৃক্কের মাধ্যমে বাইরে বেরিয়ে যেতে পারে। এর ফলে আমাদের রক্ত দূষিত বর্জ্য পদার্থ থেকে মুক্ত থাকে। যদি বৃক্ক ঠিকমতো কাজ না করে তবে দূষিত পদার্থ গুলি রক্তে জমতে থাকে, যা মানুষটাকে অসুস্থ করে তোলে, এমনকি এর ফলে মানুষ মারা যেতে পারে। যখন মানুষের বৃক্কের ক্রিয়া ব্যাহত হয় তখন শরীরকে সুস্থ রাখার জন্য রক্তের শোধন দরকার হয়। তাই এর প্রয়োগ ঘটানো হয়। | Nierenversagen Akutes Nierenversagen tritt plötzlich auf. Eine chronische Nierenschwäche (Niereninsuffizienz) entwickelt sich allmählich. Mehr zu Ursachen, Symptomen und Therapie Die beiden Nieren sind lebenswichtige Organe des Menschen. Ihre Hauptaufgabe ist die Bildung von Harn (Urin). Über ihn scheidet der Körper bestimmte Stoffe aus. Lässt die Nierenfunktion langsam nach, spricht man von einer chronischen Niereninsuffizienz (CNI) oder einem chronischen Nierenversagen. Setzt die Urinproduktion dagegen sehr plötzlich aus, bezeichnet man dies als akutes Nierenversagen (ANV). Die wichtigsten Aufgaben der Nieren sind: - Ausscheidung bestimmter Stoffwechselprodukte (&quot;harnpflichtige Substanzen&quot;) und Arzneimittel - Regulierung des Wasserhaushalts - Regulierung des Salz-(Elektrolyt-)Haushalts - Regulierung des Säure-Basen-Haushalts - Umwandlung von inaktivem in aktives Vitamin D - Blutdruckregulation So funktioniert die Niere Die Nieren werden über die Nierenarterie mit Blut versorgt. Im Nierengewebe teilt sich die Arterie in immer kleinere Blutgefäße auf. Die kleinsten
 
-### test_query161 · negative_test_query161_00000 · PARTIAL
+### test_query1158 · negative_test_query1158_00002 · PARTIAL
 
-Windows 187226 / 758288 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 8505 passage 8
+Windows 199168 / 730389 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 4917 passage 3
 
-Pittsburgh anchors western Pennsylvania metro around 2.4 million
+Both give the book, authors and market-driven self-censorship argument, while adding different analytical context.
 
 Evaluation | Training
 ---|---
-পিট্‌সবার্গ মার্কিন যুক্তরাষ্ট্রের পেন্সিলভেনিয়া অঙ্গরাজ্যের একটি শহর এবং আলেঘেনি কাউন্টির একটি কাউন্টি আসন। ২০১৯ সালের হিসাব মোতাবেক, এই শহরের জনসংখ্যা প্রায় ৩০০,২৮৬ জন, ফলে এটি জনসংখ্যার দিক থেকে মার্কিন যুক্তরাষ্ট্রের ৬৬তম বৃহত্তম শহর এবং ফিলাডেলফিয়ার পর পেন্সিলভেনিয়ার দ্বিতীয় সর্বাধিক জনবহুল শহর। পিট্‌সবার্গ মেট্রোপলিটন এলাকা পশ্চিম পেন্সিলভেনিয়ার নঙ্গর ফেলার স্থান। ২,৩২৪,৭৪৩ জন বাসিন্দা | Western Pennsylvania refers to the western third of the state of Pennsylvania in the United States. Pittsburgh is the region&#x27;s principal city, with a metropolitan area population of about 2.4 million people, and serves as its economic and cultural center. Erie, Altoona, and Johnstown are its other metropolitan centers. As of the 2010 census, Western Pennsylvania&#x27;s total population is nearly 4 million.
+নোম চমস্কি এবং এডওয়ার্ড এস হারম্যান তাদের ম্যানুফ্যাকচারিং কনসেন্ট (১৯৮৮) বইয়ে যুক্তি দিয়েছেন যে সংবাদ মাধ্যমগুলির কর্পোরেশন মালিকানা বাজার শক্তির কারণে নিয়মিত আত্ম-বিবাচনকে উৎসাহিত করে। এই যুক্তিতে, এমনকি উদার বলে গণ্য গণমাধ্যমের সাথেও পক্ষপাতিত্ব এবং (প্রায়শই অচেতনভাবে) আত্ম-বিবাচন সংবাদগুলির নির্বাচন বাছাই এবং বাদ দেওয়া এবং গ্রহণযোগ্য আলোচনার কাঠামোগুলি প্রমাণিত হয় যেগুলি তাদের নিজস্ব | Manufacturing Consent: The Political Economy of the Mass Media (1988), by Edward S. Herman and Noam Chomsky, proposes that the mass communication media of the U.S. &quot;are effective and powerful ideological institutions that carry out a system-supportive propaganda function, by reliance on market forces, internalized assumptions, and self-censorship, and without overt coercion&quot;, by means of the propaganda model of communication. The title derives from the phrase &quot;the manufacture of consent,&quot; employed in the book &quot;Public Opinion&quot; (1922), by Walter Lippmann (1889–1974).
 
-### test_query161 · negative_test_query161_00000 · PARTIAL
+### test_query1160 · negative_test_query1160_00001 · PARTIAL
 
-Windows 187226 / 1554401 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 14039 passage 1
+Windows 199198 / 598608 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16837 passage 5
 
-Pittsburgh regional importance and metropolitan population overlap
+Both link helium to alpha decay of uranium and thorium, while discussing different deposits and properties.
 
 Evaluation | Training
 ---|---
-পিট্‌সবার্গ মার্কিন যুক্তরাষ্ট্রের পেন্সিলভেনিয়া অঙ্গরাজ্যের একটি শহর এবং আলেঘেনি কাউন্টির একটি কাউন্টি আসন। ২০১৯ সালের হিসাব মোতাবেক, এই শহরের জনসংখ্যা প্রায় ৩০০,২৮৬ জন, ফলে এটি জনসংখ্যার দিক থেকে মার্কিন যুক্তরাষ্ট্রের ৬৬তম বৃহত্তম শহর এবং ফিলাডেলফিয়ার পর পেন্সিলভেনিয়ার দ্বিতীয় সর্বাধিক জনবহুল শহর। পিট্‌সবার্গ মেট্রোপলিটন এলাকা পশ্চিম পেন্সিলভেনিয়ার নঙ্গর ফেলার স্থান। ২,৩২৪,৭৪৩ জন বাসিন্দা | Western Pennsylvania is a region in the Commonwealth of Pennsylvania encompassing the western third of the state. Pittsburgh is the region&#x27;s principal city, with a metropolitan area population of about 2.4 million people, and serves as its economic and cultural center. Erie, Altoona, and Johnstown are its other metropolitan centers. As of the 2010 census, Western Pennsylvania&#x27;s total population is nearly 4 million.
+বন্ধনীতে থাকা উপাদানসমূহ খনিজে প্রাপ্ত তাদের আপেক্ষিক অনুপাতের ক্রমান্বয়ের উপর ভিত্তি করে তালিকায় রাখা হয়, ল্যান্থানাম (La) হচ্ছে পৃথিবীতে বিরল মোনাজাইটের ভেতর সবথেকে বেশি প্রাপ্ত ধাতু। অল্প কিছু ইউরেনিয়াম এবং থোরিয়ামসহ সামান্য পরিমাণ সিলিকাও পাওয়া যায়। থোরিয়াম ও ইউরেনিয়ামের আলফাক্ষরণের দরুন মোনাজাইটে প্রচুর পরিমাণে হিলিয়াম থাকে যা তাপ প্রদানের মাধ্যমে আলাদা করা যায়। | of heavy elements). Abundances on Earth follow different trends; for example, helium is only the third most abundant noble gas in the atmosphere. The reason is that there is no primordial helium in the atmosphere; due to the small mass of the atom, helium cannot be retained by the Earth&#x27;s gravitational field. Helium on Earth comes from the alpha decay of heavy elements such as uranium and thorium found in the Earth&#x27;s crust, and tends to accumulate in natural gas deposits. The abundance of argon, on the other hand, is increased as a result of
 
-### test_query161 · negative_test_query161_00001 · PARTIAL
+### test_query1161 · negative_test_query1161_00004 · PARTIAL
 
-Windows 187228 / 1554406 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 14039 passage 10
+Windows 199214 / 1565672 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 15815 passage 3
 
-Three rivers meet at Point State Park
+Both credit Markanda Das with the early Kesava Koili, while describing different literary classifications and history.
 
 Evaluation | Training
 ---|---
-পিট্‌সবার্গ পেন্সিলভেনিয়া অঙ্গরাজ্যের দক্ষিণ-পশ্চিমে আলেঘেনি, মনোঙ্গাহেলা ও ওহাইও নদীর সঙ্গমস্থলে অবস্থিত। পিট্‌সবার্গ তিন শতাধিক ইস্পাতের সাথে জড়িত ব্যবসায়ের জন্য &quot;ইস্পাত নগরী&quot; এবং ৪৪৬ সেতুর জন্য &quot;সেতুর নগরী&quot; নামে পরিচিত। শহরটিতে ৩০টি গগনচুম্বী অট্টালিকা, দুটি বাঁকানো রেলপথ, একটি প্রাক-স্বাধীনতার পরিখাপ্রাচীর এবং নদীর সঙ্গমস্থলে একটি পয়েন্ট স্টেট পার্ক রয়েছে। শহরটি আটলান্টিক উপকূলের সাথে | The largest rivers in this area are the Allegheny River, which flows southward from the New York border, and the Monongahela River, which flows northward from West Virginia. These two rivers meet in Downtown Pittsburgh and join to form the Ohio River, which from that point flows an additional southwest to the Mississippi River. The juncture of the Allegheny and Monongahela was historically regarded as strategic and the gateway to the interior of the continent from the east. At various times this juncture has been called the Forks of the Ohio, Fort Duquesne, Fort Pitt, the Golden Triangle, and today, at its apex, Point State Park. Incredibly, after several decades of border war and 150 years of high-rent city-center urbanization, the original 1764 blockhouse from Fort Pitt still stands here and is one of the oldest buildings in the region.
+চৌতিশা ওড়িয়া ভাষার প্রাচীনতম কবিতা শৈলীর একটি। মধ্যযুগীয় ওড়িয়া সাহিত্যে অসংখ্য চৌতিশা রচিত হয়েছে। প্রাচী সমিতি (১৯২৫-৩৪) মধ্যযুগীয় কবিতার চারটি খণ্ড সংগ্রহ ও প্রকাশ করেছে এবং এতে শত শত চৌতিশা রয়েছে। বহুল পরিচিত প্রাচীনতম চৌতিশা হল মার্কণ্ড দাস রচিত কেশব কৈলি। | Markanda Das composed the first Koili (an ode to a cuckoo) in Odia just before Sarala Das. His composition Kesava Koili describes the pain of separation of Yasoda from her son Krishna. He is known to have composed the epic Daasagriba badha, Jnaanodaya koili.
 
-### test_query161 · negative_test_query161_00006 · PARTIAL
+### test_query1163 · negative_test_query1163_00003 · PARTIAL
 
-Windows 187238 / 744161 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6668 passage 3
+Windows 199231 / 598990 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16863 passage 3
 
-Carnegie Mellon private research university in Pittsburgh
+Both trace commercial cream cheese to Lawrence in Chester and Neufchâtel, while training details prior production and branding.
 
 Evaluation | Training
 ---|---
-এই শহরের ঐতিহ্যবাহী সাংস্কৃতিক কেন্দ্র ওকল্যাণ্ডে কার্লো, কার্নেগি মেলন ও পিট্‌সবার্গ বিশ্ববিদ্যালয়ের প্রাঙ্গনগুলো একে অপরের কাছাকাছি অবস্থানে রয়েছে। অ্যান্ড্রু কার্নেগি ও অ্যান্ড্রু মেলনের প্রতিষ্ঠিত বেসরকারি গবেষণা বিশ্ববিদ্যালয় কার্নেগি মেলন বিশ্ববিদ্যালয় ইউএস নিউজ অ্যান্ড ওয়ার্ল্ড রিপোর্টের তালিকায় মার্কিন যুক্তরাষ্ট্রের সেরা বিশ্ববিদ্যালয়ের মধ্যে ২৩তম স্থান অধিকার করেছে। এটি সারা | Carnegie Mellon University (Carnegie Mellon or CMU or ) is a private research university in Pittsburgh, Pennsylvania.
+আধুনিক বাণিজ্যিক আমেরিকান ক্রিম চিজ তৈরি করা হয়েছিল ১৮৭২ সালে, যখন নিউইয়র্কের চেস্টার থেকে আসা উইলিয়াম লরেন্স নরম ফরাসি পনির নিউফচেটেলকে পুনরায় তৈরি করার উপায় খুঁজতে গিয়ে দুর্ঘটনাক্রমে ভারী একটি &quot;ঘন চিজ&quot; তৈরি করার উপায় নিয়ে এসেছিলেন; অন্য কয়েকজন গোয়ালা পরবর্তীকালে স্বাধীনভাবে একই জাতীয় চিজ নিয়ে এসেছিল। | of England. United States Recipes for cream cheese can be found in U.S. cookbooks and newspapers beginning in the mid-18th century. By the 1820s, the dairy farms in and around Philadelphia had gained a reputation for producing the best examples of this cheese. Cream cheese was produced on family farms throughout the country, so quantities made and distributed were typically small. Around 1873, William A. Lawrence, a Chester, New York, dairyman, was the first to mass-produce cream cheese. In 1872, he purchased a Neufchâtel factory and shortly thereafter, by adding cream to the process, was able to create a richer cheese that he called “cream cheese”. In 1877, he created the first brand of cream cheese: its logo was a silhouette of a cow followed by the words: Neufchatel &amp; Cream Cheese. In 1879, to create a larger factory, Lawrence entered into a partnership with another Chester merchant, Samuel S. Durland. In 1880, Alvah L Reynolds, a New York cheese distributor, began to sell the cheese of Lawrence &amp; Durland and called it &quot;Philadelphia Cream Cheese&quot;. By the end of
 
-### test_query164 · negative_test_query164_00000 · SAME
+### test_query1165 · negative_test_query1165_00000 · PARTIAL
 
-Windows 187260 / 1482321 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 3822 passage 12
+Windows 199247 / 765945 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9518 passage 1
 
-Same academician definition honorific and Soviet administrative privileges
+Both identify Kruspe as Rammstein&#x27;s guitarist, while evaluation describes formation and training adds biographical details.
 
 Evaluation | Training
 ---|---
-একজন শিক্ষাবিদ একটি শৈল্পিক, সাহিত্যিক, প্রকৌশল বা বৈজ্ঞানিক একাডেমির পূর্ণ সদস্য। অনেক দেশে, এটি একটি সম্মানজনক উপাধি ও একটি একাডেমির পূর্ণ সদস্যকে বোঝাতে ব্যবহৃত হয়। শিক্ষাবিদ উপাধি জাতীয় জীবনে শক্তিশালী প্রভাব ফেলে। ইউএসএসআর এর একাডেমি অফ সায়েন্সেসের মতো সিস্টেমে, শিরোনাম বরাদ্দ এবং গবেষণা অগ্রাধিকারগুলির জন্য বিশেষাধিকার এবং প্রশাসনিক দায়িত্ব প্রদান করে। শিক্ষাবিদ একটি শিক্ষা ব্যবস্থায় কাজ | An academician is a full member of an artistic, literary, engineering, or scientific academy. In many countries, it is an honorific title used to denote a full member of an academy that has a strong influence on national scientific life. In systems such as the Academy of Sciences of the USSR, the title grants privileges and administrative responsibilities for funding allocation and research priorities.
+রামেস্টেইন ব্যান্ডটি গঠিত হয় গিটারিস্ট রিচার্ড জ়ে ক্রপস-এর মাধ্যমে। তিনি আমেরিকান ব্যান্ড কিস-এর দ্বারা গভীরভাবে অনুপ্রাণিত ছিলেন তখন। বার্লিন দেয়াল পতনের পর তিনি সচরিন শহরে যান, যেখানে টিল লিন্ডম্যান বাক্স বুনতেন এবনফ ফাস্ট আরসচ নামের একটি ব্যান্ডে ড্রাম বাজাতেন। রিচার্ড তখন বাস করতেন অলিভার রাইডেল এবং ক্রিস্টোফার স্রোডিঙ্গার-এর সাথে। তিনি এমন একটা কিছু করতে চাচ্ছিলেন যাতে গিটারের শক্ত কাজের সাথে | Richard Zven Kruspe (born Zven Kruspe; 24 June 1967 in Wittenberge) is a German musician and guitarist of the German Neue Deutsche Härte band Rammstein, as well as the frontman of the band Emigrate.
 
-### test_query164 · negative_test_query164_00003 · PARTIAL
+### test_query1166 · negative_test_query1166_00000 · PARTIAL
 
-Windows 187265 / 956346 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 1922 passage 5
+Windows 199260 / 723653 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 4087 passage 8
 
-British academy fellows replaced academician title July 2014
+Both describe music hall as variety entertainment with songs and comedy, while giving different venue and historical details.
 
 Evaluation | Training
 ---|---
-ব্রিটিশ সম্মান &quot;রয়্যাল সোসাইটির ফেলো&quot; (এফআরএস) বা একাডেমি অফ সোশ্যাল সায়েন্সেসের ফেলোকে মোটামুটি সমতুল্য হিসাবে বিবেচনা করা যেতে পারে। একাডেমি অফ সোশ্যাল সায়েন্সেসের ফেলোশিপ জুলাই 2014 পর্যন্ত শিক্ষাবিদ পুরস্কার হিসেবে পরিচিত ছিল। যুক্তরাজ্যের রয়েল একাডেমি অফ ইঞ্জিনিয়ারিং এর ফেলোরা শিক্ষাবিদ হিসেবে স্বীকৃত এবং সদস্যদের মধ্যে নোবেল পুরস্কার বিজয়ী এবং দেশের শীর্ষ প্রকৌশলী এবং বিজ্ঞানী অন্তর্ভুক্ত। | Fellows were previously known as Academicians and used the post-nominal letter &quot;AcSS&quot;. This was changed in July 2014 to bring the Academy in line with other British learned societies.
+ে আরও সাধারণ ছিল কার্ড রুম বা বিলিয়ার্ড রুম। সেলুনটি এমন একটি ঘর ছিল যেখানে ভর্তি ফি বা উচ্চতর দামের পানীয়, গান, নাচ, নাটক বা কৌতুক পরিবেশিত হত এবং পানীয় টেবিলে পরিবেশন করা হত। এটি থেকে বিনোদনের জনপ্রিয় সংগীত হল ফর্মটি এসেছে — এটি বিভিন্ন ধরনের অভিনেত্রীর সমন্বিত একটি শো। লন্ডনের সর্বাধিক বিখ্যাত সেলুনটি ছিল agগল, সিটি রোডের গ্রীকিয়ান সেলুন, একটি পাব যা 18 শতাব্দীর নার্সারি ছড়ার নামে নামে উল্লেখ করা হয়েছিল: | Music hall is a type of British theatrical entertainment that was popular from the early Victorian era circa 1850 and lasting until 1960. It involved a mixture of popular songs, comedy, speciality acts, and variety entertainment. The term is derived from a type of theatre or venue in which such entertainment took place. British music hall was similar to American vaudeville, featuring rousing songs and comic acts, while in the United Kingdom the term &quot;vaudeville&quot;&#x27; referred to more working-class types of entertainment that would have been termed &quot;burlesque&quot; in America.
 
-### test_query164 · negative_test_query164_00004 · PARTIAL
+### test_query1166 · negative_test_query1166_00002 · PARTIAL
 
-Windows 187267 / 519410 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 10733 passage 8
+Windows 199263 / 848163 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 11418 passage 11
 
-Swedish academies select same Nobel prize fields
+Both describe bare boards, sawdust, benches and inexpensive public-bar beer, with different supplemental context.
 
 Evaluation | Training
 ---|---
-সুইডেন শিক্ষাবিদ ধারণাটি ব্যবহার করে না, তবে সুইডিশ রাষ্ট্রীয় ক্যালেন্ডারে শিক্ষিত সমাজে সদস্যতা উল্লেখ করা হয়। সুইডিশ রাজকীয় একাডেমিগুলি স্বাধীন সংগঠন, যা রয়েল কমান্ডের উপর প্রতিষ্ঠিত, যা সুইডেনে শিল্প, সংস্কৃতি এবং বিজ্ঞানের উন্নয়নে কাজ করে। সুইডিশ একাডেমি এবং একাডেমি অফ সায়েন্স যারা সাহিত্য, পদার্থবিজ্ঞান, রসায়ন, এবং অর্থনৈতিক বিজ্ঞানে পুরস্কারে নোবেল পুরস্কার বিজয়ীদের নির্বাচনের জন্য দায়ী। | The Nobel Prizes are awarded annually by the Royal Swedish Academy of Sciences, the Swedish Academy, the Karolinska Institute, and the Norwegian Nobel Committee to individuals who make outstanding contributions in the fields of Chemistry, Physics, Literature, Peace, Physiology or Medicine and Economics. All but the economics prize were established by the 1895 will of Alfred Nobel, which dictates that the awards should be administered by the Nobel Foundation. The Nobel prize in Economics, or The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel, was established in 1968 by the Sveriges Riksbank, the central bank of Sweden, for outstanding contributions in the field of Economics. Each prize is awarded by a separate committee; the Royal Swedish Academy of Sciences awards the Prizes in Physics, Chemistry, and Economics, the Swedish Academy awards the Prize in Literature, the Karolinska Institute awards the Prize in Physiology or Medicine, and the Norwegian Nobel Committee awards the Prize in Peace. Each recipient receives a medal, a diploma and a cash prize that has
+পাবলিক বার সার্বজনীন দণ্ড বা ট্যাপরুমটি যেখানে শ্রেনী শ্রেণীর কাছ থেকে একত্রিত হয়ে পান করা হত। এটিতে অসমাপ্ত ফ্লোরবোর্ডগুলি ছিল, কখনও কখনও থুতু এবং স্প্লাইজেসগুলি &quot;&quot; থুতু এবং করাতাল &quot;হিসাবে পরিচিত) শোষণ করার জন্য খড় দিয়ে আচ্ছাদিত ছিল, খালি বেঞ্চের আসন এবং মল ছিল। পানীয়গুলি সাধারণত নিম্ন মানের বিয়ার এবং তরল ছিল ৪৫ পাবলিক বারগুলি কেবল পুরুষদের একচেটিয়া ক্ষেত্র হিসাবে দেখা হত; কঠোরভাবে কার্যকর সামাজিক | By the 20th century, the saloon, or lounge bar, had become a middle-class room[citation needed]—carpets on the floor, cushions on the seats, and a penny or two on the prices,[citation needed] while the public bar, or tap room, remained working class with bare boards, sometimes with sawdust to absorb the spitting and spillages (known as &quot;spit and sawdust&quot;), hard bench seats, and cheap beer[citation needed]. This bar was known as the four-ale bar from the days when the cheapest beer served there cost 4 pence (4d) a quart.[citation needed]
 
-### test_query164 · negative_test_query164_00005 · PARTIAL
+### test_query1166 · negative_test_query1166_00002 · PARTIAL
 
-Windows 187269 / 1482321 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 3822 passage 12
+Windows 199263 / 589278 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16161 passage 12
 
-Academician honorific for influential academy full members
+Both describe a working-class, mainly male drinking space, while evaluation adds furnishings and beverages.
 
 Evaluation | Training
 ---|---
-&quot;শিক্ষাবিদ&quot; একটি কার্যকরী শিরোনামও হতে পারে এবং সেসব দেশে ন্যাশনাল একাডেমি অব সায়েন্সেসের পূর্ণ সদস্যকে বোঝাতে পারে যেখানে একাডেমির জাতীয় বৈজ্ঞানিক জীবনে বিশেষ করে সোভিয়েত ইউনিয়নের অংশ বা প্রভাবিত দেশগুলির উপর শক্তিশালী প্রভাব রয়েছে। এই ধরনের দেশে, &quot;শিক্ষাবিদ&quot; একটি সম্মানজনক উপাধি হিসাবে ব্যবহার করা হয় (যেমন &quot;ডাক্তার&quot;, &quot;অধ্যাপক&quot;, ইত্যাদি) যখন কাউকে সম্বোধন বা কথা বলার সময়। যেসব দেশে শিক্ষাবিদ শব্দটি | An academician is a full member of an artistic, literary, engineering, or scientific academy. In many countries, it is an honorific title used to denote a full member of an academy that has a strong influence on national scientific life. In systems such as the Academy of Sciences of the USSR, the title grants privileges and administrative responsibilities for funding allocation and research priorities.
+পাবলিক বার সার্বজনীন দণ্ড বা ট্যাপরুমটি যেখানে শ্রেনী শ্রেণীর কাছ থেকে একত্রিত হয়ে পান করা হত। এটিতে অসমাপ্ত ফ্লোরবোর্ডগুলি ছিল, কখনও কখনও থুতু এবং স্প্লাইজেসগুলি &quot;&quot; থুতু এবং করাতাল &quot;হিসাবে পরিচিত) শোষণ করার জন্য খড় দিয়ে আচ্ছাদিত ছিল, খালি বেঞ্চের আসন এবং মল ছিল। পানীয়গুলি সাধারণত নিম্ন মানের বিয়ার এবং তরল ছিল ৪৫ পাবলিক বারগুলি কেবল পুরুষদের একচেটিয়া ক্ষেত্র হিসাবে দেখা হত; কঠোরভাবে কার্যকর সামাজিক | e version June 2011. ; accessed 1 September 2011. By extension &#x27;the vaults&#x27; was formerly used to designate a particular type of bar. At a time (mid 19th-mid 20th century) when the several areas in a pub served different clientele, &#x27;the vaults&#x27; would cater largely for working-class drinkers and would most usually be men-only
 
-### test_query166 · negative_test_query166_00000 · PARTIAL
+### test_query1166 · negative_test_query1166_00003 · PARTIAL
 
-Windows 187284 / 1486633 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4388 passage 14
+Windows 199265 / 848163 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 11418 passage 11
 
-Ravana holds kidnapped Sita in Lanka&#x27;s Ashoka Vatika
+Both describe the middle-class saloon&#x27;s carpets, seating and extra price, while training also details the public bar.
 
 Evaluation | Training
 ---|---
-বাল্মীকি রচিত মূল রামায়ণে, ত্রিজটাকে একজন বয়স্ক রাক্ষসী (দানব) হিসেবে বর্ণনা করা হয়েছে এবং তাঁকে দুটি ঘটনায় বিশিষ্টভাবে দেখানো হয়েছে। প্রথমটি মহাকাব্যের পঞ্চম বই সুন্দর কাণ্ডে আছে। অপহৃত রানি সীতা লঙ্কার অশোক বাটিকায় বন্দী। সীতাকে যে রাক্ষসীরা পাহারা দেয়, লঙ্কার রাক্ষস-রাজা রাবণ তাদের নির্দেশ দিয়েছেন যে কোনও উপায়ে সীতাকে রাজি করাতে যাতে তিনি রাবণকে বিবাহ করেন। কারণ সীতা তাঁর স্বামী রামের প্রতি | Ravana (; , , ) is a multi-headed rakshasa king of the island of Lanka, and the chief antagonist in the Hindu epic Ramayana. In the Ramayana, Ravana is described as the eldest son of sage Vishrava and Kaikesi. He abducted Prince Rama&#x27;s wife, Sita, and took her to his kingdom of Lanka, where he held her in the Ashoka Vatika. Rama, with the support of vanara King Sugriva and his army of vanaras, launched an invasion against Ravana in Lanka. Ravana was subsequently slain, and Rama rescued his beloved wife Sita.
+এই স্টাইলটি সংলগ্ন সেলুন বা লাউঞ্জ বারের বিপরীতে চিহ্নিত ছিল যে বিংশ শতাব্দীর গোড়ার দিকে পুরুষ বা তার সাথে মহিলা মধ্যবিত্ত পানীয় পান করত। এতে কার্পেট করা ফ্লোর, গৃহসজ্জার আসন এবং আরও উন্নত মানের পানীয়ের নির্বাচন রয়েছে যার জন্য সর্বজনীন দণ্ডে পরিবেশন করা মজাদারদের চেয়ে এক পয়সা বা দু&#x27;বার বেশি খরচ হয়। | By the 20th century, the saloon, or lounge bar, had become a middle-class room[citation needed]—carpets on the floor, cushions on the seats, and a penny or two on the prices,[citation needed] while the public bar, or tap room, remained working class with bare boards, sometimes with sawdust to absorb the spitting and spillages (known as &quot;spit and sawdust&quot;), hard bench seats, and cheap beer[citation needed]. This bar was known as the four-ale bar from the days when the cheapest beer served there cost 4 pence (4d) a quart.[citation needed]
 
-### test_query166 · negative_test_query166_00002 · PARTIAL
+### test_query1166 · negative_test_query1166_00007 · PARTIAL
 
-Windows 187289 / 1309631 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 9819 passage 2
+Windows 199270 / 834986 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 11544 passage 5
 
-First-day Nagapasha leaves Rama and Lakshmana unconscious
+Both describe pub counters copied from gin houses and private rooms without them, while training adds earlier service and surviving pubs.
 
 Evaluation | Training
 ---|---
-দ্বিতীয় ঘটনাটি ষষ্ঠ গ্রন্থ যুদ্ধকাণ্ডে পাওয়া যায়। রাম ও তাঁর ভাই লক্ষ্মণ সীতাকে রাক্ষস-রাজের কবল থেকে উদ্ধার করার জন্য বানর সেনা নিয়ে আসেন। যুদ্ধের প্রথম দিনে রাবণের পুত্র ইন্দ্রজিৎ ভাইদের নাগপাশ (সর্প-বন্ধন) দিয়ে বেঁধে রাখেন এবং ভাইয়েরা জ্ঞান হারিয়ে ফেলেন। রাবণ ত্রিজটার সাথে সীতাকে যুদ্ধক্ষেত্র দেখতে পাঠান। স্বামী মারা গেছেন ভেবে সীতা বিলাপ শুরু করেন, কিন্তু ত্রিজটা তাঁকে আশ্বস্ত করেন যে দুই ভাই এখনও | On the first day of his battle with Rama&#x27;s army, Indrajita was fast with his weapons. Angada did defeat Indrajita and forced him to retreat . However, he swiftly wiped out the armies of Sugriva, calling on Rama and Lakshmana to come in a direct combat by his illusion tactics of sorcery, so he could avenge the deaths of his paternal uncle and his brothers. When Lakshmana appeared before him, he fought fiercely and used his most nefarious weapon Nagapasha (a trap made of a million snakes). Rama and Lakshmana fell on the ground breathless. They were rescued by Garuda on behest of Hanuman. Garuda was the uncle of Jatayu and Sampati and the enemy of the serpents and also the flying vehicle of Vishnu, of whom Rama was the seventh avatar.
+এই সময়ের জিন বাড়িগুলি জিন শপগুলি থেকে বিকশিত হয়েছিল এবং পরিবেশনকারী কাউন্টারটি সেই বিবর্তনের অংশ হিসাবে ছিল। বৈশিষ্ট্যটি সরকারী ঘরগুলি দ্বারা গৃহীত হয়েছিল এবং 1820 এর দশক থেকে সেগুলিতে প্রদর্শিত হতে শুরু করে। [49] মূল ঘরটি ছিল সরকারী ঘর, একটি বড় পরিবেশন বার জিন ঘর থেকে অনুলিপি করা হয়েছিল, ধারণাটি ছিল সর্বাধিক সংখ্যক লোকের সেবা করা সবচেয়ে কম সময়ে। অন্যান্য, আরও বেসরকারী, কক্ষগুলির কোনও সার্ভিং বার ছিল না এবং | It was the pub that first introduced the concept of the bar counter being used to serve the beer. Until that time beer establishments used to bring the beer out to the table or benches, as remains the practice in (for example) beer gardens and other drinking establishments in Germany. A bar might be provided for the manager to do paperwork while keeping an eye on his or her customers, but the casks of ale were kept in a separate taproom. When the first pubs were built, the main room was the public room with a large serving bar copied from the gin houses, the idea being to serve the maximum number of people in the shortest possible time. It became known as the public bar[citation needed]. The other, more private, rooms had no serving bar—they had the beer brought to them from the public bar. There are a number of pubs in the Midlands or the North which still retain this set up but these days the beer is fetched by the customer from the taproom or public bar. One of these is The Vine, known locally as The Bull and Bladder, in Brierley Hill near Birmingham, another the Cock at Broom,
 
-### test_query166 · negative_test_query166_00002 · PARTIAL
+### test_query1166 · negative_test_query1166_00007 · SAME
 
-Windows 187289 / 1309628 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 9819 passage 0
+Windows 199272 / 573807 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 15091 passage 7
 
-Ravana&#x27;s son incapacitates brothers with serpent weapon
+Both describe the Cock at Broom rooms, Manchester vault terminology and 1970s movement toward one drinking room.
 
 Evaluation | Training
 ---|---
-দ্বিতীয় ঘটনাটি ষষ্ঠ গ্রন্থ যুদ্ধকাণ্ডে পাওয়া যায়। রাম ও তাঁর ভাই লক্ষ্মণ সীতাকে রাক্ষস-রাজের কবল থেকে উদ্ধার করার জন্য বানর সেনা নিয়ে আসেন। যুদ্ধের প্রথম দিনে রাবণের পুত্র ইন্দ্রজিৎ ভাইদের নাগপাশ (সর্প-বন্ধন) দিয়ে বেঁধে রাখেন এবং ভাইয়েরা জ্ঞান হারিয়ে ফেলেন। রাবণ ত্রিজটার সাথে সীতাকে যুদ্ধক্ষেত্র দেখতে পাঠান। স্বামী মারা গেছেন ভেবে সীতা বিলাপ শুরু করেন, কিন্তু ত্রিজটা তাঁকে আশ্বস্ত করেন যে দুই ভাই এখনও | Meghanada (), also referred to by his epithet Indrajita , according to Hindu texts, was a son of Ravana and the crown prince of Lanka, who conquered Indraloka (Heaven). He is regarded as one of the greatest warriors in Hindu texts. He is a major character mentioned in the Indian epic Ramayana. Meghanada is the central character in Bengali ballad Meghnad Badh Kavya. He played an active role in the great war between Rama and Ravana. He acquired many kinds of celestial weapons from his Guru Shukra. His most prominent feat is having defeated the devas in heaven. Using the Brahmastra, Indrajita killed 670 million vanaras in a single day; nearly exterminating the entirety of the vanara race. No warrior had ever achieved this statistical feat before in the Ramayana. He is the only warrior in the entire Ramayana to defeat both Rama and Lakshmana twice while they were both armed by making them unconscious in a battle with the help of astras and sorcery (once by using &quot;Nagapashastra&quot; and another time by using Brahmastra). He was said to be more powerful and superior warrior than his father
+ান্ড ব্লাড্ডার নামে পরিচিত, আরেকটি কুক, ব্রুমের কুক, বেডফোর্ডশায়ার কয়েকটা ছোট কক্ষ ওয়েটিং কর্মীদের দ্বারা পানীয় এবং খাবার পরিবেশন করেছে। [৫০] ম্যানচেস্টার জেলায় পাবলিক বারটি &quot;ভল্ট&quot; নামে পরিচিত ছিল, অন্যান্য ঘরগুলি লাউঞ্জ ছিল এবং যথারীতি অন্যত্র ছড়িয়ে পড়ে ug ১৯ 1970০ এর দশকের গোড়ার দিকে একটি বড় পানীয়ের ঘরে পরিবর্তনের প্রবণতা দেখা গিয়েছিল এবং ব্রোয়ারিজ ইন্টিরিওর ডিজাইন এবং তাদের বিনিয়োগে আগ্রহী ছিল। | hire a series of small rooms served drinks and food by waiting staff.[http://www.thecockatbroom.co.uk/ The Cock at Broom - 01767 314411 One of England&#x27;s Real Heritage Pubs] In the Manchester district the public bar was known as the &quot;vault&quot;, other rooms being the lounge and snug as usual elsewhere. By the early 1970s there was a tendency to change to one large drinking room and breweries were eager to invest in interior design and theming
 
-### test_query166 · negative_test_query166_00002 · PARTIAL
+### test_query1166 · negative_test_query1166_00007 · PARTIAL
 
-Windows 187289 / 1486633 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4388 passage 14
+Windows 199270 / 573806 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15091 passage 7
 
-Rama&#x27;s monkey army attacks Lanka to rescue Sita
+Both describe the gin-house serving counter adopted by pubs and private rooms without counters, while training gives surviving examples.
 
 Evaluation | Training
 ---|---
-দ্বিতীয় ঘটনাটি ষষ্ঠ গ্রন্থ যুদ্ধকাণ্ডে পাওয়া যায়। রাম ও তাঁর ভাই লক্ষ্মণ সীতাকে রাক্ষস-রাজের কবল থেকে উদ্ধার করার জন্য বানর সেনা নিয়ে আসেন। যুদ্ধের প্রথম দিনে রাবণের পুত্র ইন্দ্রজিৎ ভাইদের নাগপাশ (সর্প-বন্ধন) দিয়ে বেঁধে রাখেন এবং ভাইয়েরা জ্ঞান হারিয়ে ফেলেন। রাবণ ত্রিজটার সাথে সীতাকে যুদ্ধক্ষেত্র দেখতে পাঠান। স্বামী মারা গেছেন ভেবে সীতা বিলাপ শুরু করেন, কিন্তু ত্রিজটা তাঁকে আশ্বস্ত করেন যে দুই ভাই এখনও | Ravana (; , , ) is a multi-headed rakshasa king of the island of Lanka, and the chief antagonist in the Hindu epic Ramayana. In the Ramayana, Ravana is described as the eldest son of sage Vishrava and Kaikesi. He abducted Prince Rama&#x27;s wife, Sita, and took her to his kingdom of Lanka, where he held her in the Ashoka Vatika. Rama, with the support of vanara King Sugriva and his army of vanaras, launched an invasion against Ravana in Lanka. Ravana was subsequently slain, and Rama rescued his beloved wife Sita.
+এই সময়ের জিন বাড়িগুলি জিন শপগুলি থেকে বিকশিত হয়েছিল এবং পরিবেশনকারী কাউন্টারটি সেই বিবর্তনের অংশ হিসাবে ছিল। বৈশিষ্ট্যটি সরকারী ঘরগুলি দ্বারা গৃহীত হয়েছিল এবং 1820 এর দশক থেকে সেগুলিতে প্রদর্শিত হতে শুরু করে। [49] মূল ঘরটি ছিল সরকারী ঘর, একটি বড় পরিবেশন বার জিন ঘর থেকে অনুলিপি করা হয়েছিল, ধারণাটি ছিল সর্বাধিক সংখ্যক লোকের সেবা করা সবচেয়ে কম সময়ে। অন্যান্য, আরও বেসরকারী, কক্ষগুলির কোনও সার্ভিং বার ছিল না এবং | benches, as remains the practice in (for example) beer gardens and other drinking establishments in Germany. A bar might be provided for the manager to do paperwork while keeping an eye on his or her customers, but the casks of ale were kept in a separate taproom. When the first pubs were built, the main room was the public room with a large serving bar copied from the gin houses, the idea being to serve the maximum number of people in the shortest possible time. It became known as the public bar. The other, more private, rooms had no serving bar—they had the beer brought to them from the public bar. There are a number of pubs in the Midlands or the North which still retain this set up but these days the beer is fetched by the customer from the taproom or public bar. One of these is The Vine, known locally as The Bull and Bladder, in Brierley Hill near Birmingham, another the Cock at Broom, Bedfordshire a series of small rooms served drinks and food by waiting staff.[http://www.thecockatbroom.co.uk/ The Cock at Broom - 01767 314411 One of England&#x27;s Real Heritage Pubs] In the
 
-### test_query167 · negative_test_query167_00001 · PARTIAL
+### test_query1166 · negative_test_query1166_00007 · PARTIAL
 
-Windows 187305 / 543477 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13030 passage 9
+Windows 199271 / 834987 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 11544 passage 5
 
-New Spain horse ban exemptions and cattle-driven hiring
+Both name the Vine and Cock at Broom and mention customer service at the bar, with different room and historical details.
 
 Evaluation | Training
 ---|---
-নতুন স্পেনের সুবেদার স্থানীয় অধিবাসীদেরকে অশ্বচালনা বা নিজেদের ব্যক্তিগত ঘোড়া রাখা নিষিদ্ধ ঘোষণা করে। কেবলমাত্র তাক্সকালটেক অভিজাত সম্প্রদায় ও অন্যান্য মিত্র প্রধান এবং তাঁদের বংশোদ্ভূতদেরকে এ আইনের বাইরে রাখা হয়। যাইহোক, গবাদি পশু বৃদ্ধির জন্যও ঘোড়া ব্যবহারের প্রয়োজনীয়তা ছিল। এরফলে কৃষকদেরকে রাখাল রাখার আবশ্যকতা দেখা দেয়। তাঁরা এরজন্যে মেস্তিজো ও ইন্ডিয়ানদেরকে অগ্রাধিকার দেয়। কেউ ঘোড়ার | &quot;bad&quot;. The Real Academia maintains the same definition and origin. Origins The viceroyalty of New Spain had prohibited Native Americans from riding or owning horses with the exception of the Tlaxcaltec nobility and other allied chieftains and their descendants. However, cattle raising required the use of horses, for which farmers would hire cowboys that were prefereably mestizo and rarely Indians. Some of the requirements for riding a horse were that one had to be employed by a plantation, had to use saddles that differed from those in the military, and had to wear leather clothing from which the term &quot;cuerudo&quot; (Leathered one) came from. With time, landowners and their employees, starting with those living in the Mexican Plateau and later the rest of the country, adapted their cowboy style to better fit the Mexican terrain and temperature, evolving away from the Spanish style of cattle raising. After the Mexican War of Independence, horse riding exploded in popularity. Many men became mercenaries, messengers and workers in plantations. The most successful of these were those of
+সময়ে। অন্যান্য, আরও বেসরকারী, কক্ষগুলির কোনও সার্ভিং বার ছিল না এবং পাবলিক বার থেকে বিয়ারটি তাদের কাছে নিয়ে এসেছিল। মধ্য বা উত্তর ইংল্যান্ডে বেশ কয়েকটি পাব রয়েছে যা এখনও এই সেট আপ বজায় রাখে তবে এই দিনটি টায়রুম বা পাবলিক বার থেকে গ্রাহক বিয়ারটি নিয়ে আসে। এর মধ্যে একটি দ্য ভাইন, স্থানীয়ভাবে বার্মিংহামের নিকটে বেরিয়েলে হিলের দ্য বুল অ্যান্ড ব্লাড্ডার নামে পরিচিত, আরেকটি কুক, ব্রুমের কুক, বেডফোর্ডশায়ার | tched by the customer from the taproom or public bar. One of these is The Vine, known locally as The Bull and Bladder, in Brierley Hill near Birmingham, another the Cock at Broom, Bedfordshire a series of small rooms served drinks and food by waiting staff. In the Manchester district the public bar was known as the &quot;vault&quot;, other rooms being the lounge and snug as usual elsewhere. By the early 1970s there was a tendency to change to one large drinking room and breweries were eager to invest in interior design and theming.
 
-### test_query167 · negative_test_query167_00001 · PARTIAL
+### test_query117 · negative_test_query117_00000 · PARTIAL
 
-Windows 187306 / 543477 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13030 passage 9
+Windows 186748 / 535794 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12548 passage 8
 
-Plantation employment, distinct saddles and cuerudo origin
+Brine electrolysis and oxidizing disinfectants, PVC use
 
 Evaluation | Training
 ---|---
-ঁরা এরজন্যে মেস্তিজো ও ইন্ডিয়ানদেরকে অগ্রাধিকার দেয়। কেউ ঘোড়ার পিঠে চড়ে, কেউ বাগানের কাজে ব্যবহৃত হতে থাকে। তবে, তাঁদের গদি সামরিকবাহিনীর কাজে ব্যবহৃত ভিন্নতর ছিল। চামড়া দিয়ে তৈরি গদি থেকে কুইরুদো (একদা চামড়ার) পরিভাষাটি এসেছে। | &quot;bad&quot;. The Real Academia maintains the same definition and origin. Origins The viceroyalty of New Spain had prohibited Native Americans from riding or owning horses with the exception of the Tlaxcaltec nobility and other allied chieftains and their descendants. However, cattle raising required the use of horses, for which farmers would hire cowboys that were prefereably mestizo and rarely Indians. Some of the requirements for riding a horse were that one had to be employed by a plantation, had to use saddles that differed from those in the military, and had to wear leather clothing from which the term &quot;cuerudo&quot; (Leathered one) came from. With time, landowners and their employees, starting with those living in the Mexican Plateau and later the rest of the country, adapted their cowboy style to better fit the Mexican terrain and temperature, evolving away from the Spanish style of cattle raising. After the Mexican War of Independence, horse riding exploded in popularity. Many men became mercenaries, messengers and workers in plantations. The most successful of these were those of
+বাণিজ্যিকভাবে ক্লোরিন মৌল ব্রাইন (সোডিয়াম ক্লোরাইডের গাঢ় জলীয় দ্রবণ) থেকে ইলেক্ট্রোলাইসিসের মাধ্যমে তৈরি করা হয়। উচ্চ জারণ মান থাকার কারণে ক্লোরিন ব্লিচ এবং ডিসইনফেক্টেন্ট (এমন পদার্থ যা দেহের বাইরে ক্ষতিকর রোগ সৃষ্টিকারী জীবাণু ধ্বংস করে) তৈরিতে ব্যবহার করা হয়। ক্লোরিন বিভিন্ন ধরনের ব্যবহারের প্রোডাক্ট তৈরিতে ব্যবহৃত হয়, যার দুই তৃতীয়াংশই হল জৈব রাসায়নিক পদার্থ, যেমন পলিভিনাইল ক্লোরাইড. এছাড়াও | pure element, and this was confirmed by Sir Humphry Davy in 1810, who named it from . Nearly all chlorine in the Earth&#x27;s crust is in the form of ionic chloride compounds, which includes table salt. It is the second most abundant halogen and 21st most abundant chemical element in Earth&#x27;s crust. Elemental chlorine is commercially produced from brine by electrolysis. The high oxidizing potential of elemental chlorine led to the development of commercial bleaches and disinfectants, and a reagent for many processes in the chemical industry. Chlorine is used in the manufacture of a wide range of consumer products, about two-thirds of them organic chemicals such as polyvinyl chloride, and many intermediates for production of plastics and other end products which do not contain the element. As a common disinfectant, elemental chlorine and chlorine-generating compounds are used more directly in swimming pools to keep them clean and sanitary. In the form of chloride ions, chlorine is necessary to all known species of life. Other types of chlorine compounds are rare in living organisms, and
 
-### test_query167 · negative_test_query167_00002 · PARTIAL
+### test_query117 · negative_test_query117_00000 · PARTIAL
 
-Windows 187307 / 543477 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13030 passage 9
+Windows 186749 / 535808 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12548 passage 15
 
-Mexican riders adapt Spanish style and become widespread
+Pool sanitation PVC and wartime use overlap
 
 Evaluation | Training
 ---|---
-সময়ের সাথে সাথে ভূস্বামী ও তাদের কর্মচারীরা মেক্সিকান মালভূমিতে বসবাস করতে শুরু করে। অন্যদেশে থেকে আসা বাদ-বাকি রাখালেরা মেক্সিকান ভূখণ্ড এবং তাপমাত্রা মানানসই কাউবয় ধরনের উপযোগী পোশাক গ্রহণ করে যা গবাদিপশু বৃদ্ধিকল্পে স্পেনীয় ধরন থেকে ভিন্নতর। মেক্সিকোর স্বাধীনতা যুদ্ধের পর অশ্বারোহন অসম্ভব জনপ্রিয়তা লাভ করে। অনেক লোক ভাড়াটে, বার্তাবাহক ও শ্রমিকরূপে বাগানে কাজ করতে শুরু করে। এগুলোর মধ্যে সবচেয়ে | &quot;bad&quot;. The Real Academia maintains the same definition and origin. Origins The viceroyalty of New Spain had prohibited Native Americans from riding or owning horses with the exception of the Tlaxcaltec nobility and other allied chieftains and their descendants. However, cattle raising required the use of horses, for which farmers would hire cowboys that were prefereably mestizo and rarely Indians. Some of the requirements for riding a horse were that one had to be employed by a plantation, had to use saddles that differed from those in the military, and had to wear leather clothing from which the term &quot;cuerudo&quot; (Leathered one) came from. With time, landowners and their employees, starting with those living in the Mexican Plateau and later the rest of the country, adapted their cowboy style to better fit the Mexican terrain and temperature, evolving away from the Spanish style of cattle raising. After the Mexican War of Independence, horse riding exploded in popularity. Many men became mercenaries, messengers and workers in plantations. The most successful of these were those of
+ৃতীয়াংশই হল জৈব রাসায়নিক পদার্থ, যেমন পলিভিনাইল ক্লোরাইড. এছাড়াও ক্লোরিন বিভিন্ন প্লাস্টিক তৈরিতে ব্যবহৃত হয়। একটি common disinfectant হিসেবে ক্লোরিন মৌল এবং ক্লোরিং উৎপন্নকারী পদার্থ সুইমিংপুলে ব্যবহার করা হয় পানিকে পরিষ্কার এবং জীবাণুমুক্ত রাখতে। তবে উচ্চ ঘনত্বের ক্লোরিন পরমাণু সকল জীবের জন্য খুবই বিপদজনক এবং বিষাক্ত। প্রথম বিশ্বযুদ্ধে রাসায়নিক (chemical walefare agent) হিসেবে প্রথম গ্যাস ক্লোরিন ব্যবহৃত হয়েছিল। | s, in France, long before the establishment of the germ theory of disease. This practice was pioneered by Antoine-Germain Labarraque, who adapted Berthollet&#x27;s &quot;Javel water&quot; bleach and other chlorine preparations (for a more complete history, see below). Elemental chlorine has since served a continuous function in topical antisepsis (wound irrigation solutions and the like) and public sanitation, particularly in swimming and drinking water. Chlorine gas was first used as a weapon on April 22, 1915, at Ypres by the German Army. The effect on the allies was devastating because the existing gas masks were difficult to deploy and had not been broadly distributed. Historically important chlorine compounds In 1826, silver chloride was used to produce photographic images for the first time. Chloroform was first used as an anesthetic in 1847. Polyvinyl chloride (PVC) was invented in 1912, initially without a purpose. Production In industry, elemental chlorine is usually produced by the electrolysis of sodium chloride dissolved in water. This method, the chloralkali process
 
-### test_query167 · negative_test_query167_00002 · PARTIAL
+### test_query117 · negative_test_query117_00000 · PARTIAL
 
-Windows 187308 / 543478 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13030 passage 9
+Windows 186749 / 535794 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12548 passage 8
 
-Mixed-race Chinacos become vaqueros following independence war
+PVC plastics and swimming pool disinfection match
 
 Evaluation | Training
 ---|---
-্তাবাহক ও শ্রমিকরূপে বাগানে কাজ করতে শুরু করে। এগুলোর মধ্যে সবচেয়ে সফল মিশ্র গোত্রের লোকেরা। তাঁরা পাতলা চামড়ার অধিকারী স্পেনীয় ও কালো চামড়ার আদিবাসীদের তুলনায় অধিক সফলতা লাভ করে। চিনাকোজ নামে পরিচিত এ সকল ব্যক্তিদেরকে স্বাধীনতা যুদ্ধ চলাকালীন খুব সহজেই চিহ্নিত করা যেতো। পরবর্তীতে তাঁরা ভাকুরোজ নামে পরিচিতি পান। | he Mexican War of Independence, horse riding exploded in popularity. Many men became mercenaries, messengers and workers in plantations. The most successful of these were those of mixed race who could act as middlemen of the lighter skinned Spanish people and the darker skinned indigenous tribes of the area. Better known as Chinacos, these men became distinguished during the independence war but later became the modern &quot;vaqueros&quot;. Rich plantation owners would often dress themselves and their horses in clothing that portrayed their status in the community. The poorer riders would also dress their horses
+ৃতীয়াংশই হল জৈব রাসায়নিক পদার্থ, যেমন পলিভিনাইল ক্লোরাইড. এছাড়াও ক্লোরিন বিভিন্ন প্লাস্টিক তৈরিতে ব্যবহৃত হয়। একটি common disinfectant হিসেবে ক্লোরিন মৌল এবং ক্লোরিং উৎপন্নকারী পদার্থ সুইমিংপুলে ব্যবহার করা হয় পানিকে পরিষ্কার এবং জীবাণুমুক্ত রাখতে। তবে উচ্চ ঘনত্বের ক্লোরিন পরমাণু সকল জীবের জন্য খুবই বিপদজনক এবং বিষাক্ত। প্রথম বিশ্বযুদ্ধে রাসায়নিক (chemical walefare agent) হিসেবে প্রথম গ্যাস ক্লোরিন ব্যবহৃত হয়েছিল। | pure element, and this was confirmed by Sir Humphry Davy in 1810, who named it from . Nearly all chlorine in the Earth&#x27;s crust is in the form of ionic chloride compounds, which includes table salt. It is the second most abundant halogen and 21st most abundant chemical element in Earth&#x27;s crust. Elemental chlorine is commercially produced from brine by electrolysis. The high oxidizing potential of elemental chlorine led to the development of commercial bleaches and disinfectants, and a reagent for many processes in the chemical industry. Chlorine is used in the manufacture of a wide range of consumer products, about two-thirds of them organic chemicals such as polyvinyl chloride, and many intermediates for production of plastics and other end products which do not contain the element. As a common disinfectant, elemental chlorine and chlorine-generating compounds are used more directly in swimming pools to keep them clean and sanitary. In the form of chloride ions, chlorine is necessary to all known species of life. Other types of chlorine compounds are rare in living organisms, and
 
-### test_query167 · negative_test_query167_00002 · PARTIAL
+### test_query117 · negative_test_query117_00000 · PARTIAL
 
-Windows 187307 / 543478 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13030 passage 9
+Windows 186748 / 535809 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12548 passage 15
 
-After Mexican independence horses popular among same occupations
+Industrial chlorine produced by sodium chloride electrolysis
 
 Evaluation | Training
 ---|---
-সময়ের সাথে সাথে ভূস্বামী ও তাদের কর্মচারীরা মেক্সিকান মালভূমিতে বসবাস করতে শুরু করে। অন্যদেশে থেকে আসা বাদ-বাকি রাখালেরা মেক্সিকান ভূখণ্ড এবং তাপমাত্রা মানানসই কাউবয় ধরনের উপযোগী পোশাক গ্রহণ করে যা গবাদিপশু বৃদ্ধিকল্পে স্পেনীয় ধরন থেকে ভিন্নতর। মেক্সিকোর স্বাধীনতা যুদ্ধের পর অশ্বারোহন অসম্ভব জনপ্রিয়তা লাভ করে। অনেক লোক ভাড়াটে, বার্তাবাহক ও শ্রমিকরূপে বাগানে কাজ করতে শুরু করে। এগুলোর মধ্যে সবচেয়ে | he Mexican War of Independence, horse riding exploded in popularity. Many men became mercenaries, messengers and workers in plantations. The most successful of these were those of mixed race who could act as middlemen of the lighter skinned Spanish people and the darker skinned indigenous tribes of the area. Better known as Chinacos, these men became distinguished during the independence war but later became the modern &quot;vaqueros&quot;. Rich plantation owners would often dress themselves and their horses in clothing that portrayed their status in the community. The poorer riders would also dress their horses
+বাণিজ্যিকভাবে ক্লোরিন মৌল ব্রাইন (সোডিয়াম ক্লোরাইডের গাঢ় জলীয় দ্রবণ) থেকে ইলেক্ট্রোলাইসিসের মাধ্যমে তৈরি করা হয়। উচ্চ জারণ মান থাকার কারণে ক্লোরিন ব্লিচ এবং ডিসইনফেক্টেন্ট (এমন পদার্থ যা দেহের বাইরে ক্ষতিকর রোগ সৃষ্টিকারী জীবাণু ধ্বংস করে) তৈরিতে ব্যবহার করা হয়। ক্লোরিন বিভিন্ন ধরনের ব্যবহারের প্রোডাক্ট তৈরিতে ব্যবহৃত হয়, যার দুই তৃতীয়াংশই হল জৈব রাসায়নিক পদার্থ, যেমন পলিভিনাইল ক্লোরাইড. এছাড়াও | ithout a purpose. Production In industry, elemental chlorine is usually produced by the electrolysis of sodium chloride dissolved in water. This method, the chloralkali process industrialized in 1892, now provides most industrial chlorine gas. Along with chlorine, the method yields hydrogen gas and sodium hydroxide, which is the most valuable product. The process proceeds according to the following chemical equation: 2 NaCl + 2 H2O → Cl2 + H2 + 2 NaOH The electrolysis of chloride solutions all proceed
 
-### test_query167 · negative_test_query167_00003 · PARTIAL
+### test_query117 · negative_test_query117_00000 · PARTIAL
 
-Windows 187309 / 543478 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13030 passage 9
+Windows 186748 / 535808 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12548 passage 15
 
-Wealthy plantation owners outfit horses to convey status
+Chlorine bleach disinfection and electrolysis facts overlap
 
 Evaluation | Training
 ---|---
-সমৃদ্ধ বাগান মালিকেরা প্রায়শঃই পোশাক প্রদান করতেন ও তাঁদের ঘোড়াগুলোকে পোশাক দিয়ে মোড়ানো হতো যাতে তাঁদের সামাজিক মর্যাদা ফুটিয়ে তোলা হতো। দরিদ্ররাও তাদের ঘোড়াগুলোকে চামোইস চামড়া দিয়ে অল্প মুড়িয়ে রাখতে সচেষ্ট হতেন। | he Mexican War of Independence, horse riding exploded in popularity. Many men became mercenaries, messengers and workers in plantations. The most successful of these were those of mixed race who could act as middlemen of the lighter skinned Spanish people and the darker skinned indigenous tribes of the area. Better known as Chinacos, these men became distinguished during the independence war but later became the modern &quot;vaqueros&quot;. Rich plantation owners would often dress themselves and their horses in clothing that portrayed their status in the community. The poorer riders would also dress their horses
+বাণিজ্যিকভাবে ক্লোরিন মৌল ব্রাইন (সোডিয়াম ক্লোরাইডের গাঢ় জলীয় দ্রবণ) থেকে ইলেক্ট্রোলাইসিসের মাধ্যমে তৈরি করা হয়। উচ্চ জারণ মান থাকার কারণে ক্লোরিন ব্লিচ এবং ডিসইনফেক্টেন্ট (এমন পদার্থ যা দেহের বাইরে ক্ষতিকর রোগ সৃষ্টিকারী জীবাণু ধ্বংস করে) তৈরিতে ব্যবহার করা হয়। ক্লোরিন বিভিন্ন ধরনের ব্যবহারের প্রোডাক্ট তৈরিতে ব্যবহৃত হয়, যার দুই তৃতীয়াংশই হল জৈব রাসায়নিক পদার্থ, যেমন পলিভিনাইল ক্লোরাইড. এছাড়াও | s, in France, long before the establishment of the germ theory of disease. This practice was pioneered by Antoine-Germain Labarraque, who adapted Berthollet&#x27;s &quot;Javel water&quot; bleach and other chlorine preparations (for a more complete history, see below). Elemental chlorine has since served a continuous function in topical antisepsis (wound irrigation solutions and the like) and public sanitation, particularly in swimming and drinking water. Chlorine gas was first used as a weapon on April 22, 1915, at Ypres by the German Army. The effect on the allies was devastating because the existing gas masks were difficult to deploy and had not been broadly distributed. Historically important chlorine compounds In 1826, silver chloride was used to produce photographic images for the first time. Chloroform was first used as an anesthetic in 1847. Polyvinyl chloride (PVC) was invented in 1912, initially without a purpose. Production In industry, elemental chlorine is usually produced by the electrolysis of sodium chloride dissolved in water. This method, the chloralkali process
 
-### test_query167 · negative_test_query167_00004 · PARTIAL
+### test_query117 · negative_test_query117_00000 · PARTIAL
 
-Windows 187310 / 543476 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 13030 passage 8
+Windows 186749 / 535802 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12548 passage 12
 
-Reform War, Maximilian alliance and charro pants match
+High toxicity and historical warfare use match
 
 Evaluation | Training
 ---|---
-উনিশ শতকের মাঝামাঝি সময়ে মেক্সিকান আরোহণকারীরা পুণঃগঠনের যুদ্ধের মুখোমুখি হয়। অ্যাবোলেঞ্জোর আরোহণকারীরা ভিনদেশী রাজকুমার মেক্সিকোর প্রথম ম্যাক্সিমিলানের সাথে মিত্রতার বন্ধনে আবদ্ধ হয়। গড়পড়তা মেক্সিকান হিসেবে গড়ে তোলার স্বার্থে নিজ দেশের সংস্কৃতির বেষ্টনিতে জড়িয়ে ফেলেন। চারোর আধুনিক প্যান্ট তাঁর নিজের ব্যক্তিগত নকশার মাধ্যমে তৈরি হয়েছে। অন্যদিকে, ধনী ও উদার বাগানের মালিকদের আরোহণকারীরা | con el lazo y con la lanza se forjó el Charro (With lasso and lance, the Charro was forged). In the mid-nineteenth century, Mexican riders faced the Reform War. Those riders of Abolengo allied themselves with the foreign prince Maximilian I of Mexico who surrounded himself in their culture in order to appease to the average Mexican. The modern pants of the charro is attributed to his own personal design. On the other hand, the &quot;plateados&quot;, riders belonging to rich liberal plantation owners, allied
+ৃতীয়াংশই হল জৈব রাসায়নিক পদার্থ, যেমন পলিভিনাইল ক্লোরাইড. এছাড়াও ক্লোরিন বিভিন্ন প্লাস্টিক তৈরিতে ব্যবহৃত হয়। একটি common disinfectant হিসেবে ক্লোরিন মৌল এবং ক্লোরিং উৎপন্নকারী পদার্থ সুইমিংপুলে ব্যবহার করা হয় পানিকে পরিষ্কার এবং জীবাণুমুক্ত রাখতে। তবে উচ্চ ঘনত্বের ক্লোরিন পরমাণু সকল জীবের জন্য খুবই বিপদজনক এবং বিষাক্ত। প্রথম বিশ্বযুদ্ধে রাসায়নিক (chemical walefare agent) হিসেবে প্রথম গ্যাস ক্লোরিন ব্যবহৃত হয়েছিল। | been implicated in ozone depletion. Small quantities of elemental chlorine are generated by oxidation of chloride to hypochlorite in neutrophils as part of the immune response against bacteria. Elemental chlorine at high concentrations is extremely dangerous and poisonous for all living organisms, and was used in World War I as the first gaseous chemical warfare agent. Characteristics Physical characteristics of chlorine and its compounds At standard temperature and pressure, two chlorine atoms form the diatomic molecule Cl2, a yellow-green gas with a strong, distinctive odor, familiar to most people from common household bleach. The bonding between the two atoms is relatively weak (only 242.580 ± 0.004 kJ/mol), which makes the Cl2 molecule highly reactive. The boiling point at standard pressure is around −34 ˚C, but it liquefies at room temperature at 740 kPa (107 psi). Elemental chlorine is yellow-green, but the chloride ion, in common with other halide ions, has no color in either minerals or solutions (example, table salt). As with other halogens, chlorine atoms
 
-### test_query167 · negative_test_query167_00004 · PARTIAL
+### test_query117 · negative_test_query117_00001 · SAME
 
-Windows 187311 / 543469 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13030 passage 0
+Windows 186750 / 535795 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 12548 passage 8
 
-Liberal riders join republic and Gallardo pioneers charreria
+Chloride biology toxicity ozone depletion and immune roles align
 
 Evaluation | Training
 ---|---
-্যমে তৈরি হয়েছে। অন্যদিকে, ধনী ও উদার বাগানের মালিকদের আরোহণকারীরা নিজেদের প্রজাতন্ত্রের সঙ্গে মিত্রতার বন্ধন গড়ে। এ সময় থেকেই কার্লোস রিঙ্কন গালারাদো চারেরিয়ার জনক হিসেবে নিজেকে প্রতিষ্ঠিত করেন এবং আধুনিক চারোজসহ অনেক পোলো খেলোয়াড়ের কাছ থেকে প্রশংসিত হন। | who surrounded himself in their culture in order to appease to the average Mexican. The modern pants of the charro is attributed to his own personal design. On the other hand, the &quot;plateados&quot;, riders belonging to rich liberal plantation owners, allied themselves with the republic. From this time period, Carlos Rincon Gallardo established himself as the father of &#x27;charreria&#x27; and is hailed by modern charros as well as many players of polo. However, the most notable example of &#x27;charreria&#x27; is General Emiliano Zapata who was known before the revolution as an amazing horse rider and horse tamer. Although it is said that Charros came from the state of Jalisco and the state of Mexico, it wasn&#x27;t until the 1930s that charreria became a rules sport when rural people began moving towards the cities. During this time, paintings of charros also became popular. Use of term The traditional Mexican charro is known for colorful clothing and participating in coleadero y charreada, a specific type of Mexican rodeo. The charreada is the national sport in Mexico, and is regulated by the Federación
+ক্লোরিং আয়ন হিসেবে সকল জীবের জন্যই অত্যন্ত গুরুত্বপূর্ণ। আয়ন ছাড়া ক্লোরিন পদার্থ জীবের মাঝে প্রায় বিরল। কৃত্রিম উপায়ে যেসব জৈব ক্লোরিন তৈরি করা হয় তা নিস্ক্রিয় অথবা toxic হয়ে থাকে। ক্লোরিন যুক্ত জৈব পদার্থ, যেমন ক্লোরো ফ্লোরো কার্বণ ওজন স্তর ক্ষয়ের একটি মূল কারণ। আমাদের শরীরে ব্যাক্টেরিয়ার বিরুদ্ধে রোগ প্রতিরোধের ক্ষেত্রে সামান্য পরিমাণ ক্লোরিন মৌল তৈরি হয় নিউট্রোফিলে ক্লোরাইডের জারণে | eep them clean and sanitary. In the form of chloride ions, chlorine is necessary to all known species of life. Other types of chlorine compounds are rare in living organisms, and artificially produced chlorinated organics range from inert to toxic. In the upper atmosphere, chlorine-containing organic molecules such as chlorofluorocarbons have been implicated in ozone depletion. Small quantities of elemental chlorine are generated by oxidation of chloride to hypochlorite in neutrophils as part of the immune response against bacteria. Elemental chlorine at high concentrations is extremely dangerous and poisonous for
 
-### test_query167 · negative_test_query167_00007 · PARTIAL
+### test_query117 · negative_test_query117_00001 · PARTIAL
 
-Windows 187314 / 543470 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13030 passage 0
+Windows 186750 / 535802 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12548 passage 12
 
-Colorful charros, national rodeo and regulating federation match
+Chlorinated compounds deplete ozone; neutrophils oxidize chloride
 
 Evaluation | Training
 ---|---
-ঐতিহ্যগত মেক্সিকান চারো বর্ণাঢ্যময় রঙিন পোশাকের জন্য পরিচিত এবং কোলিদেরো ওয়াই চারেদা এলাকায় অংশগ্রহণকারীরা নির্দিষ্ট ধরনের মেক্সিকান রোদেও ব্যবহার করছে। চারেদা মেক্সিকোর জাতীয় খেলা হিসেবে রয়েছে। ফেদারেশিওন মেক্সিকানা দ্য চারেরিয়া কর্তৃক এটি নিয়ন্ত্রিত হয়। | colorful clothing and participating in coleadero y charreada, a specific type of Mexican rodeo. The charreada is the national sport in Mexico, and is regulated by the Federación Mexicana de Charrería. Prior to the Mexican Revolution of 1910 the distinctive charro suit, with its sombrero, heavily embroidered jacket and tightly cut trousers, was widely worn by men of the affluent upper classes on social occasions, especially when on horseback. A light grey version with silver embroidery served
+ক্লোরিং আয়ন হিসেবে সকল জীবের জন্যই অত্যন্ত গুরুত্বপূর্ণ। আয়ন ছাড়া ক্লোরিন পদার্থ জীবের মাঝে প্রায় বিরল। কৃত্রিম উপায়ে যেসব জৈব ক্লোরিন তৈরি করা হয় তা নিস্ক্রিয় অথবা toxic হয়ে থাকে। ক্লোরিন যুক্ত জৈব পদার্থ, যেমন ক্লোরো ফ্লোরো কার্বণ ওজন স্তর ক্ষয়ের একটি মূল কারণ। আমাদের শরীরে ব্যাক্টেরিয়ার বিরুদ্ধে রোগ প্রতিরোধের ক্ষেত্রে সামান্য পরিমাণ ক্লোরিন মৌল তৈরি হয় নিউট্রোফিলে ক্লোরাইডের জারণে | been implicated in ozone depletion. Small quantities of elemental chlorine are generated by oxidation of chloride to hypochlorite in neutrophils as part of the immune response against bacteria. Elemental chlorine at high concentrations is extremely dangerous and poisonous for all living organisms, and was used in World War I as the first gaseous chemical warfare agent. Characteristics Physical characteristics of chlorine and its compounds At standard temperature and pressure, two chlorine atoms form the diatomic molecule Cl2, a yellow-green gas with a strong, distinctive odor, familiar to most people from common household bleach. The bonding between the two atoms is relatively weak (only 242.580 ± 0.004 kJ/mol), which makes the Cl2 molecule highly reactive. The boiling point at standard pressure is around −34 ˚C, but it liquefies at room temperature at 740 kPa (107 psi). Elemental chlorine is yellow-green, but the chloride ion, in common with other halide ions, has no color in either minerals or solutions (example, table salt). As with other halogens, chlorine atoms
 
-### test_query167 · negative_test_query167_00007 · PARTIAL
+### test_query117 · negative_test_query117_00001 · PARTIAL
 
-Windows 187314 / 543473 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13030 passage 2
+Windows 186750 / 535794 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12548 passage 8
 
-Charreada is Mexico&#x27;s official sport and charro tradition
+Chloride necessary for life and other forms rare
 
 Evaluation | Training
 ---|---
-ঐতিহ্যগত মেক্সিকান চারো বর্ণাঢ্যময় রঙিন পোশাকের জন্য পরিচিত এবং কোলিদেরো ওয়াই চারেদা এলাকায় অংশগ্রহণকারীরা নির্দিষ্ট ধরনের মেক্সিকান রোদেও ব্যবহার করছে। চারেদা মেক্সিকোর জাতীয় খেলা হিসেবে রয়েছে। ফেদারেশিওন মেক্সিকানা দ্য চারেরিয়া কর্তৃক এটি নিয়ন্ত্রিত হয়। | Charro is a term referring to a traditional horseman from Mexico, originating in the central-western regions primarily in the states of Jalisco, Michoacan, Zacatecas, Durango, Chihuahua, Aguascalientes, and Guanajuato. The Spanish terms vaquero and ranchero (cowboy and rancher) are similar to the charro but different in culture, etiquette, mannerism, clothing, tradition and social status. Charreada has become the official sport of Mexico and maintains all rules and regulations original to the practice since colonial times up to the Mexican Revolution. Etymology The word &#x27;Charro&#x27; is documented since the XVII century (1627) as a synonym of &quot;person who stops&quot; (basto), &quot;Person who speaks roughly&quot; (tosco), &quot;person of the land&quot; (aldeano), &quot;person with bad taste&quot;, and attributes its origins to the Basque language from the word txar which means &quot;bad&quot;. The Real Academia maintains the same definition and origin. Origins The viceroyalty of New Spain had prohibited Native Americans from riding or owning horses with the exception of the Tlaxcaltec nobility and other allied
+ক্লোরিং আয়ন হিসেবে সকল জীবের জন্যই অত্যন্ত গুরুত্বপূর্ণ। আয়ন ছাড়া ক্লোরিন পদার্থ জীবের মাঝে প্রায় বিরল। কৃত্রিম উপায়ে যেসব জৈব ক্লোরিন তৈরি করা হয় তা নিস্ক্রিয় অথবা toxic হয়ে থাকে। ক্লোরিন যুক্ত জৈব পদার্থ, যেমন ক্লোরো ফ্লোরো কার্বণ ওজন স্তর ক্ষয়ের একটি মূল কারণ। আমাদের শরীরে ব্যাক্টেরিয়ার বিরুদ্ধে রোগ প্রতিরোধের ক্ষেত্রে সামান্য পরিমাণ ক্লোরিন মৌল তৈরি হয় নিউট্রোফিলে ক্লোরাইডের জারণে | pure element, and this was confirmed by Sir Humphry Davy in 1810, who named it from . Nearly all chlorine in the Earth&#x27;s crust is in the form of ionic chloride compounds, which includes table salt. It is the second most abundant halogen and 21st most abundant chemical element in Earth&#x27;s crust. Elemental chlorine is commercially produced from brine by electrolysis. The high oxidizing potential of elemental chlorine led to the development of commercial bleaches and disinfectants, and a reagent for many processes in the chemical industry. Chlorine is used in the manufacture of a wide range of consumer products, about two-thirds of them organic chemicals such as polyvinyl chloride, and many intermediates for production of plastics and other end products which do not contain the element. As a common disinfectant, elemental chlorine and chlorine-generating compounds are used more directly in swimming pools to keep them clean and sanitary. In the form of chloride ions, chlorine is necessary to all known species of life. Other types of chlorine compounds are rare in living organisms, and
 
-### test_query168 · negative_test_query168_00000 · PARTIAL
+### test_query117 · negative_test_query117_00002 · PARTIAL
 
-Windows 187315 / 1154104 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 6530 passage 4
+Windows 186753 / 535788 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12548 passage 5
 
-Anguilla part of 1967 federation and May police expulsion
+Chlorine reported around 1630 and Scheele studied in 1774
 
 Evaluation | Training
 ---|---
-১৯৫২ সালে অ্যাঙ্গুইলায় সকল প্রাপ্তবয়স্কদের ভোটাধিকার শুরু হয়। সংক্ষিপ্ত সময়ের জন্য (১৯৫৮-৬২) ওয়েস্ট ইন্ডিজ সংঘের অংশ হওয়ার পরে, সংযুক্ত রাষ্ট্র সেইন্ট কিটস-নেভিস-অ্যাঙ্গুইলার সাথে অ্যাঙ্গুউলা অংশ হয়ে ১৯৬৭ সালে সম্পূর্ণ আভ্যন্তরীণ স্বায়ত্তশাসন শুরু করে। যাইহোক, বেশিরভাগ অ্যাঙ্গুলিয়ানদের উক্ত সংঘের অংশ হওয়ার ইচ্ছা ছিলো না, এবং সেইন্ট কিটসের আধিপত্য নিয়ে তাঁরা বিরক্তই ছিলো। ১৯৬৭ সালের ৩০ মে, দ্বীপ | A referendum on separating from Saint Kitts and Nevis was held in Anguilla on 11 July 1967. In February Anguilla had become part of the Saint Christopher-Nevis-Anguilla federation. However, on 30 May the police were expelled and a &quot;Peace Keeping Committee&quot; installed as a government. The referendum was approved by 99.72% of voters, and the following day &quot;President&quot; Ronald Webster declared the separation. However, his new government was not recognised by either the Saint Christopher-Nevis-Anguilla federation or the United Kingdom.
+়ে দিতে পারত,যেহেতু একুয়া রিজিয়ার সাথে সোনার বিক্রিয়ায় ক্লোরিন গ্যাস উতপন্ন হয়৷ যদিও তখন ক্লোরিন গ্যাসকে স্বতন্ত্র পদার্থের মর্যাদা দেয়া হয়নি। প্রায় 1630 শতাব্দীতে ফ্লেমিশ রসায়নবিদ এবং চিকিৎসক জন ব্যাপিস্ট ভন হেলমন্ট সর্বপ্রথম ক্লোরিনকে গ্যাস হিসেবে চিহ্নিত করেন৷ সুইডিশ রসায়নবিদ কার্ল উইলিউয়াম স্কিল (scheele) সর্বপ্রথম ক্লোরিন নিয়ে গবেষণা শুরু করেন 1774 সালে। scheele ম্যাঙ্গানিজ ডাই অক্সাইডের সাথে | Chlorine is a chemical element with symbol Cl and atomic number 17. It has a relative atomic mass of about 35.5. Chlorine is in the halogen group (17) and is the second lightest halogen, following fluorine. The element is a yellow-green diatomic gas under standard conditions. Chlorine has the highest electron affinity and the third highest electronegativity of all the reactive elements. For this reason, chlorine is a strong oxidizing agent. Free chlorine is rare on Earth, and is usually a result of direct or indirect oxidation by oxygen. The most common compound of chlorine, sodium chloride (common salt), has been known since ancient times. Around 1630, chlorine gas was first synthesized in a chemical reaction, but not recognized as a fundamentally important substance. Carl Wilhelm Scheele wrote a description of chlorine gas in 1774, supposing it to be an oxide of a new element. In 1809, chemists suggested that the gas might be a pure element, and this was confirmed by Sir Humphry Davy in 1810, who named it from . Nearly all chlorine in the Earth&#x27;s crust is in the form of ionic
 
-### test_query168 · negative_test_query168_00000 · PARTIAL
+### test_query117 · negative_test_query117_00006 · SAME
 
-Windows 187316 / 1154104 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 6530 passage 4
+Windows 186760 / 535779 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 12548 passage 0
 
-May expulsion, referendum and Webster separation declaration
+Inefficient Javel process and Tennant&#x27;s two forms match
 
 Evaluation | Training
 ---|---
-ন্ট কিটসের আধিপত্য নিয়ে তাঁরা বিরক্তই ছিলো। ১৯৬৭ সালের ৩০ মে, দ্বীপ হতে সেইন্ট কিটসের পুলিশ সেনাদের জোরকরে বের করে দেয়। এবং একটি গণভোটের মাধ্যমে সেইন্ট কিটস হতে নিজেদের আলাদা করার ঘোষণা দেয়। অটলিন হ্যারিংগার ও রোনাল্ড ওয়েবস্টার অন্যদের সাথে এই ঘটনা পরিচালনা করে, যা অ্যাঙ্গুলিয়ান বিপ্লব নামে পরিচিতি পায়। স্বাধীনতা অর্জন অবশ্য এর লক্ষ্য ছিলো না, বরং উদ্দেশ্য ছিলো সেইন্ট কিটস ও নেভিস হতে মুক্তি এবং বির্টিশ | A referendum on separating from Saint Kitts and Nevis was held in Anguilla on 11 July 1967. In February Anguilla had become part of the Saint Christopher-Nevis-Anguilla federation. However, on 30 May the police were expelled and a &quot;Peace Keeping Committee&quot; installed as a government. The referendum was approved by 99.72% of voters, and the following day &quot;President&quot; Ronald Webster declared the separation. However, his new government was not recognised by either the Saint Christopher-Nevis-Anguilla federation or the United Kingdom.
+javel)(জাভেলের পানি) যা ছিল সোডিয়াম হাইপোক্লোরাইটের একটি দূর্বল দ্রবণ । তবে এই পদ্ধতি খুব বেশি ফলপ্রসূ ছিল না, অন্যদিকে অন্যভাবে তৈরির পদ্ধতি ছিল। স্কটিশ কেমিস্ট চার্লস টেনান্ট সর্বপ্রথম ক্যলসিয়াম হাইপোক্লোরাইটের দ্রবণ তৈরি করেন, পরবর্তীতে সলিড ক্যলসিয়াম হাইপোক্লোরাইট অর্থাত ব্লিচিং পাউডার আবিষ্কার করেন। | a solution of sodium carbonate. The resulting liquid, known as &quot;Eau de Javel&quot; (&quot;Javel water&quot;), was a weak solution of sodium hypochlorite. This process was not very efficient, and alternative production methods were sought. Scottish chemist and industrialist Charles Tennant first produced a solution of calcium hypochlorite (&quot;chlorinated lime&quot;), then solid calcium hypochlorite
 
-### test_query168 · negative_test_query168_00001 · PARTIAL
+### test_query117 · negative_test_query117_00006 · PARTIAL
 
-Windows 187318 / 1154104 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 6530 passage 4
+Windows 186759 / 817355 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 2470 passage 4
 
-Webster leads Anguillan separation but referendum phase differs
+Berthollet pioneered chlorine bleaching and sodium hypochlorite
 
 Evaluation | Training
 ---|---
-পরবর্তীতে অচলাবস্থা কাটাতে আয়োজিত আলোচনা ব্যর্থ হওয়ায় দ্বিতীয় গণভোট হয়। তাতে অ্যাঙ্গুলিয়ানরা সেইন্ট কিটস হতে আলাদা হওয়ার ইচ্ছা প্রকাশ অব্যাহত রাখে। এবং প্রজাতন্ত্র অ্যাঙ্গুইলায় রোনাল্ড ওয়েবস্টারকে একতরফাভাবে রাষ্ট্রপতি ঘোষণা করা হয়। ব্রিটিশ দূত উইলিয়াম হুয়িটলক সেখানে অচলাবস্থা কাটাতে চেষ্টা চালায় এবং ব্যর্থ হয়। পরবর্তীকালে ১৯৬৯ এর মার্চে ৩০০ সৈন্য পাঠানো হয়। সেখানে ব্রিটিশ কর্তৃত্ব | A referendum on separating from Saint Kitts and Nevis was held in Anguilla on 11 July 1967. In February Anguilla had become part of the Saint Christopher-Nevis-Anguilla federation. However, on 30 May the police were expelled and a &quot;Peace Keeping Committee&quot; installed as a government. The referendum was approved by 99.72% of voters, and the following day &quot;President&quot; Ronald Webster declared the separation. However, his new government was not recognised by either the Saint Christopher-Nevis-Anguilla federation or the United Kingdom.
+ফরাসী রসায়নবিদ ক্লড বার্থেলল সর্বপ্রথম কাপড় bleach করার জন্য ক্লোরিন গ্যাস ব্যবহার করেন 1785 সনে৷ বিজ্ঞানী বার্থেলট 1789 সনে javel শহরে তার ল্যাবরেটরিতে ক্লোরিন গ্যাসকে সোডিয়াম কার্বনেট দ্রবণের মধ্য দিয়ে পরিচালনা করে সর্বপ্রথম সোডিয়াম হাইপোক্লোরাইট আবিষ্কার করেন, যা ই আধুনিক ব্লিচ তৈরি করার পথ দেখিয়ে দিয়েছিল। যে তরলটি তৈরি হয়েছিল তার নাম ছিল (Eau de javel)(জাভেলের পানি) যা ছিল সোডিয়াম হাইপোক্লোরাইটের একটি দূর্বল দ্রবণ | Claude Louis Berthollet (9 December 1748 in Talloires, France – 6 November 1822 in Arcueil, France) was a Savoyard-French chemist who became vice president of the French Senate in 1804. He is known for his scientific contributions to theory of chemical equilibria via the mechanism of reverse chemical reactions, and for his contribution to modern chemical nomenclature. On a practical basis, Berthollet was the first to demonstrate the bleaching action of chlorine gas, and was first to develop a solution of sodium hypochlorite as a modern bleaching agent.
 
-### test_query168 · negative_test_query168_00002 · PARTIAL
+### test_query117 · negative_test_query117_00006 · PARTIAL
 
-Windows 187321 / 758838 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 8579 passage 5
+Windows 186759 / 535779 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12548 passage 0
 
-Caribbean location east of Puerto Rico and island length
+Weak Javel solution is sodium hypochlorite
 
 Evaluation | Training
 ---|---
-অ্যাঙ্গুইলা হলো সমতল ভূমি, ক্যারিবিয়ান সাগরের মাঝে প্রবাল ও চুনাপাথরে ভরা নিন্মতলীয় দ্বীপ, যেটি ১৬ মাইল (২৬ কি.মি.) লম্বা এবং ৩.৫ মাইল (৬ কি.মি. চওড়া। এটি পুয়ের্তো রিকো ও ভার্জিন আইল্যান্ডের পূর্বে এবং সেইন্ট মার্টিনের সোজা পূর্বে যা অ্যাঙ্গুইলা চ্যানেলের মাধ্যমে আলাদা হয়ে আছে। দ্বীপটির মাটি সাধারণত পাতলা ও দুর্বল ধরনের, ঝোপঝাড়, উষ্ণমন্ডলীয় গাছ ও শাকসবজির জন্য উপযুক্ত। বিস্তৃত ভূখন্ড স্বাভাবিকভাবে | Anguilla ( ) is a British overseas territory in the Caribbean. It is one of the most northerly of the Leeward Islands in the Lesser Antilles, lying east of Puerto Rico and the Virgin Islands and directly north of Saint Martin. The territory consists of the main island of Anguilla, approximately 16 miles (26 km) long by 3 miles (5 km) wide at its widest point, together with a number of much smaller islands and cays with no permanent population. The island&#x27;s capital is The Valley. The total land area of the territory is 35 square miles (90 km), with a population of approximately ( estimate).
+ফরাসী রসায়নবিদ ক্লড বার্থেলল সর্বপ্রথম কাপড় bleach করার জন্য ক্লোরিন গ্যাস ব্যবহার করেন 1785 সনে৷ বিজ্ঞানী বার্থেলট 1789 সনে javel শহরে তার ল্যাবরেটরিতে ক্লোরিন গ্যাসকে সোডিয়াম কার্বনেট দ্রবণের মধ্য দিয়ে পরিচালনা করে সর্বপ্রথম সোডিয়াম হাইপোক্লোরাইট আবিষ্কার করেন, যা ই আধুনিক ব্লিচ তৈরি করার পথ দেখিয়ে দিয়েছিল। যে তরলটি তৈরি হয়েছিল তার নাম ছিল (Eau de javel)(জাভেলের পানি) যা ছিল সোডিয়াম হাইপোক্লোরাইটের একটি দূর্বল দ্রবণ | a solution of sodium carbonate. The resulting liquid, known as &quot;Eau de Javel&quot; (&quot;Javel water&quot;), was a weak solution of sodium hypochlorite. This process was not very efficient, and alternative production methods were sought. Scottish chemist and industrialist Charles Tennant first produced a solution of calcium hypochlorite (&quot;chlorinated lime&quot;), then solid calcium hypochlorite
 
-### test_query168 · negative_test_query168_00002 · PARTIAL
+### test_query1178 · negative_test_query1178_00004 · PARTIAL
 
-Windows 187321 / 1052780 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8166 passage 5
+Windows 199400 / 1489345 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4740 passage 6
 
-Anguilla lies east of Puerto Rico and Virgin Islands
+Both describe Vallabhacharya&#x27;s 84 sacred sites and regional spread, while evaluation focuses on devotion and training adds descendants.
 
 Evaluation | Training
 ---|---
-অ্যাঙ্গুইলা হলো সমতল ভূমি, ক্যারিবিয়ান সাগরের মাঝে প্রবাল ও চুনাপাথরে ভরা নিন্মতলীয় দ্বীপ, যেটি ১৬ মাইল (২৬ কি.মি.) লম্বা এবং ৩.৫ মাইল (৬ কি.মি. চওড়া। এটি পুয়ের্তো রিকো ও ভার্জিন আইল্যান্ডের পূর্বে এবং সেইন্ট মার্টিনের সোজা পূর্বে যা অ্যাঙ্গুইলা চ্যানেলের মাধ্যমে আলাদা হয়ে আছে। দ্বীপটির মাটি সাধারণত পাতলা ও দুর্বল ধরনের, ঝোপঝাড়, উষ্ণমন্ডলীয় গাছ ও শাকসবজির জন্য উপযুক্ত। বিস্তৃত ভূখন্ড স্বাভাবিকভাবে | Anguilla ( ) is a British Overseas Territory in the Caribbean. It is one of the most northerly of the Leeward Islands in the Lesser Antilles, lying east of Puerto Rico and the Virgin Islands and directly north of Saint Martin. The territory consists of the main island of Anguilla, approximately long by wide at its widest point, together with a number of much smaller islands and cays with no permanent population. The territory&#x27;s capital is The Valley. The total land area of the territory is , with a population of approximately ().
+তিনি তপস্যা ও সন্ন্যাস জীবনকে প্রত্যাখ্যান করেন, পরামর্শ দেন যে ভগবান কৃষ্ণের প্রতি প্রেমময় ভক্তির মাধ্যমে যে কোনও গৃহকর্তা মোক্ষ লাভ করতে পারেন - এ ধারণাটি বল্লভ দিগ্বিজয়, সম্প্রদায় প্রদীপ, সম্প্রদায় কল্পদ্রুম এবং তাঁর ৮৪ বৈঠাকজি (উপাসনালয়) দ্বারা প্রমাণিত, এবং সমগ্র ভারতে যেমন উত্তরপ্রদেশ, রাজস্থান, গুজরাট, মহারাষ্ট্র, তামিলনাড়ু, অন্ধ্র প্রদেশ, কর্ণাটক, কেরালা, উত্তরাঞ্চল, মধ্যপ্রদেশ, উড়িষ্যা, গোয়া ও | Baithak or Bethak, , is a site considered sacred by the followers of the Pushtimarg tradition of Vaishnava Hinduism in India for performing devotional rituals. These sites are associated with Vallabhacharya Mahaprabhu, the founder of Pushtimarg and his descendants. They mark public events in their lives. Some of them are restricted or foreboding. These sites are spread across India and are chiefly concentrated in Braj region in Uttar Pradesh and in western state of Gujarat. Total 142 Baithaks are considered sacred; 84 of Vallabhacharya, 28 of his son Viththalanath Gusainji and 30 of his seven grandsons.
 
-### test_query168 · negative_test_query168_00002 · PARTIAL
+### test_query1178 · negative_test_query1178_00007 · PARTIAL
 
-Windows 187321 / 758839 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 8579 passage 6
+Windows 199404 / 1584900 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 19020 passage 5
 
-Anguilla Caribbean location and sixteen-mile length
+Both connect Vallabha&#x27;s community to western India, while adding different temple, lineage and historical details.
 
 Evaluation | Training
 ---|---
-অ্যাঙ্গুইলা হলো সমতল ভূমি, ক্যারিবিয়ান সাগরের মাঝে প্রবাল ও চুনাপাথরে ভরা নিন্মতলীয় দ্বীপ, যেটি ১৬ মাইল (২৬ কি.মি.) লম্বা এবং ৩.৫ মাইল (৬ কি.মি. চওড়া। এটি পুয়ের্তো রিকো ও ভার্জিন আইল্যান্ডের পূর্বে এবং সেইন্ট মার্টিনের সোজা পূর্বে যা অ্যাঙ্গুইলা চ্যানেলের মাধ্যমে আলাদা হয়ে আছে। দ্বীপটির মাটি সাধারণত পাতলা ও দুর্বল ধরনের, ঝোপঝাড়, উষ্ণমন্ডলীয় গাছ ও শাকসবজির জন্য উপযুক্ত। বিস্তৃত ভূখন্ড স্বাভাবিকভাবে | Anguilla is a British overseas territory in the Caribbean. It is one of the most northerly of the Leeward Islands in the Lesser Antilles, lying east of Puerto Rico and the Virgin Islands and directly north of Saint Martin. The territory consists of the main island of Anguilla, approximately 16 miles (26 km) long by 3 miles (5 km) wide at its widest point, together with a number of much smaller islands and cays with no permanent population. The island&#x27;s capital is The Valley. The total land area of the territory is 35 square miles (90 km), with a population of approximately 13,500 (2006 estimate).
+তাঁর উত্তরাধিকার তাঁর পুষ্টিমার্গ বল্লভ সম্প্রদায়ের আচার্যদের কাছে সর্বোত্তমভাবে সংরক্ষিত রয়েছে, এছাড়াও ব্রজ অঞ্চলে, এবং বিশেষ করে ভারতের মেওয়ার অঞ্চলের নাথদুওয়ারা ও দ্বারকাধীশ মন্দির - গুরুত্বপূর্ণ কৃষ্ণ তীর্থস্থান। | known and all his works are thought to have been lost in time. The sampradaya currently is mainly present in Gujarat/Rajasthan, through the Vallabha sampradaya. The beliefs of the sampradaya was further propagated by Vallabha Acharya (1479–1531).
 
-### test_query168 · negative_test_query168_00003 · PARTIAL
+### test_query1180 · negative_test_query1180_00006 · PARTIAL
 
-Windows 187323 / 758835 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 8579 passage 2
+Windows 199429 / 1341871 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 17957 passage 0
 
-Anguilla includes smaller offshore uninhabited islands and cays
+Both describe closed subtitles as streams associated with video, while evaluation discusses visibility and language selection and training details containers.
 
 Evaluation | Training
 ---|---
-অ্যাঙ্গুইলা মূল দ্বীপ হতে খানিক দূরের অঞ্চলে আরো কিছু সংখ্যক ছোট ছোট দ্বীপ ও প্রবালদ্বীপ রয়েছে, যার বেশিরভাগই সরু আকারের ও বসবাসের উপযোগী নয়: | Anguilla is a British overseas territory in the Caribbean, one of the most northerly of the Leeward Islands in the Lesser Antilles. It consists of the main island of Anguilla itself, together with a number of much smaller islands and cays with no permanent population.
+পূর্বসংশ্লেষণঃ বন্ধ উপাখ্যা নামেও পরিচিত। এটি চলিত অবস্থায় আলাদা ফ্রেম হিসাবে আসল ভিডিও স্ট্রিমের উপর আচ্ছাদিত থাকে। পূর্বসংশ্লেষণ উপাখ্যা ডিভিডি ও ব্লু-রে তে ব্যবহার করা হয় (যদিও এটা অন্তর্ভুক্ত থাকে একই ভিডিও স্ট্রিম ফাইলের মধ্যে)। এটিকে বন্ধ করা সম্ভব অথবা একাধিক ভাষা যুক্ত করা সম্ভব এবং সেই ভাষাগুলোর মধ্যে যেটা ইচ্ছা সেটা বাছাই করা সম্ভব। | Muitos filmes contêm outros fluxos, rubricas mais comumente fechadas (também conhecido como legendas). Estes vêm em vários formatos, mas normalmente são apenas o texto com marcas de tempo. Eles são tão pequenos relativamente que nenhuma compressão é usado. Deve haver meta-dados sobre a sua língua. Recipientes que agrupar todos os fluxos juntos Todos os fluxos que compõem o filme são agrupados e mantidos em sincronia por um recipiente. O recipiente deve conter (e fornecer) todos os meta-dados sobre cada fluxo. O recipiente também permite a coleta de fluxos para ser armazenado como um único arquivo. Os formatos de contêiner mais comuns são VOB (usado por DVD ) e M2TS (utilizado pelo Blu-Ray). Outros formatos de contêiner comum no PC são TS, MPEG, AVI, MKV, WMV, WTV, DVR-SENHORITA e MP4. O obsoleto HD- DVD formato utilizado recipientes EVO. Tem alguns pensamentos de seu próprio? Mime-se abaixo comentando! Se você gostaria de assinar por favor use o link inscrever no menu no canto superior direito. Você também pode compartilhar isso com seus amigos usando os links
 
-### test_query169 · negative_test_query169_00005 · PARTIAL
+### test_query1182 · negative_test_query1182_00000 · PARTIAL
 
-Windows 187335 / 1630020 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 26801 passage 4
+Windows 199441 / 401865 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2074 passage 9
 
-Songtsen Gampo marries Nepal&#x27;s Princess Bhrikuti
+Both credit Stendhal with psychological realism and name the same novels, while training discusses other literary figures and his military past.
 
 Evaluation | Training
 ---|---
-জিউ ট্যাংশু গ্রন্থ অনুযায়ী 泥婆羅 (নিপোলুয়ো) বা নেপালে লিচ্ছবি রাজকুমার নরেন্দ্রদেবের পিতার মৃত্যু হলে নরেন্দ্রদেবের জৈষ্ঠ্যতাত বিষ্ণুগুপ্ত সিংহাসন দখল করে নেন। নরেন্দ্রদেবকে তিব্বত সম্রাট আশ্রয় দেন ও ৬৪১ খ্রিষ্টাব্দে তকে নেপালে নিজের রাজ্য দখলে সহায়তা করেন। স্রোং-ব্ত্সন-স্গাম-পোর সঙ্গে ভৃকুটী দেবী নামে এক লিচ্ছবি রাজকুমারীর বিবাহ হয়। | By the mid 7th century, Songtsen Gampo became the leader of the Tibetan Empire that had risen to power in the Yarlung Tsangpo River (whose lower reaches in India is known as the Brahmaputra River) Valley. After conquering the kingdom of Zhangzhung in the west, he moved the capital from the Chingwa Taktsé Castle in Chongye County (pinyin: Qióngjié Xiàn), southwest of Yarlung, to Rasa (Lhasa) where in 637 he raised the first structures on the site of what is now the Potala Palace on Mount Marpori. In CE 639 and 641, Songtsen Gampo, who by this time had conquered the whole Tibetan region, is said to have contracted two alliance marriages, firstly to a Princess Bhrikuti of Nepal, and then, two years later, to Princess Wencheng of the Imperial Tang court. Bhrikuti is said to have converted him to Buddhism, which was also the faith attributed to his second wife Wencheng. In 641 he constructed the Jokhang (or Rasa Trülnang Tsulagkhang) and Ramoche Temples in Lhasa in order to house two Buddha statues, the Akshobhya Vajra (depicting the Buddha at the age of eight) and the Jowo
+মারি হেনরি বেল যিনি স্টেনদাল হিসেবে অধিক খ্যাত, হলেন ১৯ সতকের একজন ফরাসি লেখক । লে রুজ এট লে নোয়ার এবং লা চার্ট্রেস ডি পারমে উপন্যাসের জন্য বিখ্যাত এই লেখককে তার চরিত্রগুলোর মনস্তত্ত্ব বিশ্লেষণ এবং বাস্তববাদিতার সর্বপ্রথম অনুশীলনকারি বলে গণ্য করা হয় । | 30s to 1850s include Alfred de Musset, Gérard de Nerval, Alphonse de Lamartine and the flamboyant Théophile Gautier, whose prolific output in various forms continued until his death in 1872. George Sand took over from Germaine de Staël as the leading female writer, and was a central figure of the Parisian literary scene, famous both for her novels and criticism and her affairs with Chopin and several others. Stendhal is today probably the most highly regarded French novelist of the period, but he stands in a complex relation with Romanticism, and is notable for his penetrating psychological insight into his characters and his realism, qualities rarely prominent in Romantic fiction. As a survivor of the French retreat from Moscow in 1812, fantasies of heroism and adventure had little appeal for him, and like Goya he is often seen as a forerunner of Realism. His most important works are Le Rouge et le Noir (The Red and the Black, 1830) and La Chartreuse de Parme (The Charterhouse of Parma, 1839). Poland Romanticism in Poland is often taken to begin with the publication of Adam
 
-### test_query169 · negative_test_query169_00007 · PARTIAL
+### test_query1186 · negative_test_query1186_00005 · PARTIAL
 
-Windows 187338 / 1630020 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 26801 passage 4
+Windows 199491 / 1557250 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 14490 passage 3
 
-Songtsen Gampo marries Bhrikuti and Wencheng
+Both describe the female underside as similar to the male&#x27;s, while giving different marking comparisons and additional wing details.
 
 Evaluation | Training
 ---|---
-স্রোং-ব্ত্সন-স্গাম-পোর প্রধান দুই রাণী ছিলেন রাজকুমারী ওয়েংচেন গোংঝু এবং লিচ্ছবি রাজকুমারী ভৃকুটী দেবী। এছাড়াও তিনি ইয়াংটংয়ের রাজা লিগ-ম্যি-র্হ্যার ভগিনী এবং লাসার পশ্চিমে অবস্থিত স্তোদ-লুং উপত্যকার মাং গোষ্ঠীর রাজকুমারী মাং-ব্জা খ্রি-মো-ম্ন্যেন-ল্দোং-স্তেংকে বিবাহ করেন। মাং-ব্জা খ্রি-মো-ম্ন্যেন-ল্দোং-স্তেংয়ের পুত্র গুং-স্রোং-গুং-ব্ত্সন ছিলেন তিব্বত সাম্রাজ্যের উত্তরাধিকারী। গুং-স্রোং-গুং-ব্ত্সন তেরো | By the mid 7th century, Songtsen Gampo became the leader of the Tibetan Empire that had risen to power in the Yarlung Tsangpo River (whose lower reaches in India is known as the Brahmaputra River) Valley. After conquering the kingdom of Zhangzhung in the west, he moved the capital from the Chingwa Taktsé Castle in Chongye County (pinyin: Qióngjié Xiàn), southwest of Yarlung, to Rasa (Lhasa) where in 637 he raised the first structures on the site of what is now the Potala Palace on Mount Marpori. In CE 639 and 641, Songtsen Gampo, who by this time had conquered the whole Tibetan region, is said to have contracted two alliance marriages, firstly to a Princess Bhrikuti of Nepal, and then, two years later, to Princess Wencheng of the Imperial Tang court. Bhrikuti is said to have converted him to Buddhism, which was also the faith attributed to his second wife Wencheng. In 641 he constructed the Jokhang (or Rasa Trülnang Tsulagkhang) and Ramoche Temples in Lhasa in order to house two Buddha statues, the Akshobhya Vajra (depicting the Buddha at the age of eight) and the Jowo
+উভয় ডানার নিম্নতল পুরুষ নমুনার অনুরূপ। একই রকম দাগ বিশিষ্ট। মূল রঙ কালচে ভাব যুক্ত ফ্যাকাশে কমলা হলুদ। কালো মরিচা ধরার মত দাগগুলি পুরুষ অপেক্ষা আরো বেশি সংখ্যায় উপস্থিত। শুংগ, মাথা, থোরাক্স এবং উদরদেশ পুরুষেরই অনুরূপ। | Female upperside brown, the bases of the wings irrorated with bluish-grey scales, the irroration extended irregularly along the dorsal margin of the hindwing. Cilia of forewings and hindwings conspicuously white. Underside; ground colour as in the male; markings slightly larger, more clearly defined. Forewing: the transverse discal series of spots insinuate, the posterior three spots of the series distinctly larger than the others, the middle spot of these three shifted inwards; the terminal markings consist of a transverse postdiscal series of black lunules edged outwardly with bright ochraceous, followed by a transverse series of black spots and an anteciliary black line, all very clearly defined. Hindwing: markings very similar to those of the male but the discal series of spots is closer to the base of the wing and the postdiscal transverse row of black lunules is prominently edged outwardly with ochraceous. In both sexes the antennae are black, the shafts ringed as usual with white; the head, thorax and abdomen are dark brown or black with a more or less dense clothing of
 
-### test_query170 · negative_test_query170_00000 · DIFFERENT
+### test_query1187 · negative_test_query1187_00001 · PARTIAL
 
-Windows 187340 / 1626508 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 26185 passage 11
+Windows 199496 / 1616155 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 24345 passage 2
 
-Same charter year and king but different town
+Both discuss early Christian codex adoption, while evaluation gives archaeological evidence and training traces wider replacement of scrolls.
 
 Evaluation | Training
 ---|---
-১৬২১ সালে কিং গুস্তাভুস আদল্ফুস গোথেনবার্গ প্রতিষ্ঠা করেন। এর সমুদ্রতীরে অবস্থিত পোর্ট অব গোথেনবার্গ বর্তমানে নোরডিক কাউন্টির সবথেকে বড় সমুদ্র বন্দর। | The town&#x27;s Royal charter was granted in 1621 by King Gustavus Adolphus of Sweden. The original town was situated where Gammelstad (Old Town) is situated today. The town had to be moved in 1649 to the current site, due to the post-glacial rebound that had made the bay too shallow for ships to enter.
+As early as the early 2nd century, there is evidence that a codex—usually of papyrus—was the preferred format among Christians. In the library of the Villa of the Papyri, Herculaneum (buried in AD 79), all the texts (of Greek literature) are scrolls (see Herculaneum papyri). However, in the Nag Hammadi library, hidden about AD 390, all texts (Gnostic) are codices. Despite this comparison, a fragment of a non-Christian parchment codex of Demosthenes&#x27; De Falsa Legatione from Oxyrhynchus in Egypt demonstrates that the surviving evidence is insufficient to conclude whether Christians played a major or central role in the development of early codices—or if they simply adopted the format to distinguish themselves from Jews. | The Ancient Romans developed the form from wax tablets. The gradual replacement of the scroll by the codex has been called the most important advance in book making before the invention of the printing press. The codex transformed the shape of the book itself, and offered a form that has lasted ever since. The spread of the codex is often associated with the rise of Christianity, which early on adopted the format for the Bible. First described in the 1st century of the Common Era, when the Roman poet Martial praised its convenient use, the codex achieved numerical parity with the scroll around 300 CE, and had completely replaced it throughout what was by then a Christianized Greco-Roman world by the 6th century.
 
-### test_query170 · negative_test_query170_00006 · DIFFERENT
+### test_query1187 · negative_test_query1187_00002 · PARTIAL
 
-Windows 187348 / 1626508 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 26185 passage 11
+Windows 199497 / 826092 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 5875 passage 5
 
-Royal charter pertains to Luleå rather than Gothenburg
+Both identify P52 as an early John fragment, while giving different details on early codices and other manuscripts.
 
 Evaluation | Training
 ---|---
-১৬২১ সালের প্রাথমিক আধুনিক সময়ে দক্ষিণ সমুদ্র এবং আটলান্টিক মহাসাগর এর তীরে সফলভাবে গোথেনবার্গ প্রতিষ্ঠা করা হয়। ১৬২১ সালে রাজা গোয়াএস্টাবাস এডোল্ফুস গোথেনবার্গ প্রতিষ্ঠা করেন। | The town&#x27;s Royal charter was granted in 1621 by King Gustavus Adolphus of Sweden. The original town was situated where Gammelstad (Old Town) is situated today. The town had to be moved in 1649 to the current site, due to the post-glacial rebound that had made the bay too shallow for ships to enter.
+The earliest surviving fragments from codices come from Egypt, and are variously dated (always tentatively) towards the end of the 1st century or in the first half of the 2nd. This group includes the Rylands Library Papyrus P52, containing part of St John&#x27;s Gospel, and perhaps dating from between 125 and 160. | The earliest manuscript of a New Testament text is a business - card - sized fragment from the Gospel of John, Rylands Library Papyrus P52, which may be as early as the first half of the 2nd century. The first complete copies of single New Testament books appear around 200, and the earliest complete copy of the New Testament, the Codex Sinaiticus dates to the 4th century. The following table lists the earliest extant manuscript witnesses for the books of the New Testament.
 
-### test_query174 · negative_test_query174_00000 · PARTIAL
+### test_query1187 · negative_test_query1187_00003 · PARTIAL
 
-Windows 187381 / 599772 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16918 passage 10
+Windows 199498 / 1616156 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 24345 passage 3
 
-Apostasy is punishable by death under sharia
+Both describe compactness, two-sided writing and easy access, while evaluation also traces historical adoption and losses.
 
 Evaluation | Training
 ---|---
-যেহেতু ইসলামী আইনের ( শরিয়া ) ঐতিহ্যগত ব্যাখ্যা অনুসারে ধর্মত্যাগের শাস্তি হলো মৃত্যুদণ্ড এবং এটি মুসলিম সম্প্রদায়ের (উম্মাহ) মধ্যে বিবাদ ও সহিংসতা সৃষ্টির সম্ভাব্য কারণ, তাই একটি অপ্রমাণিত অথবা ধারণামূলক তাকফিরের অভিযোগ ইসলামি আইনে একটি প্রধান নিষিদ্ধ কাজ (হারাম)। একটি হাদিসে ঘোষণা করা হয়েছে যে, যে ব্যক্তি একজন মুসলিমকে কাফের ঘোষণা করবে, নিঃসন্দেহে তাদের যেকোনো একজনের প্রতি সেই কুফরি আপতিত হবে। তার কথা | tizenship in an Islamic state. &#42; Leaving Islam is a sin and a religious crime. Once any man or woman is officially classified as Muslim, because of birth or religious conversion, he or she will be subject to the death penalty if he or she becomes an apostate, that is, abandons his or her faith in Islam in order to become an atheist, agnostic or to convert to another religion. Before executing the death penalty, sharia demands that the individual be offered one chance to return to Islam. &#42; If a person has never been a Muslim,
+In Western culture, the codex gradually replaced the scroll. Between the 4th century, when the codex gained wide acceptance, and the Carolingian Renaissance in the 8th century, many works that were not converted from scroll to codex were lost. The codex improved on the scroll in several ways. It could be opened flat at any page for easier reading, pages could be written on both front and back (recto and verso), and the protection of durable covers made it more compact and easier to transport. | The codex provided considerable advantages over other book formats, primarily its compactness, sturdiness, economic use of materials by using both sides (recto and verso), and ease of reference (a codex accommodates random access, as opposed to a scroll, which uses sequential access).
 
-### test_query174 · negative_test_query174_00000 · PARTIAL
+### test_query1187 · negative_test_query1187_00003 · PARTIAL
 
-Windows 187381 / 562686 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14334 passage 1
+Windows 199498 / 1616155 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 24345 passage 2
 
-Classical Islamic law prescribes death for apostasy
+Both describe the codex replacing the scroll, while evaluation adds lost works and practical advantages and training adds chronology.
 
 Evaluation | Training
 ---|---
-যেহেতু ইসলামী আইনের ( শরিয়া ) ঐতিহ্যগত ব্যাখ্যা অনুসারে ধর্মত্যাগের শাস্তি হলো মৃত্যুদণ্ড এবং এটি মুসলিম সম্প্রদায়ের (উম্মাহ) মধ্যে বিবাদ ও সহিংসতা সৃষ্টির সম্ভাব্য কারণ, তাই একটি অপ্রমাণিত অথবা ধারণামূলক তাকফিরের অভিযোগ ইসলামি আইনে একটি প্রধান নিষিদ্ধ কাজ (হারাম)। একটি হাদিসে ঘোষণা করা হয়েছে যে, যে ব্যক্তি একজন মুসলিমকে কাফের ঘোষণা করবে, নিঃসন্দেহে তাদের যেকোনো একজনের প্রতি সেই কুফরি আপতিত হবে। তার কথা | ulturalism trend, Islam&#x27;s influence on the ability of Muslim immigrants in the West to assimilate has been criticized. In classical Islamic law, the penalty for apostasy (leaving a religion) in Islam is death. However the Koran does not stipulate that the penalty for apostasy should be death.
+In Western culture, the codex gradually replaced the scroll. Between the 4th century, when the codex gained wide acceptance, and the Carolingian Renaissance in the 8th century, many works that were not converted from scroll to codex were lost. The codex improved on the scroll in several ways. It could be opened flat at any page for easier reading, pages could be written on both front and back (recto and verso), and the protection of durable covers made it more compact and easier to transport. | The Ancient Romans developed the form from wax tablets. The gradual replacement of the scroll by the codex has been called the most important advance in book making before the invention of the printing press. The codex transformed the shape of the book itself, and offered a form that has lasted ever since. The spread of the codex is often associated with the rise of Christianity, which early on adopted the format for the Bible. First described in the 1st century of the Common Era, when the Roman poet Martial praised its convenient use, the codex achieved numerical parity with the scroll around 300 CE, and had completely replaced it throughout what was by then a Christianized Greco-Roman world by the 6th century.
 
-### test_query175 · negative_test_query175_00001 · UNCERTAIN
+### test_query1187 · negative_test_query1187_00004 · PARTIAL
 
-Windows 187398 / 1598172 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 21255 passage 2
+Windows 199499 / 410204 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2402 passage 15
 
-Range overlaps but alternate passage lacks species identity
+Both describe folding bark sheets into Mesoamerican books, while adding different material and historical details.
 
 Evaluation | Training
 ---|---
-এই প্রজাপতি ভারতের মুম্বাই, মহারাষ্ট্র, সিকিম, বিহার এছাড়া পূর্ব হিমালয়, ভারতীয় উপদ্বীপেও দেখা যায়। মায়ানমার এবং শ্রীলংকায় বরুনপাখা লক্ষ্য করা যায়। | It is a common resident of the Indian peninsula. It migrates slightly south during winter. The distribution extends from Himalayan foothills to Southern India and to eastern Indian states Arunachal Pradesh, Nagaland, Manipur, Meghalaya and Assam. The species distribution extends to Pakistan, Burma, Vietnam, Sri Lanka and Yunnan province in southern China. Its altitude ranges from plains and goes up to 1000 meters (3280 ft) P. h. hodgsonii and up to 1800 meters (5900 ft) P. h. rufula in Meghalaya.
+The codices of pre-Columbian Mesoamerica (Mexico and Central America) had a similar appearance when closed to the European codex, but were instead made with long folded strips of either fig bark (amatl) or plant fibers, often with a layer of whitewash applied before writing. New World codices were written as late as the 16th century (see Maya codices and Aztec codices). Those written before the Spanish conquests seem all to have been single long sheets folded concertina-style, sometimes written on both sides of the amatl paper. There are significant codices produced in the colonial era, with pictorial and alphabetic texts in Spanish or an indigenous language such as Nahuatl. | writing is found in several mediums, including large stone monuments such as stelae, carved directly onto architecture, carved or painted over stucco (e.g., murals), and on pottery. No Precolumbian Mesoamerican society is known to have had widespread literacy, and literacy was probably restricted to particular social classes, including scribes, painters, merchants, and the nobility. The Mesoamerican book was typically written with brush and colored inks on a paper prepared from the inner bark of the ficus amacus. The book consisted of a long strip of the prepared bark, which was folded like a screenfold to define individual pages. The pages were often covered and protected by elaborately carved book boards. Some books were composed of square pages while others were composed of rectangular pages. Arithmetic Mesoamerican arithmetic treated numbers as having both literal and symbolic value, the result of the dualistic nature that characterized Mesoamerican ideology.. As mentioned, the Mesoamerican numbering system was vigesimal (i.e., based on the number 20). In representing
 
-### test_query18 · negative_test_query18_00001 · PARTIAL
+### test_query1188 · negative_test_query1188_00003 · PARTIAL
 
-Windows 185484 / 606453 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17403 passage 14
+Windows 199508 / 392849 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 1213 passage 6
 
-Archaeology studies past cultures through material remains
+Both distinguish Yamoussoukro&#x27;s political role and Abidjan&#x27;s economic role, while adding different borders and capital history.
 
 Evaluation | Training
 ---|---
-প্রত্নতাত্ত্বিক নৃবিজ্ঞান হলো অতীতের মানুষ ও তার সমাজ সংস্কৃতি নিয়ে অনুসন্ধান ও গবেষণার ক্ষেত্র। নৃবিজ্ঞানের এই শাখায় মানুষের পূর্বসূরী ও মানব-সদৃশ প্রাণীর জীবাশ্মের নিদর্শন এবং সেইসব মানুষ ও মানব-সদৃশ প্রাণী গোষ্ঠীর জীবন যাপনে ব্যবহৃত প্রাকৃতিক ও সামাজিক বস্তুসামগ্রী গুরুত্বসহকারে পর্যালোচনা করা। এই ক্ষেত্রের উল্লেখযোগ্য দিক হলো প্রাগৈতিহাসিক সংস্কৃতির সাথে বর্তমানের সেতুবন্ধন। | Archaeology, or archeology, is the study of human activity through the recovery and analysis of material culture. The archaeological record consists of artifacts, architecture, biofacts or ecofacts, and cultural landscapes. Archaeology can be considered both a social science and a branch of the humanities. In North America, archaeology is considered a sub-field of anthropology, while in Europe archaeology is often viewed as either a discipline in its own right or a sub-field of other disciplines. Archaeologists study human prehistory and history, from the development of the first stone tools at Lomekwi in East Africa 3.3 million years ago up until recent decades. Archaeology as a field is distinct from the discipline of paleontology, the study of fossil remains. Archaeology is particularly important for learning about prehistoric societies, for whom there may be no written records to study. Prehistory includes over 99% of the human past, from the Paleolithic until the advent of literacy in societies across the world. Archaeology has various goals, which range from understanding
+১৯৮৩ সালের মার্চ মাসে রাষ্ট্রপতি হাফৌত-বোইনি ইয়ামৌসৌক্রোকে আইভরি কোস্টের রাজনৈতিক ও প্রশাসনিক রাজধানী করেন, কারণ এই শহরটি তাঁর জন্মস্থান ছিল। এর ফলে একশ বছরের মধ্যেই চারবার সেদেশের রাজধানী পরিবর্তিত হয়। আইভরি কোস্টের পূর্বের রাজধানী শহরগুলো ছিল গ্র্যান্ড-বাসম (১৮৯৩), বিঞ্জারভিলি (১৯০০) এবং আবিজান (১৯৩৩)। যদিও দেশের অর্থনৈতিক ক্রিয়াকলাপের বেশিরভাগ অংশ এখনও আবিজানে সংঘটিত হয় এবং এটি আনুষ্ঠানিকভাবে দেশের | Ivory Coast ( ) or Côte d&#x27;Ivoire ( ; ] ), officially the Republic of Côte d&#x27;Ivoire (French: &quot;République de Côte d&#x27;Ivoire&quot; ), is a country located in West Africa. Ivory Coast&#x27;s political capital is Yamoussoukro, and its economic capital and largest city is the port city of Abidjan. Its bordering countries are Guinea and Liberia in the west, Burkina Faso and Mali in the north, and Ghana in the east. The Gulf of Guinea (Atlantic Ocean) is located south of Ivory Coast.
 
-### test_query18 · negative_test_query18_00005 · PARTIAL
+### test_query1189 · negative_test_query1189_00001 · PARTIAL
 
-Windows 185488 / 1116762 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 2657 passage 14
+Windows 199517 / 752800 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 7791 passage 1
 
-Ethnographic field observation produces detailed society accounts
+Both name Sorbon and the theological college, with different founding dates and additional institutional history.
 
 Evaluation | Training
 ---|---
-বর্তমান ও নিকট অতীতের জাতিগুলির রীতিনীতি, চিন্তাভাবনা ও কাজকর্মের মধ্যে কী পার্থক্য আছে এবং কেনই বা এই পার্থক্য হয়, তা জাতিবিজ্ঞানে আলোচিত হয়। জাতিবিজ্ঞানীদের একাংশ জাতিবিবরণে আগ্রহী; একজন জাতিবিবরক কোন একটি সমাজে গিয়ে বছরখানেক বাস করেন, কথা বলেন এবং সেই সমাজের রীতিনীতি পর্যবেক্ষণ করেন। পরবর্তীতে তিনি সামাজিক দলটির একটি পূর্ণাঙ্গ জাতিগত বিবরণ প্রস্তুত করেন। আরেক ধরনের জাতিবিজ্ঞানীর নাম জাতি-ইতিহাসবিদ; | L&#x27;anthropologie s&#x27;organise autour de deux grands types de travaux étroitement liés : d&#x27;une part, les travaux d’ethnographie, qui sont des enquêtes et observations de terrain (empiriques) concernant dans les détails et de façon isolée les peuples, cultures et sociétés humaines, et dont les résultats sont le plus souvent publiés sous la forme de monographies ; et d&#x27;autre part, les travaux d’ethnologie, dans lesquels sont étudié les peuples, cultures et sociétés humaines de façon comparée et sur la base de recherches (théoriques) au sein des publications ethnographiques, et dont les résultats sont le plus souvent publiés sous forme d&#x27;essais. (WiKi) L’ethnographie est l’étape de collecte des données, l’ethnologie le stade des premières synthèses, l’anthropologie est la phase de généralisation théorique après comparaison L’anthropologie et l&#x27;ethnologie s’assignent comme tâche de penser l’autre. Nous avons 61 invités et aucun membre en ligne
+কলেজ দ্য সর্বন-এর নামকরণ করা হয়েছে ফরাসি ধর্মতত্ত্ববিদ রোবের দ্য সর্বন-এর নামানুসারে। তিনি ১২৫৭ সালে নিজ নামে কলেজটি প্রতিষ্ঠা করেন। মূলত ধর্মতত্ত্ব নিয়ে গবেষণার উদ্দেশ্যে কলেজটি স্থাপন করেন তিনি, যার মূল মন্ত্র ছিল: &quot;একটি ভাল সমাজে একত্রিতভাবে, নৈতিকভাবে এবং কায়মনোবাক্যে বসবাস করার জন্য&quot;। মধ্যযুগে প্যারিস বিশ্ববিদ্যালয়ের উল্লেখযোগ্য কলেজগুলোর মধ্যে সর্বন ছিল প্রথম দিকের। বিশ্ববিদ্যালয়টি কলেজটির | The College of Sorbonne (French: &quot;Collège de Sorbonne&quot; ) was a theological college of the University of Paris, founded in 1253 by Robert de Sorbon (1201–1274), after whom it was named. With the rest of the Paris colleges, it was suppressed during the French Revolution. It was restored in 1808 but finally closed in 1882. In recent times it came to refer to the group of academic faculties of the University of Paris, as opposed to the professional faculties of law and medicine. It is also used to refer to the main building of the University of Paris in the 5th arrondissement of Paris, which houses several faculties created when the University was divided up into thirteen autonomous universities in 1970.
 
-### test_query180 · negative_test_query180_00000 · PARTIAL
+### test_query1189 · negative_test_query1189_00001 · PARTIAL
 
-Windows 187450 / 528422 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12079 passage 0
+Windows 199517 / 1447085 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 53627 passage 9
 
-Three root afflictions ignorance attachment and aversion match
+Both describe Sorbon&#x27;s theological college and the 1257 milestone, while giving different details about the university and motto.
 
 Evaluation | Training
 ---|---
-factors, all of them agree in identifying three primary afflictions that form the basis of all other factors that inhibit our ability to see things as they really are: ignorance, attachment, and aversion.&#124;group=n}} | The three poisons (Sanskrit: triviṣa; Tibetan: dug gsum) or the three unwholesome roots (Sanskrit: akuśala-mūla; Pāli: akusala-mūla), in Buddhism, refer to the three root kleshas of Moha (delusion, confusion), Raga (greed, sensual attachment), and Dvesha (aversion, ill will). These three poisons are considered to be three afflictions or character flaws innate in a being, the root of Taṇhā (craving), and thus in part the cause of Dukkha (suffering, pain, unsatisfactoriness) and rebirths. The three poisons are symbolically drawn at the center of Buddhist Bhavachakra artwork, with cock, snake and pig, representing greed, ill will and delusion respectively. Brief description In the Buddhist teachings, the three poisons (of ignorance, attachment, and aversion) are the primary causes that keep sentient beings trapped in samsara. These three poisons are said to be the root of all of the other kleshas. The three poisons
+কলেজ দ্য সর্বন-এর নামকরণ করা হয়েছে ফরাসি ধর্মতত্ত্ববিদ রোবের দ্য সর্বন-এর নামানুসারে। তিনি ১২৫৭ সালে নিজ নামে কলেজটি প্রতিষ্ঠা করেন। মূলত ধর্মতত্ত্ব নিয়ে গবেষণার উদ্দেশ্যে কলেজটি স্থাপন করেন তিনি, যার মূল মন্ত্র ছিল: &quot;একটি ভাল সমাজে একত্রিতভাবে, নৈতিকভাবে এবং কায়মনোবাক্যে বসবাস করার জন্য&quot;। মধ্যযুগে প্যারিস বিশ্ববিদ্যালয়ের উল্লেখযোগ্য কলেজগুলোর মধ্যে সর্বন ছিল প্রথম দিকের। বিশ্ববিদ্যালয়টি কলেজটির | Officially chartered in 1200 by King Philip II of France and recognised in 1215 by Pope Innocent III, it was later often nicknamed after its theological College of Sorbonne, founded by Robert de Sorbon and chartered by King Louis IX around 1257.
 
-### test_query180 · negative_test_query180_00001 · SAME
+### test_query1189 · negative_test_query1189_00003 · PARTIAL
 
-Windows 187451 / 528424 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 12079 passage 2
+Windows 199521 / 752800 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 7791 passage 1
 
-Same tradition labels and subtle moha avidya distinction
+Both describe the suppression, restoration and closure on the same timeline, while training gives later meanings and uses.
 
 Evaluation | Training
 ---|---
-মহাযান বৌদ্ধ ধর্মে এই তিনটি ক্লেশকে একত্রে ত্রিবিষ এবং থেরবাদ বৌদ্ধ ধর্মে একে অকুশল মূল বলে উল্লেখ করা হয়েছে। মহাযান বৌদ্ধ ধর্মে অবিদ্যার একটি প্রকারভেদ হিসেবে মোহকে উল্লেখ করা হয়েছে। থেরবাদ বৌদ্ধ ধর্মে মোহ এবং অবিদ্যা সমার্থক শব্দ কিন্তু মোহ চৈতসিকের সঙ্গে সম্পর্কিত যেখানে অবিদ্যা নিদানের সঙ্গে সম্পর্কিত। | to as the three poisons (Skt. triviṣa; Tibetan: dug gsum) in the Mahayana tradition and as the three unwholesome roots (Pāli, akusala-mūla; Skt. akuśala-mūla ) in the Therevada tradition. The Sanskrit, Pali, and Tibetan terms for each of the three poisons are as follows: In the Mahayana tradition moha is identified as a subcategory of avidya. Whereas avidya is defined as a fundamental ignorance, moha is defined as delusion, confusion and incorrect beliefs. In the Theravada tradition, moha and avidya are equivalent terms, but they are used in different contexts; moha is used when referring to mental factors, and avidya is used when referring to the twelve links.
+ফরাসি বিপ্লব এর সময় কলেজটি বন্ধ হয়ে যায়। ১৮০৮ সালে নেপোলিয়ান কলেজটি খুলে দিলেও ১৮৮২ সালে তা আবার বন্ধ হয়ে যায়। ফরাসি বিপ্লবের আগ পর্যন্ত প্যারিস বিশ্ববিদ্যালয়ের আওতায় যে সকল কলেজের অস্তিত্ব ছিল তাদের মধ্যে অন্যতম একটি ছিল। মধ্যযুগের বিশ্ববিদ্যালয় সম্পর্কিত রেফারেন্স হিসেবে পরিচিত হেস্টিংস র‍্যাসডিল এর দি ইউনিভার্সিটিস অভ ইউরোপ ইন দ্যা মিডল এজেস&quot; (১৮৯৫) (মধ্যযুগে ইউরোপের বিশ্ববিদ্যালয়গুলো) এ এই | The College of Sorbonne (French: &quot;Collège de Sorbonne&quot; ) was a theological college of the University of Paris, founded in 1253 by Robert de Sorbon (1201–1274), after whom it was named. With the rest of the Paris colleges, it was suppressed during the French Revolution. It was restored in 1808 but finally closed in 1882. In recent times it came to refer to the group of academic faculties of the University of Paris, as opposed to the professional faculties of law and medicine. It is also used to refer to the main building of the University of Paris in the 5th arrondissement of Paris, which houses several faculties created when the University was divided up into thirteen autonomous universities in 1970.
 
-### test_query180 · negative_test_query180_00001 · PARTIAL
+### test_query1189 · negative_test_query1189_00005 · PARTIAL
 
-Windows 187451 / 528423 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12079 passage 1
+Windows 199524 / 410636 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train.jsonl` line 2421 passage 5
 
-Mahayana and Theravada names for three roots match
+Both cover the Nanterre closure and Sorbonne protest, while training adds disciplinary proceedings and a march call.
 
 Evaluation | Training
 ---|---
-মহাযান বৌদ্ধ ধর্মে এই তিনটি ক্লেশকে একত্রে ত্রিবিষ এবং থেরবাদ বৌদ্ধ ধর্মে একে অকুশল মূল বলে উল্লেখ করা হয়েছে। মহাযান বৌদ্ধ ধর্মে অবিদ্যার একটি প্রকারভেদ হিসেবে মোহকে উল্লেখ করা হয়েছে। থেরবাদ বৌদ্ধ ধর্মে মোহ এবং অবিদ্যা সমার্থক শব্দ কিন্তু মোহ চৈতসিকের সঙ্গে সম্পর্কিত যেখানে অবিদ্যা নিদানের সঙ্গে সম্পর্কিত। | of ignorance, attachment, and aversion) are the primary causes that keep sentient beings trapped in samsara. These three poisons are said to be the root of all of the other kleshas. The three poisons are represented in the hub of the wheel of life as a pig, a bird, and a snake (representing ignorance, attachment, and aversion, respectively). As shown in the wheel of life (Sanskrit: bhavacakra), the three poisons lead to the creation of karma, which leads to rebirth in the six realms of samsara. Opposite wholesome qualities The three wholesome mental factors that are identified as the opposites of the three poisons are: &#42; amoha (non-delusion) or prajna (wisdom) &#42; alobha (non-attachment) or dāna (generosity) &#42; adveṣa (non-hatred) or mettā (loving-kindness) Buddhist path considers these essential for liberation. Sanskrit/Pali/Tibetan terms and translations The three kleshas of ignorance, attachment and aversion are referred to as the three poisons (Skt. triviṣa; Tibetan: dug gsum) in the Mahayana tradition and as the three unwholesome roots (Pāli, akusala-mūla; Sk
+নানতেরে অবস্থিত প্যারিস বিশ্ববিদ্যালয় কর্তৃপক্ষের সাথে শিক্ষার্থীদের মাসাধিক দ্বন্দ্বের পর, বিশ্ববিদ্যালয় প্রশাসন ২ মে, ১৯৬৮ বিশ্ববিদ্যালয়টি বন্ধ করে দেয়। এই বন্ধের বিরুদ্ধে প্রতিবাদ জানানোর জন্য প্যারিসে সর্বন ক্যাম্পাসের শিক্ষার্থীরা ৩ মে একত্রিত হয়। এ সময় নানতেরের বেশকিছু শিক্ষার্থীকে বহিষ্কারের হুমকি দেয় বিশ্ববিদ্যালয় কর্তৃপক্ষ। ৬ মে ১৯৬৮, সোমবার ফ্রান্সের জাতীয় ছাত্র ইউনিয়ন, দি | t record some leaders of what was named the &quot;Movement of 22 March&quot; were called together by the disciplinary committee of the university. Events of May Student strikes Following months of conflicts between students and authorities at the Paris University at Nanterre, the administration shut down the university on May 2, 1968. Students at the Sorbonne University in Paris met on May 3 to protest against the closure and the threatened expulsion of several students at Nanterre. On Monday, 6 May, the national student union, the Union Nationale des Étudiants de France (UNEF)—still the largest student union in France today—and the union of university teachers called a march to
 
-### test_query181 · negative_test_query181_00007 · PARTIAL
+### test_query1189 · negative_test_query1189_00005 · PARTIAL
 
-Windows 187472 / 482974 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 2480 passage 12
+Windows 199528 / 410638 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2421 passage 6
 
-Prithviraj loses Second Battle of Tarain in 1192
+Both describe students returning after a false reopening report, while the two passages cover different surrounding protests.
 
 Evaluation | Training
 ---|---
-চৌহানরা ঐতিহাসিকভাবে এই অঞ্চলে একটি শক্তিশালী গোষ্ঠী ছিল যা বর্তমানে রাজস্থান নামে পরিচিত। খ্রিস্টীয় ৭ম শতাব্দী থেকে প্রায় ৪০০ বছর ধরে সম্ভারে তাদের শক্তি এই অঞ্চলের দক্ষিণ-পশ্চিমে গুহিলটদের শক্তি-ভিত্তির জন্য হুমকি ছিল, পাশাপাশি তাদের সহযোগী অগ্নিবংশী গোষ্ঠীর শক্তিও ছিল। ১১৯২ সালে তাদের নেতা পৃথ্বীরাজ চৌহান তরাইনের দ্বিতীয় যুদ্ধে পরাজিত হলে তারা একটি বিপর্যয়ের সম্মুখীন হয় কিন্তু এটি তাদের মৃত্যুর | 2nd Battle of Tarain Date 1192 Location near Thanesar Result Ghurid victory Territorial changes Mu&#x27;izz al - Din takes Bihar province Belligerents Ghurid Empire Chauhan Rajput Commanders and leaders Mu&#x27;izz al - Din Prithviraj Chauhan † Strength 120,000 300,000 (likely exaggeration) Casualties and losses Prithviraj Chauhan (executed)
+্দিৎ বেতার মাধ্যমে হরতালের আহ্বান পাঠান। সোমবার, ১৩ মে, দশ লক্ষের উপর শ্রমিক ধর্মঘট শুরু করে এবং ছাত্ররা সর্বন &quot;জনসাধারণের জন্য উন্মুক্ত&quot; বলে ঘোষণা দেয়। সরকার সর্বন পুনরায় চালু করেছে এই মিথ্যা প্রতিবেদনে বিশ্বাস করে ছাত্ররা আলোচনা বন্ধ করে ক্যাম্পাসে ফিরে যায়, কিন্তু ক্যাম্পাসে পৌঁছে বিদ্যালয় তখনও পুলিশের দ্বারা দখলকৃত রয়েছে বলে আবিষ্কার করে। | de Triomphe to demand that: # all criminal charges against arrested students be dropped, # the police leave the university, and # the authorities reopen Nanterre and Sorbonne. Negotiations broke down, and students returned to their campuses after a false report that the government had agreed to reopen them, only to discover the police still occupying the schools. The students now had a near revolutionary fervor. On Friday, 10 May, another huge crowd congregated on the Rive Gauche. When the Compagnies Républicaines
 
-### test_query183 · negative_test_query183_00004 · SAME
+### test_query1189 · negative_test_query1189_00005 · PARTIAL
 
-Windows 187491 / 1489825 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 4798 passage 2
+Windows 199526 / 410637 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2421 passage 6
 
-Identical Frazer edition and Greek text availability
+Both recount the police charge, barricades, stones, tear gas and arrests, while training adds organizing details and later demands.
 
 Evaluation | Training
 ---|---
-Pseudo-Apollodorus, The Library with an English Translation by Sir James George Frazer, F.B.A., F.R.S. in 2 Volumes, Cambridge, MA, Harvard University Press; London, William Heinemann Ltd. 1921. Online version at the Perseus Digital Library. Greek text available from the same website. | Apollodorus, The Library with an English Translation by Sir James George Frazer, F.B.A., F.R.S. in 2 Volumes, Cambridge, MA, Harvard University Press; London, William Heinemann Ltd. 1921. ISBN 0-674-99135-4. Online version at the Perseus Digital Library. Greek text available from the same website.
+উদ্দেশ্যে মিছিলে অংশ নেয়। সর্বন তখন পুলিশ দ্বারা ঘেরাওকৃত ছিল এবং মিছিলটি কাছাকাছি এলে এর উপর পুলিশ তাদের লাঠি উচিয়ে অগ্রসর হয়। এই সময় মিছিলটি ছত্রভঙ্গ হয়ে যায়, এবং কিছু লোক হাতের কাছে যা পায় তাই দিয়ে ব্যারিকেড তৈরি করা শুরু করে, অন্যরা পুলিশের দিকে পাথর ছুড়তে থাকে, এর ফলে পুলিশ কিছু সময়ের জন্য পিছু হটতে বাধ্য হয়। পুলিশ তখন কাঁদানে গ্যাস নিয়ে পুনরায় অগ্রসর হয়। শত শত ছাত্র গ্রেফতার হয়। ১০ মে | students at Nanterre. On Monday, 6 May, the national student union, the Union Nationale des Étudiants de France (UNEF)—still the largest student union in France today—and the union of university teachers called a march to protest against the police invasion of Sorbonne. More than 20,000 students, teachers and supporters marched towards the Sorbonne, still sealed off by the police, who charged, wielding their batons, as soon as the marchers approached. While the crowd dispersed, some began to create barricades out of whatever was at hand, while others threw paving stones, forcing the police to retreat for a time. The police then responded with tear gas and charged the crowd again. Hundreds more students were arrested. High school student unions spoke in support of the riots on 6 May. The next day, they joined the students, teachers and increasing numbers of young workers who gathered at the Arc de Triomphe to demand that: # all criminal charges against arrested students be dropped, # the police leave the university, and # the authorities reopen Nanterre and Sorbonne.
 
-### test_query183 · negative_test_query183_00005 · PARTIAL
+### test_query1189 · negative_test_query1189_00007 · PARTIAL
 
-Windows 187492 / 1480041 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 3530 passage 8
+Windows 199530 / 752800 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 7791 passage 1
 
-Same Greenough edition with adjacent unrelated citation fragment
+Both describe the 1970 division into thirteen universities and Sorbonne faculties, while adding different institutional history.
 
 Evaluation | Training
 ---|---
-Publius Vergilius Maro, Bucolics, Aeneid, and Georgics of Vergil. J. B. Greenough. Boston. Ginn &amp; Co. 1900. Online version at the Perseus Digital Library. | Co. 1910. Online version at the Perseus Digital Library. Publius Vergilius Maro, Bucolics, Aeneid, and Georgics. J. B. Greenough. Boston. Ginn &amp; Co. 1900. Latin text available at the Perseus Digital Library.
+১৯৭০ সালে, প্যারিস বিশ্ববিদ্যালয়কে তেরোটি বিশ্ববিদ্যালয়ে বিভক্ত করা হয়। যা একটি সার্বজনীন রেক্টরেট, প্যারিস বিশ্ববিদ্যালয়ের চ্যান্সেলর (চ্যান্সেলারি দেস ইউনিভার্সিটিস দে প্যারিস) এর দ্বারা পরিচালিত হচ্ছে। যার দফতর সর্বনে। ঐ বিশ্ববিদ্যালয়গুলোর মধ্যে থেকে তিনটি সর্বনের ঐতিহাসিক ভবনে কিছু অনুষদ বজায় রেখেছে, এবং নিজেদের নামের সাথে সর্বন যুক্ত করেছে: প্যানথীয়ন-সর্বন বিশ্ববিদ্যালয়, সর্বন নুভেল | The College of Sorbonne (French: &quot;Collège de Sorbonne&quot; ) was a theological college of the University of Paris, founded in 1253 by Robert de Sorbon (1201–1274), after whom it was named. With the rest of the Paris colleges, it was suppressed during the French Revolution. It was restored in 1808 but finally closed in 1882. In recent times it came to refer to the group of academic faculties of the University of Paris, as opposed to the professional faculties of law and medicine. It is also used to refer to the main building of the University of Paris in the 5th arrondissement of Paris, which houses several faculties created when the University was divided up into thirteen autonomous universities in 1970.
 
-### test_query183 · negative_test_query183_00006 · PARTIAL
+### test_query119 · negative_test_query119_00001 · PARTIAL
 
-Windows 187493 / 1489824 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4798 passage 1
+Windows 186774 / 410464 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2413 passage 13
 
-Same Williams Aeneid edition amid additional references
+Bharata legend constitutional name and Greek Indus designation
 
 Evaluation | Training
 ---|---
-Publius Vergilius Maro, Aeneid. Theodore C. Williams. trans. Boston. Houghton Mifflin Co. 1910. Online version at the Perseus Digital Library. | am Heinemann, Ltd. 1924. . Online version at the Perseus Digital Library. Homer, Homeri Opera in five volumes. Oxford, Oxford University Press. 1920. . Greek text available at the Perseus Digital Library. Publius Vergilius Maro, Aeneid. Theodore C. Williams. trans. Boston. Houghton Mifflin Co. 1910. Online version at the Perseus Digital Library. Publius Vergilius Maro, Bucolics, Aeneid, and Georgics. J. B. Greenough. Boston. Ginn &amp; Co. 1900. Latin text available at the Perseus Digital Library.
+পুরাণের বর্ণনা অনুযায়ী চন্দ্রবংশীয় রাজা ভরতের নামানুসারে তার সাম্রাজ্যকে ভারত এবং সেখানে বসবাসকারী মানুষদের ভারতীয় আখ্যা দেওয়া হয়েছে। এছাড়াও প্রাচীন গ্রিকরা ভারতীয়দের ইন্দাস (সিন্ধু নদী অববাহিকার অধিবাসী) নামে অভিহিত করতেন বলে কালক্রমে &quot;হিন্দু&quot; নামটি প্রচলিত হয়। যদিও পরবর্তীকালে এটি একটি বিশেষ ধর্ম সম্প্রদায়ের পরিচয় হয়ে ওঠে। কিন্তু স্বাধীনতার পর যেহেতু &quot;ভারত&quot; নামটি ভারতের সংবিধানে স্বীকৃত হয়, | ethnic society. It is also home to a diversity of wildlife in a variety of protected habitats. Etymology The name India is derived from Indus, which originates from the Old Persian word Sindhi. The latter term stems from the Sanskrit word Sindhu, which was the historical local appellation for the Indus River. The ancient Greeks referred to the Indians as Indoi (Ινδοί), which translates as &quot;The people of the Indus&quot;. The geographical term Bharat (,), which is recognised by the Constitution of India as an official name for the country, is used by many Indian languages in its variations. It is a modernisation of the historical name Bharatavarsha, which gained increasing currency from the mid-19th century onwards as a native name of India. Scholars believe it to be named after the Vedic tribe of Bharatas in the second millennium B.C.E. It is also traditionally associated with the rule of the legendary emperor Bharata. Gaṇarājya (literally, people&#x27;s State) is the Sanskrit/Hindi term for &quot;republic&quot; dating back to the ancient times. Hindustan is an ancient Persian name for
 
-### test_query183 · negative_test_query183_00007 · PARTIAL
+### test_query119 · negative_test_query119_00002 · PARTIAL
 
-Windows 187494 / 1480041 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 3530 passage 8
+Windows 186776 / 836676 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 12616 passage 14
 
-Same Greenough publication and Perseus Latin text
+Indus and Harappan periods followed by Vedic era
 
 Evaluation | Training
 ---|---
-Publius Vergilius Maro, Bucolics, Aeneid, and Georgics. J. B. Greenough. Boston. Ginn &amp; Co. 1900. Latin text available at the Perseus Digital Library. | Co. 1910. Online version at the Perseus Digital Library. Publius Vergilius Maro, Bucolics, Aeneid, and Georgics. J. B. Greenough. Boston. Ginn &amp; Co. 1900. Latin text available at the Perseus Digital Library.
+ভারতীয়দের ইতিহাস অতি প্রাচীন এবং সুদীর্ঘ। আনুমানিক খ্রিষ্টজন্মের প্রায় দশ লক্ষ বছর আগে এই মানব সভ্যতার উত্‍পত্তি হয়। কিন্তু প্রামান্য ইতিহাসের সূচনা হয় ৩৩০০ খ্রিষ্টপূর্বাব্দ থেকে ১৩০০ খ্রিষ্টপূর্বাব্দের মধ্যবর্তী সময়ে সিন্ধু সভ্যতা এবং তত্‍পরবর্তী ২৬০০ খ্রিষ্টপূর্বাব্দ থেকে ১৯০০ খ্রিষ্টপূর্বাব্দের মধ্যবর্তী সময়ে হরপ্পা সভ্যতার উন্মেষ ও প্রসারের সঙ্গে সঙ্গে। এরপর বৈদিক যুগ, লৌহ যুগ, ষোড়শ | Evidence of Anatomically modern humans in the Indian subcontinent is recorded as long as 75,000 years ago, or with earlier hominids including Homo erectus from about 500,000 years ago. The Indus Valley Civilization which spread and flourished in the northwestern part of the Indian subcontinent from c. 3200 to 1300 BCE, was the first major civilization in South Asia. A sophisticated and technologically advanced urban culture developed in the Mature Harappan period, from 2600 to 1900 BCE. This civilization collapsed at the start of the second millennium BCE and was later followed by the Iron Age Vedic Civilization, which extended over much of the Indo-Gangetic plain and which witnessed the rise of major polities known as the Mahajanapadas. In one of these kingdoms, Magadha, Mahavira and Gautama Buddha propagated their Shramanic philosophies during the fifth and sixth century BCE.
 
-### test_query184 · negative_test_query184_00006 · PARTIAL
+### test_query119 · negative_test_query119_00003 · PARTIAL
 
-Windows 187501 / 1191109 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 10682 passage 12
+Windows 186778 / 778500 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 11264 passage 1
 
-Ukrainian guided tours and relatively low radiation risk
+India&#x27;s second population rank and 1.2 billion count
 
 Evaluation | Training
 ---|---
-প্রাকৃতিক উদ্বেগ হল প্রিপিয়াত এবং তার চারপাশ ঘুরে দেখা নিরাপদ কিনা। জোন অব এলিয়েনেশন পরিদর্শন করা তুলনামূলকভাবে নিরাপদ হিসেবে বিবেচিত হয় এবং বেশকয়েকটি ইউক্রেনিয় সংস্থা এই অঞ্চলে গাইডেড ট্যুর সরবরাহ করে থাকে। শহরের মধ্যে বেশিরভাগ জায়গায়, বিকিরণের মাত্রা প্রতি ঘন্টায় 1 μSv (এক মাইক্রোসিভার্ট) এর সমপরিমাণ ডোজ অতিক্রম করে না। | Les deux évènements ont été abondamment couverts par les médias internationaux, ce qui a sans doute apaisé les craintes de ceux qui hésitaient à se rendre à Tchernobyl, estime-t-il, assurant que ces voyages ne représentent aucun danger. &quot;Une journée de séjour dans la zone équivaut à deux heures de vol au-dessus de l&#x27;Océan atlantique en terme de dose de radiation absorbée&quot;, affirme M. Khartchenko. Joel Alvaretto, un étudiant argentin, avoue lui, avoir &quot;un peu peur&quot; des radiations. On dit &quot;qu&#x27;on peut voir les effets des radiations beaucoup d&#x27;années plus tard, mais je ne sais pas&quot;, ajoute-il. &quot;La Nature plus forte que les humains&quot; En quittant Tchernobyl, tout le monde est obligé de passer des contrôles de radiation. Un grand dosimètre dans lequel on se tient debout, affiche &quot;propre&quot; pour M. Alvaretto, tout comme pour les autres membres de son groupe. Plusieurs agences de voyages ukrainiennes offrent des excursions à Tchernobyl, d&#x27;une durée d&#x27;un à sept jours, et dont le prix varient entre 25 et 650 euros. Au programme: visite de la nouvelle chape recouvrant le
+জনসংখ্যার বিচারে ভারতীয়রা পৃথিবীর দ্বিতীয় বৃহত্‍ জনগোষ্ঠী। ২০১১ সালের শেষ জনগণনা তথ্য অনুযায়ী, ভারতে ভারতীয়দের সংখ্যা ১২১ কোটিরও বেশি; যা সমগ্র বিশ্বের জনসংখ্যার এক-ষষ্ঠাংশ। সামগ্রিক বিশ্বের জনসংখ্যার নিরিখে ভারতীয়দের সংখ্যা ১৭.৫%। ভারতীয়দের জনসংখ্যা বৃদ্ধির হার যদিও ১.৪১%, যা বিশ্বে ৯৩তম। তবুও অনুমান করা হচ্ছে যে, ২০৫০ সাল নাগাদ ভারতীয়দের জনসংখ্যা প্রায় ১৬০ কোটি ছাড়িয়ে যাবে। | India is a country in South Asia. It is the seventh-largest country by area, the second-most populous country (with over 1.2 billion people), and the most populous democracy in the world.
 
-### test_query185 · negative_test_query185_00003 · PARTIAL
+### test_query119 · negative_test_query119_00007 · PARTIAL
 
-Windows 187509 / 1578974 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 17997 passage 2
+Windows 186785 / 776235 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 10946 passage 1
 
-Cizlakite quartz monzogabbro occurs in Pohorje
+Cricket most popular and several other sports overlap
 
 Evaluation | Training
 ---|---
-&#x27;কোয়ার্টজ গ্যাব্রো&#x27; বা মঞ্জোগ্যাব্রো&#x27;র উপস্থিতিও দেখা যায়, যেমন- উত্তর-পূর্ব স্লোভেনিয়ার পোহরিয়াতে (Pohorje) প্রাপ্ত সিয্‌লাকিতে (cizlakite)। এগুলো সম্ভবত সিলিকা দ্বারা অতিপৃক্ত ম্যাগমা হতে জাত। এসেক্সাইট (Essexite) দ্বারা ওইসব গ্যাব্রোকে বোঝায় যেগুলোর গঠনকারী ম্যাগমায় সিলিকা অসম্পৃক্ত অবস্থায় ছিল; ফলস্বরূপ আনুষঙ্গিক খনিজ হিসেবে কোয়ার্টজ গঠিত না হয়ে, নেফিলিন, ক্যানক্রিনাইট, সোডালাইট- এর মত ফেল্ডসপ্যাথয়েড-জাতীয় | Near the village of Cezlak lies probably the only known deposit of cizlakite (quartz monzogabbro; a green plutonic rock). The southern parts of Pohorje are known for white marble, which was quarried in Roman times.
+ভারতীয়দের খেলাধুলার মধ্যে রয়েছে ক্রিকেট, ফুটবল, ফিল্ড হকি, কাবাডি, লন টেনিস, গল্‌ফ ও দাবা। ফিল্ড হকি দেশের জাতীয় খেলা হলেও, ক্রিকেট ভারতীয়দের সর্বাপেক্ষা জনপ্রিয় খেলা। | India is home to a diverse population playing many different sports across the country. Football is a popular sport in some of the Indian states. India have won all the Kabaddi World Cups to date. Football is a popular sport in some of the Indian states. The country has won eight Olympic gold medals in field hockey. Cricket is although most famous sport in India. Kabaddi, an indigenous sport is popular in rural India. Several games originated in India including chess, snooker and other regional games. India has won medals in badminton, kabaddi, hockey and many other sports and disciplines.
 
-### test_query186 · negative_test_query186_00006 · PARTIAL
+### test_query1190 · negative_test_query1190_00000 · PARTIAL
 
-Windows 187525 / 1584661 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 18975 passage 4
+Windows 199532 / 1507827 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 7185 passage 9
 
-Abdallah al-Mahdi founded the Ismaili Fatimid Caliphate
+Both describe the lymphatic system&#x27;s components and functions, while adding different anatomical and fluid details.
 
 Evaluation | Training
 ---|---
-ক্তিত্ব যিনি বিচারের দিনের আগে পৃথিবীতে আবির্ভূত হবেন এবং পৃথিবীকে অন্যায়, অবিচার ও অত্যাচার থেকে মুক্তি দেবেন)। কারমাত এবং তার শ্যালক এর বিরোধিতা করেন এবং প্রকাশ্যে সালামিয়ীদের সাথে সম্পর্ক ছিন্ন করেন; আবদানকে হত্যা করা হলে তিনি আত্মগোপন করেন এবং পরবর্তীতে অনুতপ্ত হন। কারমাট নতুন ইমাম আবদুল্লাহ আল-মাহদি বিল্লাহ (873-934) এর একজন ধর্মপ্রচারক হয়ে ওঠেন, যিনি 909 সালে উত্তর আফ্রিকায় ফাতেমীয় খিলাফত প্রতিষ্ঠা | The Fatimids rulers were Arab in origin, starting with its founder the Isma&#x27;ili Shia Caliph Abdallah al-Mahdi Billah. The caliphate&#x27;s establishment was accomplished with Kutama Berbers from Little Kabylia, who converted to the Fatimid cause early and made up its original military forces.
+লসিকাতন্ত্র () হল মানব সংবহনতন্ত্রের সহায়ক একটি অঙ্গতন্ত্র যা প্রধানভাবে অনাক্রম্যতায় সাহায্য করে। এটি লসিকা, লসিকাবাহ ও লসিকাগ্রন্থি নিয়ে গঠিত। লসিকা ঈষৎ হরিদ্রাভ এক তরল যা রক্তবাহের মধ্যে সংযোগকারীর কাজ করে এবং এটি আন্তঃকলাকোশীয় তরল থেকে উদ্ভূত হয়। | The lymphatic system, or lymphoid system, is an organ system in vertebrates that is part of the immune system, and complementary to the circulatory system. It consists of a large network of lymphatic vessels, lymph nodes, lymphoid organs, lymphoid tissues and lymph. Lymph is a clear fluid carried by the lymphatic vessels back to the heart for re-circulation. (The Latin word for lymph, lympha, refers to the deity of fresh water, &quot;Lympha&quot;).
 
-### test_query186 · negative_test_query186_00006 · PARTIAL
+### test_query1190 · negative_test_query1190_00000 · PARTIAL
 
-Windows 187524 / 1584667 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 18975 passage 11
+Windows 199532 / 842553 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 3820 passage 0
 
-Ismaili movement centered on advent of messianic figure
+Both describe lymph originating in interstitial fluid and traveling via vessels and nodes, while training details the return veins and cleaning.
 
 Evaluation | Training
 ---|---
-899 সালে সালামিয়াহতে নেতৃত্বের পরিবর্তন আন্দোলনে বিভক্ত হয়ে পড়ে। সংখ্যালঘু ইসমাইলীরা, যাদের নেতা সালামিয়া কেন্দ্রের নিয়ন্ত্রণ নিয়েছিলেন, তারা তাদের শিক্ষা ঘোষণা করতে শুরু করেছিলেন - যে ইমাম মুহাম্মাদ মারা গেছেন, এবং সালামিয়ার নতুন নেতা (আব্দুল্লাহ আল-মাহদি বিল্লাহ) আসলে তাঁরই বংশধর। লুকিয়ে ছিলেন এবং মাহদি ছিলেন (একজন মেসিআনিক ব্যক্তিত্ব যিনি বিচারের দিনের আগে পৃথিবীতে আবির্ভূত হবেন এবং পৃথিবীকে | The Fatimid dynasty came to power as the leaders of Isma&#x27;ilism, a revolutionary Shi&#x27;a movement &quot;which was at the same time political and religious, philosophical and social&quot;, and which originally proclaimed nothing less than the arrival of an Islamic messiah. The origins of that movement, and of the dynasty itself, are obscure prior to the late ninth century.
+লসিকাতন্ত্র () হল মানব সংবহনতন্ত্রের সহায়ক একটি অঙ্গতন্ত্র যা প্রধানভাবে অনাক্রম্যতায় সাহায্য করে। এটি লসিকা, লসিকাবাহ ও লসিকাগ্রন্থি নিয়ে গঠিত। লসিকা ঈষৎ হরিদ্রাভ এক তরল যা রক্তবাহের মধ্যে সংযোগকারীর কাজ করে এবং এটি আন্তঃকলাকোশীয় তরল থেকে উদ্ভূত হয়। | Lymph is the fluid that circulates throughout the lymphatic system. The lymph is formed when the interstitial fluid (the fluid which lies in the interstices of all body tissues) is collected through lymph capillaries. It is then transported through larger lymphatic vessels to lymph nodes, where it is cleaned by lymphocytes, before emptying ultimately into the right or the left subclavian vein, where it mixes back with the blood.
 
-### test_query189 · negative_test_query189_00000 · PARTIAL
+### test_query1190 · negative_test_query1190_00000 · PARTIAL
 
-Windows 187546 / 1427306 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 45601 passage 10
+Windows 199532 / 609508 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17643 passage 11
 
-MacPaint launch bundle and graphic interoperability; price differs
+Both connect lymphatic circulation with immunity and return of interstitial fluid, while training adds filtration volumes and discovery history.
 
 Evaluation | Training
 ---|---
-ম্যাকপেইন্ট একটি বিটম্যাপ ভিত্তিক ছবি আঁকার সফটওয়্যার যা অ্যাপল কম্পিউটার দ্বারা বানানো এবং ২৪ শে জানুয়ারী, ১৯৮৪ সালে ম্যাকিনটশের আদি ব্যক্তিগত কম্পিউটার এর সাথে অবমুক্ত করা হয়। এটি ১৬৫ ইউএস ডলার আলাদা মূল্যে তারই একটি অংশ ম্যাকরাইট ওয়ার্ড প্রসেসর এর সাথে বিক্রি করা হত । ম্যাকপেইন্ট উল্লেখযোগ্য কারণ এটি গ্রাফিক তৈরী করতে পারত যা অন্যান্য অ্যাপ্লিকেশন ব্যবহার করতে পারত। মাউস এবং ক্লিপবোর্ড ও কুইকড্র | MacPaint is a raster graphics editor developed by Apple Computer and released with the original Macintosh personal computer on January 24, 1984. It was sold separately for US$195 with its word processing counterpart, MacWrite. MacPaint was notable because it could generate graphics that could be used by other applications. It taught consumers what a graphics-based system could do by using the mouse, the clipboard, and QuickDraw picture language. Pictures could be cut from MacPaint and pasted into MacWrite documents.
+লসিকাতন্ত্র () হল মানব সংবহনতন্ত্রের সহায়ক একটি অঙ্গতন্ত্র যা প্রধানভাবে অনাক্রম্যতায় সাহায্য করে। এটি লসিকা, লসিকাবাহ ও লসিকাগ্রন্থি নিয়ে গঠিত। লসিকা ঈষৎ হরিদ্রাভ এক তরল যা রক্তবাহের মধ্যে সংযোগকারীর কাজ করে এবং এটি আন্তঃকলাকোশীয় তরল থেকে উদ্ভূত হয়। | The lymphatic system is part of the circulatory system and a vital part of the immune system, comprising a network of lymphatic vessels that carry a clear fluid called lymph (from Latin, lympha meaning water ) directionally towards the heart. The lymphatic system was first described in the seventeenth century independently by Olaus Rudbeck and Thomas Bartholin. Unlike the cardiovascular system, the lymphatic system is not a closed system. The human circulatory system processes an average of 20 liters of blood per day through capillary filtration, which removes plasma while leaving the blood cells. Roughly 17 litres of the filtered plasma are reabsorbed directly into the blood vessels, while the remaining three litres remain in the interstitial fluid. One of the main functions of the lymph system is to provide an accessory return route to the blood for the surplus three litres. The other main function is that of defense in the immune system. Lymph is very similar to blood plasma: it contains lymphocytes and other white blood cells. It also contains waste products and cellular
 
-### test_query189 · negative_test_query189_00000 · PARTIAL
+### test_query1190 · negative_test_query1190_00001 · PARTIAL
 
-Windows 187547 / 1427306 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 45601 passage 10
+Windows 199533 / 1290332 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 5262 passage 8
 
-QuickDraw clipboard and MacWrite pasting explicitly overlap
+Both credit Bartholin with early lymphatic description, while evaluation names Rudbeck and training adds biography.
 
 Evaluation | Training
 ---|---
-ান্য অ্যাপ্লিকেশন ব্যবহার করতে পারত। মাউস এবং ক্লিপবোর্ড ও কুইকড্র ছবিভাষা ব্যবহার করে ছবি ম্যাকপেইন্ট থেকে কাট করে ম্যাকরাইট এর ডকুমেন্টে পেস্ট করা যেত । ছবিগুলোকে ম্যাকপেইন্ট থেকে কাট করে রেসএডিট এর মাধ্যমে যেকোন অ্যাপ্লিকেশনের রিসোর্স ফোর্ক এ পেস্ট করা যেত যা অ্যাপ্লিকেশন কে আন্তর্জাতিক করে তুলত। | MacPaint is a raster graphics editor developed by Apple Computer and released with the original Macintosh personal computer on January 24, 1984. It was sold separately for US$195 with its word processing counterpart, MacWrite. MacPaint was notable because it could generate graphics that could be used by other applications. It taught consumers what a graphics-based system could do by using the mouse, the clipboard, and QuickDraw picture language. Pictures could be cut from MacPaint and pasted into MacWrite documents.
+এটি মুক্ত সংবহনতন্ত্র পদ্ধতি মেনে চলে। বিজ্ঞানী ওলাস রুডবেক এবং থমাস বার্থোলিন লসিকাতন্ত্রকে প্রথম ব্যাখ্যা করেন (১৭শ শতক)। | Thomas Bartholin (; Latinized as Thomas Bartholinus; 20 October 1616 – 4 December 1680) was a Danish physician, mathematician, and theologian. He discovered the lymphatic system in humans and advanced the theory of refrigeration anesthesia, being the first to describe it scientifically.
 
-### test_query189 · negative_test_query189_00001 · PARTIAL
+### test_query1190 · negative_test_query1190_00002 · PARTIAL
 
-Windows 187548 / 1427300 · Qwen rank 1 · Bison SAME · `rerank_set/ctx_rrfull.jsonl` line 45601 passage 3
+Windows 199534 / 609517 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17643 passage 15
 
-Atkinson MacSketch Lisa roots, Claris and final release
+Both give the mesoderm-to-veins-to-lymph-sac sequence, while training adds anatomical details of early sacs.
 
 Evaluation | Training
 ---|---
-মূল ম্যাকপেইন্ট এর বিকাশ সাধন হয়েছিল বিল আটকিনসনের দ্বারা যিনি অ্যাপলের মূল ম্যাকিনটশের উন্নয়নকারী দলের একজন সদস্য ছিলেন । প্রথমদিকের ম্যাকপেইন্ট এর সংস্করঙুলোকে ম্যাকস্কেচ ডাকা হত যা তার নামের মূল লিসাস্কেচের নাম ধরে রেখেছিল । এটি পরে বিকাশ লাভ করে ক্লেরিস এর দ্বারা, যা অ্যাপলের সহায়ক সফটওয়্যার এবং ১৯৮৭ সালে গঠিত হয়েছিল। ম্যাকপেইন্টের সর্বশেষ সংস্করণ হচ্ছে ১৯৮৮ সালে মুক্তি পাওয়া সংস্করণ ২.০। এরপর | The original MacPaint was developed by Bill Atkinson, a member of Apple&#x27;s original Macintosh development team. Early development versions of MacPaint were called MacSketch, still retaining part of the name of its roots, LisaSketch. It was later developed by Claris, the software subsidiary of Apple which was formed in 1987. The last version of MacPaint was version 2.0, released in 1988. It was discontinued by Claris in 1998 because of diminishing sales.
+লিম্ফ্যাটিক ভেসেলগুলি লিম্ফ থলি থেকে বিকশিত হয় যা বিকাশকারী শিরা থেকে উদ্ভূত হয়, যা মেসোডার্ম থেকে উদ্ভূত হয়। | els develop from lymph sacs that arise from developing veins, which are derived from mesoderm. The first lymph sacs to appear are the paired jugular lymph sacs at the junction of the internal jugular and subclavian veins. From the jugular lymph sacs, lymphatic capillary plexuses spread to the thorax, upper limbs, neck and head. Some of the plexuses enlarge and form lymphatic vessels in their respective regions. Each jugular lymph sac retains at least one connection with its jugular vein, the left one developing into
 
-### test_query189 · negative_test_query189_00001 · PARTIAL
+### test_query1190 · negative_test_query1190_00005 · PARTIAL
 
-Windows 187549 / 1427300 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 45601 passage 3
+Windows 199537 / 609511 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 17643 passage 12
 
-Final 1988 version and 1998 discontinuation due sales
+Both describe lymphocyte development and migration, while training adds apoptosis and lymphoid organ function.
 
 Evaluation | Training
 ---|---
-টের সর্বশেষ সংস্করণ হচ্ছে ১৯৮৮ সালে মুক্তি পাওয়া সংস্করণ ২.০। এরপর ১৯৯৮ সালে একদম কম বিক্রির জন্য ক্লেরিস এটিকে বাদ দিয়ে দেন । | The original MacPaint was developed by Bill Atkinson, a member of Apple&#x27;s original Macintosh development team. Early development versions of MacPaint were called MacSketch, still retaining part of the name of its roots, LisaSketch. It was later developed by Claris, the software subsidiary of Apple which was formed in 1987. The last version of MacPaint was version 2.0, released in 1988. It was discontinued by Claris in 1998 because of diminishing sales.
+অস্থিমজ্জা টি কোশের পূর্বসূর তৈরি এবং বি কোশের-এর উৎপাদন এবং পরিপক্কতা উভয়ের জন্য দায়ী, যা ইমিউন সিস্টেমের গুরুত্বপূর্ণ কোশ। অস্থিমজ্জা থেকে, বি কোশগুলি অবিলম্বে সংবহনতন্ত্রে যোগ দেয় এবং প্যাথোজেনগুলির সন্ধানে গৌণ লিম্ফয়েড অঙ্গগুলিতে ভ্রমণ করে। অন্যদিকে, টি কোশগুলি অস্থিমজ্জা থেকে থাইমাসে ভ্রমণ করে, যেখানে তারা আরও বিকাশ করে এবং পরিপক্ক হয়। পরিপক্ক টি কোষগুলি তখন প্যাথোজেনগুলির সন্ধানে বি কোষে যোগ | rly clonal selection of lymphocyte tissues. Bone marrow is responsible for both the creation of T cells and the production and maturation of B cells. From the bone marrow, B cells immediately join the circulatory system and travel to secondary lymphoid organs in search of pathogens. T cells, on the other hand, travel from the bone marrow to the thymus, where they develop further. Mature T cells join B cells in search of pathogens. The other 95% of T cells begin a process of apoptosis (programmed cell death). The central or primary lymphoid organs generate lymphocytes from immature progenitor cells.
 
-### test_query189 · negative_test_query189_00002 · PARTIAL
+### test_query1190 · negative_test_query1190_00005 · PARTIAL
 
-Windows 187550 / 1427300 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 45601 passage 3
+Windows 199538 / 609511 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17643 passage 12
 
-Original developer Atkinson from Macintosh development team
+Both describe mature T cells joining B cells and other T cells undergoing apoptosis, while training adds earlier cell development.
 
 Evaluation | Training
 ---|---
-ম্যাকপেইন্ট লিখেন বিল আটকিনসন, যিনি অ্যাপলের মূল ম্যাকিনটশের উন্নয়নকারী দলের একজন সদস্য ছিলেন । মূল ম্যাকপেইন্ট পাসক্যাল কম্পিউটার কোডের ৫৮০৪ লাইন দ্বারা গঠিত হয়েছিল এবং সমৃদ্ধ হয়েছিল ৬৮০০০ অ্যাসেম্বলী ল্যাঙ্গুয়েজ এর ২৭৩৮ লাইন দ্বারা । ম্যাকপেইন্ট এর ইউজার ইন্টারফেসের নকশা করেন সুসান কেয়ার যিনিও অ্যাপলের ম্যাকিনটশের দলের একজন সদস্য ছিলেন । কেয়ার ম্যাকপেইন্ট মুক্তির আগের এর বেটা পরীক্ষাও করেন । | The original MacPaint was developed by Bill Atkinson, a member of Apple&#x27;s original Macintosh development team. Early development versions of MacPaint were called MacSketch, still retaining part of the name of its roots, LisaSketch. It was later developed by Claris, the software subsidiary of Apple which was formed in 1987. The last version of MacPaint was version 2.0, released in 1988. It was discontinued by Claris in 1998 because of diminishing sales.
+পক্ক হয়। পরিপক্ক টি কোষগুলি তখন প্যাথোজেনগুলির সন্ধানে বি কোষে যোগ দেয়। অন্যান্য ৯৫% টি কোষগুলি অ্যাপোপটোসিস-এর একটি প্রক্রিয়া শুরু করে,যা প্রোগ্রাম করা কোষের মৃত্যুর একটি রূপ। | rly clonal selection of lymphocyte tissues. Bone marrow is responsible for both the creation of T cells and the production and maturation of B cells. From the bone marrow, B cells immediately join the circulatory system and travel to secondary lymphoid organs in search of pathogens. T cells, on the other hand, travel from the bone marrow to the thymus, where they develop further. Mature T cells join B cells in search of pathogens. The other 95% of T cells begin a process of apoptosis (programmed cell death). The central or primary lymphoid organs generate lymphocytes from immature progenitor cells.
 
-### test_query189 · negative_test_query189_00003 · PARTIAL
+### test_query1190 · negative_test_query1190_00005 · PARTIAL
 
-Windows 187552 / 1427303 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 45601 passage 6
+Windows 199537 / 1581290 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 18409 passage 11
 
-MacPaint single fixed document and palette contrasted with peers
+Both describe marrow-derived T cells maturing in the thymus, while evaluation discusses B cells and training adds T-cell differentiation.
 
 Evaluation | Training
 ---|---
-ম্যাকপয়েন্ট হয় । মূল ম্যাকপয়েন্ট প্রোগ্রাম করা হয়েছিল সিঙ্গেল ডকুমেন্ট ইন্টারফেস হিসেবে। প্যালেটের অবস্থান ও আকার ডকুমেন্ট উইন্ডোর মত অপরিবর্তনযোগ্য ছিল। এটি তখনকার অন্যান্য ম্যাকিনটশ সফটওয়্যার থেকে আলাদা ছিল, যাতে ব্যবহারকারীরা উইন্ডো নাড়াচাড়া বা আকার ছোটবড় করতে পারত। | MacPaint uses two offscreen memory buffers to avoid flicker when dragging shapes or images across the screen. One of these buffers contained the existing pixels of a document, and the other contained the pixels of its previous state. The second buffer was used as the basis of the software&#x27;s undo feature. In April 1983, the software&#x27;s name was changed from MacSketch to MacPaint. The original MacPaint was programmed as a single-document interface. The palette positions and sizes were unalterable, as was the document window. This differed from other Macintosh software at the time, which allowed users to move windows and resize them.
+অস্থিমজ্জা টি কোশের পূর্বসূর তৈরি এবং বি কোশের-এর উৎপাদন এবং পরিপক্কতা উভয়ের জন্য দায়ী, যা ইমিউন সিস্টেমের গুরুত্বপূর্ণ কোশ। অস্থিমজ্জা থেকে, বি কোশগুলি অবিলম্বে সংবহনতন্ত্রে যোগ দেয় এবং প্যাথোজেনগুলির সন্ধানে গৌণ লিম্ফয়েড অঙ্গগুলিতে ভ্রমণ করে। অন্যদিকে, টি কোশগুলি অস্থিমজ্জা থেকে থাইমাসে ভ্রমণ করে, যেখানে তারা আরও বিকাশ করে এবং পরিপক্ক হয়। পরিপক্ক টি কোষগুলি তখন প্যাথোজেনগুলির সন্ধানে বি কোষে যোগ | T cells are born from hematopoietic stem cells, found in the bone marrow. Developing T cells then migrate to the thymus gland to develop (or mature). T cells derive their name from the thymus. After migration to the thymus, the precursor cells mature into several distinct types of T cells. T cell differentiation also continues after they have left the thymus. Groups of specific, differentiated T cell subtypes have a variety of important functions in controlling and shaping the immune response.
 
-### test_query189 · negative_test_query189_00004 · PARTIAL
+### test_query1190 · negative_test_query1190_00006 · PARTIAL
 
-Windows 187553 / 1427306 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 45601 passage 10
+Windows 199539 / 609492 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17643 passage 3
 
-Apple releases MacPaint and MacWrite with Macintosh January 1984
+Both describe thymic growth and regression, while evaluation adds location and fatty replacement and training adds cellular function.
 
 Evaluation | Training
 ---|---
-ম্যাকিনটশ ১২৮কে এর পূর্বঘোষণা অনুযায়ী ১৯৮৩ সালের ডিসেম্বরে ১৮ পাতার ছোট পুস্তিকায় ম্যাকপয়েন্ট সর্বপ্রথম প্রচার করা হয় । ১৯৮৪ সালের ২৪শে জানুয়ারী দুইটি অ্যাপ্লিকেশনের সাথে ম্যাকিনটশ অবমুক্ত করা হয়ঃ ম্যাকপেইন্ট এবং ম্যাকরাইটার। এই জন্য, ১৯৮৪ সালের নভেম্বরে নিউজউইক এর নির্বাচন পরবর্তী বিশেষ সংস্করণে অ্যাপল ২.৫ মিলিয়ন ইউএস ডলার পাঠায় তাদের ৩৯ টি বিজ্ঞাপন পাতার সব কিনে নেয়ার জন্য। নিউজউইক তাদের অনেক | MacPaint is a raster graphics editor developed by Apple Computer and released with the original Macintosh personal computer on January 24, 1984. It was sold separately for US$195 with its word processing counterpart, MacWrite. MacPaint was notable because it could generate graphics that could be used by other applications. It taught consumers what a graphics-based system could do by using the mouse, the clipboard, and QuickDraw picture language. Pictures could be cut from MacPaint and pasted into MacWrite documents.
+জন্মের পর থেকে অ্যান্টিজেন উদ্দীপনার প্রতিক্রিয়ায় থাইমাস আকারে বৃদ্ধি পায়। এটি নবজাতক এবং প্রাক-বয়ঃসন্ধিকালের সময়কালে সবচেয়ে বেশি সক্রিয়। থাইমাস ঘাড়ের নীচে এবং বুকের উঁচুতে অবস্থিত। বয়ঃসন্ধিকালে, কিশোর বয়সে, থাইমাস অ্যাট্রোফি এবং রিগ্রেস করতে শুরু করে, অ্যাডিপোজ টিস্যু বেশিরভাগ থাইমিক স্ট্রোমাকে প্রতিস্থাপন করে। যাইহোক, অবশিষ্ট টি কোশ লিম্ফোপয়েসিস প্রাপ্তবয়স্কদের জীবন জুড়ে চলতে থাকে, যা | that result in inflammation. It achieves this by importing the lymphocytes from blood and lymph.) Lymphoid tissue Thymus The thymus is a primary lymphoid organ and the site of maturation for T cells, the lymphocytes of the adaptive immune system. The thymus increases in size from birth in response to postnatal antigen stimulation, then to puberty and regresses thereafter. The loss or lack of the thymus results in severe immunodeficiency and subsequent high susceptibility to infection. In most species, the thymus consists of lobules divided by septa which are made up of epithelium and is therefore an epithelial organ. T cells mature from thymocytes, proliferate and undergo selection process in the thymic cortex before entering the medulla to interact with epithelial cells. Spleen The main functions of the spleen are: # to produce immune response against blood-borne antigens # to remove particulate matter and aged blood cells, mainly erythrocytes # to produce blood cells during fetal life The spleen synthesizes antibodies in its white pulp and removes antibody-coated
 
-### test_query189 · negative_test_query189_00005 · PARTIAL
+### test_query1190 · negative_test_query1190_00006 · PARTIAL
 
-Windows 187556 / 1427305 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 45601 passage 9
+Windows 199540 / 609492 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17643 passage 3
 
-Claris release date, nine documents and resize limit match
+Both describe T-cell maturation, immunodeficiency and thymic lobules, while training adds growth and spleen information.
 
 Evaluation | Training
 ---|---
-ম্যাকপয়েন্ট ২.০ ১৯৮৮ সালের ১১ই জানুয়ারি ক্লেরিসের দ্বারা অবমুক্ত হয় । এটি সফটওয়্যার এ অনেক উন্নতি যুক্ত করে যার মধ্যে আছে একই সাথে নয়টা ডকুমেন্ট খোলা এবং ব্যবহার করতে পারা । মূল ম্যাকপয়েন্ট সিঙ্গেল ডকুমেন্ট অ্যাপ্লিকেশন হিসেবে চালানো হত এবং নড়াচড়ার অযোগ্য একটা উইন্ডো ছিল। ম্যাকপয়েন্ট ২.০ এই সীমাবদ্ধতা দূর করে দেয়, চালু করে একটি সম্পূর্ণ কার্যকরী ডকুমেন্ট উইন্ডো যাকে ৮x১০” পর্যন্ত আকারে পরিবর্তন করা | MacPaint 2.0 was released on January 11, 1988, by Claris. It added many improvements to the software, including the capability to open and use up to nine documents simultaneously. The original MacPaint operated as a single-document application with an immovable window. MacPaint 2.0 eliminated this limitation, introducing a fully functioning document window, which could be sized up to 8 x 10&quot;. Several other features were introduced, such as a Zoom tool, MagicEraser tool for undo actions and stationary documents. MacPaint 2.0 was developed by David Ramsey, a developer at Claris. MacPaint 2.0 was sold for US$125, with a US$25 upgrade available for existing users of MacPaint. Claris discontinued technical support for the original MacPaint in 1989. Claris stopped selling MacPaint in early 1998 because of diminishing sales. There has been an unofficial update called MacPaint X which is 3.0 beta, mainly for people who wished to be able to use the program.
+িষ্ট টি কোশ লিম্ফোপয়েসিস প্রাপ্তবয়স্কদের জীবন জুড়ে চলতে থাকে, যা কিছু ইমিউন প্রতিক্রিয়া প্রদান করে। থাইমাস হল যেখানে টি লিম্ফোসাইটগুলি পরিপক্ক হয় এবং ইমিউনো সক্ষম হয়ে ওঠে। থাইমাসের ক্ষতি বা অভাবের ফলে গুরুতর ইমিউনোডেফিসিয়েন্সি এবং পরবর্তীকালে সংক্রমণের জন্য উচ্চ সংবেদনশীলতা দেখা দেয়। বেশিরভাগ প্রজাতির মধ্যে, থাইমাস সেপ্টা দ্বারা বিভক্ত লোবিউলগুলি নিয়ে গঠিত যা এপিথেলিয়াম দ্বারা গঠিত যা | that result in inflammation. It achieves this by importing the lymphocytes from blood and lymph.) Lymphoid tissue Thymus The thymus is a primary lymphoid organ and the site of maturation for T cells, the lymphocytes of the adaptive immune system. The thymus increases in size from birth in response to postnatal antigen stimulation, then to puberty and regresses thereafter. The loss or lack of the thymus results in severe immunodeficiency and subsequent high susceptibility to infection. In most species, the thymus consists of lobules divided by septa which are made up of epithelium and is therefore an epithelial organ. T cells mature from thymocytes, proliferate and undergo selection process in the thymic cortex before entering the medulla to interact with epithelial cells. Spleen The main functions of the spleen are: # to produce immune response against blood-borne antigens # to remove particulate matter and aged blood cells, mainly erythrocytes # to produce blood cells during fetal life The spleen synthesizes antibodies in its white pulp and removes antibody-coated
 
-### test_query189 · negative_test_query189_00005 · PARTIAL
+### test_query1190 · negative_test_query1190_00006 · PARTIAL
 
-Windows 187557 / 1427305 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 45601 passage 9
+Windows 199541 / 609492 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17643 passage 3
 
-Resize tools Ramsey and pricing match
+Both describe thymic lobules, cortical selection and medullary migration, while training covers additional organ functions.
 
 Evaluation | Training
 ---|---
-ূর্ণ কার্যকরী ডকুমেন্ট উইন্ডো যাকে ৮x১০” পর্যন্ত আকারে পরিবর্তন করা যেত । জুম টুল, ম্যাজিক ইরেজার এর মত অনেক সুবিধা যুক্ত করা হয় আন-ডু’র কাজ এবং স্থির ডকুমেন্টের জন্য । ম্যাকপয়েন্ট ২.০ বিকাশ লাভ করে ডেভিড রামসে দ্বারা যিনি ক্লেরিসের একজন উন্নয়নকারী ছিলেন । ম্যাকপয়েন্ট ২.০, ১২৫ ইউএস ডলার এ বিক্রি করা হয়েছিল, আর যারা ম্যাকপয়েন্টের ব্যবহারকারী ছিল তাদের জন্য ২৫ ইউএস ডলার লাগত হালনাগাদ করতে । ১৯৮৯ সালে ক্লেরিস | MacPaint 2.0 was released on January 11, 1988, by Claris. It added many improvements to the software, including the capability to open and use up to nine documents simultaneously. The original MacPaint operated as a single-document application with an immovable window. MacPaint 2.0 eliminated this limitation, introducing a fully functioning document window, which could be sized up to 8 x 10&quot;. Several other features were introduced, such as a Zoom tool, MagicEraser tool for undo actions and stationary documents. MacPaint 2.0 was developed by David Ramsey, a developer at Claris. MacPaint 2.0 was sold for US$125, with a US$25 upgrade available for existing users of MacPaint. Claris discontinued technical support for the original MacPaint in 1989. Claris stopped selling MacPaint in early 1998 because of diminishing sales. There has been an unofficial update called MacPaint X which is 3.0 beta, mainly for people who wished to be able to use the program.
+া দ্বারা বিভক্ত লোবিউলগুলি নিয়ে গঠিত যা এপিথেলিয়াম দ্বারা গঠিত যা প্রায়শই একটি এপিথেলিয়াল অঙ্গ হিসাবে বিবেচিত হয়। টি কোষগুলি থাইমোসাইট থেকে পরিপক্ক হয়, প্রসারিত হয় এবং এপিথেলিয়াল কোষের সাথে যোগাযোগ করার জন্য মেডুলায় প্রবেশ করার আগে থাইমিক কর্টেক্সে একটি নির্বাচন প্রক্রিয়ার মধ্য দিয়ে যায়। | that result in inflammation. It achieves this by importing the lymphocytes from blood and lymph.) Lymphoid tissue Thymus The thymus is a primary lymphoid organ and the site of maturation for T cells, the lymphocytes of the adaptive immune system. The thymus increases in size from birth in response to postnatal antigen stimulation, then to puberty and regresses thereafter. The loss or lack of the thymus results in severe immunodeficiency and subsequent high susceptibility to infection. In most species, the thymus consists of lobules divided by septa which are made up of epithelium and is therefore an epithelial organ. T cells mature from thymocytes, proliferate and undergo selection process in the thymic cortex before entering the medulla to interact with epithelial cells. Spleen The main functions of the spleen are: # to produce immune response against blood-borne antigens # to remove particulate matter and aged blood cells, mainly erythrocytes # to produce blood cells during fetal life The spleen synthesizes antibodies in its white pulp and removes antibody-coated
 
-### test_query189 · negative_test_query189_00005 · PARTIAL
+### test_query1190 · negative_test_query1190_00007 · PARTIAL
 
-Windows 187558 / 1427305 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 45601 passage 9
+Windows 199542 / 609490 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17643 passage 2
 
-Upgrade price, support and sales end dates match
+Both describe antigen-driven adaptive responses in lymph nodes and spleen, while training details activation, expansion and circulation.
 
 Evaluation | Training
 ---|---
-ী ছিল তাদের জন্য ২৫ ইউএস ডলার লাগত হালনাগাদ করতে । ১৯৮৯ সালে ক্লেরিস মূল ম্যাকপয়েন্টের জন্য প্রযুক্তিগত সহায়তা বন্ধ করে দেন । ১৯৯৮ সালে হ্রাসকৃত বিক্রির জন্য ক্লেরিস ম্যাকপয়েন্টের বিক্রি বন্ধ করে দেন । একটা বেসরকারী বার্তায় ম্যাকপয়েন্ট X যা ৩.০ বেটা সংস্করণের কথা বলা হয় তাদের জন্য যারা এই প্রোগ্রাম ব্যবহার করার ইচ্ছা পোষণ করেছিল। | MacPaint 2.0 was released on January 11, 1988, by Claris. It added many improvements to the software, including the capability to open and use up to nine documents simultaneously. The original MacPaint operated as a single-document application with an immovable window. MacPaint 2.0 eliminated this limitation, introducing a fully functioning document window, which could be sized up to 8 x 10&quot;. Several other features were introduced, such as a Zoom tool, MagicEraser tool for undo actions and stationary documents. MacPaint 2.0 was developed by David Ramsey, a developer at Claris. MacPaint 2.0 was sold for US$125, with a US$25 upgrade available for existing users of MacPaint. Claris discontinued technical support for the original MacPaint in 1989. Claris stopped selling MacPaint in early 1998 because of diminishing sales. There has been an unofficial update called MacPaint X which is 3.0 beta, mainly for people who wished to be able to use the program.
+এখানে গৌণ লিম্ফোসাইট পরিপক্ক হয়ে থাকে। যেমন– প্লীহা ও লসিকাগ্রন্থি। এইসব অংশে অর্জিত অনাক্রম্যতার উৎকৃষ্টতা বৃদ্ধি করা হয়। অ্যান্টিজেন প্রভাবিত লিম্ফোসাইটের বিকাশে সাহায্য করে। | develop further. Mature T cells join B cells in search of pathogens. The other 95% of T cells begin a process of apoptosis (programmed cell death). The central or primary lymphoid organs generate lymphocytes from immature progenitor cells. Secondary or peripheral lymphoid organs, which include lymph nodes and the spleen, maintain mature naive lymphocytes and initiate an adaptive immune response. The peripheral lymphoid organs are the sites of lymphocyte activation by antigens. Activation leads to clonal expansion and affinity maturation. Mature lymphocytes recirculate between the blood and the peripheral lymphoid organs until they encounter their specific antigen. Secondary lymphoid tissue provides the environment for the foreign or altered native molecules (antigens) to interact with the lymphocytes. It is exemplified by the lymph nodes, and the lymphoid follicles in tonsils, Peyer&#x27;s patches, spleen, adenoids, skin, etc. that are associated with the mucosa-associated lymphoid tissue (MALT). In the gastrointestinal wall the appendix has mucosa resembling that of the colon, but
 
-### test_query190 · negative_test_query190_00003 · PARTIAL
+### test_query1191 · negative_test_query1191_00000 · PARTIAL
 
-Windows 187566 / 1201091 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 1208 passage 8
+Windows 199543 / 1477599 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 3223 passage 4
 
-Abaqa&#x27;s Syrian attempt fails at Second Homs
+Both mention childhood music and piano and guitar, while evaluation adds composition and a voice-changing injury.
 
 Evaluation | Training
 ---|---
-দামেস্কের গভর্নর সুঙ্গুর কালাউনের ক্ষমতায় আরোহণের সাথে একমত হননি এবং নিজেকে সুলতান ঘোষণা করেছিলেন। সুঙ্গুরের নেতৃত্বের দাবি অবশ্য ১২৮০ সালে প্রত্যাহার করা হয়েছিল, যখন কালাউন তাকে যুদ্ধে পরাজিত করেছিল। ১২৮১ সালে ইলখানাতের প্রধান আবাকা খান সিরিয়া আক্রমণ করলে সুবিধার জন্য কালাউন এবং সুঙ্গুরের মধ্যে পুনর্মিলন ঘটে। কালাউন এবং সুঙ্গুর একসাথে কাজ করে, হিমসের দ্বিতীয় যুদ্ধে সফলভাবে আবাকার আক্রমণ প্রতিহত | Abaqa Khan (1234–1282, , &quot;paternal uncle&quot;, also transliterated Abaġa), was the second Mongol ruler (&quot;Ilkhan&quot;) of the Ilkhanate. The son of Hulagu Khan and Lady Yesünčin. He was the grandson of Tolui and reigned from 1265 to 1282 and was succeeded by his brother Tekuder. Much of Abaqa&#x27;s reign was consumed with civil wars in the Mongol Empire, such as those between the Ilkhanate and the northern khanate of the Golden Horde. Abaqa also engaged in unsuccessful attempts at military invasion of Syria, including the Second Battle of Homs.
+তার পিতা-মাতার প্রভাবের কারণে শৈশব থেকেই সংগীতের সাথে জড়িয়ে ছিল। সে গীটার এবং পিয়ানো নিয়ে ইংরেজিতে গান লেখা এবং সুর করা শুরু করে। পনের বছর বয়সে দূর্ভাগ্যবশত একটি দূর্ঘটনার ফলে সে তার কণ্ঠ হারায়। এরপরও সে সুস্থ হয়ে উঠে, এবং স্বাতন্ত্র্যসূচক এই মৃদু কণ্ঠ লাভ করে। | Sutherland showed an early interest in music. His mother said that he &quot;could hum a recognizable tune before he could talk.&quot; He also took piano lessons. As a teenager, he gathered with peers at a neighbor&#x27;s kitchen table, where he played guitar to accompany their singing.
 
-### test_query190 · negative_test_query190_00003 · PARTIAL
+### test_query1195 · negative_test_query1195_00006 · PARTIAL
 
-Windows 187566 / 1543331 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 12380 passage 0
+Windows 199596 / 1527784 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 10068 passage 11
 
-Abaqa attacks Mamluk Syria at Homs 1281
+Both describe diffuse underside markings and dark body parts, while giving different details on spots and coloration.
 
 Evaluation | Training
 ---|---
-দামেস্কের গভর্নর সুঙ্গুর কালাউনের ক্ষমতায় আরোহণের সাথে একমত হননি এবং নিজেকে সুলতান ঘোষণা করেছিলেন। সুঙ্গুরের নেতৃত্বের দাবি অবশ্য ১২৮০ সালে প্রত্যাহার করা হয়েছিল, যখন কালাউন তাকে যুদ্ধে পরাজিত করেছিল। ১২৮১ সালে ইলখানাতের প্রধান আবাকা খান সিরিয়া আক্রমণ করলে সুবিধার জন্য কালাউন এবং সুঙ্গুরের মধ্যে পুনর্মিলন ঘটে। কালাউন এবং সুঙ্গুর একসাথে কাজ করে, হিমসের দ্বিতীয় যুদ্ধে সফলভাবে আবাকার আক্রমণ প্রতিহত | The Second Battle of Homs was fought in western Syria on 29 October 1281, between the armies of the Mamluk dynasty of Egypt and the Ilkhanate, a division of the Mongol Empire centered on Iran. The battle was part of Abaqa Khan&#x27;s attempt at taking Syria from the Egyptians.
+ডানার নিম্নতল এর উপরিতলেই অনুরূপ, তবে মূল রঙ ফিকে, ধূসর এবং অস্পষ্ট, দাগ-ছোপগুলি উপরিতলের দাগ ছোপ অপেক্ষা অধিক চওড়া , তবে কম স্পষ্টভাবে প্রতীয়মান। সামনের ডানার এপিকাল অঞ্চলে ছোট সাদাটে আঁশ পাউডার এর মত ছড়ানো ছেটানো থাকায় এই অংশটি অস্পষ্ট অথবা আবছা, শুংগ, মাথা, থোরাক্স এবং উদর অনেকটা পুরুষ নমুনারই মত কিন্তু অধিকতর কালো। | s of more rounded smaller spots. Underside: forewing pale fuliginous black; white markings as on the upperside, but larger, more diffuse. Hindwing: ground colour ochraceous; white markings as on the upperside, but interspaces 1 a and 1 strongly tinged with ochraceous; discal and postdiscal series of six, not four, spots each; veins chestnut-brown. Antennae, head, thorax posteriorly and abdomen black; pronotum and mesonotum anteriorly and on the sides with crimson pubescence; beneath, antennae, head, thorax and abdomen black.
 
-### test_query191 · negative_test_query191_00004 · PARTIAL
+### test_query1197 · negative_test_query1197_00000 · PARTIAL
 
-Windows 187587 / 1417818 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 42025 passage 2
+Windows 199621 / 764190 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9283 passage 8
 
-Pomerania was Prussian province until 1945
+Both give Malmö&#x27;s Scania and Sweden rankings and population scale, while differing on the Scandinavian rank and extra population detail.
 
 Evaluation | Training
 ---|---
-োমারানিয়া প্রুশিয়ার একটি প্রদেশে পরিণত হয়। ১৯৪৫ সাল পর্যন্ত এটি পোমারানিয়ার প্রদেশ হিসেবে ছিল। | The Province of Pomerania (; ) was a province of Prussia from 1815 to 1945. Pomerania was established as a province of the Kingdom of Prussia in 1815, an expansion of the older Brandenburg-Prussia province of Pomerania, and then became part of the German Empire in 1871. From 1918, Pomerania was a province of the Free State of Prussia until it was dissolved in 1945 following World War II, and its territory divided between Poland and Allied-occupied Germany. The city of Stettin (present-day Szczecin, Poland) was the provincial capital.
+মালমো ( ইংরেজিঃ Malmö ; ; ) স্কেনের সুইডিশ কাউন্টি (ল্যান) এর বৃহত্তম শহর। এটি স্টকহোম এবং গোথেনবার্গের পরে সুইডেনের তৃতীয় বৃহত্তম শহর এবং স্ক্যান্ডিনেভিয়ার ষষ্ঠ বৃহত্তম শহর, যার জনসংখ্যা ৩১৬,৫৮৮ (২০১৮ সালে পৌরসভা মোট ৩৩৮,২৩০) রয়েছে। | Malmö ( ; ] ; Danish: &quot;Malmø&quot; ) is the capital and largest city of the Swedish county of Scania. Malmö is the third largest city in Sweden, after Stockholm and Gothenburg, and the fifth largest city in Scandinavia, with a population of above 300,000. The Malmö Metropolitan Region is home to 700,000 people, and the Øresund Region, which includes Malmö, is home to 3.9 million people.
 
-### test_query191 · negative_test_query191_00004 · PARTIAL
+### test_query1197 · negative_test_query1197_00000 · PARTIAL
 
-Windows 187586 / 1456645 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 730 passage 1
+Windows 199621 / 933790 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 834 passage 9
 
-Duchy origins and Prussian rule through 1945
+Both give Malmö&#x27;s rank in Scania and Sweden, while training supplies provincial history and gives a different Scandinavian rank.
 
 Evaluation | Training
 ---|---
-ভোপোমান ছিল প্রুশিয়া সাম্রাজ্যের পোমারানিয়া প্রদেশের পশ্চিম অংশ। এর পূর্ব অঞ্চল দ্বিতীয় বিশ্বযুদ্ধের পরে পোল্যান্ডের অংশ হয়। মধ্যযুগে পোমারানিয়া ডাচির অন্তর্গত এই ভোপোমান অঞ্চল পোমারানীয় ডিউক শাসন করতো। ওয়েস্টফালিয়া শান্তিচুক্তির পরে ১৬৪৮ থেকে ১৮১৫ পর্যন্ত পোমারানিয়া সুইডিশ সাম্রাজ্যের অধীনে ছিল। এরপরে ১৮১৫ সালে পোমারানিয়া প্রুশিয়ার একটি প্রদেশে পরিণত হয়। ১৯৪৫ সাল পর্যন্ত এটি | Before 1648 the area was part of Duchy of Pomerania and in 1648–1945 part of Prussia and Germany. For the history of the region, see History of Pomerania.
+মালমো ( ইংরেজিঃ Malmö ; ; ) স্কেনের সুইডিশ কাউন্টি (ল্যান) এর বৃহত্তম শহর। এটি স্টকহোম এবং গোথেনবার্গের পরে সুইডেনের তৃতীয় বৃহত্তম শহর এবং স্ক্যান্ডিনেভিয়ার ষষ্ঠ বৃহত্তম শহর, যার জনসংখ্যা ৩১৬,৫৮৮ (২০১৮ সালে পৌরসভা মোট ৩৩৮,২৩০) রয়েছে। | Scania ( ), also known by its native name of Skåne (, ), is the southernmost of the historical provinces () of Sweden. Located in the south tip of the geographical region of Götaland, the province is roughly conterminous with Skåne County, created in 1997. Like the other former provinces of Sweden, Scania still features in colloquial speech and in cultural references, and can therefore not be regarded as an archaic concept. Within Scania there are 33 municipalities that are autonomous within the Skåne Regional Council. Scania&#x27;s largest city, Malmö, is the third-largest city in Sweden, as well as the fifth-largest in Scandinavia.
 
-### test_query191 · negative_test_query191_00004 · DIFFERENT
+### test_query1197 · negative_test_query1197_00007 · PARTIAL
 
-Windows 187587 / 1456645 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 730 passage 1
+Windows 199630 / 1427131 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 45519 passage 8
 
-Distinct territorial period without province establishment
+Both trace E6 along western Sweden and through Norway to Kirkenes, while adding different route details.
 
 Evaluation | Training
 ---|---
-োমারানিয়া প্রুশিয়ার একটি প্রদেশে পরিণত হয়। ১৯৪৫ সাল পর্যন্ত এটি পোমারানিয়ার প্রদেশ হিসেবে ছিল। | Before 1648 the area was part of Duchy of Pomerania and in 1648–1945 part of Prussia and Germany. For the history of the region, see History of Pomerania.
+মোটরওয়ে সিস্টেমটি ইরসুন্ড ব্রিজের সাথে সংযুক্ত করা হয়েছে; ইউরোপীয় রুট E20 সেতুর উপর দিয়ে যায় এবং তারপরে, ইউরোপীয় রুটের সাথে E6 একসাথে সুইডেনের পশ্চিম উপকূলটি মালমো-হেলসিংবার্গ থেকে গোথেনবার্গের অনুসরণ করে। E6 পশ্চিম উপকূল বরাবর এবং নরওয়ে হয়ে বেরেন্টস সমুদ্রের নরওয়ের শহর কিরকনেস পর্যন্ত আরও উত্তর দিকে যায়। জেনকোপিং – স্টকহোম (E4) এর ইউরোপীয় রুট হেলসিংবুর্গ থেকে শুরু হয়। ভক্সজি – কালমার, | European route E6 (, , or simply E6) is the main north-south thoroughfare through Norway as well as the west coast of Sweden. It is long and runs from the southern tip of Sweden at Trelleborg, into Norway and through almost all of the country north to the Arctic Circle and Nordkapp. The route ends in Kirkenes close to the Russian border.
 
-### test_query191 · negative_test_query191_00004 · PARTIAL
+### test_query1198 · negative_test_query1198_00000 · PARTIAL
 
-Windows 187586 / 1417818 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 42025 passage 2
+Windows 199632 / 475287 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5847 passage 13
 
-Prussian province established 1815 divided after 1945
+Both connect Eucharistic wine to the Last Supper and mention alternatives, while training adds denominational context and another tradition.
 
 Evaluation | Training
 ---|---
-ভোপোমান ছিল প্রুশিয়া সাম্রাজ্যের পোমারানিয়া প্রদেশের পশ্চিম অংশ। এর পূর্ব অঞ্চল দ্বিতীয় বিশ্বযুদ্ধের পরে পোল্যান্ডের অংশ হয়। মধ্যযুগে পোমারানিয়া ডাচির অন্তর্গত এই ভোপোমান অঞ্চল পোমারানীয় ডিউক শাসন করতো। ওয়েস্টফালিয়া শান্তিচুক্তির পরে ১৬৪৮ থেকে ১৮১৫ পর্যন্ত পোমারানিয়া সুইডিশ সাম্রাজ্যের অধীনে ছিল। এরপরে ১৮১৫ সালে পোমারানিয়া প্রুশিয়ার একটি প্রদেশে পরিণত হয়। ১৯৪৫ সাল পর্যন্ত এটি | The Province of Pomerania (; ) was a province of Prussia from 1815 to 1945. Pomerania was established as a province of the Kingdom of Prussia in 1815, an expansion of the older Brandenburg-Prussia province of Pomerania, and then became part of the German Empire in 1871. From 1918, Pomerania was a province of the Free State of Prussia until it was dissolved in 1945 following World War II, and its territory divided between Poland and Allied-occupied Germany. The city of Stettin (present-day Szczecin, Poland) was the provincial capital.
+কমিউনিয়নের খ্রিস্টান আচারে, অনুগামীরা যীশুর শেষ নৈশভোজের স্মরণে এক পেয়ালা ওয়াইন (বা একটি মদের বিকল্প) থেকে পান করে। এই উদ্দেশ্যে প্রায়ই একটি চাল ব্যবহার করা হয়। | service. Note that this does not mean that wine is a symbol of blood, a common misconception that contributes to the Christian myth of the blood libel. &quot;It has been one of history&#x27;s cruel ironies that the blood libel—accusations against Jews using the blood of murdered gentile children for the making of wine and matzot—became the false pretext for numerous pogroms. And due to the danger, those who live in a place where blood libels occur are halachically exempted from using red wine, lest it be seized as &quot;evidence&quot; against them.&quot; Christianity In Christianity, wine is used in a sacred rite called the Eucharist, which originates in the Gospel account of the Last Supper (Gospel of Luke 22:19) describing Jesus sharing bread and wine with his disciples and commanding them to &quot;do this in remembrance of me.&quot; Beliefs about the nature of the Eucharist vary among denominations (see Eucharistic theologies contrasted). While some Christians consider the use of wine from the grape as essential for the validity of the sacrament, many Protestants also allow (or require) pasteurized
 
-### test_query191 · negative_test_query191_00004 · DIFFERENT
+### test_query1199 · negative_test_query1199_00003 · PARTIAL
 
-Windows 187587 / 1621098 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 25207 passage 1
+Windows 199646 / 480772 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 1335 passage 4
 
-Same end year but different province history
+Both give many of the same southwestern turquoise localities, while training adds mining histories.
 
 Evaluation | Training
 ---|---
-োমারানিয়া প্রুশিয়ার একটি প্রদেশে পরিণত হয়। ১৯৪৫ সাল পর্যন্ত এটি পোমারানিয়ার প্রদেশ হিসেবে ছিল। | Before 1772 the area was part of Kingdom of Poland, and in 1772–1945 it belonged to Prussia and Germany. For the history of the region, see History of Pomerania.
+দক্ষিণ-পশ্চিম মার্কিন যুক্তরাষ্ট্র ফিরোজার একটি উল্লেখযোগ্য উৎস; অ্যারিজোনা, ক্যালিফোর্নিয়া (সান বার্নার্ডিনো, ইম্পেরিয়াল, ইনয়ো কাউন্টি), কলোরাডো (কোনজোস, এল পাসো, লেক, সাগুয়াচে কাউন্টি), নিউ মেক্সিকো (এডি, গ্রান্ট, ওটেরো, সান্তা ফে ইভা, আল কাউন্টি, আল কাউন্ট, আল কাউন্টিজ) ইউরেকা , ল্যান্ডার, মিনারেল কাউন্টি এবং Nye কাউন্টিগুলি বিশেষভাবে সমৃদ্ধ (বা ছিল)। ক্যালিফোর্নিয়া এবং নিউ মেক্সিকোর আমানতগুলি প্রি-কলম্বিয়ান | The Southwest United States is a significant source of turquoise; Arizona, California (San Bernardino, Imperial, Inyo counties), Colorado (Conejos, El Paso, Lake, Saguache counties), New Mexico (Eddy, Grant, Otero, Santa Fe counties) and Nevada (Clark, Elko, Esmeralda County, Eureka, Lander, Mineral County and Nye counties) are (or were) especially rich. The deposits of California and New Mexico were mined by pre-Columbian Native Americans using stone tools, some local and some from as far away as central Mexico. Cerrillos, New Mexico is thought to be the location of the oldest mines; prior to the 1920s, the state was the country&#x27;s largest producer; it is more or less exhausted today. Only one mine in California, located at Apache Canyon, operates at a commercial capacity today.
 
-### test_query194 · negative_test_query194_00000 · PARTIAL
+### test_query12 · negative_test_query12_00005 · PARTIAL
 
-Windows 187610 / 805529 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 197 passage 9
+Windows 185417 / 536300 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12579 passage 1
 
-ByteDance launches TikTok also known as Douyin in China
+Gallup convinced atheist percentages match 2012 and 2015
 
 Evaluation | Training
 ---|---
-বাইটড্যান্স হল ভিডিও-শেয়ারিং সামাজিক যোগাযোগ পরিষেবা টাকটক এবং টিকটকের চীনা সংষ্করণ ডুয়োয়িং অ্যাপের প্রস্তুতকারক। এটি সংবাদ এবং তথ্য পরিবেশনার প্ল্যাটফর্ম টাউটিয়াও (&quot;শিরোনাম&quot;) -ও প্রস্তুতকারণ। ২০২১ সালের জুন পর্যন্ত, বাইটড্যান্স এর সমস্ত কন্টেন্ট প্ল্যাটফর্ম জুড়ে ১৯০ কোটি মাসিক সক্রিয় ব্যবহারকারী ছিল। | TikTok, also known as Douyin (Chinese: 抖音短视频; pinyin: Dǒuyīn duǎnshìpín; literally ``vibrato short video &#x27;&#x27;) in China, is a social media app for creating and sharing videos as well as live broadcasting. Launched in September 2016 by ByteDance, it is a leading short video platform in Asia and has extended to other parts of the world, becoming one of the fastest - growing apps with a large community across several countries for short music videos.
+বৈশ্বিক উইন-গ্যালোপ ইন্টারন্যাশনাল জরিপ অনুযায়ী, ২০১২ সালে ১৩% উত্তরদাতা &quot;আশ্বস্ত নাস্তিক&quot;। ২০১৫ সালের হিসাবে ১১% আশ্বস্ত নাস্তিক (convinced atheists), and in 2017, 9% were &quot;convinced atheists&quot;. , নিজেদের আশ্বস্ত নাস্তিক হিসেবে দেখে এরূপ শীর্ষ ১০ টি দেশ হলোঃ চীন (৪৭%), জাপান (৩১%), চেক প্রজাতন্ত্র (৩০%), ফ্রান্স (২৯%), দক্ষিণ কোরিয়া (১৫%), জার্মানি (১৫%), নেদারল্যান্ডস (১৪%), অস্ট্রিয়া (১০%), আইসল্যান্ড (১০%), অস্ট্রেলিয়া (১০%), এবং আয়ারল্যান্ড (১০%). | global poll in 2012 surveyed 57 countries and reported that 59% of the world&#x27;s population identified as religious, 23% as not religious, 13% as &quot;convinced atheists&quot;, and also a 9% decrease in identification as &quot;religious&quot; when compared to the 2005 average from 39 countries. A follow up poll in 2015 found that 63% of the globe identified as religious, 22% as not religious, and 11% as &quot;convinced atheists&quot;. On average, women are &quot;more religious&quot; than men. Some people follow multiple religions or multiple religious principles at the same time, regardless of whether or not the religious principles they follow traditionally allow
 
-### test_query195 · negative_test_query195_00000 · PARTIAL
+### test_query1200 · negative_test_query1200_00001 · PARTIAL
 
-Windows 187622 / 706053 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 1997 passage 1
+Windows 199657 / 903879 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_qasper.jsonl` line 1503 passage 10
 
-Killings birth date R-Truth WWE and careers match
+Both describe Glottolog&#x27;s language and family catalog, while training expands on a research application.
 
 Evaluation | Training
 ---|---
-রন আয়ারোন কিলিংস (জন্ম জানুয়ারি ১৯, ১৯৭২) আমেরিকান পেশাদার কুস্তিগির,র‍্যাপার এবং অভিনেতা।তিনি তার রিং নাম আর-ট্রুুথ নামে সর্বাদিক পরিচিত। তিনি বর্তমানে পেশাদার কুস্তি সংস্থা ডাব্লিউডাব্লিউই এর সাথে যুক্ত আছে, তিনি সেখানে স্ম্যাকডাউন ব্র‍্যান্ডের হয়ে কুস্তি লড়েন। তিনি ডাব্লিউডাব্লিউই এর বাইরে রন &quot;দা ট্রুথ&quot; কিলিংস নামে বেশি পরিচিত। | Ronnie Aaron Killings (born January 19, 1972) is an American professional wrestler, actor and rapper. He is signed to WWE under the ring name R-Truth performing on the Raw brand. Killings is a former one time United States Champion and a one time Tag Team Champion as R-Truth, and a two time Hardcore Champion under the ring name K-Kwik. Between 2010 and 2011, Killings headlined five WWE pay-per-view events; three times in world title contention.
+গ্লোটোলগ বিশ্বের ভাষা এবং ভাষা পরিবারের একটি পঞ্জি এবং বিশ্বের কম বলা ভাষার উপর একটি গ্রন্থপঞ্জি প্রদান করে। এটি বিভিন্ন দিক থেকে অনুরূপ ক্যাটালগ এথনোলগ থেকে ভিন্ন: | Practically, I used golden standard tree from Glottolog BIBREF28. Glottolog provides a detailed list about understudied languages, including their language families. This dataset collects 7,592 understudied spoken L1 language. Linguists began to use this dataset to build phylogenetic trees with higher accuracy, since the cognate sets are annotated manually. For example, BIBREF4 uses this as a ground truth to compare with the phylogenetic tree constructed with the cognate sets generated automatically. Their result shows their tree has higher quality if I just use annotated cognate sets, which support the motivation of the automated cognate detection of the unstudied language, helping linguists to study the less studied language more efficiently.
 
-### test_query195 · negative_test_query195_00001 · PARTIAL
+### test_query1204 · negative_test_query1204_00001 · PARTIAL
 
-Windows 187623 / 706053 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 1997 passage 1
+Windows 199697 / 747521 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 7108 passage 8
 
-K-Kwik held Hardcore championship twice
+Both connect a mythological creature to Dungeons and Dragons, while training identifies its publishing history.
 
 Evaluation | Training
 ---|---
-কিলিংস ওয়ার্ল্ড রেসলিং ফেডারেশন (ডাব্লিউডাব্লিউএফ, বর্তমানে ডাব্লিউডাব্লিউই) এ কে-কুইক নামে (১৯৯৮-২০০২) পর্যন্ত কাজ করেছে,জেসে জেমস এর সাথে &quot;রোড ডগস&quot; নামে দল বানিয়ে,তার সাথে তিনি দুইবার ডাব্লিউডাব্লিউএফ হার্ডকোর চ্যাম্পিয়নশিপ জিতেছিলেন।তারপর তিনি জেফ জেরেট এর সাথে টোটাল নন্সটপ একশন রেসলিং(টিএনএ) তে যোগ।তিনিই প্রথম আফ্রিকান আমেরিকান যে কোনো রেসলিং এর খেতাব জিতেছে।তিনি নতুন তৈরি ডাব্লিউডাব্লিউই ২৪/৭ | Ronnie Aaron Killings (born January 19, 1972) is an American professional wrestler, actor and rapper. He is signed to WWE under the ring name R-Truth performing on the Raw brand. Killings is a former one time United States Champion and a one time Tag Team Champion as R-Truth, and a two time Hardcore Champion under the ring name K-Kwik. Between 2010 and 2011, Killings headlined five WWE pay-per-view events; three times in world title contention.
+অন্যান্য পৌরাণিক ও লোককাহিনিভিত্তিক সত্তার মতো ডাঞ্জিয়নস অ্যান্ড ড্রাগনস-জাতীয় কল্পকাহিনিনির্ভর গেমের অংশ হিসেবে অন্তুর্ভুক্ত হয়ে গেছে। | The golem is a fictional class of monster created for the &quot;Dungeons &amp; Dragons&quot; fantasy role-playing game based upon the Golem of Jewish mythology. The golem first appeared in the original &quot;Greyhawk&quot; supplement (1975) written by Gary Gygax and Robert J. Kuntz and has since then become one of the most well-known creatures of the &quot;Dungeons &amp; Dragons&quot; game.
 
-### test_query197 · negative_test_query197_00003 · UNCERTAIN
+### test_query1204 · negative_test_query1204_00005 · PARTIAL
 
-Windows 187645 / 1598172 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 21255 passage 2
+Windows 199705 / 612360 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17869 passage 5
 
-Some range overlap but markedly different altitudes and extent
+Both discuss extinction around 1400 and the Hakawai or Hokioi legends, while training qualifies the association and adds prey history.
 
 Evaluation | Training
 ---|---
-এরা প্রধানত সমভূমির প্রজাপতি। কিন্তু সাধারনত সারা ভারতেই এদের দেখা পাওয়া যায়। অনতিউচ্চ পাহাড়ি এলাকায় সাধারনত এদের দেখা যায়। কিন্তু কখনো কখনো এদের ৯০০০ ফুট উচ্চতাতেও দেখতে পাওয়া যায়। সিকিম হিমালায়ে ৬৫০০ ফুট উচ্চতায় অনেক সময় দেখা যায় এদের। ভারত ছাড়াও শ্রীলঙ্কা,নেপাল,মায়ানমার,এশিয়া মাইনর থেকে জাপান,আফ্রিকা,মালয়েশিয়া ও অস্ট্রেলিয়ায় এদের দেখতে পাওয়া যায়। | It is a common resident of the Indian peninsula. It migrates slightly south during winter. The distribution extends from Himalayan foothills to Southern India and to eastern Indian states Arunachal Pradesh, Nagaland, Manipur, Meghalaya and Assam. The species distribution extends to Pakistan, Burma, Vietnam, Sri Lanka and Yunnan province in southern China. Its altitude ranges from plains and goes up to 1000 meters (3280 ft) P. h. hodgsonii and up to 1800 meters (5900 ft) P. h. rufula in Meghalaya.
+সাম্প্রতিককালে গবেষকেরা কিংবদন্তির রকপাখির সাথে নিউজিল্যান্ডের হাস্টের ঈগলপাখির মিল খুঁজে পেয়েছেন। লম্বা ও বিস্তৃত ডানাবিশিষ্ট পাখিটি ১৫শ শতাব্দীর দিকে বিলুপ্ত হয়ে যায়। বিলুপ্তির পরেও পাখিটি থেকে মাওরি কিংবদন্তি তে হাকিওই বা তে হাকাওয়াই-এর উদ্ভব হয়েছে বলে ধারণা করা হয়। কোনো কোনো বর্ণনায় একে বিশালাকাউ রঙিন পাখি বলা হয়েছে, যারা অধিকাংশ সময় মেঘের আড়ালে লুকিয়ে থাকে এবং মাঝেমাঝে পৃথিবীতে নেমে এসে | . Early human settlers in New Zealand (the Māori arrived around the year 1280) preyed heavily on large flightless birds, including all moa species, eventually hunting them to extinction by around 1400. The loss of its primary prey caused the Haast&#x27;s eagle to become extinct at about the same time. A noted explorer, Charles Edward Douglas, claims in his journals that he had an encounter with two raptors of immense size in Landsborough River valley (probably during the 1870s), and that he shot and ate them; but they may have been Eyles&#x27; harriers. Relationship with humans It is believed that these birds are described in many legends of the Māori, under the names Pouakai, Hokioi, or Hakawai. However, it has been ascertained that the &quot;Hakawai&quot; and &quot;Hokioi&quot; legends refer to the Coenocorypha snipe—in particular the extinct South Island subspecies. According to an account given to Sir George Grey, an early governor of New Zealand, Hokioi were huge black-and-white predators with a red crest and yellow-green tinged wingtips. In some Māori legends, Pouakai kill humans, which
 
-### test_query199 · negative_test_query199_00004 · PARTIAL
+### test_query1204 · negative_test_query1204_00005 · PARTIAL
 
-Windows 187671 / 1381168 · Qwen rank 5 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 29422 passage 8
+Windows 199705 / 612352 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17869 passage 0
 
-Maharaja becomes Rajpramukh at merger July 1949
+Both describe the giant extinct New Zealand eagle and a Māori legendary association, with differing legend names and further details.
 
 Evaluation | Training
 ---|---
-ট্রাভানকোর-কোচিন রাজ্যে ট্রাভানকোরের সর্বশেষ মহারাজ স্যার বালা রামা বর্মা দ্বিতীয় (জন্ম ১৯১১ - মৃত্যু ১৯৯১) ১ জুলাই ১৯৪৯ থেকে ৩১ অক্টোবর ১৯৫৬ রাজপ্রমুখ হিসাবে ছিলেন। | the oldest, largest and busiest market during the Travancore era. After India got its independence in 1947, the Maharaja of Travancore refused to join Indian Union, but later had to agree. On 1 July 1949, Travancore and Cochin States were integrated and the Maharaja of Travancore became Rajpramukh of Travancore-Cochin State. On 1 November 1956, The State of Kerala was formed integrating the earlier regions of Travancore, Cochin and Malabar. After that, Adoor was in Kollam district until a new 13th district called, the Pathanamthitta District came into existence as a separa
+সাম্প্রতিককালে গবেষকেরা কিংবদন্তির রকপাখির সাথে নিউজিল্যান্ডের হাস্টের ঈগলপাখির মিল খুঁজে পেয়েছেন। লম্বা ও বিস্তৃত ডানাবিশিষ্ট পাখিটি ১৫শ শতাব্দীর দিকে বিলুপ্ত হয়ে যায়। বিলুপ্তির পরেও পাখিটি থেকে মাওরি কিংবদন্তি তে হাকিওই বা তে হাকাওয়াই-এর উদ্ভব হয়েছে বলে ধারণা করা হয়। কোনো কোনো বর্ণনায় একে বিশালাকাউ রঙিন পাখি বলা হয়েছে, যারা অধিকাংশ সময় মেঘের আড়ালে লুকিয়ে থাকে এবং মাঝেমাঝে পৃথিবীতে নেমে এসে | The Haast&#x27;s eagle (Harpagornis moorei) is an extinct species of eagle that once lived in the South Island of New Zealand, commonly accepted to be the Pouakai of Maori legend. The species was the largest eagle known to have existed. Its massive size is explained as an evolutionary response to the size of its prey - the flightless moa, the largest of which could weigh 230 kg. Haast&#x27;s eagle became extinct around 1400, after the moa were hunted to extinction by the first Māori. Taxonomy Haast&#x27;s eagle was first described by Julius von Haast in 1871 from remains discovered by F. Fuller in a former marsh. Haast named the eagle Harpagornis moorei after George Henry Moore, the owner of the Glenmark Estate, where the bones of the bird had been found. The genus name is from the Greek &quot;harpax&quot;, meaning &quot;grappling hook&quot;, and &quot;ornis&quot;, meaning &quot;bird&quot;. Evolution DNA analysis has shown that this raptor is related most closely to the much smaller little eagle as well as the booted eagle and not, as previously thought, to the large wedge-tailed
 
-### test_query20 · negative_test_query20_00000 · PARTIAL
+### test_query1204 · negative_test_query1204_00007 · PARTIAL
 
-Windows 185502 / 765756 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9491 passage 2
+Windows 199710 / 1035811 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 6887 passage 11
 
-Secularism separates religion and state
+Both connect Judas&#x27;s payment in silver with betrayal, while evaluation adds relic traditions and training describes the biblical transaction.
 
 Evaluation | Training
 ---|---
-ধর্মনিরপেক্ষতাবাদ () শব্দটির বিস্তৃত অর্থ রয়েছে।তবে ধর্মনিরপেক্ষবাদ বলতে সাধারণত রাষ্ট্র আর ধর্মকে পৃথকরূপে প্রকাশ করাকে বোঝায়। | Secular liberalism is the separation of culture and politics from religion. A subcategory of liberalism and secularism, it supports the separation of religion and state particularly from the ideas of the Christian Church. Christian ideals are usually to be found on the opposite end of the spectrum from secular liberalism. Secular liberalism is often connected with standing for social equality and freedom.
+করোটি মন্দিরে যথাযোগ্য সম্মানের সাথে রূপার চক্র দিয়ে সাজিয়ে রাখা হয়েছিল। প্রচলন অনুযায়ী এই রৌপ্য চাকতিটি যিশুর সাথে বিশ্বাসঘাতকতা করার মূল্য হিসেবে জুডাস ইস্কারিওটকে প্রদান করা হয়েছিল। অন্যদিকে সেই কাঠের টুকরো থেকে যিশুর ক্রুশ তৈরি করা হয়। | Thirty pieces of silver was the price for which Judas Iscariot betrayed Jesus, according to an account in the Gospel of Matthew 26:15 in the New Testament. Before the Last Supper, Judas is said to have gone to the chief priests and agreed to hand over Jesus in exchange for 30 silver coins, and to have attempted to return the money afterwards, filled with remorse.
 
-### test_query20 · negative_test_query20_00001 · PARTIAL
+### test_query1205 · negative_test_query1205_00000 · PARTIAL
 
-Windows 185503 / 770292 · Qwen rank 1 · Bison SAME · `final_mix/train/ctx_hpq.jsonl` line 10129 passage 0
+Windows 199711 / 1618909 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 24818 passage 9
 
-Religious neutrality, equal rights, independent state governance
+Both connect Atiśa&#x27;s work reconciling teachings with Lamrim, while giving different commissioning and textual details.
 
 Evaluation | Training
 ---|---
-এক্ষেত্রে রাষ্ট্রকে ধর্ম বা ধর্মীয় রীতিনীতির বাইরে থেকে পরিচালনা করাকে বোঝানো হয়। এক্ষেত্রে রাষ্ট্রের আইন কোন নির্দিষ্ট ধর্মের উপর নির্ভরশীল থাকেনা। এছাড়া ধর্মনিরপেক্ষ রাষ্ট্রে ধর্মীয় স্বাধীনতাকে গুরুত্ব দেওয়া হয়। রাষ্ট্র কোনো ধর্মকেই পক্ষপাত করে না। এই মতবাদ অনুযায়ী, সরকার কোনরূপ ধর্মীয় হস্তক্ষেপ করবে না, কোন ধর্মীয় বিশ্বাসে বিশ্বাসী হবে না এবং কোন ধর্মকে কোন প্রকার অতিরিক্ত সুবিধা প্রদান করবে | A secular state is an idea pertaining to secularism, whereby a state is or purports to be officially neutral in matters of religion, supporting neither religion nor irreligion. A secular state also claims to treat all its citizens equally regardless of religion, and claims to avoid preferential treatment for a citizen from a particular religion/nonreligion over other religions/nonreligion. Secular states do not have a state religion (established religion) or equivalent, although the absence of a state religion does not necessarily mean that a state is fully secular; however, a true secular state should steadfastly maintain national governance without influence from religious factions and vice versa; i.e. Separation of church and state.
+অতীশ দীপঙ্কর ভারত থেকে তিব্বত এলে গুজ রাজ্যের রাজা ল্হা-লামা-ব্যাং-ছুব-ওদ তাকে বিভিন্ন সূত্র ও তাদের টীকাভাষ্যের মধ্যে পারস্পরিক বিরোধিতাকে নির্মূল করার উদ্দেশ্যে বোধিলাভের উপায়ের একটি পরিপূর্ণ অথচ সংক্ষিপ্ত সারসংক্ষেপ রচনা করতে অনুরোধ করেন। তার এই অনুরোধে অতীশ দীপঙ্কর তার বোধিপথপ্রদীপ রচনায় যে তত্ত্ব উপস্থাপিত করেন, তা পরবর্তীকালে তিব্বতে লাম-রিম নামে পরিচিত হয়। লাম-রিম তত্ত্ব পরবর্তীকালে তিব্বতে | Bodhipathapradīpa (A Lamp for the Path to Enlightenment) is a Buddhist text composed in Sanskrit by the 11th-century teacher Atiśa and widely considered his magnum opus. The text reconciles the doctrines of many various Buddhist schools and philosophies, and is notable for the introduction of the three levels of spiritual aspiration: lesser, middling and superior, which in turn became the foundation for the Lamrim tradition. This text was translated into Tibetan as Byang chub lam gyi sgron ma.
 
-### test_query20 · negative_test_query20_00001 · PARTIAL
+### test_query1205 · negative_test_query1205_00001 · PARTIAL
 
-Windows 185503 / 1155853 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 6714 passage 6
+Windows 199715 / 486991 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 4867 passage 6
 
-Church and state separation prevents mutual interference
+Both connect Mahayana bodhisattvas to liberation of all beings, while evaluation adds the middle and superior levels.
 
 Evaluation | Training
 ---|---
-এক্ষেত্রে রাষ্ট্রকে ধর্ম বা ধর্মীয় রীতিনীতির বাইরে থেকে পরিচালনা করাকে বোঝানো হয়। এক্ষেত্রে রাষ্ট্রের আইন কোন নির্দিষ্ট ধর্মের উপর নির্ভরশীল থাকেনা। এছাড়া ধর্মনিরপেক্ষ রাষ্ট্রে ধর্মীয় স্বাধীনতাকে গুরুত্ব দেওয়া হয়। রাষ্ট্র কোনো ধর্মকেই পক্ষপাত করে না। এই মতবাদ অনুযায়ী, সরকার কোনরূপ ধর্মীয় হস্তক্ষেপ করবে না, কোন ধর্মীয় বিশ্বাসে বিশ্বাসী হবে না এবং কোন ধর্মকে কোন প্রকার অতিরিক্ত সুবিধা প্রদান করবে | ual protección de las leyes a todos los seres humanos, sin excepción alguna y que se protegerá y defenderá la inviolable dignidad de cada ser humano – y eso significa que la inviolabilidad no permite excepción. Además, hay una constitucional separación de Iglesia y Estado. La Iglesia no puede imponerle sus creencias al Estado y no puede interferir en su rol de protector de los derechos civiles de sus ciudadanos. De igual forma, el Estado no puede imponerle a la Iglesia sus criterios. Por ejemplo, el divorcio es legal, pero muchas iglesias no lo aceptan, ni reconocen. También hay iglesias, como la Católica, que no ordenan a mujeres sacerdotisas ni a posiciones de liderato, aún cuando hay una prohibición al discrimen por sexo.
+দের মুক্তিলাভের চেষ্টা করেন বলে তারা মধ্যম পুরুষের অন্তর্গত। মূলতঃ এই চিন্তাধারা হীনযান বৌদ্ধধর্ম থেকে এসেছে। একমাত্র বোধিসত্ত্বরা উত্তম পুরুষের অন্তর্গত কারণ তারা নিজেদের মুক্তির পাশাপাশি সমস্ত জীবজগতের মুক্তির জন্যও চিন্তা করে থাকেন। মহাযান বৌদ্ধধর্ম থেকে এই ধারণা নেওয়া হয়েছে। | The Mahayana sutras often claim to articulate the Buddha&#x27;s deeper, more advanced doctrines, reserved for those who follow the bodhisattva path. That path is explained as being built upon the motivation to liberate all living beings from unhappiness. Hence the name Mahāyāna (lit., the Great Vehicle).
 
-### test_query20 · negative_test_query20_00001 · PARTIAL
+### test_query1206 · negative_test_query1206_00004 · PARTIAL
 
-Windows 185504 / 697030 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 960 passage 7
+Windows 199732 / 1544204 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 12517 passage 1
 
-Constitutional religious freedom and equality of rights
+Both describe a Singapore-built submerged structure transported to the Maldives, while the named structure and pile details differ.
 
 Evaluation | Training
 ---|---
-শ্বাসী হবে না এবং কোন ধর্মকে কোন প্রকার অতিরিক্ত সুবিধা প্রদান করবে না।কাউকে ধর্ম পালনে বাধ্য করা হবে না। সকল ধর্মের মানুষ সমান অধিকার ভোগ করবে। | The Constitution provides for freedom of religion and the freedom to practice all religious rites provided that the public order is not disturbed. The Constitution declares equality of rights and duties for all citizens without discrimination or preference but establishes a balance of power among the major religious groups. The Government generally respected these rights; however, there were some restrictions, and the constitutional provision for apportioning political offices according to religious affiliation may be viewed as inherently discriminatory. There were no reports of societal abuses or discrimination based on religious belief or practice. There were, however, periodic reports of tension between religious groups, attributable to competition for political power, and citizens continued to struggle with the legacy of a 15-year civil war that was fought largely along sectarian lines. Despite sectarian tensions caused by the competition for political power, churches, mosques, and other places of worship continued to exist side-by-side, extending a centuries-long national
+ইথা অতঃপর ক্রেন সংযুক্ত এক বজরা (barge) করে সিঙ্গাপুর হতে রাংগালি দ্বীপে নিয়ে আসা হয় যাত্রা মেয়াদছিল ১৬ দিন এবং সম্পূর্ণ কাঠামোকে পানির নিচে রেখে আনা হয়েছিল। এখানে উল্লেখ না করলেই নয়, রির্সোট এর প্রবেশ মুখ যথেষ্ট গভীর না থাকায় দ্বীপের সম্পূর্ণ প্রবেশ প্রণালীকে গভীরভাবে খনন করতে হয়। কাঠামোটি চারটি ইস্পাতের স্তম্ভ এর উপর যা সমুদ্রতলের ভিতরে আট মিটার গভীরে স্থাপিত। প্রতিটি ইস্পাতের পাইল এর ক্ষেত্রে সব্বোচ্চ | The suite&#x27;s lower level, below sea level, was first built in Singapore and then transferred to the Maldives by ship. In order to ensure that it doesn&#x27;t move during bad weather, there are ten concrete piles holding it in place. The total cost of construction was $15 million.
 
-### test_query20 · negative_test_query20_00001 · PARTIAL
+### test_query121 · negative_test_query121_00002 · PARTIAL
 
-Windows 185503 / 961669 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 2219 passage 2
+Windows 186804 / 1593555 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 20486 passage 7
 
-Secular state&#x27;s legitimacy independent of religion, protects conscience
+Linux kernel GPL permits modification and distribution
 
 Evaluation | Training
 ---|---
-এক্ষেত্রে রাষ্ট্রকে ধর্ম বা ধর্মীয় রীতিনীতির বাইরে থেকে পরিচালনা করাকে বোঝানো হয়। এক্ষেত্রে রাষ্ট্রের আইন কোন নির্দিষ্ট ধর্মের উপর নির্ভরশীল থাকেনা। এছাড়া ধর্মনিরপেক্ষ রাষ্ট্রে ধর্মীয় স্বাধীনতাকে গুরুত্ব দেওয়া হয়। রাষ্ট্র কোনো ধর্মকেই পক্ষপাত করে না। এই মতবাদ অনুযায়ী, সরকার কোনরূপ ধর্মীয় হস্তক্ষেপ করবে না, কোন ধর্মীয় বিশ্বাসে বিশ্বাসী হবে না এবং কোন ধর্মকে কোন প্রকার অতিরিক্ত সুবিধা প্রদান করবে | Der säkularisierte Staat im postsäkularen Zeitalter &quot;Der säkularisierte Staat im postsäkularen Zeitalter&quot; versammelt die Beiträge der 49. Studienwoche des Italienisch-Deutschen Historischen Instituts in Trient, die im Oktober 2006 stattfand. Der Titel unterscheidet sich etwas von der Tagung - ihr Thema lautete: &quot;Der säkularisierte Staat und seine Veränderungen heute&quot;. Diese Änderung könnte geringfügig erscheinen, sie ist aber bedeutsam, denn der Bezug auf das postsäkulare Zeitalter bezeichnet präziser nicht nur den Kontext, sondern auch die Dynamik der Wandlungsprozesse des säkularisierten Staates. &quot;Säkularisierter Staat&quot; - das bedeutet: Legitimation und Funktion des Staates sehen von jedem religiösen oder transzendenten Bezug ab. Der säkularisierte Staat verlangt von seinen Bürgern nicht, daß sie eine bestimmte religiöse Überzeugung haben oder bekunden, sondern garantiert ihnen größtmögliche Gewissensfreiheit. Aus der Einführung
+লিনাক্স কার্নেল ও বেশির ভাগ গ্নু উপাদান গ্নু জেনারেল পাবলিক লাইসেন্স (জিপিএল)-এর আওতাধীন। জিপিএলকৃত উৎসের কোডের সংশোধন ও এর থেকে উদ্ভূত সব কাজও জিপিএলের আওতাধীন হয়ে থাকে। লিনুস এ সম্পর্কে ১৯৯৭ সালে বলেন, “লিনাক্সের জিপিএলকরণ নিশ্চিতভাবেই আমার করা সেরা কাজ।“ লিনাক্সের অন্যান্য সহযোগী ব্যবস্থাগুলো অন্য লাইসেন্স ব্যবহার করে, যেমন অনেকগুলো কোড লাইব্রেরি এলজিপিএল ব্যবহার করে, আর এক্স-উইন্ডো ব্যবস্থা এমআইটি | Linux is one of the most prominent examples of free and open-source software collaboration. The source code may be used, modified and distributed commercially or non-commercially by anyone under the terms of its respective licenses, such as the GNU General Public License (GPL). The Linux kernel, for example, is licensed under the GPLv2, with an exception for system calls that allows code that calls the kernel via system calls not to be licensed under the GPL.
 
-### test_query20 · negative_test_query20_00001 · PARTIAL
+### test_query121 · negative_test_query121_00002 · PARTIAL
 
-Windows 185504 / 770292 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 10129 passage 0
+Windows 186804 / 1605741 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22543 passage 3
 
-Secular state avoids religious preference and treats citizens equally
+GPL Linux kernel and GNU examples overlap
 
 Evaluation | Training
 ---|---
-শ্বাসী হবে না এবং কোন ধর্মকে কোন প্রকার অতিরিক্ত সুবিধা প্রদান করবে না।কাউকে ধর্ম পালনে বাধ্য করা হবে না। সকল ধর্মের মানুষ সমান অধিকার ভোগ করবে। | A secular state is an idea pertaining to secularism, whereby a state is or purports to be officially neutral in matters of religion, supporting neither religion nor irreligion. A secular state also claims to treat all its citizens equally regardless of religion, and claims to avoid preferential treatment for a citizen from a particular religion/nonreligion over other religions/nonreligion. Secular states do not have a state religion (established religion) or equivalent, although the absence of a state religion does not necessarily mean that a state is fully secular; however, a true secular state should steadfastly maintain national governance without influence from religious factions and vice versa; i.e. Separation of church and state.
+লিনাক্স কার্নেল ও বেশির ভাগ গ্নু উপাদান গ্নু জেনারেল পাবলিক লাইসেন্স (জিপিএল)-এর আওতাধীন। জিপিএলকৃত উৎসের কোডের সংশোধন ও এর থেকে উদ্ভূত সব কাজও জিপিএলের আওতাধীন হয়ে থাকে। লিনুস এ সম্পর্কে ১৯৯৭ সালে বলেন, “লিনাক্সের জিপিএলকরণ নিশ্চিতভাবেই আমার করা সেরা কাজ।“ লিনাক্সের অন্যান্য সহযোগী ব্যবস্থাগুলো অন্য লাইসেন্স ব্যবহার করে, যেমন অনেকগুলো কোড লাইব্রেরি এলজিপিএল ব্যবহার করে, আর এক্স-উইন্ডো ব্যবস্থা এমআইটি | Historically, the GPL license family has been one of the most popular software licenses in the free and open-source software (FOSS) domain. Prominent free software programs licensed under the GPL include the Linux kernel and the GNU Compiler Collection (GCC). David A. Wheeler argues that the copyleft provided by the GPL was crucial to the success of Linux-based systems, giving the programmers who contributed to the kernel the assurance that their work would benefit the whole world and remain free, rather than being exploited by software companies that would not have to give anything back to the community.
 
-### test_query20 · negative_test_query20_00003 · PARTIAL
+### test_query1213 · negative_test_query1213_00000 · PARTIAL
 
-Windows 185506 / 770292 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 10129 passage 0
+Windows 199813 / 774991 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 10773 passage 1
 
-State separates governance from religion and treats citizens equally
+Both give the Neerja production companies, lead, writers and director, while adding different cast and release details.
 
 Evaluation | Training
 ---|---
-রাজনৈতিক ব্যবহারের দিক থেকে বলা হয়, ধর্মনিরপেক্ষতাবাদ হলো ধর্ম এবং রাষ্ট্রকে পৃথক করার আন্দোলন, যাতে ধর্মভিত্তিক আইনের বদলে সাধারণ আইনজারি এবং সকল প্রকার ধর্মীয় ভেদাভেদ মুক্ত সমাজ গড়ার আহ্বান জানানো হয়। | A secular state is an idea pertaining to secularism, whereby a state is or purports to be officially neutral in matters of religion, supporting neither religion nor irreligion. A secular state also claims to treat all its citizens equally regardless of religion, and claims to avoid preferential treatment for a citizen from a particular religion/nonreligion over other religions/nonreligion. Secular states do not have a state religion (established religion) or equivalent, although the absence of a state religion does not necessarily mean that a state is fully secular; however, a true secular state should steadfastly maintain national governance without influence from religious factions and vice versa; i.e. Separation of church and state.
+ব্লিং আনপ্লাগড এবং ফক্স স্টার স্টুডিও নির্মিত এই চলচ্চিত্রের জন্য কাসবেকর ২০১৪ সালের সেপ্টেম্বরে মাধবানি ও কাপুরকে চুক্তিবদ্ধ করেন। সাইওয়াইন কাদ্রাস এবং সংযুক্তা চাওলা চিত্রনাট্য রচনার কাজ করেছিলেন। মূল ফটোগ্রাফি মুম্বাই তে করা হয়েছিল। ছবিতে প্রসূন জোশী রচিত গানের সাথে বিশাল খুরানার সংগীত রয়েছে। নীরজা ২০১৬ সালের ১৯ ফেব্রুয়ারি মুক্তি পাওয়ার পর সমালোচকদের কাছ থেকে প্রশংসা পেয়েছিল এবং নায়িকা প্রধান | Neerja is a 2016 Indian Hindi-language biographical thriller film directed by Ram Madhvani and written by Saiwyn Quadras and Sanyuktha Chawla Shaikh. It was produced by Atul Kasbekar&#x27;s company, Bling Unplugged, alongside Vijay Singh&#x27;s Fox Star Studios. The film features Sonam Kapoor as the title character, with Shabana Azmi, Yogendra Tiku and Shekhar Ravjiani in supporting roles.
 
-### test_query20 · negative_test_query20_00003 · PARTIAL
+### test_query1213 · negative_test_query1213_00007 · PARTIAL
 
-Windows 185506 / 765756 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9491 passage 2
+Windows 199827 / 865199 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 4699 passage 6
 
-Secular politics separates religion and supports social equality
+Both describe the Ashok Chakra as a peacetime valor award, while evaluation identifies Neerja and training lists other awards.
 
 Evaluation | Training
 ---|---
-রাজনৈতিক ব্যবহারের দিক থেকে বলা হয়, ধর্মনিরপেক্ষতাবাদ হলো ধর্ম এবং রাষ্ট্রকে পৃথক করার আন্দোলন, যাতে ধর্মভিত্তিক আইনের বদলে সাধারণ আইনজারি এবং সকল প্রকার ধর্মীয় ভেদাভেদ মুক্ত সমাজ গড়ার আহ্বান জানানো হয়। | Secular liberalism is the separation of culture and politics from religion. A subcategory of liberalism and secularism, it supports the separation of religion and state particularly from the ideas of the Christian Church. Christian ideals are usually to be found on the opposite end of the spectrum from secular liberalism. Secular liberalism is often connected with standing for social equality and freedom.
+চলচ্চিত্রটি নীরজার প্রতি শ্রদ্ধা নিবেদনের মধ্য দিয়ে শেষ হয় যাঁকে শেষ অবধি অশোক চক্র দ্বারা মরণোত্তর সম্মানিত করা হয়েছিলেন। শান্তির সময়ে বীরত্ব, সাহসী কর্ম বা আত্মত্যাগের জন্য ভারতের এই সর্বোচ্চ সামরিক সম্মান জ্ঞাপন করা হয়। | Ashok Chakra Award -- An Indian military decoration awarded for valour, courageous action or self - sacrifice away from the battlefield. It is the peacetime equivalent of the Param Vir Chakra. Kirti Chakra -- Second in order of precedence of peacetime gallantry awards. Shaurya Chakra -- Third in order of precedence of peacetime gallantry awards.
 
-### test_query20 · negative_test_query20_00003 · PARTIAL
+### test_query1215 · negative_test_query1215_00001 · PARTIAL
 
-Windows 185506 / 1180815 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 9455 passage 14
+Windows 199842 / 865833 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 5005 passage 0
 
-Secular laws separate political and religious orders
+Both describe early twentieth-century European immigration and urban growth, while adding different context and developments.
 
 Evaluation | Training
 ---|---
-রাজনৈতিক ব্যবহারের দিক থেকে বলা হয়, ধর্মনিরপেক্ষতাবাদ হলো ধর্ম এবং রাষ্ট্রকে পৃথক করার আন্দোলন, যাতে ধর্মভিত্তিক আইনের বদলে সাধারণ আইনজারি এবং সকল প্রকার ধর্মীয় ভেদাভেদ মুক্ত সমাজ গড়ার আহ্বান জানানো হয়। | igences se sont imposées : - la séparation de l&#x27;ordre politique et de l&#x27;ordre religieux, qui se manifeste en France à travers les lois de la laïcité ; elle permet d&#x27;organiser la vie en commun de ceux qui ont des pratiques et des croyances religieuses différentes ; - la garantie de l&#x27;égale dignité de toutes les personnes qui est au cour des valeurs communes définissant la citoyenneté. Les pratiques culturelles, par exemple dans le droit personnel, ne sauraient être contradictoires avec l&#x27;égale dignité de tous les êtres humains. Les particularismes ne peuvent être reconnus que s&#x27;ils sont compatibles avec les valeurs de l&#x27;égalité et de la liberté des individus qui légitiment l&#x27;exercice de la citoyenneté et le projet politique de la République. Ce thème peut être relié au dernier thème du cycle préparatoire au BEP &quot;Citoyenneté, représentation et participation politiques&quot; en reprenant des questions sur le fonctionnement de la cité. Le traitement de ce thème devrait permettre de reprendre les notions de République et de démocratie déjà abordées dans les
+প্যারাগুইয়ান যুদ্ধের পর, ধীরে ধীরে শহরটি পুনর্নির্মাণের চেষ্টা করা হয়। ১৯ শতকের শেষের দিকে এবং ২০ শতকের শুরুর দিকে ইউরোপ এবং উসমানীয় সাম্রাজ্য থেকে অনেক শরণার্থী শহরটিতে প্রবেশ করে। ফলস্বরূপ, অনেক নতুন স্থাপনা নির্মিত হয় এবং শহরটি যুদ্ধের পর যেকোনো সময়ের চেয়ে বেশি উন্নতি লাভ করে। | In the early 20th century, many Europeans (particularly Spaniards and Italians but also thousands from Central Europe) immigrated to the city. In 1908, 30% of the city&#x27;s population of 300,000 was foreign-born. In that decade the city expanded quickly: new neighbourhoods were created and many separate settlements were annexed to the city, among which were the Villa del Cerro, Pocitos, the Prado and Villa Colón. The Rodó Park and the Estadio Gran Parque Central were also established, which served as poles of urban development.
 
-### test_query200 · negative_test_query200_00000 · SAME
+### test_query1216 · negative_test_query1216_00007 · PARTIAL
 
-Windows 187676 / 1122704 · Qwen rank 1 · Bison SAME · `final_mix/train/ctx_rrfull20b.jsonl` line 3275 passage 0
+Windows 199859 / 599496 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16904 passage 8
 
-Same capital district census and historic Nallur details
+Both give the same six sons of Keturah and Abraham, while evaluation names grandsons and gifts and training adds broader descendants.
 
 Evaluation | Training
 ---|---
-জাফনা (, ) হল শ্রীলঙ্কার উত্তরাঞ্চলীয় প্রদেশের রাজধানী শহর। এটি একই নামের একটি উপদ্বীপে অবস্থিত জাফনা জেলার প্রশাসনিক সদর দফতর। ২০১২ সালে ৮৮,১৩৮ জন জনসংখ্যা সহ, জাফনা হল শ্রীলঙ্কার ১২তম জনবহুল শহর । জাফনা কান্দারোদাই থেকে প্রায় দূরে যা শাস্ত্রীয় প্রাচীনত্ব থেকে জাফনা উপদ্বীপে একটি এম্পোরিয়াম হিসাবে কাজ করেছিল। জাফনার উপশহর নাল্লুর, চার শতাব্দীর মধ্যযুগীয় জাফনা রাজ্যের রাজধানী হিসেবে কাজ করে। শ্রীলংকার | Jaffna (, ; , ) is the capital city of the Northern Province of Sri Lanka. It is the administrative headquarters of the Jaffna District located on a peninsula of the same name. With a population of 88,138 in 2012, Jaffna is Sri Lanka&#x27;s 12th most populous city. Jaffna is approximately from Kandarodai which served as an emporium in the Jaffna peninsula from classical antiquity. Jaffna&#x27;s suburb Nallur served as the capital of the four-century-long medieval Tamil Jaffna Kingdom.
+কতুরা অব্রাহামের ছয়টি পুত্রের জন্ম দেয়: জিমরান, যোক্ষন, মেদান, মিদিয়ান, ইশ্বাক এবং শুয়াহ। জেনেসিস এবং ফার্স্ট ক্রনিকলস তাঁর সাতজন নাতি(শেবা, দেদান, এফাহ, এফার, হ্যানোক, আবিদা এবং এলদাহ) তালিকাভুক্ত করেছে। বুক অব জেনেসিসে উল্লেখ রয়েছে যে, আব্রাহাম তাদের উপহার দিয়েছিলেন এবং তাদের পূর্বে পাঠিয়েছিলেন, যখন সারার পুত্র আইজ্যাক(ইসাহাক)-কে তার প্রাথমিক উত্তরাধিকারী বানিয়েছিলেন। কেতুরাহের ছেলেরা ইস্রায়েলের | h of Sarah, Abraham took another wife, a concubine named Keturah, by whom he had six sons: Zimran, Jokshan, Medan, Midian, Ishbak, and Shuah. () According to the Bible, reflecting the change of his name to &quot;Abraham&quot; meaning &quot;a father of many nations&quot;, Abraham is considered to be the progenitor of many nations mentioned in the Bible, among others the Israelites, Ishmaelites (), Edomites (), Amalekites (), Kenizzites
 
-### test_query200 · negative_test_query200_00000 · PARTIAL
+### test_query1216 · negative_test_query1216_00007 · PARTIAL
 
-Windows 187677 / 1122711 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 3275 passage 7
+Windows 199859 / 1605948 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22580 passage 13
 
-Jaffna prewar rank, uprising damage and postwar returns
+Both name Sarah as Isaac&#x27;s mother and report Abraham&#x27;s six children with Keturah, while training adds Sarah&#x27;s relatives.
 
 Evaluation | Training
 ---|---
-াব্দীর মধ্যযুগীয় জাফনা রাজ্যের রাজধানী হিসেবে কাজ করে। শ্রীলংকার গৃহযুদ্ধের আগে, এটি কলম্বোর পরে শ্রীলঙ্কার দ্বিতীয় সর্বাধিক জনবহুল শহর ছিল। ১৯৮০-এর দশকের বিদ্রোহী বিদ্রোহ ব্যাপক ক্ষয়ক্ষতি, জনসংখ্যার কিছু অংশ বিতাড়িত এবং সামরিক দখলের দিকে পরিচালিত করে। ২০০৯ সালে গৃহযুদ্ধের সমাপ্তির পর থেকে, উদ্বাস্তু এবং অভ্যন্তরীণভাবে বাস্তুচ্যুত লোকেরা বাড়িতে ফিরে যেতে শুরু করে, যখন সরকারি এবং বেসরকারী খাতের | Prior to the Sri Lankan Civil War, it was Sri Lanka&#x27;s second most populous city after Colombo. The 1980s insurgent uprising led to extensive damage, expulsion of part of the population, and military occupation. Since the end of civil war in 2009, refugees and internally displaced people began returning to homes, while government and private sector reconstruction started taking place. Historically, Jaffna has been a contested city. It was made into a colonial port town during the Portuguese occupation of the Jaffna peninsula in 1619 who lost it to the Dutch, only to lose it to the British in 1796. During the civil war, the rebel Liberation Tigers of Tamil Eelam (LTTE) occupied Jaffna in 1986. The Indian Peace Keeping Force (IPKF) briefly occupied the city in 1987. The LTTE again occupied the city from 1989 until 1995, when the Sri Lankan Army regained control.
+কতুরা অব্রাহামের ছয়টি পুত্রের জন্ম দেয়: জিমরান, যোক্ষন, মেদান, মিদিয়ান, ইশ্বাক এবং শুয়াহ। জেনেসিস এবং ফার্স্ট ক্রনিকলস তাঁর সাতজন নাতি(শেবা, দেদান, এফাহ, এফার, হ্যানোক, আবিদা এবং এলদাহ) তালিকাভুক্ত করেছে। বুক অব জেনেসিসে উল্লেখ রয়েছে যে, আব্রাহাম তাদের উপহার দিয়েছিলেন এবং তাদের পূর্বে পাঠিয়েছিলেন, যখন সারার পুত্র আইজ্যাক(ইসাহাক)-কে তার প্রাথমিক উত্তরাধিকারী বানিয়েছিলেন। কেতুরাহের ছেলেরা ইস্রায়েলের | This would make Sarah the daughter of Terah and the half-sister of not only Abraham but Haran and Nahor. She would also have been the aunt of Lot, Milcah, Iscah, and Bethuel, by both blood and marriage. By her union with Abraham, she had one child, Isaac. After her death, Abraham married Keturah, whose identity biblical scholars debate (that is, whether or not she was actually Hagar), and by her had at least six more children.
 
-### test_query200 · negative_test_query200_00000 · PARTIAL
+### test_query1216 · negative_test_query1216_00007 · PARTIAL
 
-Windows 187678 / 1122711 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 3275 passage 7
+Windows 199859 / 1555629 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 14245 passage 9
 
-Return reconstruction Portuguese Dutch British and LTTE dates match
+Both describe Keturah&#x27;s six sons, Isaac&#x27;s primary inheritance and the others&#x27; gifts, while training adds land and family history.
 
 Evaluation | Training
 ---|---
-যুত লোকেরা বাড়িতে ফিরে যেতে শুরু করে, যখন সরকারি এবং বেসরকারী খাতের পুনর্গঠন শুরু হয়। ঐতিহাসিকভাবে, জাফনা একটি প্রতিদ্বন্দ্বিতাপূর্ণ শহর ছিল। ১৬১৯ সালে জাফনা উপদ্বীপে পর্তুগিজদের দখলের সময় এটি একটি ঔপনিবেশিক বন্দর শহরে পরিণত হয়েছিল যারা এটি ডাচদের কাছে হারিয়েছিল, শুধুমাত্র ১৭৯৬ সালে ব্রিটিশদের কাছে এটি হারানোর জন্য। গৃহযুদ্ধের সময়, বিদ্রোহী লিবারেশন টাইগার্স অব তামিল ঈলম (এলটিটিই) ১৯৮৬ সালে জাফনা দখল | Prior to the Sri Lankan Civil War, it was Sri Lanka&#x27;s second most populous city after Colombo. The 1980s insurgent uprising led to extensive damage, expulsion of part of the population, and military occupation. Since the end of civil war in 2009, refugees and internally displaced people began returning to homes, while government and private sector reconstruction started taking place. Historically, Jaffna has been a contested city. It was made into a colonial port town during the Portuguese occupation of the Jaffna peninsula in 1619 who lost it to the Dutch, only to lose it to the British in 1796. During the civil war, the rebel Liberation Tigers of Tamil Eelam (LTTE) occupied Jaffna in 1986. The Indian Peace Keeping Force (IPKF) briefly occupied the city in 1987. The LTTE again occupied the city from 1989 until 1995, when the Sri Lankan Army regained control.
+কতুরা অব্রাহামের ছয়টি পুত্রের জন্ম দেয়: জিমরান, যোক্ষন, মেদান, মিদিয়ান, ইশ্বাক এবং শুয়াহ। জেনেসিস এবং ফার্স্ট ক্রনিকলস তাঁর সাতজন নাতি(শেবা, দেদান, এফাহ, এফার, হ্যানোক, আবিদা এবং এলদাহ) তালিকাভুক্ত করেছে। বুক অব জেনেসিসে উল্লেখ রয়েছে যে, আব্রাহাম তাদের উপহার দিয়েছিলেন এবং তাদের পূর্বে পাঠিয়েছিলেন, যখন সারার পুত্র আইজ্যাক(ইসাহাক)-কে তার প্রাথমিক উত্তরাধিকারী বানিয়েছিলেন। কেতুরাহের ছেলেরা ইস্রায়েলের | The story of the life of Abraham as told in the narrative of the Book of Genesis revolves around the themes of posterity and land. He is said to have been called by God to leave the house of his father Terah and settle in the land of Canaan, which God now promises to Abraham and his progeny. This promise is subsequently inherited by Isaac, Abraham&#x27;s son, by his wife Sarah, while Isaac&#x27;s half-brother Ishmael is also promised that he will be the founder of a great nation. Abraham purchases a tomb (the Cave of the Patriarchs) at Hebron to be Sarah&#x27;s grave, thus establishing his right to the land; and, in the second generation, his heir Isaac is married to a woman from his own kin, thus ruling the Canaanites out of any inheritance. Abraham later marries Keturah and has six more sons; but, on his death, when he is buried beside Sarah, it is Isaac who receives &quot;all Abraham&#x27;s goods&quot; while the other sons receive only &quot;gifts&quot;.
 
-### test_query200 · negative_test_query200_00000 · PARTIAL
+### test_query1216 · negative_test_query1216_00007 · PARTIAL
 
-Windows 187679 / 1122711 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 3275 passage 7
+Windows 199859 / 1244170 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 10292 passage 7
 
-Jaffna occupation sequence from 1986 to 1995
+Both give the six sons and separation from Isaac, while training focuses on Medan and colonies.
 
 Evaluation | Training
 ---|---
-িদ্রোহী লিবারেশন টাইগার্স অব তামিল ঈলম (এলটিটিই) ১৯৮৬ সালে জাফনা দখল করে। ইন্ডিয়ান পিস কিপিং ফোর্স (আইপিকেএফ) ১৯৮৭ সালে সংক্ষিপ্তভাবে শহরটি দখল করে। এলটিটিই আবার ১৯৮৯ থেকে ১৯৯৫ পর্যন্ত শহরটি দখল করে, যখন শ্রীলঙ্কা সেনাবাহিনী আবার নিয়ন্ত্রণ করে। | Prior to the Sri Lankan Civil War, it was Sri Lanka&#x27;s second most populous city after Colombo. The 1980s insurgent uprising led to extensive damage, expulsion of part of the population, and military occupation. Since the end of civil war in 2009, refugees and internally displaced people began returning to homes, while government and private sector reconstruction started taking place. Historically, Jaffna has been a contested city. It was made into a colonial port town during the Portuguese occupation of the Jaffna peninsula in 1619 who lost it to the Dutch, only to lose it to the British in 1796. During the civil war, the rebel Liberation Tigers of Tamil Eelam (LTTE) occupied Jaffna in 1986. The Indian Peace Keeping Force (IPKF) briefly occupied the city in 1987. The LTTE again occupied the city from 1989 until 1995, when the Sri Lankan Army regained control.
+কতুরা অব্রাহামের ছয়টি পুত্রের জন্ম দেয়: জিমরান, যোক্ষন, মেদান, মিদিয়ান, ইশ্বাক এবং শুয়াহ। জেনেসিস এবং ফার্স্ট ক্রনিকলস তাঁর সাতজন নাতি(শেবা, দেদান, এফাহ, এফার, হ্যানোক, আবিদা এবং এলদাহ) তালিকাভুক্ত করেছে। বুক অব জেনেসিসে উল্লেখ রয়েছে যে, আব্রাহাম তাদের উপহার দিয়েছিলেন এবং তাদের পূর্বে পাঠিয়েছিলেন, যখন সারার পুত্র আইজ্যাক(ইসাহাক)-কে তার প্রাথমিক উত্তরাধিকারী বানিয়েছিলেন। কেতুরাহের ছেলেরা ইস্রায়েলের | According to the Bible, Medan (&quot;Məḏāncontention; to twist, conflict&quot;); also spelt Madan was the third son of Abraham, the patriarch of the Israelites, and Keturah whom he wed after the death of Sarah. Medan had five brothers, Zimran, Jokshan, Midian, Ishbak, and Shuah. Josephus tells us that &quot;Abraham contrived to settle them in colonies; and they took possession of Troglodytis and the country of Arabia Felix (Arabia the Happy), as far as it reaches to the Red Sea. &quot; Abraham, in all probability, tried to keep them apart from Isaac to avoid conflict while fulfilling God&#x27;s commission to spread out and inhabit the globe. Little else is known about him. There is no known connection to the Madan people of Iran and Iraq.
 
-### test_query200 · negative_test_query200_00001 · PARTIAL
+### test_query1218 · negative_test_query1218_00005 · PARTIAL
 
-Windows 187680 / 1122713 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 3275 passage 9
+Windows 199886 / 468992 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5457 passage 5
 
-Tamil demographics, religious groups and colonial schools
+Both describe inner light revealing one&#x27;s nature and unity, while training applies it to Diwali and evaluation discusses bliss.
 
 Evaluation | Training
 ---|---
-শহরের জনসংখ্যার সংখ্যাগরিষ্ঠ মানুষ হল শ্রীলঙ্কান তামিল এবংসাথে উল্লেখযোগ্য সংখ্যক শ্রীলঙ্কান মুর, ভারতীয় তামিল এবং অন্যান্য জাতিগোষ্ঠী শ্রীলঙ্কার গৃহযুদ্ধের আগে শহরে বসবাস করত। শ্রীলঙ্কার অধিকাংশ তামিল হিন্দু খ্রিস্টান, মুসলিম বৌদ্ধরা ছোট সংখ্যালঘু সম্প্রদায়।এই শহরটি ঔপনিবেশিক এবং উত্তর-ঔপনিবেশিক যুগে প্রতিষ্ঠিত সংখ্যক শিক্ষা প্রতিষ্ঠানের আবাসস্থল। এটিতে বাণিজ্যিক প্রতিষ্ঠান, ক্ষুদ্র শিল্পাংশ, | The majority of the city&#x27;s population are Sri Lankan Tamils with a significant number of Sri Lankan Moors, Indian Tamils and other ethnic groups present in the city prior to the civil war. Most Sri Lankan Tamils are Hindus followed by Christians, Muslims and a small Buddhist minority. The city is home to number of educational institutions established during the colonial and post-colonial period. It also has number of commercial institutions, minor industrial units, banks, hotels and other government institutions. It is home to many historical sites such as the popular Jaffna library that was burnt down and rebuilt and the Jaffna fort which was rebuilt during the Dutch colonial period.
+আত্ম-উপলব্ধির আনন্দ উপভোগ করার সময় একজন ব্যক্তি নিজের ভেতর থেকে উৎপন্ন পরম আলোর বন্যায় নিজের রূপ দেখতে পান। সমতার অনন্য সচেতনতা, যা আসলে একত্বের সচেতনতা, হল বাস্তবতার জ্ঞান, যা সুখ, এবং আনন্দের একমাত্র উৎস। আত্ম-উপলব্ধির পরমানন্দ হল পরমানন্দ। এটি হল অব্যক্ত, অভেদহীন, সেইসব অঞ্চলে যেখানে দ্বৈততা থাকতে পারে না এবং থাকে না এমন আরও মহৎ অঞ্চলে পৌঁছানোর মাধ্যমে অর্জিত অভিজ্ঞতা। যেহেতু বেদের জ্ঞানের জ্ঞানী | over evil&quot; refers to the light of higher knowledge dispelling all ignorance, the ignorance that masks one&#x27;s true nature, not as the body, but as the unchanging, infinite, immanent and transcendent reality. With this awakening comes compassion and the awareness of the oneness of all things, and knowledge overcomes ignorance. Diwali is the celebration of this inner light over spiritual darkness, knowledge over
 
-### test_query200 · negative_test_query200_00001 · PARTIAL
+### test_query1219 · negative_test_query1219_00001 · PARTIAL
 
-Windows 187681 / 1122713 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 3275 passage 9
+Windows 199894 / 952342 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 1714 passage 1
 
-Banks and hotels, library and fort rebuilt
+Both present Vue as progressive and component-based with routing and state management in extensions, while training adds agency use cases.
 
 Evaluation | Training
 ---|---
-তিষ্ঠানের আবাসস্থল। এটিতে বাণিজ্যিক প্রতিষ্ঠান, ক্ষুদ্র শিল্পাংশ, ব্যাংক, হোটেল এবং অন্যান্য সরকারি প্রতিষ্ঠান রয়েছে। এটি অনেক ঐতিহাসিক স্থানের আবাসস্থল যেমন জনপ্রিয় জাফনা লাইব্রেরি যা পুড়িয়ে দেওয়া হয়েছিলো এবংপরবর্তীকালে পুনর্নির্মিত হয়েছিল , জাফনা দুর্গ যা ডাচ ঔপনিবেশিক আমলে পুনর্নির্মিত হয়েছিল। | The majority of the city&#x27;s population are Sri Lankan Tamils with a significant number of Sri Lankan Moors, Indian Tamils and other ethnic groups present in the city prior to the civil war. Most Sri Lankan Tamils are Hindus followed by Christians, Muslims and a small Buddhist minority. The city is home to number of educational institutions established during the colonial and post-colonial period. It also has number of commercial institutions, minor industrial units, banks, hotels and other government institutions. It is home to many historical sites such as the popular Jaffna library that was burnt down and rebuilt and the Jaffna fort which was rebuilt during the Dutch colonial period.
+Vue.js একটি ক্রমবর্ধমানভাবে গ্রহণযোগ্য আর্কিটেকচার বৈশিষ্ট্য সমৃদ্ধ এবং যা রেন্ডারিং এবং কম্পনেন্ট বেজ কাজ করে । কোন ফাংশানের এডভান্সড ফিচারের প্রয়োগের জন্য এর রাউটিং , স্টেট ম্যানেজমেন্ট এবং বিল্ড টুলিংয়ের এর ব্যবহার শুনিসচিত করতে হবে যাতে সহায়তাকারী লাইব্রেরি এবং প্যাকেজগুলির অন্তুর্ভুক্তি থাকবে । | Was ist Vue.js? Vue (ausgesprochen wie das englische Wort «view») ist ein progressives Framework zur Entwicklung von Frontend-Applikationen auf Komponenten-Basis. Vue zeichnet sich vor allen Dingen durch die Möglichkeit einer progressiven Integration in grössere Projekte aus. Obwohl der Kern des Frameworks minimal gehalten ist, implementiert die offizielle Vue.js Organisation notwendige Bestandteile wie Routing, State-Management und vieles mehr als separate Projekte. Wofür verwenden wir Vue.js? Für uns ist Vue grundsätzlich die erste Wahl bei Frontend-Applikationen jeder Art. Auch für serverseitig gerenderte Applikationen verwenden wir Vue in Verbindung mit einem Framework wie Nuxt.js. Weshalb Vue.js? Durch die progressive Natur ist die Anwendung in sehr kleinen Projekten genauso komfortabel wie die Entwicklung von komplexen Prozessen auf dem Client. Diese Flexibilität, gepaart mit der grossartigen Zugänglichkeit (Kenntnisse in HTML, CSS und Grundkenntnisse in Javascript genügen) machen Vue zu einem mächtigen Tool.
 
-### test_query200 · negative_test_query200_00004 · PARTIAL
+### test_query1219 · negative_test_query1219_00003 · PARTIAL
 
-Windows 187685 / 1544687 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 12576 passage 13
+Windows 199896 / 632704 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 1945 passage 11
 
-Poonagari and northern Tamil-Brahmi archaeological finds
+Both discuss choosing between Vue templates and direct render functions, while training explains h and virtual nodes.
 
 Evaluation | Training
 ---|---
-মেগালিথিক খনন এই অঞ্চলে প্রাথমিক যুগের বসতি প্রকাশ করে। তামিল-ব্রাহ্মী এবং সিন্ধু লিপি সহ ব্রোঞ্জ আনাইকোদ্দাই সীল জাফনা অঞ্চলে লৌহ যুগের শেষ পর্বের একটি গোষ্ঠী-ভিত্তিক বন্দোবস্ত নির্দেশ করে। জাফনা অঞ্চলের কান্দারোদাই, পুনাকারি এবং আনাইকোদ্দাইতে পাওয়া অন্যান্য তামিল-ব্রাহ্মী খোদাইকৃত মৃৎপাত্র সহ লৌহ যুগের মূত্রের সমাধিগুলি পুরানো সময়ের দাফন প্রথাকে প্রতিফলিত করে। আরিকামেডুর অনুরূপ কান্দারোদাইতে | Potsherds with early Tamil writing from the 2nd century BCE have been found from the north in Poonagari, Jaffna to the south in Tissamaharama bearing several inscriptions, including of the clan name velir, chieftains and minor Tamil kings also residing in the ancient Tamil country. Sangam literature from the 3rd century BCE-4th century CE illustrate that a section of the island Eelam, known as Nāka-Tivu or Nāka-Nadu at the time, was autonomously ruled by local kings in the northern peninsula. The early emporiums of the north and east such as Manthai, Kandarodai (Kadiramalai), Vallipuram, Anaikottai attest Tamil presence through finds of Tamil-Brahmi scripts, coins by the Tamil Three Crowned Kings, Black and red ware pots and beads similar to those found in Arikamedu and Karaikudi.
+Vue ব্যবহারকারীরা ভু এর টেমপ্লেট সিস্টেম ইউজ করে কোড লিখতে পারেন বা JSX ব্যবহার করে সরাসরি রেন্ডার ফাংশন লিখতে পারেন । ভু এ ডাটা রেন্ডারিং পুরোটা কম্পোনেন্ট বেজ । । | mplate&gt;), // то вам не нужно предоставлять render функцию, вы можете просто работать со своими реактивными данными } }); &lt;/script&gt; ``` В примере выше, `h` это функция создания элементов (createElement) в Vue 3, которая используется для программного создания VNodes. Обычно вам не надо использовать `render()` функцию напрямую, если вы используете систему шаблонов Vue. Однако иногда это может быть полезно …
 
-### test_query200 · negative_test_query200_00007 · PARTIAL
+### test_query1222 · negative_test_query1222_00000 · PARTIAL
 
-Windows 187693 / 1566664 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 15974 passage 1
+Windows 199924 / 813053 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 1475 passage 2
 
-Prabhakaran, 1981 library fire and 1983 war
+Both connect Kublai&#x27;s preceptor and rulership appointments, while training supplies court background and political structure.
 
 Evaluation | Training
 ---|---
-ালে বিদ্রোহী এলটিটিই-র নেতা ভেলুপিল্লাই প্রভাকরণের দ্বারা নিহত হন। রাজনৈতিক আলোচনার আরও অবনতির পর, ১৯৮১ সালে পুলিশ এবং অন্যান্য দুর্বৃত্তরা জাফনা লাইব্রেরি পুড়িয়ে দেয়। একটি পর্যাপ্ত সমঝোতা খুঁজে পেতে রাজনৈতিক শ্রেণীর ব্যর্থতার ফলে ১৯৮৩ সালে ব্ল্যাক জুলাই পোগ্রমের পর শীঘ্রই ১৯৮৩ সালে পূর্ণ মাত্রার গৃহযুদ্ধ শুরু হয়। শ্রীলঙ্কার সামরিক বাহিনী ও পুলিশ ডাচ যুগের দুর্গকে তাদের ক্যাম্প হিসেবে ব্যবহার করছিল | The Sri Lankan Civil War (; ) was a civil war fought in Sri Lanka from 1983 to 2009. Beginning on 23 July 1983, it was an intermittent insurgency against the government by the Velupillai Prabhakaran-led Liberation Tigers of Tamil Eelam (LTTE, also known as the Tamil Tigers). The LTTE fought to create an independent Tamil state called Tamil Eelam in the north-east of the island, due to the continuous discrimination and violent persecution against Sri Lankan Tamils by the Sinhalese-dominated Sri Lanka government. Violent persecution erupted in the form of the 1956, 1958, 1977, 1981 and 1983 anti-Tamil pogroms, as well as the 1981 burning of the Jaffna Public Library. These were carried out by the majority Sinhalese mobs often with state support, in the years following Sri Lanka&#x27;s independence from the British Empire in 1948. Shortly after gaining independence, Sinhalese was recognized as the sole official language of the nation. After a 26-year military campaign, the Sri Lankan military defeated the Tamil Tigers in May 2009, bringing the civil war to an end.
+১২৬০ খ্রিষ্টাব্দে কুবলাই খান তাকে গুওশি (國師) বা জাতীয় ধর্মশিক্ষক হিসেবে নিয়োগ করলে তার রাজনৈতিক গুরুত্ব প্রচন্ড রকম ভাবে বেড়ে যায়। কুবলাই খান এরপর তাকে তিব্বতের শাসনকর্তা নিযুক্ত করলে তিনি তিব্বতের প্রশাসনিক ও ধর্মীয় বিভাগের সর্বেসর্বা হয়ে যান। এই সময় সম্রাট কুবলাই খান তিব্বতী বৌদ্ধবিহারগুলির ওপর করবৃদ্ধি করতে চাইলে &#x27;গ্রো-ম্গোন-ছোস-র্গ্যাল-&#x27;ফাগ্স-পা এই সিদ্ধান্তের তীব্র প্রতিবাদ করলে সম্রাট | Starting in 1236, the Mongol prince Kublai, who later ruled as Khagan from 1260–1294, was granted a large appanage in North China by his superior, Ögedei Khan. Karma Pakshi, 2nd Karmapa Lama (1203–1283)—the head lama of the Karma Kagyu lineage of Tibetan Buddhism—rejected Kublai&#x27;s invitation, so instead Kublai invited Drogön Chögyal Phagpa (1235–1280), successor and nephew of Sakya Pandita, who came to his court in 1253. Kublai instituted a unique relationship with the Phagpa lama, which recognized Kublai as a superior sovereign in political affairs and the Phagpa lama as the senior instructor to Kublai in religious affairs. Kublai also made Drogön Chögyal Phagpa the director of the government agency known as the Bureau of Buddhist and Tibetan Affairs and the ruling priest-king of Tibet, which comprised thirteen different states ruled by myriarchies.
 
-### test_query201 · negative_test_query201_00004 · PARTIAL
+### test_query1222 · negative_test_query1222_00000 · PARTIAL
 
-Windows 187704 / 844019 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 5664 passage 16
+Windows 199926 / 478646 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 372 passage 2
 
-Maternal IgG crosses placenta protecting fetus
+Both describe Phagpa&#x27;s authority within Mongol rule, while evaluation adds the administrator and reforms and training describes Khuden.
 
 Evaluation | Training
 ---|---
-মাতৃদেহের IgG অ্যান্টিবডিগুলো অমরা অতিক্রম করে ফিটাসে প্রবেশ করে এবং ফিটাসকে সংক্রামক রোগগুলোর বিরুদ্ধে প্রতিরোধ ক্ষমতা দেয়। মানুষের ক্ষেত্রে অ্যান্টিবডিগুলো প্রায়ক্ষেত্রে গর্ভকালের পঞ্চম মাসে মা থেকে ফিটাসে স্থানান্তর শুরু হয়। ক্ষেত্রবিশেষে পঞ্চম মাসেও অ্যান্টিবডির স্থানান্তর শুরু না হলে অবশ্যই ষষ্ঠ মাসের মধ্যে স্থানান্তর শুরু হয়। | Newborn infants have no prior exposure to microbes and are particularly vulnerable to infection. Several layers of passive protection are provided by the mother. During pregnancy, a particular type of antibody, called IgG, is transported from mother to baby directly across the placenta, so human babies have high levels of antibodies even at birth, with the same range of antigen specificities as their mother. Breast milk or colostrum also contains antibodies that are transferred to the gut of the infant and protect against bacterial infections until the newborn can synthesize its own antibodies. This is passive immunity because the fetus does not actually make any memory cells or antibodies—it only borrows them. This passive immunity is usually short-term, lasting from a few days up to several months. In medicine, protective passive immunity can also be transferred artificially from one individual to another via antibody-rich serum.
+য-ব্জা-পো নামক এক লামাকে &#x27;গ্রো-ম্গোন-ছোস-র্গ্যাল-&#x27;ফাগ্স-পার অধীনে থেকে দ্পোন-ছেন () নামক পদে অধিষ্ঠিত হয়ে সমগ্র তিব্বতের ওপর প্রশাসনিক ও রাজনৈতিক কর্তৃত্বের অধিকার দেওয়া হয়। এরপর মঙ্গোলদের তত্ত্বাবধানে তিব্বতে জনগণনা, ডাকবিভাগ ও সৈন্যনিয়োগ শুরু হয়। &#x27;গ্রো-ম্গোন-ছোস-র্গ্যাল-&#x27;ফাগ্স-পাকে সমগ্র মঙ্গোল সাম্রাজ্যের বৌদ্ধদের ওপর কর্তৃত্বের অধিকার দেওয়া হয়। এই সময় তিনি সা-স্ক্যা বৌদ্ধবিহার স্থাপন করলে | Tibet retained nominal power over religious and regional political affairs, while the Mongols managed a structural and administrative rule over the region, reinforced by the rare military intervention. This existed as a &quot;diarchic structure&quot; under the Yuan emperor, with power primarily in favor of the Mongols. Mongolian prince Khuden gained temporal power in Tibet in the 1240s and sponsored Sakya Pandita, whose seat became the capital of Tibet. Drogön Chögyal Phagpa, Sakya Pandita&#x27;s nephew became Imperial Preceptor of Kublai Khan, founder of the Yuan dynasty.
 
-### test_query202 · negative_test_query202_00000 · PARTIAL
+### test_query1222 · negative_test_query1222_00000 · PARTIAL
 
-Windows 187708 / 603318 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17174 passage 9
+Windows 199924 / 478646 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 372 passage 2
 
-Exploration definition, animal behavior and European voyages
+Both name Phagpa as Kublai&#x27;s preceptor and describe Tibetan authority, while evaluation adds a tax dispute and training gives institutional context.
 
 Evaluation | Training
 ---|---
-অভিযান বলতে বোঝায় কোন তথ্য বা সংস্থান আবিষ্কারের উদ্দেশ্যে অনুসন্ধান করাকে। মানুষ সহ সকল প্রকার প্রাণীরা অভিযান করে থাকে। মানব ইতিহাসে, এর নাটকীয় উত্থান আবিষ্কারের যুগে ঘটেছিল যখন ইউরোপীয় অভিযাত্রীরা বিভিন্ন কারণে বিশ্বের বাকি অংশ যাত্রা করেছিলেন। সেই থেকে আবিষ্কারের যুগ পরবর্তী বড় অনুসন্ধানগুলি মূলত তথ্য অনুসন্ধানের উদ্দেশ্যেই ঘটেছিল। | Exploration is the act of searching for the purpose of discovery of information or resources. Exploration occurs in all non-sessile animal species, including humans. In human history, its most dramatic rise was during the Age of Discovery when European explorers sailed and charted much of the rest of the world for a variety of reasons. Since then, major explorations after the Age of Discovery have occurred for reasons mostly aimed at information discovery. In scientific research, exploration is one of three purposes of empirical research (the other two being description and explanation). The term is commonly used metaphorically. For example, an individual may speak of exploring the Internet, sexuality, etc. Notable periods of human exploration Phoenician galley sailings The Phoenicians (1550 BCE–300 BCE) traded throughout the Mediterranean Sea and Asia Minor though many of their routes are still unknown today. The presence of tin in some Phoenician artifacts suggests that they may have traveled to Britain. Some scientists speculate that they voyaged all the way to Central
+১২৬০ খ্রিষ্টাব্দে কুবলাই খান তাকে গুওশি (國師) বা জাতীয় ধর্মশিক্ষক হিসেবে নিয়োগ করলে তার রাজনৈতিক গুরুত্ব প্রচন্ড রকম ভাবে বেড়ে যায়। কুবলাই খান এরপর তাকে তিব্বতের শাসনকর্তা নিযুক্ত করলে তিনি তিব্বতের প্রশাসনিক ও ধর্মীয় বিভাগের সর্বেসর্বা হয়ে যান। এই সময় সম্রাট কুবলাই খান তিব্বতী বৌদ্ধবিহারগুলির ওপর করবৃদ্ধি করতে চাইলে &#x27;গ্রো-ম্গোন-ছোস-র্গ্যাল-&#x27;ফাগ্স-পা এই সিদ্ধান্তের তীব্র প্রতিবাদ করলে সম্রাট | Tibet retained nominal power over religious and regional political affairs, while the Mongols managed a structural and administrative rule over the region, reinforced by the rare military intervention. This existed as a &quot;diarchic structure&quot; under the Yuan emperor, with power primarily in favor of the Mongols. Mongolian prince Khuden gained temporal power in Tibet in the 1240s and sponsored Sakya Pandita, whose seat became the capital of Tibet. Drogön Chögyal Phagpa, Sakya Pandita&#x27;s nephew became Imperial Preceptor of Kublai Khan, founder of the Yuan dynasty.

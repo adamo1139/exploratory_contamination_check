@@ -2,1502 +2,1502 @@
 
 [Review summary](README.md)
 
-### test_query757 · negative_test_query757_00001 · PARTIAL
+### test_query449 · negative_test_query449_00000 · PARTIAL
 
-Windows 194455 / 629064 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 1593 passage 8
+Windows 190692 / 563083 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14358 passage 5
 
-Stanford professor Andrew Ng founded Coursera
+Saïd&#x27;s 1978 Orientalism analyzes colonial discourse
 
 Evaluation | Training
 ---|---
-কোর্সেরা ২০১২ সালে স্ট্যানফোর্ড বিশ্ববিদ্যালয়ের কম্পিউটার বিজ্ঞান বিভাগের অধ্যাপক অ্যান্ড্রু এনজি এবং ড্যাফনি কলার দ্বারা প্রতিষ্ঠিত হয়। এনজি ও কলার দুজনেই স্ট্যানফোর্ড বিশ্ববিদ্যালয় এর ২০১১ সালের অনলাইন কোর্সের অভিজ্ঞতা থেকে অনুপ্রাণিত হয়, এবং পরবর্তীতে শীঘ্রই তারা স্ট্যানফোর্ড বিশ্ববিদ্যালয় ছেড়ে কোর্সেরা তৈরী করেন। প্রিন্সটন, স্ট্যানফোর্ড, দ্য ইউনিভার্সিটি অব মিশিগান এবং ইউনিভার্সিটি অব | User: 0:03 all of you uh know Andreu in as a famous 0:06 uh computer science professor at 0:08 Stanford was really early on in the 0:10 development of neural networks with gpus 0:13 of course a creator of corsera and 0:15 popular courses like 0:17 deeplearning.ai also the founder and 0:19 Creator uh and early lead of Google 0:22 brain uh but one thing I&#x27;ve always 0:24 wanted to ask you before I hand it over 0:26 Andrew while you&#x27;re on stage uh is a 0:30 question I think would be relevant to 0:31 the whole audience 10 years ago on 0:35 problem set number two of cs229 you gave 0:38 me a 0:39 b and I was wondering I …
+১৯৭৮ সালে এডওয়ার্ড সাঈদের ‘ওরিয়েন্টালিজম’ বা ‘প্রাচ্যতত্ত্ব’ নামে বইটি প্রকাশের পর থেকে একাডেমিক বিষয় হিসেবে প্রাচ্যতত্ত্ব সম্পর্কে বিস্তৃত আলোচনা শুরু হয়। এর পর থেকেই মধ্যপ্রাচ্য, এশিয়া এবং উত্তর আফ্রিকার সমাজগুলোর প্রতি পশ্চিমা বিশ্বের নেতিবাচক মনোভাবকে বোঝাতে ‘প্রাচ্যতত্ত্ব’ শব্দটির বহুল ব্যবহার লক্ষ্য করা যায়। সাঈদের মতে, পশ্চিমা বিশ্ব এই সমাজগুলিকে স্থিতিশীল এবং অনুন্নত হিসাবে উপস্থাপন | -examines colonial literature, especially concentrating upon the social discourse, between the colonizer and the colonized, that shaped and produced the literature. In Orientalism (1978), Edward Saïd analyzed the fiction of Honoré de Balzac, Charles Baudelaire, and Lautréamont (Isidore-Lucien Ducasse), and explored how they were influenced, and
 
-### test_query757 · negative_test_query757_00001 · PARTIAL
+### test_query449 · negative_test_query449_00001 · PARTIAL
 
-Windows 194455 / 785043 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 12218 passage 0
+Windows 190694 / 664375 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 5261 passage 12
 
-Stanford professor Ng co-founded online platform Coursera
+Orient from Latin oriens, direction of sunrise
 
 Evaluation | Training
 ---|---
-কোর্সেরা ২০১২ সালে স্ট্যানফোর্ড বিশ্ববিদ্যালয়ের কম্পিউটার বিজ্ঞান বিভাগের অধ্যাপক অ্যান্ড্রু এনজি এবং ড্যাফনি কলার দ্বারা প্রতিষ্ঠিত হয়। এনজি ও কলার দুজনেই স্ট্যানফোর্ড বিশ্ববিদ্যালয় এর ২০১১ সালের অনলাইন কোর্সের অভিজ্ঞতা থেকে অনুপ্রাণিত হয়, এবং পরবর্তীতে শীঘ্রই তারা স্ট্যানফোর্ড বিশ্ববিদ্যালয় ছেড়ে কোর্সেরা তৈরী করেন। প্রিন্সটন, স্ট্যানফোর্ড, দ্য ইউনিভার্সিটি অব মিশিগান এবং ইউনিভার্সিটি অব | Andrew Yan-Tak Ng (; born 1976) is a Chinese American computer scientist. He is the former chief scientist at Baidu, where he led the company&#x27;s Artificial Intelligence Group. He is an adjunct professor (formerly associate professor) at Stanford University. Ng is also the co-founder and chairman of Coursera, an online education platform.
+প্রাচ্যতত্ত্ব বলতে প্রাচ্য অর্থাৎ পাশ্চাত্যের বিপরীত সাংস্কৃতিক জগতকে বোঝায়। ইংরেজি ওরিয়েন্ট শব্দটি ফরাসি ভাষা থেকে ইংরেজি ভাষায় প্রবেশ করেছে। ফরাসি ওরিয়েন্স মূল শব্দটি আবার ল্যাটিন ওরিয়েন্স শব্দটির সমার্থক যা বিশ্বের পূর্ব অংশকে ইঙ্গিত করে যেখানে সূর্যের উদয় হয়। পরিভাষাটি অবশ্য সময়ের পরিক্রমায় ভৌগোলিক পরিভাষা রূপেও ব্যবহৃত হচ্ছে। &quot;প্রাচ্য&quot; শব্দটি দ্বারা মূলত ভূমধ্যসাগর এবং দক্ষিণ ইউরোপের | Assistant: The Latin word for &quot;east&quot; is &quot;oriens,&quot; from the verb &quot;oriri,&quot; which means &quot;to rise.&quot; This refers to the direction of the rising sun. The word &quot;orient&quot; in English is derived from this Latin term and is used to mean &quot;the East&quot; in a broad sense, especially in a cultural or geographical context. It is also the root for the English word &quot;orientation,&quot; referring to one&#x27;s position or direction relative to the points of a compass or other specific directions. User: What is the etymology of crass?
 
-### test_query76 · negative_test_query76_00003 · PARTIAL
+### test_query45 · negative_test_query45_00001 · PARTIAL
 
-Windows 186247 / 744085 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6659 passage 2
+Windows 185814 / 1526761 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 9908 passage 11
 
-Ibn Nusayr founder and Syrian Lebanese Alawites
+Ladakh boundaries with Tibet and Kashmir match
 
 Evaluation | Training
 ---|---
-আলায়েজিজমের পরে আলাওয়াইটস রয়েছে, যাদের নুসায়রিস, নুসাইরিস, নামিরিয়া বা আনসারিয়াও বলা হয়। তাদের মাযহাব ইবনে নুসর দ্বারা প্রতিষ্ঠিত হয়েছিল এবং তাদের আকীদা আল-খাব্বি বিকাশ করেছেন। তারা ‘মায়মন ইবনে আবু’ল-কাসিম সুলায়মান ইবনে আহমাদ ইবনে-তাবারানী ফিকহ’ আলাওয়িসের চিলি আকিদা অনুসরণ করেন। [৩২] [৩৩] তাদের মধ্যে সামান্য পরিমাণে এক মিলিয়নেরও বেশি মানুষ সিরিয়া এবং লেবাননে বাস করে [[৩৪] | The Alawis, also rendered as Alawites (Arabic: علوية‎ ‎ &quot;Alawīyyah&quot;), are a syncretic closed religion. Due to politics, the Alawites (Hamdanites) have been categorised under the Twelver branch of Shia Islam, primarily centered in Syria. Despite this political agenda to Islamiscise the Alawites, they still maintain their autonomy as a separate monotheistic religion. The eponymously named Alawites revere Khidr, considered to be the biblical figure Elijah. However, they are generally considered to be Ghulat by most other sects of Islam. The sect is believed to have been founded by Ibn Nusayr during the 9th century, and fully established as a religion For this reason, Alawites are sometimes called Nusayris (Arabic: نصيرية‎ ‎ &quot;Nuṣayrīyyah&quot;), though the term has come to be used as a pejorative in the modern era. Another name, &quot;Ansari&quot; (Arabic: انصارية‎ ‎ &quot;Anṣāriyyah&quot;), is believed to be a mistransliteration of &quot;Nusayri&quot;. Today, Alawites represent 11 percent of the Syrian population and are a significant minority in Turkey and northern Lebanon. There is
+ঐতিহাসিকভাবে, এই অঞ্চলে বাল্টিস্তান ( বালতিউল ) উপত্যকা অন্তর্ভুক্ত ছিল (এখন বেশিরভাগই পাকিস্তান শাসিত কাশ্মীরের অংশে), পুরো সিন্ধু উপত্যকা, দক্ষিণে প্রত্যন্ত জান্সকার, লাহৌল এবং স্পিতি, রুডোক অঞ্চল সহ এনগারির বেশিরভাগ অংশ এবং গুজ। পূর্বে, উত্তর-পূর্বে আকসাই চিন এবং লাদাখ রেঞ্জের খারদং লা এর উত্তরে নুব্রা উপত্যকা। সমসাময়িক লাদাখ পূর্বে তিব্বত, দক্ষিণে লাহৌল এবং স্পিতি অঞ্চল, পশ্চিমে কাশ্মীর উপত্যকা, জম্মু এবং | Ladakh () is a region administered by India as a union territory and constitutes an eastern portion of the larger Kashmir region that has been the subject of a dispute between India and Pakistan since 1947 and India and China since 1959. Ladakh is bordered by the Tibet Autonomous Region to the east, the Indian state of Himachal Pradesh to the south, both the Indian-administered union territory of Jammu and Kashmir and the Pakistan-administered Gilgit-Baltistan to the west, and the southwest corner of Xinjiang across the Karakoram Pass in the far north. It extends from the Siachen Glacier in the Karakoram range to the north to the main Great Himalayas to the south. The eastern end, consisting of the uninhabited Aksai Chin plains, is claimed by the Indian Government as part of Ladakh, and has been under Chinese control since 1962.
 
-### test_query76 · negative_test_query76_00006 · PARTIAL
+### test_query45 · negative_test_query45_00001 · PARTIAL
 
-Windows 186252 / 723281 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 4041 passage 2
+Windows 185815 / 1526761 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 9908 passage 11
 
-Al-Tayyib and al-Hafiz rival succession after al-Amir
+Ladakh borders Xinjiang via Karakoram and Baltistan
 
 Evaluation | Training
 ---|---
-হরা হ&#x27;ল তাইয়বীর একটি অফসুট, যা নিজেই মুস্তালির একটি শাখা ছিল। হাফিজি শাখা মুস্তালির আরেকটি শাখাকে সমর্থন করে তাইয়্যি মুস্তালি ফাতিমিদের সাথে বিভক্ত হয়েছিলেন, যারা আল-আমিরকে তাদের শেষ ইমাম হিসাবে স্বীকৃতি দেয়। আল-আমিরের পরের তায়েব আবী-ল-কাসেম পরবর্তী অধিকারী ইমাম ছিলেন বলে তাইয়াবি বিশ্বাস করার কারণে এই বিভক্তি ঘটেছিল। হাফিজীরা নিজেরা আল-হাফিজকে আল-আমিরের পরের সঠিক ইমাম হিসাবে বিবেচনা করেছিল। বোহররা | Al-Ṭayyib Abū&#x27;l-Qāṣim ibn al-Manṣūr (Arabic: الطيب أبو القاسم بن المنصور‎ ‎ ) was, according to the Mustaali sect of Isma&#x27;ilism, the twenty-first Imam and the last Caliph of the Fatimid Caliphate. Abul-Qāṣim was the son of the twentieth Fatimid Imam, al-Amir bi-Ahkami&#x27;l-Lah, who ruled Egypt from 1101-30. He was born in Cairo on Sunday, March 16, 1130 (4th Rabi&#x27; al-thani, 524 AH) and was 2 years 7 months old when his father, al-Amir, was assassinated in the night of (Thursday, October 15, 1132, 4th Dhu al-Qi&#x27;dah, 526 AH). Tayyib was reported to be about two years old at the time of al-Amir&#x27;s assassination. Al-Hafiz was appointed representative Caliph on behalf of Imam Al-Tayyib. Later al-Hafiz declared himself as Imam and Caliph in 528 AH/1134 AD and Al-Tayyib was taken into hiding.
+ত, দক্ষিণে লাহৌল এবং স্পিতি অঞ্চল, পশ্চিমে কাশ্মীর উপত্যকা, জম্মু এবং বালতিউল অঞ্চল এবং সুদূর উত্তরে কারাকোরাম গিরিপথ জুড়ে জিনজিয়াংয়ের দক্ষিণ-পশ্চিম কোণে সীমাবদ্ধ। লাদাখ এবং তিব্বত মালভূমির মধ্যে ঐতিহাসিক কিন্তু অস্পষ্ট বিভাজন উত্তরে রুডোকের পূর্বে আলিং কাংরি এবং মাভাং কাংরি সহ শৈলশিরাগুলির জটিল গোলকধাঁধায় শুরু হয় এবং উত্তর-পশ্চিম নেপালের দিকে দক্ষিণ-পূর্ব দিকে চলতে থাকে। বিভক্তির আগে, বাল্টিস্তান | Ladakh () is a region administered by India as a union territory and constitutes an eastern portion of the larger Kashmir region that has been the subject of a dispute between India and Pakistan since 1947 and India and China since 1959. Ladakh is bordered by the Tibet Autonomous Region to the east, the Indian state of Himachal Pradesh to the south, both the Indian-administered union territory of Jammu and Kashmir and the Pakistan-administered Gilgit-Baltistan to the west, and the southwest corner of Xinjiang across the Karakoram Pass in the far north. It extends from the Siachen Glacier in the Karakoram range to the north to the main Great Himalayas to the south. The eastern end, consisting of the uninhabited Aksai Chin plains, is claimed by the Indian Government as part of Ladakh, and has been under Chinese control since 1962.
 
-### test_query76 · negative_test_query76_00006 · PARTIAL
+### test_query45 · negative_test_query45_00004 · PARTIAL
 
-Windows 186253 / 723281 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 4041 passage 2
+Windows 185820 / 734473 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 5426 passage 8
 
-Tayib twenty-first imam disappears after Hafiz claims title
+Saltoro borders Siachen, among longest nonpolar glaciers
 
 Evaluation | Training
 ---|---
-া আল-হাফিজকে আল-আমিরের পরের সঠিক ইমাম হিসাবে বিবেচনা করেছিল। বোহররা বিশ্বাস করেন যে তাদের একুশতম ইমাম, তৈয়ব আবি আল-কাসিম একাকীত্বের মধ্যে চলে গিয়ে দাই-আল-মুতালাক (الداعي المطلق), মাযুন (مأذون) এবং মুকাসির (مكاسر) এর অফিস স্থাপন করেছিলেন। বোহরা মুস্তালির একমাত্র বেঁচে থাকা শাখা এবং এগুলি দাউদি বোহরা, সুলাইমানি বোহরা এবং আলাভি বোহরায় বিভক্ত হয়ে পড়েছে। | Al-Ṭayyib Abū&#x27;l-Qāṣim ibn al-Manṣūr (Arabic: الطيب أبو القاسم بن المنصور‎ ‎ ) was, according to the Mustaali sect of Isma&#x27;ilism, the twenty-first Imam and the last Caliph of the Fatimid Caliphate. Abul-Qāṣim was the son of the twentieth Fatimid Imam, al-Amir bi-Ahkami&#x27;l-Lah, who ruled Egypt from 1101-30. He was born in Cairo on Sunday, March 16, 1130 (4th Rabi&#x27; al-thani, 524 AH) and was 2 years 7 months old when his father, al-Amir, was assassinated in the night of (Thursday, October 15, 1132, 4th Dhu al-Qi&#x27;dah, 526 AH). Tayyib was reported to be about two years old at the time of al-Amir&#x27;s assassination. Al-Hafiz was appointed representative Caliph on behalf of Imam Al-Tayyib. Later al-Hafiz declared himself as Imam and Caliph in 528 AH/1134 AD and Al-Tayyib was taken into hiding.
+সিয়াচেন হিমবাহ বিতর্কিত ভারত-পাকিস্তান সীমান্ত বরাবর হিমালয় পর্বতমালার পূর্ব কারাকোরাম রেঞ্জে অবস্থিত। কারাকোরাম রেঞ্জ একটি বিশাল জলাশয় গঠন করে যা চীনকে ভারতীয় উপমহাদেশ থেকে আলাদা করে এবং কখনও কখনও &quot;তৃতীয় মেরু&quot; বলা হয়।হিমবাহটি অবিলম্বে পশ্চিমে সালতোরো রিজ এবং পূর্বে প্রধান কারাকোরাম রেঞ্জের মধ্যে অবস্থিত। এ দীর্ঘ, এটি কারাকোরামের দীর্ঘতম হিমবাহ এবং বিশ্বের অ-মেরু অঞ্চলে দ্বিতীয় দীর্ঘতম হিমবাহ। এটি | The Saltoro Mountains are a subrange of the Karakoram Range. They are located in the heart of the Karakoram, on the southwest side of the Siachen Glacier, one of the two longest glaciers outside of the polar regions. The name given to this range is shared with the Saltoro Valley which is located to the west of this range, downslope on the Pakistan side of the Actual Ground Position Line.
 
-### test_query760 · negative_test_query760_00004 · PARTIAL
+### test_query450 · negative_test_query450_00000 · PARTIAL
 
-Windows 194496 / 1598557 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 21321 passage 7
+Windows 190710 / 612479 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17877 passage 11
 
-Madhvacharya dates and leadership of dualist Vedanta
+Heaven and hell visit, meetings with earlier prophets
 
 Evaluation | Training
 ---|---
-বৈষ্ণবধর্মে, দ্বৈত (দ্বৈতবাদী) দর্শনের প্রতিষ্ঠাতা মধ্বাচার্য (১২৩৮-১৩১৭) এর সর্বদর্শন-সংগ্রহে সিদ্ধি শব্দটি ব্যবহৃত হয়। | Madhvāchārya (; ; CE 1199–1278 or CE 1238–1317), and also known as Purna Prajna () and Ānanda Tīrtha, was an Indian philosopher, theologian and the chief proponent of the Dvaita (dualism) school of Vedanta. Madhva called his philosophy Tattvavāda meaning &quot;arguments from a realist viewpoint&quot;.
+ইসলামি ভাষ্যমতে মুহাম্মাদ এক রাতে মক্কায় অবস্থিত মসজিদুল হারাম থেকে জেরুজালেমে অবস্থিত মসজিদুল আকসায় যান; এই ভ্রমণ ইসলামে ইসরা নামে পরিচিত। পবিত্র হাদিস শরীফ ও সাহাবা-আজমাঈ&#x27;নদের বর্ণনানুযায়ী, মসজিদুল আকসা থেকে তিনি বুরাক (একটি ঐশ্বরিক বাহন বিশেষ)&#x27;এ করে উর্দ্ধারোহণ করেন এবং মহান স্রষ্টার সান্নিধ্য লাভ করেন। এসময় তিনি বেহেশ্‌ত ও দোজখ অবলোকন করেন এবং ইব্রাহিম, মূসা ও ঈসা নবিদের সাথে সাক্ষাৎ করেন। এই যাত্রা | toured heaven and hell, and spoke with earlier prophets, such as Abraham, Moses, and Jesus. Ibn Ishaq, author of the first biography of Muhammad, presents the event as a spiritual experience; later historians, such as Al-Tabari and Ibn Kathir, present it as a physical journey. Some western scholars hold that the Isra and Mi&#x27;raj journey traveled through the heavens from the sacred enclosure at Mecca to the celestial al-Baytu
 
-### test_query760 · negative_test_query760_00004 · PARTIAL
+### test_query450 · negative_test_query450_00000 · PARTIAL
 
-Windows 194496 / 1600442 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 21643 passage 9
+Windows 190711 / 612479 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17877 passage 11
 
-Madhvacharya founded Hindu dualist Dvaita school
+Prophets encountered, spiritual versus physical journey interpretations
 
 Evaluation | Training
 ---|---
-বৈষ্ণবধর্মে, দ্বৈত (দ্বৈতবাদী) দর্শনের প্রতিষ্ঠাতা মধ্বাচার্য (১২৩৮-১৩১৭) এর সর্বদর্শন-সংগ্রহে সিদ্ধি শব্দটি ব্যবহৃত হয়। | Dvaita Vedanta (); (originally known as Tattvavada; IAST: Tattvavāda), is a sub-school in the Vedanta tradition of Hindu philosophy. The term Tattvavada literally means &quot;arguments from a realist viewpoint&quot;. The Tattvavada (Dvaita) Vedanta sub-school was founded by the 13th-century Indian philosopher-saint Madhvacharya. Madhvacharya believed in three entities: God, jiva (soul), and jada (maya, matter). The Dvaita Vedanta school believes that God and the individual souls (jīvātman) exist as independent realities, and these are distinct, being said that Vishnu (Narayana) is independent (svatantra), and souls are dependent (paratantra) on him.
+োকন করেন এবং ইব্রাহিম, মূসা ও ঈসা নবিদের সাথে সাক্ষাৎ করেন। এই যাত্রা মুসলমানদের কাছে মি&#x27;রাজ নামে পরিচিত। ইসলামি সূত্রানুসারে, এই সম্পূর্ণ যাত্রার সময়ে পৃথিবীতে কোনো সময়ই অতিবাহিত হয় নি বলে ধারণা করা হয়। মুহাম্মাদের প্রথম জীবনীকার ইবনে ইসহাক ঘটনাটি আধ্যাত্মিকভাবে সংঘটিত হয়েছিল বলে যুক্তি উপস্থাপন করেন, অন্যদিকে পরবর্তী সময়ে আল-তাবারি ও ইবনে কাসিরদের মত যুক্তিবাদী ইসলামী ইতিহাসবেত্তাদের মতে মি&#x27;রাজে | toured heaven and hell, and spoke with earlier prophets, such as Abraham, Moses, and Jesus. Ibn Ishaq, author of the first biography of Muhammad, presents the event as a spiritual experience; later historians, such as Al-Tabari and Ibn Kathir, present it as a physical journey. Some western scholars hold that the Isra and Mi&#x27;raj journey traveled through the heavens from the sacred enclosure at Mecca to the celestial al-Baytu
 
-### test_query761 · negative_test_query761_00000 · PARTIAL
+### test_query450 · negative_test_query450_00000 · PARTIAL
 
-Windows 194501 / 1484721 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4133 passage 3
+Windows 190710 / 612478 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17877 passage 11
 
-Widespread bird rated least concern despite trend mismatch
+Night journey to al-Aqsa, heaven, hell and prophets
 
 Evaluation | Training
 ---|---
-ামের অর্থ চওড়াঠুঁটি হাঁস (লাতিন: anus = হাঁস; গ্রিক = platurhunkhos = প্রশস্ত ঠোঁট)। বিশ্বজনীন প্রজাতি হিসেবে সারা পৃথিবীতে এক বিশাল এলাকা জুড়ে এরা বিস্তৃত, প্রায় ২ কোটি ২৫ লক্ষ বর্গ কিলোমিটার এলাকা জুড়ে এদের আবাস। বিগত কয়েক দশক ধরে এদের সংখ্যা ক্রমেই কমছে, তবে এখনও আশঙ্কাজনক পর্যায়ে যেয়ে পৌঁছেনি। সেকারণে আই. ইউ. সি. এন. এই প্রজাতিটিকে ন্যূনতম বিপদগ্রস্ত বলে ঘোষণা করেছে। বাংলাদেশের বন্যপ্রাণী আইনে এ প্রজাতিটি সংরক্ষিত। | This bird has a very wide range, is fairly common and is presumed to have a large total population. The population trend is thought to be stable and the International Union for Conservation of Nature has rated the bird&#x27;s conservation status as being of &quot;least concern&quot;.
+ইসলামি ভাষ্যমতে মুহাম্মাদ এক রাতে মক্কায় অবস্থিত মসজিদুল হারাম থেকে জেরুজালেমে অবস্থিত মসজিদুল আকসায় যান; এই ভ্রমণ ইসলামে ইসরা নামে পরিচিত। পবিত্র হাদিস শরীফ ও সাহাবা-আজমাঈ&#x27;নদের বর্ণনানুযায়ী, মসজিদুল আকসা থেকে তিনি বুরাক (একটি ঐশ্বরিক বাহন বিশেষ)&#x27;এ করে উর্দ্ধারোহণ করেন এবং মহান স্রষ্টার সান্নিধ্য লাভ করেন। এসময় তিনি বেহেশ্‌ত ও দোজখ অবলোকন করেন এবং ইব্রাহিম, মূসা ও ঈসা নবিদের সাথে সাক্ষাৎ করেন। এই যাত্রা | verses and the story itself eventually became the only acceptable orthodox Muslim position. In 617, the leaders of Makhzum and Banu Abd-Shams, two important Quraysh clans, declared a public boycott against Banu Hashim, their commercial rival, to pressure it into withdrawing its protection of Muhammad. The boycott lasted three years but eventually collapsed as it failed in its objective. During this, Muhammad was only able to preach during the holy pilgrimage months in which all hostilities between Arabs was suspended. Isra and Mi&#x27;raj Islamic tradition states that in 620, Muhammad experienced the Isra and Mi&#x27;raj, a miraculous night-long journey said to have occurred with the angel Gabriel. At the journey&#x27;s beginning, the Isra, he is said to have travelled from Mecca on a winged steed (Buraq) to &quot;the farthest mosque&quot; (in Arabic: masjid al-aqsa). Later, during the Mi&#x27;raj, Muhammad is said to have toured heaven and hell, and spoke with earlier prophets, such as Abraham, Moses, and Jesus. Ibn Ishaq, author of the first biography of Muhammad, presents the event as a spiritual
 
-### test_query761 · negative_test_query761_00000 · PARTIAL
+### test_query450 · negative_test_query450_00000 · PARTIAL
 
-Windows 194501 / 1608424 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 23003 passage 5
+Windows 190711 / 612478 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17877 passage 11
 
-IUCN least concern given broad geographic range
+Mi&#x27;raj prophets and Ibn Ishaq&#x27;s spiritual interpretation
 
 Evaluation | Training
 ---|---
-ামের অর্থ চওড়াঠুঁটি হাঁস (লাতিন: anus = হাঁস; গ্রিক = platurhunkhos = প্রশস্ত ঠোঁট)। বিশ্বজনীন প্রজাতি হিসেবে সারা পৃথিবীতে এক বিশাল এলাকা জুড়ে এরা বিস্তৃত, প্রায় ২ কোটি ২৫ লক্ষ বর্গ কিলোমিটার এলাকা জুড়ে এদের আবাস। বিগত কয়েক দশক ধরে এদের সংখ্যা ক্রমেই কমছে, তবে এখনও আশঙ্কাজনক পর্যায়ে যেয়ে পৌঁছেনি। সেকারণে আই. ইউ. সি. এন. এই প্রজাতিটিকে ন্যূনতম বিপদগ্রস্ত বলে ঘোষণা করেছে। বাংলাদেশের বন্যপ্রাণী আইনে এ প্রজাতিটি সংরক্ষিত। | It is listed as being of least concern by the International Union for Conservation of Nature (IUCN) on the IUCN Red List due to its sufficiently large range and a lack of significant population decline, but is threatened by habitat destruction.
+োকন করেন এবং ইব্রাহিম, মূসা ও ঈসা নবিদের সাথে সাক্ষাৎ করেন। এই যাত্রা মুসলমানদের কাছে মি&#x27;রাজ নামে পরিচিত। ইসলামি সূত্রানুসারে, এই সম্পূর্ণ যাত্রার সময়ে পৃথিবীতে কোনো সময়ই অতিবাহিত হয় নি বলে ধারণা করা হয়। মুহাম্মাদের প্রথম জীবনীকার ইবনে ইসহাক ঘটনাটি আধ্যাত্মিকভাবে সংঘটিত হয়েছিল বলে যুক্তি উপস্থাপন করেন, অন্যদিকে পরবর্তী সময়ে আল-তাবারি ও ইবনে কাসিরদের মত যুক্তিবাদী ইসলামী ইতিহাসবেত্তাদের মতে মি&#x27;রাজে | verses and the story itself eventually became the only acceptable orthodox Muslim position. In 617, the leaders of Makhzum and Banu Abd-Shams, two important Quraysh clans, declared a public boycott against Banu Hashim, their commercial rival, to pressure it into withdrawing its protection of Muhammad. The boycott lasted three years but eventually collapsed as it failed in its objective. During this, Muhammad was only able to preach during the holy pilgrimage months in which all hostilities between Arabs was suspended. Isra and Mi&#x27;raj Islamic tradition states that in 620, Muhammad experienced the Isra and Mi&#x27;raj, a miraculous night-long journey said to have occurred with the angel Gabriel. At the journey&#x27;s beginning, the Isra, he is said to have travelled from Mecca on a winged steed (Buraq) to &quot;the farthest mosque&quot; (in Arabic: masjid al-aqsa). Later, during the Mi&#x27;raj, Muhammad is said to have toured heaven and hell, and spoke with earlier prophets, such as Abraham, Moses, and Jesus. Ibn Ishaq, author of the first biography of Muhammad, presents the event as a spiritual
 
-### test_query761 · negative_test_query761_00000 · DIFFERENT
+### test_query450 · negative_test_query450_00000 · PARTIAL
 
-Windows 194501 / 1434545 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 48572 passage 4
+Windows 190710 / 818682 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 2837 passage 3
 
-Least concern shared, population trends disagree
+Jerusalem al-Aqsa endpoint of Muhammad&#x27;s night journey
 
 Evaluation | Training
 ---|---
-ামের অর্থ চওড়াঠুঁটি হাঁস (লাতিন: anus = হাঁস; গ্রিক = platurhunkhos = প্রশস্ত ঠোঁট)। বিশ্বজনীন প্রজাতি হিসেবে সারা পৃথিবীতে এক বিশাল এলাকা জুড়ে এরা বিস্তৃত, প্রায় ২ কোটি ২৫ লক্ষ বর্গ কিলোমিটার এলাকা জুড়ে এদের আবাস। বিগত কয়েক দশক ধরে এদের সংখ্যা ক্রমেই কমছে, তবে এখনও আশঙ্কাজনক পর্যায়ে যেয়ে পৌঁছেনি। সেকারণে আই. ইউ. সি. এন. এই প্রজাতিটিকে ন্যূনতম বিপদগ্রস্ত বলে ঘোষণা করেছে। বাংলাদেশের বন্যপ্রাণী আইনে এ প্রজাতিটি সংরক্ষিত। | IUCN has assessed this bird as least concern with the population trend being assessed as stable. This is due to the species being able to tolerate degraded forest and cultivated areas unlike other forest specialists.
+ইসলামি ভাষ্যমতে মুহাম্মাদ এক রাতে মক্কায় অবস্থিত মসজিদুল হারাম থেকে জেরুজালেমে অবস্থিত মসজিদুল আকসায় যান; এই ভ্রমণ ইসলামে ইসরা নামে পরিচিত। পবিত্র হাদিস শরীফ ও সাহাবা-আজমাঈ&#x27;নদের বর্ণনানুযায়ী, মসজিদুল আকসা থেকে তিনি বুরাক (একটি ঐশ্বরিক বাহন বিশেষ)&#x27;এ করে উর্দ্ধারোহণ করেন এবং মহান স্রষ্টার সান্নিধ্য লাভ করেন। এসময় তিনি বেহেশ্‌ত ও দোজখ অবলোকন করেন এবং ইব্রাহিম, মূসা ও ঈসা নবিদের সাথে সাক্ষাৎ করেন। এই যাত্রা | Al - Aqsa Mosque (Arabic: المسجد الاقصى ‎ ‎ Al - Masjid al - &#x27;Aqṣā, IPA: (ʔælˈmæsdʒɪd ælˈʔɑqsʕɑ) (listen), ``the Farthest Mosque &#x27;&#x27;), also known as Al - Aqsa and Bayt al - Maqdis, is the third holiest site in Islam and is located in the Old City of Jerusalem. Whilst the entire site on which the silver - domed mosque sits, along with the Dome of the Rock, seventeen gates, and four minarets, was itself historically known as the Al - Aqsa Mosque, today a narrower definition prevails, and the wider compound is usually referred to as al - Haram ash - Sharif (`` the Noble Sanctuary&#x27;&#x27;), or the Temple Mount, the holiest site in Judaism. Muslims believe that Muhammad was transported from the Sacred Mosque in Mecca to al - Aqsa during the Night Journey. Islamic tradition holds that Muhammad led prayers towards this site until the seventeenth month after the emigration, when God directed him to turn towards the Kaaba.
 
-### test_query761 · negative_test_query761_00000 · PARTIAL
+### test_query450 · negative_test_query450_00001 · PARTIAL
 
-Windows 194501 / 1561170 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 15105 passage 7
+Windows 190713 / 612472 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17877 passage 8
 
-Broad range and IUCN least concern assessment
+Pilgrim converts pledged allegiance at Aqaba
 
 Evaluation | Training
 ---|---
-ামের অর্থ চওড়াঠুঁটি হাঁস (লাতিন: anus = হাঁস; গ্রিক = platurhunkhos = প্রশস্ত ঠোঁট)। বিশ্বজনীন প্রজাতি হিসেবে সারা পৃথিবীতে এক বিশাল এলাকা জুড়ে এরা বিস্তৃত, প্রায় ২ কোটি ২৫ লক্ষ বর্গ কিলোমিটার এলাকা জুড়ে এদের আবাস। বিগত কয়েক দশক ধরে এদের সংখ্যা ক্রমেই কমছে, তবে এখনও আশঙ্কাজনক পর্যায়ে যেয়ে পৌঁছেনি। সেকারণে আই. ইউ. সি. এন. এই প্রজাতিটিকে ন্যূনতম বিপদগ্রস্ত বলে ঘোষণা করেছে। বাংলাদেশের বন্যপ্রাণী আইনে এ প্রজাতিটি সংরক্ষিত। | This species has an extremely large range, and hence does not approach the thresholds for Vulnerable under the range size criterion (Extent of Occurrence &lt;20,000 km combined with a declining or fluctuating range size, habitat extent/quality, or population size and a small number of locations or severe fragmentation). The population trend appears to be stable, and hence the species does not approach the thresholds for Vulnerable under the population trend criterion (&gt;30% decline over ten years or three generations). The population size has not been quantified, but it is not believed to approach the thresholds for Vulnerable under the population size criterion (&lt;10,000 mature individuals with a continuing decline estimated to be &gt;10% in ten years or three generations, or with a specified population structure). For these reasons the species is evaluated as Least Concern by the IUCN.
+মুহাম্মাদের আহ্বানে মক্কায় বেশকিছু লোক ইসলামের প্রতি উৎসাহী হয়ে ইসলাম গ্রহণ করে। তারা মূলত হজ্জ করতে এসে ইসলামে দাওয়াত পেয়েছিল। এরা আকাবা নামক স্থানে মুহাম্মাদের কাছে শপথ করে যে তারা যে কোনো অবস্থায় তাদের নবি মুহাম্মাদকে রক্ষা করবে এবং ইসলাম প্রসারে কাজ করবে। এই শপথগুলো আকাবার শপথ নামে সুপরিচিত। এই শপথগুলোর মাধ্যমেই মদিনায় ইসলাম প্রতিষ্ঠার উপযোগী পরিবেশ সৃষ্টি হয় এবং একসময় মদিনার ১২টি গোত্রের | ) made it possible for him to safely re-enter his native city. Many people were visiting Mecca on business or as pilgrims to the Kaaba. Muhammad took this opportunity to look for a new home for himself and his followers. After several unsuccessful negotiations, he found hope with some men from Yathrib (later called Medina). The Arab population of Yathrib were familiar with monotheism and were prepared for the appearance of a prophet because a Jewish community existed there. They also hoped, by the means of Muhammad and the new faith, to gain supremacy over Mecca; the Yathrib were jealous of its importance as the place of pilgrimage. Converts to Islam came from nearly all Arab tribes in Medina; by June of the subsequent year, seventy-five Muslims came to Mecca for pilgrimage and to meet Muhammad. Meeting him secretly by night, the group made what is known as the &quot;Second Pledge of al-`Aqaba&quot;, or, in Orientalists&#x27; view, the &quot;Pledge of War&quot;. Following the pledges at Aqabah, Muhammad encouraged his followers to emigrate to Yathrib. As with the migration to Abyssinia, the Quraysh
 
-### test_query761 · negative_test_query761_00002 · PARTIAL
+### test_query450 · negative_test_query450_00001 · PARTIAL
 
-Windows 194504 / 1570027 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 16514 passage 14
+Windows 190714 / 612474 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17877 passage 9
 
-Linnaeus applied binomial names in Systema Naturae
+Twelve clans invited Muhammad after Bu&#x27;ath feud
 
 Evaluation | Training
 ---|---
-অষ্টাদশ শতকে ক্যারোলাস লিনিয়াস তার অবিস্মরণীয় সিস্তেমা নাতুরি (Systema Naturae) গ্রন্থে সর্বপ্রথম যে সমস্ত প্রজাতির দ্বিপদ নাম প্রদান করেন, তার মধ্যে নীলশির একটি। লিনিয়াসের দেওয়া নামটি এখনও পর্যন্ত এর বৈজ্ঞানিক নাম হিসেবে বহাল আছে। | (originally in Latin written with the ligature æ) is one of the major works of the Swedish botanist, zoologist and physician Carl Linnaeus (1707–1778) and introduced the Linnaean taxonomy. Although the system, now known as binomial nomenclature, was partially developed by the Bauhin brothers, Gaspard and Johann, Linnaeus was first to use it consistently throughout his book. The first edition was published in 1736. The full title of the 10th edition (1758), which was the most important one, was or translated: &quot;System of nature through the three kingdoms of nature, according to classes, orders, genera and species, with characters, differences, synonyms, places&quot;.
+প্রতিষ্ঠার উপযোগী পরিবেশ সৃষ্টি হয় এবং একসময় মদিনার ১২টি গোত্রের নেতারা একটি প্রতিনিধিদল প্রেরণের মাধ্যমে মুহাম্মাদকে মদিনায় আসার আমন্ত্রণ জানায়। মদিনা তথা ইয়াসরিবে অনেক আগে থেকে প্রায় ৬২০ সাল পর্যন্ত গোত্র গোত্র এবং ইহুদিদের সাথে অন্যদের যুদ্ধ লেগে থাকে। বিশেষত বুয়াছের যুদ্ধে সবগুলো গোত্র যুদ্ধে অংশ নেওয়ায় প্রচুর রক্তপাত ঘটে। এ থেকে মদিনার লোকেরা বুঝতে সমর্থ হয়েছিল যে, রক্তের বিনিময়ে রক্ত | emigration. However, almost all Muslims managed to leave.Peterson (2006), pp. 86–9 Hijra The Hijra is the migration of Muhammad and his followers from Mecca to Medina in 622 CE. In June 622, warned of a plot to assassinate him, Muhammad secretly slipped out of Mecca and moved his followers to Medina, 450 km north of Mecca. Migration to Medina A delegation, consisting of the representatives of the twelve important clans of Medina, invited Muhammad to serve as chief arbitrator for the entire community; due to his status as a neutral outsider. There was fighting in Yathrib: primarily the dispute involved its Arab and Jewish inhabitants, and was estimated to have lasted for around a hundred years before 620. The recurring slaughters and disagreements over the resulting claims, especially after the Battle of Bu&#x27;ath in which all clans were involved, made it obvious to them that the tribal concept of blood-feud and an eye for an eye were no longer workable unless there was one man with authority to adjudicate in disputed cases. The delegation from Medina pledged themselves and
 
-### test_query761 · negative_test_query761_00002 · DIFFERENT
+### test_query450 · negative_test_query450_00001 · PARTIAL
 
-Windows 194504 / 1192760 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 10876 passage 15
+Windows 190715 / 612474 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17877 passage 9
 
-Woodland kingfisher changed genus, different bird
+Blood-feud prompted arbitration invitation, followed by 622 migration
 
 Evaluation | Training
 ---|---
-অষ্টাদশ শতকে ক্যারোলাস লিনিয়াস তার অবিস্মরণীয় সিস্তেমা নাতুরি (Systema Naturae) গ্রন্থে সর্বপ্রথম যে সমস্ত প্রজাতির দ্বিপদ নাম প্রদান করেন, তার মধ্যে নীলশির একটি। লিনিয়াসের দেওয়া নামটি এখনও পর্যন্ত এর বৈজ্ঞানিক নাম হিসেবে বহাল আছে। | The Swedish naturalist Carl Linnaeus included the woodland kingfisher with the binomial name Alcedo senegalensis in the twelfth edition of his Systema Naturae which was published in 1766. Linnaeus based his formal description on &quot;Le Grand Martin-Pescher du Sénégal&quot; that the French naturalist Mathurin Jacques Brisson had described and illustrated in 1760. The current genus Halcyon was introduced by the English naturalist and artist William John Swainson in 1821, with the woodland kingfisher as the type species.
+ে। এ থেকে মদিনার লোকেরা বুঝতে সমর্থ হয়েছিল যে, রক্তের বিনিময়ে রক্ত নেওয়ার নীতিটি এখন আর প্রযোজ্য হতে পারে না। এজন্য তাদের একজন নেতা দরকার যে সবাইকে একতাবদ্ধ করতে পারবে। এ চিন্তা থেকেই তারা মুহাম্মাদকে আমন্ত্রণ জানিয়েছিল, যদিও আমন্ত্রণকারী অনেকেই তখনও ইসলাম ধর্ম গ্রহণ করেনি। এই আমন্ত্রণে মুসলিমরা মক্কা থেকে হিজরত করে মদিনায় চলে যায়। সবশেষে মুহাম্মাদ ও আবু বকর ৬২২ খ্রিষ্টাব্দে মদিনায় হিজরত করেন। তাদের | emigration. However, almost all Muslims managed to leave.Peterson (2006), pp. 86–9 Hijra The Hijra is the migration of Muhammad and his followers from Mecca to Medina in 622 CE. In June 622, warned of a plot to assassinate him, Muhammad secretly slipped out of Mecca and moved his followers to Medina, 450 km north of Mecca. Migration to Medina A delegation, consisting of the representatives of the twelve important clans of Medina, invited Muhammad to serve as chief arbitrator for the entire community; due to his status as a neutral outsider. There was fighting in Yathrib: primarily the dispute involved its Arab and Jewish inhabitants, and was estimated to have lasted for around a hundred years before 620. The recurring slaughters and disagreements over the resulting claims, especially after the Battle of Bu&#x27;ath in which all clans were involved, made it obvious to them that the tribal concept of blood-feud and an eye for an eye were no longer workable unless there was one man with authority to adjudicate in disputed cases. The delegation from Medina pledged themselves and
 
-### test_query761 · negative_test_query761_00004 · PARTIAL
+### test_query450 · negative_test_query450_00001 · PARTIAL
 
-Windows 194506 / 408234 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2325 passage 1
+Windows 190716 / 612474 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17877 passage 9
 
-Molecular study suggests Siberian ancestral origin
+Muhammad fled assassination plot to Medina in 622
 
 Evaluation | Training
 ---|---
-জীবভূগোল অনুসারে নীলশির তার নিকটবর্তী আমেরিকান প্রজাতিগুলোর তুলনায় ইন্দো-প্রশান্ত মহাসাগরীয় প্রজাতিগুলোর সাথে অধিক সম্পর্কিত। ডিএনএ বিশ্লেষণের মাধ্যমে ধারণা করা হয়েছে যে এদের উৎপত্তি সম্ভবত সাইবেরিয়া বা তার আশেপাশে। | s throughout the temperate and boreal regions of the Northern Hemisphere, including higher elevations of warmer latitudes in regions such as Hindu Kush, the Mediterranean and also Central America. A recent molecular study proposes that it had an ancestral origin in the Siberian–Beringian region in the Tertiary period, before radiating outwards across Asia, Europe and
+শেষে মুহাম্মাদ ও আবু বকর ৬২২ খ্রিষ্টাব্দে মদিনায় হিজরত করেন। তাদের হিজরতের দিনেই কুরাইশরা মুহাম্মাদকে হত্যার পরিকল্পনা করেছিল, যদিও তা সফল হয় নি। এভাবেই মক্কি যুগের সমাপ্তি ঘটে। যারা মুহাম্মাদের সাথে মক্কা থেকে মদিনায় হিজরত করেছিল তারা &quot;মুহাজিরুন&quot; নামে পরিচিত হয়ে উঠল। | emigration. However, almost all Muslims managed to leave.Peterson (2006), pp. 86–9 Hijra The Hijra is the migration of Muhammad and his followers from Mecca to Medina in 622 CE. In June 622, warned of a plot to assassinate him, Muhammad secretly slipped out of Mecca and moved his followers to Medina, 450 km north of Mecca. Migration to Medina A delegation, consisting of the representatives of the twelve important clans of Medina, invited Muhammad to serve as chief arbitrator for the entire community; due to his status as a neutral outsider. There was fighting in Yathrib: primarily the dispute involved its Arab and Jewish inhabitants, and was estimated to have lasted for around a hundred years before 620. The recurring slaughters and disagreements over the resulting claims, especially after the Battle of Bu&#x27;ath in which all clans were involved, made it obvious to them that the tribal concept of blood-feud and an eye for an eye were no longer workable unless there was one man with authority to adjudicate in disputed cases. The delegation from Medina pledged themselves and
 
-### test_query762 · negative_test_query762_00006 · PARTIAL
+### test_query450 · negative_test_query450_00001 · PARTIAL
 
-Windows 194524 / 866426 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 5288 passage 0
+Windows 190715 / 612473 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17877 passage 8
 
-Canadian taverns gave way to bars, then British-style pubs
+Muslims migrated from Mecca to Medina in 622
 
 Evaluation | Training
 ---|---
-ুরু পর্যন্ত সরাই খুব জনপ্রিয় ছিলো, এখন বর্তমান সময়ে আমরা সবাই জানি আমেরিকান-শৈলী বার গুলো খুব জনপ্রিয়। ১৯৯০ দশকে বিট্রিশ এবং আইরিশ অনুকরণে গড়ে উঠা মদের দোকানগুলো জনপ্রিয় হয়ে উঠেছিলো এবং The Fox and Fiddle&quot; এবং &quot;The Queen and Beaver&quot; নাম গৃহীত হয়েছিল যা ব্রিটেনের নামকরণের প্রবণতা কে প্রতিফলিত করে। সরাই অথবা পাভ পানীয় এবং খাদ্য প্রতিষ্ঠানগুলোকে মিশ্রিত করে যা কানাডাতে সাধারণত প্রচলিত ছিলো যদিও দুটো প্রতিষ্ঠানেই পাওয়া যেতো। | The most popular term in English-speaking Canada used for a drinking establishment was &quot;tavern&quot;, until the 1970s when the term &quot;bar&quot; became widespread as in the United States. In the 1800s the term used was &quot;public house&quot; as in England but &quot;pub culture&quot; did not spread to Canada. A fake &quot;English looking&quot; pub trend started in the 1990s, built into existing storefronts, like regular bars. Most universities in Canada have campus pubs which are central to student life, as it would be bad form just to serve alcohol to students without providing some type of basic food. Often these pubs are run by the student&#x27;s union. The gastropub concept has caught on, as traditional British influences are to be found in many Canadian dishes. There are now pubs in the large cities of Canada that cater to anyone interested in a &quot;pub&quot; type drinking environment.[citation needed]
+ে। এ থেকে মদিনার লোকেরা বুঝতে সমর্থ হয়েছিল যে, রক্তের বিনিময়ে রক্ত নেওয়ার নীতিটি এখন আর প্রযোজ্য হতে পারে না। এজন্য তাদের একজন নেতা দরকার যে সবাইকে একতাবদ্ধ করতে পারবে। এ চিন্তা থেকেই তারা মুহাম্মাদকে আমন্ত্রণ জানিয়েছিল, যদিও আমন্ত্রণকারী অনেকেই তখনও ইসলাম ধর্ম গ্রহণ করেনি। এই আমন্ত্রণে মুসলিমরা মক্কা থেকে হিজরত করে মদিনায় চলে যায়। সবশেষে মুহাম্মাদ ও আবু বকর ৬২২ খ্রিষ্টাব্দে মদিনায় হিজরত করেন। তাদের | rientalists&#x27; view, the &quot;Pledge of War&quot;. Following the pledges at Aqabah, Muhammad encouraged his followers to emigrate to Yathrib. As with the migration to Abyssinia, the Quraysh attempted to stop the emigration. However, almost all Muslims managed to leave.Peterson (2006), pp. 86–9 Hijra The Hijra is the migration of Muhammad and his followers from Mecca to Medina in 622 CE.
 
-### test_query764 · negative_test_query764_00004 · DIFFERENT
+### test_query450 · negative_test_query450_00001 · PARTIAL
 
-Windows 194550 / 1485564 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4238 passage 1
+Windows 190716 / 612473 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17877 passage 8
 
-Ground safety area differs from overhead airspace
+Quraysh tried stopping 622 migration to Medina
 
 Evaluation | Training
 ---|---
-রানওয়ে নিরাপত্তা অঞ্চলটি পাকা রানওয়ের চারপাশে পরিষ্কার, মসৃণ এবং মশ্রেণিবদ্ধ অঞ্চল। এটিকে বিমানের উড়ান বা গ্রাউন্ড রোলকে বাধা দিতে পারে এমন কোনও বাধা থেকে মুক্ত রাখা হয়। | The obstacle-free zone (OFZ) is a 3D volume of airspace below , above the established airport elevation which protects for the transition of aircraft to and from the runway. The Obstacle Free Zone (OFZ) clearing standard precludes taxiing and parked airplanes and object penetrations, except for frangible navigation aid (NAVAID) locations that are fixed by function. It is centered above the runway and the extended runway centerline and is intended to provide clearance protection for aircraft landing or taking off from the runway and for missed approaches. The OFZ is subdivided into: Runway OFZ, the airspace above a surface centered on the runway centerline Inner-approach OFZ, centered on the extended runway centerline and applicable only to runways with an approach lighting system Inner-transitional OFZ, the airspace above the surface located on the outer edges of the runway OFZ and the inner-approach OFZ; applicable only to runways with an approach visibility minimum lower than
+শেষে মুহাম্মাদ ও আবু বকর ৬২২ খ্রিষ্টাব্দে মদিনায় হিজরত করেন। তাদের হিজরতের দিনেই কুরাইশরা মুহাম্মাদকে হত্যার পরিকল্পনা করেছিল, যদিও তা সফল হয় নি। এভাবেই মক্কি যুগের সমাপ্তি ঘটে। যারা মুহাম্মাদের সাথে মক্কা থেকে মদিনায় হিজরত করেছিল তারা &quot;মুহাজিরুন&quot; নামে পরিচিত হয়ে উঠল। | rientalists&#x27; view, the &quot;Pledge of War&quot;. Following the pledges at Aqabah, Muhammad encouraged his followers to emigrate to Yathrib. As with the migration to Abyssinia, the Quraysh attempted to stop the emigration. However, almost all Muslims managed to leave.Peterson (2006), pp. 86–9 Hijra The Hijra is the migration of Muhammad and his followers from Mecca to Medina in 622 CE.
 
-### test_query766 · negative_test_query766_00000 · PARTIAL
+### test_query450 · negative_test_query450_00001 · PARTIAL
 
-Windows 194567 / 1320830 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 12689 passage 3
+Windows 190715 / 612459 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17877 passage 1
 
-Wood-burning metal stove with firebox and airflow controls
+Muhammad and followers migrated in 622, united tribes
 
 Evaluation | Training
 ---|---
-একটি এয়ার-টাইট চুলা হল একটি কাঠ-জ্বলন্ত চুলা যা নিয়ন্ত্রিত ফ্যাশনে শক্ত জ্বালানী, ঐতিহ্যগতভাবে কাঠ পোড়াতে ডিজাইন করা হয়েছে যাতে দক্ষ ও নিয়ন্ত্রিত জ্বালানী ব্যবহারের ব্যবস্থা করা যায় এবং স্থিতিশীল গরম বা রান্নার তাপমাত্রার সুবিধা পাওয়া যায়। এগুলি শীট ধাতু দিয়ে তৈরি, এয়ারফ্লো প্রারম্ভগুলির সাথে ড্রাম-জাতীয় দাহ কক্ষ এবং খোলা এবং বন্ধ হওয়া এবং একটি মিটার বা তার বেশি দৈর্ঘ্যের চিমনি সমন্বিত। | A wood-burning stove (or wood burner or log burner in the UK) is a heating or cooking appliance capable of burning wood fuel, often called solid fuel, and wood-derived biomass fuel, such as sawdust bricks. Generally the appliance consists of a solid metal (usually cast iron or steel) closed firebox, often lined by fire brick, and one or more air controls (which can be manually or automatically operated depending upon the stove). The first wood-burning stove was patented in Strasbourg in 1557. This was two centuries before the Industrial Revolution, so iron was still prohibitively expensive. The first wood-burning stoves were high-end consumer items and only gradually became used widely.
+ে। এ থেকে মদিনার লোকেরা বুঝতে সমর্থ হয়েছিল যে, রক্তের বিনিময়ে রক্ত নেওয়ার নীতিটি এখন আর প্রযোজ্য হতে পারে না। এজন্য তাদের একজন নেতা দরকার যে সবাইকে একতাবদ্ধ করতে পারবে। এ চিন্তা থেকেই তারা মুহাম্মাদকে আমন্ত্রণ জানিয়েছিল, যদিও আমন্ত্রণকারী অনেকেই তখনও ইসলাম ধর্ম গ্রহণ করেনি। এই আমন্ত্রণে মুসলিমরা মক্কা থেকে হিজরত করে মদিনায় চলে যায়। সবশেষে মুহাম্মাদ ও আবু বকর ৬২২ খ্রিষ্টাব্দে মদিনায় হিজরত করেন। তাদের | sent some followers to Abyssinia before he and his followers migrated from Mecca to Medina (then known as Yathrib) in the year 622. This event, the Hijra, marks the beginning of the Islamic calendar, also known as the Hijri Calendar. In Medina, Muhammad united the tribes under the Constitution of Medina. In December 629, after eight years of intermittent conflict with Me
 
-### test_query768 · negative_test_query768_00004 · PARTIAL
+### test_query450 · negative_test_query450_00001 · PARTIAL
 
-Windows 194597 / 1521779 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 9159 passage 5
+Windows 190716 / 612459 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17877 passage 1
 
-System studied, remainder of universe is surroundings
+Muhammad and followers undertook 622 Hijra to Medina
 
 Evaluation | Training
 ---|---
-তাপ রসায়নবিদ্যায় তাপগতিবিদ্যার বিভিন্ন সংজ্ঞা খুব গুরুত্বপূর্ণ। একটি সিস্টেম হল, এই মহাবিশ্বের নির্দিষ্ট পাঠ যা নিয়ে অধ্যয়ন করা হয়। সিস্টেম এর বাইরে সবকিছু পরিবেশের মধ্যে বিবেচনা করা হয়। একটি সিস্টেম হতে পারে: | In science and engineering, a system is the part of the universe that is being studied, while the environment is the remainder of the universe that lies outside the boundaries of the system. It is also known as the surroundings or neighborhood, and in thermodynamics, as the reservoir. Depending on the type of system, it may interact with the environment by exchanging mass, energy (including heat and work), linear momentum, angular momentum, electric charge, or other conserved properties. In some disciplines, such as information theory, information may also be exchanged. The environment is ignored in analysis of the system, except in regard to these interactions.
+শেষে মুহাম্মাদ ও আবু বকর ৬২২ খ্রিষ্টাব্দে মদিনায় হিজরত করেন। তাদের হিজরতের দিনেই কুরাইশরা মুহাম্মাদকে হত্যার পরিকল্পনা করেছিল, যদিও তা সফল হয় নি। এভাবেই মক্কি যুগের সমাপ্তি ঘটে। যারা মুহাম্মাদের সাথে মক্কা থেকে মদিনায় হিজরত করেছিল তারা &quot;মুহাজিরুন&quot; নামে পরিচিত হয়ে উঠল। | sent some followers to Abyssinia before he and his followers migrated from Mecca to Medina (then known as Yathrib) in the year 622. This event, the Hijra, marks the beginning of the Islamic calendar, also known as the Hijri Calendar. In Medina, Muhammad united the tribes under the Constitution of Medina. In December 629, after eight years of intermittent conflict with Me
 
-### test_query768 · negative_test_query768_00004 · PARTIAL
+### test_query450 · negative_test_query450_00001 · PARTIAL
 
-Windows 194597 / 1034320 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 6786 passage 0
+Windows 190715 / 612472 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17877 passage 8
 
-Defined thermodynamic system and exterior outside boundary
+Medina pilgrims convert and pledges lead to migration
 
 Evaluation | Training
 ---|---
-তাপ রসায়নবিদ্যায় তাপগতিবিদ্যার বিভিন্ন সংজ্ঞা খুব গুরুত্বপূর্ণ। একটি সিস্টেম হল, এই মহাবিশ্বের নির্দিষ্ট পাঠ যা নিয়ে অধ্যয়ন করা হয়। সিস্টেম এর বাইরে সবকিছু পরিবেশের মধ্যে বিবেচনা করা হয়। একটি সিস্টেম হতে পারে: | s propriedades, como pressão, temperatura ou composição química. Se as limitações externas são alteradas (por exemplo, se o sistema passa a poder se expandir), então essas propriedades se modificam. A termodinâmica tenta descrever matematicamente essas mudanças e prever as condições de equilíbrio do sistema. Conceitos básicos No estudo da termodinâmica, é necessário definir com precisão alguns conceitos básicos, como sistema, fase, estado e transformação. Sistema é qualquer parte limitada do universo passível de observação e manipulação. Em contraposição, tudo o que não pertence ao sistema é denominado exterior e é dele separado por suas fronteiras. A caracterização de um estado do sistema é feita por reconhecimento de suas propriedades termodinâmicas. Chama-se fase qualquer porção homogênea de um sistema. O estado depende da natureza do sistema e, para ser descrito, necessita de grandezas que o representem o mais completamente possível. Denomina-se transformação toda e qualquer mudança de estado. Quando formada por uma sucessão de estados
+ে। এ থেকে মদিনার লোকেরা বুঝতে সমর্থ হয়েছিল যে, রক্তের বিনিময়ে রক্ত নেওয়ার নীতিটি এখন আর প্রযোজ্য হতে পারে না। এজন্য তাদের একজন নেতা দরকার যে সবাইকে একতাবদ্ধ করতে পারবে। এ চিন্তা থেকেই তারা মুহাম্মাদকে আমন্ত্রণ জানিয়েছিল, যদিও আমন্ত্রণকারী অনেকেই তখনও ইসলাম ধর্ম গ্রহণ করেনি। এই আমন্ত্রণে মুসলিমরা মক্কা থেকে হিজরত করে মদিনায় চলে যায়। সবশেষে মুহাম্মাদ ও আবু বকর ৬২২ খ্রিষ্টাব্দে মদিনায় হিজরত করেন। তাদের | ) made it possible for him to safely re-enter his native city. Many people were visiting Mecca on business or as pilgrims to the Kaaba. Muhammad took this opportunity to look for a new home for himself and his followers. After several unsuccessful negotiations, he found hope with some men from Yathrib (later called Medina). The Arab population of Yathrib were familiar with monotheism and were prepared for the appearance of a prophet because a Jewish community existed there. They also hoped, by the means of Muhammad and the new faith, to gain supremacy over Mecca; the Yathrib were jealous of its importance as the place of pilgrimage. Converts to Islam came from nearly all Arab tribes in Medina; by June of the subsequent year, seventy-five Muslims came to Mecca for pilgrimage and to meet Muhammad. Meeting him secretly by night, the group made what is known as the &quot;Second Pledge of al-`Aqaba&quot;, or, in Orientalists&#x27; view, the &quot;Pledge of War&quot;. Following the pledges at Aqabah, Muhammad encouraged his followers to emigrate to Yathrib. As with the migration to Abyssinia, the Quraysh
 
-### test_query773 · negative_test_query773_00001 · PARTIAL
+### test_query450 · negative_test_query450_00003 · PARTIAL
 
-Windows 194653 / 1249241 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 11578 passage 2
+Windows 190718 / 612474 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17877 passage 9
 
-Vali took Sugriva&#x27;s wife Ruma after fraternal conflict
+Medina sought Muhammad as arbitrator in tribal feuds
 
 Evaluation | Training
 ---|---
-ন, বালী শুনলেন না। ফলে সুগ্রীব রাজ্য থেকে নির্বাসিত হন। তার প্রতিশোধ নেওয়ার জন্য, বালী জোর করে সুগ্রীবের স্ত্রী রুমাকে নিজের জন্য নিয়ে যায় এবং ভাইয়েরা তীব্র শত্রুতে পরিণত হয়। | Rumā was the wife of Sugrīva. She is mentioned in Book IV( Kishkindha Kanda) of Ramayana. Ruma and Sugriva fell in love with each other and wanted to marry each other. But Ruma&#x27;s father did not approve. Hence, Sugriva with the help of Hanuman, abducted Ruma and they married each other. Ruma was taken away from Sugriva by Vāli following the strife of two royal Vānara brothers. Later, the fact of Rumā being withheld by Vāli became the primary justification of Rama&#x27;s slaying Vāli and helping Sugrīva to become the sovereign of Kishkindha. When accused by Vāli of lowly, treacherous and unexpected assassination from the shades by Rama&#x27;s arrow, Rāma says his assassination was a just punishment for the sin Vāli committed when he robbed Sugrīva of Rumā, his legally wedded spouse, and used her for his own pleasure.
+মুহাম্মাদ মদিনায় গিয়েছিলেন একজন মধ্যস্থতাকারী এবং শাসক হিসেবে। তখন বিবদমান দুটি মূল পক্ষ ছিল বনু আওস ও বনু খাজরাজ। তিনি তার দায়িত্ব সুচারুরূপে পালন করেছিলেন। মদিনার সকল গোত্রকে নিয়ে ঐতিহাসিক মদিনা সনদে স্বাক্ষর করেন যা পৃথিবীর ইতিহাসে সর্বপ্রথম লিখিত সংবিধান হিসেবে চিহ্নিত হয়ে আছে। এই সনদের মাধ্যমে মুসলিমদের মধ্যে সকল রক্তারক্তি নিষিদ্ধ ঘোষণা করা হয়। এমনকি এর মাধ্যমে রাষ্ট্রীয় নীতির গোড়াপত্তন করা | emigration. However, almost all Muslims managed to leave.Peterson (2006), pp. 86–9 Hijra The Hijra is the migration of Muhammad and his followers from Mecca to Medina in 622 CE. In June 622, warned of a plot to assassinate him, Muhammad secretly slipped out of Mecca and moved his followers to Medina, 450 km north of Mecca. Migration to Medina A delegation, consisting of the representatives of the twelve important clans of Medina, invited Muhammad to serve as chief arbitrator for the entire community; due to his status as a neutral outsider. There was fighting in Yathrib: primarily the dispute involved its Arab and Jewish inhabitants, and was estimated to have lasted for around a hundred years before 620. The recurring slaughters and disagreements over the resulting claims, especially after the Battle of Bu&#x27;ath in which all clans were involved, made it obvious to them that the tribal concept of blood-feud and an eye for an eye were no longer workable unless there was one man with authority to adjudicate in disputed cases. The delegation from Medina pledged themselves and
 
-### test_query773 · negative_test_query773_00003 · PARTIAL
+### test_query450 · negative_test_query450_00003 · PARTIAL
 
-Windows 194655 / 1249241 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 11578 passage 2
+Windows 190718 / 1491937 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5070 passage 8
 
-Rama killed Vali and made Sugriva sovereign
+Aws and Khazraj negotiated Muhammad&#x27;s mediation
 
 Evaluation | Training
 ---|---
-নির্বাসনে, সুগ্রীব রামের সাথে পরিচিত হন, বিষ্ণুর অবতার, যিনি রাক্ষসদের রাজা রাবণের হাত থেকে তার স্ত্রী সীতাকে উদ্ধার করার চেষ্টা করছেন। রাম সুগ্রীবকে প্রতিশ্রুতি দিয়েছিলেন যে তিনি বালীকে হত্যা করবেন এবং সুগ্রীবকে বানারদের রাজা হিসাবে পুনর্বহাল করবেন। সুগ্রীব, পালাক্রমে, রামকে তার অনুসন্ধানে সাহায্য করার প্রতিশ্রুতি দিয়েছিলেন। | Rumā was the wife of Sugrīva. She is mentioned in Book IV( Kishkindha Kanda) of Ramayana. Ruma and Sugriva fell in love with each other and wanted to marry each other. But Ruma&#x27;s father did not approve. Hence, Sugriva with the help of Hanuman, abducted Ruma and they married each other. Ruma was taken away from Sugriva by Vāli following the strife of two royal Vānara brothers. Later, the fact of Rumā being withheld by Vāli became the primary justification of Rama&#x27;s slaying Vāli and helping Sugrīva to become the sovereign of Kishkindha. When accused by Vāli of lowly, treacherous and unexpected assassination from the shades by Rama&#x27;s arrow, Rāma says his assassination was a just punishment for the sin Vāli committed when he robbed Sugrīva of Rumā, his legally wedded spouse, and used her for his own pleasure.
+মুহাম্মাদ মদিনায় গিয়েছিলেন একজন মধ্যস্থতাকারী এবং শাসক হিসেবে। তখন বিবদমান দুটি মূল পক্ষ ছিল বনু আওস ও বনু খাজরাজ। তিনি তার দায়িত্ব সুচারুরূপে পালন করেছিলেন। মদিনার সকল গোত্রকে নিয়ে ঐতিহাসিক মদিনা সনদে স্বাক্ষর করেন যা পৃথিবীর ইতিহাসে সর্বপ্রথম লিখিত সংবিধান হিসেবে চিহ্নিত হয়ে আছে। এই সনদের মাধ্যমে মুসলিমদের মধ্যে সকল রক্তারক্তি নিষিদ্ধ ঘোষণা করা হয়। এমনকি এর মাধ্যমে রাষ্ট্রীয় নীতির গোড়াপত্তন করা | When Muhammad spread Islam in Mecca, they were unconcerned and offered no serious opposition until he began to attack their polytheistic beliefs. As relations with the Quraysh progressively deteriorated, Muhammad took his followers to Medina after successful negotiations with Banu Aws and Khazraj to mediate their tribal conflict. This migration event is known as the hijrah. In Medina, Muhammad had a strong interest in attacking Quraysh caravans and plundering their goods. This consequently led to armed conflicts between them, some of which included the battles of Badr, Uhud, and the Trench. Sometime after the latter battle and after Muhammad had successfully eliminated the three major Jewish tribes from Medina, he reportedly stopped attacking Quraysh caravans, at which time he focused more on the north, raiding Banu Lihyam and Banu Mustaliq, to name a few.
 
-### test_query773 · negative_test_query773_00003 · PARTIAL
+### test_query450 · negative_test_query450_00004 · PARTIAL
 
-Windows 194655 / 1486633 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4388 passage 14
+Windows 190721 / 612470 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17877 passage 7
 
-Sugriva aids Rama&#x27;s rescue of Sita from Ravana
+March 624 Badr caravan raid with three hundred
 
 Evaluation | Training
 ---|---
-নির্বাসনে, সুগ্রীব রামের সাথে পরিচিত হন, বিষ্ণুর অবতার, যিনি রাক্ষসদের রাজা রাবণের হাত থেকে তার স্ত্রী সীতাকে উদ্ধার করার চেষ্টা করছেন। রাম সুগ্রীবকে প্রতিশ্রুতি দিয়েছিলেন যে তিনি বালীকে হত্যা করবেন এবং সুগ্রীবকে বানারদের রাজা হিসাবে পুনর্বহাল করবেন। সুগ্রীব, পালাক্রমে, রামকে তার অনুসন্ধানে সাহায্য করার প্রতিশ্রুতি দিয়েছিলেন। | Ravana (; , , ) is a multi-headed rakshasa king of the island of Lanka, and the chief antagonist in the Hindu epic Ramayana. In the Ramayana, Ravana is described as the eldest son of sage Vishrava and Kaikesi. He abducted Prince Rama&#x27;s wife, Sita, and took her to his kingdom of Lanka, where he held her in the Ashoka Vatika. Rama, with the support of vanara King Sugriva and his army of vanaras, launched an invasion against Ravana in Lanka. Ravana was subsequently slain, and Rama rescued his beloved wife Sita.
+মুহাম্মাদ মক্কা বিজয়ের জন্য বেশ কয়েকটি অভিযান পরিচালনার নির্দেশ দিয়েছিলেন এবং এর মধ্যে অষ্টম অভিযান, নখলার অভিযানের সময় যুদ্ধে প্রকৃত বিজয় অর্জন করেন। ৬২৪ খ্রিস্টাব্দের মার্চ মাসে মুহাম্মাদ মক্কার একটি বণিক কাফেলায় অভিযানে প্রায় তিনশতাধিক যোদ্ধার নেতৃত্ব দেন এবং মুসলিমরা বদরে কাফেলার উপর আক্রমণ চালায়। এই পরিকল্পনা সম্পর্কে অবগত হয়ে মক্কার কাফেলা মুসলমানদের প্রতিহত করার জন্য মক্কা থেকে একটি | Al-Hajj, Quran ). According to the traditional account, on 11 February 624, while praying in the Masjid al-Qiblatayn in Medina, Muhammad received revelations from God that he should be facing Mecca rather than Jerusalem during prayer. Muhammad adjusted to the new direction, and his companions praying with him followed his lead, beginning the tradition of facing Mecca during prayer. In March 624, Muhammad led some three hundred warriors in a raid on a Meccan merchant caravan. The Muslims set an ambush for the caravan at Badr. Aware of the plan, the Meccan caravan eluded the Muslims. A Meccan force was sent to protect the caravan, and went on to confront the Muslims upon receiving word that the caravan was safe. The Battle of Badr commenced. Though outnumbered more than three to one, the Muslims won the battle, killing at least forty-five Meccans with fourteen Muslims dead. They also succeeded in killing many Meccan leaders, including Abu Jahl. Seventy prisoners had been acquired, many of whom were ransomed in return for wealth or freed. Rodinson (2002), pp. 168–9. Muhammad
 
-### test_query773 · negative_test_query773_00004 · PARTIAL
+### test_query450 · negative_test_query450_00004 · PARTIAL
 
-Windows 194656 / 1249241 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 11578 passage 2
+Windows 190722 / 612471 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17877 passage 7
 
-Vali slain, Sugriva sovereign and Ruma his wife
+Abu Jahl killed, seventy prisoners, releases and confirmation
 
 Evaluation | Training
 ---|---
-বালীর মৃত্যুর পর, সুগ্রীব রানর রাজ্য পুনরুদ্ধার করেন, তার প্রথম স্ত্রী রুমাকে ফিরিয়ে নেন এবং বালীর প্রাথমিক স্ত্রী তারাকেও পুনরুদ্ধার করেন, যিনি তার রানী হয়েছিলেন। বালীর দ্বারা তার পুত্র অঙ্গদ মুকুট রাজপুত্র হন। | Rumā was the wife of Sugrīva. She is mentioned in Book IV( Kishkindha Kanda) of Ramayana. Ruma and Sugriva fell in love with each other and wanted to marry each other. But Ruma&#x27;s father did not approve. Hence, Sugriva with the help of Hanuman, abducted Ruma and they married each other. Ruma was taken away from Sugriva by Vāli following the strife of two royal Vānara brothers. Later, the fact of Rumā being withheld by Vāli became the primary justification of Rama&#x27;s slaying Vāli and helping Sugrīva to become the sovereign of Kishkindha. When accused by Vāli of lowly, treacherous and unexpected assassination from the shades by Rama&#x27;s arrow, Rāma says his assassination was a just punishment for the sin Vāli committed when he robbed Sugrīva of Rumā, his legally wedded spouse, and used her for his own pleasure.
+বগত হয়ে মক্কার কাফেলা মুসলমানদের প্রতিহত করার জন্য মক্কা থেকে একটি বাহিনী প্রেরণ করা হয়েছিল। এর ফলে বদরের যুদ্ধ শুরু হয়। মুসলিমরা এই যুদ্ধে জয়লাভ করে এবং কমপক্ষে ৪৫ জন মক্কাবাসী নিহত হয় ও ১৪ জন মুসলিম শাহাদৎবরণ করেন।আবু জাহেলসহ মক্কার আরও অনেক প্রভাবশালী নেতা এই যুদ্ধে নিহত হয়। সত্তর জনকে বন্দী করা হয়েছিল, যাদের মধ্যে অনেককেই মুক্তি দেওয়া হয়েছিল। মুহাম্মাদ এবং তার অনুসারীরা এই বিজয়কে তাদের ভিত্তি | ng many Meccan leaders, including Abu Jahl. Seventy prisoners had been acquired, many of whom were ransomed in return for wealth or freed. Rodinson (2002), pp. 168–9. Muhammad and his followers saw the victory as confirmation of their faith and Muhammad ascribed the victory as assisted from an invisible host of angels. The Quranic verses of this period, unlike the Meccan verses, dealt with practical problems of
 
-### test_query773 · negative_test_query773_00007 · PARTIAL
+### test_query450 · negative_test_query450_00004 · PARTIAL
 
-Windows 194660 / 410863 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2431 passage 9
+Windows 190723 / 612471 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17877 passage 7
 
-Rama departed at Sarayu and Sugriva left with him
+Badr interpreted as divine aid, Quran practical concerns
 
 Evaluation | Training
 ---|---
-রাম যখন পৃথিবী থেকে বিদায় নেওয়ার সিদ্ধান্ত নেন এবং সরযূ নদীতে সমাধি নেন, তখন সুগ্রীবও পৃথিবী থেকে মহাপ্রয়াণে যান এবং তারপরে পিতা সূর্যের সাথে মিশে যান। এর আগে, তিনি কিষ্কিন্ধ্যার পরবর্তী রাজা হিসেবে তার ভাইপো অঙ্গদকে রাজমুকুট পরিয়ে দেন এবং রাজ সিংহাসনে অভিষিক্ত করেন। | ground. He then let Hanuman know about this and asked him to go and get it. At the words of his Lord, Hanuman minimized his body to the shape of an ant and went inside to find the ring. Rama then went to the Sarayu River for his final journey. Meanwhile, Hanuman encountered Vasuki The King of Naglok. Hanuman told him about the ring and then Vasuki took him to the centre of NagLok where many rings were kept. Hanuman picked one up and it was Raghunandan&#x27;s. But then he picked another one and it was Rama&#x27;s also. Hanuman couldn&#x27;t understand. Vasuki then told Hanuman that &quot;When Shri Rama&#x27;s ring will fall, it is a sign that Rama is leaving Earth&quot;. Hearing this Hanuman with the ring quickly went to meet his Lord at the Sarayu River .Many of Rama&#x27;s entourage, including Sugriva, decided to depart with him. Hanuman, however, requested from Rama that he will remain on earth as long as Rama&#x27;s name was venerated by people. Sita accorded Hanuman that desire, and granted that his image would be installed at various public places, so he could listen to people chanting Rama&#x27;s name. He is one of the
+েওয়া হয়েছিল। মুহাম্মাদ এবং তার অনুসারীরা এই বিজয়কে তাদের ভিত্তি হিসেবে বিবেচনা করে এবং মুহাম্মাদ এই বিজয়ের জন্য একদল ফেরেশতাদের প্রতিও কৃতজ্ঞতা পোষণ করেছিল। এই সময় কুরআনের আয়াতগুলো রাষ্ট্রপরিচালনার নিয়ম দূর্নিতীর শাস্তি ও সম্পদ বন্টনের মবিষয়গুলোকে কেন্দ্র করে নাজিল হয়েছিল। | ng many Meccan leaders, including Abu Jahl. Seventy prisoners had been acquired, many of whom were ransomed in return for wealth or freed. Rodinson (2002), pp. 168–9. Muhammad and his followers saw the victory as confirmation of their faith and Muhammad ascribed the victory as assisted from an invisible host of angels. The Quranic verses of this period, unlike the Meccan verses, dealt with practical problems of
 
-### test_query777 · negative_test_query777_00000 · PARTIAL
+### test_query450 · negative_test_query450_00004 · PARTIAL
 
-Windows 194695 / 462868 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5098 passage 12
+Windows 190722 / 1491935 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5070 passage 6
 
-Pearl of Asia, 1434 founding and French architecture
+Muhammad defeated Abu Jahl&#x27;s Meccans at Badr
 
 Evaluation | Training
 ---|---
-একসময় &quot;এশিয়ার মুক্তো&quot; হিসাবে পরিচিতি ছিল, এটি ১৯২০ এর দশকে ইন্দোচীনের সবচেয়ে সুন্দর ফরাসি-নির্মিত শহর হিসাবে বিবেচিত হত। কম পেড, সিম রিপ এবং সিহানুকভিল সহ কম্বোডিয়ায় বিশ্বব্যাপী এবং দেশীয় পর্যটনকেন্দ্রগুলি ১৪৩৪ সালে প্রতিষ্ঠিত হয়, শহরটি ঐতিহাসিক স্থাপত্য এবং আকর্ষণগুলির জন্য খ্যাতিযুক্ত। গ্র্যান্ড বুলেভার্ডে ছড়িয়ে ছিটিয়ে থাকা বেশ কয়েকটি ফরাসি উপনিবেশিক ভবন রয়েছে | Phnom Penh ( or; ,) is the capital and most populous city of Cambodia. Located on the banks of the Tonlé Sap and Mekong River, Phnom Penh has been the national capital since French colonization of Cambodia, and has grown to become the nation&#x27;s center of economic and industrial activities, as well as the center of security, politics, cultural heritage, and diplomacy of Cambodia. Once known as the &quot;Pearl of Asia,&quot; it was considered one of the loveliest French-built cities in Indochina in the 1920s. Phnom Penh, along with Siem Reap and Sihanoukville, are significant global and domestic tourist destinations for Cambodia. Founded in 1434, the city is noted for its beautiful and historical architecture and attractions. There are a number of surviving French colonial buildings scattered along the grand boulevards. Situated on the banks of the Tonlé Sap, Mekong and Bassac rivers, the Phnom Penh metropolitan area is home to about 2.2 million of Cambodia&#x27;s population of over 14.8 million, up from about 1.9 million in 2008. Etymology Phnom Penh (literally, &quot;Penh&#x27;s Hill
+বগত হয়ে মক্কার কাফেলা মুসলমানদের প্রতিহত করার জন্য মক্কা থেকে একটি বাহিনী প্রেরণ করা হয়েছিল। এর ফলে বদরের যুদ্ধ শুরু হয়। মুসলিমরা এই যুদ্ধে জয়লাভ করে এবং কমপক্ষে ৪৫ জন মক্কাবাসী নিহত হয় ও ১৪ জন মুসলিম শাহাদৎবরণ করেন।আবু জাহেলসহ মক্কার আরও অনেক প্রভাবশালী নেতা এই যুদ্ধে নিহত হয়। সত্তর জনকে বন্দী করা হয়েছিল, যাদের মধ্যে অনেককেই মুক্তি দেওয়া হয়েছিল। মুহাম্মাদ এবং তার অনুসারীরা এই বিজয়কে তাদের ভিত্তি | The Makhzum were strongly opposed to Muhammad, and the clan&#x27;s preeminent leader Amr ibn Hisham (Abu Jahl), Khalid&#x27;s first cousin, organized the boycott of Muhammad&#x27;s clan, the Banu Hashim of Quraysh, in . After Muhammad emigrated from Mecca to Medina in 622, the Makhzum under Abu Jahl commanded the war against him until they were routed at the Battle of Badr in 624. About twenty-five of Khalid&#x27;s paternal cousins, including Abu Jahl, and numerous other kinsmen were slain in that engagement.
 
-### test_query777 · negative_test_query777_00000 · PARTIAL
+### test_query450 · negative_test_query450_00007 · PARTIAL
 
-Windows 194695 / 462870 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5098 passage 13
+Windows 190729 / 612470 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17877 passage 7
 
-Phnom Penh known as Pearl of Asia in 1920s
+Badr caravan escaped, outnumbered Muslims defeated Meccans
 
 Evaluation | Training
 ---|---
-একসময় &quot;এশিয়ার মুক্তো&quot; হিসাবে পরিচিতি ছিল, এটি ১৯২০ এর দশকে ইন্দোচীনের সবচেয়ে সুন্দর ফরাসি-নির্মিত শহর হিসাবে বিবেচিত হত। কম পেড, সিম রিপ এবং সিহানুকভিল সহ কম্বোডিয়ায় বিশ্বব্যাপী এবং দেশীয় পর্যটনকেন্দ্রগুলি ১৪৩৪ সালে প্রতিষ্ঠিত হয়, শহরটি ঐতিহাসিক স্থাপত্য এবং আকর্ষণগুলির জন্য খ্যাতিযুক্ত। গ্র্যান্ড বুলেভার্ডে ছড়িয়ে ছিটিয়ে থাকা বেশ কয়েকটি ফরাসি উপনিবেশিক ভবন রয়েছে | ur, to construct the first 300 concrete houses for sale and rental to the Chinese traders. By the 1920s, Phnom Penh was known as the Pearl of Asia, and over the next four decades Phnom Penh continued to experience rapid growth with the building of railways to Sihanoukville and Pochentong International Airport (now Phnom Penh International Airport). Phnom Penh&#x27;s infrastructure saw major modernisation under the rule of Sihanouk.
+ই অবস্থায় ৬২৪ সালে মুহাম্মাদ ৩০০ সৈন্যের একটি সেনাদলকে মক্কার একটি বাণিজ্যিক কাফেলাকে বাধা দেওয়ার উদ্দেশ্যে পাঠায়। কারণ উক্ত কাফেলা বাণিজ্যের নাম করে অস্ত্র সংগ্রহের চেষ্টা করছিল। কুরাইশরা তাদের কাফেলা রক্ষায় সফল হয়। কিন্তু এই প্রচেষ্টার প্রতিশোধ নেওয়ার জন্য যুদ্ধের ডাক দেয়। আত্মরক্ষামূলক এই যুদ্ধে মুসলিমরা সৈন্য সংখ্যার দিক দিয়ে কুরাইশদের এক তৃতীয়াংশ হয়েও বিজয় অর্জন করে। এই যুদ্ধ বদর যুদ্ধ | Al-Hajj, Quran ). According to the traditional account, on 11 February 624, while praying in the Masjid al-Qiblatayn in Medina, Muhammad received revelations from God that he should be facing Mecca rather than Jerusalem during prayer. Muhammad adjusted to the new direction, and his companions praying with him followed his lead, beginning the tradition of facing Mecca during prayer. In March 624, Muhammad led some three hundred warriors in a raid on a Meccan merchant caravan. The Muslims set an ambush for the caravan at Badr. Aware of the plan, the Meccan caravan eluded the Muslims. A Meccan force was sent to protect the caravan, and went on to confront the Muslims upon receiving word that the caravan was safe. The Battle of Badr commenced. Though outnumbered more than three to one, the Muslims won the battle, killing at least forty-five Meccans with fourteen Muslims dead. They also succeeded in killing many Meccan leaders, including Abu Jahl. Seventy prisoners had been acquired, many of whom were ransomed in return for wealth or freed. Rodinson (2002), pp. 168–9. Muhammad
 
-### test_query777 · negative_test_query777_00002 · PARTIAL
+### test_query450 · negative_test_query450_00007 · PARTIAL
 
-Windows 194697 / 462864 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5098 passage 10
+Windows 190728 / 1491935 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5070 passage 6
 
-Fourteenth-century Lady Penh found floating Koki tree
+Meccan clan war culminated in 624 Badr
 
 Evaluation | Training
 ---|---
-এটি সংঘটিত হওয়ার এক শতাব্দী পরে প্রথম রেকর্ড করা হয়েছিল, নম পেনের প্রতিষ্ঠাকথার কিংবদন্তি স্থানীয় এক মহিলা পেনকে বলেছেন (সাধারণত খেমরের দান পেন (&quot;দাদী পেন&quot; বা &quot;ওল্ড লেডি পেন&quot; নামে পরিচিত)) , চক্টোমুক, ভবিষ্যত নমপেনে বসবাস করছেন। এটি 14 তম শতাব্দীর শেষের দিকে, এবং খেমের রাজধানীটি এখনও উত্তর দিকে 350 কিলোমিটার (217 মাইল) সিম রিপের নিকটে অ্যাঙ্গকরে ছিল। নদীর তীরে আগুনের কাঠ সংগ্রহ করে লেডি পেন নদীর তীরে ভাসমান কোকির গাছটি | area is home to about 2.2 million of Cambodia&#x27;s population of over 14.8 million, up from about 1.9 million in 2008. Etymology Phnom Penh (literally, &quot;Penh&#x27;s Hill&quot;) takes its name from the present Wat Phnom (&quot;Hill Temple&quot;). Legend has it that in 1372, a wealthy widow named Lady Penh found a Koki tree floating down the Tonle Sap river after a storm. Inside the tree were four bronze Buddha statues and a stone statue of Vishnu. Daun Penh ordered villagers to raise the height of the hill northeast of her house and used the Koki wood to build a temple on the hill to house the four Buddha statues, and a shrine for the Vishnu image slightly lower down. The temple became known as Wat Phnom Daun Penh, which is now known as Wat Phnom, a small hill 27 m in height. Phnom Penh&#x27;s official name, in its short form, is Krong Chaktomok () meaning &quot;City of Four Faces&quot;. Krong Chaktomuk is an abbreviation of the full name which was given by King Ponhea Yat, Krong Chaktomuk Mongkol Sakal Kampuchea Thipadei Sereythor Inthabot Borei Roth Reach Seima Maha Nokor (). This loosely translates as &quot;The place
+মদিনায় রাষ্ট্র প্রতিষ্ঠার পরপরই মক্কার সাথে এর সম্পর্ক দিন দিন খারাপ হতে থাকে। মক্কার কুরাইশরা মদিনা রাষ্ট্রের ধ্বংসের জন্য যুদ্ধংদেহী মনোভাব পোষণ করতে থাকে। মুহাম্মাদ মদিনায় এসে আশেপাশের সকল গোত্রের সাথে সন্ধি চুক্তি স্থাপনের মাধ্যমে শান্তি স্থাপনে অগ্রণী ছিলেন। কিন্তু মক্কার কুরাইশরা গৃহত্যাগী সকল মুসলিমদের সম্পত্তি ছিনিয়ে নেয়। এই অবস্থায় ৬২৪ সালে মুহাম্মাদ ৩০০ সৈন্যের একটি সেনাদলকে মক্কার একটি | The Makhzum were strongly opposed to Muhammad, and the clan&#x27;s preeminent leader Amr ibn Hisham (Abu Jahl), Khalid&#x27;s first cousin, organized the boycott of Muhammad&#x27;s clan, the Banu Hashim of Quraysh, in . After Muhammad emigrated from Mecca to Medina in 622, the Makhzum under Abu Jahl commanded the war against him until they were routed at the Battle of Badr in 624. About twenty-five of Khalid&#x27;s paternal cousins, including Abu Jahl, and numerous other kinsmen were slain in that engagement.
 
-### test_query777 · negative_test_query777_00003 · PARTIAL
+### test_query450 · negative_test_query450_00007 · PARTIAL
 
-Windows 194699 / 462866 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5098 passage 11
+Windows 190728 / 612469 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17877 passage 6
 
-Exact Tonle Sap shrine location and Penh naming legend
+Meccans seized emigrants&#x27; property, relations turned armed
 
 Evaluation | Training
 ---|---
-আবিষ্কারটিকে শিক আশীর্বাদ হিসাবে নেওয়া হয়েছিল এবং কারও কারও কাছে এই লক্ষণ ছিল যে খমের রাজধানী আঙ্গকোর থেকে ফেনোম পেনে নিয়ে আসা হয়েছিল। [উদ্ধৃতি আবশ্যক] নতুন পাওয়া পবিত্র জিনিসপত্র রাখার জন্য পেন পশ্চিম তীরে একটি ছোট্ট পাহাড় উত্থাপন করেছিলেন। টনলে সাপ নদীর তীরে এবং এটি একটি মন্দিরের সাথে মুকুটযুক্ত, যা এখন কেন্দ্রীয় ফেনোমের উত্তর প্রান্তে ওয়াট ফনম নামে পরিচিত। &quot;ফোনম&quot; হিম &quot;হিম&quot; এর জন্য এবং পেনের পাহাড়টি | from Angkor. To house the new found sacred objects, Penh raised a small hill on the west bank of the Tonle Sap River and crowned it with a shrine, now known as Wat Phnom at the north end of central Phnom Penh. &#x27;Phnom&#x27; is Khmer for &#x27;hill&#x27; and Penh&#x27;s hill took on the name of the founder, i.e. Phnom Duan Penh, and the area around it became known after the hill - Phnom Penh. Phnom Penh first became the capital of Cambodia after Ponhea Yat, king of the Khmer Empire, moved the capital from Angkor Thom after it was captured and destroyed by Siam a few years earlier. There is a stupa behind Wat Phnom that house the remains of Ponhea Yat and the royal family as well as the remaining Buddhist statues from the Angkorean era. In the 17th century, Japanese immigrants also settled on the outskirts of present-day Phnom Penh. A small Portuguese community survived in Phnom Penh until the 17th century, undertaking commercial and religious activity in the country. Phnom Penh remained the royal capital for 73 years—from 1432 to 1505. It was abandoned for 360 years—from 1505 to 1865—by
+মদিনায় রাষ্ট্র প্রতিষ্ঠার পরপরই মক্কার সাথে এর সম্পর্ক দিন দিন খারাপ হতে থাকে। মক্কার কুরাইশরা মদিনা রাষ্ট্রের ধ্বংসের জন্য যুদ্ধংদেহী মনোভাব পোষণ করতে থাকে। মুহাম্মাদ মদিনায় এসে আশেপাশের সকল গোত্রের সাথে সন্ধি চুক্তি স্থাপনের মাধ্যমে শান্তি স্থাপনে অগ্রণী ছিলেন। কিন্তু মক্কার কুরাইশরা গৃহত্যাগী সকল মুসলিমদের সম্পত্তি ছিনিয়ে নেয়। এই অবস্থায় ৬২৪ সালে মুহাম্মাদ ৩০০ সৈন্যের একটি সেনাদলকে মক্কার একটি | rmed conflict Following the emigration, the people of Mecca seized property of Muslim emigrants to Medina. Armed conflict would later break out between the Meccan pagans and the Muslims. Muhammad delivered Quranic verses permitting Muslims to fight the Meccans (see sura Al-Hajj, Quran ). According to the traditional account, on 11 February 624, while praying in the Masjid al-Qiblatayn in Medina, Muhammad received revelations from God that he should be facing Mecca rather than
 
-### test_query777 · negative_test_query777_00003 · PARTIAL
+### test_query450 · negative_test_query450_00007 · PARTIAL
 
-Windows 194699 / 462864 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5098 passage 10
+Windows 190729 / 1491935 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5070 passage 6
 
-Penh raised hill for relics, Wat Phnom names city
+Muslims routed Meccan opposition at Badr in 624
 
 Evaluation | Training
 ---|---
-আবিষ্কারটিকে শিক আশীর্বাদ হিসাবে নেওয়া হয়েছিল এবং কারও কারও কাছে এই লক্ষণ ছিল যে খমের রাজধানী আঙ্গকোর থেকে ফেনোম পেনে নিয়ে আসা হয়েছিল। [উদ্ধৃতি আবশ্যক] নতুন পাওয়া পবিত্র জিনিসপত্র রাখার জন্য পেন পশ্চিম তীরে একটি ছোট্ট পাহাড় উত্থাপন করেছিলেন। টনলে সাপ নদীর তীরে এবং এটি একটি মন্দিরের সাথে মুকুটযুক্ত, যা এখন কেন্দ্রীয় ফেনোমের উত্তর প্রান্তে ওয়াট ফনম নামে পরিচিত। &quot;ফোনম&quot; হিম &quot;হিম&quot; এর জন্য এবং পেনের পাহাড়টি | area is home to about 2.2 million of Cambodia&#x27;s population of over 14.8 million, up from about 1.9 million in 2008. Etymology Phnom Penh (literally, &quot;Penh&#x27;s Hill&quot;) takes its name from the present Wat Phnom (&quot;Hill Temple&quot;). Legend has it that in 1372, a wealthy widow named Lady Penh found a Koki tree floating down the Tonle Sap river after a storm. Inside the tree were four bronze Buddha statues and a stone statue of Vishnu. Daun Penh ordered villagers to raise the height of the hill northeast of her house and used the Koki wood to build a temple on the hill to house the four Buddha statues, and a shrine for the Vishnu image slightly lower down. The temple became known as Wat Phnom Daun Penh, which is now known as Wat Phnom, a small hill 27 m in height. Phnom Penh&#x27;s official name, in its short form, is Krong Chaktomok () meaning &quot;City of Four Faces&quot;. Krong Chaktomuk is an abbreviation of the full name which was given by King Ponhea Yat, Krong Chaktomuk Mongkol Sakal Kampuchea Thipadei Sereythor Inthabot Borei Roth Reach Seima Maha Nokor (). This loosely translates as &quot;The place
+ই অবস্থায় ৬২৪ সালে মুহাম্মাদ ৩০০ সৈন্যের একটি সেনাদলকে মক্কার একটি বাণিজ্যিক কাফেলাকে বাধা দেওয়ার উদ্দেশ্যে পাঠায়। কারণ উক্ত কাফেলা বাণিজ্যের নাম করে অস্ত্র সংগ্রহের চেষ্টা করছিল। কুরাইশরা তাদের কাফেলা রক্ষায় সফল হয়। কিন্তু এই প্রচেষ্টার প্রতিশোধ নেওয়ার জন্য যুদ্ধের ডাক দেয়। আত্মরক্ষামূলক এই যুদ্ধে মুসলিমরা সৈন্য সংখ্যার দিক দিয়ে কুরাইশদের এক তৃতীয়াংশ হয়েও বিজয় অর্জন করে। এই যুদ্ধ বদর যুদ্ধ | The Makhzum were strongly opposed to Muhammad, and the clan&#x27;s preeminent leader Amr ibn Hisham (Abu Jahl), Khalid&#x27;s first cousin, organized the boycott of Muhammad&#x27;s clan, the Banu Hashim of Quraysh, in . After Muhammad emigrated from Mecca to Medina in 622, the Makhzum under Abu Jahl commanded the war against him until they were routed at the Battle of Badr in 624. About twenty-five of Khalid&#x27;s paternal cousins, including Abu Jahl, and numerous other kinsmen were slain in that engagement.
 
-### test_query777 · negative_test_query777_00004 · PARTIAL
+### test_query451 · negative_test_query451_00000 · PARTIAL
 
-Windows 194701 / 462867 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train2.jsonl` line 5098 passage 11
+Windows 190733 / 444638 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4111 passage 7
 
-Capital 1432–1505, abandoned amid dynastic infighting until 1865
+Four branches and multiple views of deity manifestations
 
 Evaluation | Training
 ---|---
-ওয়াট ফনমের শীর্ষে কিং পোনিয়া ইয়াতের স্তূপ ১৪৩২থেকে ১৫০৫সাল পর্যন্ত ফেনম পেন ৭৩ বছর রাজকীয় রাজধানীতে রয়ে গেলেন। রাজকীয় দানদারদের মধ্যে অভ্যন্তরীণ লড়াইয়ের কারণে পরবর্তী রাজারা এটি ৩৬০বছর ধরে (১৫০৫থেকে ১৮৬৫পর্যন্ত) পরিত্যক্ত করেছিলেন। পরবর্তীকালে রাজারা বেশ কয়েকবার রাজধানী সরে গিয়ে তিউল বাসান (স্যারি সান্থর), পারসাত, লংভেেক, লাভের এম এবং ওডংয়ের বিভিন্ন স্থানে তাদের রাজকীয় রাজধানী স্থাপন করেছিলেন। | commercial and religious activity in the country. Phnom Penh remained the royal capital for 73 years—from 1432 to 1505. It was abandoned for 360 years—from 1505 to 1865—by subsequent kings due to internal fighting between the royal pretenders. Later kings moved the capital several times and established their royal capitals at various locations in Tuol Basan (Srey Sant
+হিন্দুধর্ম আজ একাধিক শাখায় বিভক্ত। দেবতার উপাসনার উপর ভিত্তি করে প্রধান বিভাগগুলি হল বৈষ্ণবধর্ম, শৈবধর্ম, স্মার্তবাদ ও শাক্তধর্ম। এছাড়াও হিন্দুধর্ম একাধিক ঐশ্বরিক শক্তিতে বিশ্বাস করে। অনেক হিন্দুই বিশ্বাস করে দেবতারা একক, নৈর্ব্যক্তিক যা ঈশ্বরের চূড়ান্ত সরূপ। আবার কিছু হিন্দু মনে করেন যে একটি নির্দিষ্ট দেবতা সকল দেবতার প্রধান এবং বিভিন্ন দেবদেবীরা বিভিন্ন রূপ প্রকাশের মাধ্যমে তারই প্রতিনিধিত্ব করে। | darsanas (philosophies), two schools, Vedanta and Yoga, are currently the most prominent. Classified by primary deity or deities, four major Hinduism modern currents are Vaishnavism (Vishnu), Shaivism (Shiva), Shaktism (Devi) and Smartism (five deities treated as same). Hinduism also accepts numerous divine beings, with many Hindus considering the deities to be aspects or manifestations of a single impersonal absolute or ultimate reality or God, while some Hindus maintain that a specific deity represents the supreme and various deities are lower manifestations of this supreme. Other notable characteristics include a belief in existence of ātman (soul, self), reincarnation of one&#x27;s ātman, and karma as well as a belief in dharma (duties, rights, laws, conduct, virtues and right way of living). McDaniel (2007) classifies Hinduism into six major kinds and numerous minor kinds, in order to understand expression of emotions among the Hindus.June McDaniel Hinduism, in John Corrigan, The Oxford Handbook of Religion and Emotion, (2007) Oxford University Press, 544 pages, pp. 52-53 ISBN
 
-### test_query777 · negative_test_query777_00004 · PARTIAL
+### test_query451 · negative_test_query451_00000 · PARTIAL
 
-Windows 194701 / 462866 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5098 passage 11
+Windows 190733 / 444636 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4111 passage 6
 
-Ponhea Yat stupa and capital&#x27;s dated periods
+Three Hindu devotional traditions and common ultimate reality
 
 Evaluation | Training
 ---|---
-ওয়াট ফনমের শীর্ষে কিং পোনিয়া ইয়াতের স্তূপ ১৪৩২থেকে ১৫০৫সাল পর্যন্ত ফেনম পেন ৭৩ বছর রাজকীয় রাজধানীতে রয়ে গেলেন। রাজকীয় দানদারদের মধ্যে অভ্যন্তরীণ লড়াইয়ের কারণে পরবর্তী রাজারা এটি ৩৬০বছর ধরে (১৫০৫থেকে ১৮৬৫পর্যন্ত) পরিত্যক্ত করেছিলেন। পরবর্তীকালে রাজারা বেশ কয়েকবার রাজধানী সরে গিয়ে তিউল বাসান (স্যারি সান্থর), পারসাত, লংভেেক, লাভের এম এবং ওডংয়ের বিভিন্ন স্থানে তাদের রাজকীয় রাজধানী স্থাপন করেছিলেন। | from Angkor. To house the new found sacred objects, Penh raised a small hill on the west bank of the Tonle Sap River and crowned it with a shrine, now known as Wat Phnom at the north end of central Phnom Penh. &#x27;Phnom&#x27; is Khmer for &#x27;hill&#x27; and Penh&#x27;s hill took on the name of the founder, i.e. Phnom Duan Penh, and the area around it became known after the hill - Phnom Penh. Phnom Penh first became the capital of Cambodia after Ponhea Yat, king of the Khmer Empire, moved the capital from Angkor Thom after it was captured and destroyed by Siam a few years earlier. There is a stupa behind Wat Phnom that house the remains of Ponhea Yat and the royal family as well as the remaining Buddhist statues from the Angkorean era. In the 17th century, Japanese immigrants also settled on the outskirts of present-day Phnom Penh. A small Portuguese community survived in Phnom Penh until the 17th century, undertaking commercial and religious activity in the country. Phnom Penh remained the royal capital for 73 years—from 1432 to 1505. It was abandoned for 360 years—from 1505 to 1865—by
+হিন্দুধর্ম আজ একাধিক শাখায় বিভক্ত। দেবতার উপাসনার উপর ভিত্তি করে প্রধান বিভাগগুলি হল বৈষ্ণবধর্ম, শৈবধর্ম, স্মার্তবাদ ও শাক্তধর্ম। এছাড়াও হিন্দুধর্ম একাধিক ঐশ্বরিক শক্তিতে বিশ্বাস করে। অনেক হিন্দুই বিশ্বাস করে দেবতারা একক, নৈর্ব্যক্তিক যা ঈশ্বরের চূড়ান্ত সরূপ। আবার কিছু হিন্দু মনে করেন যে একটি নির্দিষ্ট দেবতা সকল দেবতার প্রধান এবং বিভিন্ন দেবদেবীরা বিভিন্ন রূপ প্রকাশের মাধ্যমে তারই প্রতিনিধিত্ব করে। | or near a river bank, sometimes in the presence of an idol or image of a deity. Bhakti is sometimes practiced as a community, such as a Puja, Aarti, musical Kirtan or singing Bhajan, where devotional verses and hymns are read or poems are sung by a group of devotees. While the choice of the deity is at the discretion of the Hindu, the most observed traditions of Hindu devotionalism include Vaishnavism (Vishnu), Shaivism (Shiva) and Shaktism (Shakti). A Hindu may worship multiple deities, all as henotheistic manifestations of the same ultimate reality, cosmic spirit and absolute spiritual concept called Brahman in Hinduism. Bhakti marga, states Pechelis, is more than ritual devotionalism, it includes practices and spiritual activities aimed at refining one&#x27;s state of mind, knowing god, participating in god, and internalizing god. While Bhakti practices are popular and easily observable aspect of Hinduism, not all Hindus practice Bhakti, or believe in god-with-attributes (saguna Brahman).Bob Robinson (2011), Hindus meeting Christians, OCMS, ISBN 978-1870345392, pages
 
-### test_query777 · negative_test_query777_00004 · PARTIAL
+### test_query451 · negative_test_query451_00001 · PARTIAL
 
-Windows 194701 / 462869 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5098 passage 13
+Windows 190734 / 444638 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4111 passage 7
 
-Abandonment dates and subsequent royal capitals correspond
+Four branches, atman, reincarnation, karma and dharma
 
 Evaluation | Training
 ---|---
-ওয়াট ফনমের শীর্ষে কিং পোনিয়া ইয়াতের স্তূপ ১৪৩২থেকে ১৫০৫সাল পর্যন্ত ফেনম পেন ৭৩ বছর রাজকীয় রাজধানীতে রয়ে গেলেন। রাজকীয় দানদারদের মধ্যে অভ্যন্তরীণ লড়াইয়ের কারণে পরবর্তী রাজারা এটি ৩৬০বছর ধরে (১৫০৫থেকে ১৮৬৫পর্যন্ত) পরিত্যক্ত করেছিলেন। পরবর্তীকালে রাজারা বেশ কয়েকবার রাজধানী সরে গিয়ে তিউল বাসান (স্যারি সান্থর), পারসাত, লংভেেক, লাভের এম এবং ওডংয়ের বিভিন্ন স্থানে তাদের রাজকীয় রাজধানী স্থাপন করেছিলেন। | for 360 years—from 1505 to 1865—by subsequent kings due to internal fighting between the royal pretenders. Later kings moved the capital several times and established their royal capitals at various locations in Tuol Basan (Srey Santhor), Pursat, Longvek, Lavear Em and Oudong. It was not until 1866, under the reign of King Norodom I (1860–1904) the eldest son of King Ang Duong, who ruled on behalf of Siam, that Phnom Penh became the permanent seat of government and capital of Cambodia, and also where the current Royal Palace was built. Beginning in 1870, the French Colonialists turned a riverside village into a city where they built hotels, schools, prisons, barracks, banks, public works offices, telegraph offices, law courts, and health services buildings. In 1872, the first glimpse of a modern city took shape when the colonial administration employed the services of a French contractor Le Faucheur, to construct the first 300 concrete houses for sale and rental to the Chinese traders. By the 1920s, Phnom Penh was known as the Pearl of Asia, and over the next four decades
+একাধিক ছোটো বিভাগ বা উপবিভাগ লক্ষিত হয়, যাদের অনেকগুলিই পরস্পরের সঙ্গে অংশত যুক্ত। তবে আজকের হিন্দুরা মোটামুটিভাবে পূর্বোক্ত চারটি প্রধান শাখার কোনো না কোনো একটির সদস্য। অন্যান্য উল্লেখযোগ্য বৈশিষ্ট্য হল আত্মার অস্তিত্বে বিশ্বাস, আত্মার পুনরায় দেহধারণ এবং কর্মফল সেইসাথে ধর্ম বিশ্বাস (দায়িত্ব, অধিকার, আইন, আচার, গুণাবলী এবং বেঁচে থাকার সঠিক পথ নির্দেশনার সমস্টি)। | darsanas (philosophies), two schools, Vedanta and Yoga, are currently the most prominent. Classified by primary deity or deities, four major Hinduism modern currents are Vaishnavism (Vishnu), Shaivism (Shiva), Shaktism (Devi) and Smartism (five deities treated as same). Hinduism also accepts numerous divine beings, with many Hindus considering the deities to be aspects or manifestations of a single impersonal absolute or ultimate reality or God, while some Hindus maintain that a specific deity represents the supreme and various deities are lower manifestations of this supreme. Other notable characteristics include a belief in existence of ātman (soul, self), reincarnation of one&#x27;s ātman, and karma as well as a belief in dharma (duties, rights, laws, conduct, virtues and right way of living). McDaniel (2007) classifies Hinduism into six major kinds and numerous minor kinds, in order to understand expression of emotions among the Hindus.June McDaniel Hinduism, in John Corrigan, The Oxford Handbook of Religion and Emotion, (2007) Oxford University Press, 544 pages, pp. 52-53 ISBN
 
-### test_query777 · negative_test_query777_00005 · PARTIAL
+### test_query451 · negative_test_query451_00004 · PARTIAL
 
-Windows 194702 / 763983 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9257 passage 2
+Windows 190737 / 444652 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train2.jsonl` line 4111 passage 15
 
-Norodom&#x27;s reign, eldest son of Ang Duong
+Karma, jnana, bhakti and militaristic heroism
 
 Evaluation | Training
 ---|---
-১৮৬৬সাল নাগাদ রাজা নোরোডম প্রথম (1860-1904) এর শাসনামলে, সিয়ামের পক্ষে রাজা আং ডুংয়ের জ্যেষ্ঠ পুত্র, নাম পেন কম্বোডিয়ার সরকার ও রাজধানীর স্থায়ী আসনে পরিণত হন এবং তিনিও যেখানে বর্তমান রয়েল প্যালেস নির্মিত হয়েছিল। ১৮৭০সালে শুরু করে ফরাসী উপনিবেশিক কর্তৃপক্ষ নদী তীরের গ্রামটিকে এমন একটি শহরে পরিণত করেছিল যেখানে তারা হোটেল, স্কুল, কারাগার, ব্যারাক, ব্যাংক, গণপূর্ত অফিস, টেলিগ্রাফ অফিস, আইন আদালত এবং স্বাস্থ্যসেবা | Norodom (Khmer: នរោត្តម ), known previously as Ang Voddey (Khmer: អង្គវតី ) (February 1834 – 24 April 1904), ruled as king of Cambodia from 1860 to 1904. He was the eldest son of King Ang Duong, who ruled on the behalf of Siam, and half-brother of Prince Si Votha as well as the half-brother of King Sisowath. Norodom was considered to be the first modern Khmer king. He was credited with saving Cambodia from disappearing altogether. In 1863, to prevent the two powerful neighbours, Vietnam and Siam, from swallowing Cambodia altogether he was invited by France to make Cambodia its protectorate. However, he sent many letters to Siam claiming French Admiral de la Grandière had forced him into signing a false treaty. Many Cambodians believed that this brilliant act and his shrewdness did actually save Cambodia from disappearing. His reign of 43 years is the longest in the modern era.
+মাইকেলস তিনটি হিন্দু ধর্ম এবং হিন্দু ধার্মিকতার চারটি ধরন আলাদা করেন। তিনটি হিন্দু ধর্মের ধরন হলঃ- &quot;ব্রাহ্মন-সাংস্কৃতিক হিন্দুধর্ম&quot;, &quot;লৌকিক ও উপজাতীয় ধর্ম&quot; এবং &quot;প্রতিষ্ঠিত ধর্ম&quot;। হিন্দু ধার্মিকতার চারটি রূপ হল প্রাচীন শাস্ত্রীয় &quot;কর্মফল মার্গ&quot;, জ্ঞান মার্গ, ভক্তি মার্গ, এবং সর্বশেষটি হল &quot;বীরত্বমূলক&quot; যার মূলে রয়েছে সামরিক ঐতিহ্য। সামরিক ঐতিহ্যভিত্তিক বীরত্বমূলক ধর্মের একটি উদাহরন হল রাম যাকে বিষ্ণুর অবতার বলা | ns and tribal religions,&quot; and &quot;founded religions. The four forms of Hindu religiosity are the classical &quot;karma-marga&quot;, jnana-marga, bhakti-marga, and &quot;heroism,&quot; which is rooted in militaristic traditions, such as Ramaism and parts of political Hinduism. This is also called virya-marga. According to Michaels, one out of nine Hindu belongs by birth to one or both of the
 
-### test_query777 · negative_test_query777_00006 · SAME
+### test_query451 · negative_test_query451_00004 · PARTIAL
 
-Windows 194704 / 462870 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train2.jsonl` line 5098 passage 13
+Windows 190738 / 444652 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4111 passage 15
 
-Pearl nickname, rail and airport growth, Sihanouk modernized
+Virya-marga includes Ramaism and political Hinduism
 
 Evaluation | Training
 ---|---
-১৯২০এর দশকের মধ্যে, ফেনোম পেঁহকে &quot;এশিয়ার মুক্তো&quot; হিসাবে পরিচিত করা হয়েছিল, এবং পরবর্তী চার দশক ধরে, নম পেন সিহানুকভিল এবং পোচেন্টং আন্তর্জাতিক বিমানবন্দর (বর্তমানে ফেনম পেন আন্তর্জাতিক বিমানবন্দর) রেলপথ নির্মাণের সাথে দ্রুত বর্ধনের অভিজ্ঞতা অর্জন করতে থাকেন। নম পেনের অবকাঠামো সিহানুকের শাসনামলে বড় আধুনিকায়ন দেখেছিল। | ur, to construct the first 300 concrete houses for sale and rental to the Chinese traders. By the 1920s, Phnom Penh was known as the Pearl of Asia, and over the next four decades Phnom Penh continued to experience rapid growth with the building of railways to Sihanoukville and Pochentong International Airport (now Phnom Penh International Airport). Phnom Penh&#x27;s infrastructure saw major modernisation under the rule of Sihanouk.
+ভিত্তিক বীরত্বমূলক ধর্মের একটি উদাহরন হল রাম যাকে বিষ্ণুর অবতার বলা হয়। এরূপ ধর্মের একটি গুরুত্বপূর্ণ অংশ হল রাজনৈতিক হিন্দুধর্ম। &quot;বীরত্বমূলক&quot; ধর্মের অপর নাম বীর্য মার্গ। | ns and tribal religions,&quot; and &quot;founded religions. The four forms of Hindu religiosity are the classical &quot;karma-marga&quot;, jnana-marga, bhakti-marga, and &quot;heroism,&quot; which is rooted in militaristic traditions, such as Ramaism and parts of political Hinduism. This is also called virya-marga. According to Michaels, one out of nine Hindu belongs by birth to one or both of the
 
-### test_query777 · negative_test_query777_00007 · PARTIAL
+### test_query451 · negative_test_query451_00004 · PARTIAL
 
-Windows 194705 / 462854 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5098 passage 5
+Windows 190737 / 601408 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17044 passage 14
 
-Vietnam War bases, refugees and 1975 population
+Michaels&#x27;s typology includes militaristic heroism and Ramaism
 
 Evaluation | Training
 ---|---
-ভিয়েতনাম যুদ্ধের সময়, কম্বোডিয়া উত্তর ভিয়েতনামি সেনা এবং ভিয়েতনাম কংগ্রে একটি ঘাঁটি হিসাবে ব্যবহৃত হয়েছিল এবং তাদের নিজস্ব সরকারী সেনা, এনভিএ / এনএলএফ, দক্ষিণ ভিয়েতনামীদের মধ্যে লড়াই থেকে বাঁচতে দেশজুড়ে হাজার হাজার শরণার্থী শহর প্লাবিত করেছিল। এবং এর মিত্র এবং খমের রুজ ১৯৭৫ সালের মধ্যে, জনসংখ্যা ২-৩ মিলিয়ন ছিল, যার বেশিরভাগই যুদ্ধ থেকে উদ্বাস্তু ছিল ১৯৭৫ সালের ১ই এপ্রিল খমের রুজ শহরে সরবরাহ এক বছরেরও | experience rapid growth with the building of railways to Sihanoukville and Pochentong International Airport (now Phnom Penh International Airport). Phnom Penh&#x27;s infrastructure saw major modernisation under the rule of Sihanouk. During the Vietnam War, Cambodia was used as a base by the North Vietnamese Army and the Viet Cong, and thousands of refugees from across the country flooded the city to escape the fighting between their own government troops, the NVA/NLF, the South Vietnamese and its allies, and the Khmer Rouge. By 1975, the population was 2-3 million, the bulk of whom were refugees from the fighting. The Khmer Rouge cut off supplies to the city for more than a year before it fell on April 17, 1975. Reports from journalists stated that the Khmer Rouge shelling &quot;tortured the capital almost continuously,&quot; inflicting &quot;random death and mutilation&quot; on millions of trapped civilians. The Khmer Rouge forcibly evacuated the entire city after taking it, in what has been described as a death march: Francois Ponchaud wrote that &quot;I shall never forget one cripple who had neither
+মাইকেলস তিনটি হিন্দু ধর্ম এবং হিন্দু ধার্মিকতার চারটি ধরন আলাদা করেন। তিনটি হিন্দু ধর্মের ধরন হলঃ- &quot;ব্রাহ্মন-সাংস্কৃতিক হিন্দুধর্ম&quot;, &quot;লৌকিক ও উপজাতীয় ধর্ম&quot; এবং &quot;প্রতিষ্ঠিত ধর্ম&quot;। হিন্দু ধার্মিকতার চারটি রূপ হল প্রাচীন শাস্ত্রীয় &quot;কর্মফল মার্গ&quot;, জ্ঞান মার্গ, ভক্তি মার্গ, এবং সর্বশেষটি হল &quot;বীরত্বমূলক&quot; যার মূলে রয়েছে সামরিক ঐতিহ্য। সামরিক ঐতিহ্যভিত্তিক বীরত্বমূলক ধর্মের একটি উদাহরন হল রাম যাকে বিষ্ণুর অবতার বলা | ,&quot; which is rooted in militaristic traditions, such as Ramaism and parts of political Hinduism. This is also called virya-marga. According to Michaels, one out of nine Hindu belongs by birth to one or both of the Brahmanic-Sanskritic Hinduism and Folk religion typology, whether practicing or non-practicing. He classifies most Hindus as belonging by choice to one of the &quot;founded religions&quot; such as Vaishnavism and Shaivism that are salvation-focussed and often de-emphasize Brahman priestly authority yet incorporate ritual grammar of Brahmanic-Sanskritic Hinduism. He includes among &quot;founded religions&quot; Buddhism, Jainism, Sikhism that are now distinct religions, syncretic movements such as Brahmo Samaj and the Theosophical Society, as well as various Guru-ism and new religious movements such as Maharishi Mahesh Yogi and ISKCON. Inden states that the attempt to classify Hinduism by typology started in the imperial times, when proselytizing missionaries and colonial officials sought to understand and portray Hinduism from their interests. Hinduism was construed as emanating not from a
 
-### test_query777 · negative_test_query777_00007 · PARTIAL
+### test_query451 · negative_test_query451_00004 · PARTIAL
 
-Windows 194706 / 462854 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5098 passage 5
+Windows 190737 / 444651 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4111 passage 15
 
-Khmer Rouge blockade, shelling and forced evacuation
+Michaels&#x27;s three religious types and four paths
 
 Evaluation | Training
 ---|---
-কে উদ্বাস্তু ছিল ১৯৭৫ সালের ১ই এপ্রিল খমের রুজ শহরে সরবরাহ এক বছরেরও বেশি সময়ের জন্য বন্ধ করে দেয়। সাংবাদিকদের কাছ থেকে প্রাপ্ত প্রতিবেদনে উল্লেখ করা হয়েছে যে খেমার রুজ গোলাগুলি প্রায় রাজধানীটিকে প্রায় ক্রমাগত নির্যাতন করেছিল, লক্ষ লক্ষ আটকা পড়ে থাকা বেসামরিক ব্যক্তির উপর &quot;এলোমেলো মৃত্যু এবং বিপর্যয় ঘটাচ্ছে&quot;। খেমার রুজটি জোর করে জবরদস্তি করে পুরো শহরটি সরিয়ে নিয়ে যাওয়ার পরে, যা একটি ডেথ মার্চ হিসাবে | experience rapid growth with the building of railways to Sihanoukville and Pochentong International Airport (now Phnom Penh International Airport). Phnom Penh&#x27;s infrastructure saw major modernisation under the rule of Sihanouk. During the Vietnam War, Cambodia was used as a base by the North Vietnamese Army and the Viet Cong, and thousands of refugees from across the country flooded the city to escape the fighting between their own government troops, the NVA/NLF, the South Vietnamese and its allies, and the Khmer Rouge. By 1975, the population was 2-3 million, the bulk of whom were refugees from the fighting. The Khmer Rouge cut off supplies to the city for more than a year before it fell on April 17, 1975. Reports from journalists stated that the Khmer Rouge shelling &quot;tortured the capital almost continuously,&quot; inflicting &quot;random death and mutilation&quot; on millions of trapped civilians. The Khmer Rouge forcibly evacuated the entire city after taking it, in what has been described as a death march: Francois Ponchaud wrote that &quot;I shall never forget one cripple who had neither
+মাইকেলস তিনটি হিন্দু ধর্ম এবং হিন্দু ধার্মিকতার চারটি ধরন আলাদা করেন। তিনটি হিন্দু ধর্মের ধরন হলঃ- &quot;ব্রাহ্মন-সাংস্কৃতিক হিন্দুধর্ম&quot;, &quot;লৌকিক ও উপজাতীয় ধর্ম&quot; এবং &quot;প্রতিষ্ঠিত ধর্ম&quot;। হিন্দু ধার্মিকতার চারটি রূপ হল প্রাচীন শাস্ত্রীয় &quot;কর্মফল মার্গ&quot;, জ্ঞান মার্গ, ভক্তি মার্গ, এবং সর্বশেষটি হল &quot;বীরত্বমূলক&quot; যার মূলে রয়েছে সামরিক ঐতিহ্য। সামরিক ঐতিহ্যভিত্তিক বীরত্বমূলক ধর্মের একটি উদাহরন হল রাম যাকে বিষ্ণুর অবতার বলা | -517021-0 The major kinds, according to McDaniel are, Folk Hinduism, based on local traditions and cults of local deities and is the oldest, non-literate system; Vedic Hinduism based on the earliest layers of the Vedas traceable to 2nd millennium BCE; Vedantic Hinduism based on the philosophy of the Upanishads, including Advaita Vedanta, emphasizing knowledge and wisdom; Yogic Hinduism, following the text of Yoga Sutras of Patanjali emphasizing introspective awareness; Dharmic Hinduism or &quot;daily morality&quot;, which McDaniel states is stereotyped in some books as the &quot;only form of Hindu religion with a belief in karma, cows and caste&quot;; and Bhakti or devotional Hinduism, where intense emotions are elaborately incorporated in the pursuit of the spiritual. Michaels distinguishes three Hindu religions and four forms of Hindu religiosity. The three Hindu religions are &quot;Brahmanic-Sanskritic Hinduism,&quot;, &quot;folk religions and tribal religions,&quot; and &quot;founded religions. The four forms of Hindu religiosity are the classical &quot;karma-marga&quot;, jnana-marga, bhakti-marga, and &quot;heroism,&quot; which is rooted in
 
-### test_query777 · negative_test_query777_00007 · SAME
+### test_query451 · negative_test_query451_00005 · PARTIAL
 
-Windows 194707 / 462855 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train2.jsonl` line 5098 passage 5
+Windows 190739 / 601408 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17044 passage 14
 
-Ponchaud&#x27;s account of three forced evacuation victims
+One-in-nine birth affiliation and chosen founded religions
 
 Evaluation | Training
 ---|---
-্তি করে পুরো শহরটি সরিয়ে নিয়ে যাওয়ার পরে, যা একটি ডেথ মার্চ হিসাবে বর্ণনা করা হয়েছিল: ফ্রাঙ্কোইস পনচাউড লিখেছিলেন: &quot;আমি এমন এক পঙ্গুটিকে কখনও ভুলব না যার হাত বা পা ছিল না, মাটির পাশে কাটা পোকার মতো ছোপানো, বা একটি কাঁদতে থাকা বাবা তাঁর দশ বছরের মেয়েকে গলায় একটি চাদর দিয়ে জড়িয়ে রাখলেন, যে তার গলার মতো বাঁধা অবস্থায় রয়েছে, বা পায়ে এমন একটি লোক যার পা ছুঁয়েছে যা তার ত্বকের ব্যতীত কিছুই যুক্ত ছিল না ।জন সোয়েন | uge forcibly evacuated the entire city after taking it, in what has been described as a death march: Francois Ponchaud wrote that &quot;I shall never forget one cripple who had neither hands nor feet, writhing along the ground like a severed worm, or a weeping father carrying his ten-year old daughter wrapped in a sheet tied around his neck like a sling, or the man with his foot dangling at the end of a leg to which it was attached by nothing but skin&quot;; John Swain recalled
+মাইকেলের মত অনুযায়ী, নয় জন হিন্দুর মধ্যে অন্তত একজন জন্ম থেকে এক বা উভয় &quot;ব্রাহ্মন-সাংস্কৃতিক হিন্দুধর্ম&quot; বা &quot;লৌকিক ও উপজাতীয় ধর্ম&quot; অনুসারি হয় (অনুশীলন বা অ-অনুশীলন যাই হোক না কেন)। তিনি হিন্দুদের ধর্ম অনুশাসন বেছে নেবার উপর ভিত্তি করে শ্রেণীকরণ করেন এবং দেখেন যে সবাই &quot;প্রতিষ্ঠিত ধর্মের&quot; একাধিক শাখার যে কোন একটি বাছাই করে। যেমন বৈষ্ণব এবং শিব উপাসক হন। সেই সাথে যদিও ব্রাহ্মণ-সাংস্কৃতিক ধারার পূজা পদ্ধতি করা হয় | ,&quot; which is rooted in militaristic traditions, such as Ramaism and parts of political Hinduism. This is also called virya-marga. According to Michaels, one out of nine Hindu belongs by birth to one or both of the Brahmanic-Sanskritic Hinduism and Folk religion typology, whether practicing or non-practicing. He classifies most Hindus as belonging by choice to one of the &quot;founded religions&quot; such as Vaishnavism and Shaivism that are salvation-focussed and often de-emphasize Brahman priestly authority yet incorporate ritual grammar of Brahmanic-Sanskritic Hinduism. He includes among &quot;founded religions&quot; Buddhism, Jainism, Sikhism that are now distinct religions, syncretic movements such as Brahmo Samaj and the Theosophical Society, as well as various Guru-ism and new religious movements such as Maharishi Mahesh Yogi and ISKCON. Inden states that the attempt to classify Hinduism by typology started in the imperial times, when proselytizing missionaries and colonial officials sought to understand and portray Hinduism from their interests. Hinduism was construed as emanating not from a
 
-### test_query777 · negative_test_query777_00007 · PARTIAL
+### test_query451 · negative_test_query451_00005 · PARTIAL
 
-Windows 194708 / 462845 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5098 passage 0
+Windows 190740 / 601408 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17044 passage 14
 
-Swain&#x27;s hospital account and forced rural labor
+Priest authority deemphasized, founded religions and syncretic movements
 
 Evaluation | Training
 ---|---
-োক যার পা ছুঁয়েছে যা তার ত্বকের ব্যতীত কিছুই যুক্ত ছিল না ।জন সোয়েন স্মরণ করিয়ে দিয়েছিলেন যে খেমার রুজটি &quot;হাসপাতালের ময়লা ফেলার মতো রোগীদের রাস্তায় ছুঁড়ে মারছিল।পাঁচ বছরের যুদ্ধে আমি যে মানবিক দুর্দশার সবচেয়ে বড় কাফেলা তা দেখেছি।এর সমস্ত বাসিন্দা, ধনী ও শিক্ষিত সহ, শহর থেকে সরিয়ে নেওয়া হয়েছিল এবং &quot;নতুন মানুষ&quot; হিসাবে গ্রামীণ খামারে কঠিন শ্রম করতে বাধ্য হয়েছিল। পোল পটের বাহিনী তিউল স্লেঞ্জ হাই | father carrying his ten-year old daughter wrapped in a sheet tied around his neck like a sling, or the man with his foot dangling at the end of a leg to which it was attached by nothing but skin&quot;; John Swain recalled that the Khmer Rouge were &quot;tipping out patients from the hospitals like garbage into the streets....In five years of war, this is the greatest caravan of human misery I have seen.&quot; All of its residents, including the wealthy and educated, were evacuated from the city and forced to do difficult labour on rural farms as &quot;new people&quot;. Tuol Sleng High School was taken over by Pol Pot&#x27;s forces and was turned into the S-21 prison camp, where people were detained and tortured. Pol Pot sought a return to an agrarian economy and therefore killed many people perceived as educated, &quot;lazy&quot;, or political enemies. Many others starved to death as a result of failure of the agrarian society and the sale of Cambodia&#x27;s rice to China in exchange for bullets and weaponry. The former high school is now the Tuol Sleng Genocide Museum, where Khmer Rouge torture devices and photos of their
+াসক হন। সেই সাথে যদিও ব্রাহ্মণ-সাংস্কৃতিক ধারার পূজা পদ্ধতি করা হয় তবুও পুরোহিত ব্রাহ্মণদের উপর জোর কম দেয়া হয় (যেহেতু গুনার্জনের দ্বারা যে কেউই ব্রাহ্মণের মত পূজা করতে পারে)। তিনি আরও উল্লেখ্য করেন যে &quot;প্রতিষ্ঠিত ধর্মের&quot; অংশ হিসেবে বৌদ্ধ, জৈনধর্ম, শিখধর্ম রয়েছে তবে তারা এখন স্বতন্ত্র ধর্ম হিসেবে পালিত হয়। তাছাড়া সৃষ্টিশীল বিশ্বাস নিয়ে আন্দোলন করা ব্রাহ্ম সমাজ, ব্রহ্মবিদ্যা-সম্বন্ধীয় সমাজ, সেইসাথে | ,&quot; which is rooted in militaristic traditions, such as Ramaism and parts of political Hinduism. This is also called virya-marga. According to Michaels, one out of nine Hindu belongs by birth to one or both of the Brahmanic-Sanskritic Hinduism and Folk religion typology, whether practicing or non-practicing. He classifies most Hindus as belonging by choice to one of the &quot;founded religions&quot; such as Vaishnavism and Shaivism that are salvation-focussed and often de-emphasize Brahman priestly authority yet incorporate ritual grammar of Brahmanic-Sanskritic Hinduism. He includes among &quot;founded religions&quot; Buddhism, Jainism, Sikhism that are now distinct religions, syncretic movements such as Brahmo Samaj and the Theosophical Society, as well as various Guru-ism and new religious movements such as Maharishi Mahesh Yogi and ISKCON. Inden states that the attempt to classify Hinduism by typology started in the imperial times, when proselytizing missionaries and colonial officials sought to understand and portray Hinduism from their interests. Hinduism was construed as emanating not from a
 
-### test_query777 · negative_test_query777_00007 · PARTIAL
+### test_query451 · negative_test_query451_00005 · DIFFERENT
 
-Windows 194709 / 462845 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5098 passage 0
+Windows 190739 / 444652 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4111 passage 15
 
-Forced farm labor, S-21 conversion, killings and starvation
+One-in-nine birth statistic amid different classification criteria
 
 Evaluation | Training
 ---|---
-মারে কঠিন শ্রম করতে বাধ্য হয়েছিল। পোল পটের বাহিনী তিউল স্লেঞ্জ হাই স্কুলকে দখল করে নিয়ে এস -২১ কারাগার শিবিরে পরিণত হয়েছিল, সেখানে লোকজন আটক ও নির্যাতন চালিয়েছে। পোল পট কৃষিনির্ভর অর্থনীতিতে ফিরে যাওয়ার চেষ্টা করেছিল এবং তাই শিক্ষিত, &quot;অলস&quot; বা রাজনৈতিক শত্রু হিসাবে বিবেচিত অনেক লোককে হত্যা করেছিল। কৃষক সমাজের ব্যর্থতার ফলে অনেকে অনাহারে মারা যান। | father carrying his ten-year old daughter wrapped in a sheet tied around his neck like a sling, or the man with his foot dangling at the end of a leg to which it was attached by nothing but skin&quot;; John Swain recalled that the Khmer Rouge were &quot;tipping out patients from the hospitals like garbage into the streets....In five years of war, this is the greatest caravan of human misery I have seen.&quot; All of its residents, including the wealthy and educated, were evacuated from the city and forced to do difficult labour on rural farms as &quot;new people&quot;. Tuol Sleng High School was taken over by Pol Pot&#x27;s forces and was turned into the S-21 prison camp, where people were detained and tortured. Pol Pot sought a return to an agrarian economy and therefore killed many people perceived as educated, &quot;lazy&quot;, or political enemies. Many others starved to death as a result of failure of the agrarian society and the sale of Cambodia&#x27;s rice to China in exchange for bullets and weaponry. The former high school is now the Tuol Sleng Genocide Museum, where Khmer Rouge torture devices and photos of their
+মাইকেলের মত অনুযায়ী, নয় জন হিন্দুর মধ্যে অন্তত একজন জন্ম থেকে এক বা উভয় &quot;ব্রাহ্মন-সাংস্কৃতিক হিন্দুধর্ম&quot; বা &quot;লৌকিক ও উপজাতীয় ধর্ম&quot; অনুসারি হয় (অনুশীলন বা অ-অনুশীলন যাই হোক না কেন)। তিনি হিন্দুদের ধর্ম অনুশাসন বেছে নেবার উপর ভিত্তি করে শ্রেণীকরণ করেন এবং দেখেন যে সবাই &quot;প্রতিষ্ঠিত ধর্মের&quot; একাধিক শাখার যে কোন একটি বাছাই করে। যেমন বৈষ্ণব এবং শিব উপাসক হন। সেই সাথে যদিও ব্রাহ্মণ-সাংস্কৃতিক ধারার পূজা পদ্ধতি করা হয় | ns and tribal religions,&quot; and &quot;founded religions. The four forms of Hindu religiosity are the classical &quot;karma-marga&quot;, jnana-marga, bhakti-marga, and &quot;heroism,&quot; which is rooted in militaristic traditions, such as Ramaism and parts of political Hinduism. This is also called virya-marga. According to Michaels, one out of nine Hindu belongs by birth to one or both of the
 
-### test_query777 · negative_test_query777_00007 · PARTIAL
+### test_query451 · negative_test_query451_00006 · PARTIAL
 
-Windows 194708 / 554098 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13749 passage 7
+Windows 190742 / 709268 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 2373 passage 9
 
-Forced rural relocation and Tuol Sleng prison
+Sanatana Dharma means eternal tradition or way
 
 Evaluation | Training
 ---|---
-োক যার পা ছুঁয়েছে যা তার ত্বকের ব্যতীত কিছুই যুক্ত ছিল না ।জন সোয়েন স্মরণ করিয়ে দিয়েছিলেন যে খেমার রুজটি &quot;হাসপাতালের ময়লা ফেলার মতো রোগীদের রাস্তায় ছুঁড়ে মারছিল।পাঁচ বছরের যুদ্ধে আমি যে মানবিক দুর্দশার সবচেয়ে বড় কাফেলা তা দেখেছি।এর সমস্ত বাসিন্দা, ধনী ও শিক্ষিত সহ, শহর থেকে সরিয়ে নেওয়া হয়েছিল এবং &quot;নতুন মানুষ&quot; হিসাবে গ্রামীণ খামারে কঠিন শ্রম করতে বাধ্য হয়েছিল। পোল পটের বাহিনী তিউল স্লেঞ্জ হাই | Great Leap Forward, immediately evacuated the cities, and sent the entire population on forced marches to rural work projects. They attempted to rebuild the country&#x27;s agriculture on the model of the 11th century, discarded Western medicine and destroyed temples, libraries, and anything considered Western. Estimates as to how many people were killed by the Khmer Rouge regime range from approximately one to three million; the most commonly cited figure is two million (about a quarter of the population). This era gave rise to the term Killing Fields, and the prison Tuol Sleng became notorious for its history of mass killing. Hundreds of thousands fled across the border into neighbouring Thailand. The regime disproportionately targeted ethnic minority groups. The Cham Muslims suffered serious purges with as much as half of their population exterminated. Pol Pot was determined to keep his power and disenfranchise any enemies or potential threats, and thus increased his violent and aggressive actions against his people. Forced repatriation in 1970 and deaths during the Khmer Rouge
+১৯ শতকের শেষের দিকে হিন্দু জাতীয়তাবাদ আন্দোলনের সময় “সনাতন” শব্দটি হিন্দুধর্মের অপর নাম হিসাবে প্রকাশ হয়েছিল। এর কারণ ছিল &quot;হিন্দু&quot; শব্দটি অ-দেশিয় ফার্সি শব্দ হওয়ায় এর ব্যবহার যেন না করা হয়। সংস্কৃতে সনাতন ধর্মের অর্থ হয় ‘চিরন্তন ধর্ম’ বা ‘চিরন্তন পন্থা’। সনাতন ধর্মকে কেবল কোনো জাতিবাচক বা সম্প্রদায় ভিত্তিক না বলে সকলের জন্য এক পন্থা হিসেবে প্রচারিত হয়। যেমন, দাহ ক্ষমতা অগ্নির বৈশিষ্ট, তেমনি সনাতনকে | Hinduism is an Indian religion, or a way of life, widely practiced in South Asia. Hinduism has been called the oldest religion in the world, and some practitioners and scholars refer to it as &quot;Sanātana Dharma&quot;, &quot;the eternal tradition,&quot; or the &quot;eternal way,&quot; beyond human history. Scholars regard Hinduism as a fusion or synthesis of various Indian cultures and traditions, with diverse roots and no founder. This &quot;Hindu synthesis&quot; started to develop between 500 BCE and 300 CE following the Vedic period (1500 BCE to 500 BCE).
 
-### test_query777 · negative_test_query777_00007 · PARTIAL
+### test_query453 · negative_test_query453_00000 · PARTIAL
 
-Windows 194709 / 554098 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13749 passage 7
+Windows 190755 / 1475420 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2952 passage 5
 
-Forced agricultural labor, Tuol Sleng and political killings
+Free collaborative encyclopedia, Wikipedians, MediaWiki and top-ten ranking
 
 Evaluation | Training
 ---|---
-মারে কঠিন শ্রম করতে বাধ্য হয়েছিল। পোল পটের বাহিনী তিউল স্লেঞ্জ হাই স্কুলকে দখল করে নিয়ে এস -২১ কারাগার শিবিরে পরিণত হয়েছিল, সেখানে লোকজন আটক ও নির্যাতন চালিয়েছে। পোল পট কৃষিনির্ভর অর্থনীতিতে ফিরে যাওয়ার চেষ্টা করেছিল এবং তাই শিক্ষিত, &quot;অলস&quot; বা রাজনৈতিক শত্রু হিসাবে বিবেচিত অনেক লোককে হত্যা করেছিল। কৃষক সমাজের ব্যর্থতার ফলে অনেকে অনাহারে মারা যান। | Great Leap Forward, immediately evacuated the cities, and sent the entire population on forced marches to rural work projects. They attempted to rebuild the country&#x27;s agriculture on the model of the 11th century, discarded Western medicine and destroyed temples, libraries, and anything considered Western. Estimates as to how many people were killed by the Khmer Rouge regime range from approximately one to three million; the most commonly cited figure is two million (about a quarter of the population). This era gave rise to the term Killing Fields, and the prison Tuol Sleng became notorious for its history of mass killing. Hundreds of thousands fled across the border into neighbouring Thailand. The regime disproportionately targeted ethnic minority groups. The Cham Muslims suffered serious purges with as much as half of their population exterminated. Pol Pot was determined to keep his power and disenfranchise any enemies or potential threats, and thus increased his violent and aggressive actions against his people. Forced repatriation in 1970 and deaths during the Khmer Rouge
+উইকিপিডিয়া হলো সম্মিলিতভাবে সম্পাদিত, বহুভাষিক, মুক্ত প্রবেশাধিকার, মুক্ত বিষয়বস্তু সংযুক্ত অনলাইন বিশ্বকোষ যা উইকিপিডিয়ান বলে পরিচিত স্বেচ্ছাসেবক সম্প্রদায় কর্তৃক লিখিত এবং রক্ষণাবেক্ষণকৃত। স্বেচ্ছাসেবকেরা মিডিয়াউইকি নামে একটি উইকি -ভিত্তিক সম্পাদনা ব্যবস্থা ব্যবহার করে সম্পাদনা করেন। এটি ধারাবাহিকভাবে সিমিলারওয়েব এবং পূর্বে আলেক্সা কর্তৃক র‍্যাঙ্ককৃত ১০টি জনপ্রিয় ওয়েবসাইটগুলির মধ্যে | Wikipedia is a free-content online encyclopedia written and maintained by a community of volunteers, collectively known as Wikipedians, through open collaboration and using a wiki-based editing system called MediaWiki. Wikipedia is the largest and most-read reference work in history, and has consistently been one of the 10 most popular websites. Founded by Jimmy Wales and Larry Sanger on January 15, 2001, it is hosted by the Wikimedia Foundation, an American nonprofit organization.
 
-### test_query778 · negative_test_query778_00005 · DIFFERENT
+### test_query453 · negative_test_query453_00000 · PARTIAL
 
-Windows 194722 / 1538570 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 11641 passage 5
+Windows 190756 / 562070 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14282 passage 1
 
-Octagonal form shared, arch and chamber designs differ
+Wikipedia consistently ranked among top ten websites
 
 Evaluation | Training
 ---|---
-টি একটি খুব বড় অষ্টভুজাকার কক্ষ নিয়ে গঠিত যা চার দিকে একটি প্রশস্ত বারান্দা দ্বারা বেষ্টিত। অভ্যন্তরীণভাবে, বারান্দাটি 24টি ছোট গম্বুজের একটি সিরিজ দ্বারা আচ্ছাদিত, প্রতিটি চারটি খিলানে সমর্থিত কিন্তু ছাদটি একটি স্তম্ভযুক্ত কপোলা যা এখন সাদা চকচকে টাইলসের প্যানেল দ্বারা সজ্জিত। সমাধি প্রকোষ্ঠের আট পাশে তিনটি করে উঁচু খিলান রয়েছে। তারা বারান্দার ছাদের থেকে উঁচুতে উঠে এবং মহৎ ও সুউচ্চ গম্বুজটিকে সমর্থন করে | The structure&#x27;s foundations are in the basic shape of an octagon, with alternating measurements of 44 feet and 30 feet for each side with semi-octagonal towers at each corner. The structure is also topped by a double-dome, and is one of the earlier examples of such a dome from the Mughal era. The dome rests upon 8 arches, each measuring 12 feet 3 inches.
+্বে আলেক্সা কর্তৃক র‍্যাঙ্ককৃত ১০টি জনপ্রিয় ওয়েবসাইটগুলির মধ্যে একটি; উইকিপিডিয়া বিশ্বের ৫ তম জনপ্রিয় সাইট হিসেবে স্থান পেয়েছে। ফেব্রুয়ারি ২০১৪ সালে, দ্য নিউ ইয়র্ক টাইমস জানায় উইকিপিডিয়া সমস্ত ওয়েবসাইটের মধ্যে বিশ্বব্যাপী পঞ্চম স্থানে অবস্থান করছে, &quot;মাসিক প্রায় ১৮ বিলিয়ন পৃষ্ঠা প্রদর্শন এবং প্রায় ৫০০ মিলিয়ন স্বতন্ত্র পরিদর্শক রয়েছে। উইকিপিডিয়ায় ইয়াহু, ফেসবুক, মাইক্রোসফট এবং গুগলের | n that the content is created without any defined owner or leader, and wikis have little implicit structure, allowing structure to emerge according to the needs of the users. The encyclopedia project Wikipedia is by far the most popular wiki-based website, and is in fact one of the most widely viewed sites of any kind of the world, having been ranked in the top ten since 2007
 
-### test_query78 · negative_test_query78_00001 · PARTIAL
+### test_query453 · negative_test_query453_00000 · PARTIAL
 
-Windows 186276 / 743784 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6616 passage 9
+Windows 190755 / 562070 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14282 passage 1
 
-Bank England founded 1694 second central eighth overall
+Wiki encyclopedia Wikipedia ranked in global top ten
 
 Evaluation | Training
 ---|---
-যিক ব্যাংক হিসেবে ১৬৫৬ সালে সুইডেনে &#x27;ব্যাংক অব সুইডেন&#x27; প্রতিষ্ঠা লাভ করে। এ ব্যাংক প্রতিষ্ঠার কিছুকাল পরে ২৭ জুলাই, ১৬৯৪ সালে ইংল্যান্ডে বিশ্বের প্রথম আধুনিক কেন্দ্রীয় ব্যাংক হিসেবে ব্যাংক অব ইংল্যান্ড প্রতিষ্ঠিত হয়। সুইডেনের স্ভেরিজেস রিক্সব্যাংকের পর ব্যাংক অব ইংল্যান্ড বিশ্বের দ্বিতীয় প্রাচীনতম কেন্দ্রীয় ব্যাংক ও বিশ্বের ৮ম প্রাচীন ব্যাংক। পৃথিবীর প্রাচীনতম ব্যাংক হিসেবে মন্টে ডেই পাসচি ডি | The Bank of England, formally the Governor and Company of the Bank of England, is the central bank of the United Kingdom and the model on which most modern central banks have been based. Established in 1694, it is the second oldest central bank in operation today, after the Sveriges Riksbank. The Bank of England is the world&#x27;s 8th oldest bank. It was established to act as the English Government&#x27;s banker and is still one of the bankers for the Government of the United Kingdom. The Bank was privately owned by stockholders from its foundation in 1694 until it was nationalised in 1946.
+উইকিপিডিয়া হলো সম্মিলিতভাবে সম্পাদিত, বহুভাষিক, মুক্ত প্রবেশাধিকার, মুক্ত বিষয়বস্তু সংযুক্ত অনলাইন বিশ্বকোষ যা উইকিপিডিয়ান বলে পরিচিত স্বেচ্ছাসেবক সম্প্রদায় কর্তৃক লিখিত এবং রক্ষণাবেক্ষণকৃত। স্বেচ্ছাসেবকেরা মিডিয়াউইকি নামে একটি উইকি -ভিত্তিক সম্পাদনা ব্যবস্থা ব্যবহার করে সম্পাদনা করেন। এটি ধারাবাহিকভাবে সিমিলারওয়েব এবং পূর্বে আলেক্সা কর্তৃক র‍্যাঙ্ককৃত ১০টি জনপ্রিয় ওয়েবসাইটগুলির মধ্যে | n that the content is created without any defined owner or leader, and wikis have little implicit structure, allowing structure to emerge according to the needs of the users. The encyclopedia project Wikipedia is by far the most popular wiki-based website, and is in fact one of the most widely viewed sites of any kind of the world, having been ranked in the top ten since 2007
 
-### test_query78 · negative_test_query78_00001 · PARTIAL
+### test_query453 · negative_test_query453_00000 · PARTIAL
 
-Windows 186276 / 1150887 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 6145 passage 6
+Windows 190755 / 1013307 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 5282 passage 8
 
-Established 1694 and world eighth-oldest bank
+Worldwide volunteer community creates and maintains Wikipedia
 
 Evaluation | Training
 ---|---
-যিক ব্যাংক হিসেবে ১৬৫৬ সালে সুইডেনে &#x27;ব্যাংক অব সুইডেন&#x27; প্রতিষ্ঠা লাভ করে। এ ব্যাংক প্রতিষ্ঠার কিছুকাল পরে ২৭ জুলাই, ১৬৯৪ সালে ইংল্যান্ডে বিশ্বের প্রথম আধুনিক কেন্দ্রীয় ব্যাংক হিসেবে ব্যাংক অব ইংল্যান্ড প্রতিষ্ঠিত হয়। সুইডেনের স্ভেরিজেস রিক্সব্যাংকের পর ব্যাংক অব ইংল্যান্ড বিশ্বের দ্বিতীয় প্রাচীনতম কেন্দ্রীয় ব্যাংক ও বিশ্বের ৮ম প্রাচীন ব্যাংক। পৃথিবীর প্রাচীনতম ব্যাংক হিসেবে মন্টে ডেই পাসচি ডি | The Bank of England is the central bank of the United Kingdom and the model on which most modern central banks have been based. Established in 1694 to act as the English Government&#x27;s banker, and still one of the bankers for the Government of the United Kingdom, it is the world&#x27;s eighth-oldest bank. It was privately owned by stockholders from its foundation in 1694 until it was nationalised in 1946 by the Attlee ministry.
+উইকিপিডিয়া হলো সম্মিলিতভাবে সম্পাদিত, বহুভাষিক, মুক্ত প্রবেশাধিকার, মুক্ত বিষয়বস্তু সংযুক্ত অনলাইন বিশ্বকোষ যা উইকিপিডিয়ান বলে পরিচিত স্বেচ্ছাসেবক সম্প্রদায় কর্তৃক লিখিত এবং রক্ষণাবেক্ষণকৃত। স্বেচ্ছাসেবকেরা মিডিয়াউইকি নামে একটি উইকি -ভিত্তিক সম্পাদনা ব্যবস্থা ব্যবহার করে সম্পাদনা করেন। এটি ধারাবাহিকভাবে সিমিলারওয়েব এবং পূর্বে আলেক্সা কর্তৃক র‍্যাঙ্ককৃত ১০টি জনপ্রিয় ওয়েবসাইটগুলির মধ্যে | 科内容由每个人创建。 事实上，它是最早的众包实例之一，在该术语被正式创造之前就开始了。 创建和维护此内容的人来自世界各地。 这使他们能够汇集广泛的技能和专业知识，以开发基本上是准确的内容，按照指定的指导方针和最新的内容。 它还允许其他细微差别流入，例如个人风格和叙述。 这些贡献者被称为“维基百科”或“编辑”，几乎所有人都是志愿者。 除了内容创建，维基百科遵循严格的指导方针，以确保所提出的内容是正确的。 为了协助这一点，他们还充当自我监管力量，检查他人创建的内容并确保其遵循正确的指导方针。
 
-### test_query78 · negative_test_query78_00005 · PARTIAL
+### test_query453 · negative_test_query453_00001 · PARTIAL
 
-Windows 186285 / 1343131 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 18306 passage 6
+Windows 190758 / 1475421 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2952 passage 6
 
-Private banks seek profit, public banks serve citizens
+American nonprofit Wikimedia Foundation hosts Wikipedia
 
 Evaluation | Training
 ---|---
-বেসরকারী উদ্যোগে গঠিত ব্যাংকসমুহের ব্যাংকিং কার্যক্রমের মূল উদ্দেশ্য মুনাফা অর্জন করা, অন্যদিকে রাষ্ট্র মালিকানাধীন ব্যাংকের ক্ষেত্রে মুখ্য উদ্দেশ্য থাকে জনগণকে ব্যাংকিং সেবা দেয়া। | El sistema bancario tiene como objetivo dirigir el ahorro de los ciudadanos hacia la inversión. Y la clave de por qué se necesita una banca pública está precisamente ahí. Es indispensable la inversión, pública o privada, para crear empleo y salir de la crisis; pero una inversión que se dirija hacia las verdaderas necesidades de la población. Y también garantizar que el dinero de los ahorradores estará bien cuidado. Actualmente con la banca privada ninguna de las dos metas se están cumpliendo. Podemos utilizar, de forma simplificada, tres razones en defensa de la banca pública: En primer lugar, la banca pública es pública y por definición está destinada a buscar el bien común y a prestar un servicio público y además debe ser democrática (“… participación de los interesados … en los organismos públicos…”,artículo 129 de la Constitución Española). Por el contrario, la banca privada tiene como objetivo último obtener el máximo beneficio y en absoluto permite el control ciudadano en su actividad. En segundo lugar, el sistema financiero en general y
+উইকিপিডিয়া উইকিমিডিয়া ফাউন্ডেশন কর্তৃক হোস্টকৃত, যা একটি আমেরিকান অলাভজনক সংস্থা যা মূলত অনুদানের মাধ্যমে অর্থায়ন করে। | The Wikimedia Foundation, Inc. (WMF) is an American 501(c)(3) nonprofit organization headquartered in San Francisco, California, and registered as a charitable foundation under local laws. Best known as the hosting platform for Wikipedia, a crowdsourced online encyclopedia, it also hosts other related projects and MediaWiki, a wiki software.
 
-### test_query78 · negative_test_query78_00007 · PARTIAL
+### test_query453 · negative_test_query453_00001 · PARTIAL
 
-Windows 186287 / 1341686 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 17914 passage 8
+Windows 190758 / 1475426 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2952 passage 12
 
-Digital banking increases customer exposure to impersonation fraud
+Wikimedia Foundation established for Wikipedia, primarily donation-funded
 
 Evaluation | Training
 ---|---
-বর্তমানে সময়ে ব্যাংকিং পরিষেবার যথেষ্ট উন্নতি ঘটেছে। এমতাবস্থায় শুধু ব্যাংক নয় ঝুঁকির মুখে রয়েছে ব্যাংক গ্রাহকরাও। এমন বহু মানুষ আছেন যারা ইন্টারনেটে ব্যাংকের সাহায্য প্রদানকারী নম্বর খোঁজেন, অনেকেই সময়ই তাদের সম্মুখে ফেক ওয়েবসাইটে চলে আসে এবং তাতে দেয়া জালি নম্বরে ফোন করে গ্রাহক প্রতারণার খবর মিডিয়াতে বহুবার সামনে এসেছে। এছাড়াও, ব্যাংক অন্যান্য যেসকল ঝুঁকির সম্মুখীন হয় তার মধ্যে উল্লেখযোগ্য | KNF: wzrasta rola bankowości elektronicznej i ryzyka z nią związane Wzrasta rola bankowości elektronicznej, ale także związane z tą bankowością ryzyka dla klientów - ostrzegł we wtorek przewodniczący KNF Stanisław Kluza. Wezwał, by nie odpowiadać na &quot;dziwne&quot; SMS-y, czy maile, w których przestępcy mogą podszywać się pod bank. Komisja Nadzoru Finansowego przedstawiła we wtorek raport poświęcony usługom bankowości elektronicznej oraz &quot;Przewodnik klienta usług bankowości elektronicznej&quot; (dokumenty dostępne są na stronie internetowej KNF). - Bankowość elektroniczna z jednej strony dostarcza bardzo wielu korzyści - jest wygodna, szybka i łatwa, ale z drugiej strony wiążą się z nią pewne ryzyka - powiedział Kluza dziennikarzom. Wskazał, że chodzi przede wszystkim na ryzyko utraty danych identyfikacyjnych klientów banków. Jego zdaniem, dla poprawy swego bezpieczeństwa wiele mogą oni zrobić sami. Kluza zwrócił uwagę, by na kartach nie zapisywać numerów PIN, nie odpowiadać na &quot;dziwne&quot; SMS-y, czy maile, co do których można mieć
+উইকিপিডিয়া উইকিমিডিয়া ফাউন্ডেশন কর্তৃক হোস্টকৃত, যা একটি আমেরিকান অলাভজনক সংস্থা যা মূলত অনুদানের মাধ্যমে অর্থায়ন করে। | The Wikimedia Foundation was established in 2003 in St. Petersburg, Florida, by Jimmy Wales as a nonprofit way to fund Wikipedia, Wiktionary, and other crowdsourced wiki projects that had until then been hosted by Bomis, Wales&#x27;s for-profit company. The Foundation finances itself mainly through millions of small donations from Wikipedia readers, collected through email campaigns and annual fundraising banners placed on Wikipedia and its sister projects. These are complemented by grants from philanthropic organizations and tech companies, and starting in 2022, by services income from Wikimedia Enterprise.
 
-### test_query782 · negative_test_query782_00001 · PARTIAL
+### test_query453 · negative_test_query453_00001 · PARTIAL
 
-Windows 194771 / 400011 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2011 passage 15
+Windows 190758 / 1475420 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2952 passage 5
 
-Hoffmann von Fallersleben wrote lyrics in 1841
+Wikimedia Foundation is American nonprofit hosting Wikipedia
 
 Evaluation | Training
 ---|---
-১৮৪১ সালে হফম্যান ভন ফলার্সলেবেন কর্তৃক লিখিত ডয়েশ্ল্যান্ডলিড (জার্মানির সঙ্গীত) এর প্রথম স্তবকে বলা হয় ডয়েশ্ল্যান্ড এর সীমা মিউজ থেকে মেমেল বা আডিজে থেকে বেল্ট পর্যন্ত, যেমন যুক্ত আছে পূর্ব প্রুশিয়া ও দক্ষিণ টিরোল। | iberal movement toward national unification. Hoffmann&#x27;s lyrics August Heinrich Hoffmann (who called himself Hoffmann von Fallersleben after his home town to distinguish himself from others with the same common name of &quot;Hoffmann&quot;) wrote the text in 1841 on holiday on the North Sea island of Heligoland, then a possession of the United Kingdom (now part of Germany). Hoffmann von Fallersleben intended &quot;&quot; to be sung to Haydn&#x27;s tune, as the first publication of the
+উইকিপিডিয়া উইকিমিডিয়া ফাউন্ডেশন কর্তৃক হোস্টকৃত, যা একটি আমেরিকান অলাভজনক সংস্থা যা মূলত অনুদানের মাধ্যমে অর্থায়ন করে। | Wikipedia is a free-content online encyclopedia written and maintained by a community of volunteers, collectively known as Wikipedians, through open collaboration and using a wiki-based editing system called MediaWiki. Wikipedia is the largest and most-read reference work in history, and has consistently been one of the 10 most popular websites. Founded by Jimmy Wales and Larry Sanger on January 15, 2001, it is hosted by the Wikimedia Foundation, an American nonprofit organization.
 
-### test_query782 · negative_test_query782_00003 · PARTIAL
+### test_query453 · negative_test_query453_00002 · PARTIAL
 
-Windows 194774 / 429441 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 1943 passage 4
+Windows 190759 / 1475420 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2952 passage 5
 
-Nationalist unification dispute led to 1866 Prussian victory
+Wales and Sanger founded Wikipedia January 15, 2001
 
 Evaluation | Training
 ---|---
-র্তীতে অস্ট্রো-হাঙ্গেরিয়ান সাম্রাজ্যে পরিবর্তিত হয়। এর কারণ হলো সাম্রাজ্যের ভেতরে বিভিন্ন জাতীর মধ্যে জাতীয়তাবোধ প্রকট হয়ে উঠেছিলো, বিশেষ করে হাঙ্গেরিয়ানদের ভেতরে। প্রুশিয়ানদের নেতৃত্বে অটো ভন বিসমার্ক জাতীয়তাবাদের আদর্শকে ভিত্তি করে উত্তর জার্মানির ভূমিকে একত্রিত করতে চেয়েছিলেন। ১৮৬৬ সালের জার্মান যুদ্ধে ( এবং পরবর্তী সময়ে আরো কিছু ঘটনার কারণে) অটো ভন বিসমার্ক জার্মানি থেকে অস্ট্রিয়া ও | In 1866, the feud between Austria and Prussia finally came to a head. There were several reasons behind this war. As German nationalism grew strongly inside the German Confederation and neither could decide on how Germany was going to be unified into a nation-state. The Austrians favoured the Greater Germany unification but were not willing to give up any of the non-German-speaking land inside of the Austrian Empire and take second place to Prussia. The Prussians however wanted to unify Germany as Little Germany primarily by the Kingdom of Prussia, whilst excluding Austria. In the final battle of the German war (Battle of Königgrätz) the Prussians successfully defeated the Austrians and succeeded in creating the North German Confederation.
+১৫ জানুয়ারি ২০০১ সালে জিমি ওয়েলস এবং ল্যারি স্যাঙ্গার উইকিপিডিয়া চালু করেন। উইকি এবং এনসাইক্লোপিডিয়ার মিশ্রণ করে স্যাঙ্গার এর নামটি তৈরি করেছিলেন। প্রাথমিকভাবে এটি ইংরেজিতে উপলব্ধ ছিল। পরবরতীতে একটি পিন্ডারিশব্দে উইকি (এটি সম্মিলিত ওয়েবসাইটের এক প্রকার নাম, হাওয়াইয়ান ভাষায় &quot;হাঁটা&quot;) এবং বিশ্বকোষ। &#x27;উইকি উইকি&#x27; মানে দাঁড়িয়ে ছোট-ছোট পায়ে হাঁটা। উইকি ওয়েব সংস্কৃতিতে সবার ছোট-ছোট অবদান যুক্ত হয়েই এই | Wikipedia is a free-content online encyclopedia written and maintained by a community of volunteers, collectively known as Wikipedians, through open collaboration and using a wiki-based editing system called MediaWiki. Wikipedia is the largest and most-read reference work in history, and has consistently been one of the 10 most popular websites. Founded by Jimmy Wales and Larry Sanger on January 15, 2001, it is hosted by the Wikimedia Foundation, an American nonprofit organization.
 
-### test_query782 · negative_test_query782_00003 · PARTIAL
+### test_query453 · negative_test_query453_00002 · PARTIAL
 
-Windows 194775 / 811551 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 1178 passage 8
+Windows 190760 / 562070 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14282 passage 1
 
-Princes excluded Austria and proclaimed Wilhelm in 1871
+Collaborative wiki became largest and most popular reference
 
 Evaluation | Training
 ---|---
-য়ে আরো কিছু ঘটনার কারণে) অটো ভন বিসমার্ক জার্মানি থেকে অস্ট্রিয়া ও অস্ট্রিয়ান জার্মানদের বের করে দিলে ১৮৭১ সালে জার্মানির একীকরন একটি প্রুশিয়ান প্রাভাবিত জার্মান সাম্রাজ্যে (দ্বিতীয় রিখ) রূপ লাভ করে। উইলহেম প্রথমকে জার্মান-ভাষী রাষ্ট্র সংঘের প্রধান হিসেবে ঘোষণা করা হয়। এর মাধ্যমে অসংখ্য অ-জার্মানদের অশ্রদ্ধা করা হয় যারা জার্মান শাসনের বাইরে এসে নিজস্ব জাতিগত অধিকারে বিশ্বাস করতো। প্রথম বিশেযুদ্ধের | The unification of Germany into a politically and administratively integrated nation state officially occurred on 18 January 1871, in the Hall of Mirrors at the Palace of Versailles in France. Princes of the German states, excluding Austria, gathered there to proclaim Wilhelm I of Prussia as German Emperor after the French capitulation in the Franco - Prussian War. Unofficially, the de facto transition of most of the German - speaking populations into a federated organization of states had been developing for some time through alliances formal and informal between princely rulers -- but in fits and starts; self - interests of the various parties hampered the process over nearly a century of autocratic experimentation, beginning in the era of the Napoleonic Wars, which saw the dissolution of the Holy Roman Empire of the German Nation (1806), and the subsequent rise of German nationalism.
+ায়ে হাঁটা। উইকি ওয়েব সংস্কৃতিতে সবার ছোট-ছোট অবদান যুক্ত হয়েই এই সাইটটির মত ক্রমবর্ধমান সংগ্রহে গড়ে ওঠে। বর্তমানে এটি সব থেকে বড় এবং সর্বাধিক জনপ্রিয় ইন্টারনেট ভিত্তিক তথ্যসূত্র হিসাবে ব্যবহার হয়। | n that the content is created without any defined owner or leader, and wikis have little implicit structure, allowing structure to emerge according to the needs of the users. The encyclopedia project Wikipedia is by far the most popular wiki-based website, and is in fact one of the most widely viewed sites of any kind of the world, having been ranked in the top ten since 2007
 
-### test_query782 · negative_test_query782_00003 · PARTIAL
+### test_query453 · negative_test_query453_00002 · PARTIAL
 
-Windows 194776 / 385855 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 87 passage 8
+Windows 190760 / 1475420 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2952 passage 5
 
-Hitler&#x27;s movement planned unification of claimed Germans
+Volunteer collaboration created largest most-read reference
 
 Evaluation | Training
 ---|---
-ের বাইরে এসে নিজস্ব জাতিগত অধিকারে বিশ্বাস করতো। প্রথম বিশেযুদ্ধের পর এডলফ হিটলারের উত্থানের সময় সর্বজার্মানবাদ মতবাদের দার্শনিকগণ নিজেদের মতবাদ বহুলাংশে পরিবর্তিত করে। তাদের প্রধান দাবি ছিলো ইউরোপের সমস্ত জার্মান-ভাষী নাগরিককে একটি একক জাতি রাষ্ট্রে সংঘবদ্ধ করা। তারা সেই রাষ্ট্রের নাম দিয়েছিলো গ্রবডয়েচল্যান্ড বা বৃহত্তর জার্মানি। অনেক সময় এরা জার্মান-ভাষী ও জার্মানির ভাষায় কথা বলে এমন নাগরিকদের | The Nazis, led by Adolf Hitler, attempted to unite all the people they claimed were &quot;Germans&quot; (Volksdeutsche) into one realm, including ethnic Germans in eastern Europe, many of whom had emigrated more than one hundred fifty years before and developed separate cultures in their new lands. This idea was initially welcomed by many ethnic Germans in Sudetenland, Austria, Poland, Danzig and western Lithuania, particularly the Germans from Klaipeda (Memel). The Swiss resisted the idea. They had viewed themselves as a distinctly separate nation since the Peace of Westphalia of 1648.
+ায়ে হাঁটা। উইকি ওয়েব সংস্কৃতিতে সবার ছোট-ছোট অবদান যুক্ত হয়েই এই সাইটটির মত ক্রমবর্ধমান সংগ্রহে গড়ে ওঠে। বর্তমানে এটি সব থেকে বড় এবং সর্বাধিক জনপ্রিয় ইন্টারনেট ভিত্তিক তথ্যসূত্র হিসাবে ব্যবহার হয়। | Wikipedia is a free-content online encyclopedia written and maintained by a community of volunteers, collectively known as Wikipedians, through open collaboration and using a wiki-based editing system called MediaWiki. Wikipedia is the largest and most-read reference work in history, and has consistently been one of the 10 most popular websites. Founded by Jimmy Wales and Larry Sanger on January 15, 2001, it is hosted by the Wikimedia Foundation, an American nonprofit organization.
 
-### test_query782 · negative_test_query782_00003 · PARTIAL
+### test_query453 · negative_test_query453_00003 · PARTIAL
 
-Windows 194775 / 409930 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2391 passage 15
+Windows 190762 / 1475424 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2952 passage 10
 
-1866 exclusion, Prussian empire and William I in 1871
+Over 15 million monthly edits, nearly six per second
 
 Evaluation | Training
 ---|---
-য়ে আরো কিছু ঘটনার কারণে) অটো ভন বিসমার্ক জার্মানি থেকে অস্ট্রিয়া ও অস্ট্রিয়ান জার্মানদের বের করে দিলে ১৮৭১ সালে জার্মানির একীকরন একটি প্রুশিয়ান প্রাভাবিত জার্মান সাম্রাজ্যে (দ্বিতীয় রিখ) রূপ লাভ করে। উইলহেম প্রথমকে জার্মান-ভাষী রাষ্ট্র সংঘের প্রধান হিসেবে ঘোষণা করা হয়। এর মাধ্যমে অসংখ্য অ-জার্মানদের অশ্রদ্ধা করা হয় যারা জার্মান শাসনের বাইরে এসে নিজস্ব জাতিগত অধিকারে বিশ্বাস করতো। প্রথম বিশেযুদ্ধের | , which promoted German over Danish interests in the Jutland peninsula. The subsequent (and decisive) Prussian victory in the Austro-Prussian War of 1866 enabled him to create the North German Confederation (Norddeutscher Bund) which excluded Austria from the federation&#x27;s affairs. After the French defeat in the Franco-Prussian War, the German princes proclaimed the founding of the German Empire in 1871 at Versailles, uniting all scattered parts of Germany except Austria. Prussia was the dominant constituent state of the new empire; the Hohenzollern King of Prussia ruled as its concurrent Emperor, and Berlin became its capital. In the period following the unification of Germany, Bismarck&#x27;s foreign policy as Chancellor of Germany under Emperor William I secured Germany&#x27;s position as a great nation by forging alliances, isolating France by diplomatic means, and avoiding war. Under Wilhelm II, Germany, like other European powers, took an imperialistic course, leading to friction with neighbouring countries. Most alliances in which Germany had previously been involved were not renewed.
+িত হয় এবং প্রতি মাসে ১৫ মিলিয়নেরও বেশি সম্পাদনা (প্রায় গড়ে প্রতি সেকেন্ডে ৫.৭ টা সম্পাদনা) করা হয় ()। ২০০৬ সালে, টাইম ম্যাগাজিন বলে যে কাউকে সম্পাদনা করার অনুমতি দেওয়ার নীতি উইকিপিডিয়াকে &quot;বিশ্বের বৃহত্তম (এবং সেরা) বিশ্বকোষ&quot; করে তুলেছে। | Initially only available in English, editions in other languages were quickly developed. Wikipedia&#x27;s editions when combined, comprise more than articles, attracting around 2billion unique device visits per month and more than 15 million edits per month (about 5.8edits per second on average) .
 
-### test_query782 · negative_test_query782_00003 · PARTIAL
+### test_query453 · negative_test_query453_00004 · PARTIAL
 
-Windows 194775 / 385860 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 87 passage 13
+Windows 190763 / 1470589 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2361 passage 3
 
-Bismarck unified German states excluding Austria in 1871
+Expert-reviewed free Nupedia backed by Bomis, Wales and Sanger
 
 Evaluation | Training
 ---|---
-য়ে আরো কিছু ঘটনার কারণে) অটো ভন বিসমার্ক জার্মানি থেকে অস্ট্রিয়া ও অস্ট্রিয়ান জার্মানদের বের করে দিলে ১৮৭১ সালে জার্মানির একীকরন একটি প্রুশিয়ান প্রাভাবিত জার্মান সাম্রাজ্যে (দ্বিতীয় রিখ) রূপ লাভ করে। উইলহেম প্রথমকে জার্মান-ভাষী রাষ্ট্র সংঘের প্রধান হিসেবে ঘোষণা করা হয়। এর মাধ্যমে অসংখ্য অ-জার্মানদের অশ্রদ্ধা করা হয় যারা জার্মান শাসনের বাইরে এসে নিজস্ব জাতিগত অধিকারে বিশ্বাস করতো। প্রথম বিশেযুদ্ধের | The territorial changes of Germany include all changes in the borders and territory of Germany from its formation in 1871 to the present. Modern Germany was formed in 1871 when Otto von Bismarck unified most of the German states, with the notable exception of Austria, into the German Empire. After the First World War, Germany lost about 10% of its territory to its neighbours and the Weimar Republic was formed. This republic included territories to the east of today&#x27;s German borders.
+উইকিপিডিয়া শুরু করা হয়েছিল নুপিডিয়া&#x27;র একটি বর্ধিত প্রকল্প হিসাবে। নুপিডিয়া হল ইংরেজি ভাষার একটি মুক্ত বিশ্বকোষ যেখানে অভিজ্ঞরা লিখে থাকেন এবং একটি সুনির্দিষ্ট পদ্ধতি অনুযায়ী লেখাগুলি সম্পাদনা করা হয়। Bomis, Inc নামের একটি ওয়েব পোর্টাল প্রতিষ্ঠান ৯ মার্চ ২০০০ নুপিডিয়ার কার্যক্রম শুরু করে। এখানে মূল ব্যক্তিত্ব ছিলেন Bomic-এর নির্বাহী পরিচালক জিমি ওয়েলস এবং প্রধান সম্পাদক ল্যারি স্যাঙ্গার, যারা পরবর্তীকালে | Nupedia was an English-language online encyclopedia whose articles were written by volunteer contributors with appropriate subject matter expertise, reviewed by expert editors before publication, and licensed as free content. It was founded by Jimmy Wales and underwritten by Bomis, with Larry Sanger as editor-in-chief. Nupedia operated from October 1999 until September 2003. It is best known today as the predecessor of Wikipedia. Nupedia had a seven-step approval process to control content of articles before being posted, rather than live wiki-based updating. Nupedia was designed by a committee of experts who predefined the rules. It had only 21 articles in its first year, compared to Wikipedia having 200 articles in the first month, and 18,000 in the first year.
 
-### test_query782 · negative_test_query782_00003 · PARTIAL
+### test_query453 · negative_test_query453_00005 · PARTIAL
 
-Windows 194775 / 471158 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5586 passage 4
+Windows 190765 / 1475420 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2952 passage 5
 
-Wilhelm I proclaimed German Emperor in 1871
+Wales and Sanger founded collaboratively edited Wikipedia
 
 Evaluation | Training
 ---|---
-য়ে আরো কিছু ঘটনার কারণে) অটো ভন বিসমার্ক জার্মানি থেকে অস্ট্রিয়া ও অস্ট্রিয়ান জার্মানদের বের করে দিলে ১৮৭১ সালে জার্মানির একীকরন একটি প্রুশিয়ান প্রাভাবিত জার্মান সাম্রাজ্যে (দ্বিতীয় রিখ) রূপ লাভ করে। উইলহেম প্রথমকে জার্মান-ভাষী রাষ্ট্র সংঘের প্রধান হিসেবে ঘোষণা করা হয়। এর মাধ্যমে অসংখ্য অ-জার্মানদের অশ্রদ্ধা করা হয় যারা জার্মান শাসনের বাইরে এসে নিজস্ব জাতিগত অধিকারে বিশ্বাস করতো। প্রথম বিশেযুদ্ধের | &quot;; the new French republican regime then tried, without success, to relieve Paris with various hastily assembled armies and increasingly bitter partisan warfare. Unification of Germany Bismarck acted immediately to secure the unification of Germany. He negotiated with representatives of the southern German states, offering special concessions if they agreed to unification. The negotiations succeeded; patriotic sentiment overwhelmed what opposition remained. While the war was in its final phase, Wilhelm I of Prussia was proclaimed German Emperor on 18 January 1871 in the Hall of Mirrors in the Château de Versailles. The new German Empire was a federation: each of its 25 constituent states (kingdoms, grand duchies, duchies, principalities, and free cities) retained some autonomy. The King of Prussia, as German Emperor, was not sovereign over the entirety of Germany; he was only primus inter pares, or first among equals. However, he held the presidency of the Bundesrat, which met to discuss policy presented by the Chancellor, whom the emperor appointed. In the end, France had to
+ল্যারি স্যাঙ্গার এবং জিমি ওয়েলস হলেন উইকিপিডিয়ার প্রতিষ্ঠাতা। সকলে সম্পাদনা করতে পারে এমন একটি বিশ্বকোষ তৈরির জন্য এর লক্ষ্যগুলি নির্ধারণের কাজটি করেন জিমি ওয়েলস এবং উইকি প্রকল্প প্রয়োগের মাধ্যমে এটি সার্থকভাবে সম্পাদনের কৌশল নির্ধারণের কৃতিত্ব দেয়া হয় ল্যারি স্যাঙ্গারকে। ১০ জানুয়ারি ২০০১ জিমি ওয়েলস নুপিডিয়ার মেইলিংলিস্টে নুপিডিয়ার সহপ্রকল্প হিসাবে একটি উইকি তৈরির প্রস্তাব করেন। | Wikipedia is a free-content online encyclopedia written and maintained by a community of volunteers, collectively known as Wikipedians, through open collaboration and using a wiki-based editing system called MediaWiki. Wikipedia is the largest and most-read reference work in history, and has consistently been one of the 10 most popular websites. Founded by Jimmy Wales and Larry Sanger on January 15, 2001, it is hosted by the Wikimedia Foundation, an American nonprofit organization.
 
-### test_query782 · negative_test_query782_00003 · PARTIAL
+### test_query454 · negative_test_query454_00003 · PARTIAL
 
-Windows 194775 / 483558 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 2803 passage 7
+Windows 190780 / 847988 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 11295 passage 0
 
-Prussian-led German Empire formed in 1871 excluding Austria
+Babbage&#x27;s mechanical calculation led to 1830s Analytical Engine
 
 Evaluation | Training
 ---|---
-য়ে আরো কিছু ঘটনার কারণে) অটো ভন বিসমার্ক জার্মানি থেকে অস্ট্রিয়া ও অস্ট্রিয়ান জার্মানদের বের করে দিলে ১৮৭১ সালে জার্মানির একীকরন একটি প্রুশিয়ান প্রাভাবিত জার্মান সাম্রাজ্যে (দ্বিতীয় রিখ) রূপ লাভ করে। উইলহেম প্রথমকে জার্মান-ভাষী রাষ্ট্র সংঘের প্রধান হিসেবে ঘোষণা করা হয়। এর মাধ্যমে অসংখ্য অ-জার্মানদের অশ্রদ্ধা করা হয় যারা জার্মান শাসনের বাইরে এসে নিজস্ব জাতিগত অধিকারে বিশ্বাস করতো। প্রথম বিশেযুদ্ধের | In 1870, after France attacked Prussia, Prussia and its new allies in Southern Germany (among them Bavaria) were victorious in the Franco-Prussian War. It created the German Empire in 1871 as a German nation-state, effectively excluding the multi-ethnic Austrian Habsburg monarchy and Liechtenstein. Integrating the Austrians nevertheless remained a strong desire for many people of Germany and Austria, especially among the liberals, the social democrats and also the Catholics who were a minority within the Protestant Germany.
+উনিশ শতকের শুরুর দিকে আধুনিক একটি যন্ত্রের নির্মাণ ও ব্যবহারের ধারণা (যা কেবলমাত্র যান্ত্রিকভাবে, মানে যেকোনও রকম বুদ্ধিমত্তা ব্যতিরেকে, গাণিতিক হিসাব করতে পারে) প্রথম সোচ্চার ভাবে প্রচার করেন চার্লস ব্যাবেজ। তিনি এটির নাম দেন ডিফারেন্স ইঞ্জিন (Difference Engine)। এই ডিফারেন্স ইঞ্জিন নিয়ে কাজ করার সময় (১৮৩৩ সালে) তিনি অ্যানালিটিক্যাল ইঞ্জিন নামে আরও উন্নত ও সর্বজনীন একটি যন্ত্রে ধারণা লাভ করেন। কিন্তু প্রয়োজনীয় | Charles Babbage is often regarded as one of the first pioneers of computing. Beginning in the 1810s, Babbage had a vision of mechanically computing numbers and tables. Putting this into reality, Babbage designed a calculator to compute numbers up to 8 decimal points long. Continuing with the success of this idea, Babbage worked to develop a machine that could compute numbers with up to 20 decimal places. By the 1830s, Babbage had devised a plan to develop a machine that could use punched cards to perform arithmetical operations. The machine would store numbers in memory units, and there would be a form of sequential control. This means that one operation would be carried out before another in such a way that the machine would produce an answer and not fail. This machine was to be known as the ``Analytical Engine &#x27;&#x27;, which was the first true representation of what is the modern computer.
 
-### test_query782 · negative_test_query782_00004 · PARTIAL
+### test_query454 · negative_test_query454_00003 · PARTIAL
 
-Windows 194778 / 429441 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 1943 passage 4
+Windows 190780 / 820968 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 3468 passage 2
 
-Austria defeated in 1866 and excluded from unification
+Babbage&#x27;s general-purpose Analytical Engine succeeded Difference Engine
 
 Evaluation | Training
 ---|---
-১৮৪৮/৪৯ সালের বিপ্লবের পর, যখন লিবারেল জাতীয়তাবাদী বিপ্লবীরা বৃহত্তর জার্মানি প্রতিষ্ঠার দাবি তুলে, তখন অস্ট্রিয়ানরা অস্ট্রো-প্রুশিয়ান যুদ্ধে পরাজিত হয় (১৮৬৬), ফলে অস্ট্রিয়া জার্মানি থেকে পৃথক হয়ে যায় এবং হাবসবার্গ রাজ্যে বিভিন্ন জাতিগত দ্বন্দ বৃদ্ধি পায়। অস্ট্রিয়ায় জার্মান জাতীয় আন্দোলন গজিয়ে উঠে। তৃণমূলীয় জার্মান জাতীয়তাবাদী ও এন্টি-সেমেটিক জর্জ ভন স্কোনারার এর নেতৃত্বে কিছু দল যেমন | In 1866, the feud between Austria and Prussia finally came to a head. There were several reasons behind this war. As German nationalism grew strongly inside the German Confederation and neither could decide on how Germany was going to be unified into a nation-state. The Austrians favoured the Greater Germany unification but were not willing to give up any of the non-German-speaking land inside of the Austrian Empire and take second place to Prussia. The Prussians however wanted to unify Germany as Little Germany primarily by the Kingdom of Prussia, whilst excluding Austria. In the final battle of the German war (Battle of Königgrätz) the Prussians successfully defeated the Austrians and succeeded in creating the North German Confederation.
+উনিশ শতকের শুরুর দিকে আধুনিক একটি যন্ত্রের নির্মাণ ও ব্যবহারের ধারণা (যা কেবলমাত্র যান্ত্রিকভাবে, মানে যেকোনও রকম বুদ্ধিমত্তা ব্যতিরেকে, গাণিতিক হিসাব করতে পারে) প্রথম সোচ্চার ভাবে প্রচার করেন চার্লস ব্যাবেজ। তিনি এটির নাম দেন ডিফারেন্স ইঞ্জিন (Difference Engine)। এই ডিফারেন্স ইঞ্জিন নিয়ে কাজ করার সময় (১৮৩৩ সালে) তিনি অ্যানালিটিক্যাল ইঞ্জিন নামে আরও উন্নত ও সর্বজনীন একটি যন্ত্রে ধারণা লাভ করেন। কিন্তু প্রয়োজনীয় | The Analytical Engine was a proposed mechanical general - purpose computer designed by English mathematician and computer pioneer Charles Babbage. It was first described in 1837 as the successor to Babbage&#x27;s difference engine, a design for a mechanical computer. The Analytical Engine incorporated an arithmetic logic unit, control flow in the form of conditional branching and loops, and integrated memory, making it the first design for a general - purpose computer that could be described in modern terms as Turing - complete. In other words, the logical structure of the Analytical Engine was essentially the same as that which has dominated computer design in the electronic era.
 
-### test_query782 · negative_test_query782_00004 · PARTIAL
+### test_query454 · negative_test_query454_00006 · PARTIAL
 
-Windows 194778 / 1514496 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 8084 passage 7
+Windows 190784 / 769755 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 10053 passage 0
 
-1848–49 German unity revolutions and 1866 Austro-Prussian War
+Software comprises programs and works with hardware
 
 Evaluation | Training
 ---|---
-১৮৪৮/৪৯ সালের বিপ্লবের পর, যখন লিবারেল জাতীয়তাবাদী বিপ্লবীরা বৃহত্তর জার্মানি প্রতিষ্ঠার দাবি তুলে, তখন অস্ট্রিয়ানরা অস্ট্রো-প্রুশিয়ান যুদ্ধে পরাজিত হয় (১৮৬৬), ফলে অস্ট্রিয়া জার্মানি থেকে পৃথক হয়ে যায় এবং হাবসবার্গ রাজ্যে বিভিন্ন জাতিগত দ্বন্দ বৃদ্ধি পায়। অস্ট্রিয়ায় জার্মান জাতীয় আন্দোলন গজিয়ে উঠে। তৃণমূলীয় জার্মান জাতীয়তাবাদী ও এন্টি-সেমেটিক জর্জ ভন স্কোনারার এর নেতৃত্বে কিছু দল যেমন | erman Confederation, the issue of unifying the German states caused the German revolutions of 1848–1849, with representatives from all states attempting to unify under their own constitution. Attempts to create a federation remained unsuccessful and the German Confederation collapsed in 1866 when the Austro-Prussian War ensued between its two most powerful member states.
+সমস্যা সমাধান বা কার্য সম্পাদনের উদ্দেশ্যে কম্পিউটারের ভাষায় ধারাবাহিকভাবে সাজানো নির্দেশমালাকে প্রোগ্রাম বলে। এই প্রোগ্রাম বা প্রোগ্রাম সমষ্টি যা কম্পিউটারের হার্ডওয়্যার ও ব্যবহারকারীর মধ্যে সম্পর্ক সৃষ্টির মাধ্যমে হার্ডওয়্যারকে কার্যক্ষম করে তাকেই সফটওয়্যার বলে। কম্পিউটারের সফট্ওয়্যারকে প্রধানত দুই ভাগে ভাগ করা যায়। | Computer software, or simply software, is a part of a computer system that consists of data or computer instructions, in contrast to the physical hardware from which the system is built. In computer science and software engineering, computer software is all information processed by computer systems, programs and data. Computer software includes computer programs, libraries and related non-executable data, such as online documentation or digital media. Computer hardware and software require each other and neither can be realistically used on its own.
 
-### test_query782 · negative_test_query782_00007 · PARTIAL
+### test_query454 · negative_test_query454_00006 · PARTIAL
 
-Windows 194784 / 1552560 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 13753 passage 15
+Windows 190784 / 1415157 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 41014 passage 2
 
-Third Reich ended and four occupations followed
+Software instructions bridge user commands and hardware
 
 Evaluation | Training
 ---|---
-দ্বিতীয় বিশ্বযুদ্ধে জার্মানির পরাজয়ের ফলে সর্বজার্মানবাদ মতবাদের সমাপ্তি ডেকে আনে, যেমনটা প্রথম বিশ্বযুদ্ধ সর্ব-দাসত্ব মতবাদ ধংসে নেতৃত্ব দিয়েছিলো। জার্মানির অংশ নিজেই বিধ্বস্ত হয়েছিল, দেশ বিভক্ত হয়ে পড়েছিলো, প্রথমত সোভিয়েত, ফরাসি, আমেরিকান এবং ব্রিটিশ অঞ্চল এবং তারপর পশ্চিম জার্মানি ও পূর্ব জার্মানিতে। এই দুর্ভোগ লাভ করার জন্য জার্মানিকে অনেক ভুক্তভোগী হতে হয়েছে, এমনকি প্রথম | After the end of the Third Reich, Germany had lost significant parts of its territory and was divided into four occupation zones. Several former states were split between two or more of these zones. The historical state of Prussia, which spread over more than half the territory of Germany, was officially abolished by the Allies; and several new states were formed from its former lands while other parts were annexed by Poland or the USSR.
+সমস্যা সমাধান বা কার্য সম্পাদনের উদ্দেশ্যে কম্পিউটারের ভাষায় ধারাবাহিকভাবে সাজানো নির্দেশমালাকে প্রোগ্রাম বলে। এই প্রোগ্রাম বা প্রোগ্রাম সমষ্টি যা কম্পিউটারের হার্ডওয়্যার ও ব্যবহারকারীর মধ্যে সম্পর্ক সৃষ্টির মাধ্যমে হার্ডওয়্যারকে কার্যক্ষম করে তাকেই সফটওয়্যার বলে। কম্পিউটারের সফট্ওয়্যারকে প্রধানত দুই ভাগে ভাগ করা যায়। | - Por la gran componente de software incorporado a sus productos. LA MICROELECTRÓNICA: Frecuentemente denominada hardware, está residente en todas las funcionalidades del proceso de información. Resuelve los problemas relacionados con la interacción con el entorno como la adquisición y la presentación de la información, mediante dispositivos como transductores, tarjetas de sonido, tarjetas gráficas, etc. EL SOFTWARE: Traslada las órdenes que un usuario da a una computadora al lenguaje de ejecución de órdenes que entiende la máquina. El software o soporte lógico es el conjunto de instrucciones escritas en lenguajes de programación y traducidas posteriormente a dígitos binarios para que sean entendidas por el hardware. Está presente en todas las funcionalidades del proceso de la información, pero especialmente en el tratamiento de la información. El hardware sólo entiende un lenguaje que es el de las señales eléctricas en forma de tensiones eléctricas, por lo que es necesario abstraer de esta complejidad al hombre y poner a su disposición elementos más
 
-### test_query782 · negative_test_query782_00007 · PARTIAL
+### test_query455 · negative_test_query455_00000 · PARTIAL
 
-Windows 194784 / 1098512 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 922 passage 14
+Windows 190786 / 1137362 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 4734 passage 14
 
-World War II defeat and subsequent German partition
+Research links masturbation to reduced prostate cancer risk
 
 Evaluation | Training
 ---|---
-দ্বিতীয় বিশ্বযুদ্ধে জার্মানির পরাজয়ের ফলে সর্বজার্মানবাদ মতবাদের সমাপ্তি ডেকে আনে, যেমনটা প্রথম বিশ্বযুদ্ধ সর্ব-দাসত্ব মতবাদ ধংসে নেতৃত্ব দিয়েছিলো। জার্মানির অংশ নিজেই বিধ্বস্ত হয়েছিল, দেশ বিভক্ত হয়ে পড়েছিলো, প্রথমত সোভিয়েত, ফরাসি, আমেরিকান এবং ব্রিটিশ অঞ্চল এবং তারপর পশ্চিম জার্মানি ও পূর্ব জার্মানিতে। এই দুর্ভোগ লাভ করার জন্য জার্মানিকে অনেক ভুক্তভোগী হতে হয়েছে, এমনকি প্রথম | In the aftermath of World War I, Austria-Hungary and the German Empire were partitioned, resulting in many Germans becoming ethnic minorities in newly established countries. In the chaotic years that followed, Adolf Hitler became the dictator of Nazi Germany and embarked on a genocidal campaign to unify all Germans under his leadership. His Nazi movement defined Germans in a very broad way which included Austrians, Luxembourgers, eastern Belgians, and so-called Volksdeutsche, which were ethnic Germans elsewhere in Europe and globally. However, this Nazi conception expressly excluded German citizens of Jewish or Roma background. Nazi policies of military aggression and its persecution of those deemed non-Germans in the Holocaust led to World War II in which the Nazi regime was defeated by allied powers, led by the United States, the United Kingdom, and the former Soviet Union. In the aftermath of Germany&#x27;s defeat in the war, the country was occupied and once again partitioned. Millions of Germans were expelled from Central and Eastern Europe. In 1990, West Germany and East Germany
+২০০৩ সালে দ্য ক্যানসার কাউন্সিল অস্ট্রেলিয়া এর গ্রাহাম গাইলসের নের্তৃত্বে অস্ট্রেলীয় গবেষকরা একটি গবেষণা করেন। তারা দেখেন পুরুষের নিয়মিত হস্তমৈথুন প্রস্টেট ক্যান্সার হওয়ার সম্ভাবনা হ্রাস করে। ২০ থেকে ২৯ বছরের যেসব পুরুষ সপ্তাহে ৫ বা তারও অধিক বীর্যপাত করে, তাদের প্রস্টেট ক্যান্সার হওয়ার ঝুঁকি উল্লেখযোগ্য পরিমাণে হ্রাস পায়। অবশ্য তারা স্বমেহনের সাথে প্রোস্টেক ক্যানসার হ্রাসের প্রত্যক্ষ কার্যকারণ | n peu de jus d’homme de temps en temps? 5. L’éjaculation diminue le risque de cancer de la prostate Des études démontre que la masturbation peut aider à réduire le risque de cancer de la prostate. En quelque sorte, il nettoie les tuyaux tout en forçant nos corps à se rajeunir à chaque fois. Et voila, il n’y a plus de raison de s’en priver en plus c’est gratuit!
 
-### test_query782 · negative_test_query782_00007 · PARTIAL
+### test_query455 · negative_test_query455_00000 · DIFFERENT
 
-Windows 194784 / 533010 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12384 passage 1
+Windows 190787 / 1137362 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 4734 passage 14
 
-Defeated Germany divided among four named occupiers
+Causal claim lacks study caveats and age distinctions
 
 Evaluation | Training
 ---|---
-দ্বিতীয় বিশ্বযুদ্ধে জার্মানির পরাজয়ের ফলে সর্বজার্মানবাদ মতবাদের সমাপ্তি ডেকে আনে, যেমনটা প্রথম বিশ্বযুদ্ধ সর্ব-দাসত্ব মতবাদ ধংসে নেতৃত্ব দিয়েছিলো। জার্মানির অংশ নিজেই বিধ্বস্ত হয়েছিল, দেশ বিভক্ত হয়ে পড়েছিলো, প্রথমত সোভিয়েত, ফরাসি, আমেরিকান এবং ব্রিটিশ অঞ্চল এবং তারপর পশ্চিম জার্মানি ও পূর্ব জার্মানিতে। এই দুর্ভোগ লাভ করার জন্য জার্মানিকে অনেক ভুক্তভোগী হতে হয়েছে, এমনকি প্রথম | was formally concluded on 3 October 1990. Background Post-war Germany After the end of World War II in Europe, what remained of pre-war Germany west of the Oder-Neisse line was divided into four occupation zones (as per the Potsdam Agreement), each one controlled by one of the four occupying Allied powers: the United States, the United Kingdom, France and the Soviet Union. The capital of Berlin, as the seat of the Allied Control Council, was similarly subdivided into four sectors despite the city&#x27;s location, which was fully within the Soviet zone.
+ারা স্বমেহনের সাথে প্রোস্টেক ক্যানসার হ্রাসের প্রত্যক্ষ কার্যকারণ সম্পর্ক দেখাতে পারেন নি। এই গবেষণাটি আরও নির্দেশ করছে যে স্বমেহনের ফলে বীর্যপাতের বৃদ্ধি যৌন সংগমের চেয়ে অধিকতর শ্রেয়, কারণ যৌন সঙ্গমের এর ফলে যৌন সংক্রামক রোগ হতে পারে যা ক্যান্সারের ঝুঁকি বৃদ্ধি করে। যাইহোক, এই উপকারিতা বয়সের সাথে সম্পর্কিত হতে পারে। ২০০৮ সালে হওয়া একটি গবেষণা থেকে দেখা গিয়েছে ২০ থেকে ৪০ বছরের মধ্যে ঘনঘন বীর্যপাত | n peu de jus d’homme de temps en temps? 5. L’éjaculation diminue le risque de cancer de la prostate Des études démontre que la masturbation peut aider à réduire le risque de cancer de la prostate. En quelque sorte, il nettoie les tuyaux tout en forçant nos corps à se rajeunir à chaque fois. Et voila, il n’y a plus de raison de s’en priver en plus c’est gratuit!
 
-### test_query784 · negative_test_query784_00003 · PARTIAL
+### test_query456 · negative_test_query456_00000 · PARTIAL
 
-Windows 194807 / 499461 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 7600 passage 2
+Windows 190799 / 580294 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15539 passage 0
 
-Distinction between free morphemes and bound affixes
+Russia largest country and has 40 UNESCO reserves
 
 Evaluation | Training
 ---|---
-রূপমূলগুলিকে প্রথমত দুইটি প্রকারে ভাগ করা হয়: মুক্ত রূপমূল (Free morpheme বা free form) ও বদ্ধ রূপমূল (Bound morpheme বা Bound form)। যে রূপমূল স্বাধীন শব্দ হিসেবে বিরাজ করতে পারে, তাকে মুক্ত রূপমূল বলে। অন্যদিকে যে রূপমূল স্বাধীন শব্দ হিসেবে বিরাজ করতে পারে না, বরং একটি মুক্ত রূপমূলের সাথে সংযুক্ত হয়ে তবেই বাস্তবায়িত হতে পারে, তাকে বদ্ধ রূপমূল বলে। যেমন “অনির্বচনীয়তা” শব্দটি অ+নির্+বচন+-ঈয়+তা – এই পাঁচটি রূপমূল নিয়ে গঠিত, যেগুলির মধ্যে | Functional Items are feature sets. Functional items include two type of morphemes. Free morphemes, like modals, auxiliaries, determiners, complementizers, and bound morphemes such as nominal and verbal affixes. Though functional items have feature structure, the do not enter into θ-marking.
+রাশিয়া ইউরেশিয়া ভূখণ্ডের উত্তর অংশের বেশির ভাগ এলাকা জুড়ে বিস্তৃত। পূর্ব ইউরোপ এর বেশির ভাগ অংশ রাশিয়াতে পড়েছে। এটি আয়তনের বিচারে বিশ্বের বৃহত্তম দেশ। বিশাল রাশিয়ার প্রকৃতি একই সাথে বৈচিত্র্যময় ও বৈচিত্র্যহীন। উত্তর থেকে দক্ষিণে তুন্দ্রা, তৈগা, স্তেপ ও অর্ধ-ঊষর মরুভূমি বিস্তৃত। দেশটিতে ৪০টি ইউনেস্কো জীবমণ্ডল সংরক্ষণ এলাকা (Biosphere Reserve) রয়েছে। রাশিয়া বিশ্বের সর্বপ্রথম বৃহত্তম দেশ এবং প্রথম শীতলতম দেশ | the federal laws. Geography Russia is the largest country in the world; its total area is 17125200 km2. There are 23 UNESCO World Heritage Sites in Russia, 40 UNESCO biosphere reserves, 41 national parks and 101 nature reserves. It lies between latitudes 41° and 82° N, and longitudes 19° E and 169° W. Russia&#x27;s territorial expansion was achieved largely in the late 16th century under the Cossack Yermak Timofeyevich during the reign of Ivan the Terrible, at a time when competing city-
 
-### test_query785 · negative_test_query785_00002 · PARTIAL
+### test_query456 · negative_test_query456_00000 · PARTIAL
 
-Windows 194827 / 690887 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 256 passage 0
+Windows 190799 / 812101 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 1289 passage 1
 
-June solstice longest northern and shortest southern day
+Russia spans Eurasia and ranks largest by area
 
 Evaluation | Training
 ---|---
-বড়-দিনের উদ্ভিদসমূহ তখনই ফুল ফোটায় যখন দিবা দৈর্ঘ্য তাদের অধিষ্ঠিত ফটোপিরিয়ড অতিক্রম করে। বসন্তের শেষের দিকে অথবা গ্রীষ্মের প্রথম দিকে যখন দিনের দৈর্ঘ্য লম্বা হতে থাকে, উত্তর গোলার্ধের সপুষ্পক উদ্ভিদমূহ সাধারণত তখনই পুষ্পধারণ করে। উত্তর গোলার্ধের সবচাইতে বড় দিন হল ২১ জুন । এই দিনের পর থেকে ২১ ডিসেম্বরের আগ পর্যন্ত দিন ছোটো হতে থাকে (অর্থাৎ রাত লম্বা হয়)। এই পরিস্থিতি দক্ষিণ গোলার্ধে সম্পূর্ণ উল্টো হয় | June is the sixth month of the year in the Julian and Gregorian calendars and the second month to have the length of 30 days. June contains the summer solstice in the Northern Hemisphere, the day with the most daylight hours, and the winter solstice in the Southern Hemisphere, the day with the fewest daylight hours (excluding polar regions in both cases). June in the Northern Hemisphere is the seasonal equivalent to December in the Southern Hemisphere and vice versa. In the Northern hemisphere, the beginning of the traditional astronomical summer is 21 June (meteorological summer begins on 1 June). In the Southern hemisphere, meteorological winter begins on 1 June.
+রাশিয়া ইউরেশিয়া ভূখণ্ডের উত্তর অংশের বেশির ভাগ এলাকা জুড়ে বিস্তৃত। পূর্ব ইউরোপ এর বেশির ভাগ অংশ রাশিয়াতে পড়েছে। এটি আয়তনের বিচারে বিশ্বের বৃহত্তম দেশ। বিশাল রাশিয়ার প্রকৃতি একই সাথে বৈচিত্র্যময় ও বৈচিত্র্যহীন। উত্তর থেকে দক্ষিণে তুন্দ্রা, তৈগা, স্তেপ ও অর্ধ-ঊষর মরুভূমি বিস্তৃত। দেশটিতে ৪০টি ইউনেস্কো জীবমণ্ডল সংরক্ষণ এলাকা (Biosphere Reserve) রয়েছে। রাশিয়া বিশ্বের সর্বপ্রথম বৃহত্তম দেশ এবং প্রথম শীতলতম দেশ | Russia (/ ˈrʌʃə / (listen); Russian: Росси́я, tr. Rossiya; IPA: (rɐˈsjijə)), also officially known as the Russian Federation (Russian: Российская Федерация, tr. Rossiyskaya Federatsiya; IPA: (rɐˈsijskəjə fjɪdjɪˈratsɨjə)), is a country in Eurasia. At 17,125,200 square kilometres (6,612,100 sq mi), Russia is the largest country in the world by surface area, covering more than one - eighth of the Earth&#x27;s inhabited land area, and the ninth most populous, with over 144 million people at the end of March 2016. The European western part of the country is much more populated and urbanised than the eastern; about 77% of the population live in European Russia. Russia&#x27;s capital Moscow is one of the largest cities in the world; other major urban centers include Saint Petersburg, Novosibirsk, Yekaterinburg, Chelyabinsk, Nizhny Novgorod, Ufa, and Kazan.
 
-### test_query785 · negative_test_query785_00002 · PARTIAL
+### test_query456 · negative_test_query456_00000 · PARTIAL
 
-Windows 194828 / 690887 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 256 passage 0
+Windows 190799 / 799908 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 14378 passage 9
 
-Southern and northern solstice daylight patterns reversed
+Russia is largest in area and spans Eurasia
 
 Evaluation | Training
 ---|---
-থাৎ রাত লম্বা হয়)। এই পরিস্থিতি দক্ষিণ গোলার্ধে সম্পূর্ণ উল্টো হয় (অর্থাৎ, সবচেয়ে বড় দিন হল ২১ ডিসেম্বর এবং সবচেয়ে ছোট দিন হল ২১ জুন)। পৃথিবীর কিছু জায়গায় যদিও শীতকাল অথবা গ্রীষ্মকাল বলতে বছরের সবচাইতে ঠান্ডা বা গরম সময় না বুঝিয়ে বর্ষা অথবা শুষ্ককাল বুঝাতে পারে। | June is the sixth month of the year in the Julian and Gregorian calendars and the second month to have the length of 30 days. June contains the summer solstice in the Northern Hemisphere, the day with the most daylight hours, and the winter solstice in the Southern Hemisphere, the day with the fewest daylight hours (excluding polar regions in both cases). June in the Northern Hemisphere is the seasonal equivalent to December in the Southern Hemisphere and vice versa. In the Northern hemisphere, the beginning of the traditional astronomical summer is 21 June (meteorological summer begins on 1 June). In the Southern hemisphere, meteorological winter begins on 1 June.
+রাশিয়া ইউরেশিয়া ভূখণ্ডের উত্তর অংশের বেশির ভাগ এলাকা জুড়ে বিস্তৃত। পূর্ব ইউরোপ এর বেশির ভাগ অংশ রাশিয়াতে পড়েছে। এটি আয়তনের বিচারে বিশ্বের বৃহত্তম দেশ। বিশাল রাশিয়ার প্রকৃতি একই সাথে বৈচিত্র্যময় ও বৈচিত্র্যহীন। উত্তর থেকে দক্ষিণে তুন্দ্রা, তৈগা, স্তেপ ও অর্ধ-ঊষর মরুভূমি বিস্তৃত। দেশটিতে ৪০টি ইউনেস্কো জীবমণ্ডল সংরক্ষণ এলাকা (Biosphere Reserve) রয়েছে। রাশিয়া বিশ্বের সর্বপ্রথম বৃহত্তম দেশ এবং প্রথম শীতলতম দেশ | Russia ( ; Russian: Росси́я , &quot;Rossija&quot;; ] ), also officially known as the Russian Federation (Russian: Российская Федерация , &quot;Rossiyskaya Federatsiya&quot;; ] ), is a country in Eurasia. At 17125200 km2 , Russia is the largest country in the world by surface area, covering more than one-eighth of the Earth&#x27;s inhabited land area, and the ninth most populous, with over 144 million people at the end of March 2016. The European western part of the country is much more populated and urbanised than the eastern; about 77% of the population live in European Russia. Russia&#x27;s capital Moscow is one of the largest cities in the world; other major urban centers include Saint Petersburg, Novosibirsk, Yekaterinburg, Nizhny Novgorod, and Kazan.
 
-### test_query785 · negative_test_query785_00002 · PARTIAL
+### test_query456 · negative_test_query456_00005 · PARTIAL
 
-Windows 194828 / 399954 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2009 passage 15
+Windows 190808 / 580297 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15539 passage 2
 
-June and December solstices reverse by hemisphere
+Moscow GDP concentration, neglected infrastructure and trillion-dollar plan
 
 Evaluation | Training
 ---|---
-থাৎ রাত লম্বা হয়)। এই পরিস্থিতি দক্ষিণ গোলার্ধে সম্পূর্ণ উল্টো হয় (অর্থাৎ, সবচেয়ে বড় দিন হল ২১ ডিসেম্বর এবং সবচেয়ে ছোট দিন হল ২১ জুন)। পৃথিবীর কিছু জায়গায় যদিও শীতকাল অথবা গ্রীষ্মকাল বলতে বছরের সবচাইতে ঠান্ডা বা গরম সময় না বুঝিয়ে বর্ষা অথবা শুষ্ককাল বুঝাতে পারে। | , a polar night. In the southern hemisphere the situation is exactly reversed, with the South Pole oriented opposite the direction of the North Pole. Six months later, this pole will experience a midnight sun, a day of 24 hours, again reversing with the South Pole. By astronomical convention, the four seasons can be determined by the solstices — the points in the orbit of maximum axial tilt toward or away from the Sun — and the equinoxes, when the direction of the tilt and the direction to the Sun are perpendicular. In the northern hemisphere, winter solstice currently occurs around 21 December, summer solstice is near 21 June, spring equinox is around 20 March and autumnal equinox is about 22 or 23 September. In the southern hemisphere, the situation is reversed, with the summer and winter solstices exchanged and the spring and autumnal equinox dates swapped. The angle of Earth&#x27;s axial tilt is relatively stable over long periods of time. Its axial tilt does undergo nutation; a slight, irregular motion with a main period of 18.6 years. The orientation (rather than the angle)
+রাশিয়ার অর্থনীতির বিশাল অংশই প্রাকৃতিক সম্পদের উপর নির্ভরশীল। বড় শিল্পায়ন প্রাধান্য দেবার মাধ্যমে প্রাকৃতিক সম্পদের উপর নির্ভরতা কমিয়ে আনার চেষ্টা চালিয়ে যাওয়া হচ্ছে। কেবল মস্কো এলাকাতেই রাশিয়ার অর্থনীতির বিশাল অংশ নিয়ন্ত্রিত হয়, এটা একটি সমস্যা। এছাড়া ১৯৯০ এর পর থেকে অবকাঠামোগত উন্নয়নও হয়নি তেমন উল্লেখযোগ্য হারে। তবে সরকার ২০২০ সাল এর মধ্যে ১ ট্রিলিয়ন মার্কিন ডলার অবকাঠামোর উন্নয়ন বাবদ | country has a higher proportion of higher education graduates than any other country in Eurasia. The economic development of the country has been uneven geographically with the Moscow region contributing a very large share of the country&#x27;s GDP. Inequality of household income and wealth has also been noted, with Credit Suisse finding Russian wealth distribution so much more extreme than other countries studied it &quot;deserves to be placed in a separate category.&quot; Another problem is modernisation of infrastructure, ageing and inadequate after years of being neglected in the 1990s; the government has said $1 trillion will be invested in development of infrastructure by 2020. In December 2011, Russia finally joined the World Trade Organisation, allowing it a greater access to overseas markets. Some analysts estimate that WTO membership could bring the Russian economy a bounce of up to 3% annually. Russia ranks as the second-most corrupt country in Europe (after Ukraine), according to the Corruption Perceptions Index. The Norwegian-Russian Chamber of Commerce also states that
 
-### test_query785 · negative_test_query785_00004 · PARTIAL
+### test_query456 · negative_test_query456_00006 · PARTIAL
 
-Windows 194830 / 464627 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5197 passage 0
+Windows 190810 / 1162986 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 7512 passage 5
 
-Seasonal day length influences coat color and reproduction
+Russian sole national official language, regional co-official rights
 
 Evaluation | Training
 ---|---
-দিনের দৈর্ঘ্য, অর্থাৎ বছরের মৌসুমের জ্ঞান, প্রাণীর ক্ষেত্রে খুবই গুরুত্বপূর্ণ। অনেক ধরনের জৈবিক ও আচরণমূলক পরিবর্তন এসব জ্ঞানের উপর নির্ভরশীল। তাপমাত্রার পরিবর্তনসহ এই ফটোপিরিয়ড বিভিন্ন বৈশিষ্ট্য, যেমন, পশম ও পালকের রঙ, অভিপ্রয়াণ, শীতনিদ্রায় প্রবেশণ, যৌন আচরণ, এবং এমনকি যৌন অঙ্গের মাপ পরিবর্তনের প্ররোচনা জুগিয়ে থাকে। | roduction each day as a seasonal clock. In animals including humans, the profile of melatonin synthesis and secretion is affected by the variable duration of night in summer as compared to winter. The change in duration of secretion thus serves as a biological signal for the organization of daylength-dependent (photoperiodic) seasonal functions such as reproduction, behavior, coat growth, and camouflage coloring in seasonal animals. In seasonal breeders that do not have long gestation periods and that mate during longer daylight hours,
+রুশ ভাষা রাশিয়া বা রুশ প্রজাতন্ত্রের সরকারি ভাষা। এটিতে রাশিয়ার প্রায় ৮০% লোক কথা বলে। এছাড়াও রাশিয়াতে আরও প্রায় ৮০টিরও বেশি ভাষা প্রচলিত। এদের মধ্যে কতগুলি ভাষার আঞ্চলিক সহ-সরকারি মর্যাদা আছে, যেমন চেচেন, চুভাশ, কালমিক, কাবার্দিয়ান, কোমি, মারি, মর্দভিন, ওসেটীয়, তাতার, তুভিন, উদমুর্ত, ইয়াকুত, অ্যাভার, বুরিয়াত, বাশকির ইত্যাদি। এছাড়া বেশ কিছু মধ্য ইউরোপীয় ভাষা যেমন জার্মান, পোলীয় এবং য়িডিশ ভাষা প্রচলিত। | Russia&#x27;s 160 ethnic groups speak some 100 languages. According to the 2002 census, 142.6 million people speak Russian, followed by Tatar with 5.3 million and Ukrainian with 1.8 million speakers. Russian is the only official state language, but the Constitution gives the individual republics the right to make their native language co-official next to Russian. Despite its wide dispersal, the Russian language is homogeneous throughout Russia. Russian is the most geographically widespread language of Eurasia and the most widely spoken Slavic language. Russian belongs to the Indo-European language family and is one of the living members of the East Slavic languages; the others being Belarusian and Ukrainian (and possibly Rusyn). Written examples of Old East Slavic (Old Russian) are attested from the 10th century onwards.
 
-### test_query785 · negative_test_query785_00004 · PARTIAL
+### test_query456 · negative_test_query456_00007 · PARTIAL
 
-Windows 194830 / 464634 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5197 passage 4
+Windows 190812 / 486454 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 4524 passage 15
 
-Day length controls coat color and reproductive behavior
+Russia hosted 1980 Summer and 2014 Winter Olympics
 
 Evaluation | Training
 ---|---
-দিনের দৈর্ঘ্য, অর্থাৎ বছরের মৌসুমের জ্ঞান, প্রাণীর ক্ষেত্রে খুবই গুরুত্বপূর্ণ। অনেক ধরনের জৈবিক ও আচরণমূলক পরিবর্তন এসব জ্ঞানের উপর নির্ভরশীল। তাপমাত্রার পরিবর্তনসহ এই ফটোপিরিয়ড বিভিন্ন বৈশিষ্ট্য, যেমন, পশম ও পালকের রঙ, অভিপ্রয়াণ, শীতনিদ্রায় প্রবেশণ, যৌন আচরণ, এবং এমনকি যৌন অঙ্গের মাপ পরিবর্তনের প্ররোচনা জুগিয়ে থাকে। | organization of daylength-dependent (photoperiodic) seasonal functions such as reproduction, behavior, coat growth, and camouflage coloring in seasonal animals. In seasonal breeders that do not have long gestation periods and that mate during longer daylight hours, the melatonin signal controls the seasonal variation in their sexual physiology, and similar physiological effects can be induced by exogenous melatonin in animals including mynah birds and hamsters. Melatonin can suppress libido by inhibiting secretion of luteinizing hormone and follicle-stimulating hormone from the anterior pituitary gland, especially in mammals that have a breeding season when daylight hours are long. The reproduction of long-day breeders is repressed by melatonin and the reproduction of short-day breeders is stimulated by melatonin. During the night, melatonin regulates leptin, lowering its levels. Plants Until its identification in plants in 1987, melatonin was for decades thought to be primarily an animal neurohormone. When melatonin was identified in coffee extracts in the 1970s, it was
+সর্বকালীন অলিম্পিক গেমসের পদক তালিকায় রাশিয়া দ্বিতীয় স্থানে অবস্থান করছে। ১৯৮০ গ্রীষ্মকালীন অলিম্পিক ও ২০১৪ শীতকালীন অলিম্পিক রাশিয়ায় অনুষ্ঠিত হয়। ২০১৮ সালে দেশটি প্রথমবারের মতো ফিফা বিশ্বকাপ আয়োজন করে। | The Russian Olympic Committee was created in 1991 and recognized in 1993. The Soviet Union hosted the 1980 Summer Olympics in Moscow, and the Russian Federation hosted the 2014 Winter Olympics in Sochi.
 
-### test_query785 · negative_test_query785_00006 · PARTIAL
+### test_query456 · negative_test_query456_00007 · PARTIAL
 
-Windows 194834 / 838110 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 59 passage 9
+Windows 190812 / 1509833 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 7460 passage 12
 
-Light-sensitive retinal ganglion cells project to SCN
+2014 Olympics and 2018 World Cup hosted in Sochi
 
 Evaluation | Training
 ---|---
-স্তন্যপায়ীদের ক্ষেত্রে দিবালোক সুপ্রাকিয়াজম্যাটিক নিউক্লিয়াসে নিবন্ধিত হয় যা দর্শনের সাথে অসম্পর্কিত রেটিনার আলোক সংবেদি গ্যাংলিয়ন কোষের দ্বারা অবগত হয়। রেটিনোহাইপোথ্যালামিক ট্র্যাক্ট’র মাধ্যমে তথ্য প্রবাহিত হয়। কিছু স্তন্যপায়ী অতিমাত্রায় মৌসুমী যেখানে মানুষের ঋতুর ব্যাপারটি অনেকাংশেই বিবর্তনীয় পোঁটলা বা ইভোলূ্যশনারি ব্যাগেজ। | The primary circadian &quot;clock&quot; in mammals is located in the suprachiasmatic nucleus (or nuclei) (SCN), a pair of distinct groups of cells located in the hypothalamus. Destruction of the SCN results in the complete absence of a regular sleep–wake rhythm. The SCN receives information about illumination through the eyes. The retina of the eye contains &quot;classical&quot; photoreceptors (&quot;rods&quot; and &quot;cones&quot;), which are used for conventional vision. But the retina also contains specialized ganglion cells that are directly photosensitive, and project directly to the SCN, where they help in the entrainment (synchronization) of this master circadian clock.
+সর্বকালীন অলিম্পিক গেমসের পদক তালিকায় রাশিয়া দ্বিতীয় স্থানে অবস্থান করছে। ১৯৮০ গ্রীষ্মকালীন অলিম্পিক ও ২০১৪ শীতকালীন অলিম্পিক রাশিয়ায় অনুষ্ঠিত হয়। ২০১৮ সালে দেশটি প্রথমবারের মতো ফিফা বিশ্বকাপ আয়োজন করে। | Sochi hosted the XXII Olympic Winter Games and XI Paralympic Winter Games in 2014. It hosted the alpine and Nordic Olympic events at the nearby ski resort of Rosa Khutor in Krasnaya Polyana. It also hosted the Formula 1 Russian Grand Prix from 2014 until 2021. It was also one of the host cities for the 2018 FIFA World Cup.
 
-### test_query785 · negative_test_query785_00006 · PARTIAL
+### test_query457 · negative_test_query457_00002 · PARTIAL
 
-Windows 194834 / 464626 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5197 passage 0
+Windows 190816 / 794263 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 13551 passage 0
 
-Retinal photosensitive ganglion cells signal to SCN
+Same four Asian Tigers reached high-income development
 
 Evaluation | Training
 ---|---
-স্তন্যপায়ীদের ক্ষেত্রে দিবালোক সুপ্রাকিয়াজম্যাটিক নিউক্লিয়াসে নিবন্ধিত হয় যা দর্শনের সাথে অসম্পর্কিত রেটিনার আলোক সংবেদি গ্যাংলিয়ন কোষের দ্বারা অবগত হয়। রেটিনোহাইপোথ্যালামিক ট্র্যাক্ট’র মাধ্যমে তথ্য প্রবাহিত হয়। কিছু স্তন্যপায়ী অতিমাত্রায় মৌসুমী যেখানে মানুষের ঋতুর ব্যাপারটি অনেকাংশেই বিবর্তনীয় পোঁটলা বা ইভোলূ্যশনারি ব্যাগেজ। | amounts (0.3 mg ) of melatonin shift the circadian clock earlier, thus promoting earlier sleep onset and morning awakening. In humans, 90% of orally administered exogenous melatonin is cleared in a single passage through the liver, a small amount is excreted in urine, and a small amount is found in saliva. Animals In vertebrates, melatonin is produced in darkness, thus usually at night, by the pineal gland, a small endocrine gland located in the center of the brain but outside the blood–brain barrier. Light/dark information reaches the suprachiasmatic nuclei from retinal photosensitive ganglion cells of the eyes rather than the melatonin signal (as was once postulated). Known as &quot;the hormone of darkness&quot;, the onset of melatonin at dusk promotes activity in nocturnal (night-active) animals and sleep in diurnal ones including humans. Many animals use the variation in duration of melatonin production each day as a seasonal clock. In animals including humans, the profile of melatonin synthesis and secretion is affected by the variable duration of night in summer as
+দ্বিতীয় বিশ্বযুদ্ধের পর থেকে ১৯৯০ দশক পর্যন্ত, এশিয়ার অর্থনৈতিক প্রবৃদ্ধি জাপান কেন্দ্রীভূত ছিলো, এছাড়াও প্রশান্ত রিমের চারটি অঞ্চলে বিস্তৃত ছিলো, দক্ষিণ কোরিয়া, তাইওয়ান, হংকং ও সিঙ্গাপুর। এই চারটি অঞ্চল এশিয়ান টাইগার্স পরিচিত, যারা সকলে উন্নত দেশ এবং এশিয়ার মাথাপিছু সর্বোচ্চ জিডিপি অর্জনকারী। | The Four Asian Tigers or Four Asian Dragons, are the wealthy high-tech industrialized developed countries of Taiwan, Singapore, Hong Kong (China) and South Korea which underwent rapid industrialization, technological innovation and development and also maintained exceptionally high growth rates (in excess of 7-8 percent a year) between the mid-1950s and early 1990s. The Nominal and Purchasing power parity GDP of these four tigers is 2700 billion Dollars and 4145 billion dollars.These four countries invested heavily in their infrastructure as well as in developing the intellectual abilities of their human talent, fostering and retaining their educated population to help further develop and improve their respective countries. This policy turned out to be so effective that by the late 20th century, all four countries had developed into advanced and high-income industrialized developed countries, developing many different areas of advanced technology that give them a tremendous competitive advantage in the world. For example, all four countries have become top level global education
 
-### test_query79 · negative_test_query79_00003 · PARTIAL
+### test_query457 · negative_test_query457_00002 · PARTIAL
 
-Windows 186294 / 434976 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 2989 passage 7
+Windows 190816 / 1481852 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 3761 passage 12
 
-Proletarian transitional dictatorship and eventual stateless society
+Four tiger economies and rapid economic growth
 
 Evaluation | Training
 ---|---
-সমাজতন্ত্রে শ্রেণী বিলোপের সূত্রপাত ও বৈরী শ্রেণীদের বিলোপ আর সাম্যবাদে সমস্ত শ্রেণীর উচ্ছেদ ও লোকসমাজতন্ত্রে কিছুটা কাল যাবত বুর্জোয়া চেতনাগত অধিকারই শুধু নয়, রাষ্ট্রও টিকে থাকে। সমাজতন্ত্র আবশ্যিকতার রাজ্য, আর সাম্যবাদে বুর্জোয়া চেতনাগত অধিকার ও রাষ্ট্র কিছুই থাকবে না। সমাজতন্ত্রে প্রলেতারিয়েতের একনায়কত্ব থাকে আর সাম্যবাদে কোনো শ্রেণীরই অস্তিত্ব থাকে না। সাম্যবাদ শ্রেণীহীন সমাজ। | In Marxist theory a new democratic society will arise through the organised actions of an international working class, enfranchising the entire population, freeing up humans to act without being bound by the labour market. In such a utopian world there would also be little if any need for a state, the goal of which was to enforce the alienation. Karl Marx and Friedrich Engels stated in the Communist Manifesto and later works that &quot;the first step in the revolution by the working class, is to raise the proletariat to the position of ruling class, to win the battle for democracy&quot; and universal suffrage, being &quot;one of the first and most important tasks of the militant proletariat&quot;. As Marx wrote in his &quot;Critique of the Gotha Program&quot;, &quot;between capitalist and communist society there lies the period of the revolutionary transformation of the one into the other. Corresponding to this is also a political transition period in which the state can be nothing but the revolutionary dictatorship of the proletariat.&quot; He allowed for the possibility of peaceful transition in some countries with
+দ্বিতীয় বিশ্বযুদ্ধের পর থেকে ১৯৯০ দশক পর্যন্ত, এশিয়ার অর্থনৈতিক প্রবৃদ্ধি জাপান কেন্দ্রীভূত ছিলো, এছাড়াও প্রশান্ত রিমের চারটি অঞ্চলে বিস্তৃত ছিলো, দক্ষিণ কোরিয়া, তাইওয়ান, হংকং ও সিঙ্গাপুর। এই চারটি অঞ্চল এশিয়ান টাইগার্স পরিচিত, যারা সকলে উন্নত দেশ এবং এশিয়ার মাথাপিছু সর্বোচ্চ জিডিপি অর্জনকারী। | A tiger economy is the economy of a country which undergoes rapid economic growth, usually accompanied by an increase in the standard of living. The term was originally used for the Four Asian Tigers (South Korea, Taiwan, Hong Kong, and Singapore) as tigers are important in Asian symbolism, which also inspired the Tiger Cub Economies (Indonesia, Malaysia, Thailand, Vietnam and the Philippines). The Asian Tigers also inspired other economies later on; the Anatolian Tigers (certain cities in Turkey) in the 1980s, the Gulf Tiger (Dubai) in the 1990s, the Celtic Tiger (Republic of Ireland) in 1995–2000, the Baltic tigers (Baltic states) in 2000–2007, and the Tatra Tiger (Slovakia) in 2002–2007.
 
-### test_query790 · negative_test_query790_00002 · PARTIAL
+### test_query457 · negative_test_query457_00004 · PARTIAL
 
-Windows 194884 / 555230 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13828 passage 9
+Windows 190819 / 755276 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 8117 passage 0
 
-Adams drafted oldest active constitution before federal ratification
+English-speaking workforce draws outsourcing to India
 
 Evaluation | Training
 ---|---
-ছর পরে ও বর্তমান মার্কিন যুক্তরাষ্ট্রের সংবিধান ১৭৮৮ সালের ২১শে জুন অনুমোদনের আট বছর আগে। ম্যাসাচুসেটস সংবিধানের খসড়া জন অ্যাডামস তৈরি করেছিলেন। এটি বর্তমানে বিশ্বের সবচেয়ে পুরনো কার্যকরী লিখিত সংবিধান, যা ধারাবাহিকভাবে কার্যকর। এটি ১২০ বার সংশোধন করা হয়েছে, অতি সম্প্রতি ২০০০ সালে সংশোধন করা হয়। | central Boston. Opposition to continued construction grew, and in 1970 Governor Francis W. Sargent issued a general prohibition on most further freeway construction within the I-95/Route 128 loop in the Boston area. A massive undertaking to bring I-93 underground in downtown Boston, called the Big Dig, brought the city&#x27;s highway system under public scrutiny for its high cost and construction quality. Government and politics Massachusetts has a long political history; earlier political structures included the Mayflower Compact of 1620, the separate Massachusetts Bay and Plymouth colonies, and the combined colonial Province of Massachusetts. The Massachusetts Constitution was ratified in 1780 while the Revolutionary War was in progress, four years after the Articles of Confederation was drafted, and eight years before the present United States Constitution was ratified on June 21, 1788. Drafted by John Adams, the Massachusetts Constitution is currently the oldest functioning written constitution in continuous effect in the world. Massachusetts politics since the second half of
+ে প্রধান নিয়োগকারী হয়ে উঠছে, অত্যন্ত দক্ষ, ইংরেজি ভাষাভাষী কর্মীর সহজলভ্যতার কারণে। আউটসোর্সিং বর্ধিত ব্যবহারের কারণে আর্থিক কেন্দ্র হিসাবে ভারত ও চীনের উত্থানকে সহায়তা করে। বড় এবং প্রতিযোগিতামূলক তথ্য প্রযুক্তি শিল্পের কারণে, ভারত আউটসোর্সিং জন্য প্রধান কেন্দ্রে পরিণত হয়েছে। | Outsourcing of animation has become widespread. Many entertainment giants such as The Walt Disney Company and IMAX are beginning to outsource an increasing amount of their animation production to Asian countries, particularly India, while other companies are outsourcing animation from India for commercials and computer games. A factor making India an outsourcing destination for animation films is its vast base of English speaking workforce. Animation, which requires understanding of the English language in order to lip-sync the animated media to the audio dialogue, benefits from this particular talent that the Indian workforce possesses. A number of animation companies in the country are also creating skilled manpower for the animation market through various training programs.
 
-### test_query790 · negative_test_query790_00003 · PARTIAL
+### test_query458 · negative_test_query458_00000 · PARTIAL
 
-Windows 194886 / 555231 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13828 passage 9
+Windows 190824 / 537886 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12676 passage 10
 
-Gerry Studds elected and Massachusetts first legalized marriage
+Sertoli nourishment, ductal fluid and efferent reabsorption
 
 Evaluation | Training
 ---|---
-কিন যুক্তরাষ্ট্রের প্রতিনিধি পরিষদের প্রথম প্রকাশ্যে সমকামী সদস্য গেরি স্টাডস ১৯৭২ সালে নির্বাচিত হয় এবং ম্যাসাচুসেটস প্রথম রাজ্য হিসাবে ২০০৪ সালে সমকামী বিবাহের অনুমতি দেয়। ম্যাসাচুসেটস ২০০৬ সালে প্রায় সর্বজনীন স্বাস্থ্যসেবা প্রদানের জন্য একটি আইন অনুমোদনকারী প্রথম রাজ্য হয়ে ওঠে। ম্যাসাচুসেটসের একটি অভয়ারণ্য-পন্থী শহর আইন রয়েছে। | ams, the Massachusetts Constitution is currently the oldest functioning written constitution in continuous effect in the world. Massachusetts politics since the second half of the 20th century have generally been dominated by the Democratic Party, and the state has a reputation for being the most liberal state in the country. In 1974, Elaine Noble became the first openly lesbian or gay candidate elected to a state legislature in US history. The state housed the first openly gay member of the United States House of Representatives, Gerry Studds, in 1972 and in 2004, Massachusetts became the first state to allow same-sex marriage. Government The Government of Massachusetts is divided
+&quot;সেরেটলি কোষসমূহ&quot;, যারা শুক্রাণু উৎপাদনে সাহায্য করে এবং তাদের পুষ্টি সরবরাহ করে, সেগুলো সেমিনিফেরাস নালীসমূহের মধ্যে একটি তরল পদার্থ নিঃসরণ করে যা শুক্রানুকে শিশ্ননালীর ভেতর দিয়ে চালনা করতে সাহায্য করে। ডাক্টালি ইফারেন্টাস নালীদ্বয় মাইক্রোভিলাস ও লাইসমাল গ্র্যানিউল যুক্ত ঘন আকৃতির কোষ দ্বারা গঠিত থাকে যা ডাক্টাল ফ্লয়িড বা নালীস্থ তরলকে অন্যান্য তরল উপাদান শোষণ করানোর মাধ্যমে এতে আরও এক ধাপ পরিবর্তন | (sometimes clear), thin fluid containing proteolytic enzymes, citric acid, acid phosphatase and lipids. The bulbourethral glands secrete a clear secretion into the lumen of the urethra to lubricate it. Sertoli cells, which nurture and support developing spermatocytes, secrete a fluid into seminiferous tubules that helps transport sperm to the genital ducts. The ductuli efferentes possess cuboidal cells with microvilli and lysosomal granules that modify the ductal fluid by reabsorbing some fluid. Once the semen enters the ductus epididymis the principle cells, which contain pinocytotic vessels indicating fluid reabsorption, secrete glycerophosphocholine which most likely inhibits premature capacitation. The accessory genital ducts, the seminal vesicle, prostate glands, and the bulbourethral glands, produce most of the seminal fluid. Seminal plasma of humans contains a complex range of organic and inorganic constituents. The seminal plasma provides a nutritive and protective medium for the spermatozoa during their journey through the female reproductive tract. The normal
 
-### test_query790 · negative_test_query790_00003 · PARTIAL
+### test_query458 · negative_test_query458_00000 · PARTIAL
 
-Windows 194886 / 591612 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16328 passage 13
+Windows 190826 / 444210 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4086 passage 11
 
-Massachusetts first American state to legalize same-sex marriage in 2004
+Seminal vesicles, prostate and bulbourethral glands contribute fluids
 
 Evaluation | Training
 ---|---
-কিন যুক্তরাষ্ট্রের প্রতিনিধি পরিষদের প্রথম প্রকাশ্যে সমকামী সদস্য গেরি স্টাডস ১৯৭২ সালে নির্বাচিত হয় এবং ম্যাসাচুসেটস প্রথম রাজ্য হিসাবে ২০০৪ সালে সমকামী বিবাহের অনুমতি দেয়। ম্যাসাচুসেটস ২০০৬ সালে প্রায় সর্বজনীন স্বাস্থ্যসেবা প্রদানের জন্য একটি আইন অনুমোদনকারী প্রথম রাজ্য হয়ে ওঠে। ম্যাসাচুসেটসের একটি অভয়ারণ্য-পন্থী শহর আইন রয়েছে। | hat declared that state&#x27;s prohibition to be unconstitutional. During the 21st century, public support for same-sex marriage has grown considerably, and national polls conducted since 2011 show that a majority of Americans support legalizing it. On 17 May 2004, Massachusetts became the first U.S. state and the sixth jurisdiction in the world to legalize same-sex marriage following the Supreme Judicial Court&#x27;s decision in Goodridge v. Department of Public Health six months earlier. Before the legalization of same-sex marriage in any U.S. jurisdiction, the U.S. Congress
+ভেসিকল, প্রোস্টেট গ্রন্থিদ্বয় এবংবাল্বোইউরেথ্রাল গ্রন্থিদ্বয়ই অধিকাংশ পরিমাণ বীর্যতরল প্রস্তুত করে। | ate, and the bulbourethral glands to form the semen. The seminal vesicles produce a yellowish viscous fluid rich in fructose and other substances that makes up about 70% of human semen. The prostatic secretion, influenced by dihydrotestosterone, is a whitish (sometimes clear), thin fluid containing proteolytic enzymes, citric acid, acid phosphatase and lipids. The bulbourethral glands secrete a clear secretion into the lumen of the urethra to lubricate it. Ser
 
-### test_query790 · negative_test_query790_00005 · PARTIAL
+### test_query458 · negative_test_query458_00001 · PARTIAL
 
-Windows 194889 / 1275036 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 1844 passage 14
+Windows 190827 / 567539 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14650 passage 9
 
-Boston capital and Greater Boston ranked eleventh
+Coagulates, liquefies after fifteen to thirty minutes
 
 Evaluation | Training
 ---|---
-ম্যাসাচুসেটস রাজ্যের রাজধানী বস্টন। শহরের জনসংখ্যা হল ৬,৯২,৬০০ জন এবং বৃহত্তর বস্টন দেশের ১১তম বৃহৎ মহানগর অঞ্চল, যার জনসংখ্যা ৪৮,৭৩,০১৯ জন। ১,০০,০০০ জনসংখ্যার অন্যান্য শহরগুলির মধ্যে ওরচেস্টার, স্প্রিংফিল্ড, লোয়েল ও কেমব্রিজ রয়েছে। প্লাইমাউথ হল জমির দিক থেকে রাজ্যের বৃহত্তম পৌরসভা, এরপরের মিডলবোরো স্থান পেয়েছে। | Boston (), officially the City of Boston, is the capital and most populous city of the U.S. state of Massachusetts, and the cultural and financial center of New England in the Northeastern United States, with an area of and a population of 675,647 in 2020. The Greater Boston metropolitan statistical area is the eleventh-largest in the country.
+বীর্য সাধারণত দেখতে মেঘলা সাদা অথবা কিছুটা ধূসর তরল। বীর্যপাতের সাথে সাথে এটি দেখতে গাঢ় এবং জেলীর মত ঈষৎ শক্ত। তবে পরবর্তী ১৫-৩০ মিনিটের মধ্যে বীর্য তরল এবং জলের মত পাতলা হয়ে যায়। জমে যাওয়ার কারণে বীর্য যোনিতে লেগে থাকে আর তরলীকরণ প্রক্রিয়া বীর্যকে ডিম্বাণু পর্যন্ত ভ্রমণের জন্য মুক্ত করে দেয়। | cause a pink or reddish colour, known as hematospermia, and may indicate a medical problem which should be evaluated by a doctor if the symptom persists.[http://www.healthcentral.com/prostate/question-answer-27466-63.html Blood in Semen – What could cause blood in my semen?] After ejaculation, the latter part of the ejaculated semen coagulates immediately, forming globules, while the earlier part of the ejaculate typically does not. After a period typically ranging from 15 – 30 minutes, prostate-specific antigen present in the semen causes the decoagulation of the seminal coagulum. It is postulated that the initial clotting helps keep the semen in the vagina, while liquefaction frees the sperm to make their journey to the ova. A 2005 review found that the average reported viscosity of human semen in the literature was 3–7 cP. Quality Semen quality is a measure of the ability of semen to accomplish fertilization. Thus, it is a measure of fertility in a man. It is the sperm in the semen that is the fertile component, and therefore semen quality involves both sperm
 
-### test_query790 · negative_test_query790_00005 · PARTIAL
+### test_query46 · negative_test_query46_00001 · PARTIAL
 
-Windows 194889 / 555216 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13828 passage 2
+Windows 185830 / 599026 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16864 passage 15
 
-Boston capital, four large cities, Plymouth largest by area
+Bile reabsorbed after fat digestion; cholesterol gallstones
 
 Evaluation | Training
 ---|---
-ম্যাসাচুসেটস রাজ্যের রাজধানী বস্টন। শহরের জনসংখ্যা হল ৬,৯২,৬০০ জন এবং বৃহত্তর বস্টন দেশের ১১তম বৃহৎ মহানগর অঞ্চল, যার জনসংখ্যা ৪৮,৭৩,০১৯ জন। ১,০০,০০০ জনসংখ্যার অন্যান্য শহরগুলির মধ্যে ওরচেস্টার, স্প্রিংফিল্ড, লোয়েল ও কেমব্রিজ রয়েছে। প্লাইমাউথ হল জমির দিক থেকে রাজ্যের বৃহত্তম পৌরসভা, এরপরের মিডলবোরো স্থান পেয়েছে। | 50 cities and 301 towns in Massachusetts, grouped into 14 counties. The fourteen counties, moving roughly from west to east, are Berkshire, Franklin, Hampshire, Hampden, Worcester, Middlesex, Essex, Suffolk, Norfolk, Bristol, Plymouth, Barnstable, Dukes, and Nantucket. Eleven communities which call themselves &quot;towns&quot; are, by law, cities since they have traded the town meeting form of government for a mayor-council or manager-council form. Boston is the state capital and largest city in Massachusetts. The population of the city proper is 645,966, and Greater Boston, with a population of 4,628,910, is the 10th largest metropolitan area in the nation. Other cities with a population over 100,000 include Worcester, Springfield, Lowell, and Cambridge. Plymouth is the largest municipality in the state by land area. Massachusetts, along with the five other New England states, features the local governmental structure known as the New England town. In this structure, incorporated towns—as opposed to townships or counties—hold many of the responsibilities and powers of local
+এবং পুনশোষণ এনটেরওহেপ্যাটিক সর্কুলেশনের গোড়ার কথা যা খাদ্যে থাকা স্নেহজাতীয় পদার্থর হজম এবং শোষনের জন্য অত্যাবশ্যক.কিছু পরিস্থিতিতে যখন কলেস্টেরল বেশি ঘন হয়ে পিত্তাসয়ে দানা বাঁধে এবং পিত্তাসয়ের পাথরের মূল উপাদান হয়ে দাঁড়ায়. যদিও লিকিথিন এবং বিলিরুবিন দিয়ে তৈরি পিত্তাসয়ের পাথর খুব একটা দেখা যায় না.[51] | pty properly the systems can fail. This is how gallstones form when a small piece of calcium gets coated with either cholesterol or bilirubin and the bile crystallises and forms a gallstone. The main purpose of the gallbladder is to store and release bile, or gall. Bile is released into the small intestine in order to help in the digestion of fats by breaking down larger molecules into smaller ones. After the fat is absorbed, the bile is also absorbed and
 
-### test_query790 · negative_test_query790_00005 · PARTIAL
+### test_query46 · negative_test_query46_00002 · PARTIAL
 
-Windows 194889 / 1165781 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 7811 passage 10
+Windows 185831 / 1106524 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 1675 passage 4
 
-Boston capital and Worcester, Springfield, Cambridge major cities
+High LDL deposits and protective HDL affect heart risk
 
 Evaluation | Training
 ---|---
-ম্যাসাচুসেটস রাজ্যের রাজধানী বস্টন। শহরের জনসংখ্যা হল ৬,৯২,৬০০ জন এবং বৃহত্তর বস্টন দেশের ১১তম বৃহৎ মহানগর অঞ্চল, যার জনসংখ্যা ৪৮,৭৩,০১৯ জন। ১,০০,০০০ জনসংখ্যার অন্যান্য শহরগুলির মধ্যে ওরচেস্টার, স্প্রিংফিল্ড, লোয়েল ও কেমব্রিজ রয়েছে। প্লাইমাউথ হল জমির দিক থেকে রাজ্যের বৃহত্তম পৌরসভা, এরপরের মিডলবোরো স্থান পেয়েছে। | Massachusetts ( , ; ), officially the Commonwealth of Massachusetts, is a state in the New England region of the Northeastern United States. It borders the Atlantic Ocean and Gulf of Maine to its east, Connecticut and Rhode Island to its south, New Hampshire and Vermont to its north, and New York to its west. Massachusetts is the sixth-smallest state by land area; with over seven million residents, it is the most populous state in New England, the 16th-most-populous in the country, and the third-most densely populated, after New Jersey and Rhode Island. The state&#x27;s capital and most populous city, as well as its cultural and financial center, is Boston. Other major cities are Worcester, Springfield and Cambridge. Massachusetts is also home to the urban core of Greater Boston, the largest metropolitan area in New England and a region profoundly influential upon American history, academia, and the research economy. Originally dependent on agriculture, fishing, and trade, Massachusetts was transformed into a manufacturing center during the Industrial Revolution. During the 20th
+লিপিড হাইপোথিসিস অনুযায়ী অস্বাভাবিকরকম বেশি কলেস্টেরলের মাত্রা (হাইপারকলেস্টেরোলেমিয়া)বা সঠিকভাবে বলতে গেলে রক্তে বেশি মাত্রায় LDL কেন্দ্রীভূত হওয়া এবং কম মাত্রায় কার্যকর HDL-এর উপস্থিতি, এই পরিস্থিতির সঙ্গে কার্ডিওভাসকুলার অসুখ বা হার্টের অসুখের যোগাযোগ খুব দৃঢ় কারণ ধমনীতে অথেরোমা তৈরি করায় এদের ভূমিকা আছে (অথেরোস্ক্লেরোসিস). এই অসুখ ধীরে ধীরে শরীরকে মাইওকারডিয়াল ইন্ফার্কশন (হার্ট এটাক), স্ট্রোক এনং | Definición El colesterol es un tipo de lípido que se encuentra en la sangre. El colesterol alto hace referencia a un nivel anormalmente elevado de colesterol en la sangre. Hay distintos tipos de colesterol en la sangre, incluidos los siguientes: - Lipoproteínas de baja densidad (LDL): causan una acumulación de colesterol y de otros lípidos en los vasos sanguíneos. Se conocen como “colesterol malo” debido a que, en niveles altos, pueden causar enfermedades en las arterias y en el corazón. - Lipoproteínas de alta densidad (HDL): pueden eliminar el colesterol y otros lípidos de la sangre. Se conocen como “colesterol bueno” debido a que pueden ofrecer protección contra las enfermedades cardíacas. Causas Las causas del colesterol alto incluyen: - Genética - Dieta con alto contenido de grasa - Sobrepeso - Estilo de vida sedentario Factores de riesgo Los factores que pueden aumentar el riesgo de tener colesterol alto incluyen los siguientes: Síntomas Por lo general, el colesterol alto no causa síntomas. Sin embargo, el colesterol alto puede aumentar el riesgo de
 
-### test_query790 · negative_test_query790_00006 · PARTIAL
+### test_query46 · negative_test_query46_00002 · PARTIAL
 
-Windows 194890 / 555216 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13828 passage 2
+Windows 185832 / 1279483 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 2851 passage 4
 
-Six New England states use town-centered local government
+Bad LDL builds plaque causing strokes and infarctions
 
 Evaluation | Training
 ---|---
-নিউ ইংল্যান্ডের অন্যান্য পাঁচটি রাজ্যের সঙ্গে ম্যাসাচুসেটসের নিউ ইংল্যান্ড টাউন নামে পরিচিত স্থানীয় সরকারি কাঠামোর বৈশিষ্ট্য রয়েছে। এই কাঠামোতে, অন্তর্ভূক্ত শহরসমূহ-টাউনশিপ বা কাউন্টির বিপরীতে-স্থানীয় সরকারের অনেক দায়িত্ব ও ক্ষমতা ধারণ করে। জনসংখ্যার দিক থেকে রাজ্যের বৃহত্তম কাউন্টি মিডলসেক্স কাউন্টি সহ ম্যাসাচুসেটস রাজ্যের অধিকাংশ কাউন্টি সরকার ১৯৯৭ সালে বিলুপ্ত হয়। এই অধুনা-লুপ্ত কাউন্টির | 50 cities and 301 towns in Massachusetts, grouped into 14 counties. The fourteen counties, moving roughly from west to east, are Berkshire, Franklin, Hampshire, Hampden, Worcester, Middlesex, Essex, Suffolk, Norfolk, Bristol, Plymouth, Barnstable, Dukes, and Nantucket. Eleven communities which call themselves &quot;towns&quot; are, by law, cities since they have traded the town meeting form of government for a mayor-council or manager-council form. Boston is the state capital and largest city in Massachusetts. The population of the city proper is 645,966, and Greater Boston, with a population of 4,628,910, is the 10th largest metropolitan area in the nation. Other cities with a population over 100,000 include Worcester, Springfield, Lowell, and Cambridge. Plymouth is the largest municipality in the state by land area. Massachusetts, along with the five other New England states, features the local governmental structure known as the New England town. In this structure, incorporated towns—as opposed to townships or counties—hold many of the responsibilities and powers of local
+ধীরে ধীরে শরীরকে মাইওকারডিয়াল ইন্ফার্কশন (হার্ট এটাক), স্ট্রোক এনং পেরিফেরাল ভাস্কুলার ডিজিজের দিকে টেনে নিয়ে যায়. রক্তে LDL-এর মাত্রা বিশেষ করে বেশি পরিমাণে কেন্দ্রীভূত LDL কণিকাএবং ছোট আকারের LDL কণিকার উপস্থিতি শরীরের LDLকণিকায় কলেস্টেরলের পরিমাণের চেয়েও বেশি ক্ষতি করে. সেইজন্যই কনিকাদের প্রায়ই বলা হয় &quot;খারাপ&quot; কলেস্টেরল কারণ তাদের জন্য শরীরে অথেরোমা দেখা দেয়. অন্য দিকে কার্যকর বেশি পরিমাণে কেন্দ্রীভূত হলে | nar com várias doenças, como o infarto e o Acidente Vascular Cerebral (AVC). 2. Existem tipos diferentes? O colesterol está presente em várias partes do seu corpo por meio das lipoproteínas. Entre as partículas principais e mais conhecidas está a lipoproteína de baixa densidade (LDL) e a lipoproteína de alta densidade (HDL). O LDL é conhecido como “colesterol ruim”, já que seu excesso não é nada bom para o funcionamento do seu organismo. Afinal de contas, ele cria placas de colesterol que ficam dentro das artérias, podendo provocar um entupimento. São elas que geram a angina, ataques cardíacos e a maioria dos AVCs. Já o HDL é conhecido como o “colesterol bom”. Trabalhando de forma contrária, ele é capaz de remover e transportar o colesterol e levá-lo para o fígado, onde é eliminado. 3. Como saber se os índices estão altos?
 
-### test_query790 · negative_test_query790_00006 · PARTIAL
+### test_query46 · negative_test_query46_00002 · PARTIAL
 
-Windows 194890 / 514035 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9848 passage 6
+Windows 185833 / 1412033 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 39937 passage 14
 
-New England towns exercise broad municipal governmental powers
+HDL called good and protects cardiovascular system
 
 Evaluation | Training
 ---|---
-নিউ ইংল্যান্ডের অন্যান্য পাঁচটি রাজ্যের সঙ্গে ম্যাসাচুসেটসের নিউ ইংল্যান্ড টাউন নামে পরিচিত স্থানীয় সরকারি কাঠামোর বৈশিষ্ট্য রয়েছে। এই কাঠামোতে, অন্তর্ভূক্ত শহরসমূহ-টাউনশিপ বা কাউন্টির বিপরীতে-স্থানীয় সরকারের অনেক দায়িত্ব ও ক্ষমতা ধারণ করে। জনসংখ্যার দিক থেকে রাজ্যের বৃহত্তম কাউন্টি মিডলসেক্স কাউন্টি সহ ম্যাসাচুসেটস রাজ্যের অধিকাংশ কাউন্টি সরকার ১৯৯৭ সালে বিলুপ্ত হয়। এই অধুনা-লুপ্ত কাউন্টির | The New England town (generally referred to simply as a town in New England) is the basic unit of local government and local division of state authority in each of the six New England states and without a direct counterpart in most other U.S. states. New England towns overlay the entire area of a state, similar to civil townships in other states where they exist, but they are fully functioning municipal corporations, possessing powers similar to cities in other states. New Jersey&#x27;s system of equally powerful townships, boroughs, towns, and cities is the system which is most similar to that of New England. New England towns are often governed by a town meeting legislative body. The great majority of municipal corporations in New England are based on the town model; statutory forms based on the concept of a compact populated place are uncommon, though they are prevalent elsewhere in the U.S. County government in New England states is typically weak at best, and in some states nonexistent. Connecticut, for example, has no county governments,
+ে অথেরোমা দেখা দেয়. অন্য দিকে কার্যকর বেশি পরিমাণে কেন্দ্রীভূত হলে তা কোষ এবং অথে রোমা কলেস্টেরলমুক্ত করতে পারে এবং তা সুরক্ষিত রাখতে পারে.কথ্য ভাষায় তাই জন্য একে &quot;ভালো কলেস্টেরল&quot; বলা হয়ে থাকে.এই ভারসাম্য সাধারণভাবেই জানা যায় কিন্তু শরীরের আয়তন, ওষুধ, পছন্দের খাবার এবং অন্যান্য ব্যাপারের উপরেও এটি নির্ভরশীল. | 泛指的膽固醇是指「總膽固醇」，但事實上，膽固醇還可分為「高密度膽固醇」與「低密度膽固醇」兩大類，依其特性又被稱為「好的膽固醇」與「壞的膽固醇」。 所謂「好的膽固醇」是指「高密度膽固醇」，顧名思義，好的膽固醇即是對人體有益的膽固醇，不但不會對心血管造成危害，甚至可以保護心血管。 膽固醇是脂肪與蛋白質融合的物質，支撐身體細胞與組織架構所需，並負責能量的轉化，是身體的必要物質，太高與太低都不是好事，而是必須讓膽固醇維持在正常值。 血管清道夫，清走血管壁雜質
 
-### test_query795 · negative_test_query795_00005 · PARTIAL
+### test_query46 · negative_test_query46_00002 · PARTIAL
 
-Windows 194947 / 1474350 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2811 passage 11
+Windows 185831 / 1316122 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 11441 passage 5
 
-Bashkortostan partly in Kazan Khanate conquered by Russia
+Arterial plaque and high HDL LDL ratio protective
 
 Evaluation | Training
 ---|---
-১৪ শতকে প্রাচীন সামন্ততান্ত্রিক মঙ্গোলীয় রাষ্ট্রের পতনের পর বর্তমান বাশকোরতোস্তান অঞ্চলটি কাজান খানাত, সাইবেরিয়া খানাত এবং নোগাই হোর্ডের মধ্যে বিভক্ত হয়ে যায়। এই অঞ্চলে বসবাসকারী গোত্রগুলোর প্রধানদের বলা হতো বে। ১৫৫৪ হতে ১৫৫৫ সালের মধ্যে রাশিয়ার চতুর্থ ইভানের কাজান আক্রমণের মাধ্যমে কাজান খানাতের পতন হয়। সেসময় পশ্চিম ও উত্তরপশ্চিমাঞ্চলে বসবাসকারী বাশকির গোত্রগুলোর প্রতিনিধিরা জারের সাথে দেখা করে | The Khanate of Kazan (; ) was a medieval Tatar Turkic state that occupied the territory of former Volga Bulgaria between 1438 and 1552. The khanate covered contemporary Tatarstan, Mari El, Chuvashia, Mordovia, and parts of Udmurtia and Bashkortostan; its capital was the city of Kazan. It was one of the successor states of the Golden Horde (Kipchak Khanate), and it came to an end when it was conquered by the Tsardom of Russia.
+লিপিড হাইপোথিসিস অনুযায়ী অস্বাভাবিকরকম বেশি কলেস্টেরলের মাত্রা (হাইপারকলেস্টেরোলেমিয়া)বা সঠিকভাবে বলতে গেলে রক্তে বেশি মাত্রায় LDL কেন্দ্রীভূত হওয়া এবং কম মাত্রায় কার্যকর HDL-এর উপস্থিতি, এই পরিস্থিতির সঙ্গে কার্ডিওভাসকুলার অসুখ বা হার্টের অসুখের যোগাযোগ খুব দৃঢ় কারণ ধমনীতে অথেরোমা তৈরি করায় এদের ভূমিকা আছে (অথেরোস্ক্লেরোসিস). এই অসুখ ধীরে ধীরে শরীরকে মাইওকারডিয়াল ইন্ফার্কশন (হার্ট এটাক), স্ট্রোক এনং | l and the cholesterol in HDL cholesterol are identical. The only difference between the two is the carrier molecule (i.e. the lipoprotein). Cholesterol often forms plaque deposits in the walls of arteries, a condition known as atherosclerosis, which is a major contributor to coronary heart disease when the buildup is such that it inhibits blood flow to the heart. The ratio of HDL to LDL is a commonly performed test, and the higher the ratio of these two, the lower the risk of heart disease. The American Heart Association provides a set of guidelines for total (fasting) blood cholesterol levels and risk for heart disease: ; Less than 200 mg/dl : Desirable level corresponding to lower risk for heart disease ; Between 200 and 239 mg/dl : Borderline high risk ; 240 mg/dl or greater : High risk
 
-### test_query797 · negative_test_query797_00001 · PARTIAL
+### test_query46 · negative_test_query46_00002 · PARTIAL
 
-Windows 194965 / 570828 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14876 passage 9
+Windows 185831 / 1054413 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8302 passage 2
 
-Early plant domestication and Woodland pottery and settlement
+High LDL and poor HDL promote plaque and infarction
 
 Evaluation | Training
 ---|---
-৩০০০ বছরেরও বেশি আগে, শেষ প্রত্নতাত্ত্বিক যুগে, আইওয়াতে আমেরিকান ভারতীয়রা গৃহপালিত গাছপালা ব্যবহার করতে শুরু করেছিল। পরবর্তী উডল্যান্ড পিরিয়ডে ঢিবি, সিরামিকের ব্যবহার এবং বিশেষ জীবিকা নির্বাহের সাথে কৃষি ও সামাজিক জটিলতার উপর নির্ভরশীলতা বৃদ্ধি পায়। প্রাগৈতিহাসিক যুগের শেষের দিকে (আনুমানিক ৯০০ খ্রিস্টাব্দের শুরুতে) ভুট্টার ব্যবহার বৃদ্ধি এবং সামাজিক পরিবর্তনের ফলে সামাজিক সমৃদ্ধি এবং নিউক্লিয়েট | r basin was first settled by hunting and gathering Native American peoples and is considered one of the few independent centers of plant domestication in human history. Evidence of early cultivation of sunflower, a goosefoot, a marsh elder and an indigenous squash dates to the 4th millennium BCE. The lifestyle gradually became more settled after around 1000 BCE during what is now called the Woodland period, with increasing evidence of shelter construction, pottery, weaving and other practices. A network of trade routes referred to as the Hopewell
+লিপিড হাইপোথিসিস অনুযায়ী অস্বাভাবিকরকম বেশি কলেস্টেরলের মাত্রা (হাইপারকলেস্টেরোলেমিয়া)বা সঠিকভাবে বলতে গেলে রক্তে বেশি মাত্রায় LDL কেন্দ্রীভূত হওয়া এবং কম মাত্রায় কার্যকর HDL-এর উপস্থিতি, এই পরিস্থিতির সঙ্গে কার্ডিওভাসকুলার অসুখ বা হার্টের অসুখের যোগাযোগ খুব দৃঢ় কারণ ধমনীতে অথেরোমা তৈরি করায় এদের ভূমিকা আছে (অথেরোস্ক্লেরোসিস). এই অসুখ ধীরে ধীরে শরীরকে মাইওকারডিয়াল ইন্ফার্কশন (হার্ট এটাক), স্ট্রোক এনং | se von Vitamin D und hilft, die Nahrung richtig zu verdauen. Cholesterin gliedert sich in zwei Arten: Low-Density Lipoproteine (LDL, auch bekannt als &quot;schlechtes&quot; Cholesterin) und High-Density Lipoproteine (HDL, auch bekannt als &quot;gutes&quot; Cholesterin). HDL hilft, LDL-Ablagerungen zu entfernen und begrenzt den Aufbau von Plaque, der zu Herzinfarkt und Schlaganfall führt. Bei zu hohen LDL-Werten kann die Plaqueansammlung in den Blutgefäßen zu einer Verhärtung der Arterien und damit zu einer Verengung führen. Plaquebildung kann dazu führen, dass die Arterien vollständig blockiert werden. Eine verstopfte Arterie verhindert, dass das Blut die lebenswichtigen Organe und Gewebe erreicht. Das Ergebnis ist ein Herzinfarkt oder Schlaganfall. Was verursacht einen hohen Cholesterinspiegel? In der Regel steigt Ihr Cholesterinspiegel mit zunehmendem Alter. Es gibt eine Reihe von Lebensstilen, die zu einem erhöhten LDL-Cholesterinspiegel beitragen, wie z.B. Rauchen, Übergewicht und zu viel gesättigte Fettsäuren. Verantwortliche Produkte, die typischerweise zu einem hohen
 
-### test_query797 · negative_test_query797_00003 · PARTIAL
+### test_query46 · negative_test_query46_00002 · PARTIAL
 
-Windows 194969 / 1396743 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 34683 passage 5
+Windows 185831 / 541335 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12892 passage 6
 
-Iowa&#x27;s Mississippi, Missouri and Big Sioux river boundaries
+Lipid hypothesis links arterial atheroma and infarction
 
 Evaluation | Training
 ---|---
-আইওয়ার পূর্বে মিসিসিপি নদীর সাথে মিসৌরি নদী এবং পশ্চিমে বিগ সিউক্স নদীর সীমানা। উত্তরের সীমানা হল ৪৩ ডিগ্রী, ৩০ মিনিট উত্তর অক্ষাংশ বরাবর একটি রেখা। মিসৌরি বনাম আইওয়াতে সুপ্রীম কোর্ট (১৮৪৯) মিসৌরি এবং আইওয়ার মধ্যে স্থবিরতার পরে যা মধু যুদ্ধ নামে পরিচিত। | Iowa (, Lakota: Ayúȟwa) is a state in the upper Midwestern region of the United States, bordered by the Mississippi River to the east and the Missouri River and Big Sioux River to the west. It is bordered by six states: Wisconsin to the northeast, Illinois to the east and southeast, Missouri to the south, Nebraska to the west, South Dakota to the northwest, and Minnesota to the north.
+লিপিড হাইপোথিসিস অনুযায়ী অস্বাভাবিকরকম বেশি কলেস্টেরলের মাত্রা (হাইপারকলেস্টেরোলেমিয়া)বা সঠিকভাবে বলতে গেলে রক্তে বেশি মাত্রায় LDL কেন্দ্রীভূত হওয়া এবং কম মাত্রায় কার্যকর HDL-এর উপস্থিতি, এই পরিস্থিতির সঙ্গে কার্ডিওভাসকুলার অসুখ বা হার্টের অসুখের যোগাযোগ খুব দৃঢ় কারণ ধমনীতে অথেরোমা তৈরি করায় এদের ভূমিকা আছে (অথেরোস্ক্লেরোসিস). এই অসুখ ধীরে ধীরে শরীরকে মাইওকারডিয়াল ইন্ফার্কশন (হার্ট এটাক), স্ট্রোক এনং | mevinolin, MK803) from the fungus Aspergillus terreus, first marketed in 1987 as Mevacor.Simons, John. [http://money.cnn.com/magazines/fortune/fortune_archive/2003/01/20/335643 &quot;The $10 billion pill&quot;], Fortune magazine, January 20, 2003. A link between cholesterol and cardiovascular disease, known as the lipid hypothesis, had already been suggested. Cholesterol is the main constituent of atheroma, the fatty lumps in the wall of arteries that occur in atherosclerosis and, when ruptured, cause the vast majority of heart attacks. Treatment consisted mainly of dietary measures, such as a low-fat diet, and poorly tolerated medicines, such as clofibrate, cholestyramine, and nicotinic acid. Cholesterol researcher Daniel Steinberg writes that while the Coronary Primary Prevention Trial of 1984 demonstrated cholesterol lowering could significantly reduce the risk of heart attacks and angina, physicians, including cardiologists, remained largely unconvinced. Society and culture To market statins effectively, Merck had to convince the public of the dangers of high cholesterol, and doctors
 
-### test_query799 · negative_test_query799_00000 · PARTIAL
+### test_query46 · negative_test_query46_00002 · PARTIAL
 
-Windows 194995 / 503503 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 8208 passage 1
+Windows 185833 / 1412032 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 39937 passage 14
 
-Southern Argentina-Chile region with Andes and eastern grasslands
+Good HDL clears cholesterol and reduces arterial risk
 
 Evaluation | Training
 ---|---
-পাতাগোনিয়া (, ) দক্ষিণ আমেরিকার দক্ষিণাঞ্চলে অবস্থিত একটি অঞ্চল। আর্জেন্টিনা এবং চিলি উভয় দেশের কিছু অংশ সমন্বয়ে গঠিত পাতাগোনিয়া। সুন্দর ও মনোমুগ্ধকর প্রাকৃতিক দৃশ্যের অধিকারী হওয়ার জন্য পাতাগোনিয়া বিশ্বব্যাপী সুপরিচিত। সারা বিশ্ব থেকে অসংখ্য পর্যটক পাতাগোনিয়া বেড়াতে আসে। পাতাগোনিয়ার দক্ষিণ-পশ্চিমে রয়েছে আন্দিজ পর্বতমালা। আন্দিজ পর্বতমালার পূর্বাঞ্চল থেকে কলোরাডো নদীর দক্ষিণদিক পর্যন্ত | Patagonia (] ) is a sparsely populated region located at the southern end of South America, shared by Argentina and Chile. The region comprises the southern section of the Andes mountains as well as the deserts, pampas and grasslands east of this southern portion of the Andes. Patagonia has two coasts: western facing the Pacific Ocean and eastern facing the Atlantic Ocean.
+ে অথেরোমা দেখা দেয়. অন্য দিকে কার্যকর বেশি পরিমাণে কেন্দ্রীভূত হলে তা কোষ এবং অথে রোমা কলেস্টেরলমুক্ত করতে পারে এবং তা সুরক্ষিত রাখতে পারে.কথ্য ভাষায় তাই জন্য একে &quot;ভালো কলেস্টেরল&quot; বলা হয়ে থাকে.এই ভারসাম্য সাধারণভাবেই জানা যায় কিন্তু শরীরের আয়তন, ওষুধ, পছন্দের খাবার এবং অন্যান্য ব্যাপারের উপরেও এটি নির্ভরশীল. | 增加好膽固醇 血管不打結 膽固醇有好、有壞，好的膽固醇多， 就能幫忙把多餘的壞膽固醇清除掉，減少動脈硬化的機率， 罹患心臟血管疾病的風險也會大大降低， 但是要如何增加好的膽固醇呢？ 文／洪文嵐 (圖文提供/常春月刊354期) 病理研究顯示，高密度膽固醇若高於60mg/dl，對心肌梗塞等心血管疾病，具有抑制的作用。 46歲的張先生日前在健檢中發現，自己的膽固醇高於正常值，到醫院進一步檢查後醫師告知，其低密度膽固醇太高，而高密度膽固醇又低於標準，會危害心臟血管。張先生很納悶，明明就是膽固醇，為何還有高密度膽固醇（HDL）與低密度膽固醇（LDL），且醫師竟然還憂心他的高密度膽固醇太低，「膽固醇不是愈低愈好嗎？」他不解！ 膽固醇的確要低於標準值，但一般人泛指的膽固醇是指「總膽固醇」，但事實上，膽固醇還可分為「高密度膽固醇」與「低密度膽固醇」兩大類，依其特性又被稱為「好的膽
 
-### test_query799 · negative_test_query799_00000 · PARTIAL
+### test_query46 · negative_test_query46_00002 · PARTIAL
 
-Windows 194995 / 1464262 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1605 passage 4
+Windows 185831 / 1106532 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 1675 passage 15
 
-Patagonian Argentina-Chile region, western Andes and eastern plains
+Excess cholesterol arterial plaques lead cardiovascular disease
 
 Evaluation | Training
 ---|---
-পাতাগোনিয়া (, ) দক্ষিণ আমেরিকার দক্ষিণাঞ্চলে অবস্থিত একটি অঞ্চল। আর্জেন্টিনা এবং চিলি উভয় দেশের কিছু অংশ সমন্বয়ে গঠিত পাতাগোনিয়া। সুন্দর ও মনোমুগ্ধকর প্রাকৃতিক দৃশ্যের অধিকারী হওয়ার জন্য পাতাগোনিয়া বিশ্বব্যাপী সুপরিচিত। সারা বিশ্ব থেকে অসংখ্য পর্যটক পাতাগোনিয়া বেড়াতে আসে। পাতাগোনিয়ার দক্ষিণ-পশ্চিমে রয়েছে আন্দিজ পর্বতমালা। আন্দিজ পর্বতমালার পূর্বাঞ্চল থেকে কলোরাডো নদীর দক্ষিণদিক পর্যন্ত | Patagonia () is a geographical region that encompasses the southern end of South America, governed by Argentina and Chile. The region comprises the southern section of the Andes Mountains with lakes, fjords, temperate rainforests, and glaciers in the west and deserts, tablelands and steppes to the east. Patagonia is bounded by the Pacific Ocean on the west, the Atlantic Ocean to the east, and many bodies of water that connect them, such as the Strait of Magellan, the Beagle Channel, and the Drake Passage to the south.
+লিপিড হাইপোথিসিস অনুযায়ী অস্বাভাবিকরকম বেশি কলেস্টেরলের মাত্রা (হাইপারকলেস্টেরোলেমিয়া)বা সঠিকভাবে বলতে গেলে রক্তে বেশি মাত্রায় LDL কেন্দ্রীভূত হওয়া এবং কম মাত্রায় কার্যকর HDL-এর উপস্থিতি, এই পরিস্থিতির সঙ্গে কার্ডিওভাসকুলার অসুখ বা হার্টের অসুখের যোগাযোগ খুব দৃঢ় কারণ ধমনীতে অথেরোমা তৈরি করায় এদের ভূমিকা আছে (অথেরোস্ক্লেরোসিস). এই অসুখ ধীরে ধীরে শরীরকে মাইওকারডিয়াল ইন্ফার্কশন (হার্ট এটাক), স্ট্রোক এনং | Así, los autores de la nueva investigación, esperan generar impactos positivos en la prevención y tratamiento de enfermedades cardiovasculares, como el infarto a miocardio y accidentes cerebrovasculares, en el futuro. Los resultados completos aparecen en la revista Atherosclerosis. Se me sube el colesterol El colesterol es una sustancia que se encuentra en todas las células del cuerpo; es necesaria para producir hormonas, vitamina D y otros elementos que ayuden a digerir lo que consumimos. El cuerpo por sí solo produce el colesterol necesario; no obstante, cuando llevamos una vida sedentaria y una mala alimentación, se puede generar un exceso de esta sustancia y desencadenar enfermedades cardiovasculares. Según la Biblioteca Nacional de Medicina de Estados Unidos, el riesgo de colesterol alto aumentan con la edad, historial clínico familiar y peso. Si hay demasiado colesterol, se crea una placa en las arterias que puede provocar su rompimiento, coágulos y bloquear el flujo de sangre. Como consecuencia, se presentan daños en las arterias carótidas, accidentes
 
-### test_query799 · negative_test_query799_00000 · PARTIAL
+### test_query46 · negative_test_query46_00003 · PARTIAL
 
-Windows 194995 / 507080 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 8761 passage 0
+Windows 185834 / 1316122 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 11441 passage 5
 
-Patagonian steppe east of Andes spans Argentina and Chile
+Plaque mechanism and healthier HDL LDL balance
 
 Evaluation | Training
 ---|---
-পাতাগোনিয়া (, ) দক্ষিণ আমেরিকার দক্ষিণাঞ্চলে অবস্থিত একটি অঞ্চল। আর্জেন্টিনা এবং চিলি উভয় দেশের কিছু অংশ সমন্বয়ে গঠিত পাতাগোনিয়া। সুন্দর ও মনোমুগ্ধকর প্রাকৃতিক দৃশ্যের অধিকারী হওয়ার জন্য পাতাগোনিয়া বিশ্বব্যাপী সুপরিচিত। সারা বিশ্ব থেকে অসংখ্য পর্যটক পাতাগোনিয়া বেড়াতে আসে। পাতাগোনিয়ার দক্ষিণ-পশ্চিমে রয়েছে আন্দিজ পর্বতমালা। আন্দিজ পর্বতমালার পূর্বাঞ্চল থেকে কলোরাডো নদীর দক্ষিণদিক পর্যন্ত | The Patagonian Desert, also known as the Patagonia Desert, Patagonian Steppe, or Magellanic Steppe, is the largest desert in Argentina and is the 8th largest desert in the world by area, occupying 673,000 square kilometers (260,000 mi). It is located primarily in Argentina with small parts in Chile and is bounded by the Andes, to its west, and the Atlantic Ocean to its east, in the region of Patagonia, southern Argentina. To the north the desert grades into the Cuyo Region and the Pampas. The central parts of the steppe are dominated by shrubby and herbaceous plant species albeit to the west, where precipitation is higher, bushes are replaced by grasses. Topographically the deserts consist of alternating tablelands and massifs dissected by river valleys and canyons. The more western parts of the steppe host lakes of glacial origin and grades into barren mountains or cold temperate forests along valleys.
+শরীরে যখন অক্সি ডাইজড কণিকা LDL খুব বেশি মাত্রায় কেন্দ্রীভূত হয়, বিশেষ করে &quot;ছোট ঘন LDL &quot;(sdLDL)তখন ধমনীর অভ্যন্তরের দেওয়ালে অথেরোমা তৈরি হয়.এই ধরনের শারীরিক অবস্থার নাম অথেরোস্ক্লেরোসিস যা করনারি হার্ট ডিজিজ বা কার্ডিওভাসকুলার ডিজিজের প্রধান কারণ.অন্যদিকে HDL কণিকার (বিশেষকরে বড় HDL কণিকা)সাহায্যে অথেরোমা থেকে কলেস্টেরল এবং অন্যান্য প্রদাহী মাধ্যমগুলি সরিয়ে দেওয়া যায়. বেশি পরিমাণে HDl কেন্দ্রীভূত হওয়ার সঙ্গে | l and the cholesterol in HDL cholesterol are identical. The only difference between the two is the carrier molecule (i.e. the lipoprotein). Cholesterol often forms plaque deposits in the walls of arteries, a condition known as atherosclerosis, which is a major contributor to coronary heart disease when the buildup is such that it inhibits blood flow to the heart. The ratio of HDL to LDL is a commonly performed test, and the higher the ratio of these two, the lower the risk of heart disease. The American Heart Association provides a set of guidelines for total (fasting) blood cholesterol levels and risk for heart disease: ; Less than 200 mg/dl : Desirable level corresponding to lower risk for heart disease ; Between 200 and 239 mg/dl : Borderline high risk ; 240 mg/dl or greater : High risk
 
-### test_query799 · negative_test_query799_00006 · DIFFERENT
+### test_query46 · negative_test_query46_00003 · PARTIAL
 
-Windows 195003 / 781233 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 11671 passage 3
+Windows 185834 / 1054413 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8302 passage 2
 
-Chubut River shared, Rawson history absent
+High LDL builds deposits that HDL removes
 
 Evaluation | Training
 ---|---
-আর্জেন্টিনার চুবুট পাতাগোনিয়ার প্রায় ২২৪,৬৮৬ বর্গকিলোমিটার অঞ্চল জুড়ে বিস্তৃত। রিও নিগ্রোর মত প্রাকৃতিক বৈশিষ্ট্যের অধিকারী চুবুট। রাওসান চুবুটের রাজধানী। এটি চুবুট নদীর সম্মুখে অবস্থিত। শহরটি ১৮৬৫ সালে ওয়েলস হতে আগত কতিপয় ঔপনিবেশিক দ্বারা প্রতিষ্ঠিত হয়। এই অঞ্চলের অন্যান্য নদী প্রশান্ত মহাসাগরে পতিত হয়েছে। যেমন- প্যালেনা, রিও কিসনিস। | The Chubut River (Spanish: &quot;Río Chubut&quot; , Welsh: &quot;Afon Camwy&quot; ) is located in the Patagonia region of southern Argentina. Its name comes from the Tehuelche word &quot;chupat&quot;, which means &quot;transparent&quot;. The Argentine Chubut Province, through which the river flows, is named after it. Welsh settlers called the river &quot;Afon Camwy,&quot; meaning &quot;twisting river&quot; in English.
+শরীরে যখন অক্সি ডাইজড কণিকা LDL খুব বেশি মাত্রায় কেন্দ্রীভূত হয়, বিশেষ করে &quot;ছোট ঘন LDL &quot;(sdLDL)তখন ধমনীর অভ্যন্তরের দেওয়ালে অথেরোমা তৈরি হয়.এই ধরনের শারীরিক অবস্থার নাম অথেরোস্ক্লেরোসিস যা করনারি হার্ট ডিজিজ বা কার্ডিওভাসকুলার ডিজিজের প্রধান কারণ.অন্যদিকে HDL কণিকার (বিশেষকরে বড় HDL কণিকা)সাহায্যে অথেরোমা থেকে কলেস্টেরল এবং অন্যান্য প্রদাহী মাধ্যমগুলি সরিয়ে দেওয়া যায়. বেশি পরিমাণে HDl কেন্দ্রীভূত হওয়ার সঙ্গে | se von Vitamin D und hilft, die Nahrung richtig zu verdauen. Cholesterin gliedert sich in zwei Arten: Low-Density Lipoproteine (LDL, auch bekannt als &quot;schlechtes&quot; Cholesterin) und High-Density Lipoproteine (HDL, auch bekannt als &quot;gutes&quot; Cholesterin). HDL hilft, LDL-Ablagerungen zu entfernen und begrenzt den Aufbau von Plaque, der zu Herzinfarkt und Schlaganfall führt. Bei zu hohen LDL-Werten kann die Plaqueansammlung in den Blutgefäßen zu einer Verhärtung der Arterien und damit zu einer Verengung führen. Plaquebildung kann dazu führen, dass die Arterien vollständig blockiert werden. Eine verstopfte Arterie verhindert, dass das Blut die lebenswichtigen Organe und Gewebe erreicht. Das Ergebnis ist ein Herzinfarkt oder Schlaganfall. Was verursacht einen hohen Cholesterinspiegel? In der Regel steigt Ihr Cholesterinspiegel mit zunehmendem Alter. Es gibt eine Reihe von Lebensstilen, die zu einem erhöhten LDL-Cholesterinspiegel beitragen, wie z.B. Rauchen, Übergewicht und zu viel gesättigte Fettsäuren. Verantwortliche Produkte, die typischerweise zu einem hohen
 
-### test_query799 · negative_test_query799_00006 · PARTIAL
+### test_query46 · negative_test_query46_00003 · PARTIAL
 
-Windows 195003 / 1311364 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 10285 passage 5
+Windows 185834 / 1279479 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 2851 passage 2
 
-Welsh Chubut settlement began in 1865
+LDL arterial deposition and protective HDL clearance
 
 Evaluation | Training
 ---|---
-আর্জেন্টিনার চুবুট পাতাগোনিয়ার প্রায় ২২৪,৬৮৬ বর্গকিলোমিটার অঞ্চল জুড়ে বিস্তৃত। রিও নিগ্রোর মত প্রাকৃতিক বৈশিষ্ট্যের অধিকারী চুবুট। রাওসান চুবুটের রাজধানী। এটি চুবুট নদীর সম্মুখে অবস্থিত। শহরটি ১৮৬৫ সালে ওয়েলস হতে আগত কতিপয় ঔপনিবেশিক দ্বারা প্রতিষ্ঠিত হয়। এই অঞ্চলের অন্যান্য নদী প্রশান্ত মহাসাগরে পতিত হয়েছে। যেমন- প্যালেনা, রিও কিসনিস। | Y Wladfa (, &quot;The Colony&quot;), also occasionally Y Wladychfa Gymreig (, &quot;The Welsh Settlement&quot;), refers to the establishment of settlements by Welsh immigrants in Patagonia, beginning in 1865, mainly along the coast of the lower Chubut Valley. In 1881, the area became part of the Chubut National Territory of Argentina which, in 1955, became Chubut Province. In the 19th and early 20th century the Argentine government encouraged emigration from Europe to populate Patagonia which, until the Conquest of the Desert began in the 1870s, was terra nullius, claimed but not controlled by Argentina until 1884. Indigenous peoples of Patagonia include the Tehuelche and the Mapuche.
+শরীরে যখন অক্সি ডাইজড কণিকা LDL খুব বেশি মাত্রায় কেন্দ্রীভূত হয়, বিশেষ করে &quot;ছোট ঘন LDL &quot;(sdLDL)তখন ধমনীর অভ্যন্তরের দেওয়ালে অথেরোমা তৈরি হয়.এই ধরনের শারীরিক অবস্থার নাম অথেরোস্ক্লেরোসিস যা করনারি হার্ট ডিজিজ বা কার্ডিওভাসকুলার ডিজিজের প্রধান কারণ.অন্যদিকে HDL কণিকার (বিশেষকরে বড় HDL কণিকা)সাহায্যে অথেরোমা থেকে কলেস্টেরল এবং অন্যান্য প্রদাহী মাধ্যমগুলি সরিয়ে দেওয়া যায়. বেশি পরিমাণে HDl কেন্দ্রীভূত হওয়ার সঙ্গে | Colesterol? Como a gordura (colesterol) não se mistura com o sangue, ele é transportado através do sangue para os órgãos e para o fígado pelas lipoproteínas. O LDL-C ou Mau Colesterol, em níveis elevados pode aderir à parede das artérias dificultando a passagem do sangue, entupir as artérias e causar a aterosclerose, os enfartes e os derrames. O HDL-C ou Bom Colesterol é o que ajuda a remover o LDL-C do organismo. O seu excesso protege as artérias do coração e a sua falta é muito prejudicial para o organismo. O que é a Aterosclerose?
 
-### test_query799 · negative_test_query799_00007 · PARTIAL
+### test_query46 · negative_test_query46_00004 · PARTIAL
 
-Windows 195004 / 1565093 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 15723 passage 13
+Windows 185837 / 541328 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12892 passage 2
 
-Santa Cruz is a major Argentine Patagonian province
+Statins lower harmful LDL and cardiovascular event risk
 
 Evaluation | Training
 ---|---
-সান্তা ক্রুজ আর্জেন্টাইন পাতাগোনিয়ার সবচেয়ে বড় প্রদেশ এবং সর্বাধিক বড় প্রশাসনিক এলাকা। এটি ২৯৩,৯৯৩ বর্গকিমি এলাকা জুড়ে বিস্তৃত। | Santa Cruz Province (, , &quot;Holy Cross&quot;) is a province of Argentina, located in the southern part of the country, in Patagonia. It borders Chubut Province to the north, and Chile to the west and south, with an Atlantic coast on its east. Santa Cruz is the second-largest province of the country (after Buenos Aires Province), and the least densely populated in mainland Argentina.
+অনেকবার মানুষের শরীরে পরীক্ষা করার পর দেখা গেছে যে HMG-CoA রিডাকটেস ইনহিবিটরস যা স্টয়াটিন নামে পরিচিত বারে বারে প্রমাণ করে যে লিপোপ্রোটিন পরিবাহিত করার অস্বাস্থ্যকর প্রতিমান যদি স্বাস্থ্যকর প্রতিমনে পরিবর্তিত করা যায় তা হলে হৃদরোগ হার সম্ভাবনে অনেকটাই হ্রাস পাবে.যে সব প্রাপ্তবয়স্কদের কলেস্টেরলের মান কম তাদের ক্ষেত্রেও এটা সত্য.[64]ফলে যাদের হৃদরোগের ইতিহাস রয়েছে তারা স্টয়াটিন থেকে সুবিধা পেতে পারেন তাদের | Statins are effective in decreasing mortality in people with pre-existing CVD. They are also currently advocated for use in patients at high risk of developing heart disease. On average, statins can lower LDL cholesterol by 1.8 mmol/l (70 mg/dl), which translates into an estimated 60% decrease in the number of cardiac events (heart attack, sudden cardiac death) and a 17% reduced risk of stroke after long-term treatment. They have less effect than the fibrates or niacin in reducing triglycerides and raising HDL-cholestero
 
-### test_query8 · negative_test_query8_00000 · PARTIAL
+### test_query46 · negative_test_query46_00004 · PARTIAL
 
-Windows 185342 / 404631 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2177 passage 1
+Windows 185837 / 541331 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12892 passage 4
 
-Eight retained planets and five named exclusions
+Reductase inhibitor class and proven cardiovascular benefit
 
 Evaluation | Training
 ---|---
-্ট সংজ্ঞা নির্ধারিত করে। এই আধুনিক সংজ্ঞা অনুসারে ১৯৫০ সালের পূর্বে আবিষ্কৃত গ্রহগুলোর মধ্যে কেবল ৮টিকে গ্রহের মর্যাদায় বহাল রাখা হয়। কিন্তু সেরেস, পালাস, জুনো, ভেস্তা এবং প্লুটোর মত কিছু বস্তু যাদের কোন কোনটিকে আগে অনেক বিজ্ঞানী গ্রহ বলতেন, তাদের সবগুলোকেই গ্রহের তালিকা থেকে বাদ দেয়া হয়েছে। | advanced, human perception of the planets changed, incorporating a number of disparate objects. In 2006, the International Astronomical Union (IAU) officially adopted a resolution defining planets within the Solar System. This definition is controversial because it excludes many objects of planetary mass based on where or what they orbit. Although eight of the planetary bodies discovered before 1950 remain &quot;planets&quot; under the modern definition, some celestial bodies, such as Ceres, Pallas, Juno and Vesta (each an object in the solar asteroid belt), and Pluto (the first trans-Neptunian object discovered), that were once considered planets by the scientific community, are no longer viewed as such. The planets were thought by Ptolemy to orbit Earth in deferent and epicycle motions. Although the idea that the planets orbited the Sun had been suggested many times, it was not until the 17th century that this view was supported by evidence from the first telescopic astronomical observations, performed by Galileo Galilei. By careful analysis of the observation data, Johannes Kepler found
+অনেকবার মানুষের শরীরে পরীক্ষা করার পর দেখা গেছে যে HMG-CoA রিডাকটেস ইনহিবিটরস যা স্টয়াটিন নামে পরিচিত বারে বারে প্রমাণ করে যে লিপোপ্রোটিন পরিবাহিত করার অস্বাস্থ্যকর প্রতিমান যদি স্বাস্থ্যকর প্রতিমনে পরিবর্তিত করা যায় তা হলে হৃদরোগ হার সম্ভাবনে অনেকটাই হ্রাস পাবে.যে সব প্রাপ্তবয়স্কদের কলেস্টেরলের মান কম তাদের ক্ষেত্রেও এটা সত্য.[64]ফলে যাদের হৃদরোগের ইতিহাস রয়েছে তারা স্টয়াটিন থেকে সুবিধা পেতে পারেন তাদের | Statins, also known as HMG-CoA reductase inhibitors, are a class of lipid-lowering medications that inhibit the enzyme HMG-CoA reductase which plays a central role in the production of cholesterol. High cholesterol levels have been associated with cardiovascular disease (CVD). Statins have been found to reduce cardiovascular disease and mortality in those who are at high risk. The evidence is strong that statins are effective for treating CVD in the early stages of a disease (secondary prevention) and in those at elevated risk but without CVD (primary prevention). Side effects of statins include muscle pain, increased risk of diabetes mellitus, and abnormalities in liver enzyme tests. Additionally, they have rare but severe adverse effects, particularly muscle damage. As of 2010, a number of statins are on the market: atorvastatin, fluvastatin, lovastatin, pitavastatin, pravastatin, rosuvastatin and simvastatin. Several combination preparations of a statin and another agent, such as ezetimibe/simvastatin, are also available. In 2005 sales were estimated at $18.7 billion in the
 
-### test_query8 · negative_test_query8_00001 · PARTIAL
+### test_query46 · negative_test_query46_00005 · PARTIAL
 
-Windows 185343 / 404632 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2177 passage 1
+Windows 185840 / 1316122 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 11441 passage 5
 
-Galileo&#x27;s telescope provided evidence, then Kepler analyzed data
+Same fasting cholesterol thresholds and AHA risk categories
 
 Evaluation | Training
 ---|---
-গ্রিক জ্যোতির্বিদ টলেমি মনে করতেন গ্রহরা পৃথিবীর চারদিকে কিছু ডিফারেন্ট এবং এপিসাইকেল-এর মাধ্যমে আবর্তিত হয়। গ্রহরা যে সূর্যকে আবর্তন করছে এই ধারণা আগে বেশ কয়েকবার প্রস্তাবিত হলেও সপ্তদশ শতকে গালিলেও গালিলেই-এর দুরবিন দিয়ে করা পর্যবেক্ষণের মাধ্যমেই তা প্রথমবারের মত সুস্পষ্টভাবে প্রমাণিত হয়। পর্যবেক্ষণকৃত উপাত্ত গভীরভাবে বিশ্লেষণ করে জার্মান জ্যোতির্বিদ ইয়োহানেস কেপলার সিদ্ধান্তে উপনীত হয়েছিলেন | iew was supported by evidence from the first telescopic astronomical observations, performed by Galileo Galilei. By careful analysis of the observation data, Johannes Kepler found the planets&#x27; orbits were not circular but elliptical. As observational tools improved, astronomers saw that, like Earth, the planets rotated around tilted axes, and some shared such features as ice caps and seasons. Since the dawn of the Space Age, close observation by space probes has found that Earth and the other planets share characteristics such as volcanism, hurricanes, tectonics, and even hydrology. Planets are generally divided
+1987-এ ন্যাশানাল কলেস্টেরল এডুকেশন প্রোগ্রামের রিপোর্টে এডালট ট্রিটমেন্ট প্যানেল সুপারিশ করেন রক্তে মোট কলেস্টেরলের মাত্রা হওয়া উচিত:200 mg/dL যা স্বাভাবিক ব্লাড কলেস্টেরল হিসেবে গণ্য হবে, 200–239 mg/dL প্রায় ঝুঁকিসম্পন্ন এবং &gt;240 mg/dL হাই কলেস্টেরল হিসেবে গণ্য হবে. দা আমেরিকান হার্ট আসোসিয়েশনও একইরকম সাহায্য সূত্র দেন রক্তের মোট (উপোশ করার পর)কলেস্টেরলের মাত্রা এবং হৃদরোগের ব্যাপারে. | l and the cholesterol in HDL cholesterol are identical. The only difference between the two is the carrier molecule (i.e. the lipoprotein). Cholesterol often forms plaque deposits in the walls of arteries, a condition known as atherosclerosis, which is a major contributor to coronary heart disease when the buildup is such that it inhibits blood flow to the heart. The ratio of HDL to LDL is a commonly performed test, and the higher the ratio of these two, the lower the risk of heart disease. The American Heart Association provides a set of guidelines for total (fasting) blood cholesterol levels and risk for heart disease: ; Less than 200 mg/dl : Desirable level corresponding to lower risk for heart disease ; Between 200 and 239 mg/dl : Borderline high risk ; 240 mg/dl or greater : High risk
 
-### test_query8 · negative_test_query8_00001 · SAME
+### test_query46 · negative_test_query46_00006 · PARTIAL
 
-Windows 185344 / 404632 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train.jsonl` line 2177 passage 1
+Windows 185841 / 1067355 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 9326 passage 0
 
-Kepler ellipses, tilted axes and planetary phenomena align
+LDL goals include hundred and seventy milligrams
 
 Evaluation | Training
 ---|---
-ে জার্মান জ্যোতির্বিদ ইয়োহানেস কেপলার সিদ্ধান্তে উপনীত হয়েছিলেন গ্রহদের কক্ষপথ বৃত্তাকার নয়, বরং উপবৃত্তাকার। জ্যোতির্বিজ্ঞানীদের পর্যবেক্ষণের যন্ত্রের দিন দিন উন্নতি হওয়ায় ধীরে ধীরে জানা গেছে যে, অন্য গ্রহগুলোরও ঘূর্ণন অক্ষ খানিকটা আনত এবং অনেকগুলোর পৃথিবীর মতই মেরু বরফ এবং ঋতু পরিবর্তন রয়েছে। খুব সাম্প্রতিক সময়ের কিছু গবেষণা বলছে, অন্য গুহগুলোতে পৃথিবীর মত অগ্ন্যুৎপাত, হারিকেন, প্লেট টেকটোনিক | iew was supported by evidence from the first telescopic astronomical observations, performed by Galileo Galilei. By careful analysis of the observation data, Johannes Kepler found the planets&#x27; orbits were not circular but elliptical. As observational tools improved, astronomers saw that, like Earth, the planets rotated around tilted axes, and some shared such features as ice caps and seasons. Since the dawn of the Space Age, close observation by space probes has found that Earth and the other planets share characteristics such as volcanism, hurricanes, tectonics, and even hydrology. Planets are generally divided
+যাইহোক সাম্প্রতিক পরীক্ষণ পদ্ধতি LDL(&quot;খারাপ&quot;) এবং HDL (&quot;ভালো&quot;)কলেস্টেরলের মাত্রা আলাদা করে নির্ধারণ করেন. আগের সহজ পদ্ধতিটি এখন একটু পুরনো ঠেকে.স্বাস্থ্যসম্মত LDL-এর মাত্রা হওয়া উচিত 100 mg/dL-এর কম (2.6 mmol/L)[77], যদিও বেশি ঝুঁকিসম্পন্ন মানুষদের জন্য নতুন লক্ষ্য হিসেবে ধরা হয় &lt;70 mg/dL-এর kom,যা কয়েকটি পরীক্ষা-নিরীক্ষার মাধ্যমে ঠিক করা হয়েছে. মোট কলেস্টেরল এবং HDL-এর অনুপাত (আরেকটি কার্যকর পরিমাপ)5:1 -এর বেশ খানিকটা কম হওয়াই | Low-density lipoprotein (LDL) cholesterol remains the primary priority in lipid management. However, the targets have been readdressed. Clinicians should aim for LDL cholesterol levels below &lt;3.0 mmol/L (-115 mg/dL) in moderate risk patients, &lt;2.5 mmol/L (Ã¯Â¾100 mg/dL) in high risk patients and &lt;1.8 mmol/L (-70 mg/dL) and/or at least 50 percent reduction in levels if this target cannot be reached in very high risk patients. Professor Alberico Catapano, EAS Chairperson of the Task Force, Professor of Pharmacology, University of Milan and Director of the Center for the Study of Atherosclerosis in Milan, Italy, added: &#x27;In addition to LDL cholesterol as the key target, two other options have been introduced: non-high-density lipoprotein (HDL) cholesterol and apolipoprotein B. Both provide a robust estimate of the efficacy of therapy and, in the near future as evidence accumulates, may represent the alternative choice to follow therapy.&#x27; Non-HDL cholesterol is calculated as total cholesterol &quot;“ HDL cholesterol. Comprehensive lipid control is a priority. The combined profile of
 
-### test_query8 · negative_test_query8_00001 · PARTIAL
+### test_query460 · negative_test_query460_00006 · PARTIAL
 
-Windows 185343 / 412382 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2494 passage 13
+Windows 190862 / 1301685 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 7943 passage 1
 
-Galileo challenges Ptolemaic system and Kepler analyzes observations
+Mucosal lesions increase infection risk during sex
 
 Evaluation | Training
 ---|---
-গ্রিক জ্যোতির্বিদ টলেমি মনে করতেন গ্রহরা পৃথিবীর চারদিকে কিছু ডিফারেন্ট এবং এপিসাইকেল-এর মাধ্যমে আবর্তিত হয়। গ্রহরা যে সূর্যকে আবর্তন করছে এই ধারণা আগে বেশ কয়েকবার প্রস্তাবিত হলেও সপ্তদশ শতকে গালিলেও গালিলেই-এর দুরবিন দিয়ে করা পর্যবেক্ষণের মাধ্যমেই তা প্রথমবারের মত সুস্পষ্টভাবে প্রমাণিত হয়। পর্যবেক্ষণকৃত উপাত্ত গভীরভাবে বিশ্লেষণ করে জার্মান জ্যোতির্বিদ ইয়োহানেস কেপলার সিদ্ধান্তে উপনীত হয়েছিলেন | the source of all the light, under the Ptolemaic system: But Galileo saw Venus at first small and full, and later large and crescent. This showed that with a Ptolemaic cosmology, the Venus epicycle can be neither completely inside nor completely outside of the orbit of the Sun. As a result, Ptolemaics abandoned the idea that the epicycle of Venus was completely inside the Sun, and later 17th century competition between astronomical cosmologies focused on variations of Tycho Brahe&#x27;s Tychonic system (in which the Earth was still at the center of the universe, and around it revolved the Sun, but all other planets revolved around the Sun in one massive set of epicycles), or variations on the Copernican system. Gravitation Johannes Kepler analysed Tycho Brahe&#x27;s famously accurate observations and afterwards constructed his three laws in 1609 and 1619, based on a heliocentric view where the planets move in elliptical paths. Using these laws, he was the first astronomer to successfully predict a transit of Venus (for the year 1631). The change from circular orbits to elliptical
+্বল হওয়ায়, সহজে তার টিস্যুকোষ ছিঁড়ে যেতে পারে, ফলে সেজায়গা দিয়ে রোগজীবাণু সহজে প্রবেশে করতে পারে। এর ফলে উক্ত ব্যক্তি উচ্চমাত্রার যৌন সংক্রামক রোগে (এসটিডি) আক্রান্ত হওয়ার ঝুঁকিতে থাকে। | es de gencives et des plaies dans la bouche peuvent plus facilement contracter l&#x27;infection ou transmettre le VIH par le sexe oral. Et même s&#x27;il y a moins de risques de contracter des infections transmises sexuellement (ITS) à partir du sexe oral que du sexe vaginal ou anal, le risque est tout de même présent et devrait vous inciter à réfléchir sur la façon de pratiquer le sexe oral de façon sécuritaire. Des infections comme la chlamydia, la syphilis ou la gonorrhée dans votre bouche peuvent être transmises à un partenaire par le sexe oral, ainsi que l&#x27;herpès et le VIH par des lésions dans la bouche ou des petites éraflures, note la Fondation médicale Palo Alto.
 
-### test_query8 · negative_test_query8_00001 · PARTIAL
+### test_query461 · negative_test_query461_00000 · PARTIAL
 
-Windows 185343 / 404631 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2177 passage 1
+Windows 190865 / 807330 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 453 passage 10
 
-Ptolemy&#x27;s epicycles, Galileo&#x27;s observations and Kepler analysis
+Amanat Khan Shirazi created Taj Mahal calligraphy
 
 Evaluation | Training
 ---|---
-গ্রিক জ্যোতির্বিদ টলেমি মনে করতেন গ্রহরা পৃথিবীর চারদিকে কিছু ডিফারেন্ট এবং এপিসাইকেল-এর মাধ্যমে আবর্তিত হয়। গ্রহরা যে সূর্যকে আবর্তন করছে এই ধারণা আগে বেশ কয়েকবার প্রস্তাবিত হলেও সপ্তদশ শতকে গালিলেও গালিলেই-এর দুরবিন দিয়ে করা পর্যবেক্ষণের মাধ্যমেই তা প্রথমবারের মত সুস্পষ্টভাবে প্রমাণিত হয়। পর্যবেক্ষণকৃত উপাত্ত গভীরভাবে বিশ্লেষণ করে জার্মান জ্যোতির্বিদ ইয়োহানেস কেপলার সিদ্ধান্তে উপনীত হয়েছিলেন | advanced, human perception of the planets changed, incorporating a number of disparate objects. In 2006, the International Astronomical Union (IAU) officially adopted a resolution defining planets within the Solar System. This definition is controversial because it excludes many objects of planetary mass based on where or what they orbit. Although eight of the planetary bodies discovered before 1950 remain &quot;planets&quot; under the modern definition, some celestial bodies, such as Ceres, Pallas, Juno and Vesta (each an object in the solar asteroid belt), and Pluto (the first trans-Neptunian object discovered), that were once considered planets by the scientific community, are no longer viewed as such. The planets were thought by Ptolemy to orbit Earth in deferent and epicycle motions. Although the idea that the planets orbited the Sun had been suggested many times, it was not until the 17th century that this view was supported by evidence from the first telescopic astronomical observations, performed by Galileo Galilei. By careful analysis of the observation data, Johannes Kepler found
+পারস্যের (সিরাজ, ইরান) আমানত খাঁন, যিনি প্রধান চারুলিপিকর (তার নাম তাজমহলের প্রবেশপথের দরজায় প্রত্যায়িত করা আছে, সেখানে তার নাম পাথরে খোদাই করে লেখা আছে) | The calligraphy on the Great Gate reads ``O Soul, thou art at rest. Return to the Lord at peace with Him, and He at peace with you. &#x27;&#x27;The calligraphy was created in 1609 by a calligrapher named Abdul Haq. Shah Jahan conferred the title of`` Amanat Khan&#x27;&#x27; upon him as a reward for his ``dazzling virtuosity &#x27;&#x27;. Near the lines from the Qur&#x27;an at the base of the interior dome is the inscription,`` Written by the insignificant being, Amanat Khan Shirazi.&#x27;&#x27; Much of the calligraphy is composed of florid thuluth script made of jasper or black marble inlaid in white marble panels. Higher panels are written in slightly larger script to reduce the skewing effect when viewed from below. The calligraphy found on the marble cenotaphs in the tomb is particularly detailed and delicate.
 
-### test_query8 · negative_test_query8_00002 · PARTIAL
+### test_query461 · negative_test_query461_00002 · PARTIAL
 
-Windows 185346 / 404656 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2177 passage 13
+Windows 190867 / 599415 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16899 passage 1
 
-Eight solar planets named in correct order
+Asian stones and over 1,000 elephants for transport
 
 Evaluation | Training
 ---|---
-গ্রহদেরকে প্রধানত দুই ভাগে ভাগ করা হয়: বৃহৎ স্বল্প ঘনত্বের গ্যাসীয় দানব এবং পাথুরে ভূসদৃশ গ্রহ। সৌরজগতে গ্রহের সংখ্যা আটটি। সূর্য থেকে বাইরের দিকে গেলে প্রথম চারটি গ্রহ হচ্ছে ভূসদৃশ, যথা, বুধ, শুক্র, পৃথিবী এবং মঙ্গল। এর পর চারটি গ্যাসীয় দানব: বৃহস্পতি, শনি, ইউরেনাস এবং নেপচুন। এর মধ্যে ছয়টি গ্রহেরই এক বা একাধিক উপগ্রহ রয়েছে। এর পাশাপাশি আইএইউ সংজ্ঞা অনুযায়ী রয়েছে ৬টি বামন গ্রহ, এছাড়া আরও অনেকগুলো বামন | at a star will have planets. Hence, it is thought that a metal-rich population I star will likely have a more substantial planetary system than a metal-poor, population II star. Solar System There are eight planets in the Solar System, which are in increasing distance from the Sun: # Mercury # Venus # Earth # Mars # Jupiter # Saturn # Uranus # Neptune Jupiter is the largest, at 318 Earth masses, whereas Mercury is the smallest, at 0.05
+তাজমহল তৈরি হয়েছে সাড়া এশিয়া এবং ভারত থেকে আনা বিভিন্ন উপাদান সামগ্রী দিয়ে। নির্মাণ কাজের সময় ১,০০০ এরও বেশি হাতি ব্যবহার করা হয়েছিল নির্মাণ সামগ্রী বহন করে আনার জন্য। আলো-প্রবাহী অস্বচ্ছ সাদা মার্বেল পাথর আনা হয়েছিল রাজস্থান থেকে, ইয়াশ্‌ব্‌- লাল, হলুদ বা বাদামী রঙের মধ্যম মানের পাথর আনা হয়েছেল পাঞ্জাব থেকে। চীন থেকে আনা হয়েছিল ইয়াশ্‌ম্‌- কঠিন, সাধা, সবুজ পাথর, স্ফটিক টুকরা। তিব্বত থেকে বৈদূর্য | scaffold that mirrored the tomb. The scaffold was so enormous that foremen estimated it would take years to dismantle. The Taj Mahal was constructed using materials from all over India and Asia. It is believed over 1,000 elephants were used to transport building materials. The translucent white marble was brought from Makrana, Rajasthan, the jasper from Punjab, jade and crystal from China. The turquoise was from Tibet and the Lapis lazuli from Afghanistan, while the sapphire came from Sri Lanka and the carnelian from Arabia. In all, twenty-eight types of precious and semi-precious stones were inlaid into the white marble. According to the legend, Shah Jahan decreed that anyone could keep the bricks taken from the scaffold, and thus it was dismantled by peasants overnight. A fifteen kilometer (9.3 mi) tamped-earth ramp was built to transport marble and materials to the construction site and teams of twenty or thirty oxen pulled the blocks on specially constructed wagons. An elaborate post-and-beam pulley system was used to raise the blocks into desired position. Water was
 
-### test_query8 · negative_test_query8_00002 · PARTIAL
+### test_query461 · negative_test_query461_00002 · PARTIAL
 
-Windows 185346 / 730132 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 4885 passage 6
+Windows 190868 / 599415 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16899 passage 1
 
-Four outer giant planets named
+Chinese jade and crystal, twenty-eight marble inlays
 
 Evaluation | Training
 ---|---
-গ্রহদেরকে প্রধানত দুই ভাগে ভাগ করা হয়: বৃহৎ স্বল্প ঘনত্বের গ্যাসীয় দানব এবং পাথুরে ভূসদৃশ গ্রহ। সৌরজগতে গ্রহের সংখ্যা আটটি। সূর্য থেকে বাইরের দিকে গেলে প্রথম চারটি গ্রহ হচ্ছে ভূসদৃশ, যথা, বুধ, শুক্র, পৃথিবী এবং মঙ্গল। এর পর চারটি গ্যাসীয় দানব: বৃহস্পতি, শনি, ইউরেনাস এবং নেপচুন। এর মধ্যে ছয়টি গ্রহেরই এক বা একাধিক উপগ্রহ রয়েছে। এর পাশাপাশি আইএইউ সংজ্ঞা অনুযায়ী রয়েছে ৬টি বামন গ্রহ, এছাড়া আরও অনেকগুলো বামন | A giant planet is any massive planet. They are usually primarily composed of low-boiling-point materials (gases or ices), rather than rock or other solid matter, but massive solid planets can also exist. There are four known giant planets in the Solar System: Jupiter, Saturn, Uranus and Neptune. Many extrasolar giant planets have been identified orbiting other stars.
+ইয়াশ্‌ম্‌- কঠিন, সাধা, সবুজ পাথর, স্ফটিক টুকরা। তিব্বত থেকে বৈদূর্য সবুজ-নীলাভ (ফিরোজা) রঙের রত্ন এবং আফগানিস্তান থেকে নীলকান্তমণি আনা হয়েছিল। নীলমণি- উজ্জ্বল নীল রত্ন এসেছিল শ্রীলঙ্কা এবং রক্তিমাভাব, খয়েরি বা সাদা রঙের মূল্যবান পাথর এসেছিল আরব থেকে। এ আটাশ ধরনের মহামূল্যবান পাথর সাদা মার্বেল পাথরেরে উপর বসানো রয়েছে। | scaffold that mirrored the tomb. The scaffold was so enormous that foremen estimated it would take years to dismantle. The Taj Mahal was constructed using materials from all over India and Asia. It is believed over 1,000 elephants were used to transport building materials. The translucent white marble was brought from Makrana, Rajasthan, the jasper from Punjab, jade and crystal from China. The turquoise was from Tibet and the Lapis lazuli from Afghanistan, while the sapphire came from Sri Lanka and the carnelian from Arabia. In all, twenty-eight types of precious and semi-precious stones were inlaid into the white marble. According to the legend, Shah Jahan decreed that anyone could keep the bricks taken from the scaffold, and thus it was dismantled by peasants overnight. A fifteen kilometer (9.3 mi) tamped-earth ramp was built to transport marble and materials to the construction site and teams of twenty or thirty oxen pulled the blocks on specially constructed wagons. An elaborate post-and-beam pulley system was used to raise the blocks into desired position. Water was
 
-### test_query8 · negative_test_query8_00002 · PARTIAL
+### test_query461 · negative_test_query461_00003 · PARTIAL
 
-Windows 185346 / 404641 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2177 passage 6
+Windows 190869 / 599434 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16899 passage 11
 
-Four rocky inner planets and four giants named
+Taj cost estimates vary, about 32 million rupees
 
 Evaluation | Training
 ---|---
-গ্রহদেরকে প্রধানত দুই ভাগে ভাগ করা হয়: বৃহৎ স্বল্প ঘনত্বের গ্যাসীয় দানব এবং পাথুরে ভূসদৃশ গ্রহ। সৌরজগতে গ্রহের সংখ্যা আটটি। সূর্য থেকে বাইরের দিকে গেলে প্রথম চারটি গ্রহ হচ্ছে ভূসদৃশ, যথা, বুধ, শুক্র, পৃথিবী এবং মঙ্গল। এর পর চারটি গ্যাসীয় দানব: বৃহস্পতি, শনি, ইউরেনাস এবং নেপচুন। এর মধ্যে ছয়টি গ্রহেরই এক বা একাধিক উপগ্রহ রয়েছে। এর পাশাপাশি আইএইউ সংজ্ঞা অনুযায়ী রয়েছে ৬টি বামন গ্রহ, এছাড়া আরও অনেকগুলো বামন | # Mars # Jupiter # Saturn # Uranus # Neptune Jupiter is the largest, at 318 Earth masses, whereas Mercury is the smallest, at 0.055 Earth masses. The planets of the Solar System can be divided into categories based on their composition: &#42; Terrestrials: Planets that are similar to Earth, with bodies largely composed of rock: Mercury, Venus, Earth and Mars. At 0.055 Earth masses, Mercury is the smallest terrestrial planet (and smallest planet) in the Solar System. Earth is the largest terrestrial planet. &#42; Giant planets (Jovians): Massive planets significantly more massive than the terrestrials: Jupiter, Saturn, Uranus, Neptune. &#42;&#42; Gas giants, Jupiter and Saturn, are giant planets primarily composed of hydrogen and helium and are the most massive planets in the Solar System. Jupiter, at 318 Earth masses, is the largest planet in the Solar System, and Saturn is one third as massive, at 95 Earth masses. &#42;&#42; Ice giants, Uranus and Neptune, are primarily composed of low-boiling-point materials such as water, methane, and ammonia, with thick atmospheres of hydrogen and
+তৎকালীন নির্মাণ খরচ অনুমান করা কঠিন ও কিছু সমস্যার কারণে তাজমহল নির্মাণে কত খরচ হয়েছিল তার হিসাবে কিছুটা হেরফের দেখা যায়। তাজমহল নির্মাণে তৎকালীন আনুমানিক ৩২ মিলিয়ন রুপি খরচ হয়েছিল বলে ধারণা করা হয়। কিন্তু শ্রমিকের খরচ, নির্মাণে যে সময় লেগেছে এবং ভিন্ন অর্থনৈতিক যুগের কারণে এর মূল্য অনেক, একে অমূল্য বলা হয়। | powered rope and bucket mechanism, into a large storage tank and raised to a large distribution tank. It was passed into three subsidiary tanks, from which it was piped to the complex. The plinth and tomb took roughly 12 years to complete. The remaining parts of the complex took an additional 10 years and were completed in order of minarets, mosque and jawab, and gateway. Since the complex was built in stages, discrepancies exist in completion dates due to differing opinions on &quot;completion&quot;. Construction of the mausoleum itself was essentially completed by 1643 while work continued on the outlying buildings. Estimates of the cost of construction vary due to difficulties in estimating costs across time. The total cost has been estimated to be about 32 million Indian rupees, which is around 52.8 billion Indian rupees ($827 million US) based on 2015 values. Later days Abdul Hamid Lahauri in his book Badshahnama refers to Taj Mahal as rauza-i munawwara, meaning the illumined or illustrious tomb. Soon after the Taj Mahal&#x27;s completion, Shah Jahan was deposed by his son Aurangzeb
 
-### test_query8 · negative_test_query8_00002 · PARTIAL
+### test_query461 · negative_test_query461_00004 · PARTIAL
 
-Windows 185346 / 465857 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5275 passage 3
+Windows 190870 / 599440 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16899 passage 14
 
-Inner rocky planets and outer giants align
+Curzon restoration ending 1908, Cairo lamp and lawns
 
 Evaluation | Training
 ---|---
-গ্রহদেরকে প্রধানত দুই ভাগে ভাগ করা হয়: বৃহৎ স্বল্প ঘনত্বের গ্যাসীয় দানব এবং পাথুরে ভূসদৃশ গ্রহ। সৌরজগতে গ্রহের সংখ্যা আটটি। সূর্য থেকে বাইরের দিকে গেলে প্রথম চারটি গ্রহ হচ্ছে ভূসদৃশ, যথা, বুধ, শুক্র, পৃথিবী এবং মঙ্গল। এর পর চারটি গ্যাসীয় দানব: বৃহস্পতি, শনি, ইউরেনাস এবং নেপচুন। এর মধ্যে ছয়টি গ্রহেরই এক বা একাধিক উপগ্রহ রয়েছে। এর পাশাপাশি আইএইউ সংজ্ঞা অনুযায়ী রয়েছে ৬টি বামন গ্রহ, এছাড়া আরও অনেকগুলো বামন | planets. with the remainder being significantly smaller objects, such as dwarf planets and small Solar System bodies. Of the objects that orbit the Sun indirectly, the moons, two are larger than the smallest planet, Mercury.The two moons larger than Mercury are Ganymede which orbits Jupiter, and Titan which orbits Saturn. Although bigger than Mercury, each of those two moons has less than half the mass of Mercury. The Solar System formed 4.6 billion years ago from the gravitational collapse of a giant interstellar molecular cloud. The vast majority of the system&#x27;s mass is in the Sun, with most of the remaining mass contained in Jupiter. The four smaller inner planets, Mercury, Venus, Earth and Mars, are terrestrial planets, being primarily composed of rock and metal. The four outer planets are giant planets, being substantially more massive than the terrestrials. The two largest, Jupiter and Saturn, are gas giants, being composed mainly of hydrogen and helium; the two outermost planets, Uranus and Neptune, are ice giants, being composed mostly of substances with relatively high
+১৯ শতকের শেষ দিকে লর্ড কার্জন তাজমহল পুনর্নির্মাণের একটি বড় প্রকল্প হাতে নেন। প্রকল্পের কাজ ১৯০৮ সালে শেষ হয়। তিনি তাজমহলের ভিতরের মঞ্চে একটি বড় বাতি (যা কায়রো মসজিদে ঝুলানো একটি বাতির অনুকরণে তৈরি করার কথা ছিল কিন্তু তৎকালীন কারিগরেরা ঠিক হুবহু তৈরি করতে পারেনি ) বসিয়েছিলেন। তখনই বাগানের নকশা পরিবর্তন করে ইংরেজ পার্কের মত করে গড়া হয় যা এখনও রয়েছে। | at nearby Agra Fort. Upon Shah Jahan&#x27;s death, Aurangzeb buried him in the mausoleum next to his wife. In the 18th century, the Jat rulers of Bharatpur invaded Agra and attacked the Taj Mahal, the two chandeliers, one of agate and another of silver, which were hung over the main cenotaph, were taken away by them, along with the gold and silver screen. Kanbo, a Mughal historian, said the gold shield which covered the 15-foot high finial at the top of the main dome was also removed during the Jat despoliation. By the late 19th century, parts of the buildings had fallen into disrepair. During the time of the Indian rebellion of 1857, the Taj Mahal was defaced by British soldiers and government officials, who chiselled out precious stones and lapis lazuli from its walls. At the end of the 19th century, British viceroy Lord Curzon ordered a sweeping restoration project, which was completed in 1908. He also commissioned the large lamp in the interior chamber, modelled after one in a Cairo mosque. During this time the garden was remodelled with British-style lawns that are still in
 
-### test_query8 · negative_test_query8_00003 · PARTIAL
+### test_query461 · negative_test_query461_00004 · PARTIAL
 
-Windows 185349 / 404630 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2177 passage 0
+Windows 190870 / 599433 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16899 passage 10
 
-December 2011 Kepler Earth-size planets orbit Kepler-20
+British management reshaped the gardens into English lawns
 
 Evaluation | Training
 ---|---
-ে পারে। ২০১১ সালের ২০শে ডিসেম্বর কেপলার মহাকাশ দুরবিন প্রথম পৃথিবীর সমান আকারের বহির্গ্রহ, কেপলার ২০ই ও কেপলার ২০এফ আবিষ্কারের ঘোষণা দেয়। তারা কেপলার ২০ তারাটিকে কেন্দ্র করে আবর্তিত হচ্ছে। ২০১২ সালের একটি গবেষণায় বলা হয়েছে আকাশগঙ্গার প্রতিটি তারার চারপাশে গড়ে ১.৬টি করে গ্রহ থাকতে পারে, এছাড়া থাকতে পারে আরও অনেক নিঃসঙ্গ গ্রহ যারা কোন তারাকে আবর্তন করে না। ২০১৩ সালের জানুয়ারিতে হার্ভার্ড স্মিথসোনিয়ান | as giants about twice as large as Jupiter have been discovered, out of which more than 100 planets are the same size as Earth, nine of which are at the same relative distance from their star as Earth from the Sun, i.e. in the habitable zone. On December 20, 2011, the Kepler Space Telescope team reported the discovery of the first Earth-sized extrasolar planets, Kepler-20e and Kepler-20f, orbiting a Sun-like star, Kepler-20. A
+১৯ শতকের শেষ দিকে লর্ড কার্জন তাজমহল পুনর্নির্মাণের একটি বড় প্রকল্প হাতে নেন। প্রকল্পের কাজ ১৯০৮ সালে শেষ হয়। তিনি তাজমহলের ভিতরের মঞ্চে একটি বড় বাতি (যা কায়রো মসজিদে ঝুলানো একটি বাতির অনুকরণে তৈরি করার কথা ছিল কিন্তু তৎকালীন কারিগরেরা ঠিক হুবহু তৈরি করতে পারেনি ) বসিয়েছিলেন। তখনই বাগানের নকশা পরিবর্তন করে ইংরেজ পার্কের মত করে গড়া হয় যা এখনও রয়েছে। | e Mughal Empire declined, the Taj Mahal and its gardens also declined. By the end of the 19th century, the British Empire controlled more than three-fifths of India, and assumed management of the Taj Mahal. They changed the landscaping to their liking which more closely resembled the formal lawns of London. Outlying buildings The Taj Mahal complex is bordered on three sides by crenellated red sandstone walls; the side facing the river is open. Outside the walls are several additional mauso
 
-### test_query8 · negative_test_query8_00003 · PARTIAL
+### test_query461 · negative_test_query461_00005 · PARTIAL
 
-Windows 185349 / 471744 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5625 passage 15
+Windows 190871 / 599441 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16899 passage 14
 
-Kepler discoveries and 1.6 planets per star estimate
+1942 scaffolding disguised Taj against air attack
 
 Evaluation | Training
 ---|---
-ে পারে। ২০১১ সালের ২০শে ডিসেম্বর কেপলার মহাকাশ দুরবিন প্রথম পৃথিবীর সমান আকারের বহির্গ্রহ, কেপলার ২০ই ও কেপলার ২০এফ আবিষ্কারের ঘোষণা দেয়। তারা কেপলার ২০ তারাটিকে কেন্দ্র করে আবর্তিত হচ্ছে। ২০১২ সালের একটি গবেষণায় বলা হয়েছে আকাশগঙ্গার প্রতিটি তারার চারপাশে গড়ে ১.৬টি করে গ্রহ থাকতে পারে, এছাড়া থাকতে পারে আরও অনেক নিঃসঙ্গ গ্রহ যারা কোন তারাকে আবর্তন করে না। ২০১৩ সালের জানুয়ারিতে হার্ভার্ড স্মিথসোনিয়ান | gas giants comparable in mass to Jupiter or larger as they were more easily detected. The catalog of Kepler candidate planets consists mostly of planets the size of Neptune and smaller, down to smaller than Mercury. There are types of planets that do not exist in the Solar System: super-Earths and mini-Neptunes, which could be rocky like Earth or a mixture of volatiles and gas like Neptune—a radius of 1.75 times that of Earth is a possible dividing line between the two types of planet. There are hot Jupiters that orbit very close to their star and may evaporate to become chthonian planets, which are the leftover cores. Another possible type of planet is carbon planets, which form in systems with a higher proportion of carbon than in the Solar System. A 2012 study, analyzing gravitational microlensing data, estimates an average of at least 1.6 bound planets for every star in the Milky Way. On December 20, 2011, the Kepler Space Telescope team reported the discovery of the first Earth-size exoplanets, Kepler-20e and Kepler-20f, orbiting a Sun-like star, Kepler-20. Around 1 in
+বিংশ শতাব্দীতে তাজমহলের ভাল রক্ষণাবেক্ষণ হয়। ১৯৪২ সালে যখন জার্মান বিমান বাহিনী এবং পরে জাপানি বিমান বাহিনী দ্বারা আকাশপথে হামলা চালায় তৎকালীন সরকার তখন তাজমহল রক্ষার জন্য এর উপর একটি ভারা তৈরি করেছিল (ছবি দেখুন)। ১৯৬৫ এবং ১৯৭১ সালে পাকিস্তান-বাংলাদেশ যুদ্ধের সময় তাজমহলকে ভারা দিয়ে ঢেকে দেওয়া হয়েছিল যাতে বিমান চালকদের ভ্রম তৈরি করে। কারণ ভারত বাংলাদেশের মুক্তিযুদ্ধে বিশ্বব্যাপী অকুণ্ঠ সমর্থন | so commissioned the large lamp in the interior chamber, modelled after one in a Cairo mosque. During this time the garden was remodelled with British-style lawns that are still in place today. Threats In 1942, the government erected a scaffolding to disguise the building in anticipation of air attacks by the Japanese Air Force. During the India-Pakistan wars of 19
 
-### test_query8 · negative_test_query8_00004 · PARTIAL
+### test_query461 · negative_test_query461_00005 · PARTIAL
 
-Windows 185351 / 404650 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2177 passage 10
+Windows 190871 / 599442 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16899 passage 15
 
-Western naming derives from Roman Greek Mesopotamian traditions
+Scaffolding in 1942 and 1965–1971 to mislead pilots
 
 Evaluation | Training
 ---|---
-পশ্চিমা বিশ্বে নিকট-মহাবিশ্বের পরিমণ্ডলে তথা সৌর জগতে অবস্থিত এই গ্রহগুলোর নামকরণ করা হয়েছে গ্রিকো-রোমান দেবতাদের নামে। গ্রহের এই নামগুলো গ্রিকরাই রেখেছিল। অবশ্য দেবতাদের নামে গ্রহের নামকরণের সূচনা করেছিল প্রাচীন পশ্চিমের সুমেরীয় সভ্যতার মানুষেরা, প্রায় ৩০০০ খ্রিস্টপূর্বাব্দে বর্তমানে ইরাকে এই সভ্যতার উৎপত্তি ঘটেছিল। পরবর্তীতে মেসোপটেমিয়া সভ্যতায় এই নামগুলো গৃহীত হয়েছিল যদিও নামগুলোকে তারা | be planets, based on a purely geophysical definition of planet. Mythology and naming The names for the planets in the Western world are derived from the naming practices of the Romans, which ultimately derive from those of the Greeks and the Babylonians. In ancient Greece, the two great luminaries the Sun and the Moon were called Helios and Selene; the farthest planet (Saturn) was called Phainon, the shiner; followed by Phaethon (Jupiter), &quot;bright&quot;; the red planet (Mars) was known as Py
+বিংশ শতাব্দীতে তাজমহলের ভাল রক্ষণাবেক্ষণ হয়। ১৯৪২ সালে যখন জার্মান বিমান বাহিনী এবং পরে জাপানি বিমান বাহিনী দ্বারা আকাশপথে হামলা চালায় তৎকালীন সরকার তখন তাজমহল রক্ষার জন্য এর উপর একটি ভারা তৈরি করেছিল (ছবি দেখুন)। ১৯৬৫ এবং ১৯৭১ সালে পাকিস্তান-বাংলাদেশ যুদ্ধের সময় তাজমহলকে ভারা দিয়ে ঢেকে দেওয়া হয়েছিল যাতে বিমান চালকদের ভ্রম তৈরি করে। কারণ ভারত বাংলাদেশের মুক্তিযুদ্ধে বিশ্বব্যাপী অকুণ্ঠ সমর্থন | style lawns that are still in place today. Threats In 1942, the government erected a scaffolding to disguise the building in anticipation of air attacks by the Japanese Air Force. During the India-Pakistan wars of 1965 and 1971, scaffoldings were again erected to mislead bomber pilots. More recent threats have come from environmental pollution on the banks of Yamuna River including acid rain due to the Mathura Oil Refinery, which was opposed by Supreme Court of India directives. The pollution has been turning the Taj Mahal yellow. To help control the pollution, the Indian government has set up the Taj Trapezium Zone (TTZ), a area around the monument where strict emissions standards are in place. Concerns for the tomb&#x27;s structural integrity have recently been raised because of a decline in the groundwater level in the Yamuna river basin which is falling at a rate of around 5 feet a year. In 2010, cracks appeared in parts of the tomb, and the minarets which surround the monument were showing signs of tilting, as the wooden foundation of the tomb may be rotting due to lack
 
-### test_query8 · negative_test_query8_00004 · PARTIAL
+### test_query461 · negative_test_query461_00007 · PARTIAL
 
-Windows 185353 / 581679 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15634 passage 2
+Windows 190874 / 386499 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 155 passage 5
 
-Nergal associated with Ares despite distinct divine roles
+Taj tourism and southern Taj Ganji inns and markets
 
 Evaluation | Training
 ---|---
-লোর ব্যবহার শুরু হয়। গ্রিকরা ব্যাবিলনীয় নামের তালিকায় অনেকগুলো নামের পরিবর্তে তাদের নিজেদের দেবতাদের নাম যোগ করে দিয়েছিল। অবশ্য নামের এই অনুবাদে অনেক সন্দেহ রয়ে যায়: যেমন, ব্যাবিলনিয়ার মতে একটি জ্যোতিষ্কের নাম ছিল তাদের যুদ্ধ দেবতা নেরগুল-এর নাম অনুসারে, গ্রিকরা এই জ্যোতিষ্কের নাম রাখে তাদের যুদ্ধ দেবতা এরেসের নামে। কিন্তু এরিস এবং নেরগুলের মধ্যে অনেক পার্থক্য রয়েছে; এরিস শুধু যুদ্ধ দেবতা ছিল, কিনবতু | after their goddess of love, Ishtar; Pyroeis after their god of war, Nergal, Stilbon after their god of wisdom Nabu, and Phaethon after their chief god, Marduk. There are too many concordances between Greek and Babylonian naming conventions for them to have arisen separately. The translation was not perfect. For instance, the Babylonian Nergal was a god of war, and thus the Greeks identified him with Ares. Unlike Ares, Nergal was also god of pestilence and the underworld. Today, most people in the western world know the planets by names derived from the Olympian pantheon of gods. Although modern Greeks still use their ancient names for the planets, other European languages, because of the influence of the Roman Empire and, later, the Catholic Church, use the Roman (Latin) names rather than the Greek ones. The Romans, who, like the Greeks, were Indo-Europeans, shared with them a common pantheon under different names but lacked the rich narrative traditions that Greek poetic culture had given their gods. During the later period of the Roman Republic, Roman writers borrowed much of
+নির্মাণের পর থেকেই তাজমহল বহু পর্যটককে আকর্ষিত করেছে। এমনকি তাজমহলের দক্ষিণ পাশে ছোট শহর তাজ গঞ্জি বা মুমতাজাবাদ আসলে গড়ে তোলা হয়েছিল পর্যটকদের জন্য সরাইখানা ও বাজার তৈরির উদ্দেশ্যে যাতে পর্যটক এবং কারিগরদের চাহিদা পূরণ হয়। | The Taj Mahal attracts a large number of tourists. UNESCO documented more than 2 million visitors in 2001, which had increased to about 7–8 million in 2014. A two-tier pricing system is in place, with a significantly lower entrance fee for Indian citizens and a more expensive one for foreigners. In 2018, the fee for Indian citizens was 50 INR, for foreign tourists 1,100 INR. Most tourists visit in the cooler months of October, November and February. Polluting traffic is not allowed near the complex and tourists must either walk from parking lots or catch an electric bus. The Khawasspuras (northern courtyards) are currently being restored for use as a new visitor centre.The small town to the south of the Taj, known as Taj Ganji or Mumtazabad, was initially constructed with caravanserais, bazaars and markets to serve the needs of visitors and workers. Lists of recommended travel destinations often feature the Taj Mahal, which also appears in several listings of seven wonders of the modern world, including the recently announced New Seven Wonders of the World, a recent poll with 100
 
-### test_query8 · negative_test_query8_00004 · PARTIAL
+### test_query461 · negative_test_query461_00007 · PARTIAL
 
-Windows 185352 / 577948 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15371 passage 6
+Windows 190874 / 599436 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16899 passage 12
 
-Greek zodiac inherited Babylonian astronomical concepts
+Mumtazabad built south of Taj for tourists and workers
 
 Evaluation | Training
 ---|---
-েসোপটেমিয়া সভ্যতায় এই নামগুলো গৃহীত হয়েছিল যদিও নামগুলোকে তারা উচ্চারণের সুবিধার্থে নিজেদের মত করে নিয়েছিল। উদাহরণস্বরুপ: ব্যাবিলনীয়দের নামকরণ পদ্ধতির উল্লেখ করা যায়। গ্রিকরা তাদের জ্যোতির্বিজ্ঞান এবং রাশিচক্রের মূল নামকরণগুলো এই ব্যাবিলনীয়দের কাছ থেকেই ধার করেছিল। খ্রিস্টপূর্ব ৬০০ অব্দে গ্রিসে ব্যাবিলনিয়ার তত্ত্ব ও নামগুলোর ব্যবহার শুরু হয়। গ্রিকরা ব্যাবিলনীয় নামের তালিকায় অনেকগুলো | The zodiac was in use by the Roman era, based on concepts inherited by Hellenistic astronomy from Babylonian astronomy of the Chaldean period (mid-1st millennium BC), which, in turn, derived from
+নির্মাণের পর থেকেই তাজমহল বহু পর্যটককে আকর্ষিত করেছে। এমনকি তাজমহলের দক্ষিণ পাশে ছোট শহর তাজ গঞ্জি বা মুমতাজাবাদ আসলে গড়ে তোলা হয়েছিল পর্যটকদের জন্য সরাইখানা ও বাজার তৈরির উদ্দেশ্যে যাতে পর্যটক এবং কারিগরদের চাহিদা পূরণ হয়। | are designed to tilt slightly outwards, to prevent them crashing on top of the tomb in the event of an earthquake. In 2011, it was reported that some predictions indicated that the tomb could collapse within 5 years. Tourism The Taj Mahal attracts a large number of tourists. UNESCO documented more than 2 million visitors in 2001, which had increased to about 7–8 million in 2014. A two-tier pricing system is in place, with a significantly lower entrance fee for Indian citizens and a more expensive one for foreigners. Most tourists visit in the cooler months of October, November and February. Polluting traffic is not allowed near the complex and tourists must either walk from parking lots or catch an electric bus. The Khawasspuras (northern courtyards) are currently being restored for use as a new visitor center. The small town to the south of the Taj, known as Taj Ganji or Mumtazabad, was originally constructed with caravanserais, bazaars and markets to serve the needs of visitors and workmen. Lists of recommended travel destinations often feature the Taj Mahal, which
 
-### test_query8 · negative_test_query8_00004 · PARTIAL
+### test_query462 · negative_test_query462_00006 · PARTIAL
 
-Windows 185353 / 404651 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2177 passage 11
+Windows 190885 / 465976 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5283 passage 5
 
-Greek planetary god names borrowed; Nergal corresponds Ares
+November 18 mutineers of 34th freed Chittagong prisoners
 
 Evaluation | Training
 ---|---
-লোর ব্যবহার শুরু হয়। গ্রিকরা ব্যাবিলনীয় নামের তালিকায় অনেকগুলো নামের পরিবর্তে তাদের নিজেদের দেবতাদের নাম যোগ করে দিয়েছিল। অবশ্য নামের এই অনুবাদে অনেক সন্দেহ রয়ে যায়: যেমন, ব্যাবিলনিয়ার মতে একটি জ্যোতিষ্কের নাম ছিল তাদের যুদ্ধ দেবতা নেরগুল-এর নাম অনুসারে, গ্রিকরা এই জ্যোতিষ্কের নাম রাখে তাদের যুদ্ধ দেবতা এরেসের নামে। কিন্তু এরিস এবং নেরগুলের মধ্যে অনেক পার্থক্য রয়েছে; এরিস শুধু যুদ্ধ দেবতা ছিল, কিনবতু | were called Helios and Selene; the farthest planet (Saturn) was called Phainon, the shiner; followed by Phaethon (Jupiter), &quot;bright&quot;; the red planet (Mars) was known as Pyroeis, the &quot;fiery&quot;; the brightest (Venus) was known as Phosphoros, the light bringer; and the fleeting final planet (Mercury) was called Stilbon, the gleamer. The Greeks also made each planet sacred to one among their pantheon of gods, the Olympians: Helios and Selene were the names of both planets and gods; Phainon was sacred to Cronus, the Titan who fathered the Olympians; Phaethon was sacred to Zeus, Cronus&#x27;s son who deposed him as king; Pyroeis was given to Ares, son of Zeus and god of war; Phosphoros was ruled by Aphrodite, the goddess of love; and Hermes, messenger of the gods and god of learning and wit, ruled over Stilbon. The Greek practice of grafting of their gods&#x27; names onto the planets was almost certainly borrowed from the Babylonians. The Babylonians named Phosphoros after their goddess of love, Ishtar; Pyroeis after their god of war, Nergal, Stilbon after their god of wisdom Nabu, and Phaethon
+১৮৫৭ সালের সিপাহি বিপ্লবের সময় পুরো ভারতবর্ষের বিদ্রোহের ঢেউ চট্টগ্রামেও ছড়িয়ে পড়ে। ৩৪তম বেঙ্গল পদাতিক রেজিমেন্টের ২য়, ৩য় ও ৪র্থ কোম্পানীগুলি তখন চট্টগ্রামে মোতায়েন ছিল। ১৮ নভেম্বর রাতে উল্লিখিত তিনটি কোম্পানী হাবিলদার রজব আলীর নেতৃত্বে বিদ্রোহী হয়ে ওঠে। তারা ব্রিটিশ জেলখানায় আক্রমণ করে সকল বন্দীকে মুক্ত করে। সিপাহী জামাল খান ছিলেন রজব আলীর অন্যতম সহযোগী। সিপাহিরা ৩টি সরকারি হাতি, গোলাবারুদ ও | Bengal and Tripura In September 1857, sepoys took control of the treasury in Chittagong. The treasury remained under rebel control for several days. Further mutinies on 18 November saw the 2nd, 3rd and 4th companies of the 34th Bengal Infantry Regiment storming the Chittagong Jail and releasing all prisoners. The mutineers were eventually suppressed by the Gurkha regiments. The mutiny also spread to Dacca, the former Mughal capital of Bengal. Residents in the city&#x27;s Lalbagh area were kept awake at night by the rebellion. Sepoys joined hands with the common populace in Jalpaiguri to take control of the city&#x27;s cantonment. In January 1858, many sepoys received shelter from the royal family of the princely state of Hill Tippera. The interior areas of Bengal proper were already experiencing growing resistance to Company rule due to the Muslim Faraizi movement. British Empire The authorities in British colonies with an Indian population, sepoy or civilian, took measures to secure themselves against copycat uprisings. In the Straits Settlements, and Trinidad the annual Hosay
 
-### test_query800 · negative_test_query800_00000 · PARTIAL
+### test_query463 · negative_test_query463_00004 · PARTIAL
 
-Windows 195005 / 1534495 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 11055 passage 15
+Windows 190901 / 613233 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17945 passage 1
 
-Byzantine world era began September first in 5509 BCE
+Japan&#x27;s 1.2 million paved kilometers and intercity tollways
 
 Evaluation | Training
 ---|---
-পূর্ব রোমক সাম্রাজ্যে বাইজেন্টাইন বর্ষপঞ্জী ব্যবহৃত হত এবং বিভিন্ন সনাতনী খ্রিস্টান দেশ ও পূর্ব সনাতনী মণ্ডলীগুলো বাইবেলের সপ্ততি উৎস ভিত্তিক ছিলো। এই বর্ষপঞ্জীর সাথে জুলীয় বর্ষপঞ্জীর সাদৃশ্য রয়েছে শুধু পার্থক্য পঞ্জিকা যুগে যা জুলীয় বর্ষপঞ্জীতে ১ সেপ্টেম্বর ৫৫০৯ খ্রিস্টপূর্বে শুরু হয়েছে। সেই হিসেবে ২০২১ সালে সৃষ্টির ৭৫৩০ তম বছর চলছে। | He introduced a world era calculation, which reckoned 5,904 years from Adam (in Greek &quot;από κτίσεως κόσμου&quot;, &quot;apo ktiseos kosmou&quot; or &quot;έτος κόσμου&quot;, &quot;aetos kosmou&quot;, that is &#x27;since world&#x27;s creation&#x27; or &quot;Anno Mundi&quot;) to the year 412 CE, about which time he lived. This era is usually termed the Antiochian, sometimes the Alexandrian era. Its new year was also transferred to September 1, in which case the eight latter months of its year 5493 are the eight former months of the year one of our chronology. More important than this is the Byzantine World Era, which long served as the standard of computation in the Eastern Empire, in Russia, among the Albanians, Servians, and Modern Greeks. It counts sixteen years in excess of the Antiochian era, though likewise beginning the year with September 1; its year 5509 began with September 1 of the year one before Christ. This era was in use in Russia until 1700; whence it originated appears not to be known. By the 10th century, this dating system (its beginning fixed at 5509 BCE) became standard in the Byzantine Empire and
+জাপানের পরিবহন ব্যবস্থা অত্যাধুনিক এবং পরিবহন অবকাঠামো ব্যয়বহুল। জাপানে সড়ক নির্মাণে প্রচুর অর্থ ব্যয় করা হয়। সমগ্র দেশব্যাপী বিস্তৃত ১.২ মিলিয়ন কিলোমিটারের পাকারাস্তা জাপানের প্রধান পরিবহন ব্যবস্থা। জাপানে বামহাতি ট্রাফিক পদ্ধতি প্রচলিত। বড় শহরে যাতায়াতের জন্য নির্মিত সড়কসমূহ ব্যবহারের জন্য সাধারণত টোল নেয়া হয়। | sify its sources and maintain high levels of energy efficiency. Transport Japan&#x27;s road spending has been extensive. Its 1.2 million kilometers of paved road are the main means of transportation. A single network of high-speed, divided, limited-access toll roads connects major cities and is operated by toll-collecting enterprises. New and used cars are inexpensive; car ownership fees and fuel levies are used to promote energy efficiency. However, at just 50 percent of
 
-### test_query800 · negative_test_query800_00000 · PARTIAL
+### test_query463 · negative_test_query463_00006 · PARTIAL
 
-Windows 195005 / 1534496 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 11055 passage 15
+Windows 190904 / 458206 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4824 passage 10
 
-Byzantine and Orthodox era epoch 5509 BCE
+Narita, Kansai, Chubu airports and Nagoya largest port
 
 Evaluation | Training
 ---|---
-পূর্ব রোমক সাম্রাজ্যে বাইজেন্টাইন বর্ষপঞ্জী ব্যবহৃত হত এবং বিভিন্ন সনাতনী খ্রিস্টান দেশ ও পূর্ব সনাতনী মণ্ডলীগুলো বাইবেলের সপ্ততি উৎস ভিত্তিক ছিলো। এই বর্ষপঞ্জীর সাথে জুলীয় বর্ষপঞ্জীর সাদৃশ্য রয়েছে শুধু পার্থক্য পঞ্জিকা যুগে যা জুলীয় বর্ষপঞ্জীতে ১ সেপ্টেম্বর ৫৫০৯ খ্রিস্টপূর্বে শুরু হয়েছে। সেই হিসেবে ২০২১ সালে সৃষ্টির ৭৫৩০ তম বছর চলছে। | sia until 1700; whence it originated appears not to be known. By the 10th century, this dating system (its beginning fixed at 5509 BCE) became standard in the Byzantine Empire and thereby, the Orthodox countries of Eastern Europe. But as such Anno Mundi time systems became very popular, they created a huge problem: end-of-world fever, caused by a threatening Seventh Day that equated to the end of the 6000-year period and corresponded to a date 500 years after Christ&#x27;s birth year. So many Chiliasm, or Millenarianism, emphasizing religious movements arose at that period. In 1492, Sir Thomas Browne suppo
+জাপানে ১৭৩টি বিমানবন্দর রয়েছে। সবচেয়ে বড় অভ্যন্তরীণ বিমানবন্দর হল হানেদা বিমানবন্দর, এটি এশিয়ার সবচেয়ে ব্যস্ততম বিমানবন্দর। জাপানের সবচেয়ে বড় আন্তর্জাতিক বিমানবন্দর হল নারিতা আন্তর্জাতিক বিমানবন্দর। অন্যান্য বড় বিমানবন্দরের মধ্যে রয়েছে কানসাই আন্তর্জাতিক বিমানবন্দর, শুবু সেন্ট্রেয়ার আন্তর্জাতিক বিমানবন্দর। জাপানের সবচেয়ে বড় সমুদ্র বন্দর হল নাগোয়া বন্দর। | are Narita International Airport, Kansai International Airport and Chūbu Centrair International Airport. Nagoya Port is the country&#x27;s largest and busiest port, accounting for 10 percent of Japan&#x27;s trade value. Demographics Japan&#x27;s population is estimated at around 127 million, with 80% of the population living on Honshū. Japanese society is linguistically and culturally homogeneous, composed of 98.5% ethnic Japanese, with small populations of foreign workers. Zainichi Koreans, Chinese, Filipinos, Brazilians mostly of Japanese descent,
 
-### test_query800 · negative_test_query800_00006 · PARTIAL
+### test_query463 · negative_test_query463_00007 · PARTIAL
 
-Windows 195017 / 487952 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 5451 passage 5
+Windows 190905 / 805243 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 158 passage 1
 
-Early Latin translations used Greek Septuagint source
+Roughly 127 million, tenth-ranked and largely ethnic Japanese
 
 Evaluation | Training
 ---|---
-সপ্ততি ছিলো প্রথমদিককার খ্রিস্টানদের নিকট সহজলভ্য পুরাতন নিয়মের অ-হিব্রু সংস্করণ। অনেক গ্রিকভাষী রূপান্তরিত খ্রিস্টান পূর্ব রোমক সাম্রাজ্যের ভাষায় অনূদিত হওয়ার জন্য সপ্ততিকে গ্রহণ করে। পরবর্তীতে সপ্ততি লাতিন ভাষায় অনূদিত হয় যার নাম ছিলো ভালগেট, এটি খ্রিস্টীয় দৃষ্টিকোণের দিক থেকে হিব্রু ও গ্রিক পুস্তকের সমন্বিত আরেকটি অনুবাদ যা পরবর্তীতে সন্ত জেরোম দ্বারা ৪০৫ খ্রিস্টাব্দে পশ্চিমে প্রতিস্থাপিত হয় | The earliest known translations into Latin consist of a number of piecework translations during the early Church period. Collectively, these versions are known as the Vetus Latina and closely follow the Greek Septuagint. The Septuagint was the usual source for these anonymous translators, and they reproduce its variations from the Hebrew Masoretic Text. They were never rendered independently from the Hebrew or Greek; they vary widely in readability and quality, and contain many solecisms in idiom, some by the translators themselves, others from literally translating Greek language idioms into Latin.
+২০০৮ সালে জাপানের জনসংখ্যা ছিল ১২ কোটি ৭৭ লক্ষ, ফলে জাপান বিশ্বের ১০ম জনবহুল দেশ। ১৯শ শতকের শেষ দিকে এবং ২০শ শতকের শুরুর দিকে জাপানে জনসংখ্যার দ্রুত বৃদ্ধি ঘটে। তবে সম্প্রতি জন্মহারের পতন এবং বিদেশ থেকে নীট অভিবাসন মোটামুটি শূন্যের কোঠায় হওয়াতে অতি সম্প্রতি, ২০০৫ সাল থেকে, জাপানের জনসংখ্যা হ্রাস পেতে শুরু করেছে। জাপানের জনগণ জাতিগতভাবে একই রকম, এখানে জনসংখ্যার ঘনত্ব অত্যন্ত বেশি এবং গড় আয়ু ৮১ বছরের কিছু | he southernmost one. The population of 127 million is the world&#x27;s tenth largest. Japanese people make up 98.5% of Japan&#x27;s total population. About 9.1 million people live in Tokyo, the capital of Japan.
 
-### test_query801 · negative_test_query801_00005 · PARTIAL
+### test_query464 · negative_test_query464_00000 · PARTIAL
 
-Windows 195033 / 478662 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 379 passage 6
+Windows 190907 / 1098505 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 922 passage 6
 
-Abbasids launched 838 expedition against Byzantine Amorion
+Largest empire at nineteenth and early twentieth-century peak
 
 Evaluation | Training
 ---|---
-৮৩৮ সালে আল-মু&#x27;তাসিম আব্বাসীয় খিলাফতের চিরস্থায়ী শত্রু বাইজেন্টাইন সাম্রাজ্যের বিরুদ্ধে আমোরিয়াম ধ্বংস করে একটি বড় জয় অর্জন করেছিলেন। তবে তিনি এই সাফল্য অনুসরণ করেননি এবং যুদ্ধ সীমান্তে স্বাভাবিক অভিযান এবং পাল্টা অভিযানে ফিরে আসে। ৮৪২ সালে তার মৃত্যুর সময় আল-মু&#x27;তাসিম আরেকটি বড় আকারের আক্রমণের প্রস্তুতি নিচ্ছিলেন, কিন্তু কয়েক মাস পরে কেপ চেলিডোনিয়ার কাছে ঝড়ে কনস্টান্টিনোপল আক্রমণের জন্য তিনি যে | The Battle of Anzen or Dazimon was fought on 22 July 838 at Anzen or Dazimon (now Dazmana (Akçatarla), Turkey) between the Byzantine Empire and the forces of the Abbasid Caliphate. The Abbasids had launched a huge expedition with two separate armies in retaliation for the Byzantine emperor Theophilos&#x27;s successes the previous year, and aimed to sack Amorion, one of Byzantium&#x27;s largest cities. Theophilos with his army confronted the smaller Muslim army, under the Iranian vassal prince Afshin, at Dazimon.
+বিংশ শতাব্দীর শুরুতে বিশ্বের এক চতুর্থাংশ এলাকা ও জনগণ কোনও না কোনও ভাবে ব্রিটিশদের নিয়ন্ত্রণে ছিল; ব্রিটিশ সাম্রাজ্য ছিল বিশ্বের ইতিহাসের বৃহত্তম সাম্রাজ্য। | The British Empire comprised the dominions, colonies, protectorates, mandates, and other territories ruled or administered by the United Kingdom and its predecessor states. It began with the overseas possessions and trading posts established by England in the late 16th and early 17th centuries. At its height in the 19th and early 20th century, it was the largest empire in history and, for a century, was the foremost global power. By 1913, the British Empire held sway over 412 million people, of the world population at the time, and by 1920, it covered , of the Earth&#x27;s total land area. As a result, its constitutional, legal, linguistic, and cultural legacy is widespread. At the peak of its power, it was described as &quot;the empire on which the sun never sets&quot;, as the sun was always shining on at least one of its territories.
 
-### test_query805 · negative_test_query805_00000 · SAME
+### test_query464 · negative_test_query464_00000 · PARTIAL
 
-Windows 195077 / 1514226 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 8042 passage 10
+Windows 190907 / 385704 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 75 passage 9
 
-Diabetes insipidus symptoms, twenty liters and complications
+Largest historical empire covered quarter of land and population
 
 Evaluation | Training
 ---|---
-ডায়াবেটিস ইনসিপিডাস () রোগে প্রচুর পরিমাণ প্রস্রাব হয় এবং অত্যধিক তৃষ্ণা পায়। বাংলায় এটি উদকমেহ বা মূত্রমেহ নামে পরিচিত। এই রোগে দৈনিক ২০ লিটার পর্যন্ত প্রস্রাব হতে পারে।তরলের পরিমাণ কমিয়েও প্রস্রাবের ঘনত্বে তেমন প্রভাব পড়ে না। জটিলতার মধ্যে অন্যতম হলো পানিশূন্যতা ও খিঁচুনি | Diabetes insipidus (DI), alternately called arginine vasopressin deficiency (AVP-D) or arginine vasopressin resistance (AVP-R), is a condition characterized by large amounts of dilute urine and increased thirst. The amount of urine produced can be nearly 20 liters per day. Reduction of fluid has little effect on the concentration of the urine. Complications may include dehydration or seizures.
+বিংশ শতাব্দীর শুরুতে বিশ্বের এক চতুর্থাংশ এলাকা ও জনগণ কোনও না কোনও ভাবে ব্রিটিশদের নিয়ন্ত্রণে ছিল; ব্রিটিশ সাম্রাজ্য ছিল বিশ্বের ইতিহাসের বৃহত্তম সাম্রাজ্য। | The British Empire, consolidated during the period of British maritime hegemony in the 19th century, became the largest empire in history by virtue of the improved transportation technologies of the time. At its height, the British Empire covered a quarter of the Earth&#x27;s land area and comprised a quarter of its population. During the New Imperialism, Italy and Germany also built their colonial empires in Africa.
 
-### test_query805 · negative_test_query805_00001 · PARTIAL
+### test_query464 · negative_test_query464_00000 · PARTIAL
 
-Windows 195080 / 967639 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 2538 passage 8
+Windows 190907 / 477843 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14 passage 10
 
-Shared polyuria, distinct mellitus and insipidus mechanisms
+Largest British empire covered nearly quarter of land
 
 Evaluation | Training
 ---|---
-হয়। উদকমেহ বা ডায়াবেটিস ইনসিপিডাসের সাথে বহুমূত্র বা ডায়াবেটিস মেলাইটাসের কোনো সম্পর্ক নেই এবং দুটি রোগের কারণ ও রোগপদ্ধতিও ভিন্ন যদিও উভয় রোগেই প্রচুর পরিমাণ প্রস্রাব হয়। | sexta-feira, 3 de julho de 2009 Este foi o primeiro painel apresentado. Como todos os temas abordados no painel ja foram abordados em posts anteriores, e o painel é auto-explicativo, farei apenas algumas considerações sobre ele: A definição de diabetes que aparece é a do Diabetes Mellitus, mas nós sabemos que diabetes é um nome genérico dado a qualquer problema que tenha como sintoma poliúria (muita urina), e isso vem da origem da palavra diabetes que significa &quot;sifão&quot;. A principal divisão no diabetes é entre Mellitus (problemas relacionados à insulina) e Insupidus (problemas relacionados ao excesso de urina, mas não à insulina e hiperglicemia, problemas geralmente na hipófise ou no ADH). Todos os outros tipos que aparecem no painel são variações do Diabetes Mellitus (grande maior parte dos casos de diabetes). Apesar de meu aparente nervosismo em apresentar um painel de extrema importância, fiquei feliz por ter passado ao menos um pouco mais de informação sobre um problema que, com o estilo de vida atual, vem sendo a cada dia mais comum. No meu painel, abordei
+বিংশ শতাব্দীর শুরুতে বিশ্বের এক চতুর্থাংশ এলাকা ও জনগণ কোনও না কোনও ভাবে ব্রিটিশদের নিয়ন্ত্রণে ছিল; ব্রিটিশ সাম্রাজ্য ছিল বিশ্বের ইতিহাসের বৃহত্তম সাম্রাজ্য। | The British Empire comprised the dominions, colonies, protectorates, mandates and other territories ruled or administered by the United Kingdom. It originated with the overseas possessions and trading posts established by England between the late 16th and early 18th centuries. At its height, it was the largest empire in history and, for over a century, was the foremost global power. By 1922 the British Empire held sway over about 458 million people, one-fifth of the world&#x27;s population at the time, and covered more than 13,000,000 sq mi (33,670,000 km2), almost a quarter of the Earth&#x27;s total land area. As a result, its political, legal, linguistic and cultural legacy is widespread. At the peak of its power, the phrase &quot;the empire on which the sun never sets&quot; was often used to describe the British Empire, because its expanse around the globe meant that the sun was always shining on at least one of its territories.
 
-### test_query805 · negative_test_query805_00002 · DIFFERENT
+### test_query464 · negative_test_query464_00000 · PARTIAL
 
-Windows 195081 / 1301811 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 7968 passage 11
+Windows 190907 / 813249 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 1516 passage 6
 
-Rehydration for vomiting versus diabetes insipidus
+Largest historical empire, twenty-three percent people and twenty-four land
 
 Evaluation | Training
 ---|---
-এর চিকিৎসা পদ্ধতি হলো প্রচুর পরিমাণ পানি পান করা যেন পানিশূন্যতা না হয়। অন্যান্য চিকিৎসা নির্ভর করে রোগের ধরনের ওপর। | stawą przywrócenia równowagi w organizmie jest wyrównanie gospodarki wodno-elektrolitowej, czyli odpowiednie nawodnienie organizmu. W niektórych, ostrych bądź przewlekłych przypadkach konieczne będzie uzupełnienie płynów drogą dożylną. Kolejnym etapem leczenia są badania diagnostyczne i podjęcie próby usunięcia przyczyny. Nierzadko, aby usunąć objawy, należy wdrożyć farmakoterapię opartą na lekach przeciwwymiotnych. Co pomaga na wymiotowanie? Domowe sposoby
+বিংশ শতাব্দীর শুরুতে বিশ্বের এক চতুর্থাংশ এলাকা ও জনগণ কোনও না কোনও ভাবে ব্রিটিশদের নিয়ন্ত্রণে ছিল; ব্রিটিশ সাম্রাজ্য ছিল বিশ্বের ইতিহাসের বৃহত্তম সাম্রাজ্য। | The British Empire comprised the dominions, colonies, protectorates, mandates and other territories ruled or administered by the United Kingdom and its predecessor states. It originated with the overseas possessions and trading posts established by England between the late 16th and early 18th centuries. At its height, it was the largest empire in history and, for over a century, was the foremost global power. By 1913, the British Empire held sway over 412 million people, 7001230000000000000 ♠ 23% of the world population at the time, and by 1920, it covered 35,500,000 km (13,700,000 sq mi), 7001240000000000000 ♠ 24% of the Earth&#x27;s total land area. As a result, its political, legal, linguistic and cultural legacy is widespread. At the peak of its power, the phrase ``the empire on which the sun never sets &#x27;&#x27;was often used to describe the British Empire, because its expanse around the globe meant that the sun was always shining on at least one of its territories.
 
-### test_query805 · negative_test_query805_00004 · PARTIAL
+### test_query464 · negative_test_query464_00000 · PARTIAL
 
-Windows 195084 / 1490766 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4911 passage 1
+Windows 190907 / 441854 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 3926 passage 4
 
-Psychiatric excessive drinking can cause water intoxication
+Largest empire, early twentieth-century land and population figures
 
 Evaluation | Training
 ---|---
-হাইপোথ্যালামাসে অবস্থিত তৃষ্ণাকেন্দ্রের ত্রুটির ফলে, অথবা মানসিক সমস্যার কারণে প্রচুর পানি পান করার ফলে ডিপসোজেনিক ডায়াবেটিস ইনসিপিডাস হয়। ডেসমোপ্রেসিন দিয়ে চিকিৎসায় জল বিষণ হতে পারে। | Psychogenic polydipsia is an excessive water intake seen in some patients with mental illnesses such as schizophrenia, or with developmental disabilities. It should be taken very seriously, as the amount of water ingested exceeds the amount that can be excreted by the kidneys, and can on rare occasions be life-threatening as the body&#x27;s serum sodium level is diluted to an extent that seizures and cardiac arrest can occur.
+বিংশ শতাব্দীর শুরুতে বিশ্বের এক চতুর্থাংশ এলাকা ও জনগণ কোনও না কোনও ভাবে ব্রিটিশদের নিয়ন্ত্রণে ছিল; ব্রিটিশ সাম্রাজ্য ছিল বিশ্বের ইতিহাসের বৃহত্তম সাম্রাজ্য। | The British Empire comprised the dominions, colonies, protectorates, mandates and other territories ruled or administered by the United Kingdom and its predecessor states. It originated with the overseas possessions and trading posts established by England between the late 16th and early 18th centuries. At its height, it was the largest empire in history and, for over a century, was the foremost global power. By 1913, the British Empire held sway over 412 million people, % of the world population at the time, and by 1920, it covered 35500000 km2 , % of the Earth&#x27;s total land area. As a result, its political, legal, linguistic and cultural legacy is widespread. At the peak of its power, the phrase &quot;the empire on which the sun never sets&quot; was often used to describe the British Empire, because its expanse around the globe meant that the sun was always shining on at least one of its territories.
 
-### test_query806 · negative_test_query806_00000 · PARTIAL
+### test_query464 · negative_test_query464_00002 · PARTIAL
 
-Windows 195089 / 554906 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13808 passage 4
+Windows 190910 / 852631 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 366 passage 0
 
-Anisogamy fuses gametes with differing morphology and size
+Former British colonies retain English common law
 
 Evaluation | Training
 ---|---
-অ্যানিসোগ্যামি হল যৌন প্রজননের একটি রূপ যা দুটি গ্যামেটের মিলন বা ফিউশন জড়িত, যা আকার এবং/অথবা আকারে আলাদা। ছোট গ্যামেটটিকে পুরুষ (একটি শুক্রাণু কোষ ) হিসাবে বিবেচনা করা হয়, যেখানে বৃহত্তর গ্যামেটকে মহিলা হিসাবে গণ্য করা হয় (সাধারণত একটি ডিম কোষ, যদি গতিশীল না হয় )। | cota varies greatly. For example, members of Coelomycetaceae are simple, unwalled, and plasmodial in nature. Some species in Blastocladia are monocentric, like the chytrids, while others are polycentric. The most remarkable are those members, such as Allomyces that demonstrate determinant, differentiated growth. Reproduction/Life Cycle Sexual Reproduction As stated above, some members of Blastocladiomycota exhibit alternation of generations. Members of this phylum also exhibit a form of sexual reproduction known as anisogamy. Anisogamy is the fusion of two sexual gametes that differ in morphology, usually size. In Allomyces, the thallus (body) is attached by rhizoids, and has an erect trunk on which reproductive organs are formed at the end of branches. During the haploid phase, the thallus forms male and female gametangia that release flagellated gametes. Gametes attract one another using pheromones and eventually fuse to form a Zygote. The germinated zygote produces a diploid thallus with two types of sporangia: thin-walled zoosporangia and thick walled resting spores (or
+ানে এদের বেশিরভাগই স্বাধীন রাষ্ট্র হলেও এদের অনেকগুলিই ব্রিটিশ আইন, প্রতিষ্ঠান, এবং রীতিনীতি ধরে রেখেছে। | The common law -- so named because it was ``common &#x27;&#x27;to all the king&#x27;s courts across England -- originated in the practices of the courts of the English kings in the centuries following the Norman Conquest in 1066. The British Empire spread its legal system to its historical colonies, many of which retain the common law system today. These`` common law systems&#x27;&#x27; are legal systems that give great precedential weight to common law, and to the style of reasoning inherited from the English legal system.
 
-### test_query806 · negative_test_query806_00000 · PARTIAL
+### test_query464 · negative_test_query464_00004 · PARTIAL
 
-Windows 195089 / 799701 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 14349 passage 0
+Windows 190912 / 798585 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 14181 passage 8
 
-Large female egg and smaller male sperm fuse
+United Kingdom&#x27;s flag is the Union Jack
 
 Evaluation | Training
 ---|---
-অ্যানিসোগ্যামি হল যৌন প্রজননের একটি রূপ যা দুটি গ্যামেটের মিলন বা ফিউশন জড়িত, যা আকার এবং/অথবা আকারে আলাদা। ছোট গ্যামেটটিকে পুরুষ (একটি শুক্রাণু কোষ ) হিসাবে বিবেচনা করা হয়, যেখানে বৃহত্তর গ্যামেটকে মহিলা হিসাবে গণ্য করা হয় (সাধারণত একটি ডিম কোষ, যদি গতিশীল না হয় )। | Sexual reproduction is a form of reproduction where two morphologically distinct types of specialized reproductive cells called gametes fuse together, involving a female&#x27;s large ovum (or egg) and a male&#x27;s smaller sperm. Each gamete contains half the number of chromosomes of normal cells. They are created by a specialized type of cell division, which only occurs in eukaryotic cells, known as meiosis. The two gametes fuse during fertilization to produce DNA replication and the creation of a single-celled zygote which includes genetic material from both gametes. In a process called genetic recombination, genetic material (DNA) joins up so that homologous chromosome sequences are aligned with each other, and this is followed by exchange of genetic information. Two rounds of cell division then produce four daughter cells with half the number of chromosomes from each original parent cell, and the same number of chromosomes as both parents, though self-fertilization can occur. For instance, in human reproduction each human cell contains 46 chromosomes, 23 pairs, except gamete cells, which
+যুক্তরাজ্যের পতাকার নাম ইউনিয়ন জ্যাক।যুক্তরাজ্যে ওয়েস্টমিনিস্টার ঘরানার দিকক্ষীয় শাসন ব্যবস্থা চালু আছে। | The national flag of the United Kingdom is the Union Jack, also known as the Union Flag.
 
-### test_query808 · negative_test_query808_00003 · PARTIAL
+### test_query465 · negative_test_query465_00002 · PARTIAL
 
-Windows 195123 / 1557251 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 14490 passage 3
+Windows 190920 / 846375 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 9155 passage 8
 
-Dark antennae and body, white underside
+Google-backed Calico launched September 2013 targeting aging disease
 
 Evaluation | Training
 ---|---
-অ্যান্টেনা অথবা শুঙ্গ, মাথা, থোরাক্স (বক্ষস্থল) এবং অ্যাবডোমেন (উদরদেশ) এর উপরিপৃষ্ঠ কালচে অথবা কালচে-সিপিয়া বর্ণের। বক্ষস্থল এবং উদরের পাশের দিকে ধূসর বর্ণের অনুদৈর্ঘিক ডোরা রয়েছে। দেহের তলদেশ সাদা রঙের। স্ত্রী কাগজির দেহের রঙ পুরুষ কাগজির দেহের অপেক্ষা ফিকে। | ochraceous. In both sexes the antennae are black, the shafts ringed as usual with white; the head, thorax and abdomen are dark brown or black with a more or less dense clothing of purplish-blue hairs and scales; beneath: the palpi, thorax and abdomen white.
+গুগল নতুন কোম্পানী ক্যালিকো শুরু করার ঘোষণা দেয় ১৯শে সেপ্টেম্বর, ২০১৩ সালে যা পরিচালিত হবে এ্যাপলের চেয়ারম্যান আর্থার লেভিনসনের দ্বারা। দাপ্তরিক উন্মুক্ত ব্যাখায় বলা হয় &quot;স্বাস্থ্য এবং কল্যানভিত্তিক&quot; কোম্পানিটির মূল দৃষ্টি থাকবে &quot;বৃদ্ধ ও এর সঙ্গে সম্পর্কিত রোগের&quot; প্রতি। | Calico LLC is an American research and development biotech company founded on September 18, 2013 by Bill Maris and backed by Google with the goal of combating aging and associated diseases. In Google&#x27;s 2013 Founders&#x27; Letter, Larry Page described Calico as a company focused on &quot;health, well-being, and longevity&quot;. The company&#x27;s name is an acronym for &quot;California Life Company&quot;.
 
-### test_query81 · negative_test_query81_00000 · PARTIAL
+### test_query465 · negative_test_query465_00007 · PARTIAL
 
-Windows 186309 / 594755 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16563 passage 4
+Windows 190927 / 1291856 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 5624 passage 2
 
-Bacteria sustain vent and seep ecosystems through chemosynthesis
+AdWords ads delivered via AdSense, publishers paid per click
 
 Evaluation | Training
 ---|---
-ণ্ডল থেকে নাইট্রোজেন সংবদ্ধকরণের মাধ্যমে পুষ্টিচক্রের (Nutrient cycle) অনেক পর্যায়ে অপরিহার্য ভূমিকা রাখে। মৃতদেহের শটন (decomposition) পুষ্টিচক্রের অন্তর্ভুক্ত; ব্যাকটেরিয়া এই প্রক্রিয়ার পচন (Putrefaction) ধাপের জন্য দায়ী। এক্সট্রিমোফিল (Extremophile) ব্যাকটেরিয়া দ্রবীভূত যৌগ যেমন- হাইড্রোজেন সালফাইড ও মিথেনকে শক্তিতে রুপান্তরিত করে হাইড্রোথার্মাল ভেন্ট ও কোল্ড সিপসমূহের আশেপাশে বসবাসরত জীবসম্প্রদায়গুলোকে বেঁচে থাকার জন্য | putrefaction. In the biological communities surrounding hydrothermal vents and cold seeps, bacteria provide the nutrients needed to sustain life by converting dissolved compounds, such as hydrogen sulphide and methane, to energy. On 17 March 2013, researchers reported data that suggested bacterial life forms thrive in the Mariana Tre
+য়। গুগলের এ্যডওয়ার্ডস এর মাধ্যমে বিজ্ঞাপন প্রদানকারীরা কস্ট পার ক্লিক অথবা কস্ট পার ভিউ দুটির একটি ব্যবহার করে গুগল নেটওর্য়াকে বিজ্ঞাপন দিতে পারে। আরেকটি পদ্ধতিতে, যা গুগল এ্যাডসেন্স নামে পরিচিত, ওয়েব সাইট মালিকরা তাদের ওয়েব সাইটে বিজ্ঞাপনগুলো দেখাতে পারেন এবং তা থেকে অর্থ উপার্জন করতে পারেন (প্রতিবার বিজ্ঞাপনে ক্লিক পড়লে)। | Wenn jemand mit dem Anbieter AdWords Werbung im Internet schaltet, wird die Anzeige mit AdSense ausgeliefert. Das heißt: Um mit Deiner Website / Page durch Advertising zu verdienen, musst Du AdSense implementieren. Wie das geht, findest Du auf der Webseite von AdSense. Ist dies getan, kannst Du auswählen, wie groß ein gewünschtes Werbebanner sein soll und wo dieser platziert wird. Klickt nun ein Besucher Deiner Website auf dieses Banner, wirst Du vergütet. Allerdings kann vorher nicht gesagt werden, wie hoch diese Summe ist. Das liegt daran, dass verschiedene Bieter auf dieses Banner bieten können. AdSense weist aber nur dem Bieter diesen Platz zu, der die höchste Wahrscheinlichkeit einer Interaktion verspricht. Wir erinnern uns: Anzeigen müssen für Google relevant sein. Das heißt aber auch, dass der Content bzw. Text auf Deiner Website gut von der Suchmaschine erkannt werden muss. Nur dadurch kann eine kontextbezogene Anzeige geschaltet werden, die logischerweise auch höher vergütet wird. Nicht nur Banner sind Teil des PPC Marketings, sondern auch Textanzeigen in Form
 
-### test_query81 · negative_test_query81_00001 · PARTIAL
+### test_query465 · negative_test_query465_00007 · PARTIAL
 
-Windows 186311 / 561888 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 14267 passage 15
+Windows 190926 / 1436247 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 49277 passage 5
 
-Gut skin immune protection and disease list match
+Analytics measures visitors, clicks and popular pages
 
 Evaluation | Training
 ---|---
-মানুষ ও অধিকাংশ প্রাণীতে সর্বাধিক সংখ্যক ব্যাকটেরিয়া থাকে অন্ত্রে ও একটি বিরাট অংশ থাকে ত্বকে। ইমিউনতন্ত্রের কার্যকারিতার ফলে মানব দেহে অবস্থিত বেশিরভাগ ব্যাকটেরিয়াই কোন ক্ষতি করতে পারে না। যদিও অনেক ব্যাকটেরিয়া বিশেষ করে অন্ত্রের গুলো মানুষের জন্যে উপকারী, তথাপি কিছু ব্যাকটেরিয়ার প্রজাতি রোগজনক এবং সংক্রামক ব্যাধির কারণ। যেমন, কলেরা, সিফিলিস, অ্যানথ্রাক্স, কুষ্ঠব্যাধি, বিউবনিক প্লেগ ইত্যাদি। শ্বাস | e approximately ten times as many bacterial cells in the human flora as there are human cells in the body, with the largest number of the human flora being in the gut flora, and a large number on the skin. The vast majority of the bacteria in the body are rendered harmless by the protective effects of the immune system, and some are beneficial. However, several species of bacteria are pathogenic and cause infectious diseases, including cholera, syphilis, anthrax, leprosy, and bubonic plague. The most common fatal bacterial diseases are respiratory infections, with tuberculosis alone killing about 2 million people
+থাকে । গুগল এন্যালিটিকস এমন একটি প্রযুক্তি যা ওয়েব সাইটের মালিকগন ব্যবহার করে থাকেন কোথায় এবং কীভাবে মানুষ তাদের ওয়েব সাইট ব্যবহার করে থাকেন, উদাহরণ সরূপ বলা যায়, কোন পৃষ্ঠার সকল লিংকের মধ্যে কোনগুলোতে ক্লিক বেশি পড়েছে তা জানা যায় ক্লিক রেটের মাধ্যমে। গুগল দুটি পদ্ধতিতে তাদের বিজ্ঞাপনগুলো বিভিন্ন থার্ড-পার্টি ওয়েব সাইটে রাখার সুযোগ দেয়। গুগলের এ্যডওয়ার্ডস এর মাধ্যমে বিজ্ঞাপন প্রদানকারীরা কস্ট পার | Google Maps etc. Cookies for Analytics:Google Analytics and other such features helps us in assessing the usage of our website statistically. With these analytics, we are able to determine the way our website is used in terms of the number of visitors, the number of clicks, the most visited pages and the time when the volume of traffic is maximum. This kind of information helps us in self-assessment and in optimizing your experience as well our marketing strategies. Cookies for Advertising: The advertising services employed by us also track the online activity of our users to curate relevant marketing and advertising material.
 
-### test_query81 · negative_test_query81_00001 · PARTIAL
+### test_query465 · negative_test_query465_00007 · PARTIAL
 
-Windows 186312 / 561865 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14267 passage 3
+Windows 190927 / 925661 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 465 passage 1
 
-Respiratory severity, farm antibiotics and same disease list
+Google Ads charges clicks, AdSense pays website publishers
 
 Evaluation | Training
 ---|---
-া, সিফিলিস, অ্যানথ্রাক্স, কুষ্ঠব্যাধি, বিউবনিক প্লেগ ইত্যাদি। শ্বাস নালীর সংক্রমণের ফলে সৃষ্ট রোগসমূহ হলো ব্যাকটেরিয়াজনিত সর্বাপেক্ষা মারত্মক ব্যাধি। শুধু যক্ষ্মারোগেই ২০১৮ সালে সারা বিশ্বে আক্রান্ত হয় এক কোটি মানুষ এবং মারা যায় ১৫(১.৫ মিলিয়ন) লাখ মানুষ। ব্যাকটেরিয়া সংক্রমণের চিকিৎসায় অ্যান্টিবায়োটিক ব্যবহার করা হয়, আবার কৃষিক্ষেত্রেও অ্যান্টিবায়োটিক ব্যবহৃত হয়। ফলে অ্যান্টিবায়োটিক | several species of bacteria are pathogenic and cause infectious diseases, including cholera, syphilis, anthrax, leprosy, and bubonic plague. The most common fatal bacterial diseases are respiratory infections, with tuberculosis alone killing about 2 million people per year, mostly in sub-Saharan Africa. In developed countries, antibiotics are used to treat bacterial infections and are also used in farming, making antibiotic resistance a growing problem. In industry, bacteria are important in sewage treatment and the breakdown of oil spills, the production of cheese and yogurt through fermentation, and the recovery of gold, palladium, copper and other metals in the mining sector, as well as in biotechnology, and the manufacture of antibiotics and other chemicals. Once regarded as plants constituting the class Schizomycetes, bacteria are now classified as prokaryotes. Unlike cells of animals and other eukaryotes, bacterial cells do not contain a nucleus and rarely harbour membrane-bound organelles. Although the term bacteria traditionally included all prokaryotes, the scientific
+য়। গুগলের এ্যডওয়ার্ডস এর মাধ্যমে বিজ্ঞাপন প্রদানকারীরা কস্ট পার ক্লিক অথবা কস্ট পার ভিউ দুটির একটি ব্যবহার করে গুগল নেটওর্য়াকে বিজ্ঞাপন দিতে পারে। আরেকটি পদ্ধতিতে, যা গুগল এ্যাডসেন্স নামে পরিচিত, ওয়েব সাইট মালিকরা তাদের ওয়েব সাইটে বিজ্ঞাপনগুলো দেখাতে পারেন এবং তা থেকে অর্থ উপার্জন করতে পারেন (প্রতিবার বিজ্ঞাপনে ক্লিক পড়লে)। | Steigern Sie Ihre Besucheranzahlen! Mit entsprechenden Kampagnen von Google Ads ist dies möglich. Legen Sie ein Budget fest, wir erstellen eine kleine Werbekampagne und schon in kurzer Zeit werden Sie bei gewissen Suchanfragen in der Google-Suchmaschine ganz weit oben als „Anzeige“ präsentiert. Klickt nun ein Besucher auf diese Anzeige, geht ein gewisser Betrag von Ihrem Budget ab. Somit lassen sich durchaus neue Kunden auf schnelle Art und Weise gewinnen. Das Gute daran – die Kampagne kann jederzeit ohne weitere Kosten abgebrochen werden. Wird die Werbeanzeige nicht angeklickt, geht dies nicht von Ihrem Budget ab! Zusätzliche Einnahmen? Klingt immer gut! Mit Google AdSense ist dies mit Ihrer Webseite möglich. Für den Besucher werden kleine Werbeanzeigen auf Ihrer Webseite geschaltet, die sich an das Suchverhalten des Besuchers richten. So bekommen die Kunden beispielsweise Fußballschuhe, Mützen – je nach Thema – angezeigt. Klickt ein Besucher Ihrer Seite auf eine der Anzeigen, erhalten Sie eine Werbekostenerstattung von durchschnittlich 10ct – 80ct pro Klick!
 
-### test_query81 · negative_test_query81_00001 · PARTIAL
+### test_query465 · negative_test_query465_00007 · PARTIAL
 
-Windows 186314 / 852016 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 242 passage 2
+Windows 190927 / 925687 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 465 passage 12
 
-Bacterial manufacture of antibiotics and chemicals matches
+AdSense pays sites for visitor ad clicks
 
 Evaluation | Training
 ---|---
-ে। এছাড়া জৈবপ্রযুক্তিতে, অ্যান্টিবায়োটিক ও অন্যান্য যৌগ তৈরিতেও ব্যাকটেরিয়া প্রয়োজনীয়। | , the production of cheese and yogurt through fermentation, and the recovery of gold, palladium, copper and other metals in the mining sector, as well as in biotechnology, and the manufacture of antibiotics and other chemicals.
+য়। গুগলের এ্যডওয়ার্ডস এর মাধ্যমে বিজ্ঞাপন প্রদানকারীরা কস্ট পার ক্লিক অথবা কস্ট পার ভিউ দুটির একটি ব্যবহার করে গুগল নেটওর্য়াকে বিজ্ঞাপন দিতে পারে। আরেকটি পদ্ধতিতে, যা গুগল এ্যাডসেন্স নামে পরিচিত, ওয়েব সাইট মালিকরা তাদের ওয়েব সাইটে বিজ্ঞাপনগুলো দেখাতে পারেন এবং তা থেকে অর্থ উপার্জন করতে পারেন (প্রতিবার বিজ্ঞাপনে ক্লিক পড়লে)। | bedeutet nicht immer, dass dadurch Kosten entstehen, es kann sogar damit verdient werden. Wie das geht, erklären wir Dir im Folgendem. Zu Beginn von diesem Artikel hatten wir den Vergleich mit dem Fahrradladen aufgestellt. Ein Vertreter einer Firma zahlt Dir Geld, wenn ein Kunde sein Prospekt mitnimmt. Genau so läuft es auch im Internet ab. Firmen bezahlen Dich, wenn Du ihre Werbung auf Deiner Seite schaltest. Dafür gibt es mehrere Modelle. Entweder Du bekommst Geld pro tausend Besucher, auch CPM „Cost Per Mille“ genannt, oder eben pro Click. Wir schauen uns aber das pay-per-click Marketing an. Mit AdSense Geld verdienen Für die Erklärung, wie Du mit PPC Marketing Geld verdienen kannst, nehmen wir als Beispiel AdSense. Es gibt zahlreiche andere Anbieter, die mindestens genauso gut sind. AdSense ist aber der größte Anbieter.
 
-### test_query81 · negative_test_query81_00001 · PARTIAL
+### test_query465 · negative_test_query465_00007 · PARTIAL
 
-Windows 186311 / 852015 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 242 passage 2
+Windows 190926 / 914958 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 24 passage 10
 
-Gut skin distributions and named pathogens amid additions
+Analytics measures usage and AdSense places site ads
 
 Evaluation | Training
 ---|---
-মানুষ ও অধিকাংশ প্রাণীতে সর্বাধিক সংখ্যক ব্যাকটেরিয়া থাকে অন্ত্রে ও একটি বিরাট অংশ থাকে ত্বকে। ইমিউনতন্ত্রের কার্যকারিতার ফলে মানব দেহে অবস্থিত বেশিরভাগ ব্যাকটেরিয়াই কোন ক্ষতি করতে পারে না। যদিও অনেক ব্যাকটেরিয়া বিশেষ করে অন্ত্রের গুলো মানুষের জন্যে উপকারী, তথাপি কিছু ব্যাকটেরিয়ার প্রজাতি রোগজনক এবং সংক্রামক ব্যাধির কারণ। যেমন, কলেরা, সিফিলিস, অ্যানথ্রাক্স, কুষ্ঠব্যাধি, বিউবনিক প্লেগ ইত্যাদি। শ্বাস | There are approximately ten times as many bacterial cells in the human flora as there are human cells in the body, with the largest number of the human flora being in the gut flora, and a large number on the skin. The vast majority of the bacteria in the body are rendered harmless by the protective effects of the immune system, and some are beneficial. However, several species of bacteria are pathogenic and cause infectious diseases, including cholera, syphilis, anthrax, leprosy, and bubonic plague. The most common fatal bacterial diseases are respiratory infections, with tuberculosis alone killing about 2 million people per year, mostly in sub-Saharan Africa. In developed countries, antibiotics are used to treat bacterial infections and are also used in farming, making antibiotic resistance a growing problem. In industry, bacteria are important in sewage treatment and the breakdown of oil spills, the production of cheese and yogurt through fermentation, and the recovery of gold, palladium, copper and other metals in the mining sector, as well as in biotechnology, and the
+থাকে । গুগল এন্যালিটিকস এমন একটি প্রযুক্তি যা ওয়েব সাইটের মালিকগন ব্যবহার করে থাকেন কোথায় এবং কীভাবে মানুষ তাদের ওয়েব সাইট ব্যবহার করে থাকেন, উদাহরণ সরূপ বলা যায়, কোন পৃষ্ঠার সকল লিংকের মধ্যে কোনগুলোতে ক্লিক বেশি পড়েছে তা জানা যায় ক্লিক রেটের মাধ্যমে। গুগল দুটি পদ্ধতিতে তাদের বিজ্ঞাপনগুলো বিভিন্ন থার্ড-পার্টি ওয়েব সাইটে রাখার সুযোগ দেয়। গুগলের এ্যডওয়ার্ডস এর মাধ্যমে বিজ্ঞাপন প্রদানকারীরা কস্ট পার | Esta web utiliza Google Analytics para recopilar información anónima, como el número de visitantes del sitio o las páginas más populares. Dejar esta cookie activa nos permite mejorar nuestra web identificando las páginas más visitadas y aquellas que no resultan de interés con el fin de mejorar la experiencia de nuestros usuarios. Utilizamos también Google Adsense para la inserción de anuncios y hacer que la publicidad sea más atractiva para los usuarios y más valiosa para los editores y anunciantes. Las cookies suelen utilizarse para seleccionar anuncios basados en contenido que es relevante para un usuario, mejorar los informes de rendimiento de la campaña y evitar mostrar anuncios que el usuario ya haya visto. Por último, los botones de las Redes Sociales que aparecen en nuestra web permiten a cada red social utilizar sus propias cookies para que usted pueda interactuar con botones del tipo Me gusta o Compartir. ¡Por favor, activa primero las cookies estrictamente necesarias para que podamos guardar tus preferencias!
 
-### test_query81 · negative_test_query81_00001 · PARTIAL
+### test_query466 · negative_test_query466_00001 · PARTIAL
 
-Windows 186312 / 852015 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 242 passage 2
+Windows 190932 / 386037 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 107 passage 15
 
-Disease list and clinical agricultural antibiotic uses match
+Jewish parliamentary democracy with Knesset and prime minister
 
 Evaluation | Training
 ---|---
-া, সিফিলিস, অ্যানথ্রাক্স, কুষ্ঠব্যাধি, বিউবনিক প্লেগ ইত্যাদি। শ্বাস নালীর সংক্রমণের ফলে সৃষ্ট রোগসমূহ হলো ব্যাকটেরিয়াজনিত সর্বাপেক্ষা মারত্মক ব্যাধি। শুধু যক্ষ্মারোগেই ২০১৮ সালে সারা বিশ্বে আক্রান্ত হয় এক কোটি মানুষ এবং মারা যায় ১৫(১.৫ মিলিয়ন) লাখ মানুষ। ব্যাকটেরিয়া সংক্রমণের চিকিৎসায় অ্যান্টিবায়োটিক ব্যবহার করা হয়, আবার কৃষিক্ষেত্রেও অ্যান্টিবায়োটিক ব্যবহৃত হয়। ফলে অ্যান্টিবায়োটিক | There are approximately ten times as many bacterial cells in the human flora as there are human cells in the body, with the largest number of the human flora being in the gut flora, and a large number on the skin. The vast majority of the bacteria in the body are rendered harmless by the protective effects of the immune system, and some are beneficial. However, several species of bacteria are pathogenic and cause infectious diseases, including cholera, syphilis, anthrax, leprosy, and bubonic plague. The most common fatal bacterial diseases are respiratory infections, with tuberculosis alone killing about 2 million people per year, mostly in sub-Saharan Africa. In developed countries, antibiotics are used to treat bacterial infections and are also used in farming, making antibiotic resistance a growing problem. In industry, bacteria are important in sewage treatment and the breakdown of oil spills, the production of cheese and yogurt through fermentation, and the recovery of gold, palladium, copper and other metals in the mining sector, as well as in biotechnology, and the
+ইসরায়েল নিজেকে একটি ইহুদীবাদী গণতান্ত্রিক রাষ্ট্র হিসেবে দাবী করে। এখানে একটি প্রতিনিধিত্বমূলক সংসদীয় গণতন্ত্র বিদ্যমান। দেশটির এককক্ষবিশিষ্ট আইনসভার নাম ক্নে‌সেত। প্রধানমন্ত্রী সরকারপ্রধানের দায়িত্ব পালন করেন। | In its Basic Laws, Israel defines itself as a Jewish and democratic state. Israel is a representative democracy with a parliamentary system, proportional representation and universal suffrage. The prime minister serves as head of government and the Knesset serves as the legislature. Israel is a developed country and an OECD member, with the 35th-largest economy in the world by nominal gross domestic product as of 2015[update]. The country benefits from a highly skilled workforce and is among the most educated countries in the world with the one of the highest percentage of its citizens holding a tertiary education degree. The country has the highest standard of living in the Middle East and the fourth highest in Asia, and has one of the highest life expectancies in the world.
 
-### test_query81 · negative_test_query81_00001 · PARTIAL
+### test_query466 · negative_test_query466_00001 · PARTIAL
 
-Windows 186313 / 561865 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14267 passage 3
+Windows 190932 / 860877 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 2853 passage 18
 
-Antibiotic resistance and multiple industrial uses coincide
+Parliamentary republic, Knesset and prime minister heads government
 
 Evaluation | Training
 ---|---
-ৃষিক্ষেত্রেও অ্যান্টিবায়োটিক ব্যবহৃত হয়। ফলে অ্যান্টিবায়োটিক প্রতিরোধ্যতা একটি ক্রমবর্ধমান সমস্যায় পরিণত হয়েছে। শিল্পক্ষেত্রে বর্জ্য ব্যবস্থাপনায় এবং পতিত তেলের (Oil spill) ভাঙনে, গাঁজন প্রক্রিয়ায় পনির ও দই উৎপাদনে এবং খননকার্যে সোনা, প্যালেডিয়াম, তামা ও অন্যান্য ধাতু পুনরুদ্ধারে ব্যাকটেরিয়া গুরুত্বপূর্ণ ভূমিকা পালন করে। এছাড়া জৈবপ্রযুক্তিতে, অ্যান্টিবায়োটিক ও অন্যান্য যৌগ তৈরিতেও | several species of bacteria are pathogenic and cause infectious diseases, including cholera, syphilis, anthrax, leprosy, and bubonic plague. The most common fatal bacterial diseases are respiratory infections, with tuberculosis alone killing about 2 million people per year, mostly in sub-Saharan Africa. In developed countries, antibiotics are used to treat bacterial infections and are also used in farming, making antibiotic resistance a growing problem. In industry, bacteria are important in sewage treatment and the breakdown of oil spills, the production of cheese and yogurt through fermentation, and the recovery of gold, palladium, copper and other metals in the mining sector, as well as in biotechnology, and the manufacture of antibiotics and other chemicals. Once regarded as plants constituting the class Schizomycetes, bacteria are now classified as prokaryotes. Unlike cells of animals and other eukaryotes, bacterial cells do not contain a nucleus and rarely harbour membrane-bound organelles. Although the term bacteria traditionally included all prokaryotes, the scientific
+ইসরায়েল নিজেকে একটি ইহুদীবাদী গণতান্ত্রিক রাষ্ট্র হিসেবে দাবী করে। এখানে একটি প্রতিনিধিত্বমূলক সংসদীয় গণতন্ত্র বিদ্যমান। দেশটির এককক্ষবিশিষ্ট আইনসভার নাম ক্নে‌সেত। প্রধানমন্ত্রী সরকারপ্রধানের দায়িত্ব পালন করেন। | Israel operates under a parliamentary system as a democratic republic with universal suffrage. A member of parliament supported by a parliamentary majority becomes the prime minister—usually this is the chair of the largest party. The prime minister is the head of government and head of the cabinet. Israel is governed by a 120-member parliament, known as the Knesset. Membership of the Knesset is based on proportional representation of political parties, with a 3.25% electoral threshold, which in practice has resulted in coalition governments.
 
-### test_query81 · negative_test_query81_00001 · PARTIAL
+### test_query466 · negative_test_query466_00001 · DIFFERENT
 
-Windows 186311 / 561880 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14267 passage 10
+Windows 190932 / 722953 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 3998 passage 2
 
-Beneficial gut bacteria and several named infections
+Unicameral Knesset shared, state definition and executive role absent
 
 Evaluation | Training
 ---|---
-মানুষ ও অধিকাংশ প্রাণীতে সর্বাধিক সংখ্যক ব্যাকটেরিয়া থাকে অন্ত্রে ও একটি বিরাট অংশ থাকে ত্বকে। ইমিউনতন্ত্রের কার্যকারিতার ফলে মানব দেহে অবস্থিত বেশিরভাগ ব্যাকটেরিয়াই কোন ক্ষতি করতে পারে না। যদিও অনেক ব্যাকটেরিয়া বিশেষ করে অন্ত্রের গুলো মানুষের জন্যে উপকারী, তথাপি কিছু ব্যাকটেরিয়ার প্রজাতি রোগজনক এবং সংক্রামক ব্যাধির কারণ। যেমন, কলেরা, সিফিলিস, অ্যানথ্রাক্স, কুষ্ঠব্যাধি, বিউবনিক প্লেগ ইত্যাদি। শ্বাস | complex undigestible carbohydrates. The presence of this gut flora also inhibits the growth of potentially pathogenic bacteria (usually through competitive exclusion) and these beneficial bacteria are consequently sold as probiotic dietary supplements. Pathogens If bacteria form a parasitic association with other organisms, they are classed as pathogens. Pathogenic bacteria are a major cause of human death and disease and cause infections such as tetanus, typhoid fever, diphtheria, syphilis, cholera, foodborne illness, leprosy and tuberculosis. A pathogenic cause for a known medical disease may only
+ইসরায়েল নিজেকে একটি ইহুদীবাদী গণতান্ত্রিক রাষ্ট্র হিসেবে দাবী করে। এখানে একটি প্রতিনিধিত্বমূলক সংসদীয় গণতন্ত্র বিদ্যমান। দেশটির এককক্ষবিশিষ্ট আইনসভার নাম ক্নে‌সেত। প্রধানমন্ত্রী সরকারপ্রধানের দায়িত্ব পালন করেন। | The Knesset (Hebrew: הַכְּנֶסֶת‎ ] ; lit. &quot;the gathering&quot; or &quot;assembly&quot;; Arabic: الكنيست‎ ‎ &quot;al-K(e)neset &quot;) is the unicameral national legislature of Israel. As the legislative branch of the Israeli government, the Knesset passes all laws, elects the President and Prime Minister (although the latter is ceremonially appointed by the President), approves the cabinet, and supervises the work of the government. In addition, the Knesset elects the State Comptroller. It also has the power to waive the immunity of its members, remove the President and the State Comptroller from office, dissolve the government in a constructive vote of no confidence, and to dissolve itself and call new elections. The Prime Minister may also dissolve the Knesset. However, until an election is completed, the Knesset maintains authority in its current composition. The Knesset is located in Givat Ram, Jerusalem.
 
-### test_query81 · negative_test_query81_00001 · PARTIAL
+### test_query466 · negative_test_query466_00001 · PARTIAL
 
-Windows 186313 / 852015 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 242 passage 2
+Windows 190932 / 1523396 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 9407 passage 8
 
-Industrial remediation fermentation mining biotechnology overlap
+Parliamentary system, unicameral Knesset and prime minister
 
 Evaluation | Training
 ---|---
-ৃষিক্ষেত্রেও অ্যান্টিবায়োটিক ব্যবহৃত হয়। ফলে অ্যান্টিবায়োটিক প্রতিরোধ্যতা একটি ক্রমবর্ধমান সমস্যায় পরিণত হয়েছে। শিল্পক্ষেত্রে বর্জ্য ব্যবস্থাপনায় এবং পতিত তেলের (Oil spill) ভাঙনে, গাঁজন প্রক্রিয়ায় পনির ও দই উৎপাদনে এবং খননকার্যে সোনা, প্যালেডিয়াম, তামা ও অন্যান্য ধাতু পুনরুদ্ধারে ব্যাকটেরিয়া গুরুত্বপূর্ণ ভূমিকা পালন করে। এছাড়া জৈবপ্রযুক্তিতে, অ্যান্টিবায়োটিক ও অন্যান্য যৌগ তৈরিতেও | There are approximately ten times as many bacterial cells in the human flora as there are human cells in the body, with the largest number of the human flora being in the gut flora, and a large number on the skin. The vast majority of the bacteria in the body are rendered harmless by the protective effects of the immune system, and some are beneficial. However, several species of bacteria are pathogenic and cause infectious diseases, including cholera, syphilis, anthrax, leprosy, and bubonic plague. The most common fatal bacterial diseases are respiratory infections, with tuberculosis alone killing about 2 million people per year, mostly in sub-Saharan Africa. In developed countries, antibiotics are used to treat bacterial infections and are also used in farming, making antibiotic resistance a growing problem. In industry, bacteria are important in sewage treatment and the breakdown of oil spills, the production of cheese and yogurt through fermentation, and the recovery of gold, palladium, copper and other metals in the mining sector, as well as in biotechnology, and the
+ইসরায়েল নিজেকে একটি ইহুদীবাদী গণতান্ত্রিক রাষ্ট্র হিসেবে দাবী করে। এখানে একটি প্রতিনিধিত্বমূলক সংসদীয় গণতন্ত্র বিদ্যমান। দেশটির এককক্ষবিশিষ্ট আইনসভার নাম ক্নে‌সেত। প্রধানমন্ত্রী সরকারপ্রধানের দায়িত্ব পালন করেন। | The country has a parliamentary system elected by means of proportional representation. The prime minister serves as head of government, and is elected by the Knesset, Israel&#x27;s unicameral legislature. Israel is a developed country and an OECD member. It has the highest standards of living in the Middle East, and is one of the most advanced and technological countries, with a population of nearly 10 million people, . It has the world&#x27;s 29th-largest economy by nominal GDP and 18th by nominal GDP per capita.
 
-### test_query81 · negative_test_query81_00001 · PARTIAL
+### test_query466 · negative_test_query466_00001 · DIFFERENT
 
-Windows 186312 / 561888 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14267 passage 15
+Windows 190932 / 577815 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15362 passage 0
 
-Named pathogens and fatal respiratory infections overlap
+Knesset unicamerality amid detailed parliamentary powers
 
 Evaluation | Training
 ---|---
-া, সিফিলিস, অ্যানথ্রাক্স, কুষ্ঠব্যাধি, বিউবনিক প্লেগ ইত্যাদি। শ্বাস নালীর সংক্রমণের ফলে সৃষ্ট রোগসমূহ হলো ব্যাকটেরিয়াজনিত সর্বাপেক্ষা মারত্মক ব্যাধি। শুধু যক্ষ্মারোগেই ২০১৮ সালে সারা বিশ্বে আক্রান্ত হয় এক কোটি মানুষ এবং মারা যায় ১৫(১.৫ মিলিয়ন) লাখ মানুষ। ব্যাকটেরিয়া সংক্রমণের চিকিৎসায় অ্যান্টিবায়োটিক ব্যবহার করা হয়, আবার কৃষিক্ষেত্রেও অ্যান্টিবায়োটিক ব্যবহৃত হয়। ফলে অ্যান্টিবায়োটিক | e approximately ten times as many bacterial cells in the human flora as there are human cells in the body, with the largest number of the human flora being in the gut flora, and a large number on the skin. The vast majority of the bacteria in the body are rendered harmless by the protective effects of the immune system, and some are beneficial. However, several species of bacteria are pathogenic and cause infectious diseases, including cholera, syphilis, anthrax, leprosy, and bubonic plague. The most common fatal bacterial diseases are respiratory infections, with tuberculosis alone killing about 2 million people
+ইসরায়েল নিজেকে একটি ইহুদীবাদী গণতান্ত্রিক রাষ্ট্র হিসেবে দাবী করে। এখানে একটি প্রতিনিধিত্বমূলক সংসদীয় গণতন্ত্র বিদ্যমান। দেশটির এককক্ষবিশিষ্ট আইনসভার নাম ক্নে‌সেত। প্রধানমন্ত্রী সরকারপ্রধানের দায়িত্ব পালন করেন। | The Knesset (; lit. the gathering or assembly; &#x27;) is the unicameral national legislature of Israel. As the legislative branch of the Israeli government, the Knesset passes all laws, elects the President and Prime Minister (although the latter is ceremonially appointed by the President), approves the cabinet, and supervises the work of the government. In addition, the Knesset elects the State Comptroller. It also has the power to waive the immunity of its members, remove the President and the State Comptroller from office, dissolve the government in a constructive vote of no confidence, and to dissolve itself and call new elections. The Prime Minister may dissolve the Knesset. However, until an election is completed, the Knesset maintains authority in its current composition. The Knesset is located in Givat Ram, Jerusalem. Role in Israeli government As the legislative branch of the Israeli government, the Knesset passes all laws, elects the president, approves the cabinet, and supervises the work of the government through its committees. It also has the power to waive the
 
-### test_query81 · negative_test_query81_00002 · PARTIAL
+### test_query466 · negative_test_query466_00002 · PARTIAL
 
-Windows 186315 / 561866 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14267 passage 3
+Windows 190933 / 536114 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12569 passage 1
 
-Bacteria lack nuclei and generally membrane-bound organelles
+Arab wars and occupation of Gaza and West Bank
 
 Evaluation | Training
 ---|---
-ব্যাকটেরিয়াকে একদা Schizomycetes (&quot;fission fungi&quot;) শ্রেণি গঠনকারী উদ্ভিদ হিসেবে বিবেচনা করা হলেও, এখন আদিকোষী হিসেবে শ্রেণীবদ্ধ করা হয়। প্রাণিকোষে ও অন্যান্য সুকেন্দ্রিক কোষের মতো ব্যাকটেরিয়ায় নিউক্লিয়াস এবং ঝিল্লিবদ্ধ অঙ্গাণু নেই। | ukaryotes, bacterial cells do not contain a nucleus and rarely harbour membrane-bound organelles. Although the term bacteria traditionally included all prokaryotes, the scientific classification changed after the discovery in the 1990s that prokaryotes consist of two very different groups of organisms that evolved from an ancient common ancestor. These evolutionary domains are called Bacteria and Archaea. Etymology The word bacteria is the plural of the New Latin &#x27;, which is the latinisation of the Greek (bakterion), the diminutive of βακτηρία (bakteria),
+ইসরায়েল রাষ্ট্রের জন্ম, ইতিহাস ও রাজনীতি মধ্যপ্রাচ্য সংকটের সাথে ওতপ্রোতভাবে জড়িত। দেশটি স্বাধীন হওয়ার পর থেকেই প্রতিবেশী আরব রাষ্ট্রগুলির সাথে বেশ কয়েকবার যুদ্ধে লিপ্ত হয়। এটি ১৯৬৭ সাল থেকে অর্ধ-শতাব্দীরও বেশি সময় ধরে ফিলিস্তিনি-অধ্যুষিত পশ্চিম তীর এবং গাজা উপত্যকা সামরিকভাবে দখল করে আছে। এই ঘটনাটি আন্তর্জাতিকভাবে আধুনিক ইতিহাসের দীর্ঘতম সামরিক দখলের ঘটনা হিসেবে গণ্য করা হয়। ২০২১ সালে এসে | ighboring Arab armies invaded the former British mandate on the next day and fought the Israeli forces. Israel has since fought several wars with neighboring Arab states, in the course of which it has occupied the West Bank, Sinai Peninsula (1956–57, 1967–82), part of Southern Lebanon (1982–2000), Gaza Strip (1967–2005; still considered occupied after 2005 disengagement) and the Golan Heights. It extended its laws to the Golan Heights and East Jerusalem, but not the West Bank. Eff
 
-### test_query81 · negative_test_query81_00003 · PARTIAL
+### test_query466 · negative_test_query466_00002 · PARTIAL
 
-Windows 186316 / 864069 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 4212 passage 8
+Windows 190933 / 1503913 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 6647 passage 13
 
-Bacteria and Archaea divided from common ancestry
+1967 military occupation of West Bank and Gaza
 
 Evaluation | Training
 ---|---
-একটা সময় ব্যাকটেরিয়া (bacteria) পরিভাষাটি ঐতিহ্যগতভাবে সকল আদিকোষী জীবকে অন্তর্ভুক্ত করত। পরবর্তীতে ১৯৯০ এর দশকে আবিষ্কৃত হয় যে প্রোক্যারিওটরা &quot;সর্বশেষ সর্বজনীন সাধারণ পূর্বপুরুষ&quot; (Last universal common ancestor) থেকে উদ্ভূত দুইটি পৃথক জীবগোষ্ঠী নিয়ে গঠিত। ফলশ্রুতিতে বৈজ্ঞানিক শ্রেণিবিন্যাস পাল্টে যায়। বর্তমানে বিবর্তনীয় অধিজগৎ দুটিকে ব্যাকটেরিয়া ও আর্কিয়া বলা হয়। | The term &quot;bacteria&quot; was traditionally applied to all microscopic, single-cell prokaryotes. However, molecular systematics showed prokaryotic life to consist of two separate domains, originally called Eubacteria and Archaebacteria, but now called Bacteria and Archaea that evolved independently from an ancient common ancestor. The archaea and eukaryotes are more closely related to each other than either is to the bacteria. These two domains, along with Eukarya, are the basis of the three-domain system, which is currently the most widely used classification system in microbiolology. However, due to the relatively recent introduction of molecular systematics and a rapid increase in the number of genome sequences that are available, bacterial classification remains a changing and expanding field. For example, a few biologists argue that the Archaea and Eukaryotes evolved from Gram-positive bacteria.
+ইসরায়েল রাষ্ট্রের জন্ম, ইতিহাস ও রাজনীতি মধ্যপ্রাচ্য সংকটের সাথে ওতপ্রোতভাবে জড়িত। দেশটি স্বাধীন হওয়ার পর থেকেই প্রতিবেশী আরব রাষ্ট্রগুলির সাথে বেশ কয়েকবার যুদ্ধে লিপ্ত হয়। এটি ১৯৬৭ সাল থেকে অর্ধ-শতাব্দীরও বেশি সময় ধরে ফিলিস্তিনি-অধ্যুষিত পশ্চিম তীর এবং গাজা উপত্যকা সামরিকভাবে দখল করে আছে। এই ঘটনাটি আন্তর্জাতিকভাবে আধুনিক ইতিহাসের দীর্ঘতম সামরিক দখলের ঘটনা হিসেবে গণ্য করা হয়। ২০২১ সালে এসে | provoked the 1947–1949 Palestine War. The current Israeli-Palestinian status quo began following Israeli military occupation of the West Bank and Gaza, known as the Palestinian territories, in the 1967 Six-Day War.
 
-### test_query81 · negative_test_query81_00003 · PARTIAL
+### test_query466 · negative_test_query466_00006 · PARTIAL
 
-Windows 186316 / 594748 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16563 passage 0
+Windows 190946 / 691944 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 376 passage 9
 
-Two prokaryotic domains descend from common ancestor
+Church-sanctioned wars to recover Holy Land from Muslims
 
 Evaluation | Training
 ---|---
-একটা সময় ব্যাকটেরিয়া (bacteria) পরিভাষাটি ঐতিহ্যগতভাবে সকল আদিকোষী জীবকে অন্তর্ভুক্ত করত। পরবর্তীতে ১৯৯০ এর দশকে আবিষ্কৃত হয় যে প্রোক্যারিওটরা &quot;সর্বশেষ সর্বজনীন সাধারণ পূর্বপুরুষ&quot; (Last universal common ancestor) থেকে উদ্ভূত দুইটি পৃথক জীবগোষ্ঠী নিয়ে গঠিত। ফলশ্রুতিতে বৈজ্ঞানিক শ্রেণিবিন্যাস পাল্টে যায়। বর্তমানে বিবর্তনীয় অধিজগৎ দুটিকে ব্যাকটেরিয়া ও আর্কিয়া বলা হয়। | tes. However, molecular systematics showed prokaryotic life to consist of two separate domains, originally called Eubacteria and Archaebacteria, but now called Bacteria and Archaea that evolved independently from an ancient common ancestor. The archaea and eukaryotes are more closely related to each other than either is to the bacteria. These two domains, along with Eukarya, are the basis of the three-domain system, which is currently the most widely used classification system in microbiolology. However, due to the relatively recent introduction of molecular systematics and a rapid increase in the number of genome sequences that are available, bacterial classification remains a changing and expanding field. For example, a few biologists argue that the Archaea and Eukaryotes evolved from gram-positive bacteria. The identification of bacteria in the laboratory is particularly relevant in medicine, where the correct treatment is determined by the bacterial species causing an infection. Consequently, the need to identify human pathogens was a major impetus for the development of
+11 শতকের শেষের দিকে ক্রুসেড আসে , খ্রিস্টান ক্রুসেডারদের প্যাপলি -অনুমোদিত আক্রমণ ছিল জেরুজালেম এবং পবিত্র ভূমিকে মুসলিম নিয়ন্ত্রণ থেকে ফিরিয়ে নেওয়ার এবং ক্রুসেডার রাষ্ট্র প্রতিষ্ঠার উদ্দেশ্যে । | The Crusades were a series of religious wars sanctioned by the Latin Church in the medieval period. The most commonly known Crusades are the campaigns in the Eastern Mediterranean aimed at recovering the Holy Land from Islamic rule but the term &quot;Crusades&quot; is also applied to other church-sanctioned campaigns. These were fought for a variety of reasons including the suppression of paganism and heresy, the resolution of conflict among rival Roman Catholic groups, or for political and territorial advantage. At the time of the early Crusades the word did not exist, only becoming the leading descriptive term around 1760.
 
-### test_query81 · negative_test_query81_00003 · PARTIAL
+### test_query466 · negative_test_query466_00006 · PARTIAL
 
-Windows 186316 / 594751 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16563 passage 2
+Windows 190946 / 852557 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 351 passage 14
 
-Former inclusive use and modern domain split
+Urban II launched crusade for Muslim-held Jerusalem in 1095
 
 Evaluation | Training
 ---|---
-একটা সময় ব্যাকটেরিয়া (bacteria) পরিভাষাটি ঐতিহ্যগতভাবে সকল আদিকোষী জীবকে অন্তর্ভুক্ত করত। পরবর্তীতে ১৯৯০ এর দশকে আবিষ্কৃত হয় যে প্রোক্যারিওটরা &quot;সর্বশেষ সর্বজনীন সাধারণ পূর্বপুরুষ&quot; (Last universal common ancestor) থেকে উদ্ভূত দুইটি পৃথক জীবগোষ্ঠী নিয়ে গঠিত। ফলশ্রুতিতে বৈজ্ঞানিক শ্রেণিবিন্যাস পাল্টে যায়। বর্তমানে বিবর্তনীয় অধিজগৎ দুটিকে ব্যাকটেরিয়া ও আর্কিয়া বলা হয়। | lassification of bacteria is determined by publication in the International Journal of Systematic Bacteriology, and Bergey&#x27;s Manual of Systematic Bacteriology. The International Committee on Systematic Bacteriology (ICSB) maintains international rules for the naming of bacteria and taxonomic categories and for the ranking of them in the International Code of Nomenclature of Bacteria. The term &quot;bacteria&quot; was traditionally applied to all microscopic, single-cell prokaryotes. However, molecular systematics showed prokaryotic life to consist of two separate domains, originally called Eubacteria and Archaebacteria, but now called Bacteria and Archaea that evolved independently from an ancient common ancestor.
+11 শতকের শেষের দিকে ক্রুসেড আসে , খ্রিস্টান ক্রুসেডারদের প্যাপলি -অনুমোদিত আক্রমণ ছিল জেরুজালেম এবং পবিত্র ভূমিকে মুসলিম নিয়ন্ত্রণ থেকে ফিরিয়ে নেওয়ার এবং ক্রুসেডার রাষ্ট্র প্রতিষ্ঠার উদ্দেশ্যে । | The crusades were intended to seize Jerusalem from Muslim control. The First Crusade was proclaimed by Pope Urban II (pope 1088–99) at the Council of Clermont in 1095 in response to a request from the Byzantine Emperor Alexios I Komnenos (r. 1081–1118) for aid against further Muslim advances. Urban promised indulgence to anyone who took part. Tens of thousands of people from all levels of society mobilised across Europe and captured Jerusalem in 1099. One feature of the crusades was the pogroms against local Jews that often took place as the crusaders left their countries for the East. These were especially brutal during the First Crusade, when the Jewish communities in Cologne, Mainz, and Worms were destroyed, and other communities in cities between the rivers Seine and Rhine suffered destruction. Another outgrowth of the crusades was the foundation of a new type of monastic order, the military orders of the Templars and Hospitallers, which fused monastic life with military service.
 
-### test_query81 · negative_test_query81_00004 · PARTIAL
+### test_query466 · negative_test_query466_00006 · PARTIAL
 
-Windows 186317 / 594761 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16563 passage 7
+Windows 190946 / 550845 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13534 passage 0
 
-Typical bacterial size within overlapping micrometer range
+Pope proclaimed crusade to recover Holy Land
 
 Evaluation | Training
 ---|---
-ব্যাকটেরিয়া অত্যন্ত ছোট আকারের জীব, সাধারণত ০.২ - ৫ মাইক্রোমিটার পর্যন্ত হয়ে থাকে, অর্থাৎ এরা আণুবীক্ষণিক (microscopic) । | Bacterial cells are about one-tenth the size of eukaryotic cells and are typically 0.5–5.0 micrometres in length. However, a few species are visible to the unaided eye — for example, Thiomargarita namibiensis is up to half a millimetre long and Epulopiscium fishelsoni reaches 0.7 mm. Among the smallest bacteria
+11 শতকের শেষের দিকে ক্রুসেড আসে , খ্রিস্টান ক্রুসেডারদের প্যাপলি -অনুমোদিত আক্রমণ ছিল জেরুজালেম এবং পবিত্র ভূমিকে মুসলিম নিয়ন্ত্রণ থেকে ফিরিয়ে নেওয়ার এবং ক্রুসেডার রাষ্ট্র প্রতিষ্ঠার উদ্দেশ্যে । | The First Crusade (1095–1099) was the first of a number of crusades that attempted to recapture the Holy Lands, called by Pope Urban II in 1095. It started as a widespread pilgrimage in western Christendom and ended as a military expedition by Roman Catholic Europe to regain the Holy Lands taken in the Muslim conquests of the Levant (632–661), ultimately resulting in the recapture of Jerusalem in 1099. It was launched on 27 November 1095 by Pope Urban II with the primary goal of responding to an appeal from Byzantine Emperor Alexios I Komnenos, who requested that western volunteers come to his aid and help to repel the invading Seljuk Turks from Anatolia. An additional goal soon became the principal objective—the Christian reconquest of the sacred city of Jerusalem and the Holy Land and the freeing of the Eastern Christians from Muslim rule. During the crusade, knights, peasants and serfs from many regions of Western Europe travelled over land and by sea, first to Constantinople and then on towards Jerusalem. The Crusaders arrived at Jerusalem, launched an assault on the
 
-### test_query81 · negative_test_query81_00005 · PARTIAL
+### test_query466 · negative_test_query466_00006 · PARTIAL
 
-Windows 186318 / 594769 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16563 passage 14
+Windows 190946 / 550847 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13534 passage 1
 
-Bacterial 70S ribosomes and generally absent internal membranes
+Jerusalem fell in 1099, Crusader states established
 
 Evaluation | Training
 ---|---
-ব্যাকটেরিয়া আদিকেন্দ্রিক (প্রাককেন্দ্রিক = Prokarytic) । কোষে 70s রাইবোজোম থাকে; কোনো ঝিল্লিবদ্ধ অঙ্গাণু থাকে না । | um Poribacteria may be exceptions to the general absence of internal membranes in bacteria, because they appear to have a double membrane around their nucleoids and contain other membrane-bound cellular structures. Like all living organisms, bacteria contain ribosomes, often grouped in chains called polyribosomes, for the production of proteins, but the structure of the bacterial ribosome is different from that of eukaryotes and Archaea. Bacterial ribosomes have a sedimentation rate of 70S (measured in Svedberg units): their subunits have rates of 30S and 50S. Some antibiotics bind specifically to 70S
+11 শতকের শেষের দিকে ক্রুসেড আসে , খ্রিস্টান ক্রুসেডারদের প্যাপলি -অনুমোদিত আক্রমণ ছিল জেরুজালেম এবং পবিত্র ভূমিকে মুসলিম নিয়ন্ত্রণ থেকে ফিরিয়ে নেওয়ার এবং ক্রুসেডার রাষ্ট্র প্রতিষ্ঠার উদ্দেশ্যে । | Europe travelled over land and by sea, first to Constantinople and then on towards Jerusalem. The Crusaders arrived at Jerusalem, launched an assault on the city, and captured it in July 1099, massacring many of the city&#x27;s Muslim and Jewish inhabitants. They also established the crusader states of the Kingdom of Jerusalem, the County of Tripoli, the Principality of Antioch, and the County of Edessa. The First Crusade was followed by the Second to the Ninth Crusades. It was also the first major step towards reopening international trade in the West since the fall of the Western Roman Empire. Due to the First Crusade being largely concerned with Jerusalem, a city which had not been under Christian dominion for 461 years, and that the crusader army, on seizure of lands, had refused to honour a brokered promise before the seizure to return gained lands to the control of the Byzantine Empire, the status of the First Crusade as defensive or aggressive in nature remains unanswered and controversial. The majority view is that it had elements of both in its nature. Origin The origin of
 
-### test_query81 · negative_test_query81_00006 · PARTIAL
+### test_query466 · negative_test_query466_00006 · PARTIAL
 
-Windows 186319 / 594765 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16563 passage 10
+Windows 190946 / 550846 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13534 passage 0
 
-Peptidoglycan and polysaccharides in bacterial cell walls
+Western Crusaders captured Jerusalem in July 1099
 
 Evaluation | Training
 ---|---
-ব্যাকটেরিয়ার কোষপ্রাচীরের প্রধান উপাদান পেপ্টিডোগ্লাইকান (Peptidoglycan)বা মিউকোপেপ্টাইড, সাথে পলিস্যাকারাইড, মুরামিক অ্যাসিড (Muramic acid),লাইপোটিকোয়িক এসিড (Lipoteichoic acid) এবং টিকোয়িক অ্যাসিড (Teichoic acid) থাকে। | netotactic bacteria, that contain magnetic crystals. Extracellular structures In most bacteria, a cell wall is present on the outside of the cell membrane. The cell membrane and cell wall comprise the cell envelope. A common bacterial cell wall material is peptidoglycan (called &quot;murein&quot; in older sources), which is made from polysaccharide chains cross-linked by peptides containing D-amino acids. Bacterial cell walls are different from the cell walls of plants and fungi, which are made of cellulose and chitin,
+11 শতকের শেষের দিকে ক্রুসেড আসে , খ্রিস্টান ক্রুসেডারদের প্যাপলি -অনুমোদিত আক্রমণ ছিল জেরুজালেম এবং পবিত্র ভূমিকে মুসলিম নিয়ন্ত্রণ থেকে ফিরিয়ে নেওয়ার এবং ক্রুসেডার রাষ্ট্র প্রতিষ্ঠার উদ্দেশ্যে । | any regions of Western Europe travelled over land and by sea, first to Constantinople and then on towards Jerusalem. The Crusaders arrived at Jerusalem, launched an assault on the city, and captured it in July 1099, massacring many of the city&#x27;s Muslim
 
-### test_query81 · negative_test_query81_00007 · PARTIAL
+### test_query467 · negative_test_query467_00001 · PARTIAL
 
-Windows 186320 / 594768 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16563 passage 14
+Windows 190951 / 778291 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 11236 passage 7
 
-Circular chromosome in cytoplasmic nucleoid matches
+English philosopher Jeremy Bentham founded utilitarianism
 
 Evaluation | Training
 ---|---
-এদের বংশগতীয় উপাদান (genetic material) হলো একটি দ্বিসূত্রক, কার্যত বৃত্তাকার ডিএনএ অণু, যা ব্যাকটেরিয়াল ক্রোমোজোম হিসেবে পরিচিত । এটি সাইটোপ্লাজমে অবস্থিত, এতে ক্রোমোজোমাল হিস্টোন-প্রোটিন থাকে না । ব্যাকটেরিয়ার কোষে ডিএনএ অবস্থানের অঞ্চলকে নিউক্লিওয়েড বা সিউডোনিউক্লিয়াস বলা হয় । | concentration gradients across membranes. The general lack of internal membranes in bacteria means reactions such as electron transport occur across the cell membrane between the cytoplasm and the periplasmic space. However, in many photosynthetic bacteria the plasma membrane is highly folded and fills most of the cell with layers of light-gathering membrane. These light-gathering complexes may even form lipid-enclosed structures called chlorosomes in green sulfur bacteria. Other proteins import nutrients across the cell membrane, or expel undesired molecules from the cytoplasm. Bacteria do not have a membrane-bound nucleus, and their genetic material is typically a single circular DNA chromosome located in the cytoplasm in an irregularly shaped body called the nucleoid. The nucleoid contains the chromosome with its associated proteins and RNA. The phylum Planctomycetes and candidate phylum Poribacteria may be exceptions to the general absence of internal membranes in bacteria, because they appear to have a double membrane around their nucleoids and contain other
+ে সমাজে যে অন্যায়, বিরোধ ও সংঘাতের সৃষ্টি হয়েছে তা বিদূরিত হবে। তার নীতি-বিধানের অন্যতম বিধান বাস্তব সমাজের পরিস্তিতির সঙ্গে সম্পর্কশূন্য এবং বাস্তব সমাজের বিশ্লেষণ এখানে অনুপস্থিত। ইংল্যাণ্ডের জেরমী বেনথাম (১৭৪৮-১৮৩২) এবং জন স্টুয়ার্ট মিল (১৮০৬-১৮৭৩) নীতির ক্ষেত্রে ‘হিতবাদ বা উপযোগবাদ’-এর প্রতিষ্ঠাতা বলে পরিচিত। তারা বৃহত্তম সংখ্যক মানুষের সুখ লাভকে ব্যক্তি ও সমাজের কাম্য আদর্শ বলে ঘোষণা করেন। বৃহত্তম | Jeremy Bentham ( ; 15 February 1748 [O.S. 4 February 1747] – 6 June 1832) was an English philosopher, jurist, and social reformer regarded as the founder of modern utilitarianism.
 
-### test_query810 · negative_test_query810_00003 · PARTIAL
+### test_query467 · negative_test_query467_00001 · PARTIAL
 
-Windows 195142 / 1124538 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 3476 passage 10
+Windows 190950 / 721698 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 3854 passage 6
 
-Glomerular damage permits albumin to enter urine
+Kant&#x27;s categorical imperative guides moral action
 
 Evaluation | Training
 ---|---
-প্রস্রাবে প্রোটিন বৃদ্ধি এবং রক্তে প্রোটিন হ্রাস হওয়া, রক্তে বাড়তি চর্বিযুক্ত ব্যক্তির মধ্যে এডিমা শনাক্তকরনের মাধ্যমে নেফ্রোটিক লক্ষণগুলি চিহ্নিত করা হয়।এক্ষেত্রে প্রদাহ গ্লোমেরুলাস, পোডোসাইটের চারপাশের কোষগুলিকে প্রভাবিত করে প্রোটিন বৃদ্ধি করে, ফলে প্রস্রাবে প্রোটিন বৃদ্ধি পায়। প্রস্রাবে প্রোটিনের পরিমাণ যখন যকৃতের ক্ষতিপূরণ করার ক্ষমতাকে ছাড়িয়ে যায় তখন রক্তে কম প্রোটিন শনাক্ত হয় - বিশেষত | our Albumin Creatinin Ratio). L’albumine est une protéine du sang. Lorsque le sang est filtré au niveau des reins le tamis sain (structure microscopique appelé glomérule) ne laisse pas passer de l’albumine (ou très peu). Si il existe une pathologie rénale qui abîme cette structure on retrouvera de l’albumine dans les urines. Et cela même si la prise de sang est encore normale.
+া তুলতে শুরু করে। এই পর্যায় থেকে নীতি-শাস্ত্রের আলোচনায় বস্তুবাদী এবং ভাববাদী বৈশিষ্ট্য অধিকতর পরস্পর-বিরোধী রূপ গ্রহণ করে। ভাববাদী নীতিশাস্ত্রের চরম প্রকাশ দেখা যায় ইমানুয়েল কান্টের রচনায়। তিনি মানুষের নীতির ক্ষেত্রে কতকগুলি ‘ক্যাটেগরিকাল ইম্পারেটিভ’ বা ‘শর্তহীন আদেশ’ প্রবর্তনের চেষ্টা করেন। তার মতে এই বিধানগুলি মানুষ মেনে চললে সমাজে যে অন্যায়, বিরোধ ও সংঘাতের সৃষ্টি হয়েছে তা বিদূরিত হবে। তার | stark contrast to the moral sense theories and teleological moral theories that dominated moral philosophy at the time he was writing. Central to the work is the role of what Kant refers to as the categorical imperative, the concept that one must act only according to that precept which he or she would will to become a universal law.
 
-### test_query812 · negative_test_query812_00001 · PARTIAL
+### test_query467 · negative_test_query467_00001 · PARTIAL
 
-Windows 195161 / 1006693 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4872 passage 13
+Windows 190950 / 1296514 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 6693 passage 0
 
-Arjuna anguishes over kin and asks Krishna about war
+Categorical imperative intended to promote peaceful coexistence
 
 Evaluation | Training
 ---|---
-অর্জুন কৃষ্ণকে দুই সমবেত সৈন্যবাহিনীর মধ্যে রথ আনতে বলেন, কারা যুদ্ধের জন্য একত্রিত হয়েছে তা দেখতে। তিনি উভয় পক্ষের পরিবার এবং বন্ধুদের দেখেন। অন্তর্নিহিতভাবে, অর্জুন ভাবছেন যে তাদের কারণ রক্তপাতকে ন্যায্যতা দেয় কিনা। যুদ্ধ কেবল হত্যা করে, এটি মানুষের মধ্যে কেবল ঘৃণা জাগায়। অর্জুন কৃষ্ণকে বলেন, &quot;আমি জয় বা রাজ্য চাই না।&quot; অর্জুন সন্দেহ করেন যে যুদ্ধ কখনও ন্যায়সঙ্গত কিনা। অর্জুনের সন্দেহের, কৃষ্ণ বিভিন্ন | The Bhagavad Gita is set in a narrative framework of dialogue between the Pandava prince Arjuna and his charioteer guide Krishna, an avatar of lord Vishnu. At the start of the Kurukshetra War between the Pandavas and the Kauravas, Arjuna despairs thinking about the violence and death the war will cause in the battle against his kin and becomes emotionally preoccupied with a dilemma. Wondering if he should renounce the war, Arjuna seeks the counsel of Krishna, whose answers and discourse constitute the Bhagavad Gita. Krishna counsels Arjuna to &quot;fulfil his Kshatriya (warrior) duty&quot; for the upholdment of dharma. The Krishna–Arjuna dialogue covers a broad range of spiritual topics, touching upon moral and ethical dilemmas, and philosophical issues that go far beyond the war that Arjuna faces. The setting of the text in a battlefield has been interpreted as an allegory for the struggles of human life.
+া তুলতে শুরু করে। এই পর্যায় থেকে নীতি-শাস্ত্রের আলোচনায় বস্তুবাদী এবং ভাববাদী বৈশিষ্ট্য অধিকতর পরস্পর-বিরোধী রূপ গ্রহণ করে। ভাববাদী নীতিশাস্ত্রের চরম প্রকাশ দেখা যায় ইমানুয়েল কান্টের রচনায়। তিনি মানুষের নীতির ক্ষেত্রে কতকগুলি ‘ক্যাটেগরিকাল ইম্পারেটিভ’ বা ‘শর্তহীন আদেশ’ প্রবর্তনের চেষ্টা করেন। তার মতে এই বিধানগুলি মানুষ মেনে চললে সমাজে যে অন্যায়, বিরোধ ও সংঘাতের সৃষ্টি হয়েছে তা বিদূরিত হবে। তার | Cela seul suffit pour que l’action de ne pas conduire à grande vitesse soit mise en pratique. Notez qu&#x27;il n&#x27;y a aucune inquiétude quant à la peine qui peut être appliquée si cette obligation n&#x27;est pas remplie. Indépendamment de la punition, la motivation pour l&#x27;action est la préoccupation morale et non la crainte d&#x27;une amende possible. Importance de l&#x27;impératif catégorique Le concept d&#x27;impératif catégorique est d&#x27;une grande importance dans l&#x27;idéal d&#x27;une vie en société harmonieuse, car il défend le fait que tous les individus se comportent de manière éthique et morale et agissent sans nuire ni profiter aux autres. La philosophie de l&#x27;impératif catégorique prêche que cela devrait être mis en pratique pour des raisons de conscience et de devoir moral, et non pour craindre d&#x27;être puni si quelqu&#x27;un est d&#x27;une manière contraire à ce qui est considéré comme correct. Le plus grand avantage de la mise en pratique de cette philosophie est une coexistence sociale pacifique, car la maxime de la vie quotidienne ne concerne pas ce que l’on ne veut pas faire avec
 
-### test_query812 · negative_test_query812_00001 · PARTIAL
+### test_query467 · negative_test_query467_00001 · PARTIAL
 
-Windows 195162 / 1006693 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4872 passage 13
+Windows 190951 / 534414 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12469 passage 0
 
-Krishna&#x27;s answers on duty constitute Bhagavad Gita
+Bentham and Mill link utilitarianism to aggregate well-being
 
 Evaluation | Training
 ---|---
-েন যে যুদ্ধ কখনও ন্যায়সঙ্গত কিনা। অর্জুনের সন্দেহের, কৃষ্ণ বিভিন্ন উত্তর দেন। এই উত্তরগুলি জীবনের প্রকৃতি থেকে ন্যায়বিচারের দাবি, মুক্ত ও মুক্ত জীবনের তিনটি পথ, মানব কর্তব্য পর্যন্ত বিস্তৃত এবং সমষ্টিগতভাবে ভগবদ্গীতা বলা হয়। | The Bhagavad Gita is set in a narrative framework of dialogue between the Pandava prince Arjuna and his charioteer guide Krishna, an avatar of lord Vishnu. At the start of the Kurukshetra War between the Pandavas and the Kauravas, Arjuna despairs thinking about the violence and death the war will cause in the battle against his kin and becomes emotionally preoccupied with a dilemma. Wondering if he should renounce the war, Arjuna seeks the counsel of Krishna, whose answers and discourse constitute the Bhagavad Gita. Krishna counsels Arjuna to &quot;fulfil his Kshatriya (warrior) duty&quot; for the upholdment of dharma. The Krishna–Arjuna dialogue covers a broad range of spiritual topics, touching upon moral and ethical dilemmas, and philosophical issues that go far beyond the war that Arjuna faces. The setting of the text in a battlefield has been interpreted as an allegory for the struggles of human life.
+ে সমাজে যে অন্যায়, বিরোধ ও সংঘাতের সৃষ্টি হয়েছে তা বিদূরিত হবে। তার নীতি-বিধানের অন্যতম বিধান বাস্তব সমাজের পরিস্তিতির সঙ্গে সম্পর্কশূন্য এবং বাস্তব সমাজের বিশ্লেষণ এখানে অনুপস্থিত। ইংল্যাণ্ডের জেরমী বেনথাম (১৭৪৮-১৮৩২) এবং জন স্টুয়ার্ট মিল (১৮০৬-১৮৭৩) নীতির ক্ষেত্রে ‘হিতবাদ বা উপযোগবাদ’-এর প্রতিষ্ঠাতা বলে পরিচিত। তারা বৃহত্তম সংখ্যক মানুষের সুখ লাভকে ব্যক্তি ও সমাজের কাম্য আদর্শ বলে ঘোষণা করেন। বৃহত্তম | Utilitarianism is a theory in normative ethics holding that the best moral action is the one that maximizes utility. Utility is defined in various ways, but is usually related to the well-being of sentient entities. Originally, Jeremy Bentham, the founder of Utilitarianism, defined utility as the aggregate pleasure after deducting suffering of all involved in any action. John Stuart Mill expanded this concept of utility to include not only the quantity, but quality of pleasure, while focusing on rules, instead of individual moral actions. Others have rejected that pleasure has positive value and have advocated negative utilitarianism, which defines utility only in terms of suffering. As opposed to this hedonistic view, some define utility with relation to preference satisfaction whereas others believe that a range of values can be included in its definition. Utilitarianism is a form of consequentialism, which states that the consequences of any action are the only standard of right and wrong. This view can be contrasted or combined with virtue ethics which holds virtue as a moral
 
-### test_query814 · negative_test_query814_00002 · SAME
+### test_query467 · negative_test_query467_00003 · PARTIAL
 
-Windows 195209 / 547245 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 13292 passage 9
+Windows 190959 / 1541865 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 12155 passage 12
 
-Asmara&#x27;s schools, sole former university and Addis Ababa link
+Deduction starts from premises, induction from evidence
 
 Evaluation | Training
 ---|---
-আসমারায় দেশটির বেশিরভাগ কলেজ ও বিশ্ববিদ্যালয় অবস্থিত। শহরটি সর্বদা শিক্ষার জাতীয় কেন্দ্র ছিল, এবং এখানে অনেক প্রাথমিক ও উচ্চ বিদ্যালয় রয়েছে। সাম্প্রতিক সময় পর্যন্ত মা নেফহি এবং সাওয়া প্রতিরক্ষা প্রশিক্ষণ কেন্দ্র খোলার পূর্বে, আসমারা বিশ্ববিদ্যালয় ছিল দেশটির একমাত্র বিশ্ববিদ্যালয়। ইথিওপিয়ান ফেডারেশন এবং সংযোজন সময়ের সময়, কলেজটি তখনকার দেশটির সবচেয়ে বড় প্রশাখা প্রতিষ্ঠান, আদ্দিস আবাবা | e Port of Massawa. Education Asmara is home to the majority of colleges and universities. The city has always been a national centre of education, and is home to many elementary and high schools. Until the recent opening of universities at Mai Nefhi and Sawa, it was the seat of the only university in the country, the University of Asmara. During the period of Ethiopian federation and annexation, the college was also linked with what was then the nation&#x27;s largest tertiary institution, Addis Ababa University. Many campuses have
+যুক্তির দুটি প্রধান পদ্ধতি হচ্ছে: অবরোহ ও আরোহ। অবরোহ যুক্তিতে একটি নির্দিষ্ট যুক্তির শুরুতে প্রদত্ত এক কিংবা একাধিক বাক্যের ভিত্তিতে একটি অনিবার্য সিদ্ধান্ত গ্রহণ করা হয়। আরোহ যুক্তিতে বাস্তব পর্যবেক্ষণের মাধ্যমে প্রাপ্ত তথ্যাদির ভিত্তিতে বাস্তবক্ষেত্রে সম্ভব একটি সিদ্ধান্ত গৃহীত হয়। অবরোহ যুক্তির সিদ্ধান্তের সত্যতা যুক্তির শুরুতে গৃহীত যৌক্তিক বাক্যের সত্যতা, অসত্যতার উপর নির্ভরশীল। কিন্তু আরোহ | Inferences are steps in reasoning, moving from premises to logical consequences; etymologically, the word infer means to &quot;carry forward&quot;. Inference is theoretically traditionally divided into deduction and induction, a distinction that in Europe dates at least to Aristotle (300s BCE). Deduction is inference deriving logical conclusions from premises known or assumed to be true, with the laws of valid inference being studied in logic. Induction is inference from particular evidence to a universal conclusion. A third type of inference is sometimes distinguished, notably by Charles Sanders Peirce, contradistinguishing abduction from induction.
 
-### test_query817 · negative_test_query817_00006 · PARTIAL
+### test_query472 · negative_test_query472_00000 · PARTIAL
 
-Windows 195248 / 574660 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15144 passage 0
+Windows 191018 / 1525774 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 9762 passage 3
 
-Common carotids supply neck and bifurcate into named branches
+Khorasan split into three provinces in 2004
 
 Evaluation | Training
 ---|---
-সাধারণ ক্যারোটিড ধমনী ঘাড়ে রক্ত সরবরাহ করে। এটি আবার অভ্যন্তরীণ ক্যারোটিড ধমনী এবং বাহ্যিক ক্যারোটিড ধমনীতে বিভক্ত হয়। | In anatomy, the left and right common carotid arteries ( ) are arteries that supply the head and neck with oxygenated blood; they divide in the neck to form the external and internal carotid arteries. Structure The common carotid arteries are present on the left and right sides of the body. These arteries originate from different arteries, but follow symmetrical sources. The right common carotid originates in the neck from the brachiocephalic trunk; the left from the aortic arch in the thorax. These split into the external and internal carotid arteries at the upper border of the thyroid cartilage, at around the level of the fourth cervical vertebra. The left common carotid artery can be thought of as having two parts: a thoracic (chest) part and a cervical (neck) part. The right common carotid originates in or close to the neck, so contains only a small thoracic portion. There are studies in the bioengineering literature that have looked into characterizing the geometric structure of the common carotid artery from both qualitative and mathematical (quantitative)
+ান; ইসফাহান। ১৯৬০ হতে ১৯৮১ সাল পর্যন্ত এক এক করে অনেকগুলো গভর্নরেটকে প্রদেশে উন্নীত করা হয়। সর্বশেষ ২০০৪ সালে তৎকালীন সর্ববৃহৎ খোরাসান প্রদেশকে তিন ভাগে ভাগ করে তিনটি নতুন প্রদেশ সৃষ্টি করা হয়। | Greater Khorasan, a historical region of Central Asia, now in modern-day northeastern Iran, southern Turkmenistan and northern Afghanistan, sometimes used in a looser sense to include Balochistan, Tajikistan, and Uzbekistan the northeastern area of Iran, until 2004 comprising Khorasan Province, subsequently divided into: South Khorasan Province North Khorasan Province Razavi Khorasan Province
 
-### test_query817 · negative_test_query817_00006 · PARTIAL
+### test_query472 · negative_test_query472_00001 · PARTIAL
 
-Windows 195248 / 574673 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15144 passage 6
+Windows 191019 / 815478 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 2006 passage 2
 
-Common carotid splits into internal and external branches
+Iran&#x27;s area, regional rank, Turkey and Pakistan borders
 
 Evaluation | Training
 ---|---
-সাধারণ ক্যারোটিড ধমনী ঘাড়ে রক্ত সরবরাহ করে। এটি আবার অভ্যন্তরীণ ক্যারোটিড ধমনী এবং বাহ্যিক ক্যারোটিড ধমনীতে বিভক্ত হয়। | n the artery and vein, on a plane posterior to both. On opening the sheath, each of these three structures is seen to have a separate fibrous cover. At approximately the level of the fourth cervical vertebra, the common carotid artery splits (&quot;bifurcates&quot; in literature) into an internal carotid artery (ICA) and an external carotid artery (ECA). While both branches travel upward, the internal carotid takes a deeper (
+সৌদি আরবের পর ইরান মধ্যপ্রাচ্যের দ্বিতীয় বৃহত্তম দেশ। দেশটির মোট আয়তন ১৬,৪৮,০০০ বর্গকিলোমিটার। দেশটি মোটামুটি ত্রিভুজাকৃতির, যার দীর্ঘতম বাহু প্রায় ২,৫০০ কিমি দীর্ঘ এবং যা উত্তর-পশ্চিমে তুরষ্কের সাথে সীমান্তে শুরু হয়ে দক্ষিণ-পূর্বে পাকিস্তান সীমান্তে এসে শেষ হয়েছে। ত্রিভুজের তৃতীয় শীর্ষটি উত্তর পূর্বে ইরানের সাথে তুর্কমেনিস্তানের সীমানার মাঝামাঝি অবস্থিত। উত্তর-দক্ষিণে ইরানের সর্বোচ্চ বিস্তার | Iran (/aɪˈræn/ or i/ɪˈrɑːn/; Persian: Irān – ایران‎‎ [ʔiːˈɾɒːn] ( listen)), also known as Persia (/ˈpɜːrʒə/ or /ˈpɜːrʃə/), officially the Islamic Republic of Iran (جمهوری اسلامی ایران – Jomhuri ye Eslāmi ye Irān [d͡ʒomhuːˌɾije eslɒːˌmije ʔiːˈɾɒːn]), is a sovereign state in Western Asia. It is bordered to the northwest by Armenia, the de facto Nagorno-Karabakh Republic, and Azerbaijan; to the north by Kazakhstan and Russia across the Caspian Sea; to the northeast by Turkmenistan; to the east by Afghanistan and Pakistan; to the south by the Persian Gulf and the Gulf of Oman; and to the west by Turkey and Iraq. Comprising a land area of 1,648,195 km2 (636,372 sq mi), it is the second-largest country in the Middle East and the 18th-largest in the world. With 78.4 million inhabitants, Iran is the world&#x27;s 17th-most-populous country. It is the only country that has both a Caspian Sea and an Indian Ocean coastline. Iran has long been of geostrategic importance because of its central location in Eurasia and Western Asia,
 
-### test_query817 · negative_test_query817_00006 · PARTIAL
+### test_query472 · negative_test_query472_00001 · PARTIAL
 
-Windows 195248 / 574666 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15144 passage 3
+Windows 191019 / 387189 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 241 passage 4
 
-Internal and external carotid bifurcation, external supplies neck
+Iran&#x27;s area and Turkey, Pakistan and Turkmenistan borders
 
 Evaluation | Training
 ---|---
-সাধারণ ক্যারোটিড ধমনী ঘাড়ে রক্ত সরবরাহ করে। এটি আবার অভ্যন্তরীণ ক্যারোটিড ধমনী এবং বাহ্যিক ক্যারোটিড ধমনীতে বিভক্ত হয়। | otid artery splits (&quot;bifurcates&quot; in literature) into an internal carotid artery (ICA) and an external carotid artery (ECA). While both branches travel upward, the internal carotid takes a deeper (more internal) path, eventually travelling up into the skull to supply the brain. The external carotid artery travels more closely to the surface, and sends off numerous branches that supply the neck and face. At the lower part of the neck the common carotid artery is very deeply seated, being covered by the integument, superficial fascia, the platysma muscle, deep cervical fascia, the sternocleidomastoid muscle, the sternohyoid, sternothyroid, and the omohyoid; in the upper part of its course it is more superficial, being covered merely by the integument, the superficial fascia, the platysma, deep cervical fascia, and medial margin of the sternocleidomastoid. When the sternocleidomastoid muscle is drawn backward, the artery is seen to be contained in a triangular space known as the carotid triangle. This space is bounded behind by the sternocleidomastoid, above by the stylohyoid and
+সৌদি আরবের পর ইরান মধ্যপ্রাচ্যের দ্বিতীয় বৃহত্তম দেশ। দেশটির মোট আয়তন ১৬,৪৮,০০০ বর্গকিলোমিটার। দেশটি মোটামুটি ত্রিভুজাকৃতির, যার দীর্ঘতম বাহু প্রায় ২,৫০০ কিমি দীর্ঘ এবং যা উত্তর-পশ্চিমে তুরষ্কের সাথে সীমান্তে শুরু হয়ে দক্ষিণ-পূর্বে পাকিস্তান সীমান্তে এসে শেষ হয়েছে। ত্রিভুজের তৃতীয় শীর্ষটি উত্তর পূর্বে ইরানের সাথে তুর্কমেনিস্তানের সীমানার মাঝামাঝি অবস্থিত। উত্তর-দক্ষিণে ইরানের সর্বোচ্চ বিস্তার | Iran has an area of 1,648,195 km2 (636,372 sq mi). Iran lies between latitudes 24° and 40° N, and longitudes 44° and 64° E. Its borders are with Azerbaijan (611 km or 380 mi, with Azerbaijan-Naxcivan exclave, 179 km or 111 mi) and Armenia (35 km or 22 mi) to the north-west; the Caspian Sea to the north; Turkmenistan (992 km or 616 mi) to the north-east; Pakistan (909 km or 565 mi) and Afghanistan (936 km or 582 mi) to the east; Turkey (499 km or 310 mi) and Iraq (1,458 km or 906 mi) to the west; and finally the waters of the Persian Gulf and the Gulf of Oman to the south.
 
-### test_query82 · negative_test_query82_00003 · PARTIAL
+### test_query472 · negative_test_query472_00001 · PARTIAL
 
-Windows 186327 / 1486633 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4388 passage 14
+Windows 191019 / 485874 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 4175 passage 6
 
-Lanka kidnapping, monkey army, Ravana slain and rescue
+Iran&#x27;s area, regional rank and three neighboring states
 
 Evaluation | Training
 ---|---
-া লক্ষ্মীর অবতার বলা হয়ে থাকে। তাই তিনি রাবণ কর্তৃক হরণ হওয়ার আগেই বৈকুণ্ঠে চলে যান এবং ছায়া সীতা রেখে যান। পরে রাবণ সীতাকে হরণ করে লঙ্কায় নিয়ে গেলে রাম ও রাবণের মধ্যে সংঘাতের সূত্রপাত হয়। কিষ্কিন্ধ্যার বানরদের সহায়তায় রাম রাবণকে পরাজিত ও নিহত করে সীতাকে উদ্ধার করেন। শ্রীরামচন্দ্র রাবণের ছোট ভাই বিভীষণ কে লঙ্কার রাজা করেন। এবং নিজের রাজ্যে ফিরে আসেন। সীতা উদ্ধারের পর সীতার অগ্নিপরীক্ষা হয়। সেই সময় | Ravana (; , , ) is a multi-headed rakshasa king of the island of Lanka, and the chief antagonist in the Hindu epic Ramayana. In the Ramayana, Ravana is described as the eldest son of sage Vishrava and Kaikesi. He abducted Prince Rama&#x27;s wife, Sita, and took her to his kingdom of Lanka, where he held her in the Ashoka Vatika. Rama, with the support of vanara King Sugriva and his army of vanaras, launched an invasion against Ravana in Lanka. Ravana was subsequently slain, and Rama rescued his beloved wife Sita.
+সৌদি আরবের পর ইরান মধ্যপ্রাচ্যের দ্বিতীয় বৃহত্তম দেশ। দেশটির মোট আয়তন ১৬,৪৮,০০০ বর্গকিলোমিটার। দেশটি মোটামুটি ত্রিভুজাকৃতির, যার দীর্ঘতম বাহু প্রায় ২,৫০০ কিমি দীর্ঘ এবং যা উত্তর-পশ্চিমে তুরষ্কের সাথে সীমান্তে শুরু হয়ে দক্ষিণ-পূর্বে পাকিস্তান সীমান্তে এসে শেষ হয়েছে। ত্রিভুজের তৃতীয় শীর্ষটি উত্তর পূর্বে ইরানের সাথে তুর্কমেনিস্তানের সীমানার মাঝামাঝি অবস্থিত। উত্তর-দক্ষিণে ইরানের সর্বোচ্চ বিস্তার | Iran (/aɪˈræn/ or i/ɪˈrɑːn/; Persian: Irān – ایران‎‎ [ʔiːˈɾɒːn] ( listen)), also known as Persia (/ˈp��ːrʒə/ or /ˈp��ːrʃə/), officially the Islamic Republic of Iran (جمهوری اسلامی ایران – Jomhuri ye Eslāmi ye Irān [d͡ʒomhuːˌɾije eslɒːˌmije ʔiːˈɾɒːn]), is a sovereign state in Western Asia. It is bordered to the northwest by Armenia, the de facto Nagorno-Karabakh Republic, and Azerbaijan; to the north by Kazakhstan and Russia across the Caspian Sea; to the northeast by Turkmenistan; to the east by Afghanistan and Pakistan; to the south by the Persian Gulf and the Gulf of Oman; and to the west by Turkey and Iraq. Comprising a land area of 1,648,195 km2 (636,372 sq mi), it is the second-largest country in the Middle East and the 18th-largest in the
 
-### test_query82 · negative_test_query82_00003 · PARTIAL
+### test_query472 · negative_test_query472_00001 · PARTIAL
 
-Windows 186327 / 1062764 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8956 passage 11
+Windows 191019 / 698758 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 1153 passage 0
 
-Ravana kidnaps Sita, prompting war and eventual return
+Iran ranks second regionally and borders Turkmenistan
 
 Evaluation | Training
 ---|---
-া লক্ষ্মীর অবতার বলা হয়ে থাকে। তাই তিনি রাবণ কর্তৃক হরণ হওয়ার আগেই বৈকুণ্ঠে চলে যান এবং ছায়া সীতা রেখে যান। পরে রাবণ সীতাকে হরণ করে লঙ্কায় নিয়ে গেলে রাম ও রাবণের মধ্যে সংঘাতের সূত্রপাত হয়। কিষ্কিন্ধ্যার বানরদের সহায়তায় রাম রাবণকে পরাজিত ও নিহত করে সীতাকে উদ্ধার করেন। শ্রীরামচন্দ্র রাবণের ছোট ভাই বিভীষণ কে লঙ্কার রাজা করেন। এবং নিজের রাজ্যে ফিরে আসেন। সীতা উদ্ধারের পর সীতার অগ্নিপরীক্ষা হয়। সেই সময় | The Ramayana (; ) is a Sanskrit epic from ancient India, one of the two important epics of Hinduism, the other being the Mahābhārata. Together, they form the core of Hindu Literature. The epic, traditionally ascribed to the Maharishi Valmiki, narrates the life of Rama, a prince of Ayodhya in the kingdom of Kosala. The epic follows his fourteen-year exile to the forest urged by his father King Dasharatha, on the request of Rama&#x27;s stepmother Kaikeyi; his travels across forests in the Indian subcontinent with his wife Sita and brother Lakshmana; the kidnapping of Sita by Ravana, the king of Lanka, that resulted in war; and Rama&#x27;s eventual return to Ayodhya along with Sita to be crowned king amidst jubilation and celebration.
+সৌদি আরবের পর ইরান মধ্যপ্রাচ্যের দ্বিতীয় বৃহত্তম দেশ। দেশটির মোট আয়তন ১৬,৪৮,০০০ বর্গকিলোমিটার। দেশটি মোটামুটি ত্রিভুজাকৃতির, যার দীর্ঘতম বাহু প্রায় ২,৫০০ কিমি দীর্ঘ এবং যা উত্তর-পশ্চিমে তুরষ্কের সাথে সীমান্তে শুরু হয়ে দক্ষিণ-পূর্বে পাকিস্তান সীমান্তে এসে শেষ হয়েছে। ত্রিভুজের তৃতীয় শীর্ষটি উত্তর পূর্বে ইরানের সাথে তুর্কমেনিস্তানের সীমানার মাঝামাঝি অবস্থিত। উত্তর-দক্ষিণে ইরানের সর্বোচ্চ বিস্তার | Iran (Persian: ایران‎ ‎ &quot;Irān &quot; ] ), also known as Persia ( ), officially the Islamic Republic of Iran (Persian: جمهوری اسلامی ایران‎ ‎ &quot;Jomhuri-ye Eslāmi-ye Irān &quot; ), is a sovereign state in Western Asia. With over 79.92 million inhabitants (as of August 2017 ), Iran is the world&#x27;s 18th-most-populous country. Comprising a land area of 1648195 km2 , it is the second-largest country in the Middle East and the 17th-largest in the world. Iran is bordered to the northwest by Armenia, the &quot;de facto&quot; independent Republic of Artsakh, the Republic of Azerbaijan, and the Azerbaijani exclave of Nakhchivan; to the north by the Caspian Sea; to the northeast by Turkmenistan; to the east by Afghanistan and Pakistan; to the south by the Persian Gulf and the Gulf of Oman; and to the west by Turkey and Iraq. The country&#x27;s central location in Eurasia and Western Asia, and its proximity to the Strait of Hormuz, give it geostrategic importance. Tehran is the country&#x27;s capital and largest city, as well as its leading economic and cultural center.
 
-### test_query82 · negative_test_query82_00007 · PARTIAL
+### test_query472 · negative_test_query472_00001 · PARTIAL
 
-Windows 186332 / 1062764 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8956 passage 11
+Windows 191019 / 419371 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2811 passage 9
 
-Fourteen-year forest exile and Ravana kidnaps Sita
+Iran second largest in Middle East, matching area
 
 Evaluation | Training
 ---|---
-সীতাকে বিবাহের পর, রাম ১৪ বছরের জন্য বনবাসে গমন করলে, চিত্রকূট পর্বতে অবস্থান করেন। সেখানে স্বর্ণমৃগ রূপী মারীচ ছল করে রাম ও লক্ষ্মণকে দূরে নিয়ে যান, আর রাবণ সীতাকে হরণ করে। | The Ramayana (; ) is a Sanskrit epic from ancient India, one of the two important epics of Hinduism, the other being the Mahābhārata. Together, they form the core of Hindu Literature. The epic, traditionally ascribed to the Maharishi Valmiki, narrates the life of Rama, a prince of Ayodhya in the kingdom of Kosala. The epic follows his fourteen-year exile to the forest urged by his father King Dasharatha, on the request of Rama&#x27;s stepmother Kaikeyi; his travels across forests in the Indian subcontinent with his wife Sita and brother Lakshmana; the kidnapping of Sita by Ravana, the king of Lanka, that resulted in war; and Rama&#x27;s eventual return to Ayodhya along with Sita to be crowned king amidst jubilation and celebration.
+সৌদি আরবের পর ইরান মধ্যপ্রাচ্যের দ্বিতীয় বৃহত্তম দেশ। দেশটির মোট আয়তন ১৬,৪৮,০০০ বর্গকিলোমিটার। দেশটি মোটামুটি ত্রিভুজাকৃতির, যার দীর্ঘতম বাহু প্রায় ২,৫০০ কিমি দীর্ঘ এবং যা উত্তর-পশ্চিমে তুরষ্কের সাথে সীমান্তে শুরু হয়ে দক্ষিণ-পূর্বে পাকিস্তান সীমান্তে এসে শেষ হয়েছে। ত্রিভুজের তৃতীয় শীর্ষটি উত্তর পূর্বে ইরানের সাথে তুর্কমেনিস্তানের সীমানার মাঝামাঝি অবস্থিত। উত্তর-দক্ষিণে ইরানের সর্বোচ্চ বিস্তার | Iran ( or; ), also known as Persia ( or), officially the Islamic Republic of Iran (), is a sovereign state in Western Asia. It is bordered to the northwest by Armenia, the de facto Nagorno-Karabakh Republic, and Azerbaijan; to the north by Kazakhstan and Russia across the Caspian Sea; to the northeast by Turkmenistan; to the east by Afghanistan and Pakistan; to the south by the Persian Gulf and the Gulf of Oman; and to the west by Turkey and Iraq. Comprising a land area of 1648195 km2, it is the second-largest country in the Middle East and the 18th-largest in the world. With 78.4 million inhabitants, Iran is the world&#x27;s 17th-most-populous country. It is the only country with both a Caspian Sea and an Indian Ocean coastline. The country&#x27;s central location in Eurasia and Western Asia, and its proximity to the Strait of Hormuz, make it of great geostrategic importance. Tehran is the country&#x27;s capital and largest city as well as its leading economic center. Iran is heir to one of the world&#x27;s oldest civilizations, beginning with the
 
-### test_query82 · negative_test_query82_00007 · DIFFERENT
+### test_query472 · negative_test_query472_00002 · PARTIAL
 
-Windows 186332 / 1486633 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4388 passage 14
+Windows 191021 / 398142 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 1803 passage 13
 
-Kidnapping shared amid otherwise different story details
+Zagros spans western Iranian plateau northwest to southeast
 
 Evaluation | Training
 ---|---
-সীতাকে বিবাহের পর, রাম ১৪ বছরের জন্য বনবাসে গমন করলে, চিত্রকূট পর্বতে অবস্থান করেন। সেখানে স্বর্ণমৃগ রূপী মারীচ ছল করে রাম ও লক্ষ্মণকে দূরে নিয়ে যান, আর রাবণ সীতাকে হরণ করে। | Ravana (; , , ) is a multi-headed rakshasa king of the island of Lanka, and the chief antagonist in the Hindu epic Ramayana. In the Ramayana, Ravana is described as the eldest son of sage Vishrava and Kaikesi. He abducted Prince Rama&#x27;s wife, Sita, and took her to his kingdom of Lanka, where he held her in the Ashoka Vatika. Rama, with the support of vanara King Sugriva and his army of vanaras, launched an invasion against Ravana in Lanka. Ravana was subsequently slain, and Rama rescued his beloved wife Sita.
+ইরানের অভ্যন্তরীণ মালভূমিগুলি প্রায় সম্পূর্ণরূপে পর্বতবেষ্টিত। জগ্রোস পর্বতমালা প্রধান পর্বতমালা এবং এটি দেশটির ভেতরে দিয়ে উত্তর-পশ্চিম থেকে দক্ষিণ-পূর্বে ১,৬০০ কিলোমিটারেরও বেশি দৈর্ঘ্য জুড়ে বিস্তৃত। পারস্য উপসাগরের উত্তর উপকূলের খোঁজেস্তন ছাড়া পশ্চিম ইরানের প্রায় পুরোটাই জগ্রোস পর্বতমালায় গঠিত। পর্বতমালাটির মধ্য অংশ প্রস্থে প্রায় ৩৪০ কিমি চওড়া। এর অধিকাংশ চূড়া ৪,০০০ মিটারেরও অধিক | The Zagros Mountains (Persian: رشته كوه زاگرس‎ ‎ , Kurdish: زنجیره‌چیای زاگر��س‎ ; &quot;Çiyayên Zagrosê&quot;, Lurish: ک��یەلی زاگروس, Syriac: ����̣��������ܐ ����������������‎ , Arabic: جبال زغروس‎ ‎ Aramaic: ������ ��������,) form the largest mountain range in Iran, Iraq and southeastern Turkey. This mountain range has a total length of 1,500 km (932 mi). The Zagros mountain range begins in northwestern Iran and roughly corresponds to Iran&#x27;s western border, and it spans the whole length of the western and southwestern Iranian plateau, ending at the Strait of Hormuz. The highest point in the Zagros Mountains is Dena.
 
-### test_query821 · negative_test_query821_00005 · PARTIAL
+### test_query472 · negative_test_query472_00002 · PARTIAL
 
-Windows 195299 / 867117 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 5633 passage 0
+Windows 191021 / 1590191 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 19924 passage 1
 
-Temporary hell, karmic rebirth and liberating self-knowledge
+Zagros starts northwest and spans western Iranian plateau
 
 Evaluation | Training
 ---|---
-অগ্নিপুরাণ বলেছে যে, নিজের মনের দ্বারা সৃষ্ট যন্ত্রণাকে চিনতে পেরে জ্ঞান অর্জনের মাধ্যমে এই ধরনের দ্রবীভূত করা যেতে পারে। এটি জন্ম ও পুনর্জন্মের চক্র (সংসার) এবং এর মধ্যে একটি অস্থায়ী বাসস্থান ব্যাখ্যা করে। এটি বলে যে ব্যক্তি তাদের পূর্বজন্মে তাদের কর্মের ভিত্তিতে পৃথিবীতে জন্মগ্রহণ করেন। এতে বলা হয়েছে যে ব্যক্তি যিনি বেশিরভাগ পাপপূর্ণ জীবন যাপন করেছেন তিনি নরকে তাদের পাপের জন্য নতুন রূপ ধারণ করার আগে | There is no permanent heaven or hell in Hinduism. In the afterlife, based on one&#x27;s karma, the soul is reborn as another being in heaven, hell, or a living being on earth (human, animal). Gods too die once their past karmic merit runs out, as do those in hell, and they return getting another chance on earth. This reincarnation continues, endlessly in cycles, until one embarks on a spiritual pursuit, realizes self - knowledge, and thereby gains mokṣa, the final release out of the reincarnation cycles. This release is believed to be a state of utter bliss, which Hindu traditions believe is either related or identical to Brahman, the unchanging reality that existed before the creation of universe, continues to exist, and shall exist after the universe ends.
+ইরানের অভ্যন্তরীণ মালভূমিগুলি প্রায় সম্পূর্ণরূপে পর্বতবেষ্টিত। জগ্রোস পর্বতমালা প্রধান পর্বতমালা এবং এটি দেশটির ভেতরে দিয়ে উত্তর-পশ্চিম থেকে দক্ষিণ-পূর্বে ১,৬০০ কিলোমিটারেরও বেশি দৈর্ঘ্য জুড়ে বিস্তৃত। পারস্য উপসাগরের উত্তর উপকূলের খোঁজেস্তন ছাড়া পশ্চিম ইরানের প্রায় পুরোটাই জগ্রোস পর্বতমালায় গঠিত। পর্বতমালাটির মধ্য অংশ প্রস্থে প্রায় ৩৪০ কিমি চওড়া। এর অধিকাংশ চূড়া ৪,০০০ মিটারেরও অধিক | The Zagros Mountains (; ; ; ; Luri: Kuh hā-ye Zāgros کویا زاگرس or کوه یل زاگرس) are a long mountain range in Iran, northern Iraq, and southeastern Turkey. This mountain range has a total length of . The Zagros mountain range begins in northwestern Iran and roughly follows Iran&#x27;s western border while covering much of southeastern Turkey and northeastern Iraq. From this border region, the range continues to the southeast under also the waters of the Persian Gulf. It spans the southern parts of the Armenian highland, the whole length of the western and southwestern Iranian plateau, ending at the Strait of Hormuz. The highest point is Mount Dena, at .
 
-### test_query821 · negative_test_query821_00006 · PARTIAL
+### test_query472 · negative_test_query472_00002 · PARTIAL
 
-Windows 195301 / 468992 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5457 passage 5
+Windows 191021 / 387813 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 324 passage 3
 
-Higher knowledge dispels ignorance and reveals unity
+Zagros dominates western mountains, Khuzestan outside plateau
 
 Evaluation | Training
 ---|---
-অত্যন্তিকপ্রলয় ঈশ্বরের জ্ঞানের মাধ্যমে অর্জন করা হয়, যা ঘটে যখন কেউ পরমাত্মা, পরম আত্মার সেবায় নিজেকে হারায়। এটি এই স্বীকৃতির সাথে জড়িত যে অভূতপূর্ব মহাবিশ্বে ঘটে যাওয়া কারণ এবং প্রভাবের বেশিরভাগই হল মায়া, বিভ্রম এবং যে সমস্ত কিছুর শুরু ও শেষ আছে তা বাস্তব নয়। নিজের আত্মা ও পরমাত্মার মধ্যে কোন পার্থক্য নেই এই উপলব্ধি দিয়ে কেউ অবিদ্যা (অজ্ঞান) জয় করে। যখন কেউ অবশেষে এই সত্যটি উপলব্ধি করে, তখন আত্মবোধ | over evil&quot; refers to the light of higher knowledge dispelling all ignorance, the ignorance that masks one&#x27;s true nature, not as the body, but as the unchanging, infinite, immanent and transcendent reality. With this awakening comes compassion and the awareness of the oneness of all things, and knowledge overcomes ignorance. Diwali is the celebration of this inner light over spiritual darkness, knowledge over
+ইরানের অভ্যন্তরীণ মালভূমিগুলি প্রায় সম্পূর্ণরূপে পর্বতবেষ্টিত। জগ্রোস পর্বতমালা প্রধান পর্বতমালা এবং এটি দেশটির ভেতরে দিয়ে উত্তর-পশ্চিম থেকে দক্ষিণ-পূর্বে ১,৬০০ কিলোমিটারেরও বেশি দৈর্ঘ্য জুড়ে বিস্তৃত। পারস্য উপসাগরের উত্তর উপকূলের খোঁজেস্তন ছাড়া পশ্চিম ইরানের প্রায় পুরোটাই জগ্রোস পর্বতমালায় গঠিত। পর্বতমালাটির মধ্য অংশ প্রস্থে প্রায় ৩৪০ কিমি চওড়া। এর অধিকাংশ চূড়া ৪,০০০ মিটারেরও অধিক | Iran consists of the Iranian Plateau with the exception of the coasts of the Caspian Sea and Khuzestan Province. It is one of the world&#x27;s most mountainous countries, its landscape dominated by rugged mountain ranges that separate various basins or plateaux from one another. The populous western part is the most mountainous, with ranges such as the Caucasus, Zagros and Alborz Mountains; the last contains Iran&#x27;s highest point, Mount Damavand at 5,610 m (18,406 ft), which is also the highest mountain on the Eurasian landmass west of the Hindu Kush.
 
-### test_query823 · negative_test_query823_00002 · PARTIAL
+### test_query472 · negative_test_query472_00003 · PARTIAL
 
-Windows 195319 / 1436317 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 49286 passage 5
+Windows 191023 / 1599909 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 21552 passage 1
 
-Scientific investigation summarized in Nature
+Alborz&#x27;s southern Caspian span and central Damavand
 
 Evaluation | Training
 ---|---
-হ্যামারের এই আবিষ্কার সায়েন্স, ন্যাচার এর মত বিজ্ঞান সাময়িকীতে এবং সায়েন্টিফিক আমেরিকান পত্রিকার একটি সংক্ষিপ্ত আলোচনায় তুলে ধরা হয়। | His investigations were subsequently published in Comptes Rendus, and a summary of his findings were published in the journal Nature. The article&#x27;s summary in Nature appeared thus:
+ইরানের উত্তর প্রান্তে একটি খাড়া, সরু পর্বতমালা কাস্পিয়ান সাগরের পুরো দক্ষিণ তীর জুড়ে অবস্থিত; এর নাম আলবোর্জ পর্বতমালা। এই পর্বতমালাটি প্রায় ৬০০ কিমি দীর্ঘ এবং এর গড় প্রস্থ প্রায় ১০০ কিমি। ইরানের সর্বোচ্চ পর্বতশৃঙ্গ দামভান্দ (৫,৬৭০ মি) এই পর্বতমালার মধ্যভাগে অবস্থিত। আলবোর্জের আরও অনেকগুলি চূড়া ৩,৬০০ মিটার ছাড়িয়ে গেছে। এই পর্বতমালার উত্তর ঢালের অরণ্যে সারা বছর ধরে ব্যাপক বৃষ্টিপাত হয়। এই পর্বতমালা | The Alborz ( ) range, also spelled as Alburz, Elburz or Elborz, is a mountain range in northern Iran that stretches from the border of Azerbaijan along the western and entire southern coast of the Caspian Sea and finally runs northeast and merges into the smaller Aladagh Mountains and borders in the northeast on the parallel mountain ridge Kopet Dag in the northern parts of Khorasan. All these mountains are part of the much larger Alpide belt. This mountain range is divided into the Western, Central, and Eastern Alborz Mountains. The Western Alborz Range (usually called the Talysh) runs south-southeastward almost along the western coast of the Caspian Sea. The Central Alborz (the Alborz Mountains in the strictest sense) runs from west to east along the entire southern coast of the Caspian Sea, while the Eastern Alborz Range runs in a northeasterly direction, toward the northern parts of the Khorasan region, southeast of the Caspian Sea. Mount Damavand, the highest mountain in Iran measuring 5,610.0 m (18,405.5 ft), is located in the Central Alborz Mountains. Mount Damavand is the
 
-### test_query828 · negative_test_query828_00005 · PARTIAL
+### test_query472 · negative_test_query472_00003 · PARTIAL
 
-Windows 195382 / 599485 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16904 passage 3
+Windows 191023 / 705735 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 1957 passage 9
 
-Abraham supplies Hagar bread and water, Beersheba wandering
+Alborz spans south Caspian, Damavand highest in Iran
 
 Evaluation | Training
 ---|---
-১৪) পরে অব্রাহাম প্রত্যূষে উঠিয়া রুটী ও জলপূর্ণ কুপা লইয়া হাগারের স্কন্ধে দিয়া বালকটীকে সমর্পণ করিয়া তাহাকে বিদায় করিলেন। তাহাতে সে প্রস্থান করিয়া বের্‌-শেবা প্রান্তরে ঘূরিয়া বেড়াইল। | She declared that Ishmael would not share in Isaac&#x27;s inheritance. Abraham was greatly distressed by his wife&#x27;s words and sought the advice of his God. God told Abraham not to be distressed but to do as his wife commanded. God reassured Abraham that &quot;in Isaac shall seed be called to thee.&quot; () He also said that Ishmael would make a nation, &quot;because he is thy seed&quot;. () Early the next morning, Abraham brought Hagar and Ishmael out together. He gave her bread and water and sent them away. The two wandered in the wilderness of Beersheba until her bottle of water was completely consumed. In a moment of despair, she burst into tears. After God heard the boy&#x27;s voice, an angel of the Lord confirmed to Hagar that he would become a great nation. A well of water then appeared so that it saved their lives. As the boy grew, he became a skilled archer living in the wilderness of Paran. Eventually his mother found a wife for Ishmael from her home country, the land of Egypt. () Abraham and Isaac At some point in Isaac&#x27;s youth, Abraham was commanded by God to offer his son up as a sacrifice in the
+ইরানের উত্তর প্রান্তে একটি খাড়া, সরু পর্বতমালা কাস্পিয়ান সাগরের পুরো দক্ষিণ তীর জুড়ে অবস্থিত; এর নাম আলবোর্জ পর্বতমালা। এই পর্বতমালাটি প্রায় ৬০০ কিমি দীর্ঘ এবং এর গড় প্রস্থ প্রায় ১০০ কিমি। ইরানের সর্বোচ্চ পর্বতশৃঙ্গ দামভান্দ (৫,৬৭০ মি) এই পর্বতমালার মধ্যভাগে অবস্থিত। আলবোর্জের আরও অনেকগুলি চূড়া ৩,৬০০ মিটার ছাড়িয়ে গেছে। এই পর্বতমালার উত্তর ঢালের অরণ্যে সারা বছর ধরে ব্যাপক বৃষ্টিপাত হয়। এই পর্বতমালা | Alborz ( Persian: البرز‎ ‎ ), also spelled as Alburz, Elburz or Elborz, is a mountain range in northern Iran that stretches from the border of Azerbaijan along the western and entire southern coast of the Caspian Sea and finally runs northeast and merges into the Aladagh Mountains in the northern parts of Khorasan. This mountain range is divided into Western, Central, and Eastern Alborz Mountains. The Western Alborz Range (usually called the Talish Mountains) runs south-southeastward almost along the western coast of the Caspian Sea. The Central Alborz (the Alborz Mountains in the strictest sense) runs from west to east along the entire southern coast of the Caspian Sea, while the Eastern Alborz runs in a northeasterly direction towards the northern parts of the Khorasan region southeast of the Caspian Sea. Mount Damavand, the highest mountain in Iran, is located in the Central Alborz Mountains.
 
-### test_query829 · negative_test_query829_00000 · PARTIAL
+### test_query472 · negative_test_query472_00003 · PARTIAL
 
-Windows 195385 / 1456294 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 683 passage 4
+Windows 191023 / 1599910 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 21552 passage 1
 
-Hangzhou sub-provincial and fourth-largest Chinese metropolitan area
+Highest Iranian peak Damavand in central Alborz
 
 Evaluation | Training
 ---|---
-হাংচৌ একটি উপ-প্রাদেশিক শহর হিসেবে শ্রেণীকৃত হয়েছে। এটি হাংচৌ মহানগর এলাকার কেন্দ্রে অবস্থিত, যা সমগ্র চীনের চতুর্থ বৃহত্তম মহানগর এলাকা। ২০১০ সালের চীনা জনগণনা অনুযায়ী হাংচৌ মহানগর এলাকার আয়তন এবং এতে প্রায় ২ কোটি ১১ লক্ষ লোক বাস করে। প্রশাসনিকভাবে শহরটিকে ১০টি পৌর জেলা, ১টি কাউন্টি-স্তরের শহর এবং ২টি কাউন্টিতে ভাগ করা হয়েছে। মূল হাংচৌ পৌরজেলাটিতে ২০১৫ সালে প্রায় ৯০ লক্ষ নিবন্ধিত অধিবাসী ছিল। | Hangzhou ( () or (); , , Standard Mandarin pronunciation: ), also romanized as Hangchow, is the capital and most populous city of Zhejiang, China. It is located in the northwestern part of the province, sitting at the head of Hangzhou Bay, which separates Shanghai and Ningbo. Hangzhou grew to prominence as the southern terminus of the Grand Canal and has been one of China&#x27;s most renowned and prosperous cities for much of the last millennium. It is a major economic and e-commerce hub within China, and the second biggest city in the Yangtze Delta after Shanghai. Hangzhou is classified as a sub-provincial city and forms the core of the Hangzhou metropolitan area, the fourth-largest in China after Guangzhou-Shenzhen Pearl River agglomeration, Shanghai-Suzhou-Wuxi-Changzhou conurbation and Beijing. As of 2019, the Hangzhou metropolitan area was estimated to produce a gross metropolitan product (nominal) of 3.2 trillion yuan ($486.53 billion), making it larger than the economy of Nigeria (the largest in Africa). As of the 2020 Chinese census, it had a total population of 11,936,010
+ইরানের উত্তর প্রান্তে একটি খাড়া, সরু পর্বতমালা কাস্পিয়ান সাগরের পুরো দক্ষিণ তীর জুড়ে অবস্থিত; এর নাম আলবোর্জ পর্বতমালা। এই পর্বতমালাটি প্রায় ৬০০ কিমি দীর্ঘ এবং এর গড় প্রস্থ প্রায় ১০০ কিমি। ইরানের সর্বোচ্চ পর্বতশৃঙ্গ দামভান্দ (৫,৬৭০ মি) এই পর্বতমালার মধ্যভাগে অবস্থিত। আলবোর্জের আরও অনেকগুলি চূড়া ৩,৬০০ মিটার ছাড়িয়ে গেছে। এই পর্বতমালার উত্তর ঢালের অরণ্যে সারা বছর ধরে ব্যাপক বৃষ্টিপাত হয়। এই পর্বতমালা | n, southeast of the Caspian Sea. Mount Damavand, the highest mountain in Iran measuring 5,610.0 m (18,405.5 ft), is located in the Central Alborz Mountains. Mount Damavand is the 12th most prominent peak in the world and the second most prominent in Asia after Mount Everest.
 
-### test_query829 · negative_test_query829_00006 · PARTIAL
+### test_query472 · negative_test_query472_00003 · PARTIAL
 
-Windows 195394 / 1468461 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2114 passage 5
+Windows 191023 / 387813 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 324 passage 3
 
-Hangzhou is associated with Chinese e-commerce company Alibaba
+Alborz contains Damavand, Iran&#x27;s highest peak
 
 Evaluation | Training
 ---|---
-হাংচৌ চীনের একটি উঠতি প্রযুক্তিকেন্দ্র। এখানেই চীনের সর্ববৃহৎ ইন্টারনেট ব্যবসা বা ই-কমার্স প্রতিষ্ঠান আলিবাবার প্রধান কার্যালয়টি অবস্থিত। শহরটি ২০১৬ সালে ১১তম জি২০ সম্মেলনটির আয়োজন করে। | Alibaba Group Holding Limited, or Alibaba (), is a Chinese multinational technology company specializing in e-commerce, retail, Internet, and technology. Founded on 28 June 1999 in Hangzhou, Zhejiang, the company provides consumer-to-consumer (C2C), business-to-consumer (B2C), and business-to-business (B2B) sales services via Chinese and global marketplaces, as well as local consumer, digital media and entertainment, logistics and cloud computing services. It owns and operates a diverse portfolio of companies around the world in numerous business sectors.
+ইরানের উত্তর প্রান্তে একটি খাড়া, সরু পর্বতমালা কাস্পিয়ান সাগরের পুরো দক্ষিণ তীর জুড়ে অবস্থিত; এর নাম আলবোর্জ পর্বতমালা। এই পর্বতমালাটি প্রায় ৬০০ কিমি দীর্ঘ এবং এর গড় প্রস্থ প্রায় ১০০ কিমি। ইরানের সর্বোচ্চ পর্বতশৃঙ্গ দামভান্দ (৫,৬৭০ মি) এই পর্বতমালার মধ্যভাগে অবস্থিত। আলবোর্জের আরও অনেকগুলি চূড়া ৩,৬০০ মিটার ছাড়িয়ে গেছে। এই পর্বতমালার উত্তর ঢালের অরণ্যে সারা বছর ধরে ব্যাপক বৃষ্টিপাত হয়। এই পর্বতমালা | Iran consists of the Iranian Plateau with the exception of the coasts of the Caspian Sea and Khuzestan Province. It is one of the world&#x27;s most mountainous countries, its landscape dominated by rugged mountain ranges that separate various basins or plateaux from one another. The populous western part is the most mountainous, with ranges such as the Caucasus, Zagros and Alborz Mountains; the last contains Iran&#x27;s highest point, Mount Damavand at 5,610 m (18,406 ft), which is also the highest mountain on the Eurasian landmass west of the Hindu Kush.
 
-### test_query829 · negative_test_query829_00007 · PARTIAL
+### test_query472 · negative_test_query472_00004 · PARTIAL
 
-Windows 195395 / 521405 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 11063 passage 0
+Windows 191027 / 435505 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 3060 passage 2
 
-Mandarin and Wu Hangzhounese spoken locally
+December 2003 quake destroyed Bam and killed thousands
 
 Evaluation | Training
 ---|---
-হাংচৌয়ের স্থানীয় অধিবাসীরা উ ভাষার একটি উপভাষা হাংচৌ ভাষাতে কথা বলে। তবে সরকারী ভাষা হিসেবে ম্যান্ডারিন ভাষা কথ্য ভাষা হিসেবে বহুল প্রচলিত। | Yuhang District &quot;Yúháng Qū&quot;) is a suburban district of Hangzhou, Zhejiang, in the People&#x27;s Republic of China. Its 2013 population was estimated at 1.17 million. Its inhabitants speak both Mandarin and a variety of Hangzhounese, a Wu dialect.
+াগ থেকে দেশটিতে অনেকগুলি বড় আকারের ভূমিকম্প ঘটেছে যাতে হাজার হাজার লোকের প্রাণহানি ঘটেছে। ১৯৯০ সালের জুনে আলবোর্জ ও জগ্রোসের মিলনস্থলে একটি ভয়াবহ ভূমিকম্পে প্রায় ৩৭,০০০ লোক মারা যান। ২০০৩ সালের ডিসেম্বরে দক্ষিণ ইরানে এক ভূমিকম্পে প্রাচীন নগরী বামের অধিকাংশ ধ্বংস হয়ে যায় এবং প্রায় ৩০,০০০ লোক মারা যান। ইরানের অনেকগুলি পর্বত আগ্নেয়। এদের মধ্যে কেবল দামভান্দ পর্বত ও দক্ষিণ-পূর্ব ইরানের কুহে তাফতান | The 2003 Bam earthquake struck the Kerman province of southeastern Iran at 01:56 UTC (5:26 AM Iran Standard Time) on December 26. The shock had a moment magnitude of 6.6 and a maximum Mercalli intensity of IX (&quot;Violent&quot;). The earthquake was particularly destructive in Bam, with the death toll amounting to at least 26,271 people and injuring up to 30,000. The effects of the earthquake were exacerbated by the use of mud brick as the standard construction medium; many of the area&#x27;s structures did not comply with earthquake regulations set in 1989.
 
-### test_query83 · negative_test_query83_00000 · PARTIAL
+### test_query473 · negative_test_query473_00004 · PARTIAL
 
-Windows 186334 / 527545 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12026 passage 4
+Windows 191039 / 844966 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 6888 passage 14
 
-Penicillium antibacterial substance named penicillin by Fleming
+Feynman used cargo cult science for apparent science
 
 Evaluation | Training
 ---|---
-ন কোনো অজানা ত্রুটির কারণে ছত্রাক আবাদ মাধ্যমে চলে এসে ছিল। ফ্লেমিং তখন ঐ ছত্রাকের প্রজাতি চিহ্নিত করতে ও তার জীবাণুনাশক বৈশিষ্ট্য পরীক্ষা করতের আগ্রহী হন। ছত্রাকটি ছিল পেনিসিলিয়াম (এখন জানা গেছে পেনিসিলিয়াম ক্রাইসোজেনাম Penicillium chrysogenum প্রজাতির)। ফলে ফ্লেমিং পেনিসিলিয়াম দ্বারা নিসৃত ঐ পদার্থের নাম দেন পেনিসিলিন (Penicillin)। পেনিসিলিয়াম একা নয়, অন্য আর এক প্রকার ছত্রাক প্রজাতি যেমন অ্যাস্পারজিলাস-ও (Aspergillus) পেনিসিলিন | the same effect in a Petri dish, where a number of disease-causing bacteria were killed by a fungus of the genus Penicillium. Fleming postulated that the effect is mediated by an antibacterial compound he named penicillin, and that its antibacterial properties could be exploited for chemotherapy. He initially characterized some of its biological properties, and attempted to use a crude preparation to treat some infections, but he was unable to pursue its further development without the aid of trained chemists. The first sulfonamide and first
+এটি গবেষণায় বা অনুমানমূলক একটি ক্ষেত্র যা বিজ্ঞান হিসাবে বৈধতা দাবি করার চেষ্টা করা সত্ত্বেও তারা বিজ্ঞানের মর্যাদা অর্জন করতে সক্ষম হবে না কখনও কখনও তাদেরকে ছদ্মবিজ্ঞান, fringe বিজ্ঞান, বা জাঙ্ক বিজ্ঞান হিসাবে উল্লেখ করা হয়। পদার্থবিদ রিচার্ড ফাইনম্যান &quot;cargo cult science&quot; শব্দটি ব্যবহার করেছেন তাদের ক্ষেত্রে যে গবেষকরা বিশ্বাস করেন যে তারা বিজ্ঞানের কাজ করছেন কারণ তাদের কার্যক্রমগুলিতে বিজ্ঞানের বাহ্যিক চেহারা রয়েছে | In 1974, Feynman delivered the Caltech commencement address on the topic of cargo cult science, which has the semblance of science, but is only pseudoscience due to a lack of &quot;a kind of scientific integrity, a principle of scientific thought that corresponds to a kind of utter honesty&quot; on the part of the scientist. He instructed the graduating class that &quot;The first principle is that you must not fool yourself—and you are the easiest person to fool. So you have to be very careful about that. After you&#x27;ve not fooled yourself, it&#x27;s easy not to fool other scientists. You just have to be honest in a conventional way after that.&quot;
 
-### test_query83 · negative_test_query83_00000 · PARTIAL
+### test_query474 · negative_test_query474_00003 · PARTIAL
 
-Windows 186334 / 1580857 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 18323 passage 0
+Windows 191049 / 815815 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 2085 passage 14
 
-Fleming discovers penicillin from mold; species naming differs
+Fields Medal for mathematicians awarded every four years
 
 Evaluation | Training
 ---|---
-ন কোনো অজানা ত্রুটির কারণে ছত্রাক আবাদ মাধ্যমে চলে এসে ছিল। ফ্লেমিং তখন ঐ ছত্রাকের প্রজাতি চিহ্নিত করতে ও তার জীবাণুনাশক বৈশিষ্ট্য পরীক্ষা করতের আগ্রহী হন। ছত্রাকটি ছিল পেনিসিলিয়াম (এখন জানা গেছে পেনিসিলিয়াম ক্রাইসোজেনাম Penicillium chrysogenum প্রজাতির)। ফলে ফ্লেমিং পেনিসিলিয়াম দ্বারা নিসৃত ঐ পদার্থের নাম দেন পেনিসিলিন (Penicillin)। পেনিসিলিয়াম একা নয়, অন্য আর এক প্রকার ছত্রাক প্রজাতি যেমন অ্যাস্পারজিলাস-ও (Aspergillus) পেনিসিলিন | Sir Alexander Fleming (6 August 1881 – 11 March 1955) was a Scottish physician and microbiologist, best known for discovering the world&#x27;s first broadly effective antibiotic substance, which he named penicillin. His discovery in 1928 of what was later named benzylpenicillin (or penicillin G) from the mould Penicillium rubens has been described as the &quot;single greatest victory ever achieved over disease&quot;. For this discovery, he shared the Nobel Prize in Physiology or Medicine in 1945 with Howard Florey and Ernst Boris Chain.
+ফিল্ডস পদক হচ্ছে গণিতের সবচেয়ে মর্যাদাপূর্ণ পুরস্কার যেটি ১৯৩৬ সালে যাত্রা শুরু করে, বর্তমানে প্রতি চার বছর পরপর এই পুরস্কার দেওয়া হয়। এই পুরষ্কারটিকে গণিতে নোবেল পুরষ্কারের সমতুল্য হিসেবে বিবেচনা করা হয়। তেইশটি উন্মুক্ত সমস্যার একটি বিখ্যাত তালিকা ১৯০০ সালে জার্মান গণিতবিদ ডাভিড হিলবের্ট তৈরি করেন যেটাকে বলা হয় &quot;Hilbert&#x27;s problems&quot;. এই তালিকাটি গণিতবিদদের মধ্যে অনেক বড় আলোড়ন তৈরি করে। এই সমস্যা গুলোর মধ্যে নয়টি | The Fields Medal is a prize awarded to two, three, or four mathematicians under 40 years of age at the International Congress of the International Mathematical Union (IMU), a meeting that takes place every four years.
 
-### test_query83 · negative_test_query83_00000 · PARTIAL
+### test_query475 · negative_test_query475_00000 · PARTIAL
 
-Windows 186334 / 527536 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12026 passage 0
+Windows 191055 / 858728 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 2074 passage 12
 
-Fleming observes Penicillium killing bacteria in culture
+Plasma suspends cellular components, approximately 55% by volume
 
 Evaluation | Training
 ---|---
-ন কোনো অজানা ত্রুটির কারণে ছত্রাক আবাদ মাধ্যমে চলে এসে ছিল। ফ্লেমিং তখন ঐ ছত্রাকের প্রজাতি চিহ্নিত করতে ও তার জীবাণুনাশক বৈশিষ্ট্য পরীক্ষা করতের আগ্রহী হন। ছত্রাকটি ছিল পেনিসিলিয়াম (এখন জানা গেছে পেনিসিলিয়াম ক্রাইসোজেনাম Penicillium chrysogenum প্রজাতির)। ফলে ফ্লেমিং পেনিসিলিয়াম দ্বারা নিসৃত ঐ পদার্থের নাম দেন পেনিসিলিন (Penicillin)। পেনিসিলিয়াম একা নয়, অন্য আর এক প্রকার ছত্রাক প্রজাতি যেমন অ্যাস্পারজিলাস-ও (Aspergillus) পেনিসিলিন | Antibiotics, also called antibacterials, are a type of antimicrobial drug used in the treatment and prevention of bacterial infections. They may either kill or inhibit the growth of bacteria. A limited number of antibiotics also possess antiprotozoal activity. Antibiotics are not effective against viruses such as the common cold or influenza, and their inappropriate use allows the emergence of resistant organisms. In 1928, Alexander Fleming identified penicillin, the first chemical compound with antibiotic properties. Fleming was working on a culture of disease-causing bacteria when he noticed the spores of a little green mold (Penicillium chrysogenum), in one of his culture plates. He observed that the presence of the mold killed or prevented the growth of the bacteria. Antibiotics revolutionized medicine in the 20th century, and have together with vaccination led to the near eradication of diseases such as tuberculosis in the developed world. Their effectiveness and easy access led to overuse, especially in livestock raising, prompting bacteria to develop resistance. This
+রক্ত একটি প্রোটিন-সমৃদ্ধ তরল দিয়ে গঠিত যা প্লাজমা বা রক্তরস নামে পরিচিত। রক্তরসে ভাসমান অবস্থায় কোষীয় উপাদানগুলো যেমন শ্বেত রক্তকণিকা, লোহিত রক্তকণিকা ও অণুচক্রিকা থাকে। মানব দেহের মোট ওজনের ৭-৮% হলো রক্ত, লোহিত রক্তকণিকার আয়তন মোট রক্তের ৪৫, রক্তরস ৫৪.৩% ও শ্বেত কণিকা প্রায় ০.৭%। রক্তের গড় আপেক্ষিক গুরুত্ব ১০৬০ kg/m3, যা বিশুদ্ধ পানির আপেক্ষিক গুরুত্ব ১০০০ kg/m3-এর কাছাকাছি। | Together, these three kinds of blood cells add up to a total 45% of the blood tissue by volume, with the remaining 55% of the volume composed of plasma, the liquid component of blood. The volume percentage of red blood cells in the blood (hematocrit) is measured by centrifuge or flow cytometry and is 45% of cells to total volume in males and 45% in females.

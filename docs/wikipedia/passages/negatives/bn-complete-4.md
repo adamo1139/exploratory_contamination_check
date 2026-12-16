@@ -2,1502 +2,1502 @@
 
 [Review summary](README.md)
 
-### test_query202 · negative_test_query202_00001 · PARTIAL
+### test_query1222 · negative_test_query1222_00000 · PARTIAL
 
-Windows 187709 / 605176 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17300 passage 3
+Windows 199926 / 596468 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16678 passage 10
 
-Virgil&#x27;s legend of Phoenician Dido founding Carthage
+Both discuss Tibetan governance through a dpon-chen under Mongol authority, with different named actors and administrative details.
 
 Evaluation | Training
 ---|---
-ফিনিশিয়ানরা (খ্রিস্টপূর্ব ১৫০০ – খ্রিস্টপূর্ব ৩০০) ভূমধ্যসাগর এবং আনাতুলিয়া জুড়ে ব্যবসা করত যদিও তাদের বেশিরভাগ ভ্রমণপথ আজও অজানা। কিছু ফিনিশিয়ান নিদর্শনগুলিতে টিনের উপস্থিতি বোঝায় যে তারা সম্ভবত ব্রিটেন ভ্রমণ করেছিলেন। ভার্জিলের আনিড এবং অন্যান্য প্রাচীন উৎস অনুসারে, কিংবদন্তি কুইন দিদো ছিলেন সোরের ফিনিশিয়ান যিনি উত্তর আফ্রিকায় যাত্রা করেছিলেন এবং কার্থেজ শহরটি প্রতিষ্ঠা করেছিলেন। | lis ). The Carthaginians were of Phoenician origin, with the Roman myth of their origin being that Dido, a Phoenician princess, was granted land by a local ruler based on how much land she could cover with a piece of cowhide. She ingeniously devised a method to extend the cowhide to a high proportion, thus gaining a large territory. She was also rejected by the Trojan prince Aeneas according to Virgil, thus creating a historical enmity between Cart
+য-ব্জা-পো নামক এক লামাকে &#x27;গ্রো-ম্গোন-ছোস-র্গ্যাল-&#x27;ফাগ্স-পার অধীনে থেকে দ্পোন-ছেন () নামক পদে অধিষ্ঠিত হয়ে সমগ্র তিব্বতের ওপর প্রশাসনিক ও রাজনৈতিক কর্তৃত্বের অধিকার দেওয়া হয়। এরপর মঙ্গোলদের তত্ত্বাবধানে তিব্বতে জনগণনা, ডাকবিভাগ ও সৈন্যনিয়োগ শুরু হয়। &#x27;গ্রো-ম্গোন-ছোস-র্গ্যাল-&#x27;ফাগ্স-পাকে সমগ্র মঙ্গোল সাম্রাজ্যের বৌদ্ধদের ওপর কর্তৃত্বের অধিকার দেওয়া হয়। এই সময় তিনি সা-স্ক্যা বৌদ্ধবিহার স্থাপন করলে | e divided between regional warlords and tribes with no dominant centralized authority. Yuan dynasty The Mongol Yuan dynasty, through the Bureau of Buddhist and Tibetan Affairs, or Xuanzheng Yuan, ruled Tibet through a top-level administrative department. One of the department&#x27;s purposes was to select a dpon-chen (&#x27;great administrator&#x27;), usually appointed by the lama and confirmed by the Mongol emperor in Beijing. The Sakya lama retained a degree of autonomy, acting as
 
-### test_query204 · negative_test_query204_00000 · PARTIAL
+### test_query1222 · negative_test_query1222_00000 · PARTIAL
 
-Windows 187725 / 1489825 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 4798 passage 2
+Windows 199926 / 713737 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 2902 passage 9
 
-Frazer&#x27;s two-volume 1921 Harvard-Heinemann edition
+Both describe Phagpa&#x27;s authority and the dpon-chen, while training adds the bureau&#x27;s jurisdiction and evaluation mentions specific reforms.
 
 Evaluation | Training
 ---|---
-Apollodorus, Apollodorus, The Library, with an English Translation by Sir James George Frazer, F.B.A., F.R.S. in 2 Volumes, Cambridge, MA, Harvard University Press; London, William Heinemann Ltd. 1921. | Apollodorus, The Library with an English Translation by Sir James George Frazer, F.B.A., F.R.S. in 2 Volumes, Cambridge, MA, Harvard University Press; London, William Heinemann Ltd. 1921. ISBN 0-674-99135-4. Online version at the Perseus Digital Library. Greek text available from the same website.
+য-ব্জা-পো নামক এক লামাকে &#x27;গ্রো-ম্গোন-ছোস-র্গ্যাল-&#x27;ফাগ্স-পার অধীনে থেকে দ্পোন-ছেন () নামক পদে অধিষ্ঠিত হয়ে সমগ্র তিব্বতের ওপর প্রশাসনিক ও রাজনৈতিক কর্তৃত্বের অধিকার দেওয়া হয়। এরপর মঙ্গোলদের তত্ত্বাবধানে তিব্বতে জনগণনা, ডাকবিভাগ ও সৈন্যনিয়োগ শুরু হয়। &#x27;গ্রো-ম্গোন-ছোস-র্গ্যাল-&#x27;ফাগ্স-পাকে সমগ্র মঙ্গোল সাম্রাজ্যের বৌদ্ধদের ওপর কর্তৃত্বের অধিকার দেওয়া হয়। এই সময় তিনি সা-স্ক্যা বৌদ্ধবিহার স্থাপন করলে | ave been analogous to the India Office in London during the British Raj. Besides holding the title of Imperial Preceptor or Dishi, Drogön Chögyal Phagpa, the fifth leader of the Sakya school of Tibetan Buddhism, was concurrently named the director of the Bureau of Buddhist and Tibetan Affairs. One of the department&#x27;s purposes was to select a &quot;dpon-chen&quot; (&#x27;great administrator&#x27;, a civilian administrator who governed Tibet when Sakya Lama was away), usually appointed by the lama and confirmed by the Mongol emperor in Beijing. Tibetan Buddhism was not only practiced within the capital Beijing but throughout the country. Apart from Tibetan affairs, the Bureau of Buddhist and Tibetan Affairs managed the entire Buddhist clergy throughout the realm (whether they were Han Chinese, Tibetan or Korean etc.), and supervised all temples, monasteries, and other Buddhist properties in the empire, at least in name. According to scholar Evelyn Rawski, it supervised 360 Buddhist monasteries. To emphasize its importance for Hangzhou, capital of the former Southern Song dynasty and the largest city in
 
-### test_query204 · negative_test_query204_00007 · PARTIAL
+### test_query1222 · negative_test_query1222_00000 · PARTIAL
 
-Windows 187732 / 1508608 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 7288 passage 2
+Windows 199926 / 813053 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 1475 passage 2
 
-Jones and Ormerod&#x27;s four-volume 1918 publication
+Both describe Phagpa&#x27;s Tibetan administration, while training emphasizes Kublai&#x27;s political and religious arrangements and evaluation adds reforms.
 
 Evaluation | Training
 ---|---
-Pausanias, Pausanias Description of Greece with an English Translation by W.H.S. Jones, Litt.D., and H.A. Ormerod, M.A., in 4 Volumes, Cambridge, MA, Harvard University Press; London, William Heinemann Ltd. 1918. | Pausanias, Description of Greece with an English Translation by W.H.S. Jones, Litt.D., and H.A. Ormerod, M.A., in 4 Volumes. Cambridge, MA, Harvard University Press; London, William Heinemann Ltd. 1918. . Online version at the Perseus Digital Library
+য-ব্জা-পো নামক এক লামাকে &#x27;গ্রো-ম্গোন-ছোস-র্গ্যাল-&#x27;ফাগ্স-পার অধীনে থেকে দ্পোন-ছেন () নামক পদে অধিষ্ঠিত হয়ে সমগ্র তিব্বতের ওপর প্রশাসনিক ও রাজনৈতিক কর্তৃত্বের অধিকার দেওয়া হয়। এরপর মঙ্গোলদের তত্ত্বাবধানে তিব্বতে জনগণনা, ডাকবিভাগ ও সৈন্যনিয়োগ শুরু হয়। &#x27;গ্রো-ম্গোন-ছোস-র্গ্যাল-&#x27;ফাগ্স-পাকে সমগ্র মঙ্গোল সাম্রাজ্যের বৌদ্ধদের ওপর কর্তৃত্বের অধিকার দেওয়া হয়। এই সময় তিনি সা-স্ক্যা বৌদ্ধবিহার স্থাপন করলে | Starting in 1236, the Mongol prince Kublai, who later ruled as Khagan from 1260–1294, was granted a large appanage in North China by his superior, Ögedei Khan. Karma Pakshi, 2nd Karmapa Lama (1203–1283)—the head lama of the Karma Kagyu lineage of Tibetan Buddhism—rejected Kublai&#x27;s invitation, so instead Kublai invited Drogön Chögyal Phagpa (1235–1280), successor and nephew of Sakya Pandita, who came to his court in 1253. Kublai instituted a unique relationship with the Phagpa lama, which recognized Kublai as a superior sovereign in political affairs and the Phagpa lama as the senior instructor to Kublai in religious affairs. Kublai also made Drogön Chögyal Phagpa the director of the government agency known as the Bureau of Buddhist and Tibetan Affairs and the ruling priest-king of Tibet, which comprised thirteen different states ruled by myriarchies.
 
-### test_query204 · negative_test_query204_00007 · PARTIAL
+### test_query1222 · negative_test_query1222_00001 · PARTIAL
 
-Windows 187732 / 1181580 · Qwen rank 2 · Bison SAME · `final_mix/train/ctx_rrfull20b.jsonl` line 9560 passage 6
+Windows 199928 / 806887 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 389 passage 2
 
-Four-volume Jones and Ormerod 1918 edition
+Both link Kublai and Phagpa with imperial religious authority, while training focuses on a later Yongle reincarnation claim.
 
 Evaluation | Training
 ---|---
-Pausanias, Pausanias Description of Greece with an English Translation by W.H.S. Jones, Litt.D., and H.A. Ormerod, M.A., in 4 Volumes, Cambridge, MA, Harvard University Press; London, William Heinemann Ltd. 1918. | Pausanias, Description of Greece with an English Translation by W.H.S. Jones, Litt.D., and H.A. Ormerod, M.A., in 4 Volumes. Cambridge, MA, Harvard University Press; London, William Heinemann Ltd. 1918. . Online version at the Perseus Digital Library Pausanias, Graeciae Descriptio. 3 vols. Leipzig, Teubner. 1903. Greek text available at the Perseus Digital Library.
+&#x27;গ্রো-ম্গোন-ছোস-র্গ্যাল-&#x27;ফাগ্স-পা কুবলাই খানকে মঞ্জুশ্রী বোধিসত্ত্বের অবতার বলে এবং চক্রবর্তী সম্রাট বলে প্রচার করেন। এরফলে তিব্বতীদের দৃষ্টিতে কুবলাই খান সমগ্র চীনের প্রকৃত সম্রাট হয়ে অভিহিত হতে থাকেন। তিনি একজন সম্রাট ও ধর্মীয় নেতার মধ্যেকার সম্পর্কের ধরন নিয়ে মৌলিক রচনা করে মঙ্গোলদের কর্তৃত্বকে সুদৃঢ় করতে সহায়তা করেন। তার পরিবারের বিভিন্ন সদস্যের সঙ্গে মঙ্গোল রাজকুমারীদের বিবাহের মাধ্যমে সম্রাট ও | tween China and Tibet established earlier by the Yuan dynastic founder Khubilai Khan and his guru Phagpa.&quot; She also writes that the later Qing emperors and their Mongol associates viewed the Yongle Emperor&#x27;s relationship with Tibet as &quot;part of a chain of reincarnation that saw this Han Chinese emperor as yet another emanation of Manjusri.&quot;
 
-### test_query204 · negative_test_query204_00007 · PARTIAL
+### test_query1222 · negative_test_query1222_00001 · PARTIAL
 
-Windows 187732 / 1517575 · Qwen rank 3 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 8532 passage 0
+Windows 199928 / 391533 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 945 passage 10
 
-1918 Harvard-Heinemann Jones and Ormerod translation
+Both discuss the Kublai–Phagpa relationship and Manjusri association, but training explicitly describes Yongle as an emanation.
 
 Evaluation | Training
 ---|---
-Pausanias, Pausanias Description of Greece with an English Translation by W.H.S. Jones, Litt.D., and H.A. Ormerod, M.A., in 4 Volumes, Cambridge, MA, Harvard University Press; London, William Heinemann Ltd. 1918. | Text Project. Greek text available at Perseus Digital Library. Pausanias, Description of Greece with an English Translation by W.H.S. Jones, Litt.D., and H.A. Ormerod, M.A., in 4 Volumes. Cambridge, MA, Harvard University Press; London, William Heinemann Ltd. 1918. . Online version at the Perseus Digital Library Pausanias, Graeciae Descriptio. 3 vols. Leipzig, Teubner. 1903. Greek text available at the Perseus Digital Library.
+&#x27;গ্রো-ম্গোন-ছোস-র্গ্যাল-&#x27;ফাগ্স-পা কুবলাই খানকে মঞ্জুশ্রী বোধিসত্ত্বের অবতার বলে এবং চক্রবর্তী সম্রাট বলে প্রচার করেন। এরফলে তিব্বতীদের দৃষ্টিতে কুবলাই খান সমগ্র চীনের প্রকৃত সম্রাট হয়ে অভিহিত হতে থাকেন। তিনি একজন সম্রাট ও ধর্মীয় নেতার মধ্যেকার সম্পর্কের ধরন নিয়ে মৌলিক রচনা করে মঙ্গোলদের কর্তৃত্বকে সুদৃঢ় করতে সহায়তা করেন। তার পরিবারের বিভিন্ন সদস্যের সঙ্গে মঙ্গোল রাজকুমারীদের বিবাহের মাধ্যমে সম্রাট ও | tween China and Tibet established earlier by the Yuan dynastic founder Khubilai Khan and his guru Phagpa.&quot; She also writes that the later Qing emperors and their Mongol associates viewed the Yongle Emperor&#x27;s relationship with Tibet as &quot;part of a chain of reincarnation that saw this Han Chinese emperor as yet another emanation of Manjusri
 
-### test_query205 · negative_test_query205_00002 · PARTIAL
+### test_query1225 · negative_test_query1225_00005 · PARTIAL
 
-Windows 187735 / 745702 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6868 passage 3
+Windows 199968 / 452612 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4516 passage 0
 
-Shiva and Devi as Vishnu&#x27;s manifestations
+Both place Antiochus&#x27;s Mithras statue on Nemrut in the first century BC, while training describes the associated sanctuary and other statues.
 
 Evaluation | Training
 ---|---
-বিষ্ণু সহস্রনাম হিন্দুদের মধ্যে জনপ্রিয় ও ধর্মপ্রাণ বৈষ্ণব বা বিষ্ণুর অনুসারীদের প্রার্থনার প্রধান অংশ। যখন বৈষ্ণবগণ অন্য দেবতাদের পূজা করে, তারা বিশ্বাস করে যে মহাবিশ্ব, অন্যান্য দেবতা যেমন শিব এবং দেবী, অবশেষে পরমেশ্বর ভগবান বিষ্ণুর প্রকাশ। অন্যান্য দেবতাদের অন্যান্য সহস্রনামের অস্তিত্ব থাকা সত্ত্বেও, সহস্রনামকে &quot;সহস্রনাম&quot; হিসাবে উল্লেখ করে, সাধারণত বিষ্ণু সহস্রনামকেই বোঝায়, যার ফলে এর ব্যাপক | ses. It is also often used interchangeably with Vishnu to indicate reverence, as the prefix &quot;Mahā&quot; exalts the noun to which it is attached. It is believed that Adi Parashakti has been created by Maha Vishnu to maintain the Material Universe. So Parashakti is working under the direction of Maha vishnu. So all the Gods including Shiva, Parashakti, Brahma are considered as the Part of Maha Vishnu Expansion. [citation needed]
+কোম্মাগেনে স্মৃতিস্তম্ভে মিথ্র দেবতার উল্লেখ আছে। প্রত্নতাত্ত্বিক মার্টেন ভার্মাসেরেন এর মতে, খ্রিস্টপূর্ব প্রথম শতাব্দী কোম্মাগেনে থেকে প্রমাণ দেখায় যে &quot;মিথ্রাস্-কে দেওয়া শ্রদ্ধা&quot; কিন্তু &quot;রহস্য&quot; উল্লেখ করে না। রাজা অ্যান্টিওখুস দ্বারা নির্মিত বিশাল মূর্তিটিতে (69-34 খ্রিস্টপূর্ব) নেম্রুৎ পর্বতে, মিথ্রাসকে দাড়িবিহীন দেখানো হয়েছে, একটি ফ্রিজিয়ান টুপি পরা, এবং তিনি মূলত অন্যান্য দেবতা ও রাজার পাশাপাশি একটি | Nemrut or Nemrud () is a 2134 m mountain in southeastern Turkey, notable for the summit where a number of large statues are erected around what is assumed to be a royal tomb from the 1st century BC. The name is a relatively modern one, dating back to the Middle Ages. In Armenian legend, Hayk defeated the Biblical king Nimrod (equated with Bel) and buried him in these mountains. The conquering Arabs gave many ancient ruins they encountered the name Nimrud, including the famous Assyrian capital. Location and description The mountain lies 40 km north of Kahta, near Adıyaman. In 62 BC, King Antiochus I Theos of Commagene built on the mountain top a tomb-sanctuary flanked by huge statues 8 - of himself, two lions, two eagles and various Greek, Armenian, and Iranian gods, such as Vahagn-Hercules, Aramazd-Zeus or Oromasdes (associated with the Iranian god Ahura Mazda), Bakht-Tyche, and Mihr-Apollo-Mithras. These statues were once seated, with names of each god inscribed on them. The heads of the statues have at some stage been
 
-### test_query206 · negative_test_query206_00000 · DIFFERENT
+### test_query1228 · negative_test_query1228_00000 · SAME
 
-Windows 187744 / 1267173 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 247 passage 3
+Windows 199991 / 1594657 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 20655 passage 12
 
-Childhood nightmare stress amid night-terror discussion
+Both describe jauhar immolation and the accompanying saka ritual with the same participants and motives.
 
 Evaluation | Training
 ---|---
-দুঃস্বপ্নের শারীরিক কারণ হতে পারে অস্বস্তিকর অবস্থায় ঘুমানো বা জ্বর থাকা আর মানসিক কারণ মানসিক চাপ বা উদ্বেগ। দুঃস্বপ্নের একটি সম্ভাব্য উদ্দীপক হতে পারে ঘুমোতে যাওয়ার আগে খাওয়া, যা দেহের বিপাক এবং মস্তিষ্কের ক্রিয়াকলাপকে বাড়িয়ে দেয়। | La realidad es que no hay una única causa clara detrás de los terrores nocturnos. Algunos expertos indican que su aparición se debe al propio proceso madurativo del cerebro de los niños, serían algo así como reajustes nocturnos. También suelen contemplarse variables como el estrés, haber tenido fiebre... La cuestión es que tal y como aparecen luego desaparecen. Por su parte la aparición de pesadillas suele deberse a algo que le ha generado inquietud o angustia al niño en las horas o días previos: una conversación que ha escuchado, una mala experiencia en el colegio, algo que ha visto en la tele... Obviamente el estrés o la presión pueden favorecer la aparición de las pesadillas (un examen, un evento importante, una bronca de papá o mamá...) ¿Tienen consecuencias negativas? Lo importante, y es con lo que debemos quedarnos, es que a pesar de lo mucho que parecen sufrir, a pesar de lo mal que parece que lo pasan durante los terrores nocturnos, ellos luego no van a recordar absolutamente nada, así que de entrada, calma en este sentido. Sí que tenemos que tener en
+জওহর শব্দটি প্রায়শই জওহর-দহন এবং সাকা অনুষ্ঠান উভয়কেই বোঝায়। জওহরের সময়, হিন্দু মহিলারা তাদের সন্তান এবং মূল্যবান জিনিসপত্র নিয়ে বিশাল অগ্নিকাণ্ডে আত্মহত্যা করতো, অনাকাঙ্ক্ষিত সামরিক পরাজয়ের মুখে ধরা ও অপব্যবহার এড়াতে। একই সাথে বা তার পরে, পুরুষরা আনুষ্ঠানিকভাবে নির্দিষ্ট মৃত্যুর আশা করে যুদ্ধক্ষেত্রে যাত্রা করত, যাকে আঞ্চলিক ঐতিহ্যে সাকা বলা হয়। অনুশীলনটি দেখানোর উদ্দেশ্যে ছিল যে তাদের সম্মান | The term jauhar often connotes both jauhar-immolation and saka ritual. During Jauhar, Hindu women committed suicide with their children and valuables in a massive fire, to avoid capture and abuse in the face of inescapable military defeat. Simultaneously or thereafter, the men would ritually march to the battlefield expecting certain death, which in the regional tradition is called saka. This practice was intended to show that their honour was valued more highly than their lives.
 
-### test_query208 · negative_test_query208_00000 · SAME
+### test_query1228 · negative_test_query1228_00000 · PARTIAL
 
-Windows 187767 / 1556972 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 14448 passage 0
+Windows 199992 / 1594657 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 20655 passage 12
 
-Lalgola administrative location, railway distance and checkpoint
+Both give the saka name and honor motive, while training explains both rituals in detail.
 
 Evaluation | Training
 ---|---
-লালগোলা পশ্চিমবঙ্গের মুর্শিদাবাদ জেলার লালবাগ মহকুমার লালগোলা সমষ্টি উন্নয়ন ব্লকের একটি গ্রাম। এটি কলকাতার প্রায় উত্তরে গঙ্গা বদ্বীপের মাথার কাছে অবস্থিত। এটি রানাঘাট-লালগোলা শাখা লাইনের একটি টার্মিনাল রেল স্টেশন। লালগোলা রেলওয়ে স্টেশন এবং কৃষ্ণপুর রেলস্টেশনের মধ্যকার দূরত্ব ভারতের দুটি রেলস্টেশনের (১.৭ কিলোমিটার) মধ্যে স্বল্পতম দূরত্ব। এটি একটি বর্ডার চেকপয়েন্টও তবে কিছু অজানা কারণে তা বর্তমানে | Lalgola is a census town in the Lalgola CD block in the Lalbag subdivision of Murshidabad district, West Bengal. It is situated about north of Kolkata, near the head of the Ganges delta. It is a terminal railway station on the Ranaghat-Lalgola branch line. The distance between Lalgola railway station and Krishnapur railway station is one of the shortest distance between two railway stations in India (1.7 km). It is also a border checkpoint but presently non functional due to some unknown reasons.
+হ্যে সাকা বলা হয়। অনুশীলনটি দেখানোর উদ্দেশ্যে ছিল যে তাদের সম্মান তাদের জীবনের চেয়ে বেশি মূল্যবান। | The term jauhar often connotes both jauhar-immolation and saka ritual. During Jauhar, Hindu women committed suicide with their children and valuables in a massive fire, to avoid capture and abuse in the face of inescapable military defeat. Simultaneously or thereafter, the men would ritually march to the battlefield expecting certain death, which in the regional tradition is called saka. This practice was intended to show that their honour was valued more highly than their lives.
 
-### test_query208 · negative_test_query208_00000 · DIFFERENT
+### test_query1229 · negative_test_query1229_00001 · PARTIAL
 
-Windows 187767 / 1556973 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 14448 passage 1
+Windows 200004 / 1542980 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 12322 passage 6
 
-Krishnapur service lacks 1.7-kilometer proximity claim
+Both discuss Christian refugees from Tikrit reaching the Nineveh area in the 1089 period, while focusing on different locations and events.
 
 Evaluation | Training
 ---|---
-লালগোলা পশ্চিমবঙ্গের মুর্শিদাবাদ জেলার লালবাগ মহকুমার লালগোলা সমষ্টি উন্নয়ন ব্লকের একটি গ্রাম। এটি কলকাতার প্রায় উত্তরে গঙ্গা বদ্বীপের মাথার কাছে অবস্থিত। এটি রানাঘাট-লালগোলা শাখা লাইনের একটি টার্মিনাল রেল স্টেশন। লালগোলা রেলওয়ে স্টেশন এবং কৃষ্ণপুর রেলস্টেশনের মধ্যকার দূরত্ব ভারতের দুটি রেলস্টেশনের (১.৭ কিলোমিটার) মধ্যে স্বল্পতম দূরত্ব। এটি একটি বর্ডার চেকপয়েন্টও তবে কিছু অজানা কারণে তা বর্তমানে | Krishnapur is a railway station of the Sealdah-Lalgola line in the Eastern Railway of Indian Railways. The station is situated at Krishnapur or Kestopur near Lalgola in Murshidabad district in the Indian state of West Bengal. Total 12 trains including Lalgola Passengers and few EMU trains halt in the station.
+নবম শতাব্দী থেকে তিকরিতের খ্রিস্টানরা কিছু মুসলিম গভর্নরের গৃহীত বিধিনিষেধমূলক ব্যবস্থার কারণে উত্তর দিকে অভিবাসন শুরু করেন। অনেকেই মসুল এবং নিনেভ সমভূমির গ্রামে, বিশেষ করে বাখদিদা এবং তুর আবদিনে বসতি স্থাপন করেন। খ্রিস্টান সম্প্রদায় একটি ধাক্কা খেয়েছিল যখন সেখানের গভর্নর ১০৮৯ সালে &quot;গ্রিন চার্চ&quot; নামে পরিচিত প্রধান ক্যাথেড্রালটি ধ্বংস করার নির্দেশ দেন। মাফ্রিয়ান এবং তিকরিতের কিছু খ্রিস্টানকে মার | Merki is an Assyrian village located in Hamadaniya District of Nineveh Governorate, located below The Mar Mattai Monastery on Mount Alfaf. The village was founded by Syriac Orthodox Christian refugees from Tikrit in 1089, who fled to the Mar Mattai Monastery, establishing this village in the valley below the monastery. The village and Nineveh Plains region were later bolstered by other Syriac refugees from Tikrit due to Mongol raids in 1295 and Timurs genocide of Christians in the early 1400s.
 
-### test_query208 · negative_test_query208_00002 · DIFFERENT
+### test_query1229 · negative_test_query1229_00001 · PARTIAL
 
-Windows 187771 / 1543676 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 12435 passage 1
+Windows 200005 / 1542980 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 12322 passage 6
 
-Ganges distributary shared, Lalgola geography absent
+Both describe the migration to Mar Mattai and founding of Merki, while giving different preceding and later history.
 
 Evaluation | Training
 ---|---
-লালগোলার অবস্থান । এটি পদ্মা নদীর নিকটে অবস্থিত, যা গঙ্গার প্রধান শাখা এবং এই অঞ্চলে ভারত এবং বাংলাদেশের সীমানা গঠন করে; এইভাবে উত্তর ও পূর্বে এই শহরটি সীমাবদ্ধ। এই এলাকার গড় উচ্চতা প্রায় । | The Padma ( Pôdma) is a major river in Bangladesh. It is the main distributary of the Ganges, flowing generally southeast for to its confluence with the Meghna River near the Bay of Bengal. The city of Rajshahi is situated on the banks of the river. Since 1966, over 66,000 hectares of land has been lost due to erosion of the Padma.
+বংস করার নির্দেশ দেন। মাফ্রিয়ান এবং তিকরিতের কিছু খ্রিস্টানকে মার মাত্তাই মঠে স্থানান্তরিত করতে হয়েছিল, যেখানে মঠের নীচে উপত্যকায় মেরকি নামে একটি গ্রাম প্রতিষ্ঠিত হয়েছিল। পরে একজন গভর্নর ক্যাথেড্রালের পুনর্নির্মাণের অনুমতি দেন। কিন্তু পরবর্তীতে আবারও সেখানে অস্থিরতা তৈরি হয়। | Merki is an Assyrian village located in Hamadaniya District of Nineveh Governorate, located below The Mar Mattai Monastery on Mount Alfaf. The village was founded by Syriac Orthodox Christian refugees from Tikrit in 1089, who fled to the Mar Mattai Monastery, establishing this village in the valley below the monastery. The village and Nineveh Plains region were later bolstered by other Syriac refugees from Tikrit due to Mongol raids in 1295 and Timurs genocide of Christians in the early 1400s.
 
-### test_query209 · negative_test_query209_00001 · PARTIAL
+### test_query1229 · negative_test_query1229_00006 · DIFFERENT
 
-Windows 187778 / 488015 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 5492 passage 8
+Windows 200010 / 1482093 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 3793 passage 0
 
-Middle Devonian roots and late Devonian seeds
+The British Ottoman campaign is shared, but March&#x27;s Fall of Baghdad and the September capture describe different events.
 
 Evaluation | Training
 ---|---
-ডেভোনিয়ান যুগে প্রথম স্থলচর জীবকুলের অভিযোজনীয় বিকিরণ লক্ষ্য করা যায়। ডাঙায় প্রথম ফার্ন জাতীয় উদ্ভিদের বিস্তার আরম্ভ হয় এবং ক্রমশ মহাদেশসমূহে বিস্তীর্ণ অরণ্যের সৃষ্টি হয়। মধ্য ডেভোনিয়ানে অনেক উদ্ভিদ প্রজাতির দেহে পাতা ও প্রকৃত মূলের আবির্ভাব হয়, এবং যুগের শেষভাগে প্রথম বীজ সংবলিত উদ্ভিদের দেখা মেলে। বিভিন্ন প্রজাতির স্থলচর সন্ধিপদীও বংশবৃদ্ধি করে। জলভাগে মাছেদের বহুসংখ্যক প্রজাতির আবির্ভাব | By the middle of the Devonian, many of the features recognised in plants today were present, including roots and leaves. Late Devonian free - sporing plants such as Archaeopteris had secondary vascular tissue that produced wood and had formed forests of tall trees. Also by late Devonian, Elkinsia, an early seed fern, had evolved seeds. Evolutionary innovation continued into the Carboniferous and is still ongoing today. Most plant groups were relatively unscathed by the Permo - Triassic extinction event, although the structures of communities changed. This may have set the scene for the appearance of the flowering plants in the Triassic (~ 200 million years ago), and their later diversification in the Cretaceous and Paleogene. The latest major group of plants to evolve were the grasses, which became important in the mid-Paleogene, from around 40 million years ago. The grasses, as well as many other groups, evolved new mechanisms of metabolism to survive the low CO and warm, dry conditions of the tropics over the last 10 million years.
+১৯১৭ সালের সেপ্টেম্বরে, প্রথম বিশ্বযুদ্ধের সময় অটোমান সাম্রাজ্যের বিরুদ্ধে একটি বড় অভিযানের সময় ব্রিটিশ বাহিনী শহরটি দখল করে। | In March 1917 the British Empire defeated the Ottoman Empire at the confluence with the Tigris, leading to the Fall of Baghdad, part of the Mesopotamian Campaign of World War I.
 
-### test_query209 · negative_test_query209_00001 · PARTIAL
+### test_query123 · negative_test_query123_00004 · PARTIAL
 
-Windows 187778 / 475231 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5844 passage 12
+Windows 186831 / 541065 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12877 passage 10
 
-Devonian early trees, seeds and arthropod diversification
+Transsexual terminology concerns gender identity versus sexuality
 
 Evaluation | Training
 ---|---
-ডেভোনিয়ান যুগে প্রথম স্থলচর জীবকুলের অভিযোজনীয় বিকিরণ লক্ষ্য করা যায়। ডাঙায় প্রথম ফার্ন জাতীয় উদ্ভিদের বিস্তার আরম্ভ হয় এবং ক্রমশ মহাদেশসমূহে বিস্তীর্ণ অরণ্যের সৃষ্টি হয়। মধ্য ডেভোনিয়ানে অনেক উদ্ভিদ প্রজাতির দেহে পাতা ও প্রকৃত মূলের আবির্ভাব হয়, এবং যুগের শেষভাগে প্রথম বীজ সংবলিত উদ্ভিদের দেখা মেলে। বিভিন্ন প্রজাতির স্থলচর সন্ধিপদীও বংশবৃদ্ধি করে। জলভাগে মাছেদের বহুসংখ্যক প্রজাতির আবির্ভাব | diversified incredibly in an event known as the Devonian Explosion where the first trees evolved, as well as seeds. This event also diversified arthropod life. The first amphibians also evolved, and the fish were now at the top of the food chain. Near the end of the Devonian, 70% of all species became extinct in an event known as the Late Devonian extinction and is the second mass extinction event the world has seen. Carboniferous The Carboniferous spans from 359 million to 299 million years ago. During this time, average global temperatures were exceedingly high; the early Carboniferous averaged at about 20 degrees Celsius (but cooled down to 10 degrees during the Middle Carboniferous). Tropical swamps dominated the earth, and the large amounts of trees created much of the carbon for the coal that is used today (hence the name &quot;Carboniferous&quot;). Perhaps the most important evolutionary development of the time was the evolution of amniotic eggs, which allowed amphibians to head farther inland and remained the dominant vertebrae throughout the duration of this period. Also, the
+এলজিবিটি বা জিএলবিটি আদ্যাক্ষর সকলের কাছে সমান গ্রহণযোগ্যতা পায় না। অনেকেই রূপান্তরলিঙ্গের ও রূপান্তরকামীদের লেসবিয়ান, গে ও বাইসেক্সুয়ালদের (এলজিবি) সাথে একই তালিকায় ফেলা নিয়ে প্রশ্ন তুলেন। তাদের পক্ষে যুক্তি হল, রূপান্তরলিঙ্গ ও রূপান্তরকামিতা যৌন পরিচয়ের সাথে সম্পর্কযুক্ত, যৌন অভিমুখিতার সাথে নয় | ery (SRS) are fundamentally different from those who do, and that the two have different concerns, but this view is controversial, and others argue that merely having some medical procedures does not have such far-reaching consequences as to put those who have them and those who have not (e.g. because they cannot afford them) into such distinctive categories. Another reason for objecting to the term transsexual is the concern that it implies something to do with sexuality, when it is actually about gender identity. For example, Christine Jorgensen, the first widely known person to have sex reassignment surgery (in this case, male to female), rejected transsexual and instead
 
-### test_query209 · negative_test_query209_00001 · PARTIAL
+### test_query1230 · negative_test_query1230_00002 · PARTIAL
 
-Windows 187778 / 475219 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5844 passage 4
+Windows 200015 / 454047 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4601 passage 5
 
-Devonian terrestrial colonization and fish diversification
+Both explain Archipelago as chief sea and its shift to Aegean Islands, while training adds geography and other name theories.
 
 Evaluation | Training
 ---|---
-ডেভোনিয়ান যুগে প্রথম স্থলচর জীবকুলের অভিযোজনীয় বিকিরণ লক্ষ্য করা যায়। ডাঙায় প্রথম ফার্ন জাতীয় উদ্ভিদের বিস্তার আরম্ভ হয় এবং ক্রমশ মহাদেশসমূহে বিস্তীর্ণ অরণ্যের সৃষ্টি হয়। মধ্য ডেভোনিয়ানে অনেক উদ্ভিদ প্রজাতির দেহে পাতা ও প্রকৃত মূলের আবির্ভাব হয়, এবং যুগের শেষভাগে প্রথম বীজ সংবলিত উদ্ভিদের দেখা মেলে। বিভিন্ন প্রজাতির স্থলচর সন্ধিপদীও বংশবৃদ্ধি করে। জলভাগে মাছেদের বহুসংখ্যক প্রজাতির আবির্ভাব | ozoic and possibly late in the Neoproterozoic, it mostly remained aquatic until sometime in the Silurian and Devonian, when it began to transition onto dry land. Terrestrial flora reached its climax in the Carboniferous, when towering lycopsid rainforests dominated the tropical belt of Euramerica. Climate change caused the Carboniferous Rainforest Collapse which fragmented this habitat, diminishing the diversity of plant life in the late Carboniferous and Permian. Fauna A noteworthy feature of Paleozoic life is the sudden appearance of nearly all of the invertebrate animal phyla in great abundance at the beginning of the Cambrian. The first vertebrates appeared in the form of primitive fish, which greatly diversified in the Silurian and Devonian. The first animals to venture onto dry land were the arthropods. Some fish had lungs, and powerful bony fins that also could crawl onto land. The bones in their fins eventually evolved into legs and they became the first tetrapods. Amphibians were the dominant tetrapods until the mid-Carboniferous, when climate change greatly reduced their
+দ্বীপপুঞ্জ শব্দটি প্রাচীন গ্রীক শব্দ ἄρχι-( arkhi-, &quot;প্রধান&quot;) এবং πέλαγος ( pélagos, &quot;sea&quot;) থেকে উদ্ভূত হয়েছে। প্রাচীনকালে, &quot;দ্বীপপুঞ্জ&quot; ( মধ্যযুগীয় গ্রীক &#42; ἀρχιπέλαγος এবং ল্যাটিন ) বলতে এজিয়ান সাগরের কে বোঝানো হত। পরে, এজিয়ান দ্বীপপুঞ্জ হিসাবে নামান্তারিত করা হয়। | The Aegean Sea (; ; ) is an elongated embayment of the Mediterranean Sea located between the Greek and Anatolian peninsulas, i.e., between the mainlands of Greece and Turkey. In the north, it is connected to the Marmara Sea and Black Sea by the Dardanelles and Bosporus. The Aegean Islands are within the sea and some bound it on its southern periphery, including Crete and Rhodes. The sea was traditionally known as Archipelago (in Greek, Αρχιπέλαγος, meaning &quot;chief sea&quot;), but in English this word&#x27;s meaning has changed to refer to the Aegean Islands and, generally, to any island group. Etymology In ancient times, there were various explanations for the name Aegean. It was said to have been named after the Greek town of Aegae, or after Aegea, a queen of the Amazons who died in the sea, or Aigaion, the &quot;sea goat&quot;, another name of Briareus, one of the archaic Hecatonchires, or, especially among the Athenians, Aegeus, the father of Theseus, who drowned himself in the sea when
 
-### test_query21 · negative_test_query21_00004 · PARTIAL
+### test_query1230 · negative_test_query1230_00002 · PARTIAL
 
-Windows 185517 / 1101545 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 1205 passage 8
+Windows 200015 / 454052 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4601 passage 8
 
-Apple sought ban on eight named Samsung phones
+Both give the Aegean&#x27;s Archipelago name and its Greek meaning, while training gives other etymologies and geography.
 
 Evaluation | Training
 ---|---
-তে পারে, স্যামসাং এই বলে সিদ্ধানন্তে নিন্দা জানায়। দক্ষিণ কোরিয়ার আদেশের অনুযায়ী উভয় কোম্পানি একে অপরের মেধা সম্পত্তি লঙ্ঘনকারী হিসেবে দোষী। আদেশের পর প্রথম বাণিজ্যে, কসপি সূচক স্যামসাং শেয়ার ৭.৭% পড়ে যায়, ২০০৮ সালের ২৪ অক্টোবর ১,১৭৭,০০০ কোরিয়ান ওন সবচেয়ে বড় রকমের দড়পতন হয়। অ্যাপল তখন মার্কিন যুক্তরাষ্ট্রে স্যামসাং এর আটটি ফোন (গ্যালাক্সি এস ৪জি, গ্যালাক্সি এস২ এটিএন্ডটি, গ্যালাক্সি এস২ স্কাইরকেট, | Apple’s legal motion did not stop after the recent verdict required Samsung to pay Apple more than USD 1bn for infringing several of the iPhone maker’s patents. Apple has approached the courtoom again and asked for a ban over eight Samsung smartphones. The hearing for the case will take place on 06 December. The judge had originally suggested next month for the hearing. The delay has resulted in an increase in Samsung shares by 3% on Tuesday. The eight Samsung phones that Apple wants banned are: Galaxy S 4G, Galaxy S2 AT&amp;T model, Galaxy S2 Skyrocket, Galaxy S2 T-Mobile model, Galaxy S2 Epic 4G, Galaxy S Showcase, Droid Charge and galaxy Prevail. The list does not include Samsung’s current flagship handset, the Galaxy S3, which was not involved in the case.
+দ্বীপপুঞ্জ শব্দটি প্রাচীন গ্রীক শব্দ ἄρχι-( arkhi-, &quot;প্রধান&quot;) এবং πέλαγος ( pélagos, &quot;sea&quot;) থেকে উদ্ভূত হয়েছে। প্রাচীনকালে, &quot;দ্বীপপুঞ্জ&quot; ( মধ্যযুগীয় গ্রীক &#42; ἀρχιπέλαγος এবং ল্যাটিন ) বলতে এজিয়ান সাগরের কে বোঝানো হত। পরে, এজিয়ান দ্বীপপুঞ্জ হিসাবে নামান্তারিত করা হয়। | ion, the &quot;sea goat&quot;, another name of Briareus, one of the archaic Hecatonchires, or, especially among the Athenians, Aegeus, the father of Theseus, who drowned himself in the sea when he thought his son had died. A possible etymology is a derivation from the Greek word &#x27; – aiges &quot;waves&quot; (Hesychius of Alexandria; metaphorical use of (aix) &quot;goat&quot;), hence &quot;wavy sea&quot;, cf. also (aigialos aiges (waves) + hals (sea)), hence meaning &quot;sea-shore&quot;. The Venetians, who dominated many Greek islands in the High and Late Middle Ages, popularized the name Archipelago (Greek for &quot;main sea&quot; or &quot;chief sea&quot;), a name that held on in many European countries until the early modern period. In some South Slavic languages the Aegean is often called White Sea (Бело море, Belo more in Serbian and Macedonian and Бяло море Byalo more in Bulgarian). Geography The Aegean Sea covers about 214000 km2 in area, and measures about 610 km longitudinally and 300 km latitudinally. The sea&#x27;s maximum depth is 3543 m, east of Crete. The Aegean Islands are found within its waters, with the
 
-### test_query21 · negative_test_query21_00004 · PARTIAL
+### test_query1232 · negative_test_query1232_00005 · PARTIAL
 
-Windows 185516 / 1026467 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 6192 passage 8
+Windows 200038 / 390756 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 797 passage 4
 
-Jury finds Samsung infringed, awards Apple 1.05 billion
+Both describe tropical wet-dry climate, high spring temperatures and mild winter, while month ranges and specifics differ.
 
 Evaluation | Training
 ---|---
-২৪ আগস্ট ২০১২,স্মার্টফোন প্রযুক্তিতে ছয়টি পেটেন্ট লঙ্ঘনের জন্য নয়জন আমেরিকান জুরি রায় দেয় স্যামসাং এই ক্ষতির জন্য অ্যাপল ১.০৫ বিলিয়ন ডলার পাবে।অ্যাপল দ্বারা অনুরোধকৃত ২.৫ বিলিয়ন ডলার তুলনায় এখনও কম ছিল।সিদ্ধান্তে আরো রায় দেওয়া হয় এই মামলা অ্যাপল উপস্থাপিত পাঁচ স্যামসাং পেটেন্ট লঙ্ঘন করা হয়নি। এই পদক্ষেপ উদ্ভাবনের খাতে ক্ষতি করতে পারে, স্যামসাং এই বলে সিদ্ধানন্তে নিন্দা জানায়। দক্ষিণ কোরিয়ার | worenen noch nicht endgültig bestätigt. Die Geschworenen hatten im August Samsung eine schwere Niederlage zugefügt. Sie befanden, dass diverse Samsung-Geräte Patente von Apple verletzen und sprachen dem iPhone-Hersteller mindestens 1,05 Mrd. Dollar (804 Mio. Euro) Schadenersatz zu. Der &quot;Freispruch&quot; für das Galaxy Tab war nahezu der einzige Erfolg für Samsung. Die Südkoreaner wollen die Entscheidung der Geschworenen kippen noch bevor Richterin Koh sie bestätigt, Apple beantragte inzwischen Verkaufsverbote für weitere Samsung-Geräte. Das Verfahren dürfte sich noch über Monate hinziehen. (APA, derStandard.at, 18.09.2012) Wird Datenschutzbestimmungen prüfen und dem Direktorium berichten Politiker haben Fragen zu Schutz von Privatsphäre BGH legt Urheberstreit um sogenanntes Framing dem EuGH vor Samsung will vor allem den Schadensersatz kippen und ficht das gesamte Urteil an, da ist die Entscheidung bzgl. des Galaxy Tab 10.1 ein Teil davon (kein wichtiger, das Ding stammt eh schon aus 2011 und wurde vom 10.1N ersetzt). Ich finde es seltsam, dass das Verkaufsverbot trotz des
+কোপেন জলবায়ু শ্রেণীবিন্যাস অনুযায়ী শহরটির জলবায়ু ক্রান্তীয় সাভানা জলবায়ু। তাপমাত্রা সারা বছর ধরে গরম থাকে। বিশেষ করে, মার্চ থেকে মে মাস পর্যন্ত বর্ষার আগের মাসগুলোতে গরম থাকে এবং সর্বোচ্চ গড় তাপমাত্রা ৩৬° সেন্টিগ্রেড (৯৭° ফা) হয়। শীতের মাসগুলো (ডিসেম্বর-ফেব্রুয়ারি) বছরের অন্যান্য বছরের তুলনায় কিছুটা মৃদু থাকে। শীতকালে শুকনো মরসুম (ডিসেম্বর-এপ্রিল) এবং গ্রীষ্মকালে ভেজা মরসুম (মে - নভেম্বর) থাকে। | Hyderabad has a tropical wet and dry climate (Köppen Aw) bordering on a hot semi-arid climate (Köppen BSh). The annual mean temperature is 26.6 °C (79.9 °F); monthly mean temperatures are 21–33 °C (70–91 °F). Summers (March–June) are hot and humid, with average highs in the mid-to-high 30s Celsius; maximum temperatures often exceed 40 °C (104 °F) between April and June. The coolest temperatures occur in December and January, when the lowest temperature occasionally dips to 10 °C (50 °F). May is the hottest month, when daily temperatures range from 26 to 39 °C (79–102 °F); December, the coldest, has temperatures varying from 14.5 to 28 °C (57–82 °F).
 
-### test_query212 · negative_test_query212_00005 · DIFFERENT
+### test_query1234 · negative_test_query1234_00000 · PARTIAL
 
-Windows 187817 / 1290781 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 5386 passage 0
+Windows 200058 / 455887 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4700 passage 1
 
-Hatshepsut&#x27;s shrine differs from Mut&#x27;s temple
+Both name Pinwright&#x27;s Progress and Asher&#x27;s role, while training adds Australian broadcast history.
 
 Evaluation | Training
 ---|---
-অষ্টাদশ রাজবংশের ফ্যারাও হাতশেপসুত নিজের রাজত্বকালে কারনাকের প্রাচীন মুতের মন্দিরটি পুনর্নির্মাণ করেন। প্রথম দিকের উৎখননকারীরা মনে করতেন যে, মন্দিরটি তৃতীয় আমেনহোতেপের দ্বারা নির্মিত। কারণ, সেখানে সেখমেতের শতাধিক মূর্তিতে তাঁর নাম পাওয়া গিয়েছে। অবশ্য অসংখ্য মন্দির ও সর্বজনীন ভবনাদির নির্মাণকর্ত্রী হাতশেপসুত পঁচাত্তর বছর আগেই এই মন্দিরের নির্মাণকার্য সমাপ্ত করেছিলেন। মুতের মস্তকে উচ্চ ও নিম্ন | The chapel was originally constructed as a barque shrine during the reign of Hatshepsut. She was the fifth pharaoh of the Eighteenth Dynasty from approximately 1479 to 1458 BC. It was demolished in antiquity and its parts reused in other projects. However, following its rediscovery in modern time, the Chapel was reconstructed in 1997 using its original materials.
+&quot;সিচুয়েশনাল কমেডি&quot; বা &quot;সিটকম&quot; শব্দগুলো সাধারণত ১৯৫০-এর দশক পর্যন্ত ব্যবহৃত হত না। রেডিওতে কিছু প্রাথমিক উদাহরণ থাকলেও প্রথম টেলিভিশন সিটকম হিসেবে পিনরাইট&#x27;স প্রগ্রেসকে আখ্যায়িত করা হয়। এই সিরিজটি ১৯৪৬ থেকে ১৯৪৭ সালের মধ্যে যুক্তরাজ্যের বিবিসিতে দশটি পর্বে সম্প্রচারিত হয়। মার্কিন যুক্তরাষ্ট্রে পরিচালক ও প্রযোজক উইলিয়াম আশেরকে &quot;যে ব্যক্তি সিটকম আবিষ্কার করেছিলেন&quot; হিসেবে অভিহিত করা হয়। তিনি ১৯৫০-এর দশক | Honeymooners. The first television sitcom is said to be Pinwright&#x27;s Progress, ten episodes being broadcast on the BBC in the United Kingdom between 1946 and 1947. In the United States, director and producer William Asher has been credited with being the &quot;man who invented the sitcom&quot;,[http://www.palmspringslife.com/Palm-Springs-Life/December-1999/The-Man-Who-Invented-the-Sitcom/ &quot;William Asher - The Man Who Invented the Sitcom&quot;], Palm Springs Life Dec. 1999 having directed over two dozen of the leading sitcoms, including I Love Lucy, from the 1950s through the 1970s. By country Australia There have been few long-running Australian-made sitcoms, but many U.S. and UK sitcoms have been successful there. UK sitcoms are a staple of government broadcaster Australian Broadcasting Corporation (ABC); in the 1970s and 1980s many UK sitcoms also screened on the Seven Network. By 1986, UK comedies Bless This House and Are You Being Served? had been repeated by ABC Television several times, and were then acquired and screened by the Seven Network, in prime time. In 1981, Daily at Dawn was
 
-### test_query212 · negative_test_query212_00007 · DIFFERENT
+### test_query1234 · negative_test_query1234_00000 · PARTIAL
 
-Windows 187820 / 469981 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5515 passage 1
+Windows 200058 / 455891 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4700 passage 3
 
-Aten exclusivity shared amid deity merger discussion
+Both mention radio origins, adoption of the term and Pinwright&#x27;s Progress, while adding different examples and production details.
 
 Evaluation | Training
 ---|---
-পরবর্তীকালে একই রাজবংশের ফ্যারাও আখেনাতেন অন্যান্য দেবদেবীদের সঙ্গে মুতের উপাসনাও বন্ধ করে দেন নিজের প্রবর্তিত একেশ্বরবাদী ধর্মমত অর্থাৎ সৌরদেবতা আতেনের পূজার পৃষ্ঠপোষকতা করার জন্য। পরে তুতানখামুন মুতের পূজা পুনঃপ্রতিষ্ঠিত করেন এবং তাঁর উত্তরসূরিরাও তার পরবর্তীকালে মুতের সঙ্গে নিজেদের যুক্ত করতে থাকেন। | separately and to form new combinations with other deities. But closely connected deities did sometimes merge. Horus absorbed several falcon gods from various regions, such as Khenty-irty and Khenty-khety, who became little more than local manifestations of him; Hathor subsumed a similar cow goddess, Bat; and an early funerary god, Khenti-Amentiu, was supplanted by Osiris and Anubis. The Aten and possible monotheism In the reign of Akhenaten (c. 1353–1336 BC) in the mid-New Kingdom, a single solar deity, the Aten, became the sole focus of the state religion. Akhenaten ceased to fund the temples of other deities and erased the gods&#x27; names and images on monuments, targeting Amun in particular. This new religious system, sometimes called Atenism, differed dramatically from the polytheistic worship of many gods in all other periods. Whereas, in earlier times, newly important gods were integrated into existing religious beliefs, Atenism insisted on a single understanding of the divine that excluded the traditional multiplicity of perspectives. Yet Atenism may not have been full
+&quot;সিচুয়েশনাল কমেডি&quot; বা &quot;সিটকম&quot; শব্দগুলো সাধারণত ১৯৫০-এর দশক পর্যন্ত ব্যবহৃত হত না। রেডিওতে কিছু প্রাথমিক উদাহরণ থাকলেও প্রথম টেলিভিশন সিটকম হিসেবে পিনরাইট&#x27;স প্রগ্রেসকে আখ্যায়িত করা হয়। এই সিরিজটি ১৯৪৬ থেকে ১৯৪৭ সালের মধ্যে যুক্তরাজ্যের বিবিসিতে দশটি পর্বে সম্প্রচারিত হয়। মার্কিন যুক্তরাষ্ট্রে পরিচালক ও প্রযোজক উইলিয়াম আশেরকে &quot;যে ব্যক্তি সিটকম আবিষ্কার করেছিলেন&quot; হিসেবে অভিহিত করা হয়। তিনি ১৯৫০-এর দশক | A situation comedy, or sitcom, is a genre of comedy centered on characters who share a common environment, such as a home or workplace, with often-humorous dialogue. Sitcoms originated in radio, but today are found mostly on television as one of its dominant narrative forms. This form can also include mockumentaries. A situation comedy television program may be recorded in front of a studio audience, depending on the program&#x27;s production format. The effect of a live studio audience can be imitated or enhanced by the use of a laugh track. Characteristics By following the characteristics, the sitcom that was being held as comedy. History The terms &quot;situational comedy&quot; or &quot;sitcom&quot; weren&#x27;t commonly used until 1950s. Some of the characters, pratfalls, routines and situations as preserved in eyewitness accounts and in the texts of the plays themselves, are remarkably similar to those in earlier modern sitcoms such as I Love Lucy and The Honeymooners. The first television sitcom is said to be Pinwright&#x27;s Progress, ten episodes being broadcast on the BBC in the United Kingdom
 
-### test_query212 · negative_test_query212_00007 · PARTIAL
+### test_query1234 · negative_test_query1234_00000 · PARTIAL
 
-Windows 187820 / 769350 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9997 passage 0
+Windows 200058 / 550959 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13540 passage 3
 
-Akhenaten prioritized Aten, Tutankhamun restored earlier worship
+Both identify the 1946–47 BBC sitcom, while evaluation discusses Asher and training discusses Hancock.
 
 Evaluation | Training
 ---|---
-পরবর্তীকালে একই রাজবংশের ফ্যারাও আখেনাতেন অন্যান্য দেবদেবীদের সঙ্গে মুতের উপাসনাও বন্ধ করে দেন নিজের প্রবর্তিত একেশ্বরবাদী ধর্মমত অর্থাৎ সৌরদেবতা আতেনের পূজার পৃষ্ঠপোষকতা করার জন্য। পরে তুতানখামুন মুতের পূজা পুনঃপ্রতিষ্ঠিত করেন এবং তাঁর উত্তরসূরিরাও তার পরবর্তীকালে মুতের সঙ্গে নিজেদের যুক্ত করতে থাকেন। | The Amarna Period was an era of Egyptian history during the latter half of the Eighteenth Dynasty when the royal residence of the pharaoh and his queen was shifted to Akhetaten (&#x27;Horizon of the Aten&#x27;) in what is now Amarna. It was marked by the reign of Amenhotep IV, who changed his name to Akhenaten (1353–1336 BC) in order to reflect the dramatic change of Egypt&#x27;s polytheistic religion into one where the sun disc Aten was worshipped over all other gods. Aten was not solely worshipped (the religion was not monotheistic), but the other gods were worshipped to a significantly lesser degree. The Egyptian pantheon of the equality of all gods and goddesses was restored under Akhenaten&#x27;s successor, Tutankhamun.
+&quot;সিচুয়েশনাল কমেডি&quot; বা &quot;সিটকম&quot; শব্দগুলো সাধারণত ১৯৫০-এর দশক পর্যন্ত ব্যবহৃত হত না। রেডিওতে কিছু প্রাথমিক উদাহরণ থাকলেও প্রথম টেলিভিশন সিটকম হিসেবে পিনরাইট&#x27;স প্রগ্রেসকে আখ্যায়িত করা হয়। এই সিরিজটি ১৯৪৬ থেকে ১৯৪৭ সালের মধ্যে যুক্তরাজ্যের বিবিসিতে দশটি পর্বে সম্প্রচারিত হয়। মার্কিন যুক্তরাষ্ট্রে পরিচালক ও প্রযোজক উইলিয়াম আশেরকে &quot;যে ব্যক্তি সিটকম আবিষ্কার করেছিলেন&quot; হিসেবে অভিহিত করা হয়। তিনি ১৯৫০-এর দশক | he Office (2001–3). History Early years The first British television sitcom was Pinwright&#x27;s Progress, broadcast by the BBC from 1946 to 1947, but the form did not take off until the transfer of Hancock&#x27;s Half Hour from BBC radio in 1956. Hancock biographer John Fisher dates the first
 
-### test_query212 · negative_test_query212_00007 · PARTIAL
+### test_query1234 · negative_test_query1234_00001 · PARTIAL
 
-Windows 187820 / 1550435 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 13427 passage 4
+Windows 200060 / 550954 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13540 passage 1
 
-Tutankhamun restored religion after Akhenaten&#x27;s reforms
+Both mention British sitcoms on ABC and Seven, while training adds New Zealand, adaptations and subscription channels.
 
 Evaluation | Training
 ---|---
-পরবর্তীকালে একই রাজবংশের ফ্যারাও আখেনাতেন অন্যান্য দেবদেবীদের সঙ্গে মুতের উপাসনাও বন্ধ করে দেন নিজের প্রবর্তিত একেশ্বরবাদী ধর্মমত অর্থাৎ সৌরদেবতা আতেনের পূজার পৃষ্ঠপোষকতা করার জন্য। পরে তুতানখামুন মুতের পূজা পুনঃপ্রতিষ্ঠিত করেন এবং তাঁর উত্তরসূরিরাও তার পরবর্তীকালে মুতের সঙ্গে নিজেদের যুক্ত করতে থাকেন। | Like Akhenaten&#x27;s religious reforms, his preferred art style was abandoned after the end of his reign. By the reign of Tutankhamun, both the pre-Amarna religion and art style had been restored.
+কিছু অস্ট্রেলীয় সিটকম নির্মিত হয়েছে যা দীর্ঘদিন ধরে পরিচালিত হয়েছে; মূলত মার্কিন এবং যুক্তরাজ্যের সিটকম সেখানে সফল হয়েছে। সিটকমগুলি সরকারী সম্প্রচারকারী অস্ট্রেলিয়ান ব্রডকাস্টিং কর্পোরেশনের (এবিসি) একটি প্রধান অংশ। তবে ১৯৭০ এবং ১৯৮০-এর দশকে যুক্তরাজ্যের অনেক সিটকমও সেভেন নেটওয়ার্কে প্রদর্শিত হয়েছিল। ১৯৮৬ সালের মধ্যে, যুক্তরাজ্যের কমেডি ব্লেস দিজ হাউজ এবং আর ইউ বিং সার্ভড? এবিসি টেলিভিশনে বেশ | notable difference, which has been both positive and negative depending upon the skill of the cast and writers, is the American media culture of 20+ episode seasons as opposed to the British which usually has less than 10 episodes per series. Australia and New Zealand In Australia, many British comedy series are aired on the ABC, which is the Australian equivalent of the BBC. British shows are also sometimes shown on the three commercial television networks in Australia; in particular Network Seven screened many popular UK sitcoms during the 1970s. In New Zealand, state-run Television New Zealand also broadcast many popular British series. The majority of British comedies now air in both countries on the subscription channels The Comedy Channel and UKTV. Australian commercial television channels made their own versions of popular British comedies during the 1970s often using members of the original casts. These included: Are You Being Served?, Father, Dear Father, Doctor Down Under, Love Thy Neighbour. In both countries, locally written and made sitcoms have historically often
 
-### test_query213 · negative_test_query213_00002 · DIFFERENT
+### test_query1234 · negative_test_query1234_00001 · PARTIAL
 
-Windows 187824 / 833369 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 10665 passage 6
+Windows 200061 / 534250 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12458 passage 5
 
-Early English actress, Juliet milestone absent
+Both trace Are You Being Served from ABC repeats to Seven, while training adds Canadian broadcasts and evaluation includes another series.
 
 Evaluation | Training
 ---|---
-মেরি সন্ডারসন - প্রথম পেশাদার মহিলা অভিনয়শিল্পী যিনি এই চরিত্রে অভিনয় করেছেন, এর আগে পুরুষ অভিনয়শিল্পীরা এই চরিত্রে অভিনয় করত। | Mary Saunderson (1637–1712), later known as Mary Saunderson Betterton after her marriage to Thomas Betterton, was an actress and singer in England during the 1660s and 1690s. She is considered one of the first English actresses.
+াজ্যের কমেডি ব্লেস দিজ হাউজ এবং আর ইউ বিং সার্ভড? এবিসি টেলিভিশনে বেশ কয়েকবার প্রচার করা করেছিল, এবং তারপরে প্রাইম টাইমে সেভেন নেটওয়ার্ক দ্বারা অধিগ্রহণ করা হলে সেখানেই সম্প্রচার করা হয়। | attendance wherever cast members made guest appearances. Are You Being Served? aired in Canada late night on YTV. It also became available to Canadian viewers on PBS station WNED (Buffalo). The show aired on Saturday evening prime time from the mid 1980s to late 1990s. The series was also extremely popular in Australia. It started on ABC Television in 1974 and was repeated by ABC in Australia several times. By 1978 it had been acquired by the commercial Seven Network who
 
-### test_query213 · negative_test_query213_00004 · PARTIAL
+### test_query1234 · negative_test_query1234_00005 · PARTIAL
 
-Windows 187826 / 496286 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 7106 passage 3
+Windows 200066 / 432529 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 2659 passage 9
 
-Cukor&#x27;s 1936 film starred Shearer and Howard
+Both identify the popular Mexican sitcom and its 1980 endpoint, while differing on premiere chronology and further program details.
 
 Evaluation | Training
 ---|---
-নর্মা শীরার - জর্জ কুকর পরিচালিত রোমিও অ্যান্ড জুলিয়েট (১৯৩৬) চলচ্চিত্রে অভিনয় করেন। এতে রোমিও চরিত্রে অভিনয় করেন লেসলি হাউয়ার্ড। | William Shakespeare&#x27;s Romeo and Juliet may be one of the most-screened plays of all time. The most notable theatrical releases were George Cukor&#x27;s multi-Oscar-nominated 1936 production &quot;Romeo and Juliet&quot;, Franco Zeffirelli&#x27;s 1968 film &quot;Romeo and Juliet&quot;, and Baz Luhrmann&#x27;s 1996 MTV-inspired &quot;Romeo + Juliet&quot;. The latter two were both, at the time, the highest-grossing Shakespeare films. Cukor featured the mature actors Norma Shearer and Leslie Howard as the teenage lovers while Zeffirelli populated his film with beautiful young people, and Baz Luhrmann produced a heavily cut fast-paced version aimed at teenage audiences.
+১৯৭১ থেকে ১৯৮০ সাল পর্যন্ত সম্প্রচারিত এল চাভো দেল ওচো মেক্সিকান টেলিভিশনে সর্বাধিক দেখা হয়েছে এমন অনুষ্ঠান ছিল। ১৯৭০-এর দশকের মাঝামাঝি সময়ে জনপ্রিয়তার শীর্ষে থাকা এই সিটকমের প্রতি পর্ব প্রায় ৩৫০ মিলিয়ন লাতিন আমেরিকান দর্শক দেখতেন। এই অনুষ্ঠানটি হিস্প্যানিক আমেরিকার পাশাপাশি ব্রাজিল, স্পেন, মার্কিন যুক্তরাষ্ট্র এবং অন্যান্য দেশেও জনপ্রিয় হয়ে উঠে, যেখানে সিন্ডিকেটকৃত পর্ব গড়ে দৈনিক ৯১ মিলিয়ন বার | El Chavo del Ocho, often shortened to El Chavo, is a Mexican television sitcom created by Roberto Gómez Bolaños. The show was based on a series of sketches performed on Gomez&#x27;s eponymous sketch show, &quot;Chespirito&quot;, which were first performed in 1972. &quot;El Chavo&quot; became its own series in 1973 and aired until 1980, becoming one of the most popular television programs in the world. Following its cancellation and the relaunch of &quot;Chespirito&quot;, the &quot;El Chavo&quot; sketches returned in 1982 and continued to be performed on &quot;Chespirito&quot; until 1992 when Gomez, by this point in his sixties, discontinued them due to his advancing age.
 
-### test_query213 · negative_test_query213_00006 · PARTIAL
+### test_query1234 · negative_test_query1234_00006 · PARTIAL
 
-Windows 187828 / 727351 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 4540 passage 4
+Windows 200068 / 455908 · Qwen rank 3 · Bison SAME · `benchmark_chains/ctx_train2.jsonl` line 4700 passage 13
 
-Hussey played Juliet in Zeffirelli&#x27;s 1968 film
+Both report Gliding On&#x27;s success and Feltex awards, while training includes sitcoms from several other countries.
 
 Evaluation | Training
 ---|---
-ওলিভিয়া হাসি - ফ্রাঙ্কো জেফিরেলি পরিচালিত রোমিও অ্যান্ড জুলিয়েট (১৯৬৮) চলচ্চিত্রে জুলিয়েট চরিত্রে অভিনয় করেন; তার বিপরীতে রোমিও ছিলেন লিওনার্দ হুইটিং। | Olivia Hussey (born Olivia Osuna; 17 April 1951) is an English-Argentinian actress. After appearing in theatre in London, Hussey was chosen to play the role of Juliet in Franco Zeffirelli&#x27;s 1968 film version of &quot;Romeo and Juliet&quot;. The role lent her international recognition, and she won a Golden Globe and also the David di Donatello Award for her performance.
+গ্লাইডিং অন ১৯৮০ এর দশকের শুরুতে নিউজিল্যান্ডের একটি জনপ্রিয় সিটকম ছিল। এটি একাধিক পুরস্কার অর্জন করে, যার মধ্যে রয়েছে ফেল্টেক্স অ্যাওয়ার্ডসে সেরা কমেডি, সেরা নাটক এবং সেরা পরিচালনা। | Office Office (2001), Khichdi (2002), Sarabhai vs Sarabhai (2005) to F.I.R. (2006- 2015) &amp; Taarak Mehta Ka Ooltah Chashmah, (2008–present). Mexico El Chavo del Ocho, which ran from 1971 to 1980, was the most watched show in the Mexican television and had a Latin American audience of 350 million viewers per episode at its peak of popularity during the mid-1970s. The show continues to be popular in Hispanic America as well as in Brazil, Spain, United States and other countries, with syndicated episodes averaging 91 million daily viewers in all of the markets where it is distributed in the Americas. Since it ceased production in 1992, the show has earned an estimated billion in syndication fees alone for Televisa. New Zealand Gliding On, a popular sit-com in New Zealand in the early 1980s, won multiple awards over the course of its run, including Best Comedy, Best Drama and Best Direction at the Feltex Awards. Russia The first Russian sitcom series was &quot;Strawberry&quot; (resembled &quot;Duty Pharmacy&quot; in Spanish format), which was aired in 1996-1997 on the RTR channel. However,
 
-### test_query216 · negative_test_query216_00004 · PARTIAL
+### test_query1234 · negative_test_query1234_00007 · PARTIAL
 
-Windows 187864 / 838501 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 320 passage 17
+Windows 200069 / 455893 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4700 passage 4
 
-Strontium-90 fission, half-life, medical use and fallout
+Both trace Russian sitcom history through My Fair Nanny and STS and TNT, while training adds later shows and other countries.
 
 Evaluation | Training
 ---|---
-প্রথমটির অর্ধজীবন ৫০.৬ দিন থাকে এবং স্ট্রনশিয়ামের রাসায়নিক মিলের কারণে হাড়ের ক্যান্সারের চিকিত্সার জন্য এবং ক্যালসিয়াম প্রতিস্থাপনের ক্ষমতাকে ব্যবহার করা হয়। যদিও 90Sr (আধা-জীবন ২৮.৯০ বছর) একইভাবে ব্যবহৃত হয়েছে, এটি বিচ্ছেদ পণ্য হিসাবে উৎপাদনের কারণে পারমাণবিক অস্ত্র এবং পারমাণবিক দুর্ঘটনা থেকে পড়ে যাওয়ার উদ্বেগের একটি মূল বিষয়ও বটে। হাড়গুলিতে এটির উপস্থিতি হাড়ের ক্যান্সার, কাছের টিস্যুগুলির | Strontium - 90 (90 Sr) is a radioactive isotope of strontium produced by nuclear fission, with a half - life of 28.8 years. It undergoes β decay into yttrium - 90, with a decay energy of 0.546 MeV. Strontium - 90 has applications in medicine and industry and is an isotope of concern in fallout from nuclear weapons and nuclear accidents.
+প্রথম রাশিয়ান সিটকম সিরিজ ছিল স্ট্রবেরি (স্প্যানিশ ফরম্যাটে ডিউটি ফার্মাসি অবলম্বনে), যা ১৯৯৬-১৯৯৭ সালে আরটিআর চ্যানেলে প্রচারিত হয়েছিল। রাশিয়ান সিটকমের &quot;উত্থান&quot; মূলত ২০০০-এর দশকে শুরু হয়। তখন এসটিএস খুব সফল সিটকম মাই ফেয়ার ন্যানি (আমেরিকান সিটকম দ্য ন্যানি অবলম্বনে) প্রচার শুরু করে। সেই সময় থেকে রাশিয়ায় সিটকমগুলি দেশের দুটি বৃহত্তম বিনোদন চ্যানেল দ্বারা নির্মিত হতো — এসটিএস এবং টিএনটি। ২০০৭ সালে | Duty Pharmacy&quot; in Spanish format), which was aired in 1996-1997 on the RTR channel. However, the &quot;boom&quot; of Russian sitcoms began only in the 2000s - when in 2004 the STS started very successful sitcom &quot;My Fair Nanny&quot; (an adaptation of the American sitcom &quot;The Nanny&quot;). Since that time sitcoms in Russia were produced by the two largest entertainment channels of the country - STS and TNT. In 2007 the STS released the first original domestic sitcom - &quot;Daddy&#x27;s Daughters&quot; (there were only adaptation before), and in 2010 TNT released &quot;Interns (sitcom)&quot; - the first sitcom, filmed as a comedy (unlike dominated &quot;conveyor&quot; sitcoms). United Kingdom In 2004, Are You Being Served? was ranked 20th in the countdown of Britain&#x27;s Best Sitcom. United States Most American sitcoms generally include episodes of 20 to 30 minutes in length, where the story is written to run a total of 22 minutes in length, leaving eight minutes for commercials. Some popular British shows have been successfully adapted for the U.S. Sitcoms on U.S. radio The sitcom format was born in January 1926 with the initial
 
-### test_query216 · negative_test_query216_00007 · PARTIAL
+### test_query1236 · negative_test_query1236_00004 · PARTIAL
 
-Windows 187875 / 838501 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 320 passage 17
+Windows 200085 / 456984 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4761 passage 11
 
-Strontium-90 fission product and weapons fallout
+Both give Shibam&#x27;s number, height and purpose of towers, while training describes other cities and evaluation adds rebuilding.
 
 Evaluation | Training
 ---|---
-আগে শুরু হয় নি। বায়ুমণ্ডলীয় পারমাণবিক অস্ত্র পরীক্ষার সময়, এটি পর্যবেক্ষণ করা হয়েছিল যে স্ট্রনশিয়াম -৯০ একটি তুলনামূলকভাবে উচ্চ ফলনযুক্ত পারমাণবিক ফিশন পণ্যগুলির মধ্যে একটি। ক্যালসিয়ামের সাদৃশ্য এবং স্ট্রনশিয়াম-৯০ হাড়গুলিতে সমৃদ্ধ হওয়ার সম্ভাবনা স্ট্রনশিয়ামের বিপাক নিয়ে গবেষণাকে একটি গুরুত্বপূর্ণ বিষয় হিসেবে তৈরি করে । | Strontium - 90 (90 Sr) is a radioactive isotope of strontium produced by nuclear fission, with a half - life of 28.8 years. It undergoes β decay into yttrium - 90, with a decay energy of 0.546 MeV. Strontium - 90 has applications in medicine and industry and is an isotope of concern in fallout from nuclear weapons and nuclear accidents.
+শিবামের অট্টালিকাগুলো মূলত মাটির ইটের তৈরি আবাসিক ভবন। এখানকার অট্টালিকাগুলোর মধ্যে ৫০০টির অধিক ভবন উচ্চতায় ৫ থেকে ১১ তলা পর্যন্ত উচ্চ বেদুইন দস্যুদের আক্রমণ থেকে নিজেদের রক্ষা করতে শিবামবাসীরা এধরনের স্থাপত্যশৈলী বেছে নেয়। ১৭০০ বছর আগে গোড়াপত্তন হলেও বর্তমান শিবাম শহরের অধিকাংশ বাড়ি ১৬শ শতাব্দী বা পরবর্তীতে সময়ে তৈরি করা হয়। গত কয়েক শতাব্দীতে এই ভবনগুলোকে একাধিকবার পুনর্নির্মাণ করা হয়। | such as the 72 up to 51 m height in San Gimignano. The medieval Egyptian city of Fustat housed many high-rise residential buildings, which Al-Muqaddasi in the 10th century described as resembling minarets. Nasir Khusraw in the early 11th century described some of them rising up to 14 stories, with roof gardens on the top floor complete with ox-drawn water wheels for irrigating them. Cairo in the 16th century had high-rise apartment buildings where the two lower floors were for commercial and storage purposes and the multiple stories above them were rented out to tenants. An early example of a city consisting entirely of high-rise housing is the 16th-century city of Shibam in Yemen. Shibam was made up of over 500 tower houses, each one rising 5 to 11 stories high, with each floor being an apartment occupied by a single family. The city was built in this way in order to protect it from Bedouin attacks. Shibam still has the tallest mudbrick buildings in the world, with many of them over 30 m high. An early modern example of high-rise housing was in 17th-century Edinburgh,
 
-### test_query218 · negative_test_query218_00005 · DIFFERENT
+### test_query1236 · negative_test_query1236_00005 · PARTIAL
 
-Windows 187892 / 598596 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16836 passage 13
+Windows 200086 / 456984 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4761 passage 11
 
-General argument avoidance without hostile opponents example
+Both describe Shibam&#x27;s early high-rise homes and record-height mudbrick buildings, while training adds other historic cities.
 
 Evaluation | Training
 ---|---
-িছু ক্ষেত্রে, পাঠ্যটি দাবি করে, শত্রু বিরোধীদের সাথে তর্ক করা এড়ানো ভাল এবং &quot;বীজের বৃদ্ধি রক্ষার জন্য একটি বেড়া ব্যবহার করা হয়&quot; মত জ্ঞানের পদ্ধতি ব্যবহার করা ভাল।Karl Potter (2004), The Encyclopedia of Indian Philosophies: Indian metaphysics and epistemology, Volume 2, Motilal Banarsidass, , page 237 | et the best of an argument is to avoid it. Whenever we argue with someone, no matter if we win or lose the argument, we still lose. The other person will either feel humiliated or strengthened and will only seek to bolster their own position. We must try to avoid arguments whenever we can. # Show respect for the other person&#x27;s opinions. Never say &quot;You&#x27;re wrong.&quot; We must never tell people flat out that they are wrong. It will only serve to offend them and insult their pride.
+শিবামকে &quot;পৃথিবীর প্রাচীনতম গগনচুম্বী অট্টালিকার শহর&quot; বা মরুভূমির ম্যানহাটন বলা হয়ে থাকে। উলম্ব নির্মাণ নীতির ভিত্তিতে এটি পৃথিবীর অন্যতম প্রাচীন এবং সেরা নগর পরিকল্পনার উদাহরণ। পৃথিবীর সর্বোচ্চ মাটির ভবন এই শহরে অবস্থিত, যাদের অনেকগুলো উচ্চতা ৩০ মিটারের উপরে। (১০০ ফুট), যা প্রারম্ভিক কালের গগনচুম্বী অ্যাপার্টমেন্ট ভবন। ভবনগুলোকে বৃষ্টি পানি আর সময়ের সাথে ক্ষয়ে যাওয়া থেকে রক্ষা করতে দেয়ালগুলোর উপরে | such as the 72 up to 51 m height in San Gimignano. The medieval Egyptian city of Fustat housed many high-rise residential buildings, which Al-Muqaddasi in the 10th century described as resembling minarets. Nasir Khusraw in the early 11th century described some of them rising up to 14 stories, with roof gardens on the top floor complete with ox-drawn water wheels for irrigating them. Cairo in the 16th century had high-rise apartment buildings where the two lower floors were for commercial and storage purposes and the multiple stories above them were rented out to tenants. An early example of a city consisting entirely of high-rise housing is the 16th-century city of Shibam in Yemen. Shibam was made up of over 500 tower houses, each one rising 5 to 11 stories high, with each floor being an apartment occupied by a single family. The city was built in this way in order to protect it from Bedouin attacks. Shibam still has the tallest mudbrick buildings in the world, with many of them over 30 m high. An early modern example of high-rise housing was in 17th-century Edinburgh,
 
-### test_query219 · negative_test_query219_00000 · PARTIAL
+### test_query1237 · negative_test_query1237_00000 · PARTIAL
 
-Windows 187897 / 797969 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 14090 passage 0
+Windows 200090 / 1359791 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 22935 passage 5
 
-Animal welfare opposition and EU cosmetics testing ban
+Both credit 3GPP with UMTS and give its full name, while adding different standards and technical roles.
 
 Evaluation | Training
 ---|---
-় না।এসব পরীক্ষার মাধ্যমে জানা যায় যে, কোনো পদার্থ কোনো জীবের ভিতরে কীভাবে কাজ করে। বিষক্রিয়া পরীক্ষার জন্য মানবেতর প্রাণীদের ব্যবহার প্রাণী কল্যাণের কারণ হিসাবে কিছু সংস্থার দ্বারা বিরোধিতা করা হয়েছে এবং কিছু অঞ্চলে যেমন ইউরোপীয় ইউনিয়নে প্রসাধনী পরীক্ষার মতো এটি সীমিত বা নিষিদ্ধ করা হয়েছে। | Testing cosmetics on animals is a type of animal testing used to test the safety and hypoallergenic properties of products for use by humans. Due to the harm done to the animal subjects, this testing is opposed by animal rights activists and others. Cosmetic animal testing is banned in the European Union, India, Israel, and Norway.
+GSM বা 2G নেটওয়ার্কের মাধ্যমে মানুষকে 3G সেবা প্রদান করার লক্ষ্যে UMTS আর্কিটেকচার গঠিত হয়। 3GPP (3rd Generation Partnership Project) এই ইউএমটিএসকে ডেভলপমেন্ট ও মেইন্টেনেন্স করে থাকে। | tabliert – auch wenn es strenggenommen „LTE-MTC“ heißen müsste. Der Standard geht auf das 3GPP-Konsortium zurück. Die Bezeichnung steht für „3rd Generation Partnership Project“ und ist ein weltweiter Zusammenschluss von Branchenverbänden und -instituten zur Standardisierung im Mobilfunk. Seit 1998 gehen unter anderem die Standards GSM, UMTS und 5G auf dieses Gremium zurück.
 
-### test_query219 · negative_test_query219_00000 · PARTIAL
+### test_query1239 · negative_test_query1239_00001 · PARTIAL
 
-Windows 187897 / 1122892 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 3293 passage 2
+Windows 200110 / 1598172 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 21255 passage 2
 
-Animal suffering objections and EU cosmetics testing ban
+Both describe an Indian butterfly range extending south and into Assam, while giving different localities and elevations.
 
 Evaluation | Training
 ---|---
-় না।এসব পরীক্ষার মাধ্যমে জানা যায় যে, কোনো পদার্থ কোনো জীবের ভিতরে কীভাবে কাজ করে। বিষক্রিয়া পরীক্ষার জন্য মানবেতর প্রাণীদের ব্যবহার প্রাণী কল্যাণের কারণ হিসাবে কিছু সংস্থার দ্বারা বিরোধিতা করা হয়েছে এবং কিছু অঞ্চলে যেমন ইউরোপীয় ইউনিয়নে প্রসাধনী পরীক্ষার মতো এটি সীমিত বা নিষিদ্ধ করা হয়েছে। | Animal testing can be slow, though, and some researchers question how well an animal&#x27;s response to a chemical can predict human reactions. In addition, the public is increasingly queasy about animal testing, especially the idea of inflicting pain for products like new lipsticks or eye shadows. The movement against animal testing has been especially strong across the Atlantic, where the European Union is set to enact its ban on animal testing for cosmetics in March 2009. Wednesday, January 30, 2008 Laboratories of the future may go rat-free The Sun-Sentinel reports here on the trend toward eliminating animal testing in favor of superior alternative testing methods. As noted in the article, the European Union is moving to ban animal testing for cosmetics:
+উইন্টার-ব্লাইদ লিখেছেন প্রজাপতিটি কলকাতা এবং তার আশেপাশের অঞ্চলে অত্যন্ত সুলভ। ওড়িশা, ভারতের দক্ষিণাংশ, পূর্বঘাট পর্বতমালার দৈর্ঘ্য বরাবর দেখা যায়। এছাড়া অসম, সিকিম এর ৩০০০ ফুট উচ্চতা অবধি এদের দেখা যায়। | It is a common resident of the Indian peninsula. It migrates slightly south during winter. The distribution extends from Himalayan foothills to Southern India and to eastern Indian states Arunachal Pradesh, Nagaland, Manipur, Meghalaya and Assam. The species distribution extends to Pakistan, Burma, Vietnam, Sri Lanka and Yunnan province in southern China. Its altitude ranges from plains and goes up to 1000 meters (3280 ft) P. h. hodgsonii and up to 1800 meters (5900 ft) P. h. rufula in Meghalaya.
 
-### test_query219 · negative_test_query219_00002 · PARTIAL
+### test_query1240 · negative_test_query1240_00000 · PARTIAL
 
-Windows 187899 / 971861 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 2759 passage 1
+Windows 200117 / 459564 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4895 passage 11
 
-1959 three Rs reduce use and suffering
+Both describe early Cologne origins and low concentration, while training gives other categories and evaluation credits Farina.
 
 Evaluation | Training
 ---|---
-১৯৫০ এর দশকের শেষের পরে থেকে, বিষ বিজ্ঞানের ক্ষেত্র পশুপাখির উপর ওষুধের প্রভাব পরীক্ষাটি কমিয়ে আনার অথবা নির্মূল করার চেষ্টা করছে &quot;তিনটি R&quot; নিয়মের ভিত্তিতে- পশুপাখির উপর পরীক্ষা সর্বনিম্ন প্রয়োজনীয়তার হিসেবে কমিয়ে(Reduce) আনা; কষ্ট কমিয়ে আনার জন্য পরীক্ষা পদ্ধতির পরিমার্জন(Refine) এবং &#x27;ইন ভিভো&#x27; পরীক্ষা পদ্ধতিকে অন্য পদ্ধতিগুলো দ্বারা প্রতিস্থাপন(Replace) অথবা সম্ভব হলে কোন নিম্নশ্রেনির প্রাণীর ব্যবহার। | Burch, em 1959, no livro Principles of Human Experimental Technique. Os 3 R&#x27;s que representam o refinamento, redução e substituição (Refine, Reduction e Replacement) têm como estratégia, uma pesquisa racional minimizando o uso de animais e o seu sofrimento, sem comprometer a qualidade do trabalho científico que está sendo executado visualizando, futuramente, a total substituição de animais por modelos experimentais alternativos. Refinamento O Termo refinamento significa a modificação de algum procedimento operacional com animais, objetivando minimizar a diminuição da dor e o estresse. A experiência da dor e do estresse tem, como resultado, mudanças psicológicas que aumentam a variabilidade experimental dos resultados. O interesse dos cientistas é assegurar que as condições ambientais para os animais sejam as melhores possíveis. Os testes considerados menos invasivos podem ser utilizados para diminuir a angústia causada durante o estudo. Além disto, é importante que toda a equipe envolvida seja bem treinada e competente no que se refere a correta atitude em
+অডিকোলন ( ; ; অর্থ “কোলনের জল”), ওডিকোলন বা শুধু কোলন হলো জার্মানির কোলন শহরে উদ্ভূত এক বিশেষ ধরনের সুগন্ধি। ইয়োহান মারিয়া ফারিনা (জিয়োভান্নি মারিয়া ফারিনা) ১৭০৯ সালে প্রথম এই সুগন্ধির মিশ্রণ তৈরি করেন। তখন থেকে মৃদু গাঢ়ত্বের (২–৫%) সুগন্ধির প্রস্তুতির জন্য এটি সাধারণ নাম হিসেবে ব্যবহৃত হয়ে আসছে। এছাড়াও অত্যাবশ্যক তেল বা নির্যাস, অ্যালকোহল ও পানির মিশ্রণের ওপর ভিত্তি করেও সুগন্ধির সাধারণ নাম হিসেবে কোলন | perfume&quot; or &quot;millésime&quot;; Parfum de Toilette is a less common term, most popular in the 1980s, that is generally analogous to Eau de Parfum &#42; Eau de Toilette (EdT): 5–15% (typical ~10%) aromatic compounds &#42; Eau de Cologne (EdC), often simply called cologne: 3–8% (typical ~5%) aromatic compounds; see below for more information on the confusing nature of the term &quot;cologne&quot; &#42; In addition to these widely seen concentrations, companies have marketed a variety of perfumed products under the name of &quot;splashes,&quot; &quot;mists,&quot; &quot;veils&quot; and other imprecise terms. Generally these products contain 3% or less aromatic compounds. There is much confusion over the term &quot;cologne,&quot; which has three meanings. The first and oldest definition refers to a family of fresh, citrus-based fragrances distilled using extracts from citrus, floral, and woody ingredients. Supposedly these were first developed in the early 18th century in Cologne, Germany, hence the name. This type of &quot;classical cologne&quot; describes unisex compositions &quot;which are basically citrus blends and do not have a perfume parent.&quot; Examples
 
-### test_query219 · negative_test_query219_00002 · PARTIAL
+### test_query1240 · negative_test_query1240_00001 · PARTIAL
 
-Windows 187899 / 971860 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 2759 passage 1
+Windows 200120 / 459554 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4895 passage 6
 
-Late-1950s reduction, refinement and replacement framework
+Both explain the lighter perfume and men&#x27;s fragrance meanings, while training gives historical and brand examples.
 
 Evaluation | Training
 ---|---
-১৯৫০ এর দশকের শেষের পরে থেকে, বিষ বিজ্ঞানের ক্ষেত্র পশুপাখির উপর ওষুধের প্রভাব পরীক্ষাটি কমিয়ে আনার অথবা নির্মূল করার চেষ্টা করছে &quot;তিনটি R&quot; নিয়মের ভিত্তিতে- পশুপাখির উপর পরীক্ষা সর্বনিম্ন প্রয়োজনীয়তার হিসেবে কমিয়ে(Reduce) আনা; কষ্ট কমিয়ে আনার জন্য পরীক্ষা পদ্ধতির পরিমার্জন(Refine) এবং &#x27;ইন ভিভো&#x27; পরীক্ষা পদ্ধতিকে অন্য পদ্ধতিগুলো দ্বারা প্রতিস্থাপন(Replace) অথবা সম্ভব হলে কোন নিম্নশ্রেনির প্রাণীর ব্যবহার। | Laboratory Animals. Em 1994, foi inaugurado o ECVAM – European Committee for Validation of Alternative Methods - instituição da Comissão Européia encarregada de promover e validar técnicas e metodologias destinadas à substituição dos ensaios em animais. Algumas instituições, como CTFA - Cosmetic, Toiletries and Frangrance Association, IRAG - Interagency Regulatory Alternatives Group, FDA - Food and Drug Administration e Alternatives to Animal Testing, John Hopkins University, Baltimore - USA, são referências para acelerar a padronização e a harmonização de metodologias in vitro. Os 3 R&#x27;s A idéia de ensaios alternativos é muito mais abrangente do que a substituição do uso de animais, incluindo também a questão da redução e refinamento na utilização dos mesmos. Este princípio está baseado no conceito dos 3R&#x27;s (Three R&#x27;s), o qual foi definido por William Russell e Rex Burch, em 1959, no livro Principles of Human Experimental Technique. Os 3 R&#x27;s que representam o refinamento, redução e substituição (Refine, Reduction e Replacement) têm como
+সমসাময়িক মার্কিন ইংরেজি ভাষায় “কোলন” () বলতে পুরুষদের জন্য বাজারজাতকৃত যেকোনো সুগন্ধিকে বোঝায়। বহু জনপ্রিয় সুগন্ধির লঘু ও সাশ্রয়ীমূল্যের সংস্করণকেও এই নামে ডাকা হয়ে থাকে। | a perfume parent.&quot; Examples include Mäurer &amp; Wirtz&#x27;s 4711 (created in 1799), and Guerlain&#x27;s Eau de Cologne Impériale (1853). In the 20th century, the term took on a second meaning. Fragrance companies began to offer lighter, less concentrated interpretations of their existing perfumes, making their products available to a wider range of customers. Guerlain, for example, offered an Eau de Cologne version of its flagship perfume Shalimar. In contrast to classical colognes, this type of modern cologne is a lighter, diluted, less concentrated interpretation of a more concentrated product, typically a pure parfum. The cologne version is often the lightest concentration from a line of fragrance products. Finally, the term &quot;cologne&quot; has entered the English language as a generic, overarching term to denote a fragrance worn by a man, regardless of its concentration. The actual product worn by a man may technically be an eau de toilette, but he may still say that he &quot;wears cologne.&quot; A similar problem surrounds the term &quot;perfume,&quot; which can be used a generic sense to refer to fragrances
 
-### test_query219 · negative_test_query219_00005 · PARTIAL
+### test_query1240 · negative_test_query1240_00005 · PARTIAL
 
-Windows 187905 / 797969 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 14090 passage 0
+Windows 200128 / 459554 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4895 passage 6
 
-EU bans cosmetics testing on animals
+Both describe broad cologne usage and the men&#x27;s fragrance meaning, while training adds product dilution and examples.
 
 Evaluation | Training
 ---|---
-কিছু ক্ষেত্রে প্রাণী অধ্যয়ন থেকে সরে যাওয়া আইন বা নিয়ম দ্বারা বাধ্যতামূলক করা হয়েছে; ইউরোপীয় ইউনিয়ন (ইইউ) 2013 সালে প্রসাধনীর পরীক্ষার জন্য প্রাণীর ব্যবহার নিষিদ্ধ করেছে। | Testing cosmetics on animals is a type of animal testing used to test the safety and hypoallergenic properties of products for use by humans. Due to the harm done to the animal subjects, this testing is opposed by animal rights activists and others. Cosmetic animal testing is banned in the European Union, India, Israel, and Norway.
+আধুনিককালে অডিকোলন বা “কোলন” সুগন্ধির একটি সাধারণ শ্রেণিতে পরিণত হয়েছে। নারী-পুরুষ উভয়ের ব্যবহার্য সুগন্ধির ক্ষেত্রে এই নাম ব্যবহৃত হতে পারব। কিন্তু কথ্য মার্কিন ইংরেজিতে শুধু পুরুষদের সুগন্ধি বোঝাতে শব্দটি ব্যবহৃত হচ্ছে। | a perfume parent.&quot; Examples include Mäurer &amp; Wirtz&#x27;s 4711 (created in 1799), and Guerlain&#x27;s Eau de Cologne Impériale (1853). In the 20th century, the term took on a second meaning. Fragrance companies began to offer lighter, less concentrated interpretations of their existing perfumes, making their products available to a wider range of customers. Guerlain, for example, offered an Eau de Cologne version of its flagship perfume Shalimar. In contrast to classical colognes, this type of modern cologne is a lighter, diluted, less concentrated interpretation of a more concentrated product, typically a pure parfum. The cologne version is often the lightest concentration from a line of fragrance products. Finally, the term &quot;cologne&quot; has entered the English language as a generic, overarching term to denote a fragrance worn by a man, regardless of its concentration. The actual product worn by a man may technically be an eau de toilette, but he may still say that he &quot;wears cologne.&quot; A similar problem surrounds the term &quot;perfume,&quot; which can be used a generic sense to refer to fragrances
 
-### test_query22 · negative_test_query22_00001 · PARTIAL
+### test_query1241 · negative_test_query1241_00003 · PARTIAL
 
-Windows 185523 / 549067 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13408 passage 6
+Windows 200134 / 1559647 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 14870 passage 11
 
-Saros describes eclipse recurrence about every eighteen years
+Both identify Heller, the satirical war novel and 1961 publication, while discussing different plot or narrative details.
 
 Evaluation | Training
 ---|---
-ব্যাবিলনীয় সভ্যতা থেকে পরিচিত সূর্যগ্রহণের পর্যায়কাল। ১০০০ খ্রীঃ পূর্বাব্দেও গ্রহণের পূর্বাভাস মানুষ দিতে পারত। ঐ সময় ক্যালান্ডরে জ্যোতিষীরা গ্রহণ সম্বন্ধে একটা আশ্চর্য মিল লক্ষ করেন। তারা দেখেন যে ১৮ বছর ১০ দিন পরপর গ্রহণ পুনরাবর্তিত হয়। এই থেকে সারোস চক্র দিয়ে পূর্ণগ্রাস সূর্যগ্রহণগুলি চিহ্নিত করার প্রথা চালু হয়। সারোস কথাটির লাতিন অর্থ পুনরাবৃত্তি। ২২ জুলাই, বাংলাদশে থেকে পূর্ণগ্রাস সূর্যগ্রহণ | it around Earth is inclined by about 5° to the orbit of Earth around the Sun, eclipses do not occur at every full and new moon. For an eclipse to occur, the Moon must be near the intersection of the two orbital planes. The periodicity and recurrence of eclipses of the Sun by the Moon, and of the Moon by Earth, is described by the saros, which has a period of approximately 18 years. Because the Moon is continuously blocking our view of a half-degree-wide circular area of the sky, the related phenomenon of occultation occurs
+জোসেফ হেলার তার ১৯৬১ সালের উপন্যাস ক্যাচ-২২-এ প্রথম এ শব্দটির ব্যবহার করেন, যেখানে দ্বিতীয় বিশ্বযুদ্ধের সৈন্যদের উপর অর্থহীন আমলাতান্ত্রিক অবরোধের কথা বলা হয়। ডক ড্যানিকা নামে একজন মনোবিশারদ এ শব্দটির সাথে পরিচয় করিয়ে দেন, যিনি কেন বিমানচালকরা মারাত্মক অভিযানগুলো এড়াতে মানসিকভাবে সুস্থ না বুঝানোর জন্যে মানসিক মূল্যায়নের আবেদন করে, যা বুঝায় সে মানসিকভাবে সুস্থ এবং অসুস্থ হতে পারে না। এ শব্দদ্বয় একই | Catch-22 is a satirical war novel by American author Joseph Heller. He began writing it in 1953; the novel was first published in 1961. Often cited as one of the most significant novels of the twentieth century, it uses a distinctive non-chronological third-person omniscient narration, describing events from the points of view of different characters. The separate storylines are out of sequence so the timeline develops along with the plot.
 
-### test_query22 · negative_test_query22_00002 · PARTIAL
+### test_query1241 · negative_test_query1241_00003 · PARTIAL
 
-Windows 185525 / 387897 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 338 passage 3
+Windows 200134 / 508055 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 8908 passage 0
 
-Eclipse darkened daylight, cooled air and affected birds
+Both identify Heller&#x27;s satirical war-and-bureaucracy novel, while evaluation gives Doc Daneeka&#x27;s dilemma and training adds biography.
 
 Evaluation | Training
 ---|---
-পূর্ণগ্রাস সূর্যগ্রহণে হঠাৎ দিনের বেলা রাতের অন্ধকার নেমে আসে এবং চারপাশের প্রাকৃতিক পরিবেশে হঠাৎ একটা পরিবর্তন আসে। পাখিরা সন্ধ্যার আভাস পেয়ে ফিরে যেতে থাকে বনে, বাতাস স্থির হয়ে যায়, হঠাৎ তাপমাত্রা কমতে থাকে। | 11 August 1999 Total Solar Eclipse over Cornwall and part of south Devon, partial over the rest of the United Kingdom. Totality was observable from English Channel and the island of Alderney in the Channel Islands, but was almost universally clouded out on the British mainland. The clouds did clear in the Newquay area, though, allowing observation of full totality. A large partial eclipse was visible in the south - east of England and south Wales. Observers in various places noted birds falling silent, daylight colours turning to grey, and temperatures falling, augmented by a passing wisp of cloud at the moment of peak eclipse.
+জোসেফ হেলার তার ১৯৬১ সালের উপন্যাস ক্যাচ-২২-এ প্রথম এ শব্দটির ব্যবহার করেন, যেখানে দ্বিতীয় বিশ্বযুদ্ধের সৈন্যদের উপর অর্থহীন আমলাতান্ত্রিক অবরোধের কথা বলা হয়। ডক ড্যানিকা নামে একজন মনোবিশারদ এ শব্দটির সাথে পরিচয় করিয়ে দেন, যিনি কেন বিমানচালকরা মারাত্মক অভিযানগুলো এড়াতে মানসিকভাবে সুস্থ না বুঝানোর জন্যে মানসিক মূল্যায়নের আবেদন করে, যা বুঝায় সে মানসিকভাবে সুস্থ এবং অসুস্থ হতে পারে না। এ শব্দদ্বয় একই | Joseph Heller (May 1, 1923 – December 12, 1999) was an American author of novels, short stories, plays and screenplays. His best-known work is the novel &quot;Catch-22&quot;, a satire on war and bureaucracy, whose title has become a synonym for an absurd or contradictory choice.
 
-### test_query22 · negative_test_query22_00004 · PARTIAL
+### test_query1242 · negative_test_query1242_00000 · PARTIAL
 
-Windows 185531 / 560681 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14179 passage 8
+Windows 200140 / 512513 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9605 passage 5
 
-Solar eclipse at new moon, tilt usually prevents alignment
+Both connect Atlee, Vijay and Theri in 2016, while training adds other career milestones and evaluation adds credits.
 
 Evaluation | Training
 ---|---
-বলয় সূর্যগ্রহণ - কিন্তু চাঁদের কৌণিক ব্যাস সূর্যের চেয়ে ছোট হলে হবে বলয় গ্রহণ। অমাবস্যার সময়ে সূর্যগ্রহণ হয় তবে সব অমাবস্যায় সূর্যগ্রহণ হয় না, কারণ চাঁদ ভূ-কক্ষের সাথে ৫ ডিগ্রী হেলে থাকে। | As seen from the Earth, a solar eclipse is a type of eclipse that occurs when the Moon passes between the Sun and Earth, and the Moon fully or partially blocks (&quot;occults&quot;) the Sun. This can happen only at new moon, when the Sun and the Moon are in conjunction as seen from Earth in an alignment referred to as syzygy. In a total eclipse, the disk of the Sun is fully obscured by the Moon. In partial and annular eclipses, only part of the Sun is obscured. If the Moon were in a perfectly circular orbit, a little closer to the Earth, and in the same orbital plane, there would be total solar eclipses every month. However, the Moon&#x27;s orbit is inclined (tilted) at more than 5 degrees to the Earth&#x27;s orbit around the Sun (see ecliptic), so its shadow at new moon usually misses Earth. Earth&#x27;s orbit is called the ecliptic plane as the Moon&#x27;s orbit must cross this plane in order for an eclipse (both solar as well as lunar) to occur. In addition, the Moon&#x27;s actual orbit is elliptical, often taking it far enough away from Earth that its apparent size is not large enough to block the Sun totally.
+থেরি () একটি ২০১৬ সালের ভারতীয় তামিল -ভাষা অ্যাকশন থ্রিলার চলচ্চিত্র। যা লিখেছেন ও পরিচালনা করেছেন এটলি কুমার এবং প্রযোজনা করেছেন ভি ক্রিয়েশনস- এর ব্যানারে কালাইপুলি এস. থানু । এটি মণি রত্নমের চলচ্চিত্র চাত্রিয়ান থেকে অনুপ্রাণিত। প্রধান চরিত্রে অভিনয় করেছেন বিজয়, সামান্থা রুথ প্রভু এবং এমি জ্যাকসন। চলচ্চিত্রটির সঙ্গীত পরিচালনা করেছেন জিভি প্রকাশ কুমার, সিনেমাটোগ্রাফি পরিচালনা করেছেন জর্জ সি. উইলিয়ামস | Atlee (born 21 September 1986 as Arun Kumar) is an Indian film director and screenwriter who works primarily in Tamil cinema. He is best known for his directorial debut &quot;Raja Rani&quot; (2013), produced by Fox Star Studios, for which he was awarded the Vijay Award for Best Debut Director. He worked as an assistant director under filmmaker Sellur Shankar G for the films &quot;Enthiran&quot; (2010) and &quot;Nanban&quot; (2012). His Second film was with Ilayathalapathi Vijay titled as Theri which was a Blockbuster became second highest grossing South Indian film of 2016. His third film is again with Vijay and it is 61st film which named Mersal, produced by Sri Thenandal Films. Shooting of the film started from 1 February 2017.,
 
-### test_query22 · negative_test_query22_00004 · PARTIAL
+### test_query1242 · negative_test_query1242_00000 · PARTIAL
 
-Windows 185531 / 449889 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4375 passage 9
+Windows 200140 / 1203682 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 1665 passage 4
 
-Five-degree lunar inclination prevents eclipses every new moon
+Both identify Atlee&#x27;s work on Theri starring Vijay, while training lists other films and evaluation adds cast and crew.
 
 Evaluation | Training
 ---|---
-বলয় সূর্যগ্রহণ - কিন্তু চাঁদের কৌণিক ব্যাস সূর্যের চেয়ে ছোট হলে হবে বলয় গ্রহণ। অমাবস্যার সময়ে সূর্যগ্রহণ হয় তবে সব অমাবস্যায় সূর্যগ্রহণ হয় না, কারণ চাঁদ ভূ-কক্ষের সাথে ৫ ডিগ্রী হেলে থাকে। | appen every month. Nor is it true that during every full moon, the Earth&#x27;s shadow falls on the Moon, causing a lunar eclipse. Solar and lunar eclipses are not observed every month because the plane of the Moon&#x27;s orbit around the Earth is tilted by about five degrees with respect to the plane of Earth&#x27;s orbit around the Sun (the plane of the ecliptic). Thus, when new and full moons occur, the Moon usually lies to the north or south of a direct line through the Earth and Sun. Although an eclipse can only occur
+থেরি () একটি ২০১৬ সালের ভারতীয় তামিল -ভাষা অ্যাকশন থ্রিলার চলচ্চিত্র। যা লিখেছেন ও পরিচালনা করেছেন এটলি কুমার এবং প্রযোজনা করেছেন ভি ক্রিয়েশনস- এর ব্যানারে কালাইপুলি এস. থানু । এটি মণি রত্নমের চলচ্চিত্র চাত্রিয়ান থেকে অনুপ্রাণিত। প্রধান চরিত্রে অভিনয় করেছেন বিজয়, সামান্থা রুথ প্রভু এবং এমি জ্যাকসন। চলচ্চিত্রটির সঙ্গীত পরিচালনা করেছেন জিভি প্রকাশ কুমার, সিনেমাটোগ্রাফি পরিচালনা করেছেন জর্জ সি. উইলিয়ামস | Atlee Kumar known mononymously as Atlee, is an Indian film director who makes Tamil- language films. He is best known for his directorial debut,&quot; Raja Rani&quot;, produced by Fox Star Studios, for which he was awarded the Vijay Award for Best Debut Director. He had previously worked as an assistant director with S. Shankar on the films&quot; Enthiran&quot;( 2010) and&quot; Nanban&quot;( 2012). His next ventures as a director, screenplay and writer&quot; Theri( 2016) Mersal&quot;( 2017) and&quot; Bigil&quot;( 2019), all featuring actor Vijay.
 
-### test_query22 · negative_test_query22_00004 · PARTIAL
+### test_query1248 · negative_test_query1248_00004 · PARTIAL
 
-Windows 185531 / 549066 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13408 passage 6
+Windows 200229 / 770292 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 10129 passage 0
 
-Smaller apparent Moon and orbital tilt explain eclipses
+Both describe independence from religious authority without rejecting religion, while evaluation discusses Kemalist application.
 
 Evaluation | Training
 ---|---
-বলয় সূর্যগ্রহণ - কিন্তু চাঁদের কৌণিক ব্যাস সূর্যের চেয়ে ছোট হলে হবে বলয় গ্রহণ। অমাবস্যার সময়ে সূর্যগ্রহণ হয় তবে সব অমাবস্যায় সূর্যগ্রহণ হয় না, কারণ চাঁদ ভূ-কক্ষের সাথে ৫ ডিগ্রী হেলে থাকে। | in different cycles. This makes possible both total (with the Moon appearing larger than the Sun) and annular (with the Moon appearing smaller than the Sun) solar eclipses. In a total eclipse, the Moon completely covers the disc of the Sun and the solar corona becomes visible to the naked eye. Because the distance between the Moon and Earth is very slowly increasing over time, the angular diameter of the Moon is decreasing. Also, as it evolves toward becoming a red giant, the size of the Sun, and its apparent diameter in the sky, are slowly increasing. The combination of these two changes means that hundreds of millions of years ago, the Moon would always completely cover the Sun on solar eclipses, and no annular eclipses were possible. Likewise, hundreds of millions of years in the future, the Moon will no longer cover the Sun completely, and total solar eclipses will not occur. Because the Moon&#x27;s orbit around Earth is inclined by about 5° to the orbit of Earth around the Sun, eclipses do not occur at every full and new moon. For an eclipse to occur, the Moon must be near the
+অজ্ঞেয়বাদ বা নিহিলিজমকে বোঝায় না বা সমর্থন করে না; এর অর্থ চিন্তার স্বাধীনতা এবং ধর্মীয় চিন্তাধারা এবং ধর্মীয় প্রতিষ্ঠানের আধিপত্য থেকে রাষ্ট্রের প্রতিষ্ঠানের স্বাধীনতা। লাইসিজমের কামালবাদী নীতি মধ্যপন্থী ও অরাজনৈতিক ধর্মের বিরুদ্ধে নয়, বরং আধুনিকীকরণ ও গণতন্ত্রের বিরোধিতাকারী এবং লড়াই করা ধর্মীয় শক্তির বিরুদ্ধে। | A secular state is an idea pertaining to secularism, whereby a state is or purports to be officially neutral in matters of religion, supporting neither religion nor irreligion. A secular state also claims to treat all its citizens equally regardless of religion, and claims to avoid preferential treatment for a citizen from a particular religion/nonreligion over other religions/nonreligion. Secular states do not have a state religion (established religion) or equivalent, although the absence of a state religion does not necessarily mean that a state is fully secular; however, a true secular state should steadfastly maintain national governance without influence from religious factions and vice versa; i.e. Separation of church and state.
 
-### test_query22 · negative_test_query22_00004 · PARTIAL
+### test_query125 · negative_test_query125_00000 · PARTIAL
 
-Windows 185531 / 560673 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14179 passage 4
+Windows 186846 / 807683 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 507 passage 2
 
-Orbital inclination and apparent lunar size govern eclipse type
+Landlocked Central Asian republic with matching borders
 
 Evaluation | Training
 ---|---
-বলয় সূর্যগ্রহণ - কিন্তু চাঁদের কৌণিক ব্যাস সূর্যের চেয়ে ছোট হলে হবে বলয় গ্রহণ। অমাবস্যার সময়ে সূর্যগ্রহণ হয় তবে সব অমাবস্যায় সূর্যগ্রহণ হয় না, কারণ চাঁদ ভূ-কক্ষের সাথে ৫ ডিগ্রী হেলে থাকে। | , the area of shadow beyond the umbra, will see an annular eclipse. The Moon&#x27;s orbit around the Earth is inclined at an angle of just over 5 degrees to the plane of the Earth&#x27;s orbit around the Sun (the ecliptic). Because of this, at the time of a new moon, the Moon will usually pass to the north or south of the Sun. A solar eclipse can occur only when new moon occurs close to one of the points (known as nodes) where the Moon&#x27;s orbit crosses the ecliptic. As noted above, the Moon&#x27;s orbit is also elliptical. The Moon&#x27;s distance from the Earth can vary by about 6% from its average value. Therefore, the Moon&#x27;s apparent size varies with its distance from the Earth, and it is this effect that leads to the difference between total and annular eclipses. The distance of the Earth from the Sun also varies during the year, but this is a smaller effect. On average, the Moon appears to be slightly smaller than the Sun as seen from the Earth, so the majority (about 60%) of central eclipses are annular. It is only when the Moon is closer to the Earth than average (near its perigee) that a
+তাজিকিস্তান (, , , ; , ) আনুষ্ঠানিকভাবে তাজিকিস্তান প্রজাতন্ত্র, (, ) মধ্য এশিয়ার স্থলবেষ্টিত রাষ্ট্র। এর উত্তরে কিরগিজস্তান, উত্তরে ও পশ্চিমে উজবেকিস্তান, পূর্বে গণচীন এবং দক্ষিণে আফগানিস্তান। দুশান্‌বে দেশের বৃহত্তম শহর ও রাজধানী। গোর্নো-বাদাখশান স্বায়ত্তশাসিত এলাকাটি তাজিকিস্তানে অবস্থিত; এটি একটি জাতিগত অঞ্চল যা দেশটির ৪৫% এলাকা জুড়ে অবস্থিত। | Tajikistan (i/tɑːˈdʒiːkᵻstɑːn/, /təˈdʒiːkᵻstæn/, or /tæˈdʒiːkiːstæn/; Persian: تاجيكستان‎‎ Тоҷикистон [tɔd͡ʒikɪsˈtɔn]), officially the Republic of Tajikistan (Persian: جمهورى تاجيكستان‎‎ Tajik: Ҷумҳурии Тоҷикистон, Çumhuriji Toçikiston/Jumhuriyi Tojikiston; Russian: Респу́блика Таджикистан, Respublika Tadzhikistan), is a mountainous, landlocked country in Central Asia with an estimated 8 million people in 2013, and an area of 143,100 km2 (55,300 sq mi). It is bordered by Afghanistan to the south, Uzbekistan to the west, Kyrgyzstan to the north, and China to the east. Pakistan lies to the south, separated by the narrow Wakhan Corridor. Traditional homelands of Tajik people included present-day Tajikistan, Afghanistan and Uzbekistan.
 
-### test_query22 · negative_test_query22_00004 · PARTIAL
+### test_query125 · negative_test_query125_00000 · PARTIAL
 
-Windows 185531 / 549067 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13408 passage 6
+Windows 186846 / 477850 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 19 passage 2
 
-Five-degree tilt prevents eclipse at each new moon
+Tajikistan official name and four neighboring borders match
 
 Evaluation | Training
 ---|---
-বলয় সূর্যগ্রহণ - কিন্তু চাঁদের কৌণিক ব্যাস সূর্যের চেয়ে ছোট হলে হবে বলয় গ্রহণ। অমাবস্যার সময়ে সূর্যগ্রহণ হয় তবে সব অমাবস্যায় সূর্যগ্রহণ হয় না, কারণ চাঁদ ভূ-কক্ষের সাথে ৫ ডিগ্রী হেলে থাকে। | it around Earth is inclined by about 5° to the orbit of Earth around the Sun, eclipses do not occur at every full and new moon. For an eclipse to occur, the Moon must be near the intersection of the two orbital planes. The periodicity and recurrence of eclipses of the Sun by the Moon, and of the Moon by Earth, is described by the saros, which has a period of approximately 18 years. Because the Moon is continuously blocking our view of a half-degree-wide circular area of the sky, the related phenomenon of occultation occurs
+তাজিকিস্তান (, , , ; , ) আনুষ্ঠানিকভাবে তাজিকিস্তান প্রজাতন্ত্র, (, ) মধ্য এশিয়ার স্থলবেষ্টিত রাষ্ট্র। এর উত্তরে কিরগিজস্তান, উত্তরে ও পশ্চিমে উজবেকিস্তান, পূর্বে গণচীন এবং দক্ষিণে আফগানিস্তান। দুশান্‌বে দেশের বৃহত্তম শহর ও রাজধানী। গোর্নো-বাদাখশান স্বায়ত্তশাসিত এলাকাটি তাজিকিস্তানে অবস্থিত; এটি একটি জাতিগত অঞ্চল যা দেশটির ৪৫% এলাকা জুড়ে অবস্থিত। | Tajikistan (i/tɑːˈdʒiːk���stɑːn/, /təˈdʒiːk���stæn/, or /tæˈdʒiːkiːstæn/; Persian: تاجيكستان‎‎ То��икистон [tɔd͡ʒikɪsˈtɔn]), officially the Republic of Tajikistan (Persian: جمهورى تاجيكستان‎‎ Tajik: ��ум��урии То��икистон, Çumhuriji Toçikiston/Jumhuriyi Tojikiston; Russian: Респу́блика Таджикистан, Respublika Tadzhikistan), is a mountainous, landlocked country in Central Asia with an estimated 8 million people in 2013, and an area of 143,100 km2 (55,300 sq mi). It is bordered by Afghanistan to the south, Uzbekistan to the west, Kyrgyzstan to the north, and China to the east. Pakistan lies to the south, separated by the narrow Wakhan
 
-### test_query22 · negative_test_query22_00005 · PARTIAL
+### test_query125 · negative_test_query125_00000 · DIFFERENT
 
-Windows 185532 / 560684 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14179 passage 9
+Windows 186846 / 837500 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 13204 passage 4
 
-Partial eclipse occurs within penumbra
+Landlocked geography amid unrelated topography and coordinates
 
 Evaluation | Training
 ---|---
-সূর্যালোকে আলোকিত পৃথিবী বা অন্য কোনো বস্তুর মূল ছায়ার কোণের চারপাশে আংশিক ছায়ার যে অংশ দেখা যায়। এ অঞ্চলে আংশিক গ্রহণ হয়। | ed by the Moon. The small area where the umbra touches Earth&#x27;s surface is where a total eclipse can be seen. The larger light gray area is the penumbra, in which a partial eclipse can be seen. An observer in the antumbra, the area of shadow beyond the umbra, will see an annular eclipse. The Moon&#x27;s orbit around the Earth is inclined at an angle of just over 5 degrees to the plane of the Earth&#x27;s orbit around the Sun (the ecl
+তাজিকিস্তান (, , , ; , ) আনুষ্ঠানিকভাবে তাজিকিস্তান প্রজাতন্ত্র, (, ) মধ্য এশিয়ার স্থলবেষ্টিত রাষ্ট্র। এর উত্তরে কিরগিজস্তান, উত্তরে ও পশ্চিমে উজবেকিস্তান, পূর্বে গণচীন এবং দক্ষিণে আফগানিস্তান। দুশান্‌বে দেশের বৃহত্তম শহর ও রাজধানী। গোর্নো-বাদাখশান স্বায়ত্তশাসিত এলাকাটি তাজিকিস্তানে অবস্থিত; এটি একটি জাতিগত অঞ্চল যা দেশটির ৪৫% এলাকা জুড়ে অবস্থিত। | Tajikistan is landlocked, and is the smallest nation in Central Asia by area. It lies mostly between latitudes 36° and 41° N (a small area is north of 41°), and longitudes 67° and 75° E (a small area is east of 75°). It is covered by mountains of the Pamir range, and more than fifty percent of the country is over 3,000 meters (9,800 ft) above sea level. The only major areas of lower land are in the north (part of the Fergana Valley), and in the southern Kofarnihon and Vakhsh river valleys, which form the Amu Darya. Dushanbe is located on the southern slopes above the Kofarnihon valley.
 
-### test_query22 · negative_test_query22_00006 · PARTIAL
+### test_query125 · negative_test_query125_00000 · PARTIAL
 
-Windows 185533 / 560683 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14179 passage 9
+Windows 186846 / 477851 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 19 passage 5
 
-Baily&#x27;s Beads and diamond rings at contact phases
+Same four Tajik border countries and orientations
 
 Evaluation | Training
 ---|---
-চাঁদের আড়ালে সূর্য পুরোপুরি ঢাকা পড়ে যাওয়ার পূর্বমুহূর্তে চাঁদের পূর্বপ্রান্ত ঘিরে একটি সরু আলোর রেখা আর তার মাঝে মাঝে আলোকবিন্দু দেখা যায়, একে বাংলায় বলে মুক্তমালা। আবার চাঁদের পাহাড়, পর্বত, উপত্যকার ফাঁক দিয়ে আলো এসে হীরার আংটি বা ডায়মন্ড রিং এর মতোই দেখায় সূর্যগ্রহণের দ্বিতীয় ও তৃতীয় স্পর্শের সময়। | 9, 2043. The phases observed during a total eclipse are called: &#42; First contact—when the Moon&#x27;s limb (edge) is exactly tangential to the Sun&#x27;s limb. &#42; Second contact—starting with Baily&#x27;s Beads (caused by light shining through valleys on the Moon&#x27;s surface) and the diamond ring effect. Almost the entire disk is covered. &#42; Totality—the Moon obscures the entire disk of the Sun and only the solar corona is visible. &#42; Third contact—when the first bright light becomes visible and the Moon&#x27;s shadow is moving away from the observer. Again a diamond ring may be observed. &#42; Fourth contact—when the trailing edge of the Moon ceases to overlap with the solar disk and the eclipse ends. Predictions Geometry The diagrams to the right show the alignment of the Sun, Moon and Earth during a solar eclipse. The dark gray region between the Moon and Earth is the umbra, where the Sun is completely obscured by the Moon. The small area where the umbra touches Earth&#x27;s surface is where a total eclipse can be seen. The larger light gray area is the penumbra, in which a partial eclipse
+তাজিকিস্তান (, , , ; , ) আনুষ্ঠানিকভাবে তাজিকিস্তান প্রজাতন্ত্র, (, ) মধ্য এশিয়ার স্থলবেষ্টিত রাষ্ট্র। এর উত্তরে কিরগিজস্তান, উত্তরে ও পশ্চিমে উজবেকিস্তান, পূর্বে গণচীন এবং দক্ষিণে আফগানিস্তান। দুশান্‌বে দেশের বৃহত্তম শহর ও রাজধানী। গোর্নো-বাদাখশান স্বায়ত্তশাসিত এলাকাটি তাজিকিস্তানে অবস্থিত; এটি একটি জাতিগত অঞ্চল যা দেশটির ৪৫% এলাকা জুড়ে অবস্থিত। | ,300 sq mi). It is bordered by Afghanistan to the south, Uzbekistan to the west, Kyrgyzstan to the north, and China to the east. Pakistan lies to the south, separated by the narrow Wakhan Corridor. Traditional homelands of Tajik people included present-day Tajikistan, Afghanistan and Uzbekistan.
 
-### test_query220 · negative_test_query220_00000 · PARTIAL
+### test_query125 · negative_test_query125_00001 · PARTIAL
 
-Windows 187909 / 727197 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 4521 passage 4
+Windows 186847 / 862090 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 3356 passage 6
 
-Bal Thackeray founded Maharashtra&#x27;s Marathi Hindu right
+1991 independence, civil war and recovery through aid
 
 Evaluation | Training
 ---|---
-শিব সেনা (IAST: Śiva Sēnā) হল মহারাষ্ট্রকেন্দ্রিক ডানপন্থী মারাঠি আঞ্চলিকতাবাদী ও হিন্দুত্ববাদী রাজনীতিক দল। ১৯ শে জুন ১৯৬৬ সালে কার্টুনিস্ট বাল ঠাকরে এই দল প্রতিষ্ঠিত করেন। এটি মূলত মুম্বইয়ের নেটিভিস্ট আন্দোলন থেকে উদ্ভূত, পার্টিটি ভারতের অন্যান্য অংশ থেকে আসা অভিবাসীদের তুলনায় মারাঠি জাতির জন্য অগ্রাধিকারমূলক আচরণের জন্য আন্দোলন করেছিল। মহারাষ্ট্রের জন্য এটির নির্বাচনী প্রতীক ছিল তীর ও ধনুক । | Bal Keshav Thackeray (] ; 23 January 1926 – 17 November 2012) was an Indian politician who founded the Shiv Sena, a Hindu right-wing Marathi ethnocentric party active mainly in the western state of Maharashtra.
+দেশের অধিকাংশ জনগণ তাজিক জাতির লোক। এরা তাজিক নামের একটি ফার্সি জাতীয় ভাষায় কথা বলে। ১৯২৯ সালে তাজিকিস্তান সোভিয়েত ইউনিয়নের একটি অংশে পরিণত হয়। ১৯৯১ সালে এটি স্বাধীনতা লাভ করে। স্বাধীনতার ঠিক পর পরই দেশটিতে সাম্যবাদী সরকার ও বিরোধী দলগুলির মধ্যে গৃহযুদ্ধ শুরু হয়ে যায়। ১৯৯৭ সালের জুন মাসে দুই পক্ষ একটি শান্তি চুক্তি স্বাক্ষর করে। যুদ্ধ অবসানের পর রাজনৈতিক স্থিতিশীলতা এবং বৈদেশিক সাহায্য দেশটির | The territory that now constitutes Tajikistan was previously home to several ancient cultures, including the city of Sarazm of the Neolithic and the Bronze Age, and was later home to kingdoms ruled by people of different faiths and cultures, including the Oxus civilization, Andronovo culture, Buddhism, Nestorian Christianity, Zoroastrianism, and Manichaeism. The area has been ruled by numerous empires and dynasties, including the Achaemenid Empire, Sassanian Empire, Hephthalite Empire, Samanid Empire, Mongol Empire, Timurid dynasty, and the Russian Empire. As a result of the breakup of the Soviet Union, Tajikistan became an independent nation in 1991. A civil war was fought almost immediately after independence, lasting from 1992 to 1997. Since the end of the war, newly established political stability and foreign aid have allowed the country&#x27;s economy to grow.
 
-### test_query223 · negative_test_query223_00000 · DIFFERENT
+### test_query125 · negative_test_query125_00003 · PARTIAL
 
-Windows 187942 / 1550755 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 13476 passage 6
+Windows 186850 / 480329 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 1124 passage 7
 
-Daya and karuna are distinct concepts
+Kamboja Zeravshan Achaemenid rule and Alexander conquest
 
 Evaluation | Training
 ---|---
-করুণা হল আত্ম-মমতা বা আধ্যাত্মিক আকাঙ্ক্ষা। এটি ভারতীয় ধর্ম, হিন্দুধর্ম, বৌদ্ধধর্ম, শিখধর্ম ও জৈনধর্মের গুরুত্বপূর্ণ আধ্যাত্মিক ধারণা। | Daya (, ) is a Sanskrit word commonly translated as &quot;sympathy&quot; or &quot;compassion&quot;. It is derived from the root word &#x27;da&#x27;, which means &quot;gift&quot; and is a concept in Hinduism and Sikhism where one feels sympathy for the suffering of others. In the Yoga and Hindu tradition, daya is one of the 10 Yamas.
+তাজিকিস্তান নামে যে স্থানটি বর্তমানে পরিচিত তার পত্তন হয়েছিল খ্রিষ্টপূর্ব ৪০০০ বছর আগে। তখন থেকে এ ভূখণ্ডটি বিভিন্ন সম্রাটের শাসনাধীনে ছিল। বিশেষ করে পারস্যের সম্রাটদের অধীনে এ ভূখণ্ডটি থাকে দীর্ঘ সময় ধরে। বুদ্ধ-পূর্ব যুগে আধুনিক তাজিকিস্তান জারাভশান ভ্যালির অন্তর্ভুক্ত হয়ে কামবোজার অংশ ছিল। আর তখন কামবোজা সাম্রাজ্যটি শাসন করত পারস্যের আচেহমানিদ সম্রাটরা। আলেকজান্ডারের হাতে পারস্য সম্রাটদের পরাজিত | The earliest recorded history of the region dates back to about 500 BCE when much, if not all, of modern Tajikistan was part of the Achaemenid Empire. Some authors have also suggested that in the 7th and 6th century BCE parts of modern Tajikistan, including territories in the Zeravshan valley, formed part of Kambojas before it became part of the Achaemenid Empire. After the region&#x27;s conquest by Alexander the Great it became part of the Greco-Bactrian Kingdom, a successor state of Alexander&#x27;s empire. Northern Tajikistan (the cities of Khujand and Panjakent) was part of Sogdia, a collection of city-states which was overrun by Scythians and Yuezhi nomadic tribes around 150 BCE. The Silk Road passed through the region and following the expedition of Chinese explorer Zhang Qian during the reign of Wudi (141–87 BCE) commercial relations between Han China and Sogdiana flourished. Sogdians played a major role in facilitating trade and also worked in other capacities, as farmers, carpetweavers, glassmakers, and woodcarvers.
 
-### test_query223 · negative_test_query223_00002 · PARTIAL
+### test_query125 · negative_test_query125_00004 · PARTIAL
 
-Windows 187944 / 459898 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4914 passage 8
+Windows 186852 / 859818 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 2468 passage 15
 
-Karuna, mudita and upekkha are brahmaviharas
+Samanids enlarge Samarkand Bukhara following Arab rule
 
 Evaluation | Training
 ---|---
-থেরবাদ বৌদ্ধধর্মের মধ্যে প্রেমপূর্ণ দয়া/মৈত্রী (পালি: মাত্তা), সহানুভূতিপূর্ণ আনন্দ (মুন্দিতা) এবং মনের স্থিরতা (উপেক্ষা) এর সাথে করুণা, চারটি &quot;ঐশ্বরিক আলয়&quot; (ব্রহ্মবিহার)এর একটি।ত্রিপিটকে বুদ্ধ, গৃহস্থ এবং সন্ন্যাসী উভয়দের এইসব চার পবিত্র মানসিক অবস্থার অনুশীলন করতে পরামর্শ দেন। যখন কেউ এই চারটি অবস্থার বিকাশ ঘটায়, বুদ্ধ সমস্ত দিকে তাদের ছড়িয়ে দিতে পরামর্শ দেন। | # Compassion (Pāli and Sanskrit: karuṇā) results from metta, it is identifying the suffering of others as one&#x27;s own; # Empathetic joy (Pāli and Sanskrit: muditā): is the feeling of joy because others are happy, even if one did not contribute to it, it is a form of sympathetic joy; # Equanimity (Pāli: upekkhā, Sanskrit: upekṣā): is even-mindedness and serenity, treating everyone impartially. According to Peter Harvey, the Buddhist scriptures acknowledge that the four Brahmavihara meditation practices &quot;did not originate within the Buddhist tradition&quot;. The Brahmavihara (sometimes as Brahmaloka), along with the tradition of meditation and the above four immeasurables are found in pre-Buddha and post-Buddha Vedic and Sramanic literature. Aspects of the Brahmavihara practice for rebirths into heavenly realm has been an important part of Buddhist meditation tradition. According to Gombrich, the Buddhist usage of the brahma-vihāra originally referred to an awakened state of mind, and a concrete attitude toward other beings which was equal to &quot;living with Brahman&quot;
+সপ্তম খ্রিষ্টাব্দে আরবরা এ অঞ্চলে ইসলাম নিয়ে আসেন। সম্রাট সামানিড তখন আরবদের উচ্ছেদ করেন। সে সময় তিনি সমরকন্দ ও বোখারাকে আরো বড় ও সমৃদ্ধ করে তোলেন। এর পর থেকে উভয় শহর তাজিকদের সাংস্কৃতিক কেন্দ্রবিন্দু হিসেবে গণ্য হতে থাকে (উভয় শহরই এখন উজবেকিস্তানের অন্তর্গত)। এরপর মঙ্গোলরাও কিছু সময়ের জন্য এর নিয়ন্ত্রণ গ্রহণ করে। এমনিভাবে বিভিন্ন সাম্রাজ্যের অধীনে কখনো এই অংশের সাথে কখনো ওই অংশের সাথে যুক্ত হয়ে | It was temporarily under the control of the Tibetan empire and Chinese from 650–680 and then under the control of the Umayyads in 710. The Samanid Empire, 819 to 999, restored Persian control of the region and enlarged the cities of Samarkand and Bukhara (both cities are today part of Uzbekistan) which became the cultural centers of Iran and the region was known as Khorasan. The Kara-Khanid Khanate conquered Transoxania (which corresponds approximately with modern-day Uzbekistan, Tajikistan, southern Kyrgyzstan and southwest Kazakhstan) and ruled between 999–1211. Their arrival in Transoxania signaled a definitive shift from Iranian to Turkic predominance in Central Asia, but gradually the Kara-khanids became assimilated into the Perso-Arab Muslim culture of the region.
 
-### test_query223 · negative_test_query223_00004 · PARTIAL
+### test_query125 · negative_test_query125_00005 · PARTIAL
 
-Windows 187946 / 715666 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 3133 passage 6
+Windows 186854 / 388617 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 446 passage 0
 
-Mahayana compassion bodhisattva named Guan Yin
+Imperial Russian expansion followed by postrevolution Soviet control
 
 Evaluation | Training
 ---|---
-মহাযান জগতে, অবলোকিতেশ্বর (Sanskrit; Chinese: Guan Yin; Japanese: Kannon; Tibetan: Chenrezig) একজন বোধিসত্ত্ব, যিনি করুণা রচনা করেন। | Guanyin or Guan Yin is an East Asian bodhisattva associated with compassion as venerated by Mahayana Buddhists. She is commonly known as the &quot;Goddess of Mercy&quot; in English and Gayatri in Hindi. The Chinese name Guanyin is short for Guanshiyin, meaning &quot;[The One Who] Perceives the Sounds of the World&quot;.
+ঊনবিংশ শতাব্দীতে রাশিয়ার সম্রাটরা মধ্য এশিয়ায় তাদের সাম্রাজ্য বিস্তার করতে থাকেন। ১৮৬৪ এবং ১৮৮৫ সালের মধ্যে রাশিয়া উত্তরে বর্তমান কাজাখস্তান, পশ্চিমে কাস্পিয়ান সাগর পর্যন্ত এবং দক্ষিণে আফগানিস্তান সীমান্ত পর্যন্ত নিজেদের নিয়ন্ত্রণে নিয়ে নেয়। ১৯১৭ সালে এ অঞ্চলে যখন রাশিয়ার ক্ষমতা কমিউনিস্টদের হাতে চলে যায়, তখন এ অঞ্চলের তুর্কিস্তানের অংশের ক্ষমতা দখল করে নেয় বলশেভিকরা। এ ক্ষোভ থেকেই বাসমাচি | The dominance of the nomads ended in the 16th century as firearms allowed settled people to gain control of the region. The Russian Empire, the Qing dynasty of China, and other powers expanded into the area and seized the bulk of Central Asia by the end of the 19th century. After the Russian Revolution of 1917, the Soviet Union incorporated most of Central Asia; only Mongolia and Afghanistan remained nominally independent, although Mongolia existed as a Soviet satellite state and Soviet troops invaded Afghanistan in the late 20th century. The Soviet areas of Central Asia saw much industrialisation and construction of infrastructure, but also the suppression of local cultures and a lasting legacy of ethnic tensions and environmental problems.
 
-### test_query223 · negative_test_query223_00005 · PARTIAL
+### test_query125 · negative_test_query125_00005 · PARTIAL
 
-Windows 187947 / 1630592 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 26899 passage 10
+Windows 186855 / 861697 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 3176 passage 1
 
-Shantideva authored the Bodhisattva way text
+Basmachi fight Bolsheviks four years; villages mosques burned
 
 Evaluation | Training
 ---|---
-তিব্বতী বৌদ্ধধর্মের ভাষায়, বোধিসত্ত্ব পথের সর্বাধিক পাণ্ডিত্যপূর্ণ গ্রন্থগুলির মধ্যে একটি হল &quot;বোধিচর্যাবতার&quot;। ধ্যাননিষ্ঠা কেন্দ্রীকরণ অভিহিত অষ্টম ভাগে, শান্তিদেব করুণার উপর এইভাবে যেমন ধ্যান বর্ণনা করেছেন: | The Bodhisattvacaryāvatāra or Bodhicaryāvatāra (; Tibetan: བྱང་ཆུབ་སེམས་དཔའི་སྤྱོད་པ་ལ་འཇུག་པ་ byang chub sems dpa&#x27;i spyod pa la &#x27;jug pa; Chinese: 入菩薩行論; Japanese: 入菩薩行論) translated into English as A Guide to the Bodhisattva&#x27;s Way of Life, is a Mahāyāna Buddhist text written c. 700 AD in Sanskrit verse by Shantideva (Śāntideva), a Buddhist monk at Nālandā Monastic University in India which is also where it was composed.
+িস্তানের অংশের ক্ষমতা দখল করে নেয় বলশেভিকরা। এ ক্ষোভ থেকেই বাসমাচি গোষ্ঠী গেরিলা কার্যক্রম শুরু করে। পরে তারা বলশেভিকদের বিরুদ্ধে যুদ্ধে লিপ্ত হয় এবং সোভিয়েত শাসনাধীন খিবা ও বোখারা জয় করে নেয়। কিন্তু এরপর বিভিন্ন কারণে তাদের এই স্বাধীনতা আন্দোলন ব্যর্থ হয়ে পড়ে। চার বছরব্যাপী এ যুদ্ধের পর বলশেভিক সৈন্যরা তাজিকিস্তানের গ্রাম ও মসজিদগুলো পুড়িয়ে দেয় এবং লোকজনকে ব্যাপক হারে গ্রেফতার করে। এর পর থেকে | After the Russian Revolution of 1917 guerrillas throughout Central Asia, known as basmachi, waged a war against Bolshevik armies in a futile attempt to maintain independence. The Bolsheviks prevailed after a four-year war, in which mosques and villages were burned down and the population heavily suppressed. Soviet authorities started a campaign of secularization, practicing Islam, Judaism, and Christianity was discouraged and repressed, and many mosques, churches, and synagogues were closed. As a consequence of the conflict and Soviet agriculture policies, Central Asia, Tajikistan included, suffered a famine that claimed many lives.
 
-### test_query224 · negative_test_query224_00003 · DIFFERENT
+### test_query125 · negative_test_query125_00005 · PARTIAL
 
-Windows 187958 / 1508346 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 7254 passage 15
+Windows 186856 / 518808 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 10632 passage 15
 
-Different locality, generic commerce and transport
+Soviet secularization brought persecution of religious believers
 
 Evaluation | Training
 ---|---
-্ত রয়েছে। শহর থেকে, কৃষি পণ্যগুলি রাজ্যের বিভিন্ন অঞ্চলে এবং পূর্ব ভারতের বিভিন্ন অঞ্চলে সড়ক ও রেলপথের মাধ্যমে রফতানি করা হয়। যা শহরটিকে বিভিন্ন ধরনের পণ্য বিতরণ এবং পরিবহনের কেন্দ্র করে তোলে। শহরটির আর্থ-অর্থনৈতিক অবস্থা বেশ শক্তিশালী এবং শিক্ষার অনুপাত ক্রমাগত বৃদ্ধি পাচ্ছে। | The village has good road connection the nearby cities and village and is centrally located for educational, business and medical facilities. It is a hub of activity throughout the day visited by the villagers around Dhoria to buy &amp; sell commodities, visit hospitals, go to schools or just travel through.
+গুলো পুড়িয়ে দেয় এবং লোকজনকে ব্যাপক হারে গ্রেফতার করে। এর পর থেকে সোভিয়েত কর্তৃপক্ষ ধর্মনিরপেক্ষতাবাদের প্রচারণা শুরু করে। এ সময় তারা ধর্মপ্রাণ মুসলমান, ইহুদি ও খ্রিস্টানদের নির্যাতন করতে থাকে। একই সময় মসজিদ, চার্চ ও সিনাগগগুলোও বন্ধ করে দেয়া হয়। | The government of the Soviet Union followed an unofficial policy of state atheism, aiming to gradually eliminate religious belief within its borders. While it never officially made religion illegal, the state nevertheless made great efforts to reduce the prevalence of religious belief within society. To this end, at various times in its history it engaged in anti-religious persecutions of varying intensity and methodology. Believers were never officially attacked for being believers, but they were officially attacked for real or perceived political opposition to the state and to its policies. These attacks, however, in the broader ideological context were ultimately meant to serve the ultimate goal of eliminating religion, and the perceived political opposition acted as a legal pretext to carry this out. Thus, although the Soviet Union was officially a secular state and guaranteed freedom of religion in its constitutions, in practice believers suffered discrimination and were widely attacked for promoting religion.
 
-### test_query227 · negative_test_query227_00000 · SAME
+### test_query125 · negative_test_query125_00005 · PARTIAL
 
-Windows 187986 / 1516961 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 8449 passage 5
+Windows 186856 / 861697 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 3176 passage 1
 
-Parashara&#x27;s ancestry, writings and Vyasa&#x27;s revised Purana
+Same Soviet repression and worship places closed
 
 Evaluation | Training
 ---|---
-পরাশর (সংস্কৃত: पराशर) বা পরাশর মুনি ছিলেন একজন মহর্ষি এবং বহু প্রাচীন ভারতীয় গ্রন্থের লেখক। তার পুত্র ব্যাস বর্তমান আকারে এটি লেখার আগে তিনি প্রথম পুরাণ, বিষ্ণু পুরাণের লেখক হিসাবে স্বীকৃত। তিনি শক্তি মহর্ষির পুত্র বশিষ্ঠের নাতি ছিলেন। পরাশরকে লেখক বা বক্তা হিসেবে উল্লেখ করার জন্য বেশ কিছু গ্রন্থ রয়েছে। | Parashara (Sanskrit: पराशर; IAST: ) was a maharishi and the author of many ancient Indian texts. He is accredited as the author of the first Purana, the Vishnu Purana, before his son Vyasa wrote it in its present form. He was the grandson of the sage Vasishtha and the son of the sage Shakti. There are several texts which give reference to Parashara as an author/speaker. The various texts attributed to him are given in reference to Parashara being the speaker to his student.
+গুলো পুড়িয়ে দেয় এবং লোকজনকে ব্যাপক হারে গ্রেফতার করে। এর পর থেকে সোভিয়েত কর্তৃপক্ষ ধর্মনিরপেক্ষতাবাদের প্রচারণা শুরু করে। এ সময় তারা ধর্মপ্রাণ মুসলমান, ইহুদি ও খ্রিস্টানদের নির্যাতন করতে থাকে। একই সময় মসজিদ, চার্চ ও সিনাগগগুলোও বন্ধ করে দেয়া হয়। | After the Russian Revolution of 1917 guerrillas throughout Central Asia, known as basmachi, waged a war against Bolshevik armies in a futile attempt to maintain independence. The Bolsheviks prevailed after a four-year war, in which mosques and villages were burned down and the population heavily suppressed. Soviet authorities started a campaign of secularization, practicing Islam, Judaism, and Christianity was discouraged and repressed, and many mosques, churches, and synagogues were closed. As a consequence of the conflict and Soviet agriculture policies, Central Asia, Tajikistan included, suffered a famine that claimed many lives.
 
-### test_query227 · negative_test_query227_00002 · PARTIAL
+### test_query125 · negative_test_query125_00006 · PARTIAL
 
-Windows 187988 / 1516961 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 8449 passage 5
+Windows 186857 / 806810 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 376 passage 1
 
-Shakti father and Vasishtha grandfather shared
+Tajik autonomy under Uzbekistan becomes separate republic 1929
 
 Evaluation | Training
 ---|---
-পরাশরকে তার পিতামহ বশিষ্ঠ বড় করেছিলেন কারণ তিনি অল্প বয়সে তার পিতাকে হারিয়েছিলেন। তাঁর পিতা, শক্তি মুনি, যাত্রায় ছিলেন এবং একজন রাক্ষস (দানব) এর মুখোমুখি হন যিনি একসময় একজন রাজা ছিলেন কিন্তু বশিষ্ঠের অভিশাপ হিসাবে মানুষের মাংস খাওয়ানো রাক্ষসে পরিণত হয়েছিলেন। রাক্ষস পরাশরের পিতাকে গ্রাস করেছিল। বিষ্ণু পুরাণে, পরাশর তার ক্রোধের কথা বলেছেন: | Parashara (Sanskrit: पराशर; IAST: ) was a maharishi and the author of many ancient Indian texts. He is accredited as the author of the first Purana, the Vishnu Purana, before his son Vyasa wrote it in its present form. He was the grandson of the sage Vasishtha and the son of the sage Shakti. There are several texts which give reference to Parashara as an author/speaker. The various texts attributed to him are given in reference to Parashara being the speaker to his student.
+১৯২২ সালেই বাসমাচি আন্দোলন স্তব্ধ হয়ে গেলেও সোভিয়েত সরকার প্রতিবিপ্লব দমন করার জন্য মধ্য এশিয়াকে জাতিভিত্তিক পুনর্গঠন করার লক্ষ্যে উজবেকিস্তান ও তুর্কমেনিস্তান নামে দু’টি ইউনিয়ন প্রজাতন্ত্র স্থাপন করে। এ সময় তাজিক ও কিরগিজ নামের দুইটি স্বায়ত্তশাসিত প্রজাতন্ত্র স্থাপিত হলেও এগুলো ছিল উজবেক সোভিয়েত সমাজতান্ত্রিক প্রজাতন্ত্রের অংশ। ১৯২৯ সালে তাজিকিস্তানকে পূর্ণাঙ্গ ইউনিয়ন সমাজতান্ত্রিক | In 1924, the Tajik Autonomous Soviet Socialist Republic was created as a part of Uzbekistan, but in 1929 the Tajik Soviet Socialist Republic (Tajik SSR) was made a separate constituent republic, however the predominantly ethnic Tajik cities of Samarkand and Bukhara remained in the Uzbek SSR. Between 1927 and 1934, collectivization of agriculture and a rapid expansion of cotton production took place, especially in the southern region. Soviet collectivization policy brought violence against peasants and forced resettlement occurred throughout Tajikistan. Consequently, some peasants fought collectivization and revived the Basmachi movement. Some small scale industrial development also occurred during this time along with the expansion of irrigation infrastructure.
 
-### test_query228 · negative_test_query228_00003 · PARTIAL
+### test_query1250 · negative_test_query1250_00005 · PARTIAL
 
-Windows 188005 / 599024 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16864 passage 14
+Windows 200255 / 1356390 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 21812 passage 10
 
-Lipase splits triglycerides and products are absorbed
+Both describe pre-Islamic Allah as supreme alongside lesser gods, while discussing different theological and later usage details.
 
 Evaluation | Training
 ---|---
-পিত্ত কাইমে থাকা চর্বিকে ইমালসিফাই করে, তারপর প্যানক্রিয়াটিক লাইপেজ ট্রাইগ্লিসারাইড অণুকে দুটি ফ্যাটি অ্যাসিড এবং একটি 2-মনোঅ্যাসিলগ্লিসারলে পরিণত করে। এন্টারোসাইটগুলি সহজেই কাইমাস থেকে ছোট অণুগুলিকে শোষণ করে।এন্টারোসাইটের ভিতরে, ফ্যাটি অ্যাসিড এবং মনোঅ্যাসিলগ্লিসারাইডগুলি আবার ট্রাইগ্লিসারাইডে রূপান্তরিত হয়। তারপরে এই লিপিডগুলি অ্যাপোলিপোপ্রোটিন B-48 দিয়ে নবজাতক কাইলোমিক্রনগুলিতে একত্রিত হয় । এই | to smaller units called micelles. The breaking down into micelles creates a much larger surface area for the pancreatic enzyme, lipase to work on. Lipase digests the triglycerides which are broken down into two fatty acids and a monoglyceride. These are then absorbed by villi on the intestinal wall. If fats are not absorbed in this way in the small intestine problems can arise later in the large intestine which is not equipped to absorb fats. Bile also helps in the absorption of vitamin K
+প্রাক ইসলামি যুগে আরবীয়রা বিশ্বাস করত যে, যদিও একাধিক আলিহা (آلهة, &quot;দেবতা, দেবতা&quot;) ছিল, শুধুমাত্র &quot;ঈশ্বর&quot; ছিল পৃথিবী ও আকাশের &quot;রব&quot;(প্রভু/ধারক)। প্রাক-ইসলামি আরবের জাহিলিয়া যুগে ঈশ্বরের উপাসনা অন্যান্য ছোট দেবতার মধ্যে একটি দেবতার সাথে যুক্ত ছিল। যা বছরে ৩৬৫ দিনের প্রতিটি দিনের জন্য একটি দেবতার উল্লেখ করে। তাই &quot;ঈশ্বর&quot; একটি বিমূর্ত &quot;পরম সত্ত্বা&quot; বলে বিশ্বাস করা হয়। যিনি কোনো সাদৃশ্যের ঊর্ধ্বে এবং যিনি আকাশ ও পৃথিবী | The word Allah has been used by Arabic people of different religions since pre-Islamic times. The pre-Islamic Arabs worshipped a supreme deity whom they called Allah, alongside other lesser deities. Muhammad used the word Allah to indicate the Islamic conception of God. Allah has been used as a term for God by Muslims (both Arab and non-Arab), Judaeo-Arabic-speaking Jews, and Arab Christians after the term &quot;al-ilāh&quot; and &quot;Allah&quot; were used interchangeably in Classical Arabic by the majority of Arabs who had become Muslims. It is also often, albeit not exclusively, used in this way by Bábists, Baháʼís, Mandaeans, Indonesian and Maltese Christians, and Sephardi Jews, as well as by the Gagauz people. Similar usage by Christians and Sikhs in Peninsular Malaysia has recently led to political and legal controversies.
 
-### test_query228 · negative_test_query228_00003 · PARTIAL
+### test_query1250 · negative_test_query1250_00006 · PARTIAL
 
-Windows 188006 / 609515 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17643 passage 14
+Windows 200257 / 751082 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 7565 passage 7
 
-Lipids bypass portal route through thoracic duct
+Both identify Muhammad with the founding of Islam and monotheism, while adding different doctrines and biography.
 
 Evaluation | Training
 ---|---
-যাপোলিপোপ্রোটিন B-48 দিয়ে নবজাতক কাইলোমিক্রনগুলিতে একত্রিত হয় । এই কণাগুলি তারপরে ল্যাকটিয়ালগুলিতে একটি প্রক্রিয়াতে নিঃসৃত হয় যা এপোলিপোপ্রোটিন B-48 এর উপর ব্যাপকভাবে নির্ভর করে। যেহেতু তারা লিম্ফ্যাটিক জাহাজের মাধ্যমে সঞ্চালিত হয়, নবজাতক chylomicrons যকৃতের সঞ্চালন বাইপাস এবং থোরাসিক নালী মাধ্যমে রক্ত ​​​​প্রবাহে নিষ্কাশন করা হয়. | al venous system to drain via the portal vein into the liver for processing, fats (lipids) are passed on to the lymphatic system to be transported to the blood circulation via the thoracic duct. (There are exceptions, for example medium-chain triglycerides are fatty acid esters of glycerol that passively diffuse from the GI tract to the portal system.) The enriched lymph originating in the lymphatics of the small intestine is called chyle. The nutrients that are released to the circulatory system are processed by the liver, having passed through the systemic circulation
+পরবর্তীকালে (মুহাম্মদের পরেও কেউ নয়) নবি মুহাম্মদ এক ঈশ্বরের ধারণাকে কেন্দ্র করে একটি নতুন ভিন্ন ধর্মের প্রবর্তন করেছিলেন - আল-ওয়াহিদ, &quot;একত্ব বা অদ্বিতীয়তা (আল্লাহর) - যা আল্লাহই একমাত্র ঈশ্বর। তার থেকে কেউ জন্মগ্রহণ করেন না। আর তিনিও (ঈশ্বর) কারো থেকে জন্ম নেননি। অন্য কোন দেবতার সাথে তার কোন সম্পৃক্ততা নেই। তিনি একক অদ্বিতীয়। মুহাম্মদের উদ্দেশ্যগুলির মধ্যে একটি ছিল ঈশ্বরের সঠিক সত্তার পরিচয় দেওয়া, তিনি যে | Muhammad (Arabic: محمد‎ ‎ ; ] ; c. 570 CE – 8 June 632 CE) is the prophet and founder of Islam. According to Islamic doctrine, he was God&#x27;s Messenger, sent to confirm the essential teachings of monotheism preached previously by Adam, Abraham, Moses, Jesus, and other prophets. He is viewed as the final prophet of God in all the main branches of Islam, though some modern denominations diverge from this belief. Muhammad united Arabia into a single Muslim polity and ensured that his teachings, practices, and the Quran formed the basis of Islamic religious belief.
 
-### test_query228 · negative_test_query228_00003 · DIFFERENT
+### test_query1250 · negative_test_query1250_00006 · PARTIAL
 
-Windows 188005 / 599023 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16864 passage 14
+Windows 200257 / 468151 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5406 passage 2
 
-Bile emulsification and pancreatic lipase amid liver detail
+Both describe strict monotheism and God as neither begetting nor begotten, while training adds other theological context.
 
 Evaluation | Training
 ---|---
-পিত্ত কাইমে থাকা চর্বিকে ইমালসিফাই করে, তারপর প্যানক্রিয়াটিক লাইপেজ ট্রাইগ্লিসারাইড অণুকে দুটি ফ্যাটি অ্যাসিড এবং একটি 2-মনোঅ্যাসিলগ্লিসারলে পরিণত করে। এন্টারোসাইটগুলি সহজেই কাইমাস থেকে ছোট অণুগুলিকে শোষণ করে।এন্টারোসাইটের ভিতরে, ফ্যাটি অ্যাসিড এবং মনোঅ্যাসিলগ্লিসারাইডগুলি আবার ট্রাইগ্লিসারাইডে রূপান্তরিত হয়। তারপরে এই লিপিডগুলি অ্যাপোলিপোপ্রোটিন B-48 দিয়ে নবজাতক কাইলোমিক্রনগুলিতে একত্রিত হয় । এই | largely involved with the breaking down of carbohydrates. It also maintains protein metabolism in its synthesis and degradation. In lipid metabolism it synthesises cholesterol. Fats are also produced in the process of lipogenesis. The liver synthesises the bulk of lipoproteins. The liver is located in the upper right quadrant of the abdomen and below the diaphragm to which it is attached at one part, This is to the right of the stomach and it overlies the gall bladder. The liver produces bile, an important alkaline compound which aids digestion. Bile Bile produced by the liver is made up of water (97%), bile salts, mucus and pigments, 1% fats and inorganic salts. Bilirubin is its major pigment. Bile acts partly as a surfactant which lowers the surface tension between either two liquids or a solid and a liquid and helps to emulsify the fats in the chyme. Food fat is dispersed by the action of bile into smaller units called micelles. The breaking down into micelles creates a much larger surface area for the pancreatic enzyme, lipase to work on. Lipase digests the triglycerides
+পরবর্তীকালে (মুহাম্মদের পরেও কেউ নয়) নবি মুহাম্মদ এক ঈশ্বরের ধারণাকে কেন্দ্র করে একটি নতুন ভিন্ন ধর্মের প্রবর্তন করেছিলেন - আল-ওয়াহিদ, &quot;একত্ব বা অদ্বিতীয়তা (আল্লাহর) - যা আল্লাহই একমাত্র ঈশ্বর। তার থেকে কেউ জন্মগ্রহণ করেন না। আর তিনিও (ঈশ্বর) কারো থেকে জন্ম নেননি। অন্য কোন দেবতার সাথে তার কোন সম্পৃক্ততা নেই। তিনি একক অদ্বিতীয়। মুহাম্মদের উদ্দেশ্যগুলির মধ্যে একটি ছিল ঈশ্বরের সঠিক সত্তার পরিচয় দেওয়া, তিনি যে | you; I have completed My blessing upon you; I have approved Islam for your religion.&quot; Still others describe Islam as an action of returning to God—more than just a verbal affirmation of faith. In the Hadith of Gabriel, islām is presented as one part of a triad that includes imān (faith), and ihsān (excellence), where islām is defined theologically as Tawhid, historically by asserting that Muhammad is messenger of God, and doctrinally by mandating five basic and fundamental pillars of practice. Articles of faith Concept of God Islam&#x27;s most fundamental concept is a rigorous monotheism, called tawḥīd (). God is described in chapter 112 of the Qur&#x27;an as: &quot;Say: He is God, the One and Only; God, the Eternal, Absolute; He begetteth not, nor is He begotten; And there is none like unto Him.&quot;() Muslims and Jews repudiate the Christian doctrine of the Trinity and divinity of Jesus, comparing it to polytheism. In Islam, God is beyond all comprehension and Muslims are not expected to visualize God. God is described and referred to by certain names or attributes, the most
 
-### test_query228 · negative_test_query228_00005 · DIFFERENT
+### test_query1250 · negative_test_query1250_00007 · PARTIAL
 
-Windows 188009 / 599023 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16864 passage 14
+Windows 200259 / 1299997 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 7551 passage 8
 
-Liver lipogenesis and bile amid unrelated anatomy
+Both define Rebbe as a Hasidic leader, while evaluation gives etymology and training gives institutional history.
 
 Evaluation | Training
 ---|---
-লিভার হ&#x27;ল লিপিড পরিচালনার কেন্দ্রীয় প্ল্যাটফর্ম: এটি তার কোষে, হেপাটোসাইটগুলিতে গ্লিসারল এবং চর্বি সঞ্চয় করতে সক্ষম । হেপাটোসাইটগুলিও ডি নভো সংশ্লেষণের মাধ্যমে ট্রাইগ্লিসারাইড তৈরি করতে সক্ষম। তারা কোলেস্টেরল থেকে পিত্ত উত্পাদন করে। কোলেস্টেরল শোষণের জন্য অন্ত্র দায়ী। তারা এটি রক্ত ​​​​প্রবাহে স্থানান্তরিত করে। | largely involved with the breaking down of carbohydrates. It also maintains protein metabolism in its synthesis and degradation. In lipid metabolism it synthesises cholesterol. Fats are also produced in the process of lipogenesis. The liver synthesises the bulk of lipoproteins. The liver is located in the upper right quadrant of the abdomen and below the diaphragm to which it is attached at one part, This is to the right of the stomach and it overlies the gall bladder. The liver produces bile, an important alkaline compound which aids digestion. Bile Bile produced by the liver is made up of water (97%), bile salts, mucus and pigments, 1% fats and inorganic salts. Bilirubin is its major pigment. Bile acts partly as a surfactant which lowers the surface tension between either two liquids or a solid and a liquid and helps to emulsify the fats in the chyme. Food fat is dispersed by the action of bile into smaller units called micelles. The breaking down into micelles creates a much larger surface area for the pancreatic enzyme, lipase to work on. Lipase digests the triglycerides
+রেব্বে – ইয়িদ্দিশ শব্দ। অভিন্ন হিব্রু শব্দ রাব্বি থেকে এর উৎপত্তি। এটি বেশিরভাগ হাসিদিক ইহুদি আন্দোলনের নেতাকে বোঝায়। | A Rebbe () or Admor () is the spiritual leader in the Hasidic movement, and the personalities of its dynasties. The titles of Rebbe and Admor, which used to be a general honor title even before the beginning of the movement, became, over time, almost exclusively identified with its Tzaddikim.
 
-### test_query228 · negative_test_query228_00007 · PARTIAL
+### test_query1252 · negative_test_query1252_00006 · PARTIAL
 
-Windows 188011 / 1520065 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 8908 passage 11
+Windows 200288 / 1477668 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 3230 passage 15
 
-HDL apolipoprotein C transfers to VLDL
+Both say council members elect their chair, while training gives duties and appointments.
 
 Evaluation | Training
 ---|---
-রক্ত প্রবাহে, নবজাতক VLDL কণা HDL কণার সাথে ধাক্কা খায়; ফলস্বরূপ, এইচডিএল কণাগুলি নতুন ভিএলডিএল কণাকে অ্যাপলিপোপ্রোটিন C-II এবং অ্যাপলিপোপ্রোটিন ই দান করে। একবার এপোলিপোপ্রোটিন C-II এবং E দিয়ে লোড হয়ে গেলে, নবজাত VLDL কণাকে পরিপক্ক বলে মনে করা হয়। ভিএলডিএল কণাগুলি এন্ডোথেলিয়াল কোষগুলিতে প্রকাশিত এলপিএলকে সঞ্চালিত করে এবং মুখোমুখি হয় । Apolipoprotein C-II LPL সক্রিয় করে, যার ফলে VLDL কণার হাইড্রোলাইসিস হয় এবং গ্লিসারল এবং ফ্যাটি | In the field of molecular biology, apolipoprotein C is a family of four low molecular weight apolipoproteins, designated as C-I, C-II, C-III, and C-IV that are surface components of chylomicrons, VLDL, and HDL. In the fasting state, the C apolipoproteins are mainly associated with HDL. During absorption of dietary fat, the C apolipoproteins preferentially redistribute to the surface of the triglyceride-rich chylomicrons and VLDL.
+িউনিসিপ্যালিটির কাউন্সিলার নির্বাচিত হয়ে থাকেন। কাউন্সিলার গণের দ্বারা মিউনিসিপ্যালিটির চেয়ারম্যান নিযুক্ত হন। | The members of City Council elect from among themselves a president, who serves as the regular chairperson of council meetings. In consultation with the majority of council members, the President appoints members to the various standing committees of the council. The president is also responsible for selecting and overseeing most Council employees.
 
-### test_query229 · negative_test_query229_00001 · PARTIAL
+### test_query1252 · negative_test_query1252_00006 · PARTIAL
 
-Windows 188015 / 1605275 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22465 passage 3
+Windows 200288 / 1569312 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 16394 passage 4
 
-Indumati and Aja are Dasharatha&#x27;s parents
+Both describe election of a council chair by members, while training adds term length, deputy and responsibilities.
 
 Evaluation | Training
 ---|---
-ইন্দুমতী পুত্র দশরথের জন্ম দেন। একদিন, ইন্দুমতী এক অদ্ভুত দুর্ঘটনায় নিহত হয় (যখন তার গায়ে ফুলের মালা পড়ে), এবং অজ তাকে হারানোর জন্য দীর্ঘকাল বিলাপ করে। ছেলের বয়স না হওয়া পর্যন্ত তিনি আট বছর শোকে বেঁচে থাকেন, তারপর দেহত্যাগ করেন এবং মৃত্যুর পরে স্ত্রীর সাথে মিলিত হন। | Dasharatha was the son of King Aja of Kosala and Indumati of Vidarbha. He was originally named Nemi, but he acquired the moniker Dasharatha (&#x27;ten chariots&#x27;) as his chariot could move in all ten directions, fly, and return to earth, and he could fight with ease in all of these directions.
+িউনিসিপ্যালিটির কাউন্সিলার নির্বাচিত হয়ে থাকেন। কাউন্সিলার গণের দ্বারা মিউনিসিপ্যালিটির চেয়ারম্যান নিযুক্ত হন। | The council elects its own chairman and vice-chairman for a period of two years from amongst its members. Assisted by the various committees of the council, the chairman acts as the chief executive and director of the council.
 
-### test_query236 · negative_test_query236_00001 · PARTIAL
+### test_query1253 · negative_test_query1253_00004 · DIFFERENT
 
-Windows 188099 / 1597519 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 21146 passage 11
+Windows 200295 / 1410877 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 39492 passage 12
 
-Superhuman serpents inhabit a subterranean world
+Both concern vehicle accident evidence, but training describes a GPS video application and evaluation an event recorder.
 
 Evaluation | Training
 ---|---
-পৌরাণিক সর্প জাতি যেটি কোবরা হিসাবে রূপ নিয়েছে তা প্রায়শই হিন্দু প্রতিমাবিদ্যায় পাওয়া যায়। নাগদেরকে শক্তিশালী, চমৎকার, বিস্ময়কর এবং গর্বিত আধা-ঐশ্বরিক জাতি হিসাবে বর্ণনা করা হয়েছে যারা তাদের শারীরিক রূপ মানব, আংশিক মানব-সর্প বা পুরো সর্প হিসাবে ধরে নিতে পারে। তাদের রাজ্য মন্ত্রমুগ্ধ পাতালে রয়েছে, ভূগর্ভস্থ রাজ্য যা রত্ন, সোনা এবং অন্যান্য পার্থিব ধন-সম্পদে ভরা নাগ-লোক বা পাতাল-লোক। নদী, হ্রদ, সমুদ্র এবং | The Naga people are believed by some to be an ancient tribe who once inhabited Sri Lanka and various parts of Southern India. There are references to Nagas in several ancient texts such as Mahavamsa, Manimekalai, Mahabharata and also in other Sanskrit and Pali literature. They were generally represented as a class of super-humans taking the form of serpents who inhabit a subterranean world.
+ইভেন্টের তথ্য রেকর্ডার, যাকে সাধারণত &quot;ব্ল্যাক বক্স&quot; বলা হয়, কিছু যানবাহনে পাওয়া একটি টেকসই ডেটা-রেকর্ডিং ডিভাইস, যা দুর্ঘটনার তদন্তে সহায়তা করতে ব্যবহৃত হয়। | tratory samochodowe cieszą się ogromną popularnością wśród kierowców. To dobry sposób na dochodzenie swoich praw na przykład po stłuczce. Black Box nie tylko rejestruje obraz, ale także śledzi trasę na podstawie danych z GPS. Wysoko zaawansowaną funkcją tego oprogramowania jest również samodzielna analiza ruchu drogowego i wykonywanie zdjęć w przypadku wykrycia niepoprawności. - Revolut
 
-### test_query237 · negative_test_query237_00000 · PARTIAL
+### test_query1254 · negative_test_query1254_00004 · PARTIAL
 
-Windows 188108 / 607677 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17496 passage 0
+Windows 200306 / 1469002 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2173 passage 3
 
-Sclera&#x27;s name, protection, collagen and elastic fibers
+Both identify Akhenaten&#x27;s capital and abandonment after his death, while evaluation adds Aten cult sites and training gives dates.
 
 Evaluation | Training
 ---|---
-স্ক্লেরা বা শ্বেতমণ্ডল (অথবা ; দুটি নামই প্রচলিত), বহুবচন স্ক্লেরাই ( অথবা ) বা স্ক্লেরাস, গ্রিক স্ক্লেরাস থেকে এসেছে, যার মানে শক্ত। স্ক্লেরা বা চোখের শ্বেতমণ্ডল হলো এক ধরনের অস্বচ্ছ তন্তুবিশেষ, যা কোলাজেন ও স্থিতিস্থাপক তন্তুর সমন্বয়ে গঠিত। এটি চোখের রক্ষাকারী আবরন হিসেবে কাজ করে। | The sclera, also known as the white of the eye, is the opaque, fibrous, protective, outer layer of the eye containing collagen and elastic fiber. In humans, the whole sclera is white, contrasting with the coloured iris, but in other mammals the visible part of the sclera matches the colour of the iris, so the white part does not normally show. In the development of the embryo, the sclera is derived from the neural crest. In children, it is thinner and shows some of the underlying pigment, appearing slightly blue. In the elderly, fatty deposits on the sclera can make it appear slightly yellow. The human eye is relatively rare for having an iris that is small enough for its position to be plainly visible against the sclera. This makes it easier for one individual to infer where another individual is looking, and the cooperative eye hypothesis suggests this has evolved as a method of nonverbal communication. Structure The sclera forms the posterior five-sixths of the connective tissue coat of the globe. It is continuous with the dura mater and the cornea, and maintains the shape
+আতেনের কাল্ট-কেন্দ্র ছিল আখেনাতেন প্রতিষ্ঠিত রাজধানী শহর আখেতাতেন। যদিও থিবস ও হেলিওপোলিসেও আতেনের অন্যান্য কাল্ট স্থল পাওয়া গিয়েছে। আমারনা অঞ্চলটিকে রাজধানী শহর ও ধর্মীয় কেন্দ্র হিসেবে ব্যবহার অষ্টাদশ রাজবংশের রাজত্বকালে খুব কম সময়ের জন্যই করা হয়েছিল। কারণ, আখেনাতেনের মৃত্যুর অল্পকাল পরেই এই শহর পরিত্যক্ত হয়। একটি সীমানা-ফলকে প্রাপ্ত অভিলিখন অনুযায়ী, আখেনাতেন শহরটি প্রতিষ্ঠা করেছিলেন আতেনকে | Amarna (; ) is an extensive Egyptian archaeological site containing the remains of what was the capital city of the late Eighteenth Dynasty. The city was established in 1346 BC, built at the direction of the Pharaoh Akhenaten, and abandoned shortly after his death in 1332 BC. The name that the ancient Egyptians used for the city is transliterated as Akhetaten or Akhetaton, meaning &quot;the horizon of the Aten&quot;.
 
-### test_query237 · negative_test_query237_00002 · PARTIAL
+### test_query1254 · negative_test_query1254_00004 · PARTIAL
 
-Windows 188110 / 607678 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 17496 passage 0
+Windows 200306 / 1469003 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2173 passage 4
 
-Posterior scleral coverage, continuity and force resistance
+Both discuss abandonment after Akhenaten and boundary inscriptions, while training adds occupancy, planning and settlement details.
 
 Evaluation | Training
 ---|---
-স্ক্লেরা, চক্ষু গোলকের বাইরের আচ্ছাদনের পেছনের দিকের ৫/৬ অংশ স্থান জুড়ে অবস্থিত। এটি ডুরা মাটার এবং কর্নিয়ার সঙ্গে অবিচ্ছিন্ন। স্ক্লেরা, চক্ষু গোলকের আকৃতি বজায় রাখে, অভ্যন্তরীণ ও বাহ্যিক আঘাতকে প্রতিরোধ করে এবং এক্সটাওকুলার পেশী সন্নিবেশের জন্য একটি সংযুক্তি প্রদান করে। স্ক্লেরাটি বহিরাগত স্ক্লেরা ফোরামেনের মধ্য দিয়ে প্রবাহিত অনেক স্নায়ু এবং নালিকা দ্বারা রন্ধ্রযুক্ত, রন্ধ্র যেটি অক্ষিস্নায়ু | on. Structure The sclera forms the posterior five-sixths of the connective tissue coat of the globe. It is continuous with the dura mater and the cornea, and maintains the shape of the globe, offering resistance to internal and external forces, and provides an attachment for the
+আতেনের কাল্ট-কেন্দ্র ছিল আখেনাতেন প্রতিষ্ঠিত রাজধানী শহর আখেতাতেন। যদিও থিবস ও হেলিওপোলিসেও আতেনের অন্যান্য কাল্ট স্থল পাওয়া গিয়েছে। আমারনা অঞ্চলটিকে রাজধানী শহর ও ধর্মীয় কেন্দ্র হিসেবে ব্যবহার অষ্টাদশ রাজবংশের রাজত্বকালে খুব কম সময়ের জন্যই করা হয়েছিল। কারণ, আখেনাতেনের মৃত্যুর অল্পকাল পরেই এই শহর পরিত্যক্ত হয়। একটি সীমানা-ফলকে প্রাপ্ত অভিলিখন অনুযায়ী, আখেনাতেন শহরটি প্রতিষ্ঠা করেছিলেন আতেনকে | It is the only ancient Egyptian city which preserves great details of its internal plan, in large part because the city was abandoned after the death of Akhenaten, when Akhenaten&#x27;s son, King Tutankhamun, decided to leave the city and return to his birthplace in Thebes (modern Luxor). The city seems to have remained active for a decade or so after his death, and a shrine to Horemheb indicates that it was at least partially occupied at the beginning of his reign, if only as a source for building material elsewhere. Once it was abandoned, it remained uninhabited until Roman settlement began along the edge of the Nile. However, due to the unique circumstances of its creation and abandonment, it is questionable how representative of ancient Egyptian cities it actually is. Amarna was hastily constructed and covered an area of approximately of territory on the east bank of the Nile River; on the west bank, land was set aside to provide crops for the city&#x27;s population. The entire city was encircled with a total of 14 boundary stelae detailing Akhenaten&#x27;s conditions for the establishment
 
-### test_query237 · negative_test_query237_00002 · PARTIAL
+### test_query1254 · negative_test_query1254_00004 · PARTIAL
 
-Windows 188110 / 607685 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17496 passage 4
+Windows 200307 / 1469014 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2173 passage 15
 
-Scleral structure, muscle attachments and optic foramen
+Both describe Akhenaten&#x27;s dedication of the capital to Aten, while discussing different ritual and construction details.
 
 Evaluation | Training
 ---|---
-স্ক্লেরা, চক্ষু গোলকের বাইরের আচ্ছাদনের পেছনের দিকের ৫/৬ অংশ স্থান জুড়ে অবস্থিত। এটি ডুরা মাটার এবং কর্নিয়ার সঙ্গে অবিচ্ছিন্ন। স্ক্লেরা, চক্ষু গোলকের আকৃতি বজায় রাখে, অভ্যন্তরীণ ও বাহ্যিক আঘাতকে প্রতিরোধ করে এবং এক্সটাওকুলার পেশী সন্নিবেশের জন্য একটি সংযুক্তি প্রদান করে। স্ক্লেরাটি বহিরাগত স্ক্লেরা ফোরামেনের মধ্য দিয়ে প্রবাহিত অনেক স্নায়ু এবং নালিকা দ্বারা রন্ধ্রযুক্ত, রন্ধ্র যেটি অক্ষিস্নায়ু | posterior five-sixths of the connective tissue coat of the globe. It is continuous with the dura mater and the cornea, and maintains the shape of the globe, offering resistance to internal and external forces, and provides an attachment for the extraocular muscle insertions. The sclera is perforated by many nerves and vessels passing through the posterior scleral foramen, the hole that is formed by the optic nerve. At the optic disc the outer two-thirds of the sclera continues with the dura mater (outer coat of the brain) via the dural sheath of the optic nerve. The inner third joins with some choroidal tissue to form a plate (lamina cribrosa) across the optic nerve with perforations through which the optic fibers (fasciculi) pass. The thickness of the sclera varies from 1mm at the posterior pole to 0.3 mm just behind the rectus muscle insertions. The sclera&#x27;s blood vessels are mainly on the surface. Along with the vessels of the conjunctiva (which is a thin layer covering the sclera), those in the episclera render the inflamed eye bright red.&quot;eye, human.&quot;Encyclopædia
+্রাপ্ত অভিলিখন অনুযায়ী, আখেনাতেন শহরটি প্রতিষ্ঠা করেছিলেন আতেনকে পূজা করার ইচ্ছা নিয়ে এবং শহরটিকে তিনি দেবতার উদ্দেশ্যেই উৎসর্গিত করেছিলেন এবং রাজপরিবারের বাসিন্দাদের পূজায় সক্রিয় অংশগ্রহণ করার জন্য জোর দিয়েছিলেন। আতেনের কাল্ট পূজা সম্পর্কিত প্রধান প্রধান নীতিগুলি নথিবদ্ধ হয়েছিল সমসাময়িক কালের মন্দির ও সমাধির অভিলিখনে। প্রাচীন মিশরের প্রথাগত মন্দিরগুলি ছিল অন্তরিত স্থান। মন্দিরের গর্ভগৃহে | The city was built as the new capital of the Pharaoh Akhenaten, dedicated to his new religion of worship to the Aten. Construction started in or around Year 5 of his reign (1346 BC) and was probably completed by Year 9 (1341 BC), although it became the capital city two years earlier. To speed up construction of the city most of the buildings were constructed out of mudbrick, and white washed. The most important buildings were faced with local stone.
 
-### test_query237 · negative_test_query237_00002 · PARTIAL
+### test_query1254 · negative_test_query1254_00004 · PARTIAL
 
-Windows 188110 / 607677 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17496 passage 0
+Windows 200306 / 1550433 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 13427 passage 2
 
-Posterior five-sixths and corneal and dural continuity
+Both describe Akhenaten shifting the capital to Amarna in the context of Aten worship, with distinct extra details.
 
 Evaluation | Training
 ---|---
-স্ক্লেরা, চক্ষু গোলকের বাইরের আচ্ছাদনের পেছনের দিকের ৫/৬ অংশ স্থান জুড়ে অবস্থিত। এটি ডুরা মাটার এবং কর্নিয়ার সঙ্গে অবিচ্ছিন্ন। স্ক্লেরা, চক্ষু গোলকের আকৃতি বজায় রাখে, অভ্যন্তরীণ ও বাহ্যিক আঘাতকে প্রতিরোধ করে এবং এক্সটাওকুলার পেশী সন্নিবেশের জন্য একটি সংযুক্তি প্রদান করে। স্ক্লেরাটি বহিরাগত স্ক্লেরা ফোরামেনের মধ্য দিয়ে প্রবাহিত অনেক স্নায়ু এবং নালিকা দ্বারা রন্ধ্রযুক্ত, রন্ধ্র যেটি অক্ষিস্নায়ু | The sclera, also known as the white of the eye, is the opaque, fibrous, protective, outer layer of the eye containing collagen and elastic fiber. In humans, the whole sclera is white, contrasting with the coloured iris, but in other mammals the visible part of the sclera matches the colour of the iris, so the white part does not normally show. In the development of the embryo, the sclera is derived from the neural crest. In children, it is thinner and shows some of the underlying pigment, appearing slightly blue. In the elderly, fatty deposits on the sclera can make it appear slightly yellow. The human eye is relatively rare for having an iris that is small enough for its position to be plainly visible against the sclera. This makes it easier for one individual to infer where another individual is looking, and the cooperative eye hypothesis suggests this has evolved as a method of nonverbal communication. Structure The sclera forms the posterior five-sixths of the connective tissue coat of the globe. It is continuous with the dura mater and the cornea, and maintains the shape
+আতেনের কাল্ট-কেন্দ্র ছিল আখেনাতেন প্রতিষ্ঠিত রাজধানী শহর আখেতাতেন। যদিও থিবস ও হেলিওপোলিসেও আতেনের অন্যান্য কাল্ট স্থল পাওয়া গিয়েছে। আমারনা অঞ্চলটিকে রাজধানী শহর ও ধর্মীয় কেন্দ্র হিসেবে ব্যবহার অষ্টাদশ রাজবংশের রাজত্বকালে খুব কম সময়ের জন্যই করা হয়েছিল। কারণ, আখেনাতেনের মৃত্যুর অল্পকাল পরেই এই শহর পরিত্যক্ত হয়। একটি সীমানা-ফলকে প্রাপ্ত অভিলিখন অনুযায়ী, আখেনাতেন শহরটি প্রতিষ্ঠা করেছিলেন আতেনকে | Throughout his rule, Akenaten tried to change many aspects of Egyptian culture to celebrate or praise his god. He moved the royal capital to the city now known as Amarna and erected a number of palaces and temples there. He also extended his reforms to the style and usage of art.
 
-### test_query237 · negative_test_query237_00003 · PARTIAL
+### test_query1254 · negative_test_query1254_00004 · PARTIAL
 
-Windows 188112 / 531037 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12258 passage 1
+Windows 200306 / 1469014 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2173 passage 15
 
-Sclera and cornea meet at limbus
+Both describe establishing an Aten-dedicated capital, while training gives construction chronology and materials.
 
 Evaluation | Training
 ---|---
-স্ক্লেরার কোলাজেন কর্ণিয়ার সাথে নিরবচ্ছিন্ন হয়। এদের সংযোগস্থলকে লিম্বাস বলে। বাইরের থেকে একদম ভিতর অবধি, স্ক্লেরার চারটি স্তর হল: | itutes the remaining five-sixths; its radius is typically about 12 mm. The cornea and sclera are connected by a ring called the limbus. The iris is the colored circular structure concentrically surrounding the center of the eye, the pupil, which appears to be black
+আতেনের কাল্ট-কেন্দ্র ছিল আখেনাতেন প্রতিষ্ঠিত রাজধানী শহর আখেতাতেন। যদিও থিবস ও হেলিওপোলিসেও আতেনের অন্যান্য কাল্ট স্থল পাওয়া গিয়েছে। আমারনা অঞ্চলটিকে রাজধানী শহর ও ধর্মীয় কেন্দ্র হিসেবে ব্যবহার অষ্টাদশ রাজবংশের রাজত্বকালে খুব কম সময়ের জন্যই করা হয়েছিল। কারণ, আখেনাতেনের মৃত্যুর অল্পকাল পরেই এই শহর পরিত্যক্ত হয়। একটি সীমানা-ফলকে প্রাপ্ত অভিলিখন অনুযায়ী, আখেনাতেন শহরটি প্রতিষ্ঠা করেছিলেন আতেনকে | The city was built as the new capital of the Pharaoh Akhenaten, dedicated to his new religion of worship to the Aten. Construction started in or around Year 5 of his reign (1346 BC) and was probably completed by Year 9 (1341 BC), although it became the capital city two years earlier. To speed up construction of the city most of the buildings were constructed out of mudbrick, and white washed. The most important buildings were faced with local stone.
 
-### test_query237 · negative_test_query237_00003 · PARTIAL
+### test_query1254 · negative_test_query1254_00004 · PARTIAL
 
-Windows 188112 / 607678 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17496 passage 0
+Windows 200306 / 769350 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9997 passage 0
 
-Sclera is continuous with the cornea
+Both describe Akhetaten as Aten&#x27;s center and eighteenth-dynasty royal seat, while adding different religious and site history.
 
 Evaluation | Training
 ---|---
-স্ক্লেরার কোলাজেন কর্ণিয়ার সাথে নিরবচ্ছিন্ন হয়। এদের সংযোগস্থলকে লিম্বাস বলে। বাইরের থেকে একদম ভিতর অবধি, স্ক্লেরার চারটি স্তর হল: | on. Structure The sclera forms the posterior five-sixths of the connective tissue coat of the globe. It is continuous with the dura mater and the cornea, and maintains the shape of the globe, offering resistance to internal and external forces, and provides an attachment for the
+আতেনের কাল্ট-কেন্দ্র ছিল আখেনাতেন প্রতিষ্ঠিত রাজধানী শহর আখেতাতেন। যদিও থিবস ও হেলিওপোলিসেও আতেনের অন্যান্য কাল্ট স্থল পাওয়া গিয়েছে। আমারনা অঞ্চলটিকে রাজধানী শহর ও ধর্মীয় কেন্দ্র হিসেবে ব্যবহার অষ্টাদশ রাজবংশের রাজত্বকালে খুব কম সময়ের জন্যই করা হয়েছিল। কারণ, আখেনাতেনের মৃত্যুর অল্পকাল পরেই এই শহর পরিত্যক্ত হয়। একটি সীমানা-ফলকে প্রাপ্ত অভিলিখন অনুযায়ী, আখেনাতেন শহরটি প্রতিষ্ঠা করেছিলেন আতেনকে | The Amarna Period was an era of Egyptian history during the latter half of the Eighteenth Dynasty when the royal residence of the pharaoh and his queen was shifted to Akhetaten (&#x27;Horizon of the Aten&#x27;) in what is now Amarna. It was marked by the reign of Amenhotep IV, who changed his name to Akhenaten (1353–1336 BC) in order to reflect the dramatic change of Egypt&#x27;s polytheistic religion into one where the sun disc Aten was worshipped over all other gods. Aten was not solely worshipped (the religion was not monotheistic), but the other gods were worshipped to a significantly lesser degree. The Egyptian pantheon of the equality of all gods and goddesses was restored under Akhenaten&#x27;s successor, Tutankhamun.
 
-### test_query237 · negative_test_query237_00004 · PARTIAL
+### test_query1255 · negative_test_query1255_00000 · PARTIAL
 
-Windows 188113 / 607677 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17496 passage 0
+Windows 200315 / 1592061 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 20246 passage 10
 
-Human sclera conspicuous around relatively small iris
+Both locate the municipality in Nadia, West Bengal, while training adds its origins and former name.
 
 Evaluation | Training
 ---|---
-মানুষের চোখ প্রাণীজগতের মধ্যে কিছুটা স্বতন্ত্র তাই চোখ খোলা অবস্থায় স্ক্লেরা খুব স্পষ্টভাবে দৃশ্যমান হয়। এর কারণ মানুষের চোখের স্ক্লেরা শুধুমাত্র সাদা রঙের বলে নয়, যা অনেক অন্যান্য প্রজাতির ও থাকে, কিন্তু এটা সত্য যে মানুষের কনীনিকা অপেক্ষাকৃত ছোট এবং অন্যান্য পশুদের তুলনায় উন্মীলিত চোখের ভেতর উল্লেখযোগ্যভাবে একটি ছোট অংশ গঠিত। | The sclera, also known as the white of the eye, is the opaque, fibrous, protective, outer layer of the eye containing collagen and elastic fiber. In humans, the whole sclera is white, contrasting with the coloured iris, but in other mammals the visible part of the sclera matches the colour of the iris, so the white part does not normally show. In the development of the embryo, the sclera is derived from the neural crest. In children, it is thinner and shows some of the underlying pigment, appearing slightly blue. In the elderly, fatty deposits on the sclera can make it appear slightly yellow. The human eye is relatively rare for having an iris that is small enough for its position to be plainly visible against the sclera. This makes it easier for one individual to infer where another individual is looking, and the cooperative eye hypothesis suggests this has evolved as a method of nonverbal communication. Structure The sclera forms the posterior five-sixths of the connective tissue coat of the globe. It is continuous with the dura mater and the cornea, and maintains the shape
+বীরনগর ভারতের পশ্চিমবঙ্গ রাজ্যের প্রেসিডেন্সি বিভাগের অন্তর্গত নদিয়া জেলার একটি শহর ও পৌরসভা এলাকা। | Birnagar (formerly Ula) is a municipality city Ranaghat subdivision of Nadia district in West Bengal, India. The origin of Birnagar dates back to the pre-colonial era.Previously it was an island in the Hooghly River. Before British came, Birnagar was named as Ula.
 
-### test_query237 · negative_test_query237_00005 · PARTIAL
+### test_query1255 · negative_test_query1255_00001 · PARTIAL
 
-Windows 188114 / 607680 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17496 passage 1
+Windows 200316 / 1592061 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 20246 passage 10
 
-Conspicuous sclera aids gaze-based nonverbal communication
+Both identify precolonial Ula and Ranaghat jurisdiction, while evaluation adds renaming, temples and municipal history.
 
 Evaluation | Training
 ---|---
-এটা বিশ্বাস করা হয় যে, মানুষের চোখের সুস্পষ্ট স্ক্লেরাটি এক ব্যক্তির জন্য সহজতর করে তুলতে পারে যে অন্য একজন ব্যক্তি কোনদিকে তাকিয়ে, যেটি এই বিশেষ ধরনের অমৌখিক যোগাযোগের কার্যকারিতা বাড়িয়ে তোলে। | ion to a sensory organ. It is believed that the conspicuous sclera of the human eye makes it easier for one individual to infer where another individual is looking, increasing the efficacy of this particular form of nonverbal communication. Animal researchers have also found that, in the course of their domestication, dogs have also developed the ability to pick up visual cues from the eyes of humans. Dogs do not seem to use this form of communication with one another and only look for visual information from the eyes
+ব্রিটিশ শাসনামলের আগে গঙ্গাতীরবর্তী বীরনগরের নাম ছিল উলা। দস্যু দমনে স্থানীয় বাঙালী যুবকদের বীরত্ব দেখে ইংরেজরা এর নামকরণ করেছিল বীরনগর বা উলা বীরনগর। এটি নদীয়ার একটি পুরোনো জনপদ ও অন্যতম প্রাচীন পৌরসভা। এই পৌরসভার প্রথম পৌরপিতা ছিলেন কবি নবীনচন্দ্র সেন। বর্তমানে বীরনগর, রাণাঘাট মহকুমার অন্তর্গত। এখানে জোড়বাংলা মন্দির, দ্বাদশ শিবমন্দির ও আরও কিছু সুপ্রাচীন মন্দির আছে। বীরনগরে প্রখ্যাত সাহিত্যিক | Birnagar (formerly Ula) is a municipality city Ranaghat subdivision of Nadia district in West Bengal, India. The origin of Birnagar dates back to the pre-colonial era.Previously it was an island in the Hooghly River. Before British came, Birnagar was named as Ula.
 
-### test_query237 · negative_test_query237_00006 · PARTIAL
+### test_query1256 · negative_test_query1256_00000 · SAME
 
-Windows 188116 / 607682 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17496 passage 2
+Windows 200324 / 738230 · Qwen rank 1 · Bison SAME · `final_mix/train/ctx_hpq.jsonl` line 5907 passage 7
 
-Limited vision and superficial nonpenetrating injury treatment
+Both define flora, fauna and biota and give gut and skin flora examples.
 
 Evaluation | Training
 ---|---
-আস্তরণ স্ক্লেরাকে মুখোমুখি নিরেট আঘাত থেকে বাঁচায়। কিন্তু এই কুশন দ্বারা চোখের পাশ থেকে আসা তেরছা আঘাত বাঁচে না। রক্তক্ষরণ এবং অতিদ্রুত চোখের ভিতরের প্রেশার কমে যাওয়া খুব স্বাভাবিক, সাথে চাক্ষুষ প্রতক্ষ্যকরণ কমে কেবল হাতের বড়সড় নড়াচড়া ও আলো আছে, না নেই এইটুকু থাকে। যাইহোক, কম-জোর আঘাত যা স্ক্লেরাকে বিদীর্ন করে নি এবং ভিতরে প্রবেশ করে নি তাতে শুধুমাত্র ওপর ওপর চিকিৎসা এবং বস্তুর অপসারণের প্রয়োজন হয়। খুব | n visual perception to only broad hand movements and the presence or absence of light. However, low-velocity injury which does not puncture and penetrate the sclera requires only superficial treatment and the removal of the object. Sufficiently small objects which become embedded and which are subsequently left untreated may eventually become surrounded by a benign cyst, causing no other damage or discomfort. Thermal trauma The sclera is rarely damaged by brief exposure to heat: the eyelids provide exceptional protection, and the fact that the
+উদ্ভিদকুল বলতে একটি নির্দিষ্ট অঞ্চল বা সময়ে প্রাকৃতিকভাবে জীবিত উদ্ভিদ এবং তাদের জীবনকে বোঝায়। এর সাথে সংশ্লিষ্ট শব্দটি হল প্রাণীজীবনের ক্ষেত্রে, প্রাণিকুল। উদ্ভিদ এবং প্রাণীজগৎ বা জীবনের অন্যান্য রূপগুলি, যেমনঃ ছত্রাককে সম্মিলিতভাবে জীবন (উদ্ভিদ বা প্রাণী কোনটিই নয়) হিসাবে উল্লেখ করা হয়। কখনো বা ব্যাকটিরিয়া এবং ছত্রাককে উদ্ভিদ হিসাবেও উল্লেখ করা হয়। যেমন অন্ত্রে উদ্ভিদ বা ত্বকের উদ্ভিদ। | Flora is the plant life occurring in a particular region or time, generally the naturally occurring or indigenous—native plant life. The corresponding term for animal life is fauna. &quot;Flora&quot;, &quot;fauna&quot; and other forms of life such as fungi are collectively referred to as biota. Sometimes bacteria and fungi are also referred to as flora, as in the terms gut flora or skin flora.
 
-### test_query237 · negative_test_query237_00006 · PARTIAL
+### test_query1259 · negative_test_query1259_00005 · PARTIAL
 
-Windows 188117 / 607682 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 17496 passage 2
+Windows 200360 / 1573053 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 17020 passage 8
 
-Superficial removal and benign cyst around fragments
+Both relate Branchiostoma, lancelets and Cephalochordata, while training focuses on one species and its use.
 
 Evaluation | Training
 ---|---
-াতে শুধুমাত্র ওপর ওপর চিকিৎসা এবং বস্তুর অপসারণের প্রয়োজন হয়। খুব ছোট বস্তু যা ভিতরে আটকে রয়েছে এবং যা পরবর্তীকালে বিনা চিকিৎসায় থেকে গেছে, তারফলে হতে পারে বস্তুটি একটি অক্ষতিকর সিস্টের মধ্যে রয়ে গেল, যা অন্য কোনো ক্ষতি বা অস্বস্তি করল না। | n visual perception to only broad hand movements and the presence or absence of light. However, low-velocity injury which does not puncture and penetrate the sclera requires only superficial treatment and the removal of the object. Sufficiently small objects which become embedded and which are subsequently left untreated may eventually become surrounded by a benign cyst, causing no other damage or discomfort. Thermal trauma The sclera is rarely damaged by brief exposure to heat: the eyelids provide exceptional protection, and the fact that the
+সেফালোকর্ডেটদের মধ্যে একটি শ্রেণী দেখা যায়। তা হলো লেপ্টোকার্ডি। এই লেপ্টোকার্ডির একটি গোত্র রয়েছে (ব্রাঞ্চিওস্টোমিডা)। আবার এই গোত্রের অন্তর্গত দুটি বর্গ রয়েছে। একটি হলো ব্রাংকিওস্টোমা (এম্ফিওক্সাস), যাদেরকে ল্যান্সেলেট নামেও ডাকা হয় ও অপরটি হলো এসিমেট্রন। | Branchiostoma lanceolatum, the European lancelet or Mediterranean amphioxus, is a lancelet in the subphylum Cephalochordata. It is a marine invertebrate with a notochord but no backbone and is used as a model organism to study the evolutionary development of vertebrates.
 
-### test_query237 · negative_test_query237_00006 · PARTIAL
+### test_query126 · negative_test_query126_00006 · PARTIAL
 
-Windows 188116 / 607681 · Qwen rank 2 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 17496 passage 2
+Windows 186869 / 1573311 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 17076 passage 9
 
-Orbital fat, oblique blows and rupture symptoms
+Thin leached alluvial red soil retains little water
 
 Evaluation | Training
 ---|---
-আস্তরণ স্ক্লেরাকে মুখোমুখি নিরেট আঘাত থেকে বাঁচায়। কিন্তু এই কুশন দ্বারা চোখের পাশ থেকে আসা তেরছা আঘাত বাঁচে না। রক্তক্ষরণ এবং অতিদ্রুত চোখের ভিতরের প্রেশার কমে যাওয়া খুব স্বাভাবিক, সাথে চাক্ষুষ প্রতক্ষ্যকরণ কমে কেবল হাতের বড়সড় নড়াচড়া ও আলো আছে, না নেই এইটুকু থাকে। যাইহোক, কম-জোর আঘাত যা স্ক্লেরাকে বিদীর্ন করে নি এবং ভিতরে প্রবেশ করে নি তাতে শুধুমাত্র ওপর ওপর চিকিৎসা এবং বস্তুর অপসারণের প্রয়োজন হয়। খুব | found that, in the course of their domestication, dogs have also developed the ability to pick up visual cues from the eyes of humans. Dogs do not seem to use this form of communication with one another and only look for visual information from the eyes of humans. Injury Trauma The bony area that makes up the human eye socket provides exceptional protection to the sclera. However, if the sclera is ruptured by a blunt force or is penetrated by a sharp object, the recovery of full former vision is usually rare. If pressure is applied slowly, the eye is actually very elastic. However, most ruptures involve objects moving at some velocity. The cushion of orbital fat protects the sclera from head-on blunt forces, but damage from oblique forces striking the eye from the side is not prevented by this cushion. Hemorrhaging and a dramatic drop in intraocular pressure are common, along with a reduction in visual perception to only broad hand movements and the presence or absence of light. However, low-velocity injury which does not puncture and penetrate the sclera requires only
+পুরনো পলিমাটি দিয়ে গঠিত এই অঞ্চলে ল্যাটেরাইট লাল মাটির প্রাধান্যই বেশি। মাটির স্তর এখানে অগভীর। মাটির জলধারণ ক্ষমতা কম। নদী অববাহিকাগুলি বাদে অন্যত্র তাই মাটি খুব একটা উর্বর নয়। | Red soil is a type of soil that typically develops in warm, temperate, and humid climates and comprise approximately 13% of Earth&#x27;s soils. It contains thin organic and organic-mineral layers of highly leached soil resting on a red layer of alluvium. Red soils contain large amounts of clay and are generally derived from the weathering of ancient crystalline and metamorphic rock. They are named after their rich red color, which can vary from reddish brown to reddish yellow as a result of their high iron content. Red soil can be good or poor growing soil depending on how it is managed. It is usually low in nutrients and humus and can be difficult to cultivate due to its low water holding capacity; however, the fertility of these soils can be optimized with liming and other farming techniques.
 
-### test_query238 · negative_test_query238_00001 · PARTIAL
+### test_query1260 · negative_test_query1260_00007 · PARTIAL
 
-Windows 188120 / 1455752 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 622 passage 4
+Windows 200375 / 811017 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 1081 passage 14
 
-Rib cage protects internal thoracic organs
+Both describe the Chinese family-size restriction and end around 2015, while giving differing dates, enforcement and social effects.
 
 Evaluation | Training
 ---|---
-মানুষ এবং অন্যান্য হোমিনিডগুলিতে, বক্ষ অংশটি ঘাড় এবং উদরের মধ্যবর্তী অংশের অভ্যন্তরীণ অঙ্গগুলি এবং অন্যান্য অঙ্গগুলোর সাথে অবস্থিত।এটি বেশিরভাগই পাঁজর খাঁচা, মেরুদণ্ড এবং কাঁধের প্যাঁচ দ্বারা সুরক্ষিত। | In vertebrate anatomy, ribs () are the long curved bones which form the rib cage, part of the axial skeleton. In most tetrapods, ribs surround the chest, enabling the lungs to expand and thus facilitate breathing by expanding the chest cavity. They serve to protect the lungs, heart, and other internal organs of the thorax. In some animals, especially snakes, ribs may provide support and protection for the entire body.
+চীনে জনসংখ্যার অযোগ্য পুরুষ যাতে একটি লিঙ্গ অনুপাত নৈকতলীয় হয়। অস্বাভাবিক অনুপাতের কারণগুলির মধ্যে একটি হল ১৯৮৯ সালে চীনের এক-শিশু নীতির বাস্তবায়ন, ২০১৫ সালে বাস্তবায়িত দুটি শিশু নীতি অনুসরণ করে। এই নীতিগুলি জনসংখ্যা বৃদ্ধি হ্রাস করার লক্ষ্যে বাবা-মায়েদের তাদের সন্তানদের সংখ্যা সীমাবদ্ধ রাখ্তে বাধ্য করে । পুরুষ এবং গর্ভপাত পরিষেবাগুলিতে জনসাধারণের জন্য একটি সাংস্কৃতিক অগ্রাধিকারের কারণে, এই নীতিগুলি | The one - child policy, a part of the family planning policy, was a population planning policy of China. It was introduced in 1979 and began to be formally phased out near the end of 2015 and the beginning of 2016. The policy was only enforced on Han Chinese and allowed exceptions for many groups, including ethnic minorities. In 2007, 36% of China&#x27;s population was subject to a strict one - child restriction. If they had a girl they would usually abuse or murder provincial governments imposed fines for violations, and the local and national governments created commissions to raise awareness and carry out registration and inspection work.
 
-### test_query238 · negative_test_query238_00006 · PARTIAL
+### test_query1262 · negative_test_query1262_00000 · PARTIAL
 
-Windows 188127 / 1054418 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8302 passage 4
+Windows 200394 / 516849 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 10304 passage 1
 
-Chest tightness with neck and arm radiation
+Both identify the 1588 fleet and its aim, while adding different locations, participants and strategic details.
 
 Evaluation | Training
 ---|---
-ঠাৎ চাপের অনুভূতি , ঘাড়ে এবং বাহুতে হঠাৎ বেদনার অনুভূতি সৃষ্টি করে, অহৃৎপিণ্ডীয় সমস্যার কারণে যে ব্যথা অনুভূত হয় তা হজমের নালিতে ব্যথার সাথে জ্বলন্ত অনুভূতি দেয় যখন গভীর শ্বাস নেওয়ার চেষ্টা করা হয়। বিভিন্ন লোক একই অবস্থার জন্য বিভিন্নভাবে ব্যথা অনুভব করে। লক্ষণগুলি হালকা বা গুরুতর কিনা তা কেবলমাত্র একজন রোগীই বলতে পারেন। | wenn der Herzmuskel bei körperlicher oder emotionaler Belastung viel Sauerstoff braucht. Die Brustschmerzen können in den Halsbereich oder die Arme ausstrahlen und zusammen mit einem Beklemmungsgefühl in der Brust auftreten. Der lateinische Begriff für Enge in der Brust ist Angina pectoris. Wie entwickeln sich die Symptome mit Fortschreiten der Erkrankung?
+ুরুত্বপূর্ণ কাজে এই প্রাসাদটিকে ব্যবহার করেছিলেন। ১৫৮৮ সালে ১৩০ টি স্প্যানিশ জাহাজ বিপুল পরিমাণ সেনাবাহিনী নিয়ে ইংল্যান্ড আক্রমণ করতে যাত্রা করেছিল যাদের একত্রে স্প্যানিশ আর্মাডা নামে অভিহিত করা হয়। এদেরকে প্রতিহত করার জন্য এলিজাবেথ ১ম -এর পরিষদ &#x27;স্প্যানিশ আর্মাডা&#x27; নামের একটি ক্যাম্পেইন আয়োজন করে যা প্লাসেন্টিয়া প্রাসাদে সংগঠিত হয়। এলিজেবেথ ১ম ও ম্যারী ১ম -এর একটি প্রিয় বেড়ানোর জায়গা ছিল এই | The Spanish Armada (Spanish: &quot;Grande y Felicísima Armada&quot; , literally &quot;Great and Most Fortunate Navy&quot;) was a Spanish fleet of 130 ships that sailed from La Coruña in August 1588, under the command of the Duke of Medina Sidonia with the purpose of escorting an army from Flanders to invade England. The strategic aim was to overthrow Queen Elizabeth I and her establishment of Protestantism in England, with the expectation that this would put a stop to English interference in the Spanish Netherlands and to the harm caused to Spanish interests by English and Dutch privateering.
 
-### test_query238 · negative_test_query238_00006 · DIFFERENT
+### test_query1262 · negative_test_query1262_00000 · PARTIAL
 
-Windows 188126 / 995726 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4139 passage 5
+Windows 200394 / 392482 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 1163 passage 12
 
-Cardiac symptoms list overlaps chest and neck pain
+Both give 130 ships, 1588 and the invasion aim, while evaluation adds the palace response and training adds command and strategy.
 
 Evaluation | Training
 ---|---
-বুকের ব্যথা শ্বাসকষ্টজনিত সমস্যা, হজম সমস্যা এবং পেশী সংক্রান্ত জটিলতা সহ একাধিক সমস্যার প্রাথমিক কারণ হতে পারে। এ ব্যথা হৃৎপিণ্ডের সমস্যাগুলিরও সূত্রপাত করতে পারে। সমস্ত ব্যথা যা অনুভূত হয় তা হৃৎপিণ্ডের সাথে জড়িত নয়, তবে এটিকে হালকাভাবে নেওয়া উচিত নয়। ব্যথার কারণের উপর নির্ভর করে লক্ষণগুলি পৃথক হতে পারে। হৃৎপিণ্ডের ইস্যুগুলিতে বুকে হঠাৎ চাপের অনুভূতি , ঘাড়ে এবং বাহুতে হঠাৎ বেদনার অনুভূতি সৃষ্টি করে, | , otras pueden presentar un fuerte y punzante dolor o molestia en el pecho; dolor en el cuello, la mandíbula o la garganta; o dolor en la parte superior del abdomen o la espalda. Algunas veces, las enfermedades cardiacas pueden ser silenciosas y no ser diagnosticadas hasta que las mujeres presentan signos o síntomas&#42; que incluyen los siguientes: - Ataque cardiaco: Dolor o molestia en el pecho, dolor en la parte superior de la espalda, indigestión, acidez estomacal, náuseas o vómitos, fatiga extrema, molestias en la parte superior del cuerpo y dificultad para respirar. - Arritmia: Sensación de agitación en el pecho. - Insuficiencia cardiaca: Dificultad para respirar, fatiga, hinchazón de los pies, tobillos, piernas o abdomen. Accidente cerebrovascular: Debilidad, parálisis (incapacidad para mover) o adormecimiento repentinos de la cara, los brazos o las piernas, especialmente en un lado del cuerpo.
+ুরুত্বপূর্ণ কাজে এই প্রাসাদটিকে ব্যবহার করেছিলেন। ১৫৮৮ সালে ১৩০ টি স্প্যানিশ জাহাজ বিপুল পরিমাণ সেনাবাহিনী নিয়ে ইংল্যান্ড আক্রমণ করতে যাত্রা করেছিল যাদের একত্রে স্প্যানিশ আর্মাডা নামে অভিহিত করা হয়। এদেরকে প্রতিহত করার জন্য এলিজাবেথ ১ম -এর পরিষদ &#x27;স্প্যানিশ আর্মাডা&#x27; নামের একটি ক্যাম্পেইন আয়োজন করে যা প্লাসেন্টিয়া প্রাসাদে সংগঠিত হয়। এলিজেবেথ ১ম ও ম্যারী ১ম -এর একটি প্রিয় বেড়ানোর জায়গা ছিল এই | The Spanish Armada (Spanish: Grande y Felicísima Armada, literally ``Great and Most Fortunate Navy &#x27;&#x27;) was a Spanish fleet of 130 ships that sailed from A Coruña in late May 1588, under the command of the Duke of Medina Sidonia, with the purpose of escorting an army from Flanders to invade England. The strategic aim was to overthrow Queen Elizabeth I and her establishment of Protestantism in England, with the expectation that this would put a stop to English interference in the Spanish Netherlands and to the harm caused to Spanish interests by English and Dutch privateering.
 
-### test_query238 · negative_test_query238_00006 · PARTIAL
+### test_query1262 · negative_test_query1262_00001 · PARTIAL
 
-Windows 188126 / 1054418 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8302 passage 4
+Windows 200396 / 464222 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5178 passage 0
 
-Chest tightness with pain extending into arms
+Both connect Greenwich&#x27;s Queen&#x27;s House with Anne of Denmark and James I, while training chiefly discusses Inigo Jones and architectural history.
 
 Evaluation | Training
 ---|---
-বুকের ব্যথা শ্বাসকষ্টজনিত সমস্যা, হজম সমস্যা এবং পেশী সংক্রান্ত জটিলতা সহ একাধিক সমস্যার প্রাথমিক কারণ হতে পারে। এ ব্যথা হৃৎপিণ্ডের সমস্যাগুলিরও সূত্রপাত করতে পারে। সমস্ত ব্যথা যা অনুভূত হয় তা হৃৎপিণ্ডের সাথে জড়িত নয়, তবে এটিকে হালকাভাবে নেওয়া উচিত নয়। ব্যথার কারণের উপর নির্ভর করে লক্ষণগুলি পৃথক হতে পারে। হৃৎপিণ্ডের ইস্যুগুলিতে বুকে হঠাৎ চাপের অনুভূতি , ঘাড়ে এবং বাহুতে হঠাৎ বেদনার অনুভূতি সৃষ্টি করে, | wenn der Herzmuskel bei körperlicher oder emotionaler Belastung viel Sauerstoff braucht. Die Brustschmerzen können in den Halsbereich oder die Arme ausstrahlen und zusammen mit einem Beklemmungsgefühl in der Brust auftreten. Der lateinische Begriff für Enge in der Brust ist Angina pectoris. Wie entwickeln sich die Symptome mit Fortschreiten der Erkrankung?
+টিউডরদের পরে গ্রিনিচে স্থাপিত হয় স্কটল্যান্ড ও বৃটেনের প্রসিদ্ধ রাজবংশ স্টূুয়ার্টদের আমল। গ্রিনিচ প্রাসাদের চূড়ান্ত নির্মাণকার্য সম্পন্ন করেন জেমস ১ম এবং গ্রিনিচের ম্যানোর তার স্ত্রী &#x27;রানী অ্যান অফ ডেনমার্ক&#x27; -কে প্রদান করেন। গ্রিনিচের একটি প্রাচীন রয়্যাল রেসিডেন্সের নাম &#x27;কুইন্স হাউস (Queen&#x27;s House)&#x27; এবং অনেক রাজবংশের পরিবার বিভিন্ন সময়ে বেড়াতে এসে বা প্রাশাসনিক কাজে গ্রিনিচে এসে এই কুইন্স হাউসে থাকতেন। কুইন্স | The Queen&#x27;s House, Greenwich, is a former royal residence built between 1616–1635 in Greenwich, then a few miles downriver from London, and now a district of the city. Its architect was Inigo Jones, for whom it was a crucial early commission, for Anne of Denmark, the queen of King James I of England. The Queen&#x27;s House is one of the most important buildings in British architectural history, being the first consciously classical building to have been constructed in Britain. It was Jones&#x27;s first major commission after returning from his 1613–1615 grand tour of Roman, Renaissance and Palladian architecture in Italy. Some earlier English buildings, such as Longleat and Burghley House, had made borrowings from the classical style; but these were restricted to small details not applied in a systematic way, or the building may be of a mix of different styles. Furthermore, the form of these buildings was not informed by an understanding of classical precedents. The Queen&#x27;s House would have appeared revolutionary to English eyes in its day. Jones is credited with the introduction of
 
-### test_query238 · negative_test_query238_00006 · DIFFERENT
+### test_query1262 · negative_test_query1262_00001 · PARTIAL
 
-Windows 188126 / 1425517 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 44871 passage 0
+Windows 200397 / 464222 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5178 passage 0
 
-Chest pain may have noncardiac causes
+Both credit Anne and Inigo Jones with the Queen&#x27;s House, while evaluation adds the staircase and annex role.
 
 Evaluation | Training
 ---|---
-বুকের ব্যথা শ্বাসকষ্টজনিত সমস্যা, হজম সমস্যা এবং পেশী সংক্রান্ত জটিলতা সহ একাধিক সমস্যার প্রাথমিক কারণ হতে পারে। এ ব্যথা হৃৎপিণ্ডের সমস্যাগুলিরও সূত্রপাত করতে পারে। সমস্ত ব্যথা যা অনুভূত হয় তা হৃৎপিণ্ডের সাথে জড়িত নয়, তবে এটিকে হালকাভাবে নেওয়া উচিত নয়। ব্যথার কারণের উপর নির্ভর করে লক্ষণগুলি পৃথক হতে পারে। হৃৎপিণ্ডের ইস্যুগুলিতে বুকে হঠাৎ চাপের অনুভূতি , ঘাড়ে এবং বাহুতে হঠাৎ বেদনার অনুভূতি সৃষ্টি করে, | ersiowej. W wielu przypadkach pacjenci wiążą je z bólami serca. Ból w klatce piersiowej należy do popularnych przypadłości. Nie zawsze jednak oznacza problemy z sercem. Do najczęstszych dolegliwości zaliczyć można niedokrwienie serca, które lokalizowane jest na przedniej powierzchni klatki piersiowej. Pojawia się najczęściej po wysiłku fizycznym i zmusza do jego zaprzestania. Objawy te często powiązane są z zawałami serca. Inna lokalizacja dolegliwości może towarzyszyć innym chorobom. W każdym niemal przypadku konieczna jest konsultacja z lekarzem specjalistą, który pomoże skrupulatnie ocenić stan naszego serca. Badanie EKG zlecane jest także bardzo często w przypadku występowania uczucia kołatania serca, które w wielu przypadkach jest objawem arytmii serca. Powiązane jest ono z migotanie przedsionków. W przypadku, gdy serce pracuje „za szybko” lub „za wolno”, mogą występować objawy takie jak duszność napadowa, zawroty głowy, lub krótkotrwała utrata przytomności, która najczęściej trwa od kilkunastu sekund do jednej minuty. Po
+এসে বা প্রাশাসনিক কাজে গ্রিনিচে এসে এই কুইন্স হাউসে থাকতেন। কুইন্স হাউসের ভেতরে একটি ভীষণ সুন্দর ও বিরাট প্যাঁচানো সিঁড়ি রয়েছে যা এর নির্মাণকার্যের জন্য অতি বিখ্যাত। রাণী অ্যান গ্রিনিচ প্রাসাদে এই কুইন্স হাউস একটি অতিরিক্ত অতিথিঘর হিসেবে স্থাপন করেছিলেন যেটি প্লাসেন্টিয়া প্রাসাদের সর্বশেষ সংস্করণ ছিল এবং রেনেঁসা যুগের প্রথমদিকে স্থাপত্যশৈলীতে বৃটেনের সর্বপ্রথম বিখ্যাত ব্যক্তি ইনিগো জোন্স দ্বারা এর | The Queen&#x27;s House, Greenwich, is a former royal residence built between 1616–1635 in Greenwich, then a few miles downriver from London, and now a district of the city. Its architect was Inigo Jones, for whom it was a crucial early commission, for Anne of Denmark, the queen of King James I of England. The Queen&#x27;s House is one of the most important buildings in British architectural history, being the first consciously classical building to have been constructed in Britain. It was Jones&#x27;s first major commission after returning from his 1613–1615 grand tour of Roman, Renaissance and Palladian architecture in Italy. Some earlier English buildings, such as Longleat and Burghley House, had made borrowings from the classical style; but these were restricted to small details not applied in a systematic way, or the building may be of a mix of different styles. Furthermore, the form of these buildings was not informed by an understanding of classical precedents. The Queen&#x27;s House would have appeared revolutionary to English eyes in its day. Jones is credited with the introduction of
 
-### test_query239 · negative_test_query239_00003 · PARTIAL
+### test_query1262 · negative_test_query1262_00001 · PARTIAL
 
-Windows 188135 / 1487645 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4524 passage 4
+Windows 200399 / 502769 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 8101 passage 2
 
-1911 Wuchang uprising ended Qing, established Republic
+Both date the Interregnum from Charles I&#x27;s execution to Charles II&#x27;s return, while discussing different regional or local details.
 
 Evaluation | Training
 ---|---
-বর্তমানের ঊহানে উচ্যাং বিদ্রোহ শুরু হয়েছিল ১৯১১ সনে। কিং রাজবংশকে অপসারন করে চীনা প্রজাতন্ত্র প্রতিষ্ঠা লাভ করে। ওয়াং জিংগুয়েই পরিাচালিত কুওমিংটাং এর বাম শাখা ঊহানকে সরকারের একটি সীটে পরিনত করেন। এই সরকার নানজিং এর চিয়াং কাই শেকের সরকারের সাথে যুক্ত হয়। দ্বিতীয় বিশ্বযুদ্ধের সময়ে জাপান হুপেই এর পূর্বাংশ দখল করে নেয়। পশ্চিমাংশ যুদ্ধ চলাকালে বরাবর চীনের নিয়ন্ত্রণে থাকে। ১৯৯৩ সনে ঈচ্যাং এর নিকট | The Wuchang Uprising was an armed rebellion against the ruling Qing dynasty that took place in Wuchang (now Wuchang District of Wuhan), Hubei, China on 10 October 1911, beginning the Xinhai Revolution that successfully overthrew China&#x27;s last imperial dynasty. It was led by elements of the New Army, influenced by revolutionary ideas from Tongmenghui. The uprising and the eventual revolution directly led to the downfall of the Qing dynasty with almost three centuries of imperial rule, and the establishment of the Republic of China (ROC), which commemorates the anniversary of the uprising&#x27;s starting date of 10 October as the National Day of the Republic of China.
+য় ও একই সাথে প্রাসাদটিকে যুদ্ধকালীন বন্দিশিবির হিসেবে ব্যবহার করা হতো। এ সময় রাজা চার্লস ১ম-কে গণসম্মুখে শিরচ্ছেদের (শরীর থেকে মাথা কেটে আলাদা করে ফেলা) মাধ্যমে মৃত্যুদন্ড দেয়া হয়। ১৬৬০ সালে তার ছেলে চার্লস ২য়-এর আগমন ঘটে এবং এর মাধ্যমেই স্টূুয়ার্ট রাজবংশের শাসনের পুনরুদ্ধার ঘটতে শুরু করে। এই সময়টিকে &#x27;ইন্টেরেগনাম&#x27; বা বিরতিকাল বলা হয়। ইন্টেরেগনাম সময়কালে প্লাসেন্টিয়া প্রাসাদ এবং এর পার্কটিকে একত্রে | The &quot;interregnum&quot; in England, Scotland, and Ireland started with the execution of Charles I in January 1649 (September 1651 in Scotland) and ended in May 1660 when his son Charles II was restored to the thrones of the three realms, although he had been already acclaimed king in Scotland since 1650.
 
-### test_query239 · negative_test_query239_00006 · PARTIAL
+### test_query1262 · negative_test_query1262_00001 · PARTIAL
 
-Windows 188141 / 1527834 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 10077 passage 1
+Windows 200399 / 411812 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2468 passage 9
 
-Wuhan is Hubei&#x27;s capital and cultural center
+Both recount Charles I&#x27;s execution, the Interregnum and his son&#x27;s 1660 return, while adding different palace and political history.
 
 Evaluation | Training
 ---|---
-গণপ্রজাতন্ত্রী চীনের অন্যতম প্রধান একটি সাংস্কৃতিক কেন্দ্র হলো হুপেই এর রাজধানী ঊহান। হুপেই এর আছে মুখে জল আনার মতো বেশ কিছু খাবারের তালিকা তার মধ্যে একটি হলো ‘ফিশ অব ঊচ্যাং’। হুপেই এ অনেক চীনা ঐতিহ্যগত অপেরা রয়েছে তার মধ্যে চুজু ও হানজু অন্যতম। | Hubei (; ) is a landlocked province of the People&#x27;s Republic of China, and is part of the Central China region. The name of the province means &quot;north of the lake&quot;, referring to its position north of Dongting Lake. The provincial capital, Wuhan, serves as a major transportation hub and the political, cultural, and economic hub of central China.
+য় ও একই সাথে প্রাসাদটিকে যুদ্ধকালীন বন্দিশিবির হিসেবে ব্যবহার করা হতো। এ সময় রাজা চার্লস ১ম-কে গণসম্মুখে শিরচ্ছেদের (শরীর থেকে মাথা কেটে আলাদা করে ফেলা) মাধ্যমে মৃত্যুদন্ড দেয়া হয়। ১৬৬০ সালে তার ছেলে চার্লস ২য়-এর আগমন ঘটে এবং এর মাধ্যমেই স্টূুয়ার্ট রাজবংশের শাসনের পুনরুদ্ধার ঘটতে শুরু করে। এই সময়টিকে &#x27;ইন্টেরেগনাম&#x27; বা বিরতিকাল বলা হয়। ইন্টেরেগনাম সময়কালে প্লাসেন্টিয়া প্রাসাদ এবং এর পার্কটিকে একত্রে | Charles II (29 May 1630 – 6 February 1685) was monarch of the three kingdoms of England, Scotland, and Ireland. Charles II&#x27;s father, Charles I, was executed at Whitehall on 30 January 1649, at the climax of the English Civil War. Although the Parliament of Scotland proclaimed Charles II King on 5 February 1649, England entered the period known as the English Interregnum or the English Commonwealth, and the country was a de facto republic, led by Oliver Cromwell. Cromwell defeated Charles II at the Battle of Worcester on 3 September 1651, and Charles fled to mainland Europe. Cromwell became virtual dictator of England, Scotland and Ireland, and Charles spent the next nine years in exile in France, the Dutch Republic, and the Spanish Netherlands. A political crisis that followed the death of Cromwell in 1658 resulted in the restoration of the monarchy, and Charles was invited to return to Britain. On 29 May 1660, his 30th birthday, he was received in London to public acclaim. After 1660, all legal documents were dated as if he had succeeded his father as king in 1649. Charles&#x27;s
 
-### test_query239 · negative_test_query239_00006 · DIFFERENT
+### test_query1262 · negative_test_query1262_00001 · PARTIAL
 
-Windows 188141 / 1523485 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 9417 passage 3
+Windows 200399 / 505364 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 8491 passage 3
 
-Wuhan capital shared, regional cultural examples absent
+Both describe the Stuart restoration in 1660 after the Interregnum, while training gives period definitions and evaluation mentions the palace.
 
 Evaluation | Training
 ---|---
-গণপ্রজাতন্ত্রী চীনের অন্যতম প্রধান একটি সাংস্কৃতিক কেন্দ্র হলো হুপেই এর রাজধানী ঊহান। হুপেই এর আছে মুখে জল আনার মতো বেশ কিছু খাবারের তালিকা তার মধ্যে একটি হলো ‘ফিশ অব ঊচ্যাং’। হুপেই এ অনেক চীনা ঐতিহ্যগত অপেরা রয়েছে তার মধ্যে চুজু ও হানজু অন্যতম। | Wuhan (, ; ; ) is the capital of Hubei Province in the People&#x27;s Republic of China. It is the largest city in Hubei and the most populous city in Central China, with a population of over eleven million, the ninth-most populous Chinese city and one of the nine National Central Cities of China.
+য় ও একই সাথে প্রাসাদটিকে যুদ্ধকালীন বন্দিশিবির হিসেবে ব্যবহার করা হতো। এ সময় রাজা চার্লস ১ম-কে গণসম্মুখে শিরচ্ছেদের (শরীর থেকে মাথা কেটে আলাদা করে ফেলা) মাধ্যমে মৃত্যুদন্ড দেয়া হয়। ১৬৬০ সালে তার ছেলে চার্লস ২য়-এর আগমন ঘটে এবং এর মাধ্যমেই স্টূুয়ার্ট রাজবংশের শাসনের পুনরুদ্ধার ঘটতে শুরু করে। এই সময়টিকে &#x27;ইন্টেরেগনাম&#x27; বা বিরতিকাল বলা হয়। ইন্টেরেগনাম সময়কালে প্লাসেন্টিয়া প্রাসাদ এবং এর পার্কটিকে একত্রে | The Restoration of the English monarchy took place during the Stuart period. It began in 1660 when the English, Scottish and Irish monarchies were all restored under the Stuart King Charles II. It followed the Interregnum that followed the Wars of the Three Kingdoms. The term &quot;Restoration&quot; is used to describe both the actual event by which the monarchy was restored, and the period of several years afterwards in which a new political settlement was established. It is very often used to cover the whole reign of Charles II (1660–1685) and often the brief reign of his younger brother James II (1685–1688). In certain contexts it may be used to cover the whole period of the later Stuart monarchs as far as the death of Queen Anne and the accession of the Hanoverian George I in 1714; for example Restoration comedy typically encompasses works written as late as 1710.
 
-### test_query24 · negative_test_query24_00004 · PARTIAL
+### test_query1262 · negative_test_query1262_00001 · PARTIAL
 
-Windows 185548 / 556930 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13926 passage 6
+Windows 200399 / 468935 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5454 passage 10
 
-Himalayan barrier blocks monsoon flow, causing heavy rainfall
+Both describe the 1660 restoration to Charles II, while evaluation adds the execution and palace and training adds political aftermath.
 
 Evaluation | Training
 ---|---
-উঁচু পর্বতে বায়ুপ্রবাহ বাধাপ্রাপ্ত হলে আবহাওয়া ও জলবায়ুগত পার্থক্য পরিলক্ষিত হয়। উদাহরণস্বরূপ, হিমালয়ে বাধাপ্রাপ্ত হয়ে মৌসুমী জলবায়ু বাংলাদেশ, ভারত ও নেপালে প্রচুর বৃষ্টিপাত ঘটায়। | pact on climate The Himalayas have a profound effect on the climate of the Indian subcontinent and the Tibetan Plateau. They prevent frigid, dry winds from blowing south into the subcontinent, which keeps South Asia much warmer than corresponding temperate regions in the other continents. It also forms a barrier for the monsoon winds, keeping them from traveling northwards, and causing heavy rainfall in the
+য় ও একই সাথে প্রাসাদটিকে যুদ্ধকালীন বন্দিশিবির হিসেবে ব্যবহার করা হতো। এ সময় রাজা চার্লস ১ম-কে গণসম্মুখে শিরচ্ছেদের (শরীর থেকে মাথা কেটে আলাদা করে ফেলা) মাধ্যমে মৃত্যুদন্ড দেয়া হয়। ১৬৬০ সালে তার ছেলে চার্লস ২য়-এর আগমন ঘটে এবং এর মাধ্যমেই স্টূুয়ার্ট রাজবংশের শাসনের পুনরুদ্ধার ঘটতে শুরু করে। এই সময়টিকে &#x27;ইন্টেরেগনাম&#x27; বা বিরতিকাল বলা হয়। ইন্টেরেগনাম সময়কালে প্লাসেন্টিয়া প্রাসাদ এবং এর পার্কটিকে একত্রে | briefly succeeded by his ineffective son, Richard. Parliament was reinstated, and the monarchy was restored to Charles I&#x27;s eldest son, Charles II, in 1660. Assessments In the words of John Philipps Kenyon, &quot;Charles Stuart is a man of contradictions and controversy&quot;. Revered by high Tories who considered him a saintly martyr, he was condemned by
 
-### test_query24 · negative_test_query24_00005 · PARTIAL
+### test_query1262 · negative_test_query1262_00002 · PARTIAL
 
-Windows 185549 / 599375 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16895 passage 12
+Windows 200403 / 464228 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5178 passage 3
 
-Forest transpiration supplies moisture for condensation and rainfall
+Both describe the 1696 Seamen&#x27;s Hospital and its present name and Mary II&#x27;s role, while emphasizing different design details.
 
 Evaluation | Training
 ---|---
-গাছের প্রস্বেদন ও বাষ্পীভবনের মাধ্যমে জলীয় বাষ্প ঘনীভূত হয়ে বৃষ্টিপাত ঘটায়। বনভূমির প্রগাঢ়তার কারণে কোনো কোনো স্থানে সূর্যালোক মাটিতে পড়ে না, ফলে ঐসকল এলাকা ঠান্ডা থাকে। তাছাড়া বনভূমি ঝড়, সাইক্লোন, টর্নেডো ইত্যাদির গতিপথে বাধা সৃষ্টি করে বায়ুমণ্ডলীয় অবস্থার রূপ বদলে দেয়। | of high rainfall, particularly on their western side. The dense forests also contribute to the precipitation of the area by acting as a substrate for condensation of moist rising orographic winds from the sea, and releasing much of the moisture back into the air via transpiration, allowing it to later condense and fall again as rain. The northern portion of the narrow coastal plain between the Western Ghats and the Arabian Sea is
+তাল নির্মাণের প্রস্তাব দেন, নাবিকদের জন্য আলাদাভাবে তৈরী একটি বিশেষ হাসপাতাল। তার মেয়ে ম্যারী ২য় দ্বারা এটি স্থাপিত হয়। ম্যারী ২য়-এর স্বামী ও রাজা উইলিয়াম ৩য়-এর তত্ত্বাবধানে ১৬৯৬ সালে এর নির্মাণকার্য শুরু হয় এবং বৃটিশ স্থপতি নিকোলাস হক্সমুরের তত্ত্বাবধানে এই নির্মাণকার্য সম্পন্ন হয়। রয়্যাল নেভেল হসপিটাল বর্তমানে প্রাচীন রয়্যাল নেভাল কলেজ (Old Royal Naval College) নামে সুপরিচিত। | the Royal Collection. The Queen&#x27;s House, though it was scarcely being used, provided the distant focal centre for Sir Christopher Wren&#x27;s Greenwich Hospital, with a logic and grandeur that has seemed inevitable to architectural historians but in fact depended on Mary II&#x27;s insistence that the vista to the water from the Queen&#x27;s House not be impaired. Construction of the Greenwich Hospital Although the House survived as an official building—being used for the lying-in-state of Commonwealth Generals-at-Sea Richard Dean (1653) and Robert Blake (1657)—the main palace was progressively demolished from the 1660s to 1690s and replaced by the Royal Hospital for Seamen, built 1696–1751 to the master-plan of Sir Christopher Wren. This is now called the Old Royal Naval College, after its later use from 1873 to 1998. The position of the House, and Queen Mary II&#x27;s order that it retain its view to the river (only gained on demolition of the older Palace), dictated Wren&#x27;s Hospital design of two matching pairs of &#x27;courts&#x27; separated by a grand &#x27;visto&#x27; exactly the width of the House
 
-### test_query241 · negative_test_query241_00001 · PARTIAL
+### test_query1262 · negative_test_query1262_00002 · PARTIAL
 
-Windows 188157 / 819512 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 3040 passage 10
+Windows 200403 / 1151396 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 6203 passage 13
 
-1998 double, 1999 title and Rivaldo award
+Both link Mary and William to the 1696 hospital that became the Old Royal Naval College, with distinct architectural and later history.
 
 Evaluation | Training
 ---|---
-রিভালদো বার্সেলোনাতে তার প্রথম মৌসুমে ৩৪ ম্যাচে ১৯ গোল করে দ্বিতীয় শীর্ষ গোলদাতা হয়েছিলেন, লা লিগা চ্যাম্পিয়নশিপ এবং কোপা দেল রে জিতে বার্সেলোনা ডাবল জিতেছিল। ১৯৯৯ সালে তিনি বার্সেলোনার হয়ে আবারও লা লিগা শিরোপা জিতেন এবং আবারও ২৪ গোলে করে লীগের দ্বিতীয় সর্বোচ্চ গোলদাতা হন। রিভালদো ফিফা ওয়ার্ল্ড প্লেয়ার অফ দ্য ইয়ার নির্বাচিত হন এবং বেলন ডি&#x27;অর জিতেন। বার্সেলোনার চ্যাম্পিয়নস লীগে ব্যর্থতার পর রিভালদো | Like Maradona, Ronaldo only stayed a short time before he left for Internazionale. However, new heroes emerged, such as Luís Figo, Patrick Kluivert, Luis Enrique and Rivaldo, and the team won a Copa del Rey and La Liga double in 1998. In 1999, the club celebrated its centenari, winning the Primera División title, and Rivaldo became the fourth Barcelona player to be awarded European Footballer of the Year. Despite this domestic success, the failure to emulate Real Madrid in the Champions League led to van Gaal and Núñez resigning in 2000.
+তাল নির্মাণের প্রস্তাব দেন, নাবিকদের জন্য আলাদাভাবে তৈরী একটি বিশেষ হাসপাতাল। তার মেয়ে ম্যারী ২য় দ্বারা এটি স্থাপিত হয়। ম্যারী ২য়-এর স্বামী ও রাজা উইলিয়াম ৩য়-এর তত্ত্বাবধানে ১৬৯৬ সালে এর নির্মাণকার্য শুরু হয় এবং বৃটিশ স্থপতি নিকোলাস হক্সমুরের তত্ত্বাবধানে এই নির্মাণকার্য সম্পন্ন হয়। রয়্যাল নেভেল হসপিটাল বর্তমানে প্রাচীন রয়্যাল নেভাল কলেজ (Old Royal Naval College) নামে সুপরিচিত। | The Old Royal Naval College is the architectural centrepiece of Maritime Greenwich, a World Heritage Site in Greenwich, London, described by the United Nations Educational, Scientific and Cultural Organisation (UNESCO) as being of &quot;outstanding universal value&quot; and reckoned to be the &quot;finest and most dramatically sited architectural and landscape ensemble in the British Isles&quot;. The site is managed by the Greenwich Foundation for the Old Royal Naval College, established in 1997 to conserve the buildings and grounds and convert them into a cultural destination. The buildings were originally constructed to serve as the Royal Hospital for Seamen at Greenwich, now generally known as Greenwich Hospital, chartered by King William III and Queen Mary II on 25 October 1694, designed by Christopher Wren, and built between 1696 and 1712. The hospital closed in 1869. Between 1873 and 1998 it was the Royal Naval College, Greenwich.
 
-### test_query241 · negative_test_query241_00001 · PARTIAL
+### test_query1262 · negative_test_query1262_00003 · PARTIAL
 
-Windows 188157 / 521456 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 11070 passage 5
+Windows 200404 / 566920 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14614 passage 2
 
-Barcelona&#x27;s domestic double and Champions League failure
+Both describe George I&#x27;s 1714 Hanoverian accession and Stuart challenge, while training adds succession law and biography.
 
 Evaluation | Training
 ---|---
-রিভালদো বার্সেলোনাতে তার প্রথম মৌসুমে ৩৪ ম্যাচে ১৯ গোল করে দ্বিতীয় শীর্ষ গোলদাতা হয়েছিলেন, লা লিগা চ্যাম্পিয়নশিপ এবং কোপা দেল রে জিতে বার্সেলোনা ডাবল জিতেছিল। ১৯৯৯ সালে তিনি বার্সেলোনার হয়ে আবারও লা লিগা শিরোপা জিতেন এবং আবারও ২৪ গোলে করে লীগের দ্বিতীয় সর্বোচ্চ গোলদাতা হন। রিভালদো ফিফা ওয়ার্ল্ড প্লেয়ার অফ দ্য ইয়ার নির্বাচিত হন এবং বেলন ডি&#x27;অর জিতেন। বার্সেলোনার চ্যাম্পিয়নস লীগে ব্যর্থতার পর রিভালদো | FC Barcelona returned to its previous glorious league ways under the guidance of new coach Louis van Gaal. The highly rated coach, hired from Ajax Amsterdam, brought lethal striker Sonny Anderson and the attacking midfielder Rivaldo with him. But surprisedly Barcelona sold Ronaldo to Inter Milan just before season begin and thus handed Sonny Anderson as main striker. He introduced Barcelona to his marvelous 4-3-3 formation, in which Rivaldo was a perfect centre forward, scoring 20 goals in the league. Under van Gaal at helm on his first season, Barcelona won their 15th La Liga title, 2nd European Super Cup title as well as 24th Copa del Rey title (thus winning their domestic double) but Barcelona crashed out of the UEFA Champions League, following a lackluster performance in the First Group Phase. In fact, Barcelona ended up last in the group, and was not even qualifying for the remainder of the UEFA Cup, contributing only single victory, two draws and three defeats and thus preventing Barcelona&#x27;s first treble glory.
+জার্মানির হ্যানোভার শহর থেকে গ্রেট বৃটেন ও আয়ারল্যান্ডের রাজা জর্জ ১ম, ১৭১৪ সালে গ্রিনিচে আগমন করেন। তার মাধ্যমেই হ্যানোভারিয়ান রাজবংশের সময়কাল শুরু হয়, শুধুমাত্র গ্রিনিচে নয়, বরং হ্যানোভারিয়ান নামক রাজবংশের স্থপতি হলেন এই রাজা জর্জ ১ম। ১৭১৫ সালে ইংল্যান্ড, আয়ারল্যান্ড ও স্কটল্যান্ডে স্টূুয়ার্ট রাজবংশের শাসন পুনঃস্থাপিত করার জন্য জেমস ফ্রান্সিস এডয়ার্ড স্টূুয়ার্ট দ্বারা বিভিন্ন এলাকায় যুদ্ধ | George I (George Louis; ; 28 May 1660 – 11 June 1727) was King of Great Britain and Ireland from 1 August 1714 until his death, and ruler of the Duchy and Electorate of Brunswick-Lüneburg (Hanover) in the Holy Roman Empire from 1698. George was born in Hanover and inherited the titles and lands of the Duchy of Brunswick-Lüneburg from his father and uncles. A succession of European wars expanded his German domains during his lifetime, and in 1708 he was ratified as prince-elector of Hanover. At the age of 54, after the death of Queen Anne of Great Britain, George ascended the British throne as the first monarch of the House of Hanover. Although over fifty Roman Catholics bore closer blood relationships to Anne, the Act of Settlement 1701 prohibited Catholics from inheriting the British throne; George was Anne&#x27;s closest living Protestant relative. In reaction, Jacobites attempted to depose George and replace him with Anne&#x27;s Catholic half-brother, James Francis Edward Stuart, but their attempts failed. During George&#x27;s reign, the powers of the monarchy diminished and Britain began
 
-### test_query242 · negative_test_query242_00000 · PARTIAL
+### test_query1262 · negative_test_query1262_00003 · PARTIAL
 
-Windows 188175 / 1362995 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 23893 passage 15
+Windows 200404 / 778235 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 11228 passage 0
 
-Thymus shrinks after puberty, replaced by fat
+Both give George&#x27;s Hanover connection and kingship from 1714, while evaluation adds Greenwich and rebellion and training gives dates.
 
 Evaluation | Training
 ---|---
-না ( একে নেতিবাচক নির্বাচন বলা হয়)। নবজাতক ও প্রাক-কৈশোরকালে থাইমাস বৃহত্তম এবং সক্রিয় থাকে। প্রথম কৈশোরের মধ্যে থাইমাসের আকার এবং ক্রিয়াকলাপ হ্রাস পেতে শুরু করে এবং থাইমাসের টিস্যু ধীরে ধীরে ফ্যাটি টিস্যু দ্বারা প্রতিস্থাপিত হয়। তবুও, কিছু টি কোষের বিকাশ প্রাপ্তবয়স্ক জীবন জুড়ে অব্যাহত থাকে। | Grasica składa się z dwóch płatów o nieregularnym kształcie i powierzchni, które otacza torebka łącznotkankowa. Wydłużone struktury na szczycie płatów nazywane są rogami grasicy. Płaty mają budowę zrazikową. Każdy zrazik gruczołowy posiada po stronie zewnętrznej istotę korową oraz wewnątrznie istotę rdzenną. W obrębie grasicy znajdują się tymocyty czyli dojrzewające limfocyty T, komórki nabłonkowe oraz tzw. ciałka Hassala – struktury powstające już w trzecim miesiącu życia płodowego, których funkcja do dziś pozostaje niejasna. Wielkość grasicy ulega zmianom do drugiego lub trzeciego roku życia. W okresie dojrzewania masa gruczołu może wynosić 25-40 gram. Po pokwitaniu, pod wpływem hormonów płciowych, grasica stopniowo zanika i zaczyna wypełniać ją tkanka tłuszczowa. Choć inwolucja grasicy jest zjawiskiem naturalnym, proces zaniku gruczołu mogą przyspieszać różne czynniki zewnętrzne, w tym: stres, niedoborowa dieta, niska aktywność fizyczna oraz infekcje. Funkcje grasicy Grasica odgrywa w organizmie bardzo ważne role,
+জার্মানির হ্যানোভার শহর থেকে গ্রেট বৃটেন ও আয়ারল্যান্ডের রাজা জর্জ ১ম, ১৭১৪ সালে গ্রিনিচে আগমন করেন। তার মাধ্যমেই হ্যানোভারিয়ান রাজবংশের সময়কাল শুরু হয়, শুধুমাত্র গ্রিনিচে নয়, বরং হ্যানোভারিয়ান নামক রাজবংশের স্থপতি হলেন এই রাজা জর্জ ১ম। ১৭১৫ সালে ইংল্যান্ড, আয়ারল্যান্ড ও স্কটল্যান্ডে স্টূুয়ার্ট রাজবংশের শাসন পুনঃস্থাপিত করার জন্য জেমস ফ্রান্সিস এডয়ার্ড স্টূুয়ার্ট দ্বারা বিভিন্ন এলাকায় যুদ্ধ | George I (George Louis; German: &quot;Georg Ludwig&quot; ; 28 May 1660 – 11 June 1727) was King of Great Britain and Ireland from 1 August 1714 until his death, and ruler of the Duchy and Electorate of Brunswick-Lüneburg (Hanover) in the Holy Roman Empire from 1698.
 
-### test_query242 · negative_test_query242_00006 · PARTIAL
+### test_query1263 · negative_test_query1263_00002 · PARTIAL
 
-Windows 188183 / 1581290 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 18409 passage 11
+Windows 200419 / 747583 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 7116 passage 6
 
-Marrow hematopoietic precursors migrate to thymus
+Both describe butanol as solvent and synthesis intermediate, while evaluation lists applications and training details isomers.
 
 Evaluation | Training
 ---|---
-থাইমাস টি কোষের পরিপক্কতা সহজ করে। টি কোষ হলো ইমিউন সিস্টেমের একটি গুরুত্বপূর্ণ অংশ যা কোষ-মধ্যস্থতাকারী রোগ প্রতিরোধ ক্ষমতা প্রদান করে। টি কোষ অস্থিমজ্জা থেকে হেমাটোপয়েটিক প্রিকার্সর হিসাবে শুরু হয়। থাইমাস থেকে মাইগ্রেট করা টি কোষকে থাইমোসাইট হিসাবে উল্লেখ করা হয়। থাইমাসে তারা পরিপক্কতা লাভ করে। এতে করে টি কোষগুলো কোষের অ্যান্টিজেনের (&quot;ইতিবাচক নির্বাচন&quot;) বিরুদ্ধে প্রতিক্রিয়া নিশ্চিত করে। কিন্তু শরীরের | T cells are born from hematopoietic stem cells, found in the bone marrow. Developing T cells then migrate to the thymus gland to develop (or mature). T cells derive their name from the thymus. After migration to the thymus, the precursor cells mature into several distinct types of T cells. T cell differentiation also continues after they have left the thymus. Groups of specific, differentiated T cell subtypes have a variety of important functions in controlling and shaping the immune response.
+বিউটানল বিভিন্ন ধরনের রাসায়নিক এবং টেক্সটাইল প্রক্রিয়াগুলিতে জৈব সংশ্লেষণে দ্রাবক হিসাবে এবং রাসায়নিক মধ্যবর্তী হিসাবে ব্যবহৃত হয়। এটি রঙ লঘু করতে এবং অন্যান্য আবরণ ব্যবহারে দ্রাবক হিসাবে ব্যবহৃত হয় যেখানে তুলনামূলকভাবে ধীরে ধীরে বাষ্পীভবনীয় সুপ্ত দ্রাবক পছন্দ করা হয়, যেমন বার্ণিশ এবং পরিবেশ-সহায়ক এনামেলসমূহে। এটি হাইড্রোলিক এবং ব্রেক তরল পদার্থের উপাদান হিসাবেও ব্যবহৃত হয়। | Butanol (also called butyl alcohol) is a four-carbon alcohol with a formula of CHOH, which occurs in five isomeric structures, from a straight-chain primary alcohol to a branched-chain tertiary alcohol; all are a butyl or isobutyl group linked to a hydroxyl group (sometimes represented as BuOH, n&quot;-BuOH, and i&quot;-BuOH). These are &quot;n&quot;-butanol, 2 stereoisomers of 2-butanol, &quot;tert&quot;-butanol, and isobutanol. Butanol is primarily used as a solvent, as an intermediate in chemical synthesis, and as a fuel. It is sometimes also called biobutanol when produced biologically.
 
-### test_query242 · negative_test_query242_00006 · PARTIAL
+### test_query1263 · negative_test_query1263_00007 · PARTIAL
 
-Windows 188184 / 1581290 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 18409 passage 11
+Windows 200424 / 409569 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2378 passage 2
 
-Mature T cells leave thymus for immunity
+Both identify fermentation and Clostridium acetobutylicum in industrial production, while adding different historical or yeast details.
 
 Evaluation | Training
 ---|---
-তিবাচক নির্বাচন&quot;) বিরুদ্ধে প্রতিক্রিয়া নিশ্চিত করে। কিন্তু শরীরের টিস্যুতে পাওয়া অ্যান্টিজেনের বিরুদ্ধে টি কোষগুলো কোনো প্রতিক্রিয়া দেখায় না (&quot;নেতিবাচক নির্বাচন&quot;)। একবার পরিপক্কতা লাভ করলে, T কোষ থাইমাস থেকে মাইগ্রেট করে রোগ প্রতিরোধ ক্ষমতায় গুরুত্বপূর্ণ কার্যসম্পাদন করে। | T cells are born from hematopoietic stem cells, found in the bone marrow. Developing T cells then migrate to the thymus gland to develop (or mature). T cells derive their name from the thymus. After migration to the thymus, the precursor cells mature into several distinct types of T cells. T cell differentiation also continues after they have left the thymus. Groups of specific, differentiated T cell subtypes have a variety of important functions in controlling and shaping the immune response.
+ব্যাকটেরিয়া দ্বারা বায়োমাস গাঁজনের মাধ্যমেও বিউটানল উৎপাদিত হতে পারে। ১৯৫০ এর দশকের আগে বিউটানল উৎপাদনের জন্য ক্লোস্ট্রিডিয়াম এসিটোবিউটাইলিকাম শিল্পের গাঁজন হিসাবে ব্যবহৃত হত। বিগত কয়েক দশকের গবেষণার ফলাফলে দেখা গেছে অন্যান্য অণুজীব গাঁজনের মাধ্যমে বিউটানল তৈরি করতে পারে। | m temperature.&quot; Like ethanol, butanol can be produced by fermentation processes. Saccharomyces yeast are known to produce these higher alcohols at temperatures above 75 °F. The bacterium Clostridium acetobutylicum can feed on cellulose to produce butanol on an industrial scale. Etymology The word alcohol appears in English as a term for a very fine powder in the sixteenth century. It was borrowed
 
-### test_query242 · negative_test_query242_00006 · PARTIAL
+### test_query1264 · negative_test_query1264_00000 · PARTIAL
 
-Windows 188183 / 1416866 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 41684 passage 13
+Windows 200425 / 530184 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12199 passage 14
 
-Thymic maturation and cell-mediated immunity
+Both describe isomerization and tautomerism, while evaluation adds rearrangements and training gives concrete molecular cases.
 
 Evaluation | Training
 ---|---
-থাইমাস টি কোষের পরিপক্কতা সহজ করে। টি কোষ হলো ইমিউন সিস্টেমের একটি গুরুত্বপূর্ণ অংশ যা কোষ-মধ্যস্থতাকারী রোগ প্রতিরোধ ক্ষমতা প্রদান করে। টি কোষ অস্থিমজ্জা থেকে হেমাটোপয়েটিক প্রিকার্সর হিসাবে শুরু হয়। থাইমাস থেকে মাইগ্রেট করা টি কোষকে থাইমোসাইট হিসাবে উল্লেখ করা হয়। থাইমাসে তারা পরিপক্কতা লাভ করে। এতে করে টি কোষগুলো কোষের অ্যান্টিজেনের (&quot;ইতিবাচক নির্বাচন&quot;) বিরুদ্ধে প্রতিক্রিয়া নিশ্চিত করে। কিন্তু শরীরের | cytes T ? On appelle les lymphocytes “T” à cause de leur lieu de maturation dans le Thymus. Ils sont responsables de l’immunité dite cellulaire car ils ont la capacité de détruire les cellules reconnues comme infectées. Ils représentent environ 80% des lymphocytes. Où se trouve le phagocyte ? La cellule développe des pseudopodes autour de la particule pour l’internaliser dans une vésicule appelée phagosome. L’internalisation de la particule est l’endocytose. Des lysosomes, c’est-à-dire des vésicules contenant des enzymes, fusionnent avec le phagosome formant ainsi un phagolysosome. Comment s’appelle les cellules responsables de l’immunité ? Les principaux effecteurs du système immunitaire sont les cellules immunitaires appelées leucocytes (ou globules blancs) produites par des cellules souches, au sein de la moelle osseuse rouge.
+সমাণুকরণ (isomerization বা isomerisation) রসায়ন এ এমন একটি প্রক্রিয়া যেখানে একটি অণু, আয়ন বা আণবিক খণ্ড একটি সমাণু তে রূপান্তরিত হয়েছে যার রাসায়নিক গঠন আলাদা। এনোলাইজেশন সমাণুকরণের একটি উদাহরণ হল ট্যুটোমেরাইজেশন। যখন সমাণুকরণ ঘটে ইন্ট্রামলিকিউলারী তখন এটিকে পুনর্বিন্যাসের বিক্রিয়া বলা যেতে পারে। প্রসঙ্গত যে সব যৌগের আণবিক সংকেত একই কিন্তু গাঠনিক সংকেতের ভিন্নতার কারণে যৌগগুলোর মধ্যে কিছু ভৌত ও রাসায়নিক ধর্মের মিল | one chemical compound with the same composition and molecular weight. Generally, these are called isomers. Isomers usually have substantially different chemical properties, may be isolated and do not spontaneously convert to each other. A common example is glucose vs. fructose. The former is an aldehyde, the latter is a ketone. Their interconversion requires either enzymatic or acid-base catalysis. However, there are also tautomers, where isomerization occurs spontaneously, such that a pure substance cannot be isolated into its tautomers. A common example is glucose, which has open-chain and ring forms. One cannot manufacture pure open-chain glucose
 
-### test_query242 · negative_test_query242_00006 · PARTIAL
+### test_query1264 · negative_test_query1264_00000 · PARTIAL
 
-Windows 188183 / 609511 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17643 passage 12
+Windows 200426 / 530175 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12199 passage 7
 
-Bone marrow T precursors mature in thymus
+Both describe identical compositions with differing arrangements, while training gives historical and stereochemical examples.
 
 Evaluation | Training
 ---|---
-থাইমাস টি কোষের পরিপক্কতা সহজ করে। টি কোষ হলো ইমিউন সিস্টেমের একটি গুরুত্বপূর্ণ অংশ যা কোষ-মধ্যস্থতাকারী রোগ প্রতিরোধ ক্ষমতা প্রদান করে। টি কোষ অস্থিমজ্জা থেকে হেমাটোপয়েটিক প্রিকার্সর হিসাবে শুরু হয়। থাইমাস থেকে মাইগ্রেট করা টি কোষকে থাইমোসাইট হিসাবে উল্লেখ করা হয়। থাইমাসে তারা পরিপক্কতা লাভ করে। এতে করে টি কোষগুলো কোষের অ্যান্টিজেনের (&quot;ইতিবাচক নির্বাচন&quot;) বিরুদ্ধে প্রতিক্রিয়া নিশ্চিত করে। কিন্তু শরীরের | rly clonal selection of lymphocyte tissues. Bone marrow is responsible for both the creation of T cells and the production and maturation of B cells. From the bone marrow, B cells immediately join the circulatory system and travel to secondary lymphoid organs in search of pathogens. T cells, on the other hand, travel from the bone marrow to the thymus, where they develop further. Mature T cells join B cells in search of pathogens. The other 95% of T cells begin a process of apoptosis (programmed cell death). The central or primary lymphoid organs generate lymphocytes from immature progenitor cells.
+কেতের ভিন্নতার কারণে যৌগগুলোর মধ্যে কিছু ভৌত ও রাসায়নিক ধর্মের মিল দেখা যায় তাদেরকে পরস্পরের সমাণু বলা হয়। অর্থাৎ সমাণুতার ক্ষেত্রে একাধিক ভিন্ন যৌগের আণবিক সংকেত একইরকম হলেও তাদের গাঠনিক সংকেতে ভিন্নতা থাকে। এই কারণে যৌগগুলো একই আণবিক সংকেত বিশিষ্ট হওয়ার স্বত্বেও এদের রাসায়নিক এবং ভৌত ধর্মে পার্থক্য লক্ষ করা যায়। এই সমাণু হওয়ার প্রক্রিয়াটির নাম সমাণুকরণ। এখানে প্রক্রিয়া বলতে আরও বিস্তার করে | of modern chemistry, the concept was defined as is found in most chemistry textbooks. However, there are some controversies regarding this definition mainly because the large number of chemical substances reported in chemistry literature need to be indexed. Isomerism caused much consternation to early researchers, since isomers have exactly the same composition, but differ in configuration (arrangement) of the atoms. For example, there was much speculation for the chemical identity of benzene, until the correct structure was described by Friedrich August Kekulé. Likewise, the idea of stereoisomerism - that atoms have rigid three-dimensional structure and can thus form isomers that differ only in their three-dimensional arrangement - was another crucial step in understanding the concept of distinct chemical substances. For example, tartaric acid has three distinct isomers, a pair of diastereomers with one diastereomer forming two enantiomers. Chemical elements An element is a chemical substance that is made up of a particular kind of atoms and hence cannot be broken down or
 
-### test_query243 · negative_test_query243_00001 · PARTIAL
+### test_query1264 · negative_test_query1264_00000 · PARTIAL
 
-Windows 188188 / 577930 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15370 passage 6
+Windows 200426 / 530184 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12199 passage 14
 
-Shiva decapitates Brahma and begs with skull
+Both describe isomers with the same composition and differing properties, while training adds catalysis and tautomer examples.
 
 Evaluation | Training
 ---|---
-ব্রহ্মার পঞ্চম মস্তক ছেদনের পাপ স্খালন করতে ভৈরব ভিক্ষাটন রূপ ধারণ করেছিলেন। তারপর নগ্ন কপালী বা কাপালিকের বেশ ধারণপূর্বক তিনি ব্রহ্মাণ্ড পরিভ্রমণ শুরু করেন এবং ব্রহ্মার করোটিকে (মাথার খুলি) ভিক্ষাপাত্র হিসাবে ব্যবহার করে ভিক্ষাবৃত্তি অবলম্বন করেন। শেষে পবিত্র বারাণসী নগরীতে উপনীত হয়ে তিনি কৃত পাপের প্রায়শ্চিত্ত করে ভিক্ষাটন রূপ পরিত্যাগ করেন। | the Shiva myth cycle revolve around the dynamic tension between Shiva as the god equally of asceticism and eroticism, a master of both yogic restraint and sexual prowess. Shiva destroys Kama, the god of erotic love, with the fire from his third eye when Kama attempts to disturb his ascetic trance. Subsequently Parvati, daughter of the Himalaya, wins Shiva&#x27;s love through her own ascetic penance and persuades him to revive Kama in disembodied form. By chopping off the fifth head of Brahma, Shiva is charged with the major sin of the murder of a brahman and must undertake the penance, or the Great Vow (mahavrata), of the Skull-Bearer (kapalin), an ascetic who wanders about with a skull as a begging bowl. This Great Vow becomes the archetypical basis of the ascetic sect of the Kapalikas or Mahavratins, who are equally noted for their indulgence in the orgiastic rites of Tantric character. The complicated myth of the birth of the six-faced Skanda, a son of Shiva, exists in a number of very different versions. In part, Skanda is the son of Shiva and Parvati, but he is at the same time
+কেতের ভিন্নতার কারণে যৌগগুলোর মধ্যে কিছু ভৌত ও রাসায়নিক ধর্মের মিল দেখা যায় তাদেরকে পরস্পরের সমাণু বলা হয়। অর্থাৎ সমাণুতার ক্ষেত্রে একাধিক ভিন্ন যৌগের আণবিক সংকেত একইরকম হলেও তাদের গাঠনিক সংকেতে ভিন্নতা থাকে। এই কারণে যৌগগুলো একই আণবিক সংকেত বিশিষ্ট হওয়ার স্বত্বেও এদের রাসায়নিক এবং ভৌত ধর্মে পার্থক্য লক্ষ করা যায়। এই সমাণু হওয়ার প্রক্রিয়াটির নাম সমাণুকরণ। এখানে প্রক্রিয়া বলতে আরও বিস্তার করে | one chemical compound with the same composition and molecular weight. Generally, these are called isomers. Isomers usually have substantially different chemical properties, may be isolated and do not spontaneously convert to each other. A common example is glucose vs. fructose. The former is an aldehyde, the latter is a ketone. Their interconversion requires either enzymatic or acid-base catalysis. However, there are also tautomers, where isomerization occurs spontaneously, such that a pure substance cannot be isolated into its tautomers. A common example is glucose, which has open-chain and ring forms. One cannot manufacture pure open-chain glucose
 
-### test_query243 · negative_test_query243_00007 · PARTIAL
+### test_query1264 · negative_test_query1264_00004 · PARTIAL
 
-Windows 188202 / 716550 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 3240 passage 4
+Windows 200431 / 638676 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 2595 passage 10
 
-Ascetic restraint of sensual pleasures for spiritual goals
+Both describe straight-to-branched hydrocarbons with cracking, while training specifies n-hexane and catalyst effects.
 
 Evaluation | Training
 ---|---
-ন এবং পাশুপত ব্রত প্রচার করেন। এই ব্রত পালনে পুরুষ নিজের কামনা-বাসনা প্রতিহত করতে পারেন, ব্রহ্মচারী হয়ে শরীরে ভস্ম মেখে নগ্ন অবস্থায় ভ্রমণ করেন। এইভাবে তিনি এমন এক জীবন যাপন করেন যা তাঁকে মোক্ষ লাভের পথে নিয়ে যায়। | Asceticism ( ; from the Greek: &quot;áskesis&quot;, &quot;exercise&quot; or &quot;training&quot;) is a lifestyle characterized by abstinence from sensual pleasures, often for the purpose of pursuing spiritual goals. Ascetics may withdraw from the world for their practices or continue to be part of their society, but typically adopt a frugal lifestyle, characterised by the renunciation of material possessions and physical pleasures, and time spent fasting while concentrating on the practice of religion or reflection upon spiritual matters.
+পেট্রোকেমিক্যাল শিল্পে ব্যবহৃত স্কেলিটাল সমাণুকরণ ঘটে ক্র্যাকিং প্রক্রিয়াতে। গড় শৃঙ্খল দৈর্ঘ্য হ্রাস করার পাশাপাশি সোজা-শৃঙ্খল হাইড্রোকার্বন গুলি প্রক্রিয়াটিতে শাখা সমাণুকরণে রূপান্তরিত হয়। যেমন নিম্নলিখিত বিক্রিয়ার চিত্রিত: | User: 英文重写降重：n-Hexane hydroisomerization is a successive transforming process from normal alkanes to mono-branched isomers and further to multibranched isomers, accompanied with the cracking reaction . The increased amounts of Ni species and acid sites lead to more metalacid bifunctional sites, which can endow the catalysts higher hydroisomerization performance. Assistant: The hydroisomerization of n-hexane is a series of transformations that convert normal alkanes to mono-branched isomers and subsequently to multi-branched isomers, with simultaneous cracking. An increase in the number of Ni species and acid sites in the catalysts results in the creation of more metal-acid bifunctional sites, leading to improved hydroisomerization performance.
 
-### test_query245 · negative_test_query245_00000 · PARTIAL
+### test_query1265 · negative_test_query1265_00000 · PARTIAL
 
-Windows 188215 / 581955 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15656 passage 2
+Windows 200435 / 759592 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 8678 passage 4
 
-Compound eyes, antennae and three thoracic segments
+Both give Vistara&#x27;s base, ownership, inaugural date and route, while citing different milestone dates and training adds operations data.
 
 Evaluation | Training
 ---|---
-ম্যান্টিসদের অনেক লম্বা, ত্রিকোণাকার মাথা রয়েছে এবং চঞ্চুর মতো মুখ এবং ম্যান্ডিবল রয়েছে। এদের দুটি গোলাকার পুঞ্জাক্ষি, তিনটি সাধারণ চোখ এবং একজোড়া অ্যান্টেনা রয়েছে। এদের গ্রীবা অঞ্চল অনেকটা নমনীয়। ম্যান্টিসদের কিছু প্রজাতি তাদের গ্রীবা ১৮০ ডিগ্রী পর্যন্ত ঘুরাতে সক্ষম। ম্যান্টিস এর বক্ষ তিন অংশে বিভক্ত; যেমনঃ প্রোথোরাক্স, মেসোথোরাক্স এবং মেটাথোরাক্স। ম্যান্টিসের অগ্রপদ এবং মাথা প্রোথোরাক্স অংশে | three distinctive but interconnected units, or tagmata: a head, a thorax and an abdomen. The head supports a pair of sensory antennae, a pair of compound eyes, and, if present, one to three simple eyes (or ocelli) and three sets of variously modified appendages that form the mouthparts. The thorax has six segmented legs—one pair each for the prothorax, mesothorax and the metathorax segments making up the thorax—and, none, two or four wings. The abdomen consists of eleven segments, though in a few species of insects, these segments may be fused together or reduced in size. The abdomen also contains most of the digestive, respiratory, excretory and reproductive internal structures. Considerable variation and many adaptations in the body parts of insects occur, especially wings, legs, antenna and mouthparts. Segmentation The head is enclosed in a hard, heavily sclerotized, unsegmented, exoskeletal head capsule, or epicranium, which contains most of the sensing organs, including the antennae, ocellus or eyes, and the mouthparts. Of all the insect orders, Orthoptera displays
+ভিস্তারা হচ্ছে গুড়গাঁও ভিত্তিক একটি ভারতীয় এয়ারলাইন যা ইন্দিরা গান্ধী আন্তর্জাতিক বিমানবন্দর&#124;দিল্লি-ইন্দিরা গান্ধী আন্তর্জাতিক বিমানবন্দরকে কেন্দ্র করে চলাচল করে । দ্যা ক্যারিয়ার, টাটা সন্স এবং সিঙ্গাপুর এয়ারলাইন্সের একটি যৌথ উদ্যোগ, ২০১৫ সালের ৯ জানুয়ারি দিল্লি ও মুম্বাই এর মধ্যে উদ্বোধনী ফ্লাইট এর মাধ্যমে এর কার্যক্রম শুরু করে এবং ২০১৫ সালের ডিসেম্বর মাসের মধ্যে এক মিলিয়ন এর অধিক যাত্রী বহন করে । | Tata SIA Airlines Limited, operating as Vistara, is an Indian domestic airline based in Gurgaon with its hub at Delhi-Indira Gandhi International Airport. The carrier, a joint venture between Tata Sons and Singapore Airlines, commenced operations on 9 January 2015 with its inaugural flight between Delhi and Mumbai. The airline had carried more than two million passengers by June 2016 and as of May 2017, has a 3.3% share of the domestic carrier market, making it the 6th largest domestic airline. The airline operates to nineteen destinations with a fleet of Airbus A320-200 aircraft. Vistara was the first airline to introduce premium economy seats on domestic routes in India.
 
-### test_query246 · negative_test_query246_00002 · PARTIAL
+### test_query127 · negative_test_query127_00000 · PARTIAL
 
-Windows 188230 / 725949 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 4363 passage 1
+Windows 186871 / 1044132 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 7525 passage 8
 
-Performers and athletes draw teenage fan bases
+Translation moves text from source to target language
 
 Evaluation | Training
 ---|---
-সাধারণত চলচ্চিত্র ভুবন অথবা টেলিভিশনের প্রধান ও জনপ্রিয় চিত্রতারকা, গায়ক, খেলোয়াড় অথবা তারকা ব্যক্তিত্বরা তরুণ সমর্থকদের প্রধান আকর্ষণের কেন্দ্রবিন্দুতে পরিণত হয়ে থাকেন। এ স্তরের সমর্থকেরা সাধারণভাবে মনে করেন যে তারা তারকা শিল্পীর সাথে সংযুক্ত আছেন। অথবা, সমর্থকেরা ধারণা করেন যে তারাও একসময় তারকা ব্যক্তিত্ব হবেন। চরম পর্যায়ে পৌঁছে অতি জনপ্রিয় তারকা শিল্পী হিসেবে খ্যাতি অর্জনের ফলে তারা অত্যন্ত | A teen idol is a celebrity with a large teenage fan-base. Teen idols are generally young but not necessarily teenaged. Often teen idols are actors or musicians, like Ariana Grande and Niall Horan, but some sports figures also have an appeal to teenagers. Some teen idols began their careers as child actors, like Lindsay Lohan.
+ভাষান্তর বা অনুবাদ একটি ভাষা থেকে অন্য আরেকটি ভাষায় পরিকল্পনাগত রূপান্তর প্রক্রিয়া। ভাষার অনুবাদে দুটি ভাষার মধ্যে যে ভাষা থেকে অনুবাদ করা হয় তাকে &quot;উৎস ভাষা&quot;, এবং যে ভাষায় অনুবাদ করা হচ্ছে তাকে &quot;লক্ষ্য ভাষা&quot; বলা হয়। অর্থাৎ উৎস ভাষা থেকে লক্ষ্য ভাষায় ভাষাগত উপাদান এবং যোগ্যতার (বিষয়, বক্তব্য, ভঙ্গি ইত্যদি) দ্বারা পাঠ নির্ণয় করার রূপান্তরের প্রক্রিয়াই ‘ভাষানুবাদ’। | Traduction La traduction (dans son acception principale de traduction interlinguale) est le fait de faire passer un texte rédigé dans une langue (« langue source », ou « langue de départ ») dans une autre langue (« langue cible », ou « langue d&#x27;arrivée »). Elle met en relation au moins deux langues et deux cultures, et parfois deux époques. Une traduction (translation en ancien français[1]) représente toujours un texte original (ou « texte source », ou « texte de départ ») ; en cela, elle comporte un certain degré d&#x27;équivalence, bien que le concept d&#x27;équivalence stricte entre les langues soit désormais dépassé en traductologie. Le concept de traduction repose depuis longtemps sur des dichotomies telles que « fidélité » versus « liberté », « fidélité à la lettre » versus « fidélité à l&#x27;esprit », « traduction sourcière » versus « traduction cibliste », etc. La traduction tient compte d&#x27;un certain nombre de paramètres (contexte, grammaire, etc.), afin de se rendre compréhensible pour des personnes n&#x27;ayant pas de connaissance de la
 
-### test_query247 · negative_test_query247_00000 · PARTIAL
+### test_query127 · negative_test_query127_00005 · PARTIAL
 
-Windows 188240 / 977910 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3117 passage 5
+Windows 186876 / 897311 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_qasper.jsonl` line 846 passage 5
 
-Banks underwrite bonds and take unsold issues
+Same words take different meanings in context
 
 Evaluation | Training
 ---|---
-নতুন জারি করা সিকিউরিটিজ যেমন স্টক বা বন্ড বিনিয়োগকারীদের মাঝে বিতরণ করার জন্য অবলিখন একটি জনপ্রিয় উপায়। ব্যাংকগুলোর একটি সিন্ডিকেট (লিড ম্যানেজার) লেনদেনকে অবলিখন করে। এর অর্থ, তারা সিকিউরিটিগুলো বিতরণ করার ঝুঁকি গ্রহণ করল। যদি তারা পর্যাপ্ত বিনিয়োগকারী খুঁজে না পায় তবে তাদের কিছু সিকিউরিটি নিজেদের হাতে রাখতে হয়। অবলেখকরা ইস্যুকারীকে যে দাম দেয় এবং বিনিয়োগকারীদের কাছ থেকে বা অফারের অংশ কেনা | O outro grande tipo de banco, é o banco de investimento, estes são os bancos facilitadores de negócios. Juntam quem anda à procura de dinheiro, com os possíveis financiadores. Estes bancos ajudam a escolher a melhor forma de obter financiamento, seja pela emissão de obrigações (como a Sonae tem vindo a fazer ultimamente), pelo aumento de capital, ou até mesmo recorrendo-se ao tradicional empréstimo bancário. Além disto, no caso das obrigações, estes bancos acertam o preço de venda e assumem a subscrição das mesmas caso não sejam vendidos aos investidores. Para além destas actividades, os bancos de investimento dedicam-se também ao comércio de securities, fazem aceitação de letras, fazem compra e venda de moeda estrangeira (ForEx), etc. Para além destes dois tipos de bancos, existem outros, como sejam os bancos mutualistas, as cooperativas, os bancos dedicados a hipotecas, os bancos de giro, as uniões de crédito e os bancos islâmicos. Todos estes bancos têm a sua importância, no entanto não interessam muito a este post, dado que não representam grande
+ভিন্নার্থক শব্দাবলি। বিষয় প্রসঙ্গে একই উচ্চারিত এবং লিখিত শব্দের অর্থ বদলে যায়। যেমন – অঙ্ক, মাথা, কাঁচা ইত্যাদি শব্দ বিভিন্ন শব্দ-সংলগ্ন হয়ে বিভিন্ন অর্থ তৈরী করে। | This view is motivated by the same word having a different meaning in a different context. Gottlob Frege has shown BIBREF9 that even such seemingly unambiguous words as numbers play distinct roles in different situations: “5 is a prime number” and “there are 5 cows on the meadow” are different at least in that the first “5” signifies a complete (abstract) object, while the second one needs to be supplemented with information that it is cattle of which there are 5 specimens, otherwise the expression would not be grammatical.
 
-### test_query247 · negative_test_query247_00005 · PARTIAL
+### test_query1271 · negative_test_query1271_00006 · PARTIAL
 
-Windows 188247 / 1022039 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 5867 passage 11
+Windows 200508 / 1465359 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1731 passage 9
 
-Consumer lenders verify salary, repayment and credit history
+Both identify Kurukshetra as the epic war&#x27;s field, while giving different details on religious significance and clan context.
 
 Evaluation | Training
 ---|---
-গ্রাহক ঋণ অবলিখন: এতে ঋণ-গ্রহীতার চাকরির তথ্য, বেতন, আর্থিক প্রতিবেদন এবং সর্বজনীনভাবে উপলভ্য তথ্য যেমন ক্রেডিট প্রতিবেদনে লিপিবদ্ধ ঋণ গ্রহীতার ঋণের ইতিহাস ইত্যাদি যাচাইকরণ অন্তর্ভুক্ত থাকে। এছাড়া, ঋণদাতা গ্রহীতার ঋণের প্রয়োজনীয়তা এবং ফেরত প্রদানের সক্ষমতার মূল্যায়ন করে থাকে। উদাহরণ: মর্টগেজ আন্ডাররাইটিং। | Nie, ubiegając się o kredyt konsumencki nie potrzebujesz poręczenia ani dodatkowych zabezpieczeń. Zanim jednak bank, lub inna instytucja finansowa zdecydują o udzieleniu Ci kredytu, muszą zweryfikować Twoją zdolność kredytową. Bank może poprosić Cię o przesłanie wyciągu z konta potwierdzającego wysokość wynagrodzenia oraz regularność dochodów, upewniając się w ten sposób, że poradzisz sobie ze spłatą kredytu. Coraz częściej banki i instytucje finansowe, mają systemy umożliwiające automatyczne pobranie historii konta. Oczywiście za Twoją zgodą. Jeżeli taka funkcja jest dostępna, wystarczy, że zalogujesz się do banku w którym masz konto i zezwolisz na pobranie historii wybranych rachunków. Bank sprawdzi również Twoją historię kredytową w BIK oraz zweryfikuje krajowy rejestr dłużników, aby sprawdzić, czy nie masz opóźnionych płatności, lub długów. Jeżeli ocena Twojej zdolności kredytowej przebiegnie poprawnie, jesteś już o krok od otrzymania kredytu. Może się również zdarzyć, że złożyłeś wniosek o kwotę
+ষেত্রটি বিশেষভাবে &quot;ক্ষেত্র&quot; বা &quot;সীমান্ত&quot; যেখানে মহাভারতের ভগবদ্গীতা বিভাগে বলা হয়েছে, পাণ্ডব ও কৌরবরা ধর্মীয় যুদ্ধ করেছিলেন। | The Mahābhārata is an account of the life and deeds of several generations of a ruling dynasty called the Kuru clan. Central to the epic is an account of a war that took place between two rival families belonging to this clan. Kurukshetra (literally &quot;field of the Kurus&quot;), also known as Dharmakshetra (the &quot;field of Dharma&quot;), was the battleground on which the Kurukshetra War was fought. The first Mahābhārata says that this site was chosen because a sin committed on land was forgiven because of the land&#x27;s sanctity.
 
-### test_query247 · negative_test_query247_00005 · PARTIAL
+### test_query1271 · negative_test_query1271_00006 · PARTIAL
 
-Windows 188247 / 1143369 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 5368 passage 15
+Windows 200508 / 1465363 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1731 passage 15
 
-Bank statements and credit records inform repayment assessment
+Both place the Pandava–Kaurava war in the Mahabharata and link it to the Gita, while adding different details on location and succession.
 
 Evaluation | Training
 ---|---
-গ্রাহক ঋণ অবলিখন: এতে ঋণ-গ্রহীতার চাকরির তথ্য, বেতন, আর্থিক প্রতিবেদন এবং সর্বজনীনভাবে উপলভ্য তথ্য যেমন ক্রেডিট প্রতিবেদনে লিপিবদ্ধ ঋণ গ্রহীতার ঋণের ইতিহাস ইত্যাদি যাচাইকরণ অন্তর্ভুক্ত থাকে। এছাড়া, ঋণদাতা গ্রহীতার ঋণের প্রয়োজনীয়তা এবং ফেরত প্রদানের সক্ষমতার মূল্যায়ন করে থাকে। উদাহরণ: মর্টগেজ আন্ডাররাইটিং। | Nie, ubiegając się o kredyt konsumencki nie potrzebujesz poręczenia ani dodatkowych zabezpieczeń. Bank może poprosić Cię o przesłanie wyciągu z konta potwierdzającego wysokość wynagrodzenia oraz regularność dochodów, upewniając się w ten sposób, że poradzisz sobie ze spłatą kredytu. Coraz częściej banki i instytucje finansowe, mają systemy umożliwiające automatyczne pobranie historii konta. Oczywiście za Twoją zgodą. Jeżeli taka funkcja jest dostępna, wystarczy, że zalogujesz się do banku w którym masz konto i zezwolisz na pobranie historii wybranych rachunków. Bank sprawdzi również Twoją historię kredytową w BIK oraz zweryfikuje krajowy rejestr dłużników, aby sprawdzić, czy nie masz opóźnionych płatności, lub długów. Jeżeli ocena Twojej zdolności kredytowej przebiegnie poprawnie, jesteś już o krok od otrzymania kredytu. Może się również zdarzyć, że złożyłeś wniosek o kwotę przekraczającą Twoją zdolność kredytową. W takim przypadku, bank może zaproponować Ci pożyczkę z mniejszą kwotą do wypłaty. Tania
+ষেত্রটি বিশেষভাবে &quot;ক্ষেত্র&quot; বা &quot;সীমান্ত&quot; যেখানে মহাভারতের ভগবদ্গীতা বিভাগে বলা হয়েছে, পাণ্ডব ও কৌরবরা ধর্মীয় যুদ্ধ করেছিলেন। | The Kurukshetra War ( ), also called the Mahabharata War, is a war described in the Hindu epic poem Mahabharata ( ), arising from a dynastic struggle between two groups of cousins, the Kauravas and the Pandavas, for the throne of Hastinapura. The war laid the foundation for the events of the Bhagavad Gita.
 
-### test_query247 · negative_test_query247_00005 · PARTIAL
+### test_query1276 · negative_test_query1276_00000 · PARTIAL
 
-Windows 188247 / 953286 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 1760 passage 2
+Windows 200560 / 1298627 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 7223 passage 3
 
-Lender checks income, employment, repayment and credit history
+Both identify rhinoviruses as cold-causing picornaviruses, while evaluation gives temperature and classification and training describes macrophages.
 
 Evaluation | Training
 ---|---
-গ্রাহক ঋণ অবলিখন: এতে ঋণ-গ্রহীতার চাকরির তথ্য, বেতন, আর্থিক প্রতিবেদন এবং সর্বজনীনভাবে উপলভ্য তথ্য যেমন ক্রেডিট প্রতিবেদনে লিপিবদ্ধ ঋণ গ্রহীতার ঋণের ইতিহাস ইত্যাদি যাচাইকরণ অন্তর্ভুক্ত থাকে। এছাড়া, ঋণদাতা গ্রহীতার ঋণের প্রয়োজনীয়তা এবং ফেরত প্রদানের সক্ষমতার মূল্যায়ন করে থাকে। উদাহরণ: মর্টগেজ আন্ডাররাইটিং। | L&#x27;examen de votre demande de crédit Chaque crédit représente un risque tant pour l&#x27;emprunteur que pour la banque. Avant de donner sa réponse, la banque examine la capacité financière de remboursement et le passé financier de l&#x27;emprunteur. La banque peut toujours refuser le crédit. La banque examine votre demande et votre situation Dans l&#x27;intérêt de chacun, il est essentiel que la banque dispose de tous les éléments utiles. Elle examinera ainsi : - votre capacité de remboursement au regard de votre situation familiale et professionnelle, vos revenus, votre patrimoine, votre endettement, etc. - les garanties que vous pouvez apporter : hypothèque ou caution par exemple. - votre passé financier : la banque consulte le Fichier national des Incidents de remboursement des crédits aux Particuliers (FICP) et le Fichier Central des Chèques (FCC) pour vérifier que vous n&#x27;avez pas eu d&#x27;incidents de remboursement ou de paiement. Cela permet d&#x27;éviter aux personnes déjà en difficulté de se surendetter. - votre situation personnelle :vous pouvez peut-être bénéficier de
+হলো মানবদেহে সবচেয়ে বেশি সংক্রমণ ঘটানো ভাইরাস এবং সর্দি বা ঠাণ্ডা লাগার প্রধান কারণ। রাইনোভাইরাস ৩৩–৩৫ °C (৯১–৯৫ °F) তাপমাত্রায় বংশবৃদ্ধি করে এবং মানুষের নাকে এই তাপমাত্রা বিদ্যমান। রাইনোভাইরাসসমূহ পিকোর্নাভিরিডি গোত্রের এন্টারোভাইরাস গণের অন্তর্ভুক্ত। | Publié par Adrien le 12/12/2019 à 08:00 Source: CNRS INSB Les rhinovirus humains, responsables du rhume, sont capables de diminuer la capacité des macrophages à capturer des bactéries respiratoires, qui peuvent alors se développer comme bactéries opportunistes, en particulier chez les patients souffrant de bronchopathie chronique obstructive (BPCO). Pour cela, les rhinovirus ciblent la protéine (Une protéine est une macromolécule biologique composée par une ou plusieurs chaîne(s) d&#x27;acides aminés liés entre eux par des liaisons...) Arpin, dont le rôle majeur dans la phagocytose est donc révélé ici par ces virus (Un virus est une entité biologique qui nécessite une cellule hôte, dont il utilise les constituants pour se multiplier. Les virus existent sous une forme extracellulaire ou...) ! Ces travaux viennent d&#x27;être publiés dans le journal EMBO reports. Les rhinovirus humains sont des virus de la famille des Picornaviridae qui infectent les voies aériennes supérieures et causent des infections en général bénignes, majoritairement des rhumes. Cependant, pour
 
-### test_query25 · negative_test_query25_00000 · PARTIAL
+### test_query1276 · negative_test_query1276_00004 · PARTIAL
 
-Windows 185552 / 707252 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 2136 passage 7
+Windows 200564 / 1152307 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 6300 passage 12
 
-Joule is unit for energy and heat equivalence
+Both mention cough, muscle pain and headache, while describing different accompanying symptoms and course.
 
 Evaluation | Training
 ---|---
-তাপ একপ্রকার শক্তি হওয়ায় শক্তি ও তাপের একক একই; অর্থাৎ এর এককসমুহের মধ্যে অন্তর্ভুক্ত জুল (Joule), কিলোওয়াট-ঘন্টা, ও ক্যালরি (Calorie) ইত্যাদি। | Because energy is defined via work, the SI unit for energy is the same as the unit of work – the joule (J), named in honor of James Prescott Joule and his experiments on the mechanical equivalent of heat. In slightly more fundamental terms, 1 joule is equal to 1 newton metre and, in terms of SI base units
+উপসর্গগুলো হলো গলবিল প্রদাহ বা গলাব্যথা, নাক দিয়ে পানি পড়া, নাসারন্ধ্র বন্ধ হয়ে আসা, হাঁচি ও কাশি। মাঝে মাঝে এর সাথে মাংসপেশি ব্যথা, পেশি দূর্বলতা, ক্লান্তি, অবসাদ, মাথাব্যথা ও ক্ষুধামান্দ্য থাকে। | Przyjmowanie pokarmów i płynów z reguły nie powoduje wyraźnego dyskomfortu, chociaż połykanie może czasami być trudne. Z biegiem czasu zmienia się barwa głosu pacjenta, stając się husky. Ze względu na uporczywy kaszel i obrzęk rozwija się chrypka. Temperatura ciała pozostaje w normalnym zakresie, jednak w okresach ostrej choroby może osiągnąć wysoki poziom. W tym przypadku dołączają bóle głowy i bóle mięśni, zwiększa się kaszel, nasilają się objawy zatrucia. Ogólne samopoczucie osoby cierpi, wydajność spada.
 
-### test_query25 · negative_test_query25_00000 · PARTIAL
+### test_query1279 · negative_test_query1279_00000 · PARTIAL
 
-Windows 185552 / 588056 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16073 passage 0
+Windows 200590 / 514741 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9963 passage 1
 
-Heat, work and energy share dimensional units
+Both describe Roman paved roads aiding transport and trade, while adding distinct infrastructure or road construction details.
 
 Evaluation | Training
 ---|---
-তাপ একপ্রকার শক্তি হওয়ায় শক্তি ও তাপের একক একই; অর্থাৎ এর এককসমুহের মধ্যে অন্তর্ভুক্ত জুল (Joule), কিলোওয়াট-ঘন্টা, ও ক্যালরি (Calorie) ইত্যাদি। | this can be confused with the unit newton-metre, which is the measurement unit of torque. Usage of N⋅m is discouraged by the SI authority, since it can lead to confusion as to whether the quantity expressed in newton metres is a torque measurement, or a measurement of energy. Non-SI units of work include the erg, the foot-pound, the foot-poundal, the kilowatt hour, the litre-atmosphere, and the horsepower-hour. Due to work having the same physical dimension as heat, occasionally measurement units typically reserved for heat or energy content, such as therm, BTU and Calorie, are utilized as a measuring unit. Work and energy The work done by a constant force of magnitude F on a point that moves a displacement (not distance) s in the direction of the force is the product W = F s. For example, if a force of 10 newtons () acts along a point that travels 2 metres (), then it does the work . This is approximately the work done lifting a 1 kg weight from ground to over a person&#x27;s head against the force of gravity. Notice that the work is doubled either by lifting twice the
+্ট্রব্যবস্থাকে সুসংহত করে তোলে। রোমানদের তৈরি সুগঠিত সেচ ব্যবস্থা (aqueducts), খোয়া বাধা সড়কব্যবস্থা, শক্তিশালী নৌবহর ইত্যাদি তাদেরকে দ্রুত ও সহজসাধ্য চলাচলের সুযোগ করে দেয় এবং পার্শ্ববর্তী রাজ্য ও প্রদেশসমূহের মধ্যে বাণিজ্যিক সম্পর্ক স্থাপনের সুব্যবস্থা করে দেয়। | Roman roads (Latin: &quot;viae&quot;; singular: &quot;via&quot; meaning way) were physical infrastructure vital to the maintenance and development of the Roman state, and were built from about 300 BC through the expansion and consolidation of the Roman Republic and the Roman Empire. They provided efficient means for the overland movement of armies, officials, and civilians, and the inland carriage of official communications and trade goods. Roman roads were of several kinds, ranging from small local roads to broad, long-distance highways built to connect cities, major towns and military bases. These major roads were often stone-paved and metaled, cambered for drainage, and were flanked by footpaths, bridleways and drainage ditches. They were laid along accurately surveyed courses, and some were cut through hills, or conducted over rivers and ravines on bridgework. Sections could be supported over marshy ground on rafted or piled foundations.
 
-### test_query25 · negative_test_query25_00002 · PARTIAL
+### test_query1279 · negative_test_query1279_00000 · PARTIAL
 
-Windows 185554 / 559590 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14113 passage 0
+Windows 200590 / 514742 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9963 passage 2
 
-Kelvin is SI temperature unit with symbol K
+Both describe paved roads facilitating military movements and commerce, while training specifically covers Britain and quantifies the network.
 
 Evaluation | Training
 ---|---
-কোনো​ বস্তুর তাপীয় অবস্থা যা নির্ধারণ করে ঐ বস্তুটি অন্য কোনো​ বস্তুর সংস্পর্শে আসলে তাপ গ্রহণ করবে না তাপ বর্জন করবে, তাকে তাপমাত্রা বলে। আন্তর্জাতিক একক পদ্ধতিতে তাপমাত্রার একক হল কেলভিন(K)। কেলভিন এককের পূর্বে ডিগ্রি সেলসিয়াস তাপমাত্রার একক হিসেবে প্রচলিত ছিল। | The kelvin is a unit of measure for temperature based upon an absolute scale. It is one of the seven base units in the International System of Units (SI) and is assigned the unit symbol K. The Kelvin scale is an absolute, thermodynamic temperature scale using as its null point absolute zero, the temperature at which all thermal motion ceases in the classical description of thermodynamics. The kelvin is defined as the fraction of the thermodynamic temperature of the triple point of water (exactly 0.01 °C or 32.018 °F). In other words, it is defined such that the triple point of water is exactly 273.16 K. The Kelvin scale is named after the Belfast-born, Glasgow University engineer and physicist William Lord Kelvin (1824–1907), who wrote of the need for an &quot;absolute thermometric scale&quot;. Unlike the degree Fahrenheit and degree Celsius, the kelvin is not referred to or typeset as a degree. The kelvin is the primary unit of temperature measurement in the physical sciences, but is often used in conjunction with the Celsius degree, which has the same magnitude. The definition
+্ট্রব্যবস্থাকে সুসংহত করে তোলে। রোমানদের তৈরি সুগঠিত সেচ ব্যবস্থা (aqueducts), খোয়া বাধা সড়কব্যবস্থা, শক্তিশালী নৌবহর ইত্যাদি তাদেরকে দ্রুত ও সহজসাধ্য চলাচলের সুযোগ করে দেয় এবং পার্শ্ববর্তী রাজ্য ও প্রদেশসমূহের মধ্যে বাণিজ্যিক সম্পর্ক স্থাপনের সুব্যবস্থা করে দেয়। | Roman roads in Britain are long roads, mainly designed for military use, created by the Roman Army during the nearly four centuries (43 – 410 AD) that Britain was a province of the Roman Empire. It is estimated that the Romans constructed and maintained about 2000 mi of paved trunk roads (i.e. surfaced roads running between two towns or cities) throughout the province, although most of the known network was complete by AD 180. The primary function of the network was to allow rapid movement of troops and military supplies, but it also provided vital infrastructure for commerce, trade and the transportation of goods.
 
-### test_query250 · negative_test_query250_00000 · SAME
+### test_query1279 · negative_test_query1279_00000 · PARTIAL
 
-Windows 188271 / 761092 · Qwen rank 1 · Bison SAME · `final_mix/train/ctx_hpq.jsonl` line 8875 passage 3
+Windows 200588 / 388418 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 413 passage 10
 
-Calgary rivers, foothills, Rockies distance and corridor
+Both describe Roman Mediterranean domination and institutions, while evaluation discusses conquest and urbanization and training discusses the split and fall.
 
 Evaluation | Training
 ---|---
-ক্যালগারি () হচ্ছে কানাডীয় প্রদেশ অ্যালবার্টার একটি শহর। এটি প্রদেশটির দক্ষিণে বোউ এবং এলবোউ নদীর সংযোগস্থলে অবস্থিত, পাদদেশ ও প্রেইরী অঞ্চল নিয়ে, এটি কানাডীয় পর্বতমালার সামনের শ্রেণী থেকে ৮০কিলোমিটার(৫০ মাইল) পূর্বে অবস্থিত। শহরটির দক্ষিণ শেষপ্রান্ত পরিসংখ্যান কানাডা কর্তৃক &quot;ক্যালগারি–এডমন্টন করিডোর&quot; নামে সংজ্ঞায়িত হয়। | Calgary ( ) is a city in the Canadian province of Alberta. It is situated at the confluence of the Bow River and the Elbow River in the south of the province, in an area of foothills and prairie, about 80 km east of the front ranges of the Canadian Rockies. The city anchors the south end of what Statistics Canada defines as the &quot;Calgary–Edmonton Corridor&quot;.
+এরূপ একটি প্রধান পরাশক্তি ছিল রোমান সাম্রাজ্য, যারা বৃহত্তর ভূমধ্যসাগরীয় অঞ্চল ও পশ্চিম ইউরোপ অঞ্চলে সামরিক ও রাজনৈতিক অভিযান চালিয়ে রোমান রাষ্ট্রব্যবস্থা, রোমান রীতিনীতি ও নৈতিকতাকে এসব অঞ্চলের অপেক্ষাকৃত অনুন্নত অঞ্চলগুলোতে ছড়িয়ে দিয়েছিল। বিজিত অঞ্চলগুলি রোমান সাম্রাজ্যের প্রদেশে পরিণত হয় এবং রোমানদের সামরিক ঘাঁটিগুলো এক পর্যায়ে নগরীতে রূপান্তরিত হয়, যার অবকাঠামো গড়ে ওঠে প্রতিভাবান রোমান | The Roman Empire came to dominate the entire Mediterranean basin in a vast empire based on Roman law and Roman legions. It promoted trade, tolerance, and Greek culture. By 300 AD the Roman Empire was divided into the Western Roman Empire based in Rome, and the Eastern Roman Empire based in Constantinople. The attacks of the Germanic peoples of northern Europe led to the Fall of the Western Roman Empire in AD 476, a date which traditionally marks the end of the classical period and the start of the Middle Ages.
 
-### test_query250 · negative_test_query250_00000 · DIFFERENT
+### test_query1279 · negative_test_query1279_00001 · PARTIAL
 
-Windows 188271 / 1439525 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 50593 passage 5
+Windows 200592 / 816505 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 2256 passage 1
 
-Alberta city shared, geographical details absent
+Both link Han contacts and trade to silk reaching Rome, while evaluation moves to Tang history and training gives diplomatic details.
 
 Evaluation | Training
 ---|---
-ক্যালগারি () হচ্ছে কানাডীয় প্রদেশ অ্যালবার্টার একটি শহর। এটি প্রদেশটির দক্ষিণে বোউ এবং এলবোউ নদীর সংযোগস্থলে অবস্থিত, পাদদেশ ও প্রেইরী অঞ্চল নিয়ে, এটি কানাডীয় পর্বতমালার সামনের শ্রেণী থেকে ৮০কিলোমিটার(৫০ মাইল) পূর্বে অবস্থিত। শহরটির দক্ষিণ শেষপ্রান্ত পরিসংখ্যান কানাডা কর্তৃক &quot;ক্যালগারি–এডমন্টন করিডোর&quot; নামে সংজ্ঞায়িত হয়। | Calgary ( ) is a city in the Canadian province of Alberta. It is the largest city in Alberta and the largest metro area within the three Prairie Provinces region. As of 2021, the city proper had a population of 1,306,784 and a metropolitan population of 1,481,806, making it the third-largest city and fifth-largest metropolitan area in Canada.
+বাণিজ্যিক সম্পর্ক স্থাপন। হান সাম্রাজ্যের উত্তরোত্তর প্রবৃদ্ধি ও উন্নয়নে ফলে তাদের বাণিজ্য ও সংস্কৃতির প্রভাব জানা বিশ্বের প্রতিটি অঞ্চলে ছড়িয়ে পড়ে, যার বিস্তৃতি ছিল এশিয়া থেকে শুরু করে মধ্যপ্রাচ্য হয়ে রোম পর্যন্ত। চীনা রেশম এই পথ ধরে সারা বিশ্বে ছড়িয়ে পড়ে। তাং সাম্রাজ্য এর সূচনালগ্নে চীনে বৈদেশিক প্রভাব বৃদ্ধি পায় এবং তাং রাজ্য একটি সুবিশাল সাম্রাজ্যে পরিণত হয়। সমুদ্রপথে ভারত ও মধ্যপ্রাচ্যের | Even before Han&#x27;s expansion into Central Asia, diplomat Zhang Qian&#x27;s travels from 139 to 125 BC had established Chinese contacts with many surrounding civilizations. Zhang encountered Dayuan (Fergana), Kangju (Sogdiana), and Daxia (Bactria, formerly the Greco-Bactrian Kingdom); he also gathered information on Shendu (Indus River valley of North India) and Anxi (the Parthian Empire). All of these countries eventually received Han embassies. These connections marked the beginning of the Silk Road trade network that extended to the Roman Empire, bringing Han items like silk to Rome and Roman goods such as glasswares to China.
 
-### test_query250 · negative_test_query250_00001 · PARTIAL
+### test_query1279 · negative_test_query1279_00001 · PARTIAL
 
-Windows 188272 / 1439525 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 50593 passage 5
+Windows 200591 / 732918 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 5228 passage 3
 
-Largest in Alberta and Canada&#x27;s third-largest city
+Both describe Emperor Wu&#x27;s reign, centralization and expansion, while differing in emphasis on trade and cultural policy.
 
 Evaluation | Training
 ---|---
-২০১৬-এর হিসেবে শহরটির জনসংখ্যা ১,২৩৯,২২০ জন, যা একে অ্যালবার্টার বৃহত্তম শহর এবং কানাডার তৃতীয়-বৃহত্তম পৌরসভা করেছে। এছাড়াও ২০১৬ সালে, ক্যালগারিতে মহানগর জনসংখ্যা ছিল ১,৩৯২,৬০৯ জন, এটিকে বানিয়েছে কানাডার চতুর্থ-বৃহত্তম জনসংখ্যাবহুল মহানগর এলাকা (CMA)। | Calgary ( ) is a city in the Canadian province of Alberta. It is the largest city in Alberta and the largest metro area within the three Prairie Provinces region. As of 2021, the city proper had a population of 1,306,784 and a metropolitan population of 1,481,806, making it the third-largest city and fifth-largest metropolitan area in Canada.
+চীনের হান সাম্রাজ্যের সম্রাট উূ (Emperor Wu) (খ্রীষ্টপূর্ব ১৪১ - খ্রীষ্টপূর্ব ৮৭) -এর শাসনামলে চীনা সরকার একটি একতাবদ্ধ সাম্রাজ্য গঠনে সফল হয় এবং নিজেদের শক্তি বৃদ্ধির ফলে পূর্ব এশিয়ার অন্যান্য অঞ্চলে সাম্রাজ্যবাদী কার্যকলাপ শুরু করে। তবে চীনের হান সাম্রাজ্যের সাম্রাজ্যবাদ ছিল একটি শান্তিপূর্ণ করব্যবস্থা প্রতিষ্ঠা যার মূল লক্ষ্য ছিল কূটনৈতিক ও বাণিজ্যিক সম্পর্ক স্থাপন। হান সাম্রাজ্যের উত্তরোত্তর প্রবৃদ্ধি ও | Emperor Wu of Han (30 June 156BC29 March 87BC), born Liu Che, courtesy name Tong, was the seventh emperor of the Han dynasty of China, ruling from 141–87 BC. His reign lasted 54 years — a record not broken until the reign of the Kangxi Emperor more than 1,800 years later. His reign resulted in vast territorial expansion, development of a strong and centralized state resulting from his governmental re-organization, including his promotion of Confucian doctrines. In the field of historical social and cultural studies, Emperor Wu is known for his religious innovations and patronage of the poetic and musical arts, including development of the imperial Music Bureau into a prestigious entity. It was also during his reign that cultural contact with western Eurasia was greatly increased, directly or indirectly. Many new crops and other items were introduced to China during his reign.
 
-### test_query250 · negative_test_query250_00002 · PARTIAL
+### test_query1279 · negative_test_query1279_00004 · PARTIAL
 
-Windows 188273 / 1492745 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5172 passage 6
+Windows 200601 / 1572281 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 16886 passage 1
 
-Economic sectors and second-ranked corporate headquarters count
+Both describe Caribbean slave trade and plantation labor driving profits, while adding different ports, destinations and commodities.
 
 Evaluation | Training
 ---|---
-ক্যালগারির অর্থনীতিতে শক্তি, আর্থিক সেবা, চলচ্চিত্র ও টেলিভিশন, পরিবহন এবং সরবরাহ, প্রযুক্তি, উৎপাদন, মহাকাশ, স্বাস্থ্য এবং সুস্থতা, খুচরা, এবং পর্যটন খাতের কার্যকলাপ অন্তর্ভুক্ত রয়েছে। ক্যালগ্যারি মহানগর এলাকায় কানাডার ৮০০টি বৃহত্তম সংস্থার হেড অফিস অবস্থিত, যে সংখ্যা কানাডার শহরসমূহের মধ্যে দ্বিতীয় সর্বোচ্চ। ক্যালগারির দৃঢ় সক্রিয় অর্থনীতির প্রমাণ মেলে যখন তেলের মূল্য বৃদ্ধি (অয়েল বুম) পায়। এ সময়, | Calgary&#x27;s economy includes activity in the energy, financial services, film and television, transportation and logistics, technology, manufacturing, aerospace, health and wellness, retail, and tourism sectors. The Calgary Metropolitan Region is home to Canada&#x27;s second-largest number of corporate head offices among the country&#x27;s 800 largest corporations. In 2015, Calgary had the largest number of millionaires per capita of any major Canadian city. In 2022, Calgary was ranked alongside Zürich as the third most livable city in the world, ranking first in Canada and in North America. In 1988, it became the first Canadian city to host the Olympic Winter Games.
+োম্পানি ক্যারিবীয় দ্বীপপুঞ্জে একটি বাণিজ্য ঘাঁটি স্থাপন করে এবং এ কোম্পানি নিউ নেদারল্যান্ড উপনিবেশেও ক্রীতদাস পাচার করে থাকত। দাস-বাণিজ্য এ অঞ্চলের অর্থনীতি ও উৎপাদনকে ব্যপকভাবে ত্বরান্বিত করে। ইউরোপের বাজারে কফি, চা, এবং চকোলেট জনপ্রিয় হওয়াতে চিনি উৎপাদনের বিপুল চাহিদা দেখা দেয়। ৭০ শতাংশ ক্রীতদাস শস্যক্ষেত্রের মজুর হিসেবে ব্যবহৃত হত, যেখানে প্রচুর কায়িক শ্রমের প্রয়োজন ছিল। বাণিজ্য অভিযানসমূহের | For much of the 17th and 18th centuries, the primary business of the island was the slave trade. Enslaved Africans arrived often from Africa and were bought and sold on the docks in Willemstad before continuing on to their ultimate destination. The enslaved Africans that remained on the island were responsible for working the plantations established earlier. This influx of inexpensive manpower made the labor-intensive agricultural sector far more profitable and between the Netherlands and China the trading done on the docks and the work being done in the fields, the economic profile of Curaçao began to climb, this time built on the backs of the enslaved Africans.
 
-### test_query253 · negative_test_query253_00001 · PARTIAL
+### test_query1279 · negative_test_query1279_00005 · PARTIAL
 
-Windows 188307 / 714892 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 3036 passage 8
+Windows 200604 / 1148871 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 5935 passage 3
 
-Ovaltine&#x27;s PDQ beads, chips, eggnog and popularity
+Both connect plantations with exports, large-scale production and enslaved labor, while training gives crop examples.
 
 Evaluation | Training
 ---|---
-ওভালটিন পিডিকিউ চকোলেট ফ্লেভার বীডস, পিডিকিউ চকো চিপস এবং এগনগ স্বাদের পিডিকিউও তৈরি করতো যা বর্তমানে আর পাওয়া যায়না। এই পানীয় গুলো ১৯৬০ থেকে ১৯৮০&#x27;র দশকে বেশ জনপ্রিয় ছিলো। | PDQ Chocolate was a popular drink mix in the 1960s and 1970s. It was manufactured by Ovaltine. It has been sold as &quot;PDQ Chocolate Flavor Beads&quot; and &quot;PDQ Choco Chips.&quot; &quot;Egg Nog Flavored PDQ&quot; and &quot;Strawberry PDQ&quot; were also available. These flavored beads and chips were used to mix with milk or to sprinkle over ice cream.
+বিভিন্ন প্রকার শস্যের উৎপাদন ও বাণিজ্যের প্রসারের ফলশ্রুতিতে দাসপ্রথার বিস্তার ঘটে থাকে, বিশেষ করে বাণিজ্যিক শস্যক্ষেত্র বা প্ল্যান্টেশন (plantation)-ভিত্তিক অর্থনীতির উত্থান ক্রীতদাস প্রথার বিস্তারে গুরুত্বপূর্ণ ভূমিকা রাখে। আদি বিশ্বায়নের যুগে নিত্যপণ্যের বাণিজ্য বৃদ্ধির একটি প্রধান কারণ ছিল এসকল বাণিজ্যিক শস্যক্ষেত্র বা প্ল্যান্টেশন। রপ্তানিকারক রাষ্ট্রসমূহ (প্রধানত আমেরিকা) এসব প্ল্যান্টেশনে কাঁচামাল | A plantation economy is an economy based on agricultural mass production, usually of a few commodity crops, grown on large farms worked by laborers or slaves. The properties are called plantations. Plantation economies rely on the export of cash crops as a source of income. Prominent crops included cotton, rubber, sugar cane, tobacco, figs, rice, kapok, sisal, and species in the genus Indigofera, used to produce indigo dye.
 
-### test_query253 · negative_test_query253_00003 · PARTIAL
+### test_query1279 · negative_test_query1279_00005 · PARTIAL
 
-Windows 188309 / 434424 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 2916 passage 1
+Windows 200605 / 1148871 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 5935 passage 3
 
-Nestlé later acquired US rights from Novartis
+Both describe cash crop exports and name tobacco, cotton, cane and rubber, while giving different international trade and crop details.
 
 Evaluation | Training
 ---|---
-১৯৯২ সালে হিম্মেল গ্রুপ, সান্ডোজ নিউট্রিশন কর্পোরেশনের কাছ থেকে যুক্তরাষ্ট্রে ওভাল্টিন প্রস্তুতকরণ ও বিক্রয় সত্ত্ব লাভ করে। ২০০২ সালে হিম্মেল গ্রুপ, নোভারটিসের কাছে সেই সত্ত্ব বিক্রয় করে দেয়। ২০০৭ সালে নেসলে নোভারটিসের চিকিৎসা পুষ্টি বিভাগ অধিগ্রহণ করে যার মাধ্যমে তারা ওভালটিনের সকল সত্ত্ব লাভ করে। | Ovaltine (Ovomaltine) is a brand of milk flavoring product made with malt extract (except in the blue packaging in the United States), sugar (except in Switzerland), and whey. Some flavors also have cocoa. Ovaltine, a registered trademark of Associated British Foods, is made by Wander AG, a subsidiary of Twinings which acquired the brand from Novartis in 2002, except in the United States where Nestlé acquired the rights separately from Novartis later on.
+তানিকারক রাষ্ট্রসমূহ (প্রধানত আমেরিকা) এসব প্ল্যান্টেশনে কাঁচামাল উৎপাদন করে তা বিভিন্ন দেশে রপ্তানি করত, ঐসকল দেশ আবার এই কাঁচামাল দ্বারা উৎপন্ন পণ্য প্ল্যান্টেশন-ভিত্তিক রাষ্ট্রসমূহের নিকট বিক্রয় করত। প্ল্যান্টেশন-ভিত্তিক অর্থনীতিসমূহের প্রধান প্রধান উৎপাদিত দ্রব্যসমূহ ছিল তামাক, তুলা, ইক্ষু ও রাবার। | A plantation economy is an economy based on agricultural mass production, usually of a few commodity crops, grown on large farms worked by laborers or slaves. The properties are called plantations. Plantation economies rely on the export of cash crops as a source of income. Prominent crops included cotton, rubber, sugar cane, tobacco, figs, rice, kapok, sisal, and species in the genus Indigofera, used to produce indigo dye.
 
-### test_query253 · negative_test_query253_00004 · PARTIAL
+### test_query1279 · negative_test_query1279_00005 · PARTIAL
 
-Windows 188310 / 434424 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 2916 passage 1
+Windows 200604 / 1498652 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5971 passage 2
 
-2002 Novartis transfer and Nestlé&#x27;s US exception
+Both connect growing commodity demand and plantation exports with expansion of slavery, while training adds Charleston and triangle trade.
 
 Evaluation | Training
 ---|---
-২০০২ সালের অক্টোবর মাসে, অ্যাসোসিয়েটেড ব্রিটিশ ফুডস ওভাল্টিন প্রস্তুতকারী প্রতিষ্ঠান নোভারটিসের খাদ্য ও পানীয় বিভাগ অধিগ্রহণ করে। এবিএফ বর্তমানে সুইজারল্যান্ড, চীন, থাইল্যান্ড এবং অস্ট্রেলিয়ায় ওভালটিন উৎপাদন করে। কানাডায়, গ্রেস ফুডস ওভালটিন বিস্কুট এবং গুঁড়ো পানীয় আকারে উৎপাদন করে। মার্কিন যুক্তরাষ্ট্রে নেসলে ওভালটিন প্রস্তুত করে থাকে। | Ovaltine (Ovomaltine) is a brand of milk flavoring product made with malt extract (except in the blue packaging in the United States), sugar (except in Switzerland), and whey. Some flavors also have cocoa. Ovaltine, a registered trademark of Associated British Foods, is made by Wander AG, a subsidiary of Twinings which acquired the brand from Novartis in 2002, except in the United States where Nestlé acquired the rights separately from Novartis later on.
+বিভিন্ন প্রকার শস্যের উৎপাদন ও বাণিজ্যের প্রসারের ফলশ্রুতিতে দাসপ্রথার বিস্তার ঘটে থাকে, বিশেষ করে বাণিজ্যিক শস্যক্ষেত্র বা প্ল্যান্টেশন (plantation)-ভিত্তিক অর্থনীতির উত্থান ক্রীতদাস প্রথার বিস্তারে গুরুত্বপূর্ণ ভূমিকা রাখে। আদি বিশ্বায়নের যুগে নিত্যপণ্যের বাণিজ্য বৃদ্ধির একটি প্রধান কারণ ছিল এসকল বাণিজ্যিক শস্যক্ষেত্র বা প্ল্যান্টেশন। রপ্তানিকারক রাষ্ট্রসমূহ (প্রধানত আমেরিকা) এসব প্ল্যান্টেশনে কাঁচামাল | Since the demand for all of these products continued to grow, farmers found themselves with a little extra money around. Thus, slave importing began to grow until Charleston was a leading importer in slaves. These slaves led to increased production, increased profit, and a decrease of payment for workers. All of this moneymaking allowed farmers to buy more slaves to continue the cycle. Slaves brought their African knowledge which aided the development of rice and indigo growing. The diversifying of agriculture was key to avoid economic slumps that could have resulted from the fluctuating tobacco prices. The slaves also completed the trading process known as Triangle trade. The south and Chesapeake&#x27;s point of the triangle involved the import of slaves from Africa, and the exporting of tobacco and other goods to England.
 
-### test_query254 · negative_test_query254_00005 · PARTIAL
+### test_query1280 · negative_test_query1280_00004 · PARTIAL
 
-Windows 188324 / 839568 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 1075 passage 16
+Windows 200617 / 822450 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 4085 passage 7
 
-Elering headquartered in Tallinn, national electricity operator
+Both describe the Boston Massacre date and its publicity furthering rebellion, while training describes the shooting itself.
 
 Evaluation | Training
 ---|---
-এস্টি এনার্জিয়া, শক্তি সংস্থার একটি বৃহত তেলের শেল এর সদর দফতর তালিনে রয়েছে। এই শহরটিতে সদর দফতরও রয়েছে: এলারিং, এটি একটি জাতীয় বৈদ্যুতিক বিদ্যুৎ সঞ্চালন ব্যবস্থা অপারেটর এবং ইএনটিএসও-ই এর সদস্য, এস্তোনীয় প্রাকৃতিক গ্যাস সংস্থা এস্টি গাস এবং এনার্জি হোল্ডিং সংস্থা আলেক্সেলা এনার্জিয়া, আলেক্সেলা গ্রুপের অংশ। বিশ্বের বৈদ্যুতিক শক্তির বৃহত্তম বাজার নর্ড পুল স্পট তালিনে স্থানীয় অফিস প্রতিষ্ঠা করেছে। | Elering AS (former name: OÜ Põhivõrk) is a national transmission system operator for electricity and natural gas with headquarters in Tallinn, Estonia. The managing director of Elering is Taavi Veskimägi.
+বর্তমান অনুষ্ঠানে প্রচারমূলক চিত্রের প্রাথমিক ব্যবহার ছিল ১৭৭০ সালের &quot; হত্যাকাণ্ড &quot;, যা আমেরিকান বিপ্লবের পক্ষে সমর্থন তৈরিতে নিযুক্ত হয়েছিল। বোস্টনের ভয়াবহ গণহত্যার একটি সংক্ষিপ্ত বিবরণ, যার শিরোনাম সহ একটি পত্রিকা ,১৭৭০ সালের মার্চ মাসে পঞ্চম দিনের সন্ধ্যায় সংঘটিত হয়েছিল, ২৯শে রেজিমেন্টের সৈন্যদের দ্বারা এখনও ১৭৭০ সালে বোস্টনে ছাপা হয়েছিল।হত্যাকাণ্ড শব্দটি ২০ শতকের প্রথমার্ধে সাংবাদিকতায় | The Boston Massacre, known as the Incident on King Street by the British, was an incident on March 5, 1770, in which British Army soldiers shot and killed people while under attack by a mob. The incident was heavily publicized by leading Patriots, such as Paul Revere and Samuel Adams, to encourage rebellion against the British authorities. British troops had been stationed in Boston, capital of the Province of Massachusetts Bay, since 1768 in order to protect and support crown - appointed colonial officials attempting to enforce unpopular Parliamentary legislation. Amid ongoing tense relations between the population and the soldiers, a mob formed around a British sentry, who was subjected to verbal abuse and harassment. He was eventually supported by eight additional soldiers, who were subjected to verbal threats and repeatedly hit by clubs, stones and snowballs. They fired into the crowd, without orders, instantly killing three people and wounding others. Two more people died later of wounds sustained in the incident.
 
-### test_query258 · negative_test_query258_00000 · PARTIAL
+### test_query1282 · negative_test_query1282_00000 · PARTIAL
 
-Windows 188361 / 731232 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 5022 passage 7
+Windows 200635 / 541075 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 12878 passage 3
 
-Three-city metro ranked third, 4.1 million in 2012
+Both cover water erosion and littoral drift, while evaluation adds information on wetlands.
 
 Evaluation | Training
 ---|---
-খোবার, দাম্মাম এবং দাহরান দাম্মাম মহানগর এলাকার অংশ, দাম্মাম সৌদি আরবের তৃতীয় বৃহত্তম মহানগর এলাকা ২০১২ সালে আনুমানিক জনসংখ্যা ছিল ৪,১০০,০০০। | Al-Khobar (also spelled &quot;Khobar&quot; or &quot;al-Khubar &quot;; Arabic: الخبر‎ ‎ ) is a large city located in the Eastern Province of the Kingdom of Saudi Arabia on the coast of the Persian Gulf. It is one of the largest cities in the Gulf Cooperation Council, with a population of 941,358 as of 2012. Al Khobar, Dammam, and Dhahran are part of the Dammam metropolitan area, the 3rd largest metropolitan area in Saudi Arabia with an estimated population of over 4,100,000 as of 2012. All three urban centers are served by the King Fahd International Airport which is the largest airport in the world, and King Abdul Aziz Port. Together, they are often known as &quot;The Triplet Cities&quot; by many natives and locals. Dammam, Dhahran and Al Khobar are less than 15 km apart and form one metropolitan area, the fifth largest in the kingdom and sixth in the Gulf Cooperation Council.
+জল থেকে বেলাভূমির সংলগ্নতার উপর নির্ভর করে তার চরিত্রগত বৈশিষ্ট্য। জলের ক্ষয়কার্য, ভূপ্রকৃতির বৈশিষ্ঠ্যগত কিছু পরিবর্তন ঘটিয়ে তৈরি হয় বালিয়াড়ি,বা খাঁড়ি। পাড় ধরে বেলাভূমির পরিবর্তন একটি প্রাকৃতিক সরণ, যাকে বেলাভূমির প্রবাহ বলা হয়। জৈবিকভাবে, জলের উপস্থিত উপলবদ্ধতার উপর নির্ভর করে সেখানকার উদ্ভিত ও প্রাণিজগত এবং বিশেষত সেখানকার জলাভূমির পরিমাণ। উপরন্তু, সেখানকার জলীয় বাষ্পীভবনের কারণে যে | acteristics to littoral regions. The erosive power of water results in particular types of landforms, such as sand dunes, and estuaries. The natural movement of the littoral along the coast is called the littoral drift. Biologically, the ready availability of water enables a greater variety of
 
-### test_query258 · negative_test_query258_00001 · PARTIAL
+### test_query1282 · negative_test_query1282_00000 · PARTIAL
 
-Windows 188362 / 731232 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 5022 passage 7
+Windows 200635 / 541072 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12878 passage 2
 
-Airport, port and Triplet Cities nickname
+Both discuss erosion, litteral drift, biodiversity and wetlands, while training adds terminology and boundaries.
 
 Evaluation | Training
 ---|---
-তিনটি শহর কিং ফাহাদ আন্তর্জাতিক বিমানবন্দর এবং কিং আব্দুল আজিজ নৌবন্দর দ্বারা পরিবেষ্টিত। তিনটি শহর একসঙ্গে হওয়ার কারণে এটি স্থানীয়দের কাছে &quot;ট্রিপলেট শহর&quot; হিসাবে পরিচিত। | Al-Khobar (also spelled &quot;Khobar&quot; or &quot;al-Khubar &quot;; Arabic: الخبر‎ ‎ ) is a large city located in the Eastern Province of the Kingdom of Saudi Arabia on the coast of the Persian Gulf. It is one of the largest cities in the Gulf Cooperation Council, with a population of 941,358 as of 2012. Al Khobar, Dammam, and Dhahran are part of the Dammam metropolitan area, the 3rd largest metropolitan area in Saudi Arabia with an estimated population of over 4,100,000 as of 2012. All three urban centers are served by the King Fahd International Airport which is the largest airport in the world, and King Abdul Aziz Port. Together, they are often known as &quot;The Triplet Cities&quot; by many natives and locals. Dammam, Dhahran and Al Khobar are less than 15 km apart and form one metropolitan area, the fifth largest in the kingdom and sixth in the Gulf Cooperation Council.
+জল থেকে বেলাভূমির সংলগ্নতার উপর নির্ভর করে তার চরিত্রগত বৈশিষ্ট্য। জলের ক্ষয়কার্য, ভূপ্রকৃতির বৈশিষ্ঠ্যগত কিছু পরিবর্তন ঘটিয়ে তৈরি হয় বালিয়াড়ি,বা খাঁড়ি। পাড় ধরে বেলাভূমির পরিবর্তন একটি প্রাকৃতিক সরণ, যাকে বেলাভূমির প্রবাহ বলা হয়। জৈবিকভাবে, জলের উপস্থিত উপলবদ্ধতার উপর নির্ভর করে সেখানকার উদ্ভিত ও প্রাণিজগত এবং বিশেষত সেখানকার জলাভূমির পরিমাণ। উপরন্তু, সেখানকার জলীয় বাষ্পীভবনের কারণে যে | water results in particular types of landforms, such as sand dunes, and estuaries. The natural movement of the littoral along the coast is called the littoral drift. Biologically, the ready availability of water enables a greater variety of plant and animal life, and particularly the formation of extensive wetlands. In addition, the additional local humidity due to evaporation usually creates a microclimate supporting unique types of organisms. The word &quot;littoral&quot; is used both as a noun and an adjective. It derives from the Latin noun litus, litoris, meaning &quot;shore&quot;. (The doubled &#x27;t&#x27; is a late medieval innovation and the word is sometimes seen in the more classical-looking spelling &#x27;litoral&#x27;.) In oceanography and marine biology In oceanography and marine biology, the idea of the littoral zone is extended roughly to the edge of the continental shelf. Starting from the shoreline, the littoral zone begins at the spray region just above the high tide mark. From here, it moves to the intertidal region between the high and low water marks, and then out as far as the edge of the
 
-### test_query258 · negative_test_query258_00002 · PARTIAL
+### test_query1282 · negative_test_query1282_00001 · PARTIAL
 
-Windows 188363 / 731232 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 5022 passage 7
+Windows 200637 / 541072 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12878 passage 2
 
-Combined metropolitan area&#x27;s Saudi and GCC rankings
+Both give the noun and adjective uses, Latin origin and doubled-t spelling, while training adds coastal science.
 
 Evaluation | Training
 ---|---
-দাম্মাম, দাহরান ও খোবার শহর তিনটি একে অপরের থেকে দূরত্বে অবস্থিত, যা একটি মহানগর এলাকা গঠন করে, এটি সৌদি আরবের পঞ্চম বৃহত্তম এবং উপসাগরীয় সহযোগিতা কাউন্সিলের ষষ্ঠ বৃহত্তম শহর। | Al-Khobar (also spelled &quot;Khobar&quot; or &quot;al-Khubar &quot;; Arabic: الخبر‎ ‎ ) is a large city located in the Eastern Province of the Kingdom of Saudi Arabia on the coast of the Persian Gulf. It is one of the largest cities in the Gulf Cooperation Council, with a population of 941,358 as of 2012. Al Khobar, Dammam, and Dhahran are part of the Dammam metropolitan area, the 3rd largest metropolitan area in Saudi Arabia with an estimated population of over 4,100,000 as of 2012. All three urban centers are served by the King Fahd International Airport which is the largest airport in the world, and King Abdul Aziz Port. Together, they are often known as &quot;The Triplet Cities&quot; by many natives and locals. Dammam, Dhahran and Al Khobar are less than 15 km apart and form one metropolitan area, the fifth largest in the kingdom and sixth in the Gulf Cooperation Council.
+লিটোরাস ( বেলাভূমি ) শব্দটি বিশেষ্য বা বিশেষণ, দু ভাবেই ব্যবহার হয়। শব্দটি লাতিন ভাষার বিশেষ্য শব্দ লিটাস, লিটোরিস, যার অর্থ &quot;তীরভূমি&quot; থেকে এসেছ। (দুটি টি এর ব্যবহার মধ্যযুগের শেষ ভাগের উদ্ভাবন এবং শব্দটিকে যখন অনেক সময় একটি টি দিয়ে লিটোরাল লেখা হয়, তা বেশি ধ্রুপদী হয়। ) | water results in particular types of landforms, such as sand dunes, and estuaries. The natural movement of the littoral along the coast is called the littoral drift. Biologically, the ready availability of water enables a greater variety of plant and animal life, and particularly the formation of extensive wetlands. In addition, the additional local humidity due to evaporation usually creates a microclimate supporting unique types of organisms. The word &quot;littoral&quot; is used both as a noun and an adjective. It derives from the Latin noun litus, litoris, meaning &quot;shore&quot;. (The doubled &#x27;t&#x27; is a late medieval innovation and the word is sometimes seen in the more classical-looking spelling &#x27;litoral&#x27;.) In oceanography and marine biology In oceanography and marine biology, the idea of the littoral zone is extended roughly to the edge of the continental shelf. Starting from the shoreline, the littoral zone begins at the spray region just above the high tide mark. From here, it moves to the intertidal region between the high and low water marks, and then out as far as the edge of the
 
-### test_query258 · negative_test_query258_00004 · DIFFERENT
+### test_query1282 · negative_test_query1282_00002 · PARTIAL
 
-Windows 188366 / 838398 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 269 passage 2
+Windows 200638 / 541073 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 12878 passage 2
 
-Generic Dammam trade lacks specific port details
+Both outline the three littoral subdivisions, while training adds the supralittoral synonyms and spring tide boundary.
 
 Evaluation | Training
 ---|---
-১৯৩০-এর দশকে তেল আবিষ্কারের মাধ্যমে এটি বাণিজ্যিক এবং শিল্প বন্দরে পরিণত হয়। বর্তমানে এটি দাম্মাম এর বৃহৎ বন্দর। এ বন্দরের মাধ্যমে সৌদি আরব পূর্ব প্রদেশের জন্য বেশিরভাগ বাণিজ্যিক আমদানি হয়। রাস তানুরা এবং সৌদি অ্যারামকো এ বন্দরের মাধ্যমে তেল রপ্তানি করে। ফলস্বরূপ, খোবার পারস্য উপসাগর উপকূল বরাবর একটি কর্ণচিহ্ন পার্ক, রেস্টুরেন্ট এবং সৈকতগুলো বিচরণের জন্য তার জলসীমাকে রূপান্তরিত ও বর্ধিত করেছে। | In many ways, the Dammam Area has evolved as the link between Saudi Arabia and the outside world, exporting the Kingdom&#x27;s products and importing its needs and thriving on the interaction between Saudi Arabia and other countries.
+সমুদ্রবিদ্যা ও সসামুদ্রিক জীববিজ্ঞান চর্চাতে, বেলাভূমির ধারণা প্রায় মহীসোপানের কিনারা পর্যন্ত বিস্তৃত। তটরেখা থেকে শুরু করে জোয়ারের সর্বোচ্চ সীমার, যেখানে ঢেউয়ের ঝাপটা লাগে, সেই সীমা পর্যন্ত স্থানকে বেলাভূমি বলা হয়। আবার, সামুদ্রিক জোয়ার ভাঁটার সর্বোচ্চ ও সর্বনিম্ন সীমা থেকে মহীসোপানের কিনারা পর্যন্ত এর বিস্তার। এই তিনটি উপ-অঞ্চলকে ক্রমানুসারে, সুপারেলিটোরাল, ইউলিটোরাল, ও সাবলিটোরাল অঞ্চল বলা হয়। | begins at the spray region just above the high tide mark. From here, it moves to the intertidal region between the high and low water marks, and then out as far as the edge of the continental shelf. These three subregions are called, in order, the supralittoral zone, the eulittoral zone and the sublittoral zone. Supralittoral zone The supralittoral zone (also called the splash, spray or supratidal zone) is the area above the spring high tide line that is regularly splash
 
-### test_query26 · negative_test_query26_00007 · DIFFERENT
+### test_query1282 · negative_test_query1282_00002 · PARTIAL
 
-Windows 185569 / 1382882 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 29983 passage 15
+Windows 200638 / 541076 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12878 passage 4
 
-Different Ranganatha temple shares dedication and Dravidian style
+Both place the sublittoral up to the shelf edge, while training details its properties and evaluation names all three bands.
 
 Evaluation | Training
 ---|---
-রঙ্গজি মন্দির - ১৮৫১ সালে নির্মিত রঙ্গজি মন্দির বিষ্ণুর অন্যতম রূপ রঙ্গনাথ বা রঙ্গজির প্রতি উৎসর্গিত। এই মন্দিরে বিষ্ণু অনন্তশায়ী ভঙ্গিমায় পূজিত হন। মন্দিরটি দ্রাবিড়ীয় স্থাপত্যশৈলীতে নির্মিত। এতে একটি ছয় তলা গোপুরম ও ৫০ ফুট উঁচু ধ্বজা স্তম্ভ রয়েছে। প্রতি বছর মার্চ-এপ্রিল মাসে মন্দিরে ব্রহ্মোৎসব উপলক্ষ্যে মন্দিরের উদ্যানে রথযাত্রা আয়োজিত হয়। | Sri Ranganathaswamy Temple is a Hindu temple dedicated to Ranganatha (a form of Vishnu), located in Srirangam, Tiruchirapalli, Tamil Nadu, India. Constructed in the Dravidian architectural style, the temple is glorified by Alvars in their Naalayira Divya Prabhandam and has the unique distinction of being the foremost among the 108 Divya Desams dedicated to the god Vishnu.
+সমুদ্রবিদ্যা ও সসামুদ্রিক জীববিজ্ঞান চর্চাতে, বেলাভূমির ধারণা প্রায় মহীসোপানের কিনারা পর্যন্ত বিস্তৃত। তটরেখা থেকে শুরু করে জোয়ারের সর্বোচ্চ সীমার, যেখানে ঢেউয়ের ঝাপটা লাগে, সেই সীমা পর্যন্ত স্থানকে বেলাভূমি বলা হয়। আবার, সামুদ্রিক জোয়ার ভাঁটার সর্বোচ্চ ও সর্বনিম্ন সীমা থেকে মহীসোপানের কিনারা পর্যন্ত এর বিস্তার। এই তিনটি উপ-অঞ্চলকে ক্রমানুসারে, সুপারেলিটোরাল, ইউলিটোরাল, ও সাবলিটোরাল অঞ্চল বলা হয়। | rocky shorelines usually show a narrow almost homogenous eulittoral strip, often marked by the presence of barnacles. Exposed sites show a wider extension and are often divided into further zones. For more on this, see intertidal ecology. Sublittoral zone The sublittoral zone starts immediately below the eulittoral zone. This zone is permanently covered with seawater and is approximately equivalent to the neritic zone. In physical oceanography, the sublittoral zone refers to coastal regions with significant tidal flows and energy dissipation, including non-linear flows, internal waves, river outflows and oceanic fronts. In practice, this typically extends to the edge of the continental shelf, with depths around 200 meters. In marine biology, the sublittoral refers to the areas where sunlight reaches the ocean floor, that is, where the water is never so deep as to take it out of the photic zone. This results in high primary production and makes the sublittoral zone the location of the majority of sea life. As in physical oceanography, this zone typically extends to the edge of
 
-### test_query262 · negative_test_query262_00006 · PARTIAL
+### test_query1282 · negative_test_query1282_00002 · PARTIAL
 
-Windows 188413 / 1357573 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 22170 passage 8
+Windows 200638 / 541078 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12878 passage 5
 
-Cartesian x, y and z unit vectors
+Both discuss supralittoral and intertidal boundaries, while training adds organisms and habitat characteristics.
 
 Evaluation | Training
 ---|---
-সামান্তরিক সূত্র বা ত্রিভুজ সূত্র ব্যবহার করে ভেক্টর যুক্ত করা হয়। সমকোণীয় ভূমিতে ভেক্টরের উপাংশ থাকে। i, j, এবং k এই একক ভেক্টরগুলি, প্রথা অনুযায়ী, যথাক্রমে x, y এবং z অক্ষ বরাবর থাকে। | n: fuerza, velocidad, aceleración y desplazamiento. Se pueden realizar las operaciones con los vectores, las más frecuentes son: suma, resta, producto por un escalar, etc. - Los vectores se representan por flechas. El sistema de referencia que normalmente se usa es el “Sistema de coordenadas cartesianas“, para representar los vectores en el plano cartesiano usamos tres vectores unitarios con dimesión 1, son perpendiculares entre sí y representan cada eje del sistema de referencia. - Al eje de las “x” se le representa con el vector unitario i. - Al eje de las “y” se le representa con el vector unitario j. - Al eje de las “z” se le representa con el vector unitario k.
+সমুদ্রবিদ্যা ও সসামুদ্রিক জীববিজ্ঞান চর্চাতে, বেলাভূমির ধারণা প্রায় মহীসোপানের কিনারা পর্যন্ত বিস্তৃত। তটরেখা থেকে শুরু করে জোয়ারের সর্বোচ্চ সীমার, যেখানে ঢেউয়ের ঝাপটা লাগে, সেই সীমা পর্যন্ত স্থানকে বেলাভূমি বলা হয়। আবার, সামুদ্রিক জোয়ার ভাঁটার সর্বোচ্চ ও সর্বনিম্ন সীমা থেকে মহীসোপানের কিনারা পর্যন্ত এর বিস্তার। এই তিনটি উপ-অঞ্চলকে ক্রমানুসারে, সুপারেলিটোরাল, ইউলিটোরাল, ও সাবলিটোরাল অঞ্চল বলা হয়। | toral zone and the sublittoral zone. Supralittoral zone The supralittoral zone (also called the splash, spray or supratidal zone) is the area above the spring high tide line that is regularly splashed, but not submerged by ocean water. Seawater penetrates these elevated areas only during storms with high tides. Organisms here must cope also with exposure to fresh water from rain, cold, heat and predation by land animals and seabirds. At the top of this area, patches of dark lichens can appear as crusts on rocks. Some types of periwinkles, Neritidae and detritus feeding Isopoda commonly inhabit the lower supralittoral. Eulittoral zone The eulittoral zone (also called the midlittoral or mediolittoral zone) is the intertidal zone also known as the foreshore. It extends from the spring high tide line, which is rarely inundated, to the spring low tide line, which is rarely not inundated. The wave action and turbulence of recurring tides shapes and reforms cliffs, gaps, and caves, offering a huge range of habitats for sedentary organisms. Protected rocky shorelines usually show a
 
-### test_query262 · negative_test_query262_00007 · PARTIAL
+### test_query1282 · negative_test_query1282_00002 · PARTIAL
 
-Windows 188414 / 1357572 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 22170 passage 8
+Windows 200638 / 541074 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12878 passage 3
 
-Force vector with magnitude, direction and origin
+Both describe upper, intertidal and submerged coastal extents, while training discusses alternative disciplinary contexts and evaluation names subdivisions.
 
 Evaluation | Training
 ---|---
-বল হল একটি বস্তুর ওপর অন্য বস্তুর ক্রিয়া। বল প্রয়োগ করার অর্থ হল ঠেলা অথবা টানা, এবং এটি কোনও বস্তুকে তার ক্রিয়ার দিকে চালিত করে। একটি বলের ক্রিয়াটি তার মানের দ্বারা, ক্রিয়ার দিকের দ্বারা এবং কোন বিন্দুতে এটি প্রয়োগ হয়েছে তার দ্বারা চিহ্নিত করা হয়। সুতরাং, বল একটি ভেক্টর রাশি, কারণ এর প্রভাবটি দিকের পাশাপাশি ক্রিয়ার পরিমাণের উপরও নির্ভর করে। | El concepto de vectores incluye varias cosas, vector es un término que se deriva del vocablo latino y significa “que conduce”. En la física un vector es una cantidad que tiene magnitud, dirección y sentido. Magnitud: Es la longitud del vector, para conocerla se necesita saber el origen y el extremo del vector, para poder medir desde donde empieza hasta donde termina. La magnitud es un número. Dirección: Es la orientación en el espacio de la recta. La dirección está dada por un ángulo. Sentido: Se indica con una flecha, indica hacia que lado se dirige el vector. El sentido está dado por un signo (+ ó -). Origen: Es el punto exacto sobre el que actúa el vector. Concepto de vectores Un vector se utiliza para representar una magnitud física que tiene dirección y sentido, su expresión geométrica es un segmento de recta con punta de flecha. Algunos ejemplos de magnitudes vectoriales son: fuerza, velocidad, aceleración y desplazamiento. Se pueden realizar las operaciones con los vectores, las más frecuentes son: suma, resta, producto por un escalar, etc. - Los
+সমুদ্রবিদ্যা ও সসামুদ্রিক জীববিজ্ঞান চর্চাতে, বেলাভূমির ধারণা প্রায় মহীসোপানের কিনারা পর্যন্ত বিস্তৃত। তটরেখা থেকে শুরু করে জোয়ারের সর্বোচ্চ সীমার, যেখানে ঢেউয়ের ঝাপটা লাগে, সেই সীমা পর্যন্ত স্থানকে বেলাভূমি বলা হয়। আবার, সামুদ্রিক জোয়ার ভাঁটার সর্বোচ্চ ও সর্বনিম্ন সীমা থেকে মহীসোপানের কিনারা পর্যন্ত এর বিস্তার। এই তিনটি উপ-অঞ্চলকে ক্রমানুসারে, সুপারেলিটোরাল, ইউলিটোরাল, ও সাবলিটোরাল অঞ্চল বলা হয়। | The littoral zone is the part of a sea, lake or river that is close to the shore. In coastal environments the littoral zone extends from the high water mark, which is rarely inundated, to shoreline areas that are permanently submerged. It always includes this intertidal zone and is often used to mean the same as the intertidal zone. However, the meaning of &quot;littoral zone&quot; can extend well beyond the intertidal zone. There is no single definition. What is regarded as the full extent of the littoral zone, and the way the littoral zone is divided into subregions, varies in different contexts (lakes and rivers have their own definitions). The use of the term also varies from one part of the world to another, and between different disciplines. For example, military commanders speak of the littoral in ways that are quite different from marine biologists. The adjacency of water gives a number of distinctive characteristics to littoral regions. The erosive power of water results in particular types of landforms, such as sand dunes, and estuaries. The natural movement of the littoral along
 
-### test_query262 · negative_test_query262_00007 · PARTIAL
+### test_query1282 · negative_test_query1282_00003 · PARTIAL
 
-Windows 188414 / 1362842 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 23840 passage 15
+Windows 200639 / 541073 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12878 passage 2
 
-Force between objects as push or pull
+Both define the supralittoral above the spring tide and give synonyms, while evaluation adds stresses and training describes adjacent bands.
 
 Evaluation | Training
 ---|---
-বল হল একটি বস্তুর ওপর অন্য বস্তুর ক্রিয়া। বল প্রয়োগ করার অর্থ হল ঠেলা অথবা টানা, এবং এটি কোনও বস্তুকে তার ক্রিয়ার দিকে চালিত করে। একটি বলের ক্রিয়াটি তার মানের দ্বারা, ক্রিয়ার দিকের দ্বারা এবং কোন বিন্দুতে এটি প্রয়োগ হয়েছে তার দ্বারা চিহ্নিত করা হয়। সুতরাং, বল একটি ভেক্টর রাশি, কারণ এর প্রভাবটি দিকের পাশাপাশি ক্রিয়ার পরিমাণের উপরও নির্ভর করে। | erna, e força resultante significam? Uma força é a ação exercida por um objeto sobre outro objeto, empurrando ou puxando-o por exemplo. As unidades de força são o Newton ou simplesmente . Uma força externa é uma força com origem exterior a um objeto, em vez de uma força interna do objeto. Por exemplo, a força da gravidade que a Terra exerce na Lua é uma força externa à Lua. No entanto, a força da gravidade que o núcleo interno da lua exerce na crosta externa da Lua é uma força interna da Lua. As forças internas de um objeto não são capazes de causar variações no movimento global do objeto.
+সুপ্রালিটোরাল অঞ্চল (যাকে স্প্ল্যাশ, স্প্রে বা সর্ব্বোচ্চ জোয়ার অঞ্চল বলা হয়) হল, জোয়ারের সময় ঢেউয়ের উচ্ছাস যতদূর পর্যন্ত ওঠে এবং কখনই সমুদ্রের জলে নিমজ্জিত থাকে না, সেই অঞ্চল। সমুদ্রের জল শুধুমাত্র ঝড় বা জোয়ারের সময়েই এই অঞ্চলে ঢুকে যায়। এই অঞ্চলের বসবাসকারী প্রাণীরা বৃষ্টি থেকে আসা মিষ্টি জল, শীত, গরম, শুষ্কতা, বা স্থলজ জন্তু জানোয়ার বা সামুদ্রিক পাখিদের শিকারের পরিস্থিতির সঙ্গে মানিয়ে চলতে অভ্যস্ত | begins at the spray region just above the high tide mark. From here, it moves to the intertidal region between the high and low water marks, and then out as far as the edge of the continental shelf. These three subregions are called, in order, the supralittoral zone, the eulittoral zone and the sublittoral zone. Supralittoral zone The supralittoral zone (also called the splash, spray or supratidal zone) is the area above the spring high tide line that is regularly splash
 
-### test_query262 · negative_test_query262_00007 · PARTIAL
+### test_query1282 · negative_test_query1282_00004 · PARTIAL
 
-Windows 188414 / 1362841 · Qwen rank 5 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 23840 passage 15
+Windows 200641 / 541076 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12878 passage 4
 
-Force is one object pushing another or pulling
+Both identify the sublittoral as submerged below the eulittoral and approximately neritic, while training adds ecological and physical details.
 
 Evaluation | Training
 ---|---
-বল হল একটি বস্তুর ওপর অন্য বস্তুর ক্রিয়া। বল প্রয়োগ করার অর্থ হল ঠেলা অথবা টানা, এবং এটি কোনও বস্তুকে তার ক্রিয়ার দিকে চালিত করে। একটি বলের ক্রিয়াটি তার মানের দ্বারা, ক্রিয়ার দিকের দ্বারা এবং কোন বিন্দুতে এটি প্রয়োগ হয়েছে তার দ্বারা চিহ্নিত করা হয়। সুতরাং, বল একটি ভেক্টর রাশি, কারণ এর প্রভাবটি দিকের পাশাপাশি ক্রিয়ার পরিমাণের উপরও নির্ভর করে। | Primeira lei de Newton: Um objeto em repouso permanece em repouso, ou se em movimento, permanece em movimento com uma velocidade constante a menos que seja sujeito a uma força resultante externa. Tem em consideração o uso repetido do verbo permanece. Podemos pensar nesta lei como sendo uma lei que preserva o estatuto do movimento. A primeira lei do movimento diz que tem de haver uma causa—que é uma força resultante externa—para que exista alguma mudança na velocidade, seja na magnitude ou na direção. Um objeto a deslizar numa mesa ou no chão abranda devido à resultante das forças de atrito a que está sujeito. Mas numa mesa de ar de hóquei, onde o ar impede que o disco toque na tabela, o disco de hóquei continua a mover-se com uma velocidade aproximadamente constante até que seja sujeito a uma força—tal como acontece quando bate nas laterais da mesa. O que é que força, força externa, e força resultante significam? Uma força é a ação exercida por um objeto sobre outro objeto, empurrando ou puxando-o por exemplo. As unidades de força são o Newton ou
+সাবলিটোরাল অঞ্চল ইউলিটোরাল অঞ্চলের ঠিক নীচ থেকেই শুরু হয়। এই অংশটি স্থায়ীভাবে সমুদ্রে নিমজ্জিত এবং অংশটিকে নেরিটিক জোন বা সমুদ্রের স্নায়ু অঞ্চলও বলা যায়। | rocky shorelines usually show a narrow almost homogenous eulittoral strip, often marked by the presence of barnacles. Exposed sites show a wider extension and are often divided into further zones. For more on this, see intertidal ecology. Sublittoral zone The sublittoral zone starts immediately below the eulittoral zone. This zone is permanently covered with seawater and is approximately equivalent to the neritic zone. In physical oceanography, the sublittoral zone refers to coastal regions with significant tidal flows and energy dissipation, including non-linear flows, internal waves, river outflows and oceanic fronts. In practice, this typically extends to the edge of the continental shelf, with depths around 200 meters. In marine biology, the sublittoral refers to the areas where sunlight reaches the ocean floor, that is, where the water is never so deep as to take it out of the photic zone. This results in high primary production and makes the sublittoral zone the location of the majority of sea life. As in physical oceanography, this zone typically extends to the edge of
 
-### test_query263 · negative_test_query263_00000 · PARTIAL
+### test_query1282 · negative_test_query1282_00005 · PARTIAL
 
-Windows 188415 / 1339167 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 17246 passage 1
+Windows 200642 / 541077 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12878 passage 4
 
-Largest Russian republic in Arctic Far East
+Both place the sublittoral out to the shelf edge, while describing different physical or biological details.
 
 Evaluation | Training
 ---|---
-সাখা (ইয়াকুতিয়া বা ইয়াকুটিয়া নামেও পরিচিত) হলো রাশিয়ার বৃহত্তম প্রজাতন্ত্র, যা রাশিয়ার দূরপ্রাচ্যে উত্তর মহাসাগর বরাবর অবস্থিত। | Sakha, officially the Republic of Sakha (Yakutia), is the largest republic of Russia, located in the Russian Far East, along the Arctic Ocean, with a population of one million. Sakha comprises half of the area of its governing Far Eastern Federal District, and is the world&#x27;s largest country subdivision, covering over 3,083,523 square kilometers (1,190,555 sq mi). Yakutsk, which is the world&#x27;s coldest major city, is its capital and largest city. The republic has a reputation for an extreme and severe climate, with the second lowest temperatures in the Northern Hemisphere being recorded in Verkhoyansk and Oymyakon (second only to Summit Camp, Greenland), and regular winter averages commonly dipping below in Yakutsk. The hypercontinental tendencies also result in warm summers for much of the republic.
+ভৌত সমুদ্রবিদ্যায়, সমুদ্রতটের যে অংশে উল্লেখযোগ্য জোয়ার ভাঁটা চলে ও অ-রৈখিক ধারা, আভ্যন্তরীণ ঢেউ, নদীর ধারা এসে মেশা, মহাসাগরীয় সম্মুখভাগ ইত্যাদি নানা শক্তির প্রকাশ হয়, সেই অংশকে সাবলিটোরাল অঞ্চল বলা হয়। বস্তুত, এই অঞ্চল সমুদ্রের অন্তত ২০০ মিটার গভীরে মহীসোপানের কিনারা পর্যন্ত বিস্তৃত। | results in high primary production and makes the sublittoral zone the location of the majority of sea life. As in physical oceanography, this zone typically extends to the edge of the continental shelf. The benthic zone in the sublittoral is much more stable than in the intertidal zone; temperature, water pressure, and the amount of sunlight remain fairly constant. Sublittoral corals do not have to deal with as much change as intertidal corals. Corals can live in both zones, but they
 
-### test_query263 · negative_test_query263_00004 · PARTIAL
+### test_query1282 · negative_test_query1282_00006 · PARTIAL
 
-Windows 188422 / 806829 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 379 passage 11
+Windows 200643 / 541076 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12878 passage 4
 
-Sakha also Yakut, a Turkic language
+Both discuss the photic seafloor, productivity and shelf-edge extent, while training adds tidal processes and adjacent zones.
 
 Evaluation | Training
 ---|---
-সরকারি ভাষা হল রুশ এবং সাখা উভয়ই, যা সাখা ভাষা ইয়াকুত নামেও পরিচিত, যা প্রায় ৪০% জনসংখ্যার দ্বারা কথিত ভাষা। সাখা ভাষা তুর্কি ভাষা পরিবারের সদস্য। | Yakut, also known as Sakha, Saqa or Saxa, is a Turkic language with around 450,000 native speakers spoken in the Sakha Republic in the Russian Federation by the Yakuts.
+সামুদ্রিক জীববিদ্যা অনুসারে, যেখানে সমুদ্রতলে আলো পৌঁছায়, অর্থাৎ যেখানে জলের গভীরতা এমন নয় যা সূর্যালোক আওতার বাইরে, সেই অঞ্চলকেই সাবলিটোরাল অঞ্চল বলে। সূর্যালোক পৌঁছানোর ফলে এখানে সহজেই নানা জৈবিক যৌগ তৈরী হয় এবং সাবলিটোরাল অঞ্চলটি বেশিরভাগ সামুদ্রিক প্রাণীর আবাসস্থল হয়ে ওঠে। ভৌত সমুদ্রবিদ্যা অনুসারে, এই অঞ্চলটি মহীসোপানের কিনারা পর্যন্ত বিস্তৃত। সাবলিটোরাল অঞ্চলের বেন্থিক অংশ, আন্তঃ-জোয়ারভাঁটা | rocky shorelines usually show a narrow almost homogenous eulittoral strip, often marked by the presence of barnacles. Exposed sites show a wider extension and are often divided into further zones. For more on this, see intertidal ecology. Sublittoral zone The sublittoral zone starts immediately below the eulittoral zone. This zone is permanently covered with seawater and is approximately equivalent to the neritic zone. In physical oceanography, the sublittoral zone refers to coastal regions with significant tidal flows and energy dissipation, including non-linear flows, internal waves, river outflows and oceanic fronts. In practice, this typically extends to the edge of the continental shelf, with depths around 200 meters. In marine biology, the sublittoral refers to the areas where sunlight reaches the ocean floor, that is, where the water is never so deep as to take it out of the photic zone. This results in high primary production and makes the sublittoral zone the location of the majority of sea life. As in physical oceanography, this zone typically extends to the edge of
 
-### test_query266 · negative_test_query266_00001 · PARTIAL
+### test_query1282 · negative_test_query1282_00006 · PARTIAL
 
-Windows 188447 / 1233729 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 7828 passage 2
+Windows 200644 / 541077 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 12878 passage 4
 
-Dictator Sulla arranges Pompey&#x27;s marriage to pregnant Aemilia
+Both describe sublittoral stability and coral conditions, while training adds high primary production and abundance of sea life.
 
 Evaluation | Training
 ---|---
-সাল্লা ও তার মিত্ররা মারিয়ানাদের রোম ও ইতালি থেকে বিতাড়িত করেন: রোমের প্রধান ডিক্টেটর হিসেবে সাল্লা অভিষিক্ত হন ও তিনি যুবক পাম্পের আত্মবিশ্বাসে খুশি হন। তিনি পাম্পেকে তার সেনাপতি হিসেবে নিয়োগ করেন ও তার পালিত কন্যা এমিলিয়া কাউড়াকে বিবাহের প্রস্তাব দেন। কাউড়া তখন বিবাহিত, গর্ভবতী ছিলেন ও তার স্বামীকে তালাক দিয়েছিলেন। পম্পে তার প্রথম স্ত্রী অ্যান্টিসটিয়াকে তালাক দেন ও কাউড়াকে বিয়ে করেন। যদিও | Aemilia Scaura( ca 100 BC – 82 BC) was the daughter of Marcus Aemilius Scaurus, a patrician, and his second wife Caecilia Metella Dalmatica. By the time of her birth, Scaurus was around 70 and, as&quot; princeps senatus&quot;, the speaker of the Senate, was one of the most important politicians of Rome. After her father&#x27;s death, Caecilia Metella married Lucius Cornelius Sulla. Aemilia was married to Manius Acilius Glabrio, and she was pregnant. Plutarch wrote that when Sulla was appointed dictator&quot; he admired Pompey for his high qualities and thought him a great help in his administration of affairs, he was anxious to attach him to himself by some sort of a marriage alliance. His wife Metella shared his wishes, and together they persuaded Pompey to divorce Antistia and marry Aemilia.&quot; The marriage was tragic,&quot; the young woman died in childbirth at the house of Pompey.&quot; Plutarch commented that&quot; This marriage was therefore characteristic of a tyranny, and befitted the needs of Sulla rather than the nature and habits of Pompey ...&quot; The Via Aemilia Scaura is a Roman road built by Marcus
+র্যন্ত বিস্তৃত। সাবলিটোরাল অঞ্চলের বেন্থিক অংশ, আন্তঃ-জোয়ারভাঁটা অঞ্চলের থেকে বেশি স্থায়ী। এখানে তাপমাত্রা, জলের চাপ ও সূর্যালোকের পরিমাণ প্রায় স্থিতাবস্থায় থাকে। আন্তঃ-জোয়ারভাঁটা অঞ্চলের প্রবালের থেকে সাবলিটোরাল অঞ্চলের প্রবাল, অনেক কম নানা ভৌত পরিবর্তনের সম্মুখীন হয়। প্রবাল, এই দুই অঞ্চলেই হয়, তবে সাবলিটোরাল অঞ্চলে বেশি হয়। | results in high primary production and makes the sublittoral zone the location of the majority of sea life. As in physical oceanography, this zone typically extends to the edge of the continental shelf. The benthic zone in the sublittoral is much more stable than in the intertidal zone; temperature, water pressure, and the amount of sunlight remain fairly constant. Sublittoral corals do not have to deal with as much change as intertidal corals. Corals can live in both zones, but they
 
-### test_query268 · negative_test_query268_00002 · PARTIAL
+### test_query1282 · negative_test_query1282_00006 · PARTIAL
 
-Windows 188473 / 479916 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 948 passage 15
+Windows 200644 / 541068 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12878 passage 0
 
-Uruk priest-kings and mixed council of elders
+Both describe stable sublittoral conditions and greater coral prevalence, while training adds subdivisions and freshwater littoral zones.
 
 Evaluation | Training
 ---|---
-উরুক আমলে সুমেরীয় শহরগুলো খুব সম্ভব ধর্মতাত্ত্বিক ছিল এবং সম্ভবত , প্রবীণ বয়সী পুরুষ এবং নারী উভয়ের সমন্বয়ে গঠিত একটি পরিষদের সহযোগীতায় পুরোহিত-রাজা (এনসি) এর নেতৃত্বে দিতেন। | Sumerian cities during the Uruk period were probably theocratic and were most likely headed by a priest-king (ensi), assisted by a council of elders, including both men and women. It is quite possible that the later Sumerian pantheon was modeled upon this political structure. There was little evidence of organized warfare or professional soldiers during the Uruk period, and towns were generally unwalled. During this period Uruk became the most urbanized city in the world, surpassing for the first time 50,000 inhabitants.
+র্যন্ত বিস্তৃত। সাবলিটোরাল অঞ্চলের বেন্থিক অংশ, আন্তঃ-জোয়ারভাঁটা অঞ্চলের থেকে বেশি স্থায়ী। এখানে তাপমাত্রা, জলের চাপ ও সূর্যালোকের পরিমাণ প্রায় স্থিতাবস্থায় থাকে। আন্তঃ-জোয়ারভাঁটা অঞ্চলের প্রবালের থেকে সাবলিটোরাল অঞ্চলের প্রবাল, অনেক কম নানা ভৌত পরিবর্তনের সম্মুখীন হয়। প্রবাল, এই দুই অঞ্চলেই হয়, তবে সাবলিটোরাল অঞ্চলে বেশি হয়। | tidal zone; temperature, water pressure, and the amount of sunlight remain fairly constant. Sublittoral corals do not have to deal with as much change as intertidal corals. Corals can live in both zones, but they are more common in the sublittoral zone. Within the sublittoral, marine biologists also identify the following: &#42;The infralittoral zone is the algal dominated zone to maybe five metres below the low water mark. &#42;The circalittoral zone is the region beyond the infralittoral, that is, below the algal zone and dominated by sessile animals such as oysters. Shallower regions of the sublittoral zone, extending not far from the shore, are sometimes referred to as the subtidal zone. In freshwater ecosystems In freshwater situations, littoral zones occur on the edge of large lakes and rivers, often with extensive areas of wetland. Hence, they are sometimes referred to as fringing wetlands. Here, the effects of tides are minimal, so other definitions of &quot;littoral&quot; are used. For example, the Minnesota Department of Natural Resources defines littoral as that portion of the lake
 
-### test_query268 · negative_test_query268_00003 · PARTIAL
+### test_query1282 · negative_test_query1282_00007 · PARTIAL
 
-Windows 188474 / 557264 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13949 passage 2
+Windows 200645 / 541068 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12878 passage 0
 
-Divine pharaohs identified with Horus and Osiris
+Both define circalittoral and subtidal terms, while training adds infralittoral, coral and freshwater discussion.
 
 Evaluation | Training
 ---|---
-প্রাচীন মিশরীয় ফেরাউনদের ঐশ্বরিক মূর্তি হিসেবে দেখা হত এবং দেবতা হোরাসের সমতুল্য জ্ঞান করা হত এবং মৃত্যুর পরে দেবতা ওসিরিসের সমতুল্য মনে করা হতো। তবে তিনি মিশরীয় প্যানথিয়নের অন্যান্য দেবদেবীদের সমতুল্য বিবেচিত হতেন না। ফেরাউনকে দেবতা এবং সাধারণ মানুষের মাঝে মধ্যস্থতার দায়িত্ব পালন করতেন। | and this form may instead hark back to the earliest, limbless depictions of deities. Among the inanimate objects representing deities are disk-like emblems for the sun and the moon. Some objects associated with a specific god, like the shield and crossed bows representing Neith (R24) or the emblem of Min (R22), symbolized the cults of those deities in Predynastic times. In many of these cases, the nature of the original object is mysterious. Interactions with humans Relationship with the pharaoh In official writings, pharaohs are said to be divine, and they are constantly depicted in the company of the deities of the pantheon. Each pharaoh and his predecessors were considered the successors of the gods who had ruled Egypt in mythic prehistory. Living kings were equated with Horus and called the &quot;son&quot; of many deities, particularly Osiris and Ra; deceased kings were equated with these elder gods. Pharaohs had their own mortuary temples where rituals were performed for them during their lives and after their deaths. But few pharaohs were worshipped as gods long after their
+সারকালিটোরাল অঞ্চল যেটি ইনফ্রালিটোরাল অঞ্চলের পরে অবস্থান, ও শৈবাল অধ্যুষিত অঞ্চলের নীচে এবং তা, মাসেল এর মতো অ-চলনশীল জীব বা ঝিনুকের আবাসস্থল। সাবলিটোরাল অঞ্চলের অগভীর অংশকে উপ-জোয়ার অঞ্চলও বলা হয়। | tidal zone; temperature, water pressure, and the amount of sunlight remain fairly constant. Sublittoral corals do not have to deal with as much change as intertidal corals. Corals can live in both zones, but they are more common in the sublittoral zone. Within the sublittoral, marine biologists also identify the following: &#42;The infralittoral zone is the algal dominated zone to maybe five metres below the low water mark. &#42;The circalittoral zone is the region beyond the infralittoral, that is, below the algal zone and dominated by sessile animals such as oysters. Shallower regions of the sublittoral zone, extending not far from the shore, are sometimes referred to as the subtidal zone. In freshwater ecosystems In freshwater situations, littoral zones occur on the edge of large lakes and rivers, often with extensive areas of wetland. Hence, they are sometimes referred to as fringing wetlands. Here, the effects of tides are minimal, so other definitions of &quot;littoral&quot; are used. For example, the Minnesota Department of Natural Resources defines littoral as that portion of the lake
 
-### test_query268 · negative_test_query268_00003 · PARTIAL
+### test_query1283 · negative_test_query1283_00004 · PARTIAL
 
-Windows 188474 / 1588511 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 19647 passage 9
+Windows 200652 / 590178 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16226 passage 15
 
-Pharaoh embodies Horus alive, Osiris after death
+Both describe alkali tissue dissolution in a sealed chamber leaving bones, while applying different chemicals and animal or human contexts.
 
 Evaluation | Training
 ---|---
-প্রাচীন মিশরীয় ফেরাউনদের ঐশ্বরিক মূর্তি হিসেবে দেখা হত এবং দেবতা হোরাসের সমতুল্য জ্ঞান করা হত এবং মৃত্যুর পরে দেবতা ওসিরিসের সমতুল্য মনে করা হতো। তবে তিনি মিশরীয় প্যানথিয়নের অন্যান্য দেবদেবীদের সমতুল্য বিবেচিত হতেন না। ফেরাউনকে দেবতা এবং সাধারণ মানুষের মাঝে মধ্যস্থতার দায়িত্ব পালন করতেন। | The earliest recorded form of Horus is the tutelary deity of Nekhen in Upper Egypt, who is the first known national god, specifically related to the ruling pharaoh who in time came to be regarded as a manifestation of Horus in life and Osiris in death. The most commonly encountered family relationship describes Horus as the son of Isis and Osiris, and he plays a key role in the Osiris myth as Osiris&#x27;s heir and the rival to Set, the murderer and brother of Osiris. In another tradition, Hathor is regarded as his mother and sometimes as his wife.
+ক্ষারীয় হাইড্রোলাইসিস, যাকে রিসোমেশনও বলা হয়, প্রাকৃতিক কবরের আরেকটি পদ্ধতি। এটি মানুষের দেহাবশেষ দ্রবীভূত করতে পটাসিয়াম হাইড্রক্সাইডের সাথে মিশ্রিত উচ্চ তাপমাত্রার জল ব্যবহার করে। এই প্রক্রিয়া চলাকালীন, দেহটিকে একটি আবদ্ধ, স্টেইনলেস স্টিলের চেম্বারে রাখা হয়। চেম্বারটি রাসায়নিক এবং জলের দ্রবণে পূর্ণ হয় এবং তারপরে হালকাভাবে সঞ্চালিত হয়। ঘন্টা দুয়েক পরে, শরীর জীর্ণ হয়ে যায় এবং হাড়ই অবশিষ্ট | a pH &gt; 10.5 at the end of the stages. Tissue digestion In a similar fashion, sodium hydroxide is used to digest tissues, as in a process that was used with farm animals at one time. This process involved placing a carcass into a sealed chamber, then adding a mixture of sodium hydroxide and water (which breaks the chemical bonds that keep the flesh intact). This eventually turns the body into a liquid with coffee-like appearance, and the only solid that remains are bone hulls, which could be crushed between one&#x27;s fingertips. Sodium hydroxide is frequently used in the process of decomposing roadkill dumped in landfills by animal disposal contractors. Due to its low cost and availability, it has been used to dispose of corpses by criminals. Italian serial killer Leonarda Cianciulli used this chemical to turn dead bodies into soap. In Mexico, a man who worked for drug cartels admitted disposing of over 300 bodies with it. Sodium hydroxide is a dangerous chemical due to its ability to hydrolyze protein. If a dilute solution is spilled on the skin, burns may result if the area is
 
-### test_query268 · negative_test_query268_00004 · PARTIAL
+### test_query1284 · negative_test_query1284_00000 · PARTIAL
 
-Windows 188475 / 433191 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 2748 passage 0
+Windows 200662 / 424693 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 382 passage 5
 
-Ancient Israel governed by judges before monarchy
+Both link Armenia&#x27;s Apostolic Church and first state adoption to 301, while providing different origins and wider history.
 
 Evaluation | Training
 ---|---
-প্রথমদিকে ইসরায়েল ছিল ক্রিটর্কি (মোজেস বা নবী মূসা কর্তৃক প্রবর্তিত ব্যবস্থা), যেখানে রাজতন্ত্র প্রতিষ্ঠার আগে বিচারকরা শাসন করতেন। বিচারকদের ইয়াহ্‌ওয়েহ বা যেহোভার প্রতিনিধি মনে করা হতো। | Kritarchy is a system of rule by judges (Hebrew: שופטים‎ , &quot;shoftim&quot;) in the tribal confederacy of ancient Israel during the period of time described in the Book of Judges, following Joshua&#x27;s conquest of Canaan and prior to the united monarchy under Saul.
+রাষ্ট্রধর্ম মানব ইতিহাস জুড়ে প্রায় সব ধরনের সংস্কৃতিতে পরিচিত। প্রাগৈতিহাসিক যুগেও রাষ্ট্রধর্মের প্রচলন ছিল। ধর্মীয় উপাসনা এবং এর সাথে রাষ্ট্রের সম্পর্কের বিষয়টি প্রাচীন ল্যাটিন পণ্ডিত মার্কাস টেরেন্টিয়াস ভারোর দ্বারা প্রথম আলোচিত হয়েছিল। প্রথম রাষ্ট্রীয় পৃষ্ঠপোষকতায় নির্মিত খ্রিস্টান চার্চটি ছিল আর্মেনিয়ান অ্যাপোস্টলিক চার্চ, যা ৩০১ সিইতে প্রতিষ্ঠিত হয়েছিল। | Armenia was the first nation to adopt Christianity as a state religion, an event traditionally dated to AD 301.The predominant religion in Armenia is Christianity. The roots of the Armenian Church go back to the 1st century. According to tradition, the Armenian Church was founded by two of Jesus&#x27; twelve apostles – Thaddaeus and Bartholomew – who preached Christianity in Armenia between AD 40–60. Because of these two founding apostles, the official name of the Armenian Church is Armenian Apostolic Church.
 
-### test_query268 · negative_test_query268_00007 · PARTIAL
+### test_query1285 · negative_test_query1285_00000 · PARTIAL
 
-Windows 188478 / 389777 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 627 passage 11
+Windows 200671 / 552553 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13646 passage 0
 
-Dalai Lama unifies Gelug Tibet with Güshi Khan
+Both identify the capital and harbor, Derwent estuary and Mount Wellington, while training adds population and settlement facts.
 
 Evaluation | Training
 ---|---
-বৌদ্ধ তিব্বতে একীভূত ধর্মীয় শাসন শুরু হয়েছিল ১৬৩২ সালে, যখন পঞ্চম দালাই লামা গেকুগ স্কুলের প্রধান হিসেবে তাঁর অফিসের চারদিকে রাজনৈতিক শক্তি ও কেন্দ্র নিয়ন্ত্রণকে সুসংহত করার জন্য মঙ্গোল গুশরি খানের সামরিক শক্তির সঙ্গে জোটবদ্ধ হয়েছিলেন। এ প্রক্রিয়া সরকারের দ্বৈত ব্যবস্থা হিসেবে পরিচিত। ১৬৪২ এর আগে, বিশেষ কিছু মঠ এবং সন্ন্যাসীরা তিব্বত জুড়ে যথেষ্ট ক্ষমতা অর্জন করেছিল, তবে সম্পূর্ণ নিয়ন্ত্রণের নেয়ার | The 5th Dalai Lama is known for unifying the Tibetan heartland under the control of the Gelug school of Tibetan Buddhism, after defeating the rival Kagyu and Jonang sects and the secular ruler, the Tsangpa prince, in a prolonged civil war. His efforts were successful in part because of aid from Güshi Khan, the Oirat leader of the Khoshut Khanate. With Güshi Khan as a largely uninvolved overlord, the 5th Dalai Lama and his intimates established a civil administration which is referred to by historians as the Lhasa state. This Tibetan regime or government is also referred to as the Ganden Phodrang.
+হোবার্ট () অস্ট্রেলিয়ার তাসমানিয়া (Tasmania) অঙ্গরাজ্যের রাজধানী, বৃহত্তম শহর ও প্রধান বন্দর। এটি ট্যাসমেনিয়া দ্বীপের দক্ষিণ-পূর্ব কোণে ডারওয়েন্ট নদীর তিন কিলোমিটার প্রশস্ত মোহনার কাছে নদীটির পশ্চিম তীরে অবস্থিত। নদীমুখ থেকে এর দূরত্ব প্রায় ২০ কিলোমিটার। শহরটি তুষারাবৃত ওয়েলিংটন পর্বতের (Wellington) (উচ্চতা ১২৭০ মিটার) পূর্বপাশের ঢাল ও পাদদেশ ধরে অবস্থিত। নগরীর দক্ষিণে নেলসন পর্বতটি অবস্থিত। হোবার্ট | Hobart is the capital and most populous city of the Australian island state of Tasmania. Founded in 1803 as a penal colony, Hobart is Australia&#x27;s second oldest capital city after Sydney, New South Wales. The city is located in the state&#x27;s south-east on the estuary of the Derwent River, making it the most southern of Australia&#x27;s capital cities. Its harbour forms the second-deepest natural port in the world. In June 2013, the city had a greater area population of approximately 217,973. Its skyline is dominated by the 1271 m kunanyi/ Mount Wellington, and much of the city&#x27;s waterfront consists of reclaimed land. It is the financial and administrative heart of Tasmania, serving as the home port for both Australian and French Antarctic operations and acting as a major tourist hub, with over 1.192 million visitors in 2011/2012. The metropolitan area is often referred to as Greater Hobart, to differentiate it from the City of Hobart, one of the five local government areas that cover the city. History The first European settlement began in 1803 as a penal colony at Risdon Cove on
 
-### test_query269 · negative_test_query269_00000 · PARTIAL
+### test_query1285 · negative_test_query1285_00000 · PARTIAL
 
-Windows 188481 / 497494 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 7295 passage 8
+Windows 200672 / 552553 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13646 passage 0
 
-Propellant exhaust creates opposite reaction thrust
+Both describe Australia&#x27;s southernmost capital, second-oldest status and Greater Hobart, while training adds other details.
 
 Evaluation | Training
 ---|---
-রকেট এ রকেট ইঞ্জিনের অগ্রভাগের দহন কক্ষ থেকে নির্গত নিষ্কাশন গ্যাস এর ভরবেগের পরিবর্তন সময়-হারের সাথে ত্বরান্বিত হয়। এতে একই মাত্রায় বিপরীত দিকে ধাক্কা বল সৃষ্টি হয় এবং তাতেই রকেটের অগ্রগমন ঘটে। এটিই রকেটের নিষ্কাশন বেগ যা রকেটের ভরকে সময়-হারে বহিষ্কার করে বা গাণিতিক ভাষায়: | A rocket engine is a type of jet engine that uses only stored rocket propellant mass for forming its high-speed propulsive jet. Rocket engines are reaction engines, obtaining thrust in accordance with Newton&#x27;s third law. Most rocket engines are internal combustion engines, although non-combusting forms (such as cold gas thrusters) also exist. Vehicles propelled by rocket engines are commonly called rockets. Since they need no external material to form their jet, rocket engines can perform in a vacuum and thus can be used to propel spacecraft and ballistic missiles.
+ও পাদদেশ ধরে অবস্থিত। নগরীর দক্ষিণে নেলসন পর্বতটি অবস্থিত। হোবার্ট অস্ট্রেলিয়ার সবচেয়ে দক্ষিণের নগরী। এছাড়া এটি সিডনী নগরীর পরে দেশটির দ্বিতীয় প্রাচীনতম অঙ্গরাজ্য-পর্যায়ের রাজধানী। হোবার্ট মহানগর এলাকাটিকে “বৃহত্তর হোবার্ট” বলা হয়; মূল হোবার্ট নগরীটি এর পাঁচটি স্থানীয় প্রশাসনিক অঞ্চলের একটি গঠন করেছে। | Hobart is the capital and most populous city of the Australian island state of Tasmania. Founded in 1803 as a penal colony, Hobart is Australia&#x27;s second oldest capital city after Sydney, New South Wales. The city is located in the state&#x27;s south-east on the estuary of the Derwent River, making it the most southern of Australia&#x27;s capital cities. Its harbour forms the second-deepest natural port in the world. In June 2013, the city had a greater area population of approximately 217,973. Its skyline is dominated by the 1271 m kunanyi/ Mount Wellington, and much of the city&#x27;s waterfront consists of reclaimed land. It is the financial and administrative heart of Tasmania, serving as the home port for both Australian and French Antarctic operations and acting as a major tourist hub, with over 1.192 million visitors in 2011/2012. The metropolitan area is often referred to as Greater Hobart, to differentiate it from the City of Hobart, one of the five local government areas that cover the city. History The first European settlement began in 1803 as a penal colony at Risdon Cove on
 
-### test_query27 · negative_test_query27_00000 · PARTIAL
+### test_query1285 · negative_test_query1285_00000 · PARTIAL
 
-Windows 185570 / 497038 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 7233 passage 1
+Windows 200671 / 1250400 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 11863 passage 9
 
-Aryabhata encodes numbers using consonant-vowel Sanskrit syllables
+Both place Hobart&#x27;s port on the Derwent, while evaluation supplies dimensions and landmarks.
 
 Evaluation | Training
 ---|---
-আর্যভট্ট ধ্বনিসংক্রান্ত সংখ্যার স্বরলিপির একটি সিস্টেম তৈরি করেছিলেন যেখানে সংখ্যাগুলিকে ব্যঞ্জনবর্ণ-স্বরবর্ণের মনোসিলেবল দ্বারা উপস্থাপন করা হয়েছিল। পরবর্তী ভাষ্যকার যেমন ব্রহ্মগুপ্ত তার কাজকে গণিতা (&quot;গণিত&quot;), কালক্রিয়া (&quot;সময়ের গণনা&quot;) এবং গোলাপদা (&quot;গোলাকার জ্যোতির্বিদ্যা&quot;) এ ভাগ করেছেন । তাঁর বিশুদ্ধ গণিত আলোচনা করে যেমন বর্গ এবং ঘনমূলের নির্ণয় , জ্যামিতিক পরিসংখ্যানগুলি তাদের বৈশিষ্ট্য এবং পরিমাপ সহ , | The Āryabhaṭa numeration is a system of numerals based on Sanskrit phonemes. It was introduced in the early 6th century in India by Āryabhaṭa, in the first chapter titled &quot;Gītika Padam&quot; of his &quot;Aryabhatiya&quot;. It attributes a numerical value to each syllable of the form consonant+vowel possible in Sanskrit phonology, from &quot;ka &quot; = 1 up to &quot;hau &quot; = 10.
+হোবার্ট () অস্ট্রেলিয়ার তাসমানিয়া (Tasmania) অঙ্গরাজ্যের রাজধানী, বৃহত্তম শহর ও প্রধান বন্দর। এটি ট্যাসমেনিয়া দ্বীপের দক্ষিণ-পূর্ব কোণে ডারওয়েন্ট নদীর তিন কিলোমিটার প্রশস্ত মোহনার কাছে নদীটির পশ্চিম তীরে অবস্থিত। নদীমুখ থেকে এর দূরত্ব প্রায় ২০ কিলোমিটার। শহরটি তুষারাবৃত ওয়েলিংটন পর্বতের (Wellington) (উচ্চতা ১২৭০ মিটার) পূর্বপাশের ঢাল ও পাদদেশ ধরে অবস্থিত। নগরীর দক্ষিণে নেলসন পর্বতটি অবস্থিত। হোবার্ট | The Port of Hobart is situated on the Derwent River, as the port of Hobart, Tasmania, Australia.
 
-### test_query27 · negative_test_query27_00003 · PARTIAL
+### test_query1285 · negative_test_query1285_00000 · PARTIAL
 
-Windows 185577 / 497037 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 7233 passage 0
+Windows 200672 / 764242 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9289 passage 9
 
-Aryabhata was early classical scholar with both named works
+Both identify Hobart as Australia&#x27;s second-oldest capital, while emphasizing distinct local geography and settlement facts.
 
 Evaluation | Training
 ---|---
-প্রাচীন ভারতীয় গণিতের ইতিহাসে আর্যভট্টের হাত ধরেই ক্লাসিকাল যুগ (কিংবা স্বর্ণযুগ) শুরু হয়। গণিত এবং জ্যোতির্বিদ্যা সংক্রান্ত আর্যভট্টের বিভিন্ন কাজ মূলত দুটি গ্রন্থে সংকলিত হয়েছে বলে জানা গেছে। এর মাঝে ‘আর্যভট্টীয়’ একটি, যেটি উদ্ধার করা গিয়েছে। এটি রচিত চার খণ্ডে, মোট ১১৮টি স্তোত্রে। অন্য যে কাজটি সম্পর্কে জানা যায় সেটি হল ‘আর্য-সিদ্ধান্ত’। আর্য-সিদ্ধান্তের কোন পাণ্ডুলিপি খুঁজে পাওয়া যায়নি, তবে | Aryabhata (IAST: Āryabhaṭa ) or Aryabhata I (476–550 CE) was the first of the major mathematician-astronomers from the classical age of Indian mathematics and Indian astronomy. His works include the &quot;Āryabhaṭīya&quot; (499 CE, when he was 23 years old) and the &quot;Arya-siddhanta&quot;.
+ও পাদদেশ ধরে অবস্থিত। নগরীর দক্ষিণে নেলসন পর্বতটি অবস্থিত। হোবার্ট অস্ট্রেলিয়ার সবচেয়ে দক্ষিণের নগরী। এছাড়া এটি সিডনী নগরীর পরে দেশটির দ্বিতীয় প্রাচীনতম অঙ্গরাজ্য-পর্যায়ের রাজধানী। হোবার্ট মহানগর এলাকাটিকে “বৃহত্তর হোবার্ট” বলা হয়; মূল হোবার্ট নগরীটি এর পাঁচটি স্থানীয় প্রশাসনিক অঞ্চলের একটি গঠন করেছে। | Hobart ( ) is the capital and most populous city of the Australian island state of Tasmania. With a population of approximately 225,000, it is the second least populated Australian capital city. Founded in 1804 as a penal colony, Hobart is Australia&#x27;s second oldest capital city after Sydney, New South Wales. The modern history of Hobart (formerly &quot;Hobart Town&quot;, or &quot;Hobarton&quot;) dates to its foundation as a British colony in 1804. Prior to British settlement, the area had been occupied for possibly as long as 35,000 years, by the semi-nomadic Mouheneener tribe, a sub-group of the Nuennone, or South-East tribe. The descendants of the indigenous Tasmanians now refer to themselves as &#x27;Palawa&#x27;.
 
-### test_query27 · negative_test_query27_00003 · PARTIAL
+### test_query1285 · negative_test_query1285_00000 · PARTIAL
 
-Windows 185577 / 1555901 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 14280 passage 10
+Windows 200671 / 552557 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13646 passage 2
 
-Aryabhatiya&#x27;s four sections in early classical astronomy
+Both locate Hobart on the Derwent and describe its port, while training adds historical and geological details.
 
 Evaluation | Training
 ---|---
-প্রাচীন ভারতীয় গণিতের ইতিহাসে আর্যভট্টের হাত ধরেই ক্লাসিকাল যুগ (কিংবা স্বর্ণযুগ) শুরু হয়। গণিত এবং জ্যোতির্বিদ্যা সংক্রান্ত আর্যভট্টের বিভিন্ন কাজ মূলত দুটি গ্রন্থে সংকলিত হয়েছে বলে জানা গেছে। এর মাঝে ‘আর্যভট্টীয়’ একটি, যেটি উদ্ধার করা গিয়েছে। এটি রচিত চার খণ্ডে, মোট ১১৮টি স্তোত্রে। অন্য যে কাজটি সম্পর্কে জানা যায় সেটি হল ‘আর্য-সিদ্ধান্ত’। আর্য-সিদ্ধান্তের কোন পাণ্ডুলিপি খুঁজে পাওয়া যায়নি, তবে | Indian astronomy flowered in the 5th–6th century, with Aryabhata, whose work, Aryabhatiya, represented the pinnacle of astronomical knowledge at the time. The Aryabhatiya is composed of four sections, covering topics such as units of time, methods for determining the positions of planets, the cause of day and night, and several other cosmological concepts. Later the Indian astronomy significantly influenced Muslim astronomy, Chinese astronomy, European astronomy, and others. Other astronomers of the classical era who further elaborated on Aryabhata&#x27;s work include Brahmagupta, Varahamihira and Lalla.
+হোবার্ট () অস্ট্রেলিয়ার তাসমানিয়া (Tasmania) অঙ্গরাজ্যের রাজধানী, বৃহত্তম শহর ও প্রধান বন্দর। এটি ট্যাসমেনিয়া দ্বীপের দক্ষিণ-পূর্ব কোণে ডারওয়েন্ট নদীর তিন কিলোমিটার প্রশস্ত মোহনার কাছে নদীটির পশ্চিম তীরে অবস্থিত। নদীমুখ থেকে এর দূরত্ব প্রায় ২০ কিলোমিটার। শহরটি তুষারাবৃত ওয়েলিংটন পর্বতের (Wellington) (উচ্চতা ১২৭০ মিটার) পূর্বপাশের ঢাল ও পাদদেশ ধরে অবস্থিত। নগরীর দক্ষিণে নেলসন পর্বতটি অবস্থিত। হোবার্ট | either built or building. Hobart Town, from the census of 1835, contained 13,826 inhabitants, and the whole of Tasmania 36,505. The Derwent River was one of Australia&#x27;s finest deepwater ports and was the centre of the Southern Ocean whaling and the sealing trade. The settlement rapidly grew into a major port, with allied industries such as shipbuilding. Hobart Town became a city on 21 August 1842, and was renamed Hobart from the beginning of 1881. Geography Topography Hobart is located on the estuary of the Derwent River in the state&#x27;s south-east. Geologically Hobart is built predominantly on Jurassic dolerite around the foothills interspersed with smaller areas of Triassic siltstone and Permian mudstone. Hobart extends along both sides of the Derwent River; on the western shore from the Derwent valley in the north through the flatter areas of Glenorchy which rests on older Triassic sediment and into the hilly areas of New Town, Lenah Valley. Both of these areas rest on the younger Jurassic dolerite deposits, before stretching into the lower areas such as the beaches of
 
-### test_query27 · negative_test_query27_00004 · PARTIAL
+### test_query1285 · negative_test_query1285_00000 · PARTIAL
 
-Windows 185579 / 497038 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 7233 passage 1
+Windows 200671 / 764242 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9289 passage 9
 
-Aryabhata&#x27;s numeral system uses consonant-vowel syllables
+Both report Tasmania&#x27;s capital and largest city, while evaluation gives physical geography and training gives settlement history.
 
 Evaluation | Training
 ---|---
-আর্যভট্টের কাজে দশমিক সংখ্যা পদ্ধতির পূর্ণ ব্যবহার পাওয়া যায়। আর্যভট্ট অবশ্য তার কাজে প্রচলিত ব্রাহ্মী লিপি ব্যবহার করেননি। পদবাচ্যের আকারে গ্রন্থ রচনা করায় সংখ্যা উপস্থাপনের একটি নিজস্ব পদ্ধতি তৈরি করেছিলেন তিনি। সেখানে সংখ্যাকে শব্দের আকারে উপস্থাপন করা হত। ব্যঞ্জনবর্ণগুলোকে তিনি ব্যবহার করতেন বিভিন্ন অঙ্ক হিসেবে আর স্বরবর্ণগুলোর সাহায্যে বুঝিয়ে দিতেন যে কোন অঙ্কটি কোন অবস্থানে রয়েছে। সে দিক | The Āryabhaṭa numeration is a system of numerals based on Sanskrit phonemes. It was introduced in the early 6th century in India by Āryabhaṭa, in the first chapter titled &quot;Gītika Padam&quot; of his &quot;Aryabhatiya&quot;. It attributes a numerical value to each syllable of the form consonant+vowel possible in Sanskrit phonology, from &quot;ka &quot; = 1 up to &quot;hau &quot; = 10.
+হোবার্ট () অস্ট্রেলিয়ার তাসমানিয়া (Tasmania) অঙ্গরাজ্যের রাজধানী, বৃহত্তম শহর ও প্রধান বন্দর। এটি ট্যাসমেনিয়া দ্বীপের দক্ষিণ-পূর্ব কোণে ডারওয়েন্ট নদীর তিন কিলোমিটার প্রশস্ত মোহনার কাছে নদীটির পশ্চিম তীরে অবস্থিত। নদীমুখ থেকে এর দূরত্ব প্রায় ২০ কিলোমিটার। শহরটি তুষারাবৃত ওয়েলিংটন পর্বতের (Wellington) (উচ্চতা ১২৭০ মিটার) পূর্বপাশের ঢাল ও পাদদেশ ধরে অবস্থিত। নগরীর দক্ষিণে নেলসন পর্বতটি অবস্থিত। হোবার্ট | Hobart ( ) is the capital and most populous city of the Australian island state of Tasmania. With a population of approximately 225,000, it is the second least populated Australian capital city. Founded in 1804 as a penal colony, Hobart is Australia&#x27;s second oldest capital city after Sydney, New South Wales. The modern history of Hobart (formerly &quot;Hobart Town&quot;, or &quot;Hobarton&quot;) dates to its foundation as a British colony in 1804. Prior to British settlement, the area had been occupied for possibly as long as 35,000 years, by the semi-nomadic Mouheneener tribe, a sub-group of the Nuennone, or South-East tribe. The descendants of the indigenous Tasmanians now refer to themselves as &#x27;Palawa&#x27;.
 
-### test_query271 · negative_test_query271_00003 · DIFFERENT
+### test_query1285 · negative_test_query1285_00002 · PARTIAL
 
-Windows 188507 / 1176843 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 9013 passage 6
+Windows 200676 / 418907 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2789 passage 7
 
-Generic ocular risk list without astigmatism attribution
+Both explain the Hobart name and refer to Risdon, while training describes starvation and settlement abandonment.
 
 Evaluation | Training
 ---|---
-বিষমদৃষ্টির প্রকৃত কারণটি স্পষ্ট নয়, তবে বংশীয় সংশ্লিষ্টতা আছে বলে মনে করা হয়। চোখে আঘাত বা চোখের অস্ত্রোপচারের কারণেও হতে পারে। একটি বিরল রোগ কেরাটোকোনাস থেকে বিষমদৃষ্টি হতে পারে যেখানে অচ্ছোদপটল বা কর্নিয়া পাতলা ও মোচাকৃতির হয়ে যায়। | e pressure - Family history - Heritage – African-American, Hispanic, Asian - Medical conditions such as diabetes mellitus, hypertension, poor circulation, sleep apnea - Past eye injuries - Thin central cornea - Farsightedness or nearsightedness - Pre-existing thinning of the optic nerve
+ত জেলাগুলিতে ফরাসি অনুপ্রবেশ ঠেকাতে একজন লেফটেন্যান্টকে পাঠান যার দায়িত্ব ছিল ডারওয়েন্ট নদীর তীরে রিজডন কোভ (Risdon Cove) এলাকাতে একটি বসতি স্থাপন করা। এই বসতিটির নাম দেওয়া হয়েছিল হোবার্ট টাউন (Hobart Town) বা হোবার্টন (Hobarton)। বাকিংহামশার.বাকিংহামশারের ৪র্থ আর্ল, যুক্তরাজ্যের যুদ্ধ ও উপনিবেশ বিষয়ক সচিব ও তদানীন্তন অস্ট্রেলীয় উপনিবেশগুলির সচিব লর্ড রবার্ট হোবার্টের (Robert Hobart) নামে শহরটির নামকরণ করা হয়। ১৮০৪ সালে পোর্ট | er settlement became known as Hobart Town or Hobarton, later shortened to Hobart, after the British Colonial Secretary of the time, Lord Hobart. The settlement at Risdon was later abandoned. Left on their own without further supplies, the Sullivans Cove settlement suffered severe food shortages and by 1806 its inhabitants were starving, with many resorting to scraping seaweed off rocks and scavenging washed-up whale blubber from the shore to survive. A smaller colony was established at Port Dalrymple
 
-### test_query271 · negative_test_query271_00004 · PARTIAL
+### test_query1285 · negative_test_query1285_00002 · PARTIAL
 
-Windows 188508 / 1428729 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 46181 passage 5
+Windows 200677 / 418907 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2789 passage 7
 
-Astigmatism glasses, contact lenses and surgery risks
+Both report abandonment of Risdon, settlement at Sullivans Cove and the city&#x27;s namesake, while adding different colonial circumstances.
 
 Evaluation | Training
 ---|---
-বিষমদৃষ্টি চশমা, কন্ট্যাক্ট লেন্স ব্যবহার ও রিফ্র‍্যাক্টিভ সার্জারি করে ভালো করা যায়। চশমা সবচেয়ে সহজ ও নিরাপদ, তবে কন্ট্যাক্ট বা স্পর্শ লেন্সের একটি সুবিধা হলো এটি চোখের সাথে সাথে ঘুরে এবং প্রশস্ততর দৃষ্টিক্ষেত্র প্রদান করে। শল্যচিকিৎসা করলে স্থায়ীভাবে চশমা বা লেন্স ব্যবহারের দরকার পড়ে না, তবে অন্যান্য শল্যচিকিৎসার মতো জটিলতার ঝুঁকি রয়েছে। | Zdecydowana większość ludzi boryka się dzisiaj z problemami wzroku różnego rodzaju, krótkowzrocznością, dalekowzrocznością, często jest to astygmatyzm czy daltonizm. Na szczęście dzisiaj medycyna zna doskonałe rozwiązania dla tych wszystkich problemów – począwszy od możliwości noszenia okularów, przez soczewki kontaktowe, aż po operacje laserowej korekty wzroku. Ta ostatnia jest jednak czasem ryzykowna i nie każdego na nią stać, jednak tańszym i mało uciążliwym sposobem radzenia sobie z wadami wzroku będą również same soczewki kontaktowe. Dlaczego warto wybierać soczewki? Nowoczesne soczewki kontaktowe doskonale dbają o nasz wzrok, zapewniając nie tylko komfort noszenia oraz patrzenia, ale przede wszystkim dając możliwość korygowania wady wzroku podczas codziennego ich stosowania. Dzięki nowoczesnym technologiom, w jakich są tworzone, zapewniają odpowiednie dotlenienie oka, a także gwarantują, że białko nie zacznie żółknąć. Niektóre z nich dają również efekt noszenia okularów progresywnych, zapewniając dobre widzenie
+রবার্ট হোবার্টের (Robert Hobart) নামে শহরটির নামকরণ করা হয়। ১৮০৪ সালে পোর্ট ফিলিপ বসতি পরিত্যাগকারী সেনা, বসতিস্থাপক ও অপরাধীদের সাথে রিজডন কোভের বাসিন্দাদেরকে কাপ্তান ডেভিড কলিন্সের অধীনে বর্তমান হোবার্ট শহর যেখানে অবস্থিত, সেই স্থানে অর্থাৎ সালিভান্স কোভে (Sullivans Cove) সরিয়ে নেওয়া হয়। প্রাথমিকভাবে শহরটিকে মূলত ব্রিটিশ অপরাধীদের শাস্তিদানকেন্দ্র হিসেবে ব্যবহার করা হত। এই সব অপরাধীদেরকে নতুন উপনিবেশটির নির্মাণকাজে | er settlement became known as Hobart Town or Hobarton, later shortened to Hobart, after the British Colonial Secretary of the time, Lord Hobart. The settlement at Risdon was later abandoned. Left on their own without further supplies, the Sullivans Cove settlement suffered severe food shortages and by 1806 its inhabitants were starving, with many resorting to scraping seaweed off rocks and scavenging washed-up whale blubber from the shore to survive. A smaller colony was established at Port Dalrymple
 
-### test_query274 · negative_test_query274_00004 · PARTIAL
+### test_query1285 · negative_test_query1285_00002 · PARTIAL
 
-Windows 188551 / 601406 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17044 passage 11
+Windows 200679 / 552557 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13646 passage 2
 
-Self-knowledge and release from rebirth as moksha
+Both describe the port and shipbuilding and mention 1842, while giving different administrative and geographical details.
 
 Evaluation | Training
 ---|---
-আত্ম-উপলব্ধিকে মোক্ষ, পুনর্জন্ম থেকে মুক্তির প্রবেশদ্বার হিসেবে বিবেচনা করা হয়। যখন কুন্ডলিনী শক্তি মাথার মুকুটে সহস্রার চক্রের মধ্য দিয়ে ছিদ্র করে তখন এই অবস্থাটি প্রাপ্ত হয়। আত্মের উপলব্ধি, পরশিব, যা প্রতিটি আত্মার নিয়তি বলে বিবেচিত, ত্যাগ, স্থির ধ্যান এবং ভবিষ্যত কর্মের অঙ্কুরোদগম প্রতিরোধের মাধ্যমে অর্জনযোগ্য (&quot;কর্মফলের বীজ ভাজা&quot; শব্দটি প্রায়ই ব্যবহৃত হয়)। | life, or a person&#x27;s future lives. This cycle of birth, life, death and rebirth is called samsara. Libration from samsara through moksha is believed to ensure lasting happiness and peace. Hindu scriptures teach that the future is both a function of current human effort derived from free will and past human actions that set the circumstances. Moksha The ultimate goal of life, referred to as moksha, nirvana or samadhi, is understood in several different ways: as the realization of one&#x27;s union with God; as the realization of one&#x27;s eternal relationship with God; realization of the unity of all existence; perfect unselfishness and knowledge of the Self; as the attainment of perfect mental peace; and as detachment from worldly desires. Such realization liberates one from samsara, thereby ending the cycle of rebirth, sorrow and suffering. Due to belief in the indestructibility of the soul, death is deemed insignificant with respect to the cosmic self. The meaning of moksha differs among the various Hindu schools of thought. For example, Advaita Vedanta holds that after attaining
+াছ শিকারী জাহাজগুলির একটি প্রধান বন্দরে পরিণত হয়। এগুলির পাশাপাশি শহরটিতে সংশ্লিষ্ট শিল্প যেমন জাহাজ নির্মাণ শিল্পও উন্নতিলাভ করে। কিন্তু মূল অস্ট্রেলীয় ভূখন্ডের তুলনায় ট্যাসমেনিয়া দ্বীপের প্রাকৃতিক সম্পদের ভাণ্ডার সীমিত ছিল বলে শহরটির উন্নয়নে বাধার সৃষ্টি হয়। ১৮২৫ সালে হোবার্ট টাউন শহরকে ট্যাসমেনিয়ার রাজধানী বানানো হয়। প্রশাসনিক নথিতে বা গেজেটে ১৮৪২ সালে এটিকে একটি বিশপশাসিত শহর, ১৮৫২ সালে | either built or building. Hobart Town, from the census of 1835, contained 13,826 inhabitants, and the whole of Tasmania 36,505. The Derwent River was one of Australia&#x27;s finest deepwater ports and was the centre of the Southern Ocean whaling and the sealing trade. The settlement rapidly grew into a major port, with allied industries such as shipbuilding. Hobart Town became a city on 21 August 1842, and was renamed Hobart from the beginning of 1881. Geography Topography Hobart is located on the estuary of the Derwent River in the state&#x27;s south-east. Geologically Hobart is built predominantly on Jurassic dolerite around the foothills interspersed with smaller areas of Triassic siltstone and Permian mudstone. Hobart extends along both sides of the Derwent River; on the western shore from the Derwent valley in the north through the flatter areas of Glenorchy which rests on older Triassic sediment and into the hilly areas of New Town, Lenah Valley. Both of these areas rest on the younger Jurassic dolerite deposits, before stretching into the lower areas such as the beaches of
 
-### test_query274 · negative_test_query274_00005 · PARTIAL
+### test_query1285 · negative_test_query1285_00002 · PARTIAL
 
-Windows 188552 / 601407 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17044 passage 11
+Windows 200676 / 552555 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13646 passage 1
 
-Advaita moksha realizes self as Brahman
+Both discuss the Risdon founding, French threat and Hobart naming, while training adds settlement transfer, Indigenous history and Darwin.
 
 Evaluation | Training
 ---|---
-আত্মা হল অদ্বৈত বেদান্তের প্রথম নীতি, ব্রহ্মের ধারণা সহ, আত্মা হচ্ছে বোধগম্য ব্যক্তিগত বিশেষ এবং ব্রহ্ম হচ্ছে অনুমানকৃত সীমাহীন সার্বজনীন, উভয় সমার্থক ও বিনিময়যোগ্য। অদ্বৈতে সোটেরিওলজিকাল লক্ষ্য হল আত্ম-জ্ঞান এবং আত্মা ও ব্রহ্মের পরিচয় সম্বন্ধে সম্পূর্ণ উপলব্ধি করা। আত্মা ও ব্রহ্ম সম্পর্কে সঠিক জ্ঞান সমস্ত দ্বৈতবাদী প্রবণতার বিলুপ্তি এবং মুক্তির দিকে নিয়ে যায়। আত্মা হিসাবে প্রকৃত পরিচয় উপলব্ধি করার | insignificant with respect to the cosmic self. The meaning of moksha differs among the various Hindu schools of thought. For example, Advaita Vedanta holds that after attaining moksha a person knows their &quot;soul, self&quot; and identifies it as one with Brahman and everyone in all respects. The followers of Dvaita (dualistic) schools, in moksha state, identify individual &quot;soul, self&quot; as distinct from Brahman but infinitesimally
+ত জেলাগুলিতে ফরাসি অনুপ্রবেশ ঠেকাতে একজন লেফটেন্যান্টকে পাঠান যার দায়িত্ব ছিল ডারওয়েন্ট নদীর তীরে রিজডন কোভ (Risdon Cove) এলাকাতে একটি বসতি স্থাপন করা। এই বসতিটির নাম দেওয়া হয়েছিল হোবার্ট টাউন (Hobart Town) বা হোবার্টন (Hobarton)। বাকিংহামশার.বাকিংহামশারের ৪র্থ আর্ল, যুক্তরাজ্যের যুদ্ধ ও উপনিবেশ বিষয়ক সচিব ও তদানীন্তন অস্ট্রেলীয় উপনিবেশগুলির সচিব লর্ড রবার্ট হোবার্টের (Robert Hobart) নামে শহরটির নামকরণ করা হয়। ১৮০৪ সালে পোর্ট | , to differentiate it from the City of Hobart, one of the five local government areas that cover the city. History The first European settlement began in 1803 as a penal colony at Risdon Cove on the eastern shores of the Derwent River, amid British concerns over the presence of French explorers. In 1804 it was moved to a better location at the present site of Hobart at Sullivans Cove. The city, initially known as Hobart Town or Hobarton, was named after Lord Hobart, the Colonial Secretary. The area&#x27;s indigenous inhabitants were members of the semi-nomadic Mouheneener tribe. Violent conflict with the European settlers, and the effects of diseases brought by them, dramatically reduced the aboriginal population, which was rapidly replaced by free settlers and the convict population. Charles Darwin visited Hobart Town in February 1836 as part of the Beagle expedition. He writes of Hobart and the Derwent estuary in his Voyage of the Beagle: ...The lower parts of the hills which skirt the bay are cleared; and the bright yellow fields of corn, and dark green ones of potatoes, appear
 
-### test_query274 · negative_test_query274_00005 · PARTIAL
+### test_query1285 · negative_test_query1285_00002 · PARTIAL
 
-Windows 188552 / 444624 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4111 passage 0
+Windows 200677 / 552555 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13646 passage 1
 
-Advaita seeks realization of Atman-Brahman identity
+Both give the penal colony relocation in 1804 and name Lord Hobart, while training adds Indigenous history and Darwin.
 
 Evaluation | Training
 ---|---
-আত্মা হল অদ্বৈত বেদান্তের প্রথম নীতি, ব্রহ্মের ধারণা সহ, আত্মা হচ্ছে বোধগম্য ব্যক্তিগত বিশেষ এবং ব্রহ্ম হচ্ছে অনুমানকৃত সীমাহীন সার্বজনীন, উভয় সমার্থক ও বিনিময়যোগ্য। অদ্বৈতে সোটেরিওলজিকাল লক্ষ্য হল আত্ম-জ্ঞান এবং আত্মা ও ব্রহ্মের পরিচয় সম্বন্ধে সম্পূর্ণ উপলব্ধি করা। আত্মা ও ব্রহ্ম সম্পর্কে সঠিক জ্ঞান সমস্ত দ্বৈতবাদী প্রবণতার বিলুপ্তি এবং মুক্তির দিকে নিয়ে যায়। আত্মা হিসাবে প্রকৃত পরিচয় উপলব্ধি করার | tman. The soul is believed to be eternal. According to the monistic/pantheistic (non-dualist) theologies of Hinduism (such as Advaita Vedanta school), this Atman is indistinct from Brahman, the supreme spirit. The goal of life, according to the Advaita school, is to realise that one&#x27;s soul is identical to supreme soul, that the supreme soul is present in everything and everyone, all life is interconnected and there is oneness in all life. Dualistic schools (see Dvaita and Bhakti) understand Brahman as a Supreme Being separate from individual souls. They worship the Supreme Being variously as Vishnu, Brahma, Shiva, or Shakti, depending upon the sect. God is called Ishvara, Bhagavan, Parameshwara, Deva or Devi, and these terms have different meanings in different schools of Hinduism. The Hindu scriptures refer to celestial entities called Devas (or Devi&#124; in feminine form; &#x27; used synonymously for Deva in Hindi), which may be translated into English as &quot;gods&quot; or &quot;heavenly beings&quot;. The devas are an integral part of Hindu culture and are depicted in art, architecture and through
+রবার্ট হোবার্টের (Robert Hobart) নামে শহরটির নামকরণ করা হয়। ১৮০৪ সালে পোর্ট ফিলিপ বসতি পরিত্যাগকারী সেনা, বসতিস্থাপক ও অপরাধীদের সাথে রিজডন কোভের বাসিন্দাদেরকে কাপ্তান ডেভিড কলিন্সের অধীনে বর্তমান হোবার্ট শহর যেখানে অবস্থিত, সেই স্থানে অর্থাৎ সালিভান্স কোভে (Sullivans Cove) সরিয়ে নেওয়া হয়। প্রাথমিকভাবে শহরটিকে মূলত ব্রিটিশ অপরাধীদের শাস্তিদানকেন্দ্র হিসেবে ব্যবহার করা হত। এই সব অপরাধীদেরকে নতুন উপনিবেশটির নির্মাণকাজে | , to differentiate it from the City of Hobart, one of the five local government areas that cover the city. History The first European settlement began in 1803 as a penal colony at Risdon Cove on the eastern shores of the Derwent River, amid British concerns over the presence of French explorers. In 1804 it was moved to a better location at the present site of Hobart at Sullivans Cove. The city, initially known as Hobart Town or Hobarton, was named after Lord Hobart, the Colonial Secretary. The area&#x27;s indigenous inhabitants were members of the semi-nomadic Mouheneener tribe. Violent conflict with the European settlers, and the effects of diseases brought by them, dramatically reduced the aboriginal population, which was rapidly replaced by free settlers and the convict population. Charles Darwin visited Hobart Town in February 1836 as part of the Beagle expedition. He writes of Hobart and the Derwent estuary in his Voyage of the Beagle: ...The lower parts of the hills which skirt the bay are cleared; and the bright yellow fields of corn, and dark green ones of potatoes, appear
 
-### test_query274 · negative_test_query274_00005 · PARTIAL
+### test_query1285 · negative_test_query1285_00002 · PARTIAL
 
-Windows 188553 / 867117 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 5633 passage 0
+Windows 200675 / 418906 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2789 passage 7
 
-Self-knowledge leads to moksha linked to Brahman
+Both name Bass and Governor King and describe the 1803 action to forestall France, while training adds settlement details.
 
 Evaluation | Training
 ---|---
-বং মুক্তির দিকে নিয়ে যায়। আত্মা হিসাবে প্রকৃত পরিচয় উপলব্ধি করার মাধ্যমে এবং আত্মা ও ব্রহ্মের পরিচয়, এই জীবনে ব্রহ্ম হিসাবে প্রকৃত প্রকৃতির সম্পূর্ণ উপলব্ধি দ্বারা মোক্ষ অর্জিত হয়। এটি আদি শঙ্কর এইভাবে বলেছেন: | There is no permanent heaven or hell in Hinduism. In the afterlife, based on one&#x27;s karma, the soul is reborn as another being in heaven, hell, or a living being on earth (human, animal). Gods too die once their past karmic merit runs out, as do those in hell, and they return getting another chance on earth. This reincarnation continues, endlessly in cycles, until one embarks on a spiritual pursuit, realizes self - knowledge, and thereby gains mokṣa, the final release out of the reincarnation cycles. This release is believed to be a state of utter bliss, which Hindu traditions believe is either related or identical to Brahman, the unchanging reality that existed before the creation of universe, continues to exist, and shall exist after the universe ends.
+ীয়ভাবে হ্রাস পায়। বর্তমানে প্রায় ৫% তাসমানীয় অধিবাসী নিজেদেরকে আদিবাসীদের বংশধর বলে দাবী করে। ১৭৯৮ সালে ব্রিটিশ নাবিক জর্জ ব্যাস (George Bass) মোহনা এলাকাটিতে অভিযান চালান এবং সেটির অবস্থান দেখে চমৎকৃত হন। পাঁচ বছর পরে ১৮০৩ খ্রিস্টাব্দে নিউ সাউথ ওয়েলস অঙ্গরাজ্যের প্রশাসক গভর্নর ফিলিপ গিডলি কিং (Philip Gidley King) সরাসরি ব্রিটিশ শাসনাধীন নয় এমন সমস্ত জেলাগুলিতে ফরাসি অনুপ্রবেশ ঠেকাতে একজন লেফটেন্যান্টকে পাঠান যার | land in Tasmania when he arrived at Adventure Bay. Captain James Cook landed at Adventure Bay in 1777. Matthew Flinders and George Bass sailed through Bass Strait in 1798–99, determining for the first time that Tasmania was an island. Sealers and whalers based themselves on Tasmania&#x27;s islands from 1798, and in August 1803 New South Wales Governor Philip King sent Lieutenant John Bowen to establish a small military outpost on the eastern shore of the Derwent River in order to forestall any claims to the island by French explorers who had been exploring the southern Australian coastline. Bowen, who led a party of 49, including 21 male and three female convicts, named the camp Risdon. Several months later a second settlement was established by Captain David Collins, with 308 convicts, 5 km to the south in Sullivans Cove on the western side of the Derwent, where fresh water was more plentiful. The latter settlement became known as Hobart Town or Hobarton, later shortened to Hobart, after the British Colonial Secretary of the time, Lord Hobart. The settlement at Risdon was later
 
-### test_query274 · negative_test_query274_00006 · PARTIAL
+### test_query1285 · negative_test_query1285_00002 · PARTIAL
 
-Windows 188554 / 471364 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5599 passage 10
+Windows 200676 / 418906 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2789 passage 7
 
-Buddhist anātman rejects a permanent individual self
+Both describe the French threat, Risdon and the Hobart name, while giving different placement and colonial details.
 
 Evaluation | Training
 ---|---
-যেহেতু বৌদ্ধধর্ম পৃথক স্বত্বের অস্তিত্বকে অস্বীকার করে, যেমনটি অনাত্মান এবং সূর্যতার শিক্ষায় ব্যাখ্যা করা হয়েছে, তাই আত্ম-উপলব্ধি বৌদ্ধধর্মের পরিভাষায় দ্বন্দ্ব। যদিও তথাগতগর্ভ-শিক্ষাগুলি পৃথক আত্মের অস্তিত্ব শেখায় বলে মনে হয়, তারা জাগরণ অর্জনের অন্তর্নিহিত সম্ভাবনার দিকে নির্দেশ করে, পৃথক স্বর অস্তিত্বের দিকে নয়। ধর্মধাতু-শিক্ষা এটিকে আরও স্পষ্ট করে তোলে: বাস্তবতা অবিভক্ত সমগ্র; জাগরণ এই সমগ্র | &quot;Central to Buddhist soteriology is the doctrine of not-self (Pali: anattā, Sanskrit: anātman, the opposed doctrine of ātman is central to Brahmanical thought). Put very briefly, this is the [Buddhist] doctrine that human beings have no soul, no self, no unchanging essence.&quot;;[c] John C. Plott et al (2000), Global History of Philosophy: The Axial Age, Volume 1, Motilal Banarsidass, ISBN 978-8120801585, page 63, Quote: &quot;The Buddhist schools reject any Ātman concept. As we have already observed, this is the basic and ineradicable distinction between Hinduism and Buddhism&quot;;[d] Katie Javanaud (2013), [https://philosophynow.org/issues/97/Is_The_Buddhist_No-Self_Doctrine_Compatible_With_Pursuing_Nirvana Is The Buddhist &#x27;No-Self&#x27; Doctrine Compatible With Pursuing Nirvana?], Philosophy Now;[e] David Loy (1982), Enlightenment in Buddhism and Advaita Vedanta: Are Nirvana and Moksha the Same?, International Philosophical Quarterly, Volume 23, Issue 1, pages 65-74 The ignorance or misperception (avijjā) that anything is permanent or that there is self in
+ত জেলাগুলিতে ফরাসি অনুপ্রবেশ ঠেকাতে একজন লেফটেন্যান্টকে পাঠান যার দায়িত্ব ছিল ডারওয়েন্ট নদীর তীরে রিজডন কোভ (Risdon Cove) এলাকাতে একটি বসতি স্থাপন করা। এই বসতিটির নাম দেওয়া হয়েছিল হোবার্ট টাউন (Hobart Town) বা হোবার্টন (Hobarton)। বাকিংহামশার.বাকিংহামশারের ৪র্থ আর্ল, যুক্তরাজ্যের যুদ্ধ ও উপনিবেশ বিষয়ক সচিব ও তদানীন্তন অস্ট্রেলীয় উপনিবেশগুলির সচিব লর্ড রবার্ট হোবার্টের (Robert Hobart) নামে শহরটির নামকরণ করা হয়। ১৮০৪ সালে পোর্ট | land in Tasmania when he arrived at Adventure Bay. Captain James Cook landed at Adventure Bay in 1777. Matthew Flinders and George Bass sailed through Bass Strait in 1798–99, determining for the first time that Tasmania was an island. Sealers and whalers based themselves on Tasmania&#x27;s islands from 1798, and in August 1803 New South Wales Governor Philip King sent Lieutenant John Bowen to establish a small military outpost on the eastern shore of the Derwent River in order to forestall any claims to the island by French explorers who had been exploring the southern Australian coastline. Bowen, who led a party of 49, including 21 male and three female convicts, named the camp Risdon. Several months later a second settlement was established by Captain David Collins, with 308 convicts, 5 km to the south in Sullivans Cove on the western side of the Derwent, where fresh water was more plentiful. The latter settlement became known as Hobart Town or Hobarton, later shortened to Hobart, after the British Colonial Secretary of the time, Lord Hobart. The settlement at Risdon was later
 
-### test_query275 · negative_test_query275_00003 · PARTIAL
+### test_query1285 · negative_test_query1285_00002 · PARTIAL
 
-Windows 188561 / 1585796 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 19173 passage 10
+Windows 200678 / 552557 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13646 passage 2
 
-Modern charts use meters outside U.S. fathom practice
+Both describe 1842 city status and whaling and sealing, while evaluation adds convict history and training adds geology.
 
 Evaluation | Training
 ---|---
-বেশির ভাগ আধুনিক নটিক্যাল চার্টে গভীরতাকে মিটারে প্রকাশ করা হয়ে থাকে। তবে মার্কিন নৌ-মহাসাগরীয় অফিস ফিট এবং ফ্যাদম ব্যবহার করে থাকে। নটিক্যাল চার্টে গভীরতার ক্ষেত্রে যে একক ব্যবহৃত হয় তা সুনির্দিষ্ট ভাবে উল্লেখ করা থাকে। | A fathom is a unit of length in the imperial and the U.S. customary systems equal to , used especially for measuring the depth of water. The fathom is neither an international standard (SI) unit, nor an internationally accepted non-SI unit. Historically it was the maritime measure of depth in the English-speaking world but, apart from within the US, charts now use metres.
+সেবে ব্যবহার করা হত। এই সব অপরাধীদেরকে নতুন উপনিবেশটির নির্মাণকাজে অংশ নিতে বাধ্য করা হয়। কোনও কোনও অপরাধী পালিয়ে যায়; এইসব ফেরারি অপরাধীদেরকে বুশরেঞ্জার বলা হত। বাকীরা শেষ পর্যন্ত মুক্তি লাভ করে এবং হোবার্ট উপনিবেশের উন্নয়নে সাহায্য করে। ১৮৪২ সালে বসতিটিকে একটি নগরীর মর্যাদা দেওয়া হয়। ১৯শ শতকের মাঝামাঝি এটি দক্ষিণ মহাসাগরে তিমি ও সীলমাছ শিকারী জাহাজগুলির একটি প্রধান বন্দরে পরিণত হয়। এগুলির পাশাপাশি | either built or building. Hobart Town, from the census of 1835, contained 13,826 inhabitants, and the whole of Tasmania 36,505. The Derwent River was one of Australia&#x27;s finest deepwater ports and was the centre of the Southern Ocean whaling and the sealing trade. The settlement rapidly grew into a major port, with allied industries such as shipbuilding. Hobart Town became a city on 21 August 1842, and was renamed Hobart from the beginning of 1881. Geography Topography Hobart is located on the estuary of the Derwent River in the state&#x27;s south-east. Geologically Hobart is built predominantly on Jurassic dolerite around the foothills interspersed with smaller areas of Triassic siltstone and Permian mudstone. Hobart extends along both sides of the Derwent River; on the western shore from the Derwent valley in the north through the flatter areas of Glenorchy which rests on older Triassic sediment and into the hilly areas of New Town, Lenah Valley. Both of these areas rest on the younger Jurassic dolerite deposits, before stretching into the lower areas such as the beaches of
 
-### test_query277 · negative_test_query277_00003 · PARTIAL
+### test_query1285 · negative_test_query1285_00002 · PARTIAL
 
-Windows 188581 / 480656 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 1284 passage 4
+Windows 200677 / 764242 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9289 passage 9
 
-IBM IMS was a hierarchical database
+Both describe 1804 convict settlement, while evaluation gives the relocation and training gives modern and Indigenous context.
 
 Evaluation | Training
 ---|---
-হায়ারার্কিকাল তথ্য নিয়ন্ত্রণ পদ্ধতি হল আইবিএম এর আইএমএস তথ্য নিয়ন্ত্রণ পদ্ধতির বাস্তবায়িত ফল,যার আবিষ্কর্তা রকওয়েল ইন্টারন্যাশনাল এর ড. আর.আর.ব্রাউন। | IBM also had their own DBMS in 1966, known as Information Management System (IMS). IMS was a development of software written for the Apollo program on the System/360. IMS was generally similar in concept to CODASYL, but used a strict hierarchy for its model of data navigation instead of CODASYL&#x27;s network model. Both concepts later became known as navigational databases due to the way data was accessed, and Bachman&#x27;s 1973 Turing Award presentation was The Programmer as Navigator. IMS is classified[by whom?] as a hierarchical database. IDMS and Cincom Systems&#x27; TOTAL database are classified as network databases. IMS remains in use as of 2014[update].
+রবার্ট হোবার্টের (Robert Hobart) নামে শহরটির নামকরণ করা হয়। ১৮০৪ সালে পোর্ট ফিলিপ বসতি পরিত্যাগকারী সেনা, বসতিস্থাপক ও অপরাধীদের সাথে রিজডন কোভের বাসিন্দাদেরকে কাপ্তান ডেভিড কলিন্সের অধীনে বর্তমান হোবার্ট শহর যেখানে অবস্থিত, সেই স্থানে অর্থাৎ সালিভান্স কোভে (Sullivans Cove) সরিয়ে নেওয়া হয়। প্রাথমিকভাবে শহরটিকে মূলত ব্রিটিশ অপরাধীদের শাস্তিদানকেন্দ্র হিসেবে ব্যবহার করা হত। এই সব অপরাধীদেরকে নতুন উপনিবেশটির নির্মাণকাজে | Hobart ( ) is the capital and most populous city of the Australian island state of Tasmania. With a population of approximately 225,000, it is the second least populated Australian capital city. Founded in 1804 as a penal colony, Hobart is Australia&#x27;s second oldest capital city after Sydney, New South Wales. The modern history of Hobart (formerly &quot;Hobart Town&quot;, or &quot;Hobarton&quot;) dates to its foundation as a British colony in 1804. Prior to British settlement, the area had been occupied for possibly as long as 35,000 years, by the semi-nomadic Mouheneener tribe, a sub-group of the Nuennone, or South-East tribe. The descendants of the indigenous Tasmanians now refer to themselves as &#x27;Palawa&#x27;.
 
-### test_query278 · negative_test_query278_00007 · PARTIAL
+### test_query1285 · negative_test_query1285_00003 · PARTIAL
 
-Windows 188597 / 1097270 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 823 passage 6
+Windows 200681 / 552553 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13646 passage 0
 
-Jablonec Czech glass and jewelry manufacture
+Both identify the second-deepest port and Australian and French Antarctic operations, while training adds general Hobart history and population.
 
 Evaluation | Training
 ---|---
-চেক পুঁতিগুলো চেক রিপাবলিকে তৈরি করা হয়, বিশেষত জাবলোনেক মাদ নিসোউ নামক স্থানে। এই স্থানে কাঁচ পুঁতি তৈরি করা হয় ১৪শ শতাব্দী থেকে, যদিও নানা নিয়মে এটির উৎপাদন ক্ষমতা হ্রাস করে দেয়া হয়েছিল। দীর্ঘ ঐতিহ্যের জন্য এটির মানের সুখ্যাতী রয়েছে। | Jablonec nad Nisou (; ) is a city in the Liberec Region of the Czech Republic. It has about 46,000 inhabitants. It is the second-largest city in the region. It is a local centre for education, and is known for its glass and jewelry production, especially for bijou. The historic town centre is well preserved and is protected by law as an urban monument zone.
+হোবার্ট শহরে একটি চমৎকার গভীর পানির বন্দর আছে যেটি জোয়ারভাটার প্রভাবমুক্ত। এর পোতাশ্রয়টি বিশ্বের ২য় গভীরতম প্রাকৃতিক বন্দর। জাহাজ পরিবহন শহরের অর্থনীতির জন্য গুরুত্বপূর্ণ। হোবার্ট ভৌগলিকভাবে পূর্ব অ্যান্টার্কটিকা এবং দক্ষিণ মহাসাগরের কাছে অবস্থিত। একারণে এটিকে অ্যান্টার্কটিকার প্রবেশদ্বার শহর হিসেবে গণ্য করা হয়। হোবার্ট অস্ট্রেলিয়া ও ফ্রান্সের অ্যান্টার্কটিকা-সংশ্লিষ্ট কর্মকাণ্ডের জন্য | Hobart is the capital and most populous city of the Australian island state of Tasmania. Founded in 1803 as a penal colony, Hobart is Australia&#x27;s second oldest capital city after Sydney, New South Wales. The city is located in the state&#x27;s south-east on the estuary of the Derwent River, making it the most southern of Australia&#x27;s capital cities. Its harbour forms the second-deepest natural port in the world. In June 2013, the city had a greater area population of approximately 217,973. Its skyline is dominated by the 1271 m kunanyi/ Mount Wellington, and much of the city&#x27;s waterfront consists of reclaimed land. It is the financial and administrative heart of Tasmania, serving as the home port for both Australian and French Antarctic operations and acting as a major tourist hub, with over 1.192 million visitors in 2011/2012. The metropolitan area is often referred to as Greater Hobart, to differentiate it from the City of Hobart, one of the five local government areas that cover the city. History The first European settlement began in 1803 as a penal colony at Risdon Cove on
 
-### test_query279 · negative_test_query279_00000 · PARTIAL
+### test_query1285 · negative_test_query1285_00003 · PARTIAL
 
-Windows 188598 / 1512698 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 7842 passage 1
+Windows 200682 / 862337 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 3457 passage 4
 
-Mashhad university and namesake epic poet Ferdowsi
+Both relate Hobart to Australian Antarctic supplies, while training singles out Victoria Dock and evaluation names ships and French operations.
 
 Evaluation | Training
 ---|---
-মাশহাদ বিখ্যাত পার্শি কবি ও শাহনামা কাব্যগ্রন্থের লেখক ফেরদৌসির শহর হিসেবেও পরিচিত। রেলপথ, সড়কপথ ও বিমানপথে এ&#x27; শহর রাজধানী তেহরানের সাথে খুব ভালোভাবে যুক্ত। অর্থনৈতিকভাবেও এই শহর ইরানের অন্যতম বিকাশশীল অঞ্চল। বিশেষ করে উল ও কার্পেট শিল্পের জন্য এ&#x27; শহরের খ্যাতি যথেষ্ট। শহরটিতে একটি বিশ্ববিদ্যালয়ও বিদ্যমান। | Ferdowsi University of Mashhad (FUM, , Danushgah-e Ferdusi-ye Mashhad) is a public university in Mashhad, the capital city of the Iranian province of Razavi Khorasan. FUM is named after Abul-Qâsem Ferdowsi Tusi, who is considered to be the national epic poet of Greater Iran. Having been established in 1949, FUM is the third-oldest modern university in Iran.
+ট্রেলিয়া ও ফ্রান্সের অ্যান্টার্কটিকা-সংশ্লিষ্ট কর্মকাণ্ডের জন্য প্রধান বন্দর। প্রতি বছর অস্ট্রেলীয় গবেষণা জাহাজ অরোরা অস্ট্রালিসের (Aurora Australis) জন্য বন্দরটি ২ হাজার টন মালামাল ওঠায়। হোবার্ট বন্দরে বৈজ্ঞানিক গবেষণা জাহাজ ও প্রমোদতরীর জন্য অবকাঠামো আছে। ফরাসি বরফভাঙা জাহাজ লাস্ত্রোলাবের (l&#x27;Astrolabe) একটি সরবরাহ বিন্দু হিসেবে কাজ করে। অস্ট্রেলীয় ও ফরাসি অ্যান্টার্কটিক প্রকল্পগুলির প্রধান বন্দর হল হোবার্ট। এখানে | Victoria Dock, in Hobart, Tasmania, Australia, is a key dock for Australian Antarctic supply vessels and one of the oldest docks in Tasmania.
 
-### test_query279 · negative_test_query279_00001 · PARTIAL
+### test_query1285 · negative_test_query1285_00003 · PARTIAL
 
-Windows 188601 / 1599040 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 21400 passage 8
+Windows 200683 / 552573 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13646 passage 11
 
-Mashhad&#x27;s Imam burial shrine includes museum
+Both describe Antarctic home-port and expedition services, while evaluation adds summer cruise popularity and training gives air and scientific infrastructure.
 
 Evaluation | Training
 ---|---
-এর নির্দেশে একটি পবিত্র দরগা বা স্মরণগৃহ স্থাপিত হয় ও তাকে কেন্দ্র করে সাথে সাথে জনবসতিও বৃদ্ধি পেতে শুরু করে। নবম শতাব্দী শেষ হওয়ার আগেই ইমামের কবরস্থানের উপর একটি দর্শনীয় গম্বুজ গড়ে ওঠে ও তার চারিপাশে রীতিমতো বাজার ও বসতি প্রতিষ্ঠা হয়ে যায়। এইভাবেই মাশহাদ শহর গড়ে ওঠে। বর্তমানে এই দরগা ইরানের অন্যতম বৃহৎ শিল্প ও সাংস্কৃতিক সংগ্রহশালা হিসেবেও স্বীকৃত। শিয়াদের নানা ধর্মীয় আন্দোলনের সূতিকাগৃহ | The Imam Reza shrine () in Mashhad, Iran, is a complex which contains the mausoleum of Imam Reza, aka Ali al-Rida or Ali al-Ridha, the eighth Imam of Twelver Shias. It is the largest mosque in the world by area. Also contained within the complex are the Goharshad Mosque, a museum, a library, four seminaries, a cemetery, the Razavi University of Islamic Sciences, a dining hall for pilgrims, vast prayer halls, and other buildings.
+ফরাসি অ্যান্টার্কটিক প্রকল্পগুলির প্রধান বন্দর হল হোবার্ট। এখানে অ্যান্টার্কটিক অভিযান চালনাকারী অন্যান্য দেশ এবং অ্যান্টার্কটিক প্রমোদভ্রমণের জন্য সেবার ব্যবস্থা আছে। অ্যান্টার্কটিক ও দক্ষিণ মহাসাগরীয় অভিযানের জন্য শীতল জলবায়ুসহ সামগ্রী, সেবা ও বৈজ্ঞানিক বিশেষজ্ঞ জ্ঞান, ইত্যাদি দেবার জন্য এ বন্দরে বিশেষ সুব্যবস্থা আছে। গ্রীষ্মের মাসগুলিতে হোবার্ট শহরটি প্রমোদতরীগুলির একটি জনপ্রিয় গন্তব্যস্থল । | visit the massive weekly market in Salamanca Place, as well as to use the city as a base from which to explore the rest of Tasmania. The last 15–20 years has also seen Hobart&#x27;s wine industry thrive as many vineyards have developed in countryside areas outside of the city in the Coal River Wine Region and D&#x27;Entrecasteaux Channel, including Moorilla Estate at Berriedale one of the most awarded vineyards in Australia. Antarctic bases Hobart is an Antarctic gateway city, with geographical proximity to East Antarctica and the Southern Ocean. Infrastructure is provided by the port of Hobart for scientific research and cruise ships, and Hobart International Airport supports an Antarctic Airlink to Wilkins Runway at Casey Station. Hobart is the home port for the Australian and French Antarctic programs, and provides port services for other visiting Antarctic nations and Antarctic cruise ships. Antarctic and Southern Ocean expeditions are supported by a specialist cluster offering cold climate products, services and scientific expertise. The majority of these businesses and
 
-### test_query279 · negative_test_query279_00006 · DIFFERENT
+### test_query1285 · negative_test_query1285_00003 · PARTIAL
 
-Windows 188615 / 1557713 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 14563 passage 5
+Windows 200685 / 552569 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13646 passage 8
 
-Generic seasonal resemblance with obscured temperature values
+Both discuss Metro buses, old tram tracks and 1968, while training distinguishes trolleybus and tram chronology and adds rail proposals.
 
 Evaluation | Training
 ---|---
-ের তুলনায়ই অপেক্ষাকৃত আরামপ্রদ। শীতকালে এখানে যথেষ্ট ঠাণ্ডা পড়ে, বসন্তকালে আবহাওয়া মৃদু থাকে, গরমকালও অপেক্ষাকৃত কম উষ্ণ। | In summers (May–September) the temperature can rise up to and in winters (November–February) the temperature can go as low as . In the monsoon months, the weather is hot and humid and the spring season is pleasant with a mild chill.
+িডনি, ব্রিসবেন এবং রাজধানী ক্যানবেরা ছাড়া পূর্ব অ্যান্টার্কটিকার উইলকিন্স বিমান অবতরণস্থলে (Wilkins Runway ) পৌঁছানো যায়। এসব কিছু মিলে হোবার্ট যোগাযোগ ও বাণিজ্যের একটি কেন্দ্রবিন্দুতে পরিণত হয়েছে। ট্যাসমেনীয় সরকারের অনুদানে নির্মিত মেট্রো ট্যাসমেনিয়া বাস ব্যবস্থাটি হোবার্ট শহরের একমাত্র গণপরিবহন ব্যবস্থা। ১৯৬৮ সাল পর্যন্ত ছয়টি লেনে ট্রাম চলত, যেগুলির লাইন আজও পুরাতন রাস্তাগুলিতে দেখতে পাওয়া সম্ভব। মূল | Hobart city core. The city also maintains a large Polytechnics College campus (formerly TAFE Tasmania) for post-secondary studies in Trades and other non-university qualifications. Infrastructure The only public transportation within the city of Hobart is via a network of Metro Tasmania buses funded by the Tasmanian Government and a small number of private bus services. Like many large Australian cities, Hobart once operated passenger tram services, a trolleybus network consisting of six routes which operated until 1968. However, the tramway closed in the early 1960s. The tracks are still visible in the older streets of Hobart. Suburban passenger trains, run by the Tasmanian Government Railways, were closed in 1974 and the intrastate passenger service, the Tasman Limited, ceased running in 1978. Recently though there has been a push from the city, and increasingly from government, to establish a light rail network, intended to be fast, efficient, and eco-friendly, along existing tracks in a North South corridor; to help relieve the frequent jamming of traffic in Hobart CBD.
 
-### test_query281 · negative_test_query281_00002 · PARTIAL
+### test_query1285 · negative_test_query1285_00003 · PARTIAL
 
-Windows 188628 / 1483424 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 3961 passage 2
+Windows 200682 / 552573 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13646 passage 11
 
-Kizzuwatna, Adaniya and Hittite rule in region
+Both describe Hobart&#x27;s port support for Australian and French Antarctic programs and research vessels, while adding different supply and travel details.
 
 Evaluation | Training
 ---|---
-হিটিটি জাতির পাথরে খোদাইকৃত লেখা থেকে জানা যায় যে, কিযুওয়াতনা রাজ্যই প্রথম রাজ্য যা আদানাকে শাসন করেছে। ঐ সময়ে আদানার নাম ছিল আদানিয়া এবং এই অঞ্চলের অধিবাসীদের বলা হত দানুনা। ১১৯১-১১৮৯ খ্রিস্টপূর্বে মধ্যে হিটিটিদের সাথে দানুনাদের সংঘররষকালে পশ্চিম বিশ্ব থেকেও হামলা ও অধিক্রম শুরু হয়। এর ফলে একাধিক ছোট রাজ্য এই অঞ্চলের শাসনভার দখল করে। খ্রিস্টপূর্ব ষষ্ঠ শতাব্দীতে ফার্সিরা, ৩৩৩ শতাব্দীতে মহামতি | The region&#x27;s recorded history dates back over 6,000 years. During the Bronze Age, the region was known as Kizzuwatna. As an area located between the native Hurrian lands of Southeastern Anatolia and the native Luwian lands of the Mediterranean coast of Anatolia, it was a mixed Luwian-Hurrian region. Hence, these two indigenous languages, Luwian and Hurrian were prevalent in Kizzuwatna during the Bronze Age. The exact time of the Hittite conquest of Kizzuwatna is unknown but the scholars think that the region was incorporated into the Hittite Empire even before the reign of Ḫattušili I. Kizzuwatna plain was also known as Adaniya at the time.
+ট্রেলিয়া ও ফ্রান্সের অ্যান্টার্কটিকা-সংশ্লিষ্ট কর্মকাণ্ডের জন্য প্রধান বন্দর। প্রতি বছর অস্ট্রেলীয় গবেষণা জাহাজ অরোরা অস্ট্রালিসের (Aurora Australis) জন্য বন্দরটি ২ হাজার টন মালামাল ওঠায়। হোবার্ট বন্দরে বৈজ্ঞানিক গবেষণা জাহাজ ও প্রমোদতরীর জন্য অবকাঠামো আছে। ফরাসি বরফভাঙা জাহাজ লাস্ত্রোলাবের (l&#x27;Astrolabe) একটি সরবরাহ বিন্দু হিসেবে কাজ করে। অস্ট্রেলীয় ও ফরাসি অ্যান্টার্কটিক প্রকল্পগুলির প্রধান বন্দর হল হোবার্ট। এখানে | visit the massive weekly market in Salamanca Place, as well as to use the city as a base from which to explore the rest of Tasmania. The last 15–20 years has also seen Hobart&#x27;s wine industry thrive as many vineyards have developed in countryside areas outside of the city in the Coal River Wine Region and D&#x27;Entrecasteaux Channel, including Moorilla Estate at Berriedale one of the most awarded vineyards in Australia. Antarctic bases Hobart is an Antarctic gateway city, with geographical proximity to East Antarctica and the Southern Ocean. Infrastructure is provided by the port of Hobart for scientific research and cruise ships, and Hobart International Airport supports an Antarctic Airlink to Wilkins Runway at Casey Station. Hobart is the home port for the Australian and French Antarctic programs, and provides port services for other visiting Antarctic nations and Antarctic cruise ships. Antarctic and Southern Ocean expeditions are supported by a specialist cluster offering cold climate products, services and scientific expertise. The majority of these businesses and
 
-### test_query281 · negative_test_query281_00004 · PARTIAL
+### test_query1285 · negative_test_query1285_00003 · PARTIAL
 
-Windows 188631 / 1546301 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 12805 passage 11
+Windows 200681 / 552573 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13646 passage 11
 
-Adana lies by fertile Cilician Çukurova plain
+Both describe proximity and the Antarctic gateway role, while training adds aviation, services and tourism.
 
 Evaluation | Training
 ---|---
-আদানা ভূমধ্যসাগরের উত্তর-পূর্বে অবস্থিত এবং চুকোরোভা সমতলীয় অঞ্চলের প্রবেশপথ হিসেবে কাজ করে, যা ঐতিহাসিকভাবে পশ্চিম বিশ্বে জিলিজিয়ান সমতলীয় অঞ্চল হিসেবে পরিচিত ছিল। এই বিস্তীর্ণ সমতলীয় ভূমি পৃথিবীর সর্বাধিক উর্বর অঞ্চলগুলোর মধ্যে অন্যতম। আদানার পশ্চিমে চুকোরোভা এবং তারসুস থেকে আগত রাস্তা আদানার তাউরাস পর্বতের সম্মুখ দিয়ে আগ্রসর হয়। রাস্তাটি বিখ্যাত জিলিজিয়ান গেটের মধ্যে দিয়ে যায়, জিলিজিয়ান | Adana lies in the heart of Cilicia, which was once one of the most important regions of the classical world. Home to six million people, Cilicia is an important agricultural area, owing to the large fertile plain of Çukurova.
+হোবার্ট শহরে একটি চমৎকার গভীর পানির বন্দর আছে যেটি জোয়ারভাটার প্রভাবমুক্ত। এর পোতাশ্রয়টি বিশ্বের ২য় গভীরতম প্রাকৃতিক বন্দর। জাহাজ পরিবহন শহরের অর্থনীতির জন্য গুরুত্বপূর্ণ। হোবার্ট ভৌগলিকভাবে পূর্ব অ্যান্টার্কটিকা এবং দক্ষিণ মহাসাগরের কাছে অবস্থিত। একারণে এটিকে অ্যান্টার্কটিকার প্রবেশদ্বার শহর হিসেবে গণ্য করা হয়। হোবার্ট অস্ট্রেলিয়া ও ফ্রান্সের অ্যান্টার্কটিকা-সংশ্লিষ্ট কর্মকাণ্ডের জন্য | visit the massive weekly market in Salamanca Place, as well as to use the city as a base from which to explore the rest of Tasmania. The last 15–20 years has also seen Hobart&#x27;s wine industry thrive as many vineyards have developed in countryside areas outside of the city in the Coal River Wine Region and D&#x27;Entrecasteaux Channel, including Moorilla Estate at Berriedale one of the most awarded vineyards in Australia. Antarctic bases Hobart is an Antarctic gateway city, with geographical proximity to East Antarctica and the Southern Ocean. Infrastructure is provided by the port of Hobart for scientific research and cruise ships, and Hobart International Airport supports an Antarctic Airlink to Wilkins Runway at Casey Station. Hobart is the home port for the Australian and French Antarctic programs, and provides port services for other visiting Antarctic nations and Antarctic cruise ships. Antarctic and Southern Ocean expeditions are supported by a specialist cluster offering cold climate products, services and scientific expertise. The majority of these businesses and
 
-### test_query281 · negative_test_query281_00004 · PARTIAL
+### test_query1285 · negative_test_query1285_00004 · PARTIAL
 
-Windows 188631 / 1483423 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 3961 passage 1
+Windows 200687 / 552571 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13646 passage 9
 
-Çukurova is fertile Cilician plain around Adana
+Both describe preserved Georgian and Victorian architecture and changing local attitudes, while training names other landmarks.
 
 Evaluation | Training
 ---|---
-আদানা ভূমধ্যসাগরের উত্তর-পূর্বে অবস্থিত এবং চুকোরোভা সমতলীয় অঞ্চলের প্রবেশপথ হিসেবে কাজ করে, যা ঐতিহাসিকভাবে পশ্চিম বিশ্বে জিলিজিয়ান সমতলীয় অঞ্চল হিসেবে পরিচিত ছিল। এই বিস্তীর্ণ সমতলীয় ভূমি পৃথিবীর সর্বাধিক উর্বর অঞ্চলগুলোর মধ্যে অন্যতম। আদানার পশ্চিমে চুকোরোভা এবং তারসুস থেকে আগত রাস্তা আদানার তাউরাস পর্বতের সম্মুখ দিয়ে আগ্রসর হয়। রাস্তাটি বিখ্যাত জিলিজিয়ান গেটের মধ্যে দিয়ে যায়, জিলিজিয়ান | Çukurova () or the Cilician Plain (Cilicia Pedias in antiquity), is a large fertile plain in the Cilicia region of southern Turkey. The plain covers the easternmost areas of Mersin Province, southern and central Adana Province, western Osmaniye Province and northwestern Hatay Province.
+হোবার্টে ঐতিহাসিক স্থাপত্যগুলি বিশেষ যত্নের সাথে সংরক্ষণ করা হয়েছে। এগুলির বেশিরভাগই জর্জীয় ও ভিক্টোরীয় আমলের বেলেপাথরে তৈরি স্থাপত্য। ফলে হোবার্ট শহরটিতে একটি অনন্য &quot;পুরনো বিশ্ব&quot; আমেজ সৃষ্টি হয়েছে। একসময় এই স্থাপনাগুলির স্থানীয় অধিবাসীদের জন্য লজ্জার বিষয় ছিল, কেননা এগুলি শহরটির অপরাধীবহুল অতীতের কথা স্মরণ করিয়ে দেয়। কিন্তু বর্তমানে এগুলি পর্যটকদের আকর্ষণ করার অন্যতম হাতিয়ার। শহরকেন্দ্রের | Indeed, many descriptions of Hobart have used the phrase &quot;nestled amidst the foothills&quot;, so undulating is the landscape. At 1,271 metres, the mountain has its own ecosystems, is rich in biodiversity and plays a large part in determining the local weather. The Tasman Bridge is also a uniquely important feature of the city, connecting the two shores of Hobart and visible from many locations. The Hobart Synagogue is the oldest synagogue in Australia and a rare surviving example of an Egyptian Revival synagogue. Architecture Hobart is known for its well-preserved historic architecture, much of it dating back to the Georgian and Victorian eras, giving the city a distinctly &quot;Old World&quot; feel. For locals, this became a source of discomfiture about the city&#x27;s convict past, but is now a draw card for tourists. Regions within the city centre, such as Salamanca Place, contain many of the city&#x27;s heritage-listed buildings. Historic homes and mansions also exist in the suburbs. Kelly&#x27;s Steps were built in 1839 by shipwright and adventurer James Kelly to provide a short-cut from Kelly Street
 
-### test_query281 · negative_test_query281_00007 · PARTIAL
+### test_query1285 · negative_test_query1285_00004 · PARTIAL
 
-Windows 188636 / 1463840 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1558 passage 5
+Windows 200688 / 552571 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13646 passage 9
 
-Local economy has a developed services sector
+Both mention Salamanca heritage buildings, suburbs and tourist appeal, while training discusses other landmarks and evaluation discusses height limits.
 
 Evaluation | Training
 ---|---
-ে। সেবামূলক খাত, ব্যাংকিং খাতসহ অন্যান্য খাতেও এই অঞ্চল সমৃদ্ধি লাভ করে। | It is very clear the economic system of the area is basically focused on service sector. Accordingly, main professions of major population in the area base on service sector. In addition, clear development can be seen in the industrial sector. People who engage in the agriculture, are in minor population and part-time farmers are more than full-time farmers of that population.
+র্তমানে এগুলি পর্যটকদের আকর্ষণ করার অন্যতম হাতিয়ার। শহরকেন্দ্রের বেশি কিছু এলাকা, যেমন সালামানকা চত্ত্বরটির কাছে, শহরের অনেকগুলি ঐতিহ্যবাহী হিসেবে চিহ্নিত ভবনগুলি বিদ্যমান। এছাড়া শহরতলীগুলিতেও ঐতিহাসিক বাসভবন ও অভিজাতদের জাঁকজমকপূর্ণ বাড়ি দেখতে পাওয়া যায়। অস্ট্রেলিয়ার অন্যান্য শহরের তুলনায় হোবার্টে সুউচ্চ ভবনের সংখ্যা খুবই কম। এর আংশিক কারণ হল ডারওয়েন্ট নদী ও ওয়েলিংটন পর্বতের কাছে অবস্থিত | Indeed, many descriptions of Hobart have used the phrase &quot;nestled amidst the foothills&quot;, so undulating is the landscape. At 1,271 metres, the mountain has its own ecosystems, is rich in biodiversity and plays a large part in determining the local weather. The Tasman Bridge is also a uniquely important feature of the city, connecting the two shores of Hobart and visible from many locations. The Hobart Synagogue is the oldest synagogue in Australia and a rare surviving example of an Egyptian Revival synagogue. Architecture Hobart is known for its well-preserved historic architecture, much of it dating back to the Georgian and Victorian eras, giving the city a distinctly &quot;Old World&quot; feel. For locals, this became a source of discomfiture about the city&#x27;s convict past, but is now a draw card for tourists. Regions within the city centre, such as Salamanca Place, contain many of the city&#x27;s heritage-listed buildings. Historic homes and mansions also exist in the suburbs. Kelly&#x27;s Steps were built in 1839 by shipwright and adventurer James Kelly to provide a short-cut from Kelly Street
 
-### test_query287 · negative_test_query287_00005 · PARTIAL
+### test_query1285 · negative_test_query1285_00004 · PARTIAL
 
-Windows 188699 / 1348936 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 19799 passage 6
+Windows 200688 / 552562 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13646 passage 4
 
-Ecosia targets tree need and biodiversity hotspots
+Both describe few high-rises because of the Derwent and Wellington location, while evaluation adds historic neighborhoods and training adds cultural facts.
 
 Evaluation | Training
 ---|---
-ইকোশিয়া বৃক্ষরোপনের ক্ষেত্রে যেসব এলাকায় অধিক গাছপালা দরকার সেসমস্ত জায়গায় বৃক্ষরোপণ কর্মসূচি গ্রহণ করে। এছাড়াও জীববৈচিত্র্য হটস্পট এলাকায় বৃক্ষরোপণের দিকেও ইকোশিয়া দৃষ্টিপাত করে থাকে। | são de cerca de 6500 km cruzando a norte africano. A Ecosia diz que eles se concentram em plantar árvores onde são mais necessárias: “hotspots de biodiversidade”, que são áreas com grande número de espécies únicas, e regiões com comunidades pobres que não conseguem lidar com o plantio de árvores em larga escala por conta própria. O grande desafio está na competição com companhias gigantes como o Google. Por isso vamos ajudar a salvar nosso planeta, utilizando dessa plataforma para realizar nossas pesquisas.
+র্তমানে এগুলি পর্যটকদের আকর্ষণ করার অন্যতম হাতিয়ার। শহরকেন্দ্রের বেশি কিছু এলাকা, যেমন সালামানকা চত্ত্বরটির কাছে, শহরের অনেকগুলি ঐতিহ্যবাহী হিসেবে চিহ্নিত ভবনগুলি বিদ্যমান। এছাড়া শহরতলীগুলিতেও ঐতিহাসিক বাসভবন ও অভিজাতদের জাঁকজমকপূর্ণ বাড়ি দেখতে পাওয়া যায়। অস্ট্রেলিয়ার অন্যান্য শহরের তুলনায় হোবার্টে সুউচ্চ ভবনের সংখ্যা খুবই কম। এর আংশিক কারণ হল ডারওয়েন্ট নদী ও ওয়েলিংটন পর্বতের কাছে অবস্থিত | irst cathedral, was consecrated in 1874. Hobart has very few high rise buildings in comparison to other Australian cities. This is partly a result of height limits imposed due to Hobart&#x27;s proximity to Derwent River and Mount Wellington. Culture Arts and entertainment Hobart is home to the Tasmanian Symphony Orchestra, which is resident at the Federation Concert Hall on the city&#x27;s waterfront. It offers a year-round
 
-### test_query288 · negative_test_query288_00000 · PARTIAL
+### test_query1285 · negative_test_query1285_00004 · PARTIAL
 
-Windows 188702 / 601344 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17039 passage 0
+Windows 200692 / 818618 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 2818 passage 5
 
-Largest pre-Columbian city, New Spain cabecera, Mexico ruins
+Both identify MONA and its Southern Hemisphere size distinction, while separately listing exhibits and nearby attractions.
 
 Evaluation | Training
 ---|---
-এর স্বর্ণালী সময়ে প্রাক-কলম্বীয় আমেরিকায় সর্ববৃহৎ শহর ছিল। পরবর্তীকালে নতুন স্পেনের সুবেদারী প্রথায় কাবেসেরা হিসেবে পরিচিতি পায়। বর্তমানে তেনোচতিৎলানের ধ্বংসাবশেষ মেক্সিকো সিটির শহরতলীতে দেখতে পাওয়া যায়। | Mexico-Tenochtitlan (,), commonly known as Tenochtitlan () was an Aztec altepetl (city-state) located on an island in Lake Texcoco, in the Valley of Mexico. Founded on June 20, 1325, it became the capital of the expanding Aztec Empire in the 15th century, until it was captured by the Spanish in 1521. At its peak it was the largest city in the Pre-Columbian Americas. It subsequently became a cabecera of the Viceroyalty of New Spain. Today the ruins of Tenochtitlan are located in Mexico City&#x27;s downtown. Tenochtitlan was one of two Nahua altepetl (city-states) on the island, the other being Tlatelolco. Etymology Traditionally, the name Tenochtitlan was thought to come from Nahuatl tetl (&quot;rock&quot;) and nōchtli (&quot;prickly pear&quot;) and is often thought to mean, &quot;Among the prickly pears [growing among] rocks&quot;. However, one attestation in the late 16th-century manuscript known as &quot;the Bancroft dialogues&quot; suggest the second vowel was short
+া একটি সামুদ্রিক জাদুঘর আছে, যাতে হোবার্টের সাথে সমুদ্রের সম্পর্কের উপর পাঠদান করা হয়। অস্ট্রেলিয়ার প্রাচীনতম সামরিক ঘাঁটিটিও এখানে অবস্থিত, যেখানে বর্তমানে সামরিক জাদুঘর অবস্থিত। পুরাতন ও নতুন শিল্পকলা জাদুঘর বা মিউজিয়াম অফ ওল্ড অ্যান্ড নিউ আর্ট (Museum of Old and New Art, MONA) দক্ষিণ গোলার্ধের বৃহত্তম ব্যক্তিমালিকানাধীন জাদুঘর। নদীর তীরে অবস্থিত সালামাংকা চত্ত্বরে প্রতি শনিবার যে সালামাংকা হাটটি বসে, সেখানে ৩০০টি | The Museum of Old and New Art (MONA) is an art museum located within the Moorilla winery on the Berriedale peninsula in Hobart, Tasmania, Australia. It is the largest privately funded museum in the Southern Hemisphere. MONA houses ancient, modern and contemporary art from the David Walsh collection. Noted for its central themes of sex and death, the museum has been described by Walsh as a &quot;subversive adult Disneyland.&quot;
 
-### test_query288 · negative_test_query288_00004 · SAME
+### test_query1285 · negative_test_query1285_00004 · PARTIAL
 
-Windows 188706 / 846100 · Qwen rank 1 · Bison SAME · `final_mix/train/ctx_mhtrain2.jsonl` line 8675 passage 6
+Windows 200693 / 1393654 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 33564 passage 1
 
-Swampy Texcoco island, flag vision and chinampa expansion
+Both describe Salamanca Market&#x27;s Saturday opening, 300 stalls and crafts and produce, while adding different tourist details.
 
 Evaluation | Training
 ---|---
-আজটেক সভ্যতায় টেক্সকোকো হ্রদকে ছোট জলাভূমি সমৃদ্ধ দ্বীপ হিসেবে দেখা হয যা বর্তমানে মেক্সিকার জাতীয় প্রতীক ও মেক্সিকান পতাকায় অমর হয়ে ধরা দিচ্ছে। প্রতিকূল ভূখণ্ডে তারা তাদের শহরে ভবন তৈরি করে, ভাসমান বাগান নামে পরিচিত চিনাপা পদ্ধতিতে কৃষিকাজ করে শুষ্ক দ্বীপকে বর্ধিত করেছিল। | The Mexica saw this vision on what was then a small swampy island in Lake Texcoco, a vision that is now immortalized in Mexico&#x27;s coat of arms and on the Mexican flag. Not deterred by the unfavourable terrain, they set about building their city, using the chinampa system (misnamed as ``floating gardens &#x27;&#x27;) for agriculture and to dry and expand the island.
+ালামাংকা চত্ত্বরে প্রতি শনিবার যে সালামাংকা হাটটি বসে, সেখানে ৩০০টি অস্থায়ী দোকানে স্থানীয়ভাবে উৎপাদিত টাটকা খাদ্যদ্রব্যের পাশাপাশি স্থানীয় হস্ত ও কারুশিল্পজাত দ্রব্য বিক্রি করা হয়। এছাড়া ক্যাসকেড ব্রিউয়ারি বা মদ চোলাইকরণ কারখানা ও ক্যাডবেরি চকলেট প্রস্তুতকারক কারখানা দুইটিও পর্যটকদের জন্য আগ্রহজনক। ট্যাসমেনিয়ার অন্যান্য অংশে ভ্রমণ করতে হোবার্ট নগরী ভিত্তি হিসেবে কাজ করে। | ・ロス・ギャラリー（Rebecca Roth Gallery）、最新ファッションはフォレスト・ドラゴン・アンド・ダブル・ダッフォディル（Forest Dragon and Double Daffodil）で探してみましょう。 土曜日に開かれるサラマンカ・マーケット（Salamanca Market）では300店もの店が、農産物、アート工芸品、ホームウェアなどを取り扱っています。 Port Arthur Historic Site, Port Arthur, TAS
 
-### test_query288 · negative_test_query288_00004 · PARTIAL
+### test_query1285 · negative_test_query1285_00006 · PARTIAL
 
-Windows 188706 / 601362 · Qwen rank 2 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 17039 passage 9
+Windows 200699 / 418904 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2789 passage 6
 
-Swampy Texcoco island, national emblem and chinampas
+Both connect the Tigers and Hurricanes to Hobart cricket, while adding different festival and sporting information.
 
 Evaluation | Training
 ---|---
-আজটেক সভ্যতায় টেক্সকোকো হ্রদকে ছোট জলাভূমি সমৃদ্ধ দ্বীপ হিসেবে দেখা হয যা বর্তমানে মেক্সিকার জাতীয় প্রতীক ও মেক্সিকান পতাকায় অমর হয়ে ধরা দিচ্ছে। প্রতিকূল ভূখণ্ডে তারা তাদের শহরে ভবন তৈরি করে, ভাসমান বাগান নামে পরিচিত চিনাপা পদ্ধতিতে কৃষিকাজ করে শুষ্ক দ্বীপকে বর্ধিত করেছিল। | ite for a great city whose location would be signaled by an Eagle eating a snake while perched atop a cactus. The Aztecs saw this vision on what was then a small swampy island in Lake Texcoco, a vision that is now immortalized in Mexico&#x27;s coat of arms and on the Mexican flag. Not deterred by the unfavourable terrain, they set about building their city, using the chinampa system (misnamed as &quot;floating gardens&quot;) for agriculture and to dry and expand the island. A thriving culture
+নৌকার উৎসব ঘটে। একই সময়ে রয়াল হোবার্ট রেগাটা উৎসবটিও পালিত হয়, যা ট্যাসমেনিয়ার সবচেয়ে প্রাচীন ক্রীড়া উৎসব। ক্রিকেট শহরের একটি জনপ্রিয় খেলা। শহরের পূর্ব তীরে বেলরিভ ওভাল নামের মাঠে ট্যাসমেনিয়ান টাইগার্স নামের ক্রিকেট দল তাদের নিজমাঠে অনুষ্ঠিত ম্যাচগুলি খেলে। হোবার্ট হারিকেনস নামের একটি নতুন দল অস্ট্রেলিয়ার বিগ ব্যাশ লীগে অংশগ্রহণ করছে। এখান থেকে বিশ্বমানের বেশ কিছু ক্রিকেট খেলোয়াড় এসেছেন, যাদের | amarans that regularly broke records when they were first launched. The state government tried using them on the Bass Strait run but eventually decided to discontinue the run because of concerns over viability and the suitability of the vessels for the extreme weather conditions sometimes experienced in the strait. Sport Sport is an important pastime in Tasmania, and the state has produced several famous sportsmen and women and also hosted several major sporting events. The Tasmanian Tigers cricket team represents the state successfully (for example the Sheffield Shield in 2007, 2011 and 2013) and plays its home games at the Bellerive Oval in Hobart; which is also the home ground for the Hobart Hurricanes in the Big Bash League. In addition, Bellerive Oval regularly hosts international cricket matches. Famous Tasmanian cricketers include David Boon and former Australian captain Ricky Ponting. Australian Rules Football is also popularly followed, with occasional discussion of a proposed Tasmanian team in the Australian Football League (AFL). Several AFL games have been played at
 
-### test_query288 · negative_test_query288_00005 · PARTIAL
+### test_query1285 · negative_test_query1285_00006 · PARTIAL
 
-Windows 188707 / 601349 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17039 passage 3
+Windows 200697 / 1527936 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 10090 passage 12
 
-Mexica dominance, Tenochtitlan enlargement and distant trade
+Both describe the Boxing Day route to Hobart, while training gives the 1953 departure time and route details.
 
 Evaluation | Training
 ---|---
-একটি সমৃদ্ধ সংস্কৃতির উত্তোরণ ঘটতে থাকে এবং মেক্সিকা সভ্যতা মেক্সিকার সর্বত্র ছড়িয়ে-ছিটিয়ে থাকা অন্যান্য উপজাতিদের উপর প্রভাব বিস্তার করতে থাকে। ছোট প্রাকৃতিক দ্বীপটির বিস্তৃতি ঘটিয়ে তেনোচতিৎলান মেসোআমেরিকায় সর্বাপেক্ষা বৃহৎ ও সর্বাপেক্ষা শক্তিধর শহরে পরিণত হয়। বাণিজ্যিক পথের উত্তোরণ ঘটিয়ে মেক্সিকো উপসাগর, প্রশান্ত মহাসাগর এবং এমনকি ইনকা সাম্রাজ্যের সাথে মালামাল পরিবহনে ব্যবহার করতো। | on the Mexican flag. Not deterred by the unfavourable terrain, they set about building their city, using the chinampa system (misnamed as &quot;floating gardens&quot;) for agriculture and to dry and expand the island. A thriving culture developed, and the Mexica civilization came to dominate other tribes around Mexico. The small natural island was perpetually enlarged as Tenochtitlan grew to become the largest and most powerful city in Mesoamerica. Commercial routes were developed that brought goods from places as far as the Gulf of Mexico, the Pacific Ocean and perhaps even the Inca Empire. After a flood of Lake Texcoco, the city was rebuilt under the rule of Ahuitzotl in a style that made it one of the grandest ever in Mesoamerica. Spanish conquistador Hernán Cortés arrived in Tenochtitlan on November 8, 1519. With an estimated population between 200,000 and 300,000, many scholars believe Tenochtitlan to have been among the largest cities in the world at that time. Compared to Europe, only Paris, Venice and Constantinople might have rivaled it. It was five times the size of the
+হোবার্ট নগরীটি জাহাজচালনা ও সমুদ্রের সাথে ঐতিহাসিক সম্পর্ক এখনও উদ্যাপন করে। ১৯৪৫ সাল থেকে প্রতি বছর ডিসেম্বরের ২৬ তারিখে বক্সিং দিবসে অস্ট্রেলিয়ার মূল ভূখণ্ডের সিডনি বন্দরনগরী থেকে হোবার্ট পর্যন্ত ডজন খানের ইয়াট জাহাজের প্রতিযোগিতা হয়। জাহাজগুলি শত শত কিলোমিটার সমুদ্রপথ পাড়ি দিয়ে ডারওয়েন্ট নদীর মোহনার পশ্চিম তীরে ক্যাস্ট্রে এস্প্লেনেডে (Castray Esplanade) এসে প্রতিযোগিতা শেষ করে। ১৯৯১ সাল থেকে প্রতি বছর যে | Hosted by the Cruising Yacht Club of Australia based in Sydney, New South Wales, the 1953 edition began on Sydney Harbour, at Noon on Boxing Day (26 December 1953), before heading south for 630 nautical miles (1,170 km) through the Tasman Sea, past Bass Strait, into Storm Bay and up the River Derwent, to cross the finish line in Hobart, Tasmania.
 
-### test_query288 · negative_test_query288_00007 · PARTIAL
+### test_query1285 · negative_test_query1285_00006 · PARTIAL
 
-Windows 188710 / 601350 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17039 passage 3
+Windows 200699 / 508312 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 8948 passage 4
 
-London size ratio, royal letter and soldiers&#x27; astonishment
+Both identify the Hurricanes as Hobart&#x27;s Big Bash team, while giving distinct venue, uniform and wider sport details.
 
 Evaluation | Training
 ---|---
-ি পাঁচগুণ বেশি ছিল। স্পেনীয় রাজাকে লেখা এক চিঠিতে কর্তেস লিখেছিলেন যে, তেনোচতিৎলান সেভিলে অথবা কর্ডোবার চেয়ে বেশি বড়। কর্তেসের লোকেরা নগরের দৃশ্যমালা দেখে বিস্মিত হয়ে যান ও অনেকেই আশ্চর্যান্বিত হয়ে পড়েন যা তারা স্বপ্নেও চিন্তা করতে পারেননি। | have been among the largest cities in the world at that time. Compared to Europe, only Paris, Venice and Constantinople might have rivaled it. It was five times the size of the London of Henry VIII. In a letter to the Spanish king, Cortés wrote that Tenochtitlan was as large as Seville or Córdoba. Cortes&#x27; men were in awe at the sight of the splendid city and many wondered if they were dreaming.
+নৌকার উৎসব ঘটে। একই সময়ে রয়াল হোবার্ট রেগাটা উৎসবটিও পালিত হয়, যা ট্যাসমেনিয়ার সবচেয়ে প্রাচীন ক্রীড়া উৎসব। ক্রিকেট শহরের একটি জনপ্রিয় খেলা। শহরের পূর্ব তীরে বেলরিভ ওভাল নামের মাঠে ট্যাসমেনিয়ান টাইগার্স নামের ক্রিকেট দল তাদের নিজমাঠে অনুষ্ঠিত ম্যাচগুলি খেলে। হোবার্ট হারিকেনস নামের একটি নতুন দল অস্ট্রেলিয়ার বিগ ব্যাশ লীগে অংশগ্রহণ করছে। এখান থেকে বিশ্বমানের বেশ কিছু ক্রিকেট খেলোয়াড় এসেছেন, যাদের | The Hobart Hurricanes are an Australian professional men&#x27;s Twenty20 cricket team based in Tasmania, Australia. They compete in Australia&#x27;s Twenty20 domestic cricket competition known as The Big Bash League, representing Hobart. The Hurricanes play their home matches at Blundstone Arena. The Hurricanes wear a purple cricket uniform.
 
-### test_query288 · negative_test_query288_00007 · PARTIAL
+### test_query1285 · negative_test_query1285_00006 · PARTIAL
 
-Windows 188709 / 601350 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17039 passage 3
+Windows 200697 / 511213 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9398 passage 8
 
-World city ranking, European rivals and Tudor London ratio
+Both describe the annual Boxing Day route and Derwent finish, while training adds 2001 race details.
 
 Evaluation | Training
 ---|---
-৮ নভেম্বর, ১৫১৯ তারিখে তেনোচতিৎলানে স্পেনীয় দখলদার হার্নান কর্তেস এ শহরে আসেন। এসময় শহরের জনসংখ্যা আনুমানিক ২,০০,০০০ থেকে ৩,০০,০০০ ছিল। অনেক পণ্ডিত মনে করেন যে, ঐ সময়ে তেনোচতিৎলান বিশ্বের অন্যতম সর্বাপেক্ষা বৃহৎ শহর ছিল। ইউরোপের সাথে তুলনান্তে কেবলমাত্র প্যারিস, ভেনিস এবং কনস্টান্টিনোপল এর চেয়ে এগিয়ে ছিল। লন্ডনের অষ্টম হেনরির তুলনায় এটি পাঁচগুণ বেশি ছিল। স্পেনীয় রাজাকে লেখা এক চিঠিতে কর্তেস লিখেছিলেন | have been among the largest cities in the world at that time. Compared to Europe, only Paris, Venice and Constantinople might have rivaled it. It was five times the size of the London of Henry VIII. In a letter to the Spanish king, Cortés wrote that Tenochtitlan was as large as Seville or Córdoba. Cortes&#x27; men were in awe at the sight of the splendid city and many wondered if they were dreaming.
+হোবার্ট নগরীটি জাহাজচালনা ও সমুদ্রের সাথে ঐতিহাসিক সম্পর্ক এখনও উদ্যাপন করে। ১৯৪৫ সাল থেকে প্রতি বছর ডিসেম্বরের ২৬ তারিখে বক্সিং দিবসে অস্ট্রেলিয়ার মূল ভূখণ্ডের সিডনি বন্দরনগরী থেকে হোবার্ট পর্যন্ত ডজন খানের ইয়াট জাহাজের প্রতিযোগিতা হয়। জাহাজগুলি শত শত কিলোমিটার সমুদ্রপথ পাড়ি দিয়ে ডারওয়েন্ট নদীর মোহনার পশ্চিম তীরে ক্যাস্ট্রে এস্প্লেনেডে (Castray Esplanade) এসে প্রতিযোগিতা শেষ করে। ১৯৯১ সাল থেকে প্রতি বছর যে | The 2001 Sydney to Hobart Yacht Race, was the 57th annual running of the &quot;blue water classic&quot; Sydney to Hobart Yacht Race. As in past editions of the race, it was hosted by the Cruising Yacht Club of Australia based in Sydney, New South Wales. As with previous Sydney to Hobart Yacht Races, the 2001 edition began on Sydney Harbour, at noon on Boxing Day (26 December 2001), before heading south for 630 nautical miles (1,170 km) through the Tasman Sea, past Bass Strait, into Storm Bay and up the River Derwent, to cross the finish line in Hobart, Tasmania.
 
-### test_query288 · negative_test_query288_00007 · PARTIAL
+### test_query1285 · negative_test_query1285_00006 · PARTIAL
 
-Windows 188709 / 601347 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17039 passage 2
+Windows 200697 / 511208 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9398 passage 2
 
-Cortés arrived, sent royal letter, population exceeded 200,000
+Both describe the annual Boxing Day Sydney–Hobart race and Derwent finish, while training adds the 2012 edition&#x27;s specifics.
 
 Evaluation | Training
 ---|---
-৮ নভেম্বর, ১৫১৯ তারিখে তেনোচতিৎলানে স্পেনীয় দখলদার হার্নান কর্তেস এ শহরে আসেন। এসময় শহরের জনসংখ্যা আনুমানিক ২,০০,০০০ থেকে ৩,০০,০০০ ছিল। অনেক পণ্ডিত মনে করেন যে, ঐ সময়ে তেনোচতিৎলান বিশ্বের অন্যতম সর্বাপেক্ষা বৃহৎ শহর ছিল। ইউরোপের সাথে তুলনান্তে কেবলমাত্র প্যারিস, ভেনিস এবং কনস্টান্টিনোপল এর চেয়ে এগিয়ে ছিল। লন্ডনের অষ্টম হেনরির তুলনায় এটি পাঁচগুণ বেশি ছিল। স্পেনীয় রাজাকে লেখা এক চিঠিতে কর্তেস লিখেছিলেন | In a letter to the Spanish king, Cortés wrote that Tenochtitlan was as large as Seville or Córdoba. Cortes&#x27; men were in awe at the sight of the splendid city and many wondered if they were dreaming. Although some popular sources put the number as high as 350,000, the most common estimates of the population are of over 200,000 people. One of the few comprehensive academic surveys of Mesoamerican city and town sizes arrived at a population of 212,500 living on , It is also said that at one time, Moctezuma had rule over an empire of almost five million people in central and southern Mexico because he had extended his rule to surrounding territories to gain tribute and prisoners to sacrifice to the gods. The coming of Cortés When Cortés and his men arrived to Tenochtitlan, Moctezuma II, who precariously ruled over a large empire, chose to welcome Cortés as an honored guest, rather than risk a war which might quickly be joined by aggrieved indigenous people. The persistent myth that Cortés was seen as a god has been put to rest by historians such as Camilla Townsend. As
+হোবার্ট নগরীটি জাহাজচালনা ও সমুদ্রের সাথে ঐতিহাসিক সম্পর্ক এখনও উদ্যাপন করে। ১৯৪৫ সাল থেকে প্রতি বছর ডিসেম্বরের ২৬ তারিখে বক্সিং দিবসে অস্ট্রেলিয়ার মূল ভূখণ্ডের সিডনি বন্দরনগরী থেকে হোবার্ট পর্যন্ত ডজন খানের ইয়াট জাহাজের প্রতিযোগিতা হয়। জাহাজগুলি শত শত কিলোমিটার সমুদ্রপথ পাড়ি দিয়ে ডারওয়েন্ট নদীর মোহনার পশ্চিম তীরে ক্যাস্ট্রে এস্প্লেনেডে (Castray Esplanade) এসে প্রতিযোগিতা শেষ করে। ১৯৯১ সাল থেকে প্রতি বছর যে | The 2012 Sydney to Hobart Yacht Race, sponsored by Rolex, was the 68th annual running of the &quot;blue water classic&quot; Sydney to Hobart Yacht Race. As in past editions of the race, it was hosted by the Cruising Yacht Club of Australia based in Sydney, New South Wales. As with previous Sydney to Hobart Yacht Races, the 2012 edition began on Sydney Harbour, at 1pm on Boxing Day (26 December 2012), before heading south for 630 nautical miles (1,170 km) through the Tasman Sea, past Bass Strait, into Storm Bay and up the River Derwent, to cross the finish line in Hobart, Tasmania.
 
-### test_query29 · negative_test_query29_00001 · PARTIAL
+### test_query1285 · negative_test_query1285_00006 · PARTIAL
 
-Windows 185603 / 799701 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 14349 passage 0
+Windows 200697 / 1190950 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 10664 passage 2
 
-Meiosis produces sexually distinct eggs and sperm
+Both describe the annual Boxing Day route and Derwent finish, while training adds 2006 race details.
 
 Evaluation | Training
 ---|---
-যৌন জনন: যৌন জননের জন্য একই প্রজাতির পরস্পর বিপরীত লিঙ্গের দু&#x27;টি জীবের সংশ্লিষ্টতার প্রয়োজন হয়&#124; এছাড়া, ক্লোনিং পদ্ধতিতেও জীবের বংশবিস্তার ঘটানো যায়&#124; অধিকাংশ উদ্ভিদ ও প্রাণিই এ প্রক্রিয়ায় প্রজননকর্ম সম্পাদন করে। এ ক্ষেত্রে পৃথক দুটি লিঙ্গের প্রাণিদেহে প্রজননের জন্য মিয়োসিস প্রক্রিয়ায় দুটি পৃথক ধরনের কোষ উৎপাদন প্রক্রিয়া ঘটে, পুংদেহে উৎপাদিত কোষকে শুক্রাণু এবং স্ত্রীদেহে উৎপাদিত কোষকে ডিম্বাণু বা | Sexual reproduction is a form of reproduction where two morphologically distinct types of specialized reproductive cells called gametes fuse together, involving a female&#x27;s large ovum (or egg) and a male&#x27;s smaller sperm. Each gamete contains half the number of chromosomes of normal cells. They are created by a specialized type of cell division, which only occurs in eukaryotic cells, known as meiosis. The two gametes fuse during fertilization to produce DNA replication and the creation of a single-celled zygote which includes genetic material from both gametes. In a process called genetic recombination, genetic material (DNA) joins up so that homologous chromosome sequences are aligned with each other, and this is followed by exchange of genetic information. Two rounds of cell division then produce four daughter cells with half the number of chromosomes from each original parent cell, and the same number of chromosomes as both parents, though self-fertilization can occur. For instance, in human reproduction each human cell contains 46 chromosomes, 23 pairs, except gamete cells, which
+হোবার্ট নগরীটি জাহাজচালনা ও সমুদ্রের সাথে ঐতিহাসিক সম্পর্ক এখনও উদ্যাপন করে। ১৯৪৫ সাল থেকে প্রতি বছর ডিসেম্বরের ২৬ তারিখে বক্সিং দিবসে অস্ট্রেলিয়ার মূল ভূখণ্ডের সিডনি বন্দরনগরী থেকে হোবার্ট পর্যন্ত ডজন খানের ইয়াট জাহাজের প্রতিযোগিতা হয়। জাহাজগুলি শত শত কিলোমিটার সমুদ্রপথ পাড়ি দিয়ে ডারওয়েন্ট নদীর মোহনার পশ্চিম তীরে ক্যাস্ট্রে এস্প্লেনেডে (Castray Esplanade) এসে প্রতিযোগিতা শেষ করে। ১৯৯১ সাল থেকে প্রতি বছর যে | The 2006 Sydney to Hobart Yacht Race, sponsored by Rolex, was the 62nd annual running of the &quot;blue water classic&quot; Sydney to Hobart Yacht Race. As in past editions of the race, it was hosted by the Cruising Yacht Club of Australia based in Sydney, New South Wales. As with previous Sydney to Hobart Yacht Races, the 2006 edition began on Sydney Harbour, at 1pm on Boxing Day (26 December 2006), before heading south for 630 nautical miles (1,170 km) through the Tasman Sea, past Bass Strait, into Storm Bay and up the River Derwent, to cross the finish line in Hobart, Tasmania.
 
-### test_query29 · negative_test_query29_00001 · PARTIAL
+### test_query1286 · negative_test_query1286_00000 · PARTIAL
 
-Windows 185604 / 799701 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 14349 passage 0
+Windows 200702 / 466525 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5315 passage 8
 
-Sperm egg fusion produces zygote with parental material
+Both explain salivary amylase hydrolyzing starch to sugars, while evaluation adds taste and training mentions pancreas and oobleck.
 
 Evaluation | Training
 ---|---
-হে উৎপাদিত কোষকে শুক্রাণু এবং স্ত্রীদেহে উৎপাদিত কোষকে ডিম্বাণু বা ডিম্ব বলে&#124; এই দুটি কোষ পরস্পর সম্মিলিত হয়ে নিষিক্ত হয় এবং তা থেকে জাইগোট বা গ্যামেট সৃষ্টি হয়&#124; এই জাইগোটই পরবর্তীকালে নতুন সন্তান হিসেবে আবির্ভূত হয়&#124; যে সকল প্রাণী একই দেহে পুং ও স্ত্রী উভয় প্রকারের জনন কোষ উৎপন্ন করে তাদের হারমাফ্রোডাইট বলে। উদ্ভিদ জগতে এটি ব্যাপকভাবে দেখা যায়। উদাহরণস্বরূপ, অধিকাংশ প্রজাতির শামুক এবং প্রায় সকল প্রজাতির | Sexual reproduction is a form of reproduction where two morphologically distinct types of specialized reproductive cells called gametes fuse together, involving a female&#x27;s large ovum (or egg) and a male&#x27;s smaller sperm. Each gamete contains half the number of chromosomes of normal cells. They are created by a specialized type of cell division, which only occurs in eukaryotic cells, known as meiosis. The two gametes fuse during fertilization to produce DNA replication and the creation of a single-celled zygote which includes genetic material from both gametes. In a process called genetic recombination, genetic material (DNA) joins up so that homologous chromosome sequences are aligned with each other, and this is followed by exchange of genetic information. Two rounds of cell division then produce four daughter cells with half the number of chromosomes from each original parent cell, and the same number of chromosomes as both parents, though self-fertilization can occur. For instance, in human reproduction each human cell contains 46 chromosomes, 23 pairs, except gamete cells, which
+অ্যামাইলেজ ( ) হলো একটি এনজাইম যা স্টার্চ(ল্যাটিন অ্যামাইলাম)-কে হাইড্রোলাইসিসের মাধ্যমে শর্করাতে পরিণত হতে সাহায্য করে। অ্যামাইলেজ মানুষ এবং অন্যান্য কিছু স্তন্যপায়ী প্রাণীর লালায় উপস্থিত থাকে এবং এটি পরিপাকের রাসায়নিক প্রক্রিয়া শুরু করে। যেসব খাবারে প্রচুর পরিমাণে স্টার্চ থাকে কিন্তু অল্প চিনি থাকে, (যেমন চাল এবং আলু) সেগুলি চিবানোর সময় কিছুটা মিষ্টি স্বাদ পাওয়া যায়; কারণ অ্যামাইলেজ তাদের কিছু | used as a potential drug deliver carrier. Certain starches, when mixed with water, will produce a non-newtonian fluid sometimes nicknamed &quot;oobleck&quot;. Hydrolysis The enzymes that break down or hydrolyze starch into the constituent sugars are known as amylases. Alpha-amylases are found in plants and in animals. Human saliva is rich in amylase, and the pancreas also secretes the enzyme. Individuals

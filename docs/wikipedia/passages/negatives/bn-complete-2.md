@@ -392,6 +392,86 @@ Evaluation | Training
 ---|---
 এটি(আলেকজান্দ্রিয়ার বাতিঘর) মিশরে নির্মাণ করা হয়েছিল। ধারণা করা হয় এটি টলেমীয় রাজবংশের সময়ে ২৮০ থেকে ২৪৭ খ্রিঃ পূর্বে নির্মাণ করা হয়েছিল। এর উচ্চতা ছিল ১২০ থেকে ১৩৭ মিটার। নির্মাণের পর প্রায় শত বর্ষ ধরে এটি পৃথিবীর অন্যতম উচু দালান হিসাবে চিহ্নিত ছিল। পরে ৯৫৬ থেকে ১৩২৩ খ্রিষ্টাব্দে যে কয়টি ভুমিকম্প হয়েছিল তাতে এটি ভেঙ্গে পড়ে। এটি হালিকারণেসাসের মুসলিয়ম এবং গিজার মহা পিরামিডের পরে তৃতীয় মানব | Lighthouse, one of the Seven Wonders of the World, reputed to be 138 m high, was situated. The first Ptolemy began the project, and the second Ptolemy (Ptolemy II Philadelphus) completed it, at a total cost of 800 talents. It took 12 years to complete and served as a prototype for all later lighthouses in the world. The light was produced by a furnace at the top and the tower was built mostly with solid blocks of limestone. The Pharos lighthouse was destroyed by an earthquake in the 14th century, making it the second longest surviving ancient wonder, after the Great Pyramid of Giza. A temple of Hephaestus also stood on Pharos at the head of the mole. In the 1st century, the population of Alexandria contained over 180,000 adult male citizens (from a papyrus dated 32 AD), in addition to a large number of freedmen, women, children and slaves. Estimates of the total population range from 216,000 to 500,000 to over 1,000,000, making it one of the largest cities ever built before the Industrial Revolution and the largest pre-industrial city that was not an imperial capital. Ancient
 
+### test_query1066 · negative_test_query1066_00000 · PARTIAL
+
+Windows 198123 / 770958 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 10219 passage 2
+
+Hawaii&#x27;s largest gateway city, business and Pacific cultural hub
+
+Evaluation | Training
+---|---
+হনুলুলু (, ), হাওয়াই অঙ্গরাজ্যের জনবহুল শহর, যুক্তরাষ্ট্রের ৪৬তম জনবহুল শহর। হনুলুলু মূলত পর্যটক কেন্দ্র। এটি হাওয়াই ও যুক্তরাষ্ট্রের প্রধান প্রবেশপথ। শহরটি আন্তর্জাতিক ব্যবসা, সামরিক প্রতিরক্ষার জন্য একটি প্রধান হাব এবং সেই সঙ্গে বিখ্যাত পূর্ব - পশ্চিম ও প্রশান্ত মহাসাগরীয় সংস্কৃতি, রান্না এবং ঐতিহ্যের সন্নিবেশ ঘটেছে এখানে। | Honolulu ( ; ] ) is the capital and largest city of the U.S. state of Hawaii. It is an unincorporated part of and the county seat of the City and County of Honolulu on the island of Oahu. The city is the main gateway to Hawaii and a major portal into the United States. The city is also a major hub for international business, military defense, as well as famously being host to a diverse variety of east-west and Pacific culture, cuisine, and traditions.
+
+### test_query1066 · negative_test_query1066_00007 · PARTIAL
+
+Windows 198130 / 770958 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 10219 passage 2
+
+Both identify Honolulu as Hawaii&#x27;s largest city and gateway, with different economic details.
+
+Evaluation | Training
+---|---
+হাওয়াইয়ান দ্বীপের বৃহত্তম শহর এবং এয়ারপোর্ট হিসাবে, হনলুলু বড় পর্যটন শিল্পের একটি প্রাকৃতিক গেটওয়ে হিসাবে কাজ করে, যার মাধ্যমে লক্ষ লক্ষ পর্যটক এনেছে এবং স্থানীয় অর্থনীতিতে বার্ষিক ১০ বিলিয়ন আমেরিকান ডলারের অবদান রাখে। | Honolulu ( ; ] ) is the capital and largest city of the U.S. state of Hawaii. It is an unincorporated part of and the county seat of the City and County of Honolulu on the island of Oahu. The city is the main gateway to Hawaii and a major portal into the United States. The city is also a major hub for international business, military defense, as well as famously being host to a diverse variety of east-west and Pacific culture, cuisine, and traditions.
+
+### test_query1067 · negative_test_query1067_00001 · PARTIAL
+
+Windows 198132 / 1371684 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 26407 passage 11
+
+Both describe the Quit India government, its duration and departments, while naming different participants and activities.
+
+Evaluation | Training
+---|---
+১৯৪০ এর দশকে কংগ্রেসের জাতীয়তাবাদী আন্দোলনে মাহিষ্যেরা মেদিনীপুরে ও দক্ষিণ বঙ্গে সামগ্রিকভাবে ছিলেন আসল শক্তি। প্রকৃতপক্ষে, ভারত ছাড়ো আন্দোলনে বেশিরভাগ নেতা ও আন্দোলনে অংশগ্রহণকারীরা ছিলেন মাহিষ্য। তারা তমলুকে সমান্তরাল জাতীয় সরকার ― তাম্রলিপ্ত জাতীয় সরকার গঠন করেন এবং এটি প্রায় দু-বছর চলেছিল। সরকারের নিজস্ব সেনাবাহিনী, বিচার ব্যবস্থা ও অর্থ দপ্তর ছিল। সমান্তরাল জাতীয় সরকারের মুখপত্র বিপ্লবী | The Tamralipta Jatiya Sarkar (Bengali : তাম্রলিপ্ত জাতীয় সরকার) or Tamluk National Government was an independent parallel government established in the areas of Tamluk and Contai subdivisions, now in Purba Medinipur, West Bengal, India, during the Quit India Movement (1942-1944). It was the first people’s government, which was established in British India amidst sloganeering of ‘British, Leave India!’, and had the honour of being only parallel government running independently for two years during British Raj. This national government was formed by Satish Chandra Samanta, who was the supreme leader till his arrest in June 1943, and he was aided by several ministers and protagonists like Sushil Kumar Dhara, Ajoy Mukherjee and Matangini Hazra. The parallel government had set up police stations, military departments, courts and revenue collection system, and had completely overthrown the civil government of the British by dispensing justice, maintaining peace and security, and helping the poor and the distressed. It was dismantled at the
+
+### test_query1068 · negative_test_query1068_00003 · PARTIAL
+
+Windows 198147 / 766339 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9571 passage 9
+
+Both describe Hindu cremation grounds and pyres, with separate location and ritual details.
+
+Evaluation | Training
+---|---
+হিন্দু রীতি অনুযায়ী, মৃতদেহকে সৎকারের জন্য শ্মশানে আনা হয়। সেখানে মুখাগ্নিকারীকে দক্ষিণার বিনিময়ে শ্মশানক্ষেত্রের নিকটে বসবাসকারী ডোমের হাত থেকে অগ্নি সংগ্রহ করে চিতা প্রজ্বালিত করতে হয়। | A shmashāna (or smashan) is a Hindu cremation ground, where dead bodies are brought to be burnt on a pyre. It is usually located near a river or body of water on the outskirts of village or town; as they are usually located near river ghats they are also called &quot;smashan ghat&quot;.
+
+### test_query1068 · negative_test_query1068_00004 · PARTIAL
+
+Windows 198148 / 953526 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 1773 passage 6
+
+Both describe traditional open pyres and modern furnaces, while training adds international historical context.
+
+Evaluation | Training
+---|---
+শ্মশানে মৃতদেহ সাধারণত দাহ করা হয় কাঠের তৈরি চিতায়। তবে আধুনিক কালে ভারতের অনেক শহরে আভ্যন্তরীণ শ্মশানগৃহে বৈদ্যুতিক বা গ্যাসের চুল্লিতেও শবদাহ করা হয়। | Cremation may serve as a funeral or post-funeral rite and as an alternative to burial. In some countries, including India and Nepal, cremation on an open-air pyre is an ancient tradition. Starting in the 19th century, cremation was introduced or reintroduced into other parts of the world. In modern times, cremation is commonly carried out with a closed furnace (cremator), at a crematorium.
+
+### test_query1068 · negative_test_query1068_00004 · PARTIAL
+
+Windows 198148 / 766339 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9571 passage 9
+
+Both mention burning bodies on pyres, while evaluation adds modern gas and electric cremation.
+
+Evaluation | Training
+---|---
+শ্মশানে মৃতদেহ সাধারণত দাহ করা হয় কাঠের তৈরি চিতায়। তবে আধুনিক কালে ভারতের অনেক শহরে আভ্যন্তরীণ শ্মশানগৃহে বৈদ্যুতিক বা গ্যাসের চুল্লিতেও শবদাহ করা হয়। | A shmashāna (or smashan) is a Hindu cremation ground, where dead bodies are brought to be burnt on a pyre. It is usually located near a river or body of water on the outskirts of village or town; as they are usually located near river ghats they are also called &quot;smashan ghat&quot;.
+
+### test_query1069 · negative_test_query1069_00003 · DIFFERENT
+
+Windows 198158 / 1270482 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 881 passage 0
+
+The only shared detail is progression from pre-eclampsia to eclampsia, amid different symptoms and test discussion.
+
+Evaluation | Training
+---|---
+এক্লাম্পসিয়া গর্ভকালীন একটি সমস্যা যেখানে প্রি-এক্লাম্পসিয়ায় আক্রান্তগর্ভবতী মায়েদের খিঁচুনি হয়। সাধারণত খিঁচুনির পূর্বে গর্ভবতী মহিলাদের উচ্চ রক্তচাপও প্রোটিনিউরিয়া(প্রসাবের মাধ্যমে প্রোটিন বের হওয়া) হয়। | ntradas no seu sangue. Ele deve chegar ao Brasil em 2012. A pré-eclâmpsia é uma doença em que a grávida sofre de pressão alta, inchaço e pode causar complicações renais e hepáticas e o quadro pode evoluir para a eclâmpsia, a principal causa de mortalidade materna. Com a descoberta precoce, é possível prevenir o problema que mata 50 mil grávidas todos os anos no mundo. Segundo estimativa dos médicos, o exame britânico deve aportar aqui no Brasil em um ano. Montamos uma lista de alguns dos exames que passaram a fazer parte mais recentemente do elenco pré-natal. Os mais novos exames OSCAR
+
+### test_query1069 · negative_test_query1069_00007 · PARTIAL
+
+Windows 198165 / 823180 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 4379 passage 15
+
+Both connect impaired breathing with hypoxia, while adding different causes and outcomes.
+
+Evaluation | Training
+---|---
+বলে। এমনও সম্ভব যে খিঁচুনির সময় শ্বাস সময়িকভাবে বন্ধ হয়ে যাবে বা অপর্যাপ্ত হবে এবং রোগিণীর শরীর ও মস্তিষ্কে অক্সিজেন স্বল্পতা দেখা দিবে যা হাইপোক্সিয়া নামে পরিচিত। | Asphyxia or asphyxiation is a condition of deficient supply of oxygen to the body that arises from abnormal breathing. An example of asphyxia is choking. Asphyxia causes generalized hypoxia, which affects primarily the tissues and organs. There are many circumstances that can induce asphyxia, all of which are characterized by an inability of an individual to acquire sufficient oxygen through breathing for an extended period of time. Asphyxia can cause coma or death.
+
 ### test_query107 · negative_test_query107_00005 · PARTIAL
 
 Windows 186644 / 1588642 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 19671 passage 5
@@ -411,6 +491,266 @@ Former westward Bhagirathi course and later change
 Evaluation | Training
 ---|---
 েছে। সেন আমলে ভাগীরথী নবদ্বীপের পশ্চিমে প্রবাহিত ছিল। পরবর্তীকালে কাটোয়া থেকে কালনা পর্যন্ত ভাগীরথীর আঁকাবাঁকা ধারা বারংবার গতি পরিবর্তন করে। ১৬৬৬ খ্রিস্টাব্দের তাভার্ণিয়ের ভ্রমণ বৃত্তান্ত অনুসারে তৎসময়ে জোয়ারের জল নবদ্বীপ পর্যন্ত আসতো। ১৬৬০ খ্রিস্টাব্দে প্রকাশিত ভেন-ড্রেন-ব্রুকের মানচিত্রে নবদ্বীপের পশ্চিমবাহিনী ভাগীরথীর আদি খাল চিহ্নিত আছে। ভাগীরথীর পূর্বে অবস্থিত বিস্তীর্ণ এই অঞ্চলের | The Bhagirathi river originally flowed down the west of Nabadwip in the past, forming a natural boundary between the districts of Purba Bardhaman and Nadia. With time it has shifted its course to where it is at present, cutting the city off from the rest of the Nadia district.
+
+### test_query1070 · negative_test_query1070_00000 · PARTIAL
+
+Windows 198166 / 1521504 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 9116 passage 4
+
+Both identify Balam and his roles, while training adds his birth, band and solo career.
+
+Evaluation | Training
+---|---
+কাজী মোহাম্মদ আলী জাহাঙ্গীর বালাম (যিনি বালাম নামে পরিচিত) বাংলাদেশের একজন সংগীতশিল্পী, সঙ্গীত পরিচালক, সুরকার ও কম্পোজার। | Kazi Md. Ali Balam Jahangir, famously known as Balam, (born 24 December 1976) is a Bangladeshi singer, guitarist, composer, and music producer. He was born in Dhamaron village in Tongibari Upazila of Munshiganj (Bikrampur) district. He used to be the lead guitarist/vocalist for the band Warfaze. Later he introduced himself as a solo singer.
+
+### test_query1071 · negative_test_query1071_00000 · PARTIAL
+
+Windows 198182 / 1627615 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 26391 passage 13
+
+Both describe Gotipua boys dressed as girls and dancing at temples, with different origins and performance details.
+
+Evaluation | Training
+---|---
+গোতিপুয়া ঘরানার উদ্ভব হয় খ্রিস্টীয় ষোড়শ শতাব্দীতে। এই ঘরানার উদ্ভবের অন্যতম কারণ ছিল বৈষ্ণবধর্মে নারীর নৃত্য স্বীকৃত ছিল না। গোতিপুয়ারা ছিল ছোটো ছোটো ছেলে; যাদের মেয়ে সাজিয়ে দেবদাসীদের দ্বারা নৃত্যশিক্ষা দেওয়া হত। এই সময় বৈষ্ণব কবিরা ওড়িয়া ভাষায় অনেক রাধাকৃষ্ণ-বিষয়ক পদ রচনা করেন। গোতিপুয়ারা এই সকল পদের সঙ্গতে মন্দিরের বাহির প্রাঙ্গনে নৃত্য করত। | Traditional Odissi exists in two major styles, the first perfected by women and focussed on solemn, spiritual temple dance (maharis); the second perfected by boys dressed as girls (gotipuas) which diversified to include athletic and acrobatic moves, and were performed from festive occasions in temples to general folksy entertainment. Modern Odissi productions by Indian artists have presented a diverse range of experimental ideas, culture fusion, themes and plays.
+
+### test_query1075 · negative_test_query1075_00000 · PARTIAL
+
+Windows 198226 / 1128686 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 3910 passage 7
+
+Both give Luxembourg&#x27;s neighbors and EU institutional role, with different additional details and seat counts.
+
+Evaluation | Training
+---|---
+লুক্সেমবার্গ (/ ; ; ; ) বা গ্র্যান্ড ডাচি দে লুক্সেমবার্গ পশ্চিম ইউরোপের একটি স্থলবেষ্টিত দেশ। এর পশ্চিম ও উত্তরে বেলজিয়াম, পূর্বে জার্মানি এবং দক্ষিণে ফ্রান্স অবস্থিত। দেশটির রাজধানী হলো লুক্সেমবুর্গ শহর, যা ইউরোপীয় ইউনিয়নের চারটি অফিসিয়াল রাজধানীর একটি (অন্য তিনটি ব্রাসেল্‌স, ফ্রাঙ্কফুর্ট ও স্ট্রাসবার্গ)। দেশটির সংস্কৃতি, মানুষজন ও ভাষাগুলি তার প্রতিবেশীদের সাথে অত্যন্ত জড়িত। ফ্রান্স এবং জার্মানির | daptée à votre projet au Luxembourg Située dans le sud du Grand-Duché, la ville de Luxembourg est une cité cosmopolite et moderne à l’histoire millénaire. Confortablement installée au cœur de l’Europe entre la Belgique à l’ouest et au nord, l’Allemagne à l’est et la France au sud, la plus petite capitale européenne possède en effet de nombreux atouts qui ont fait d’elle un rouage essentiel sur l’échiquier européen. Sa position privilégiée lui a permis de devenir l’un des 3 sièges officiels de l’Union Européenne et d’héberger ses institutions juridictionnelles et financières (Cour de Justice, Banque d’investissement, Cour des comptes, Secrétariat général du Parlement, Office des publications…) ainsi que de nombreuses banques multinationales permettant à la ville d’accéder à une renommée mondiale et au rang de place financière internationale.
+
+### test_query1075 · negative_test_query1075_00000 · PARTIAL
+
+Windows 198226 / 1611317 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 23505 passage 14
+
+Both name the four EU seats, while training explains their institutional distribution and evaluation describes Luxembourg&#x27;s geography.
+
+Evaluation | Training
+---|---
+লুক্সেমবার্গ (/ ; ; ; ) বা গ্র্যান্ড ডাচি দে লুক্সেমবার্গ পশ্চিম ইউরোপের একটি স্থলবেষ্টিত দেশ। এর পশ্চিম ও উত্তরে বেলজিয়াম, পূর্বে জার্মানি এবং দক্ষিণে ফ্রান্স অবস্থিত। দেশটির রাজধানী হলো লুক্সেমবুর্গ শহর, যা ইউরোপীয় ইউনিয়নের চারটি অফিসিয়াল রাজধানীর একটি (অন্য তিনটি ব্রাসেল্‌স, ফ্রাঙ্কফুর্ট ও স্ট্রাসবার্গ)। দেশটির সংস্কৃতি, মানুষজন ও ভাষাগুলি তার প্রতিবেশীদের সাথে অত্যন্ত জড়িত। ফ্রান্স এবং জার্মানির | The seven institutions of the European Union (EU) are seated in four different cities, which are Brussels (Belgium), Frankfurt am Main (Germany), Luxembourg (Luxembourg) and Strasbourg (France), rather than being concentrated in a single capital city. All four were chosen, among various reasons, for their location halfway between France and Germany, the countries whose rivalry led to two World Wars and whose reconciliation paved the way for European integration. The EU agencies and other bodies are located all across the union, but usually not fixed in the treaties. The Hague is the only exception, as the fixed seat of the Agency for Law Enforcement Cooperation (Europol). Luxembourg City is the EU capital that can lay claim to having the most of the seven EU institutions based wholly or partly upon its territory, with only the European Council and European Central Bank not having a presence in the city. Over the years, Brussels has become the EU&#x27;s political hub, with the College of the Commissioners – the European Commission&#x27;s politically accountable executive – and the European
+
+### test_query1075 · negative_test_query1075_00001 · PARTIAL
+
+Windows 198229 / 478989 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 534 passage 13
+
+Both identify Henri and the sole sovereign grand duchy, while adding different historical or economic information.
+
+Evaluation | Training
+---|---
+র হিসাবে, এটি গ্র্যান্ড ডিউক হেনরির নেতৃত্বে রয়েছে এবং এটি বিশ্বের একমাত্র অবশিষ্ট সার্বভৌম গ্র্যান্ড ডাচি । লুক্সেমবার্গ একটি উন্নত দেশ, যেখানে একটি উন্নত অর্থনীতি এবং বিশ্বের সর্বোচ্চ জিডিপি (পিপিপি) মাথাপিছু । সুবিশাল দুর্গ এবং পুরানো শহরটির ব্যতিক্রমী সংরক্ষণের কারণে ১৯৯৪ সালে লুক্সেমবার্গ শহরটিকে তার পুরানো কোয়ার্টার এবং দুর্গগুলিকে ইউনেস্কো ওয়ার্ল্ড হেরিটেজ সাইট হিসাবে ঘোষণা করা হয়েছিল। | The Grand Duke of Luxembourg is the monarchical head of state of Luxembourg. Luxembourg has been a grand duchy since 15 March 1815, when it was elevated from a duchy, and was in personal union with the United Kingdom of the Netherlands until 1890 under the House of Orange - Nassau and is the world&#x27;s only sovereign grand duchy. Since 1815, there have been nine monarchs of Luxembourg, including the incumbent, Henri.
+
+### test_query1075 · negative_test_query1075_00002 · PARTIAL
+
+Windows 198230 / 1200043 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 1036 passage 4
+
+Both tie Sigfried to early Luxembourg and St. Maximin, while differing in biographical and acquisition details.
+
+Evaluation | Training
+---|---
+লুক্সেমবার্গের ইতিহাস ৯৬৩ সালে থেকে শুরু হয় বলে মনে করা হয়, যখন কাউন্ট সিগফ্রাইড একটি পাথুরে শৈলান্তরীপ এবং এর রোমান যুগের দুর্গগুলিকে লুসিলিনবুরহুক, &quot;লিটল ক্যাসেল&quot; নামে পরিচিত এবং কাছাকাছি ট্রিয়ারের সেন্ট ম্যাক্সিমিনের ইম্পেরিয়াল অ্যাবে থেকে আশেপাশের এলাকা অর্জন করে। সিগফ্রিডের বংশধররা বিবাহ, যুদ্ধ এবং ভাসাল সম্পর্কের মাধ্যমে তাদের অঞ্চল বৃদ্ধি করেছিল। ১৩ শতকের শেষের দিকে, লুক্সেমবার্গের গণনা একটি | Sigfried (or Siegfried) (– 28 October 998) was count of the Ardennes and the first person to rule Luxembourg. He was an advocate of the abbeys of St. Maximin in Trier and Saint Willibrord in Echternach. He may have been the son of Count Palatine Wigeric of Lotharingia and Cunigunda. He was the founder of the House of Luxembourg, a branch of the House of Ardennes.
+
+### test_query1075 · negative_test_query1075_00003 · PARTIAL
+
+Windows 198234 / 478989 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 534 passage 13
+
+Both describe Luxembourg&#x27;s grand duchy and William&#x27;s link to the Netherlands, with different historical coverage.
+
+Evaluation | Training
+---|---
+১৮১৫ সালে ভিয়েনার কংগ্রেসে বর্তমান লুক্সেমবার্গের রাজ্য প্রথম আবির্ভূত হয়। গ্র্যান্ড ডাচি, তার শক্তিশালী দুর্গ সহ, ফ্রান্সের আরেকটি আক্রমণের বিরুদ্ধে শহরটিকে রক্ষা করার জন্য একটি প্রুশিয়ান গ্যারিসন সহ নেদারল্যান্ডের উইলিয়াম I-এর ব্যক্তিগত দখলে একটি স্বাধীন রাষ্ট্রে পরিণত হয়েছিল। ১৮৩৯ সালে, বেলজিয়ান বিপ্লবের অশান্তির পরে, লুক্সেমবার্গের বিশুদ্ধভাবে ফরাসি-ভাষী অংশ বেলজিয়ামের কাছে হস্তান্তর করা হয় | The Grand Duke of Luxembourg is the monarchical head of state of Luxembourg. Luxembourg has been a grand duchy since 15 March 1815, when it was elevated from a duchy, and was in personal union with the United Kingdom of the Netherlands until 1890 under the House of Orange - Nassau and is the world&#x27;s only sovereign grand duchy. Since 1815, there have been nine monarchs of Luxembourg, including the incumbent, Henri.
+
+### test_query1075 · negative_test_query1075_00003 · PARTIAL
+
+Windows 198234 / 1377923 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 28293 passage 8
+
+Both describe the 1839 transfer to Belgium and Luxembourg sovereignty, with differing 1815 details.
+
+Evaluation | Training
+---|---
+১৮১৫ সালে ভিয়েনার কংগ্রেসে বর্তমান লুক্সেমবার্গের রাজ্য প্রথম আবির্ভূত হয়। গ্র্যান্ড ডাচি, তার শক্তিশালী দুর্গ সহ, ফ্রান্সের আরেকটি আক্রমণের বিরুদ্ধে শহরটিকে রক্ষা করার জন্য একটি প্রুশিয়ান গ্যারিসন সহ নেদারল্যান্ডের উইলিয়াম I-এর ব্যক্তিগত দখলে একটি স্বাধীন রাষ্ট্রে পরিণত হয়েছিল। ১৮৩৯ সালে, বেলজিয়ান বিপ্লবের অশান্তির পরে, লুক্সেমবার্গের বিশুদ্ধভাবে ফরাসি-ভাষী অংশ বেলজিয়ামের কাছে হস্তান্তর করা হয় | In June 1815, after the defeat of Napoleon in the Battle of Waterloo, Arlon went back to government of the Grand Duchy. By the Treaty of London in 1839, the grand duchy became fully sovereign and in turn geographically larger western part of the duchy, i.e. the province de Luxembourg including Arlon city was given to newly created Kingdom of Belgium.
+
+### test_query1075 · negative_test_query1075_00003 · PARTIAL
+
+Windows 198234 / 1377926 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 28293 passage 11
+
+Both connect the Belgian Revolution and 1839 partition, while evaluation adds the Congress of Vienna and garrison.
+
+Evaluation | Training
+---|---
+১৮১৫ সালে ভিয়েনার কংগ্রেসে বর্তমান লুক্সেমবার্গের রাজ্য প্রথম আবির্ভূত হয়। গ্র্যান্ড ডাচি, তার শক্তিশালী দুর্গ সহ, ফ্রান্সের আরেকটি আক্রমণের বিরুদ্ধে শহরটিকে রক্ষা করার জন্য একটি প্রুশিয়ান গ্যারিসন সহ নেদারল্যান্ডের উইলিয়াম I-এর ব্যক্তিগত দখলে একটি স্বাধীন রাষ্ট্রে পরিণত হয়েছিল। ১৮৩৯ সালে, বেলজিয়ান বিপ্লবের অশান্তির পরে, লুক্সেমবার্গের বিশুদ্ধভাবে ফরাসি-ভাষী অংশ বেলজিয়ামের কাছে হস্তান্তর করা হয় | The province was separated from the neighbouring Luxembourg by the Third Partition of Luxembourg, de jure in 1830–31 by the Conference of London dealing with the consequences of the Belgian Revolution of 1830, de facto in 1839, after William I, King of the Netherlands and Grand Duke of Luxembourg, agreed to its decisions and thus the province was given to the newly created Kingdom of Belgium.
+
+### test_query1075 · negative_test_query1075_00003 · PARTIAL
+
+Windows 198234 / 420900 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2887 passage 8
+
+Both connect Vienna and William I to Luxembourg, while training focuses on Dutch political history.
+
+Evaluation | Training
+---|---
+১৮১৫ সালে ভিয়েনার কংগ্রেসে বর্তমান লুক্সেমবার্গের রাজ্য প্রথম আবির্ভূত হয়। গ্র্যান্ড ডাচি, তার শক্তিশালী দুর্গ সহ, ফ্রান্সের আরেকটি আক্রমণের বিরুদ্ধে শহরটিকে রক্ষা করার জন্য একটি প্রুশিয়ান গ্যারিসন সহ নেদারল্যান্ডের উইলিয়াম I-এর ব্যক্তিগত দখলে একটি স্বাধীন রাষ্ট্রে পরিণত হয়েছিল। ১৮৩৯ সালে, বেলজিয়ান বিপ্লবের অশান্তির পরে, লুক্সেমবার্গের বিশুদ্ধভাবে ফরাসি-ভাষী অংশ বেলজিয়ামের কাছে হস্তান্তর করা হয় | Napoleon Bonaparte as a puppet kingdom governed by his brother Louis Bonaparte to control the Netherlands more effectively. However, King Louis Bonaparte tried to serve Dutch interests instead of his brother&#x27;s, and he was forced to abdicate on 1 July 1810. The Emperor sent in an army and the Netherlands became part of the French Empire until the autumn of 1813, when Napoleon was defeated in the Battle of Leipzig. William Frederick, son of the last stadtholder, returned to the Netherlands in 1813 and proclaimed himself Sovereign Prince of the Netherlands. Two years later, the Congress of Vienna added the southern Netherlands to the north to create a strong country on the northern border of France. William Frederick raised this United Netherlands to the status of a kingdom and proclaimed himself King William I. In addition, William became hereditary Grand Duke of Luxembourg in exchange for his German possessions. However, the Southern Netherlands had been culturally separate from the north since 1581, and rebelled. The south gained independence in 1830 as Belgium, while the personal
+
+### test_query1075 · negative_test_query1075_00005 · PARTIAL
+
+Windows 198239 / 1377926 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 28293 passage 11
+
+Both link Belgian independence and William to the 1839 settlement, while evaluation adds Prussia and the fortress dispute.
+
+Evaluation | Training
+---|---
+১৮৩০-১৮৩১ সালের বিজয়ী বেলজিয়ান বিপ্লবের পর বেলজিয়াম একটি স্বাধীন দেশ হওয়ার পর, এটি লুক্সেমবার্গের পুরো গ্র্যান্ড-ডাচিকে বেলজিয়ামের অংশ বলে দাবি করে, তবে ডাচ রাজা যিনি লুক্সেমবার্গের গ্র্যান্ড ডিউক এবং প্রুশিয়াও ছিলেন, তিনি তা করেননি। তারা লুক্সেমবার্গের শক্তিশালী দুর্গে তাদের দখল হারাতে চায় না এবং বেলজিয়ামের দাবির সাথে একমত হয়নি। ১৮৩৯ সালের লন্ডন চুক্তিতে এই বিরোধের সমাধান হবে যেখানে | The province was separated from the neighbouring Luxembourg by the Third Partition of Luxembourg, de jure in 1830–31 by the Conference of London dealing with the consequences of the Belgian Revolution of 1830, de facto in 1839, after William I, King of the Netherlands and Grand Duke of Luxembourg, agreed to its decisions and thus the province was given to the newly created Kingdom of Belgium.
+
+### test_query1075 · negative_test_query1075_00005 · PARTIAL
+
+Windows 198240 / 1377926 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 28293 passage 11
+
+Both discuss the 1839 partition, while evaluation adds languages and territory lost and training adds conference chronology.
+
+Evaluation | Training
+---|---
+একমত হয়নি। ১৮৩৯ সালের লন্ডন চুক্তিতে এই বিরোধের সমাধান হবে যেখানে লুক্সেমবার্গের তৃতীয় বিভাজনের সিদ্ধান্ত নেওয়া হয়েছিল। এই সময় অঞ্চলটি অর্ধেকেরও বেশি হ্রাস করা হয়েছিল, কারণ দেশের প্রধানত ফ্রাঙ্কোফোন পশ্চিম অংশ (কিন্তু তৎকালীন আরেলারল্যান্ডের লুক্সেমবার্গীয় -ভাষী অংশ) বেলজিয়ামের নতুন রাজ্যে স্থানান্তরিত হয়েছিল এবং এর সাথে লুক্সেমবার্গকে তার আধুনিক সীমানা দেওয়া হয়েছিল। . ১৮৩৯ সালের চুক্তিটি | The province was separated from the neighbouring Luxembourg by the Third Partition of Luxembourg, de jure in 1830–31 by the Conference of London dealing with the consequences of the Belgian Revolution of 1830, de facto in 1839, after William I, King of the Netherlands and Grand Duke of Luxembourg, agreed to its decisions and thus the province was given to the newly created Kingdom of Belgium.
+
+### test_query1075 · negative_test_query1075_00005 · PARTIAL
+
+Windows 198241 / 1377923 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 28293 passage 8
+
+Both describe the 1839 treaty and Luxembourg&#x27;s resultant extent or sovereignty, while training details the partition.
+
+Evaluation | Training
+---|---
+্সেমবার্গকে তার আধুনিক সীমানা দেওয়া হয়েছিল। . ১৮৩৯ সালের চুক্তিটি লুক্সেমবার্গের অবশিষ্ট জার্মানিক-ভাষী গ্র্যান্ড-ডাচির পূর্ণ স্বাধীনতাও প্রতিষ্ঠা করে। | In June 1815, after the defeat of Napoleon in the Battle of Waterloo, Arlon went back to government of the Grand Duchy. By the Treaty of London in 1839, the grand duchy became fully sovereign and in turn geographically larger western part of the duchy, i.e. the province de Luxembourg including Arlon city was given to newly created Kingdom of Belgium.
+
+### test_query1075 · negative_test_query1075_00005 · PARTIAL
+
+Windows 198241 / 1377926 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 28293 passage 11
+
+Both deal with the 1839 division, but evaluation focuses on remaining Luxembourg&#x27;s sovereignty and training on the Belgian province.
+
+Evaluation | Training
+---|---
+্সেমবার্গকে তার আধুনিক সীমানা দেওয়া হয়েছিল। . ১৮৩৯ সালের চুক্তিটি লুক্সেমবার্গের অবশিষ্ট জার্মানিক-ভাষী গ্র্যান্ড-ডাচির পূর্ণ স্বাধীনতাও প্রতিষ্ঠা করে। | The province was separated from the neighbouring Luxembourg by the Third Partition of Luxembourg, de jure in 1830–31 by the Conference of London dealing with the consequences of the Belgian Revolution of 1830, de facto in 1839, after William I, King of the Netherlands and Grand Duke of Luxembourg, agreed to its decisions and thus the province was given to the newly created Kingdom of Belgium.
+
+### test_query1075 · negative_test_query1075_00005 · PARTIAL
+
+Windows 198240 / 1377923 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 28293 passage 8
+
+Both describe the 1839 transfer of western Luxembourg to Belgium, with different territorial and sovereignty details.
+
+Evaluation | Training
+---|---
+একমত হয়নি। ১৮৩৯ সালের লন্ডন চুক্তিতে এই বিরোধের সমাধান হবে যেখানে লুক্সেমবার্গের তৃতীয় বিভাজনের সিদ্ধান্ত নেওয়া হয়েছিল। এই সময় অঞ্চলটি অর্ধেকেরও বেশি হ্রাস করা হয়েছিল, কারণ দেশের প্রধানত ফ্রাঙ্কোফোন পশ্চিম অংশ (কিন্তু তৎকালীন আরেলারল্যান্ডের লুক্সেমবার্গীয় -ভাষী অংশ) বেলজিয়ামের নতুন রাজ্যে স্থানান্তরিত হয়েছিল এবং এর সাথে লুক্সেমবার্গকে তার আধুনিক সীমানা দেওয়া হয়েছিল। . ১৮৩৯ সালের চুক্তিটি | In June 1815, after the defeat of Napoleon in the Battle of Waterloo, Arlon went back to government of the Grand Duchy. By the Treaty of London in 1839, the grand duchy became fully sovereign and in turn geographically larger western part of the duchy, i.e. the province de Luxembourg including Arlon city was given to newly created Kingdom of Belgium.
+
+### test_query1079 · negative_test_query1079_00001 · PARTIAL
+
+Windows 198278 / 605199 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17302 passage 3
+
+Both describe the seven-year detention on Ogygia, with different preceding and following events.
+
+Evaluation | Training
+---|---
+ওজিজিয়া দ্বীপে ওডিসিউস সাত বছর কালিপসোর হাতে বন্দী ছিলেন। কালিপসো ওডিসিউসের প্রেমে পড়ে বিবাহের পরিবর্তে অমরত্ব দানের প্রস্তাব রাখলেও ওডিসিউস সেই প্রস্তাব প্রত্যাখান করেন এবং ঘরে ফেরার জন্য আকুলতা প্রকাশ করতে থাকেন। আথিনার প্রার্থনা শুনে জিউস বার্তাবাহী দেবতা হার্মিসকে প্রেরণ করেন ওজিজিয়ায়। ওডিসিউসকে মুক্তিদানের আদেশ দেন তিনি। ওডিসিউস একটি ভেলা তৈরি করেন। পাথেয় হিসেবে কালিপসো এনে দেন বস্ত্র, খাদ্য ও | demands Odysseus&#x27; men be punished or else he will take the sun and shine it in the Underworld. Zeus fulfills Helios&#x27; demands by causing a shipwreck during a thunderstorm in which all but Odysseus drown. He washes ashore on the island of Ogygia, where Calypso compels him to remain as her lover for seven years. He finally
+
+### test_query1079 · negative_test_query1079_00001 · PARTIAL
+
+Windows 198278 / 605196 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17302 passage 0
+
+Both describe Calypso&#x27;s seven-year detention of Odysseus and Hermes&#x27;s intervention, while training adds later events.
+
+Evaluation | Training
+---|---
+ওজিজিয়া দ্বীপে ওডিসিউস সাত বছর কালিপসোর হাতে বন্দী ছিলেন। কালিপসো ওডিসিউসের প্রেমে পড়ে বিবাহের পরিবর্তে অমরত্ব দানের প্রস্তাব রাখলেও ওডিসিউস সেই প্রস্তাব প্রত্যাখান করেন এবং ঘরে ফেরার জন্য আকুলতা প্রকাশ করতে থাকেন। আথিনার প্রার্থনা শুনে জিউস বার্তাবাহী দেবতা হার্মিসকে প্রেরণ করেন ওজিজিয়ায়। ওডিসিউসকে মুক্তিদানের আদেশ দেন তিনি। ওডিসিউস একটি ভেলা তৈরি করেন। পাথেয় হিসেবে কালিপসো এনে দেন বস্ত্র, খাদ্য ও | causing a shipwreck during a thunderstorm in which all but Odysseus drown. He washes ashore on the island of Ogygia, where Calypso compels him to remain as her lover for seven years. He finally escapes when Hermes tells Calypso to release Odysseus. Odysseus is shipwrecked and befriended by the Phaeacians. After telling them his story, the Phaeacians, led by King Alcinous, agree to help Odysseus get home. They deliver him at night, while he is fast asleep, to a hidden harbor on Ithaca. He finds his way to the hut of one of his own former slaves, the swineherd Eumaeus, and also meets up with Telemachus returning from Sparta. Athena disguises Odysseus as a wandering beggar to learn how things stand in his household. When the disguised Odysseus returns after 20 years, he is recognized only by his faithful dog, Argos. Penelope announces in her long interview with the disguised hero that whoever can string Odysseus&#x27;s rigid bow and shoot an arrow through twelve axe shafts may have her hand. According to Bernard Knox, &quot;For the plot of the Odyssey, of course, her decision is the turning
+
+### test_query1079 · negative_test_query1079_00002 · PARTIAL
+
+Windows 198280 / 1324971 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 13761 passage 2
+
+Both recount Nausicaa&#x27;s dream, beach visit and meeting with Odysseus, while adding different details about the encounter and palace.
+
+Evaluation | Training
+---|---
+পরদিন সকালে এক বালিকার কলহাস্যে ঘুম ভাঙে ওডিসিউসের। এই বালিকাই ছিল নউসিকিয়া। রাতে আথিনার স্বপ্নাদেশ পেয়ে সকালে সে দাসীদের নিয়ে এসেছিল সমুদ্রতটে। ওডিসিউস তার কাছেই সাহায্য প্রার্থনা করেন। নউসিকিয়া ওডিসিউসকে বলে তার পিতা অ্যালসিনোয়াস ও মাতা আরিটির আতিথ্য গ্রহণের জন্য। ওডিসিউসের পরিচয় না জেনেই অ্যালসিনোয়াস গৃহে প্রত্যাবর্তনের জন্য অতিথিকে একটি জাহাজ দিতে প্রতিশ্রুত হন। ওডিসিউস সেখানে বেশ কিছুদিন | Meanwhile, the goddess Athena sneaks into the palace, disguised as a sea-captain&#x27;s daughter, and instructs princess Nausicaa (the daughter of King Alcinous) in her sleep to go to the seashore and wash her clothes. The next morning, Nausicaa and her maids go to the seashore, and after washing the clothes, start to play a game on the beach, with laughs, giggles and shouts. Odysseus, sleeping nearby exhausted from his adventure, is awakened by the shouts. He covers his nakedness with thick leaves and goes to ask for help from the group. Upon seeing the unkempt Odysseus in this state, the maids run away, but, Nausicaa, encouraged by Athena, stands her ground and talks to him. To excuse the maids, she admits that the Phaeacians are &quot;the farthermost of men, and no other mortals are conversant with them&quot;, so they run away since they have never seen a stranger before. Nausicaa, being hospitable, provides clothes, food and drink to Odysseus, and then directs him to the palace of King Alcinous.
+
+### test_query1079 · negative_test_query1079_00002 · PARTIAL
+
+Windows 198280 / 1324969 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 13761 passage 0
+
+Both identify Nausicaa&#x27;s parents and royal reception of Odysseus, with different narrative details.
+
+Evaluation | Training
+---|---
+পরদিন সকালে এক বালিকার কলহাস্যে ঘুম ভাঙে ওডিসিউসের। এই বালিকাই ছিল নউসিকিয়া। রাতে আথিনার স্বপ্নাদেশ পেয়ে সকালে সে দাসীদের নিয়ে এসেছিল সমুদ্রতটে। ওডিসিউস তার কাছেই সাহায্য প্রার্থনা করেন। নউসিকিয়া ওডিসিউসকে বলে তার পিতা অ্যালসিনোয়াস ও মাতা আরিটির আতিথ্য গ্রহণের জন্য। ওডিসিউসের পরিচয় না জেনেই অ্যালসিনোয়াস গৃহে প্রত্যাবর্তনের জন্য অতিথিকে একটি জাহাজ দিতে প্রতিশ্রুত হন। ওডিসিউস সেখানে বেশ কিছুদিন | According to Homer, Alcinous is the happy ruler of the Phaiacians in the island of Scheria, who has by Arete five sons and one daughter, Nausicaa. The description of his palace and his dominions, the mode in which Odysseus is received, the entertainments given to him, and the stories he related to the king about his own wanderings, occupy a considerable portion of Homer&#x27;s Odyssey (from book vi. to xiii.), and form one of its most charming parts. Alcinous has a squire, Pontonous, who serves wine during this feast.
+
+### test_query1079 · negative_test_query1079_00002 · PARTIAL
+
+Windows 198280 / 577152 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15312 passage 8
+
+Both describe Athena&#x27;s dream and Nausicaa&#x27;s aid to Odysseus, while training adds other interventions and evaluation details the royal welcome.
+
+Evaluation | Training
+---|---
+পরদিন সকালে এক বালিকার কলহাস্যে ঘুম ভাঙে ওডিসিউসের। এই বালিকাই ছিল নউসিকিয়া। রাতে আথিনার স্বপ্নাদেশ পেয়ে সকালে সে দাসীদের নিয়ে এসেছিল সমুদ্রতটে। ওডিসিউস তার কাছেই সাহায্য প্রার্থনা করেন। নউসিকিয়া ওডিসিউসকে বলে তার পিতা অ্যালসিনোয়াস ও মাতা আরিটির আতিথ্য গ্রহণের জন্য। ওডিসিউসের পরিচয় না জেনেই অ্যালসিনোয়াস গৃহে প্রত্যাবর্তনের জন্য অতিথিকে একটি জাহাজ দিতে প্রতিশ্রুত হন। ওডিসিউস সেখানে বেশ কিছুদিন | ysseus&#x27; cunning and shrewd nature quickly won Athena&#x27;s favour. In the realistic epic mode, however, she largely is confined to aiding him only from afar, as by implanting thoughts in his head during his journey home from Troy. Her guiding actions reinforce her role as the &quot;protectress of heroes&quot; or as mythologian Walter Friedrich Otto dubbed her the &quot;goddess of nearness&quot; due to her mentoring and motherly probing. It is not until he washes up on the shore of an island where Nausicaa is washing her clothes that Athena arrives personally to provide more tangible assistance. She appears in Nausicaa&#x27;s dreams to ensure that the princess rescues Odysseus and plays a role in his eventual escort to Ithaca. Athena appears in disguise to Odysseus upon his arrival, initially lying and telling him that Penelope, his wife, has remarried and that he is believed to be dead; but Odysseus lies back to her, employing skillful prevarications to protect himself. Impressed by his resolve and shrewdness, she reveals herself and tells him what he needs to know in order to win back his kingdom. She
+
+### test_query1079 · negative_test_query1079_00005 · PARTIAL
+
+Windows 198287 / 605198 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17302 passage 3
+
+Both mention Tiresias and Helios&#x27;s cattle, while training supplies many more encounters and the actual shipwreck.
+
+Evaluation | Training
+---|---
+উৎসর্গ করেন। ওডিসিউস ভষিষ্যদ্বক্তা টায়ারেসিয়াসের প্রেতাত্মাকে আবাহন করেন এবং জানতে পারেন যে যদি তিনি ও তাঁর দলবল থ্রিনাশিয়া দ্বীপে হেলিয়সের পবিত্র গবাদি পশু ভক্ষণ থেকে বিরত থাকেন, তাহলে তাঁরা ঘরে ফিরতে পারবেন। অন্যথায় তিনি তাঁর জাহাজ ও সমগ্র নাবিকদলকে খোয়াবেন। | of the world, where Odysseus sacrifices to the dead and summons the spirit of the old prophet Tiresias to advise him. Next Odysseus meets the spirit of his own mother, who had died of grief during his long absence. From her, he learns for the first time news of his own household, threatened by the greed of Penelope&#x27;s suitors. Odysseus also talks to his fallen war comrades and the mortal shade of Heracles. Returning to Circe&#x27;s island, she advises them on the remaining stages of the journey. They skirt the land of the Sirens, pass between the six-headed monster Scylla and the whirlpool Charybdis, where they row directly between the two. However, Scylla drags the boat towards her by grabbing the oars and eats six men. They land on the island of Thrinacia. There, Odysseus&#x27; men ignore the warnings of Tiresias and Circe and hunt down the sacred cattle of the sun god Helios. Helios tells Zeus what happened and demands Odysseus&#x27; men be punished or else he will take the sun and shine it in the Underworld. Zeus fulfills Helios&#x27; demands by causing a shipwreck during a thunderstorm in which
+
+### test_query1079 · negative_test_query1079_00005 · PARTIAL
+
+Windows 198287 / 813892 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 1649 passage 11
+
+Both describe the warning about Helios&#x27;s cattle, while training adds Eurylochus and the storm.
+
+Evaluation | Training
+---|---
+উৎসর্গ করেন। ওডিসিউস ভষিষ্যদ্বক্তা টায়ারেসিয়াসের প্রেতাত্মাকে আবাহন করেন এবং জানতে পারেন যে যদি তিনি ও তাঁর দলবল থ্রিনাশিয়া দ্বীপে হেলিয়সের পবিত্র গবাদি পশু ভক্ষণ থেকে বিরত থাকেন, তাহলে তাঁরা ঘরে ফিরতে পারবেন। অন্যথায় তিনি তাঁর জাহাজ ও সমগ্র নাবিকদলকে খোয়াবেন। | Tiresias and Circe both warn Odysseus to shun the isle of Helios. When Eurylochus begs to be allowed to land to prepare supper, Odysseus grudgingly agrees on condition that the crew swear that if they come upon a herd of cattle or a great flock of sheep, no one will kill any of them. They are held on the isle for a month by an unfavorable storm sent by Poseidon.
+
+### test_query1079 · negative_test_query1079_00005 · DIFFERENT
+
+Windows 198286 / 605217 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17302 passage 14
+
+Both show Odysseus departing Circe&#x27;s island westward, but the accounts describe distinct episodes and purposes.
+
+Evaluation | Training
+---|---
+রেন। এই ঔষধির প্রভাবে তিনি সার্সির জাদুর হাত থেকে নিস্তার লাভ করেন। ওডিসিউস সার্সিকে বাধ্য করেন তাঁর দলকে আবার মানুষের আকারে ফিরিয়ে দিতে। কিন্তু সার্সি কর্তৃক প্রলুব্ধ হয়ে তাঁরা এক বছর সার্সির কাছেই থেকে যান। শেষে সার্সিরই নির্দেশ মতো ওডিসিউস ও তাঁর দলবল মহাসাগর পার হয়ে জগতের পশ্চিম সীমায় উপনীত হন। সেখানে ওডিসিউস মৃতদের উদ্দেশ্যে পূজা উৎসর্গ করেন। ওডিসিউস ভষিষ্যদ্বক্তা টায়ারেসিয়াসের প্রেতাত্মাকে | es that won the Trojan War. In a famous passage, Dante has Odysseus relate a different version of his voyage and death from the one told by Homer. He tells how he set out with his men from Circe&#x27;s island for a journey of exploration to sail beyond the Pillars of Hercules and into the Western sea to find what adventures awaited
+
+### test_query1079 · negative_test_query1079_00006 · PARTIAL
+
+Windows 198289 / 605198 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17302 passage 3
+
+Both describe Scylla, Charybdis and the six men lost, while training includes additional stages.
+
+Evaluation | Training
+---|---
+বলেছিলেন তাঁকে যেন না খুলে দেওয়া হয়, খুলে দিলি তিনি জলে ঝাঁপ দেবেন। তারপর তাঁরা ছয় মাথাওয়ালা দৈত্য সিলা ও ঘূর্ণিস্রোত কারিবডিসের মধ্য দিয়ে যান। সিলা ওডিসিউসের ছয় জন লোককে গ্রাস করে। | of the world, where Odysseus sacrifices to the dead and summons the spirit of the old prophet Tiresias to advise him. Next Odysseus meets the spirit of his own mother, who had died of grief during his long absence. From her, he learns for the first time news of his own household, threatened by the greed of Penelope&#x27;s suitors. Odysseus also talks to his fallen war comrades and the mortal shade of Heracles. Returning to Circe&#x27;s island, she advises them on the remaining stages of the journey. They skirt the land of the Sirens, pass between the six-headed monster Scylla and the whirlpool Charybdis, where they row directly between the two. However, Scylla drags the boat towards her by grabbing the oars and eats six men. They land on the island of Thrinacia. There, Odysseus&#x27; men ignore the warnings of Tiresias and Circe and hunt down the sacred cattle of the sun god Helios. Helios tells Zeus what happened and demands Odysseus&#x27; men be punished or else he will take the sun and shine it in the Underworld. Zeus fulfills Helios&#x27; demands by causing a shipwreck during a thunderstorm in which
+
+### test_query1079 · negative_test_query1079_00007 · PARTIAL
+
+Windows 198290 / 813892 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 1649 passage 11
+
+Both describe the reluctant landing and a confining storm, with different attribution and subsequent details.
+
+Evaluation | Training
+---|---
+এরপর তাঁরা থ্রিনাশিয়া দ্বীপে অবতরণ করেন। ওডিসিউস দ্বীপটির থেকে দূরে থাকতে চাইলেও তাঁর লোকজন সেই ইচ্ছাকে অগ্রাহ্য করে। জিউস একটি ঝড় তুলে তাঁদের দ্বীপে থেকে যেতে বাধ্য করেন। সার্সি তাদের যে খাদ্য দিয়েছিলেন এর ফলে তা শেষ হয়ে যায়। ওডিসিউস যখন প্রার্থনা করতে গিয়েছিলেন, তখন তাঁর লোকজন টাইরিসিয়াস ও সার্সির সাবধানবাণী উপেক্ষা করে পবিত্র গবাদি পশু শিকার করে। হেলিওস জিউসের কাছে প্রার্থনা করেন এই অধর্মাচরণের | Tiresias and Circe both warn Odysseus to shun the isle of Helios. When Eurylochus begs to be allowed to land to prepare supper, Odysseus grudgingly agrees on condition that the crew swear that if they come upon a herd of cattle or a great flock of sheep, no one will kill any of them. They are held on the isle for a month by an unfavorable storm sent by Poseidon.
+
+### test_query1079 · negative_test_query1079_00007 · PARTIAL
+
+Windows 198290 / 605198 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17302 passage 3
+
+Both describe landing on Thrinacia, disregarding warnings and killing Helios&#x27;s cattle, with extra events in training.
+
+Evaluation | Training
+---|---
+এরপর তাঁরা থ্রিনাশিয়া দ্বীপে অবতরণ করেন। ওডিসিউস দ্বীপটির থেকে দূরে থাকতে চাইলেও তাঁর লোকজন সেই ইচ্ছাকে অগ্রাহ্য করে। জিউস একটি ঝড় তুলে তাঁদের দ্বীপে থেকে যেতে বাধ্য করেন। সার্সি তাদের যে খাদ্য দিয়েছিলেন এর ফলে তা শেষ হয়ে যায়। ওডিসিউস যখন প্রার্থনা করতে গিয়েছিলেন, তখন তাঁর লোকজন টাইরিসিয়াস ও সার্সির সাবধানবাণী উপেক্ষা করে পবিত্র গবাদি পশু শিকার করে। হেলিওস জিউসের কাছে প্রার্থনা করেন এই অধর্মাচরণের | of the world, where Odysseus sacrifices to the dead and summons the spirit of the old prophet Tiresias to advise him. Next Odysseus meets the spirit of his own mother, who had died of grief during his long absence. From her, he learns for the first time news of his own household, threatened by the greed of Penelope&#x27;s suitors. Odysseus also talks to his fallen war comrades and the mortal shade of Heracles. Returning to Circe&#x27;s island, she advises them on the remaining stages of the journey. They skirt the land of the Sirens, pass between the six-headed monster Scylla and the whirlpool Charybdis, where they row directly between the two. However, Scylla drags the boat towards her by grabbing the oars and eats six men. They land on the island of Thrinacia. There, Odysseus&#x27; men ignore the warnings of Tiresias and Circe and hunt down the sacred cattle of the sun god Helios. Helios tells Zeus what happened and demands Odysseus&#x27; men be punished or else he will take the sun and shine it in the Underworld. Zeus fulfills Helios&#x27; demands by causing a shipwreck during a thunderstorm in which
 
 ### test_query108 · negative_test_query108_00001 · PARTIAL
 
@@ -441,6 +781,126 @@ Euphrates hydroelectric irrigation dam completed in 1973
 Evaluation | Training
 ---|---
 কিন্তু নিম্ন অববাহিকাতে ফোরাতর জলধারার এই হ্রাস সিরিয়ার জন্য একটি বড় সমস্যা। সিরিয়া নিজে সেচ ও পানিবিদ্যুৎ উৎপাদনের লক্ষ্যে ফোরাতনদীর উপর আল সাওরা বাঁধ নির্মাণ করেছে। ১৯৭৩ সালে উত্তর মধ্য সিরিয়াতে বাঁধটি নির্মাণ শেষ হয় এবং এর পেছনের আসাদ জলাধার নামের জলাধারের ক্ষেত্রফল প্রায় ৬৪০ বর্গকিলোমিটার। তুরস্কের দক্ষিণ-পূর্ব আনাতোলিয়া প্রকল্পের কারণে বর্তমানে এটি যথেষ্ট পরিমাণে সেচের পানি ও বিদ্যুৎ উৎপাদন | The first plans for a dam in the Syrian part of the Euphrates date to 1927, but these were not carried out. In 1957, an agreement was reached with the Soviet Union for technical and financial aid for the construction of a dam in the Euphrates, and in 1960 a financial agreement was signed with West Germany. Another agreement to finance the project was signed with the Soviet Union in 1965. The project included a hydroelectric power station in the Tabqa Dam, and the construction of a vast irrigation network capable of irrigating of land on both sides of the Euphrates. Construction of the dam lasted between 1968 and 1973 and the flooding of the reservoir commenced in 1974 by reducing the flow of the Euphrates. The project was completed under the presidency of Hafez al-Assad as part of his modernization policies and agricultural reforms. In 1975, Iraq complained that the flow of the Euphrates had been reduced below an acceptable level and threatened to bomb the Tabqa Dam; mediation by Saudi Arabia and the Soviet Union eventually settled this dispute.
+
+### test_query1082 · negative_test_query1082_00001 · PARTIAL
+
+Windows 198312 / 1605392 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22484 passage 1
+
+Both describe predominantly marine bristle worms with parapodia and give approximate species counts, with different additional traits.
+
+Evaluation | Training
+---|---
+পলিকিটা (প্রায় ১২,০০০ প্রজাতি)। এর দেহ খণ্ডগুলিতে অনেক কিটা (&quot;লোম&quot;) থাকে। পলিকিটার পদ (ভরি) হিসাবে ব্যবহার হওয়া প্যারাপোডিয়া থাকে এবং সম্ভবত রসায়ন সংবেদী হিসাবে ব্যবহার হওয়া নিউসেল অরগান থাকে। বেশীরভাগই সামুদ্রিক, কিছু অল্প জলে অন্যদিকে অতি কমসংখ্যক মাটিতে বাস করে। | Polychaeta () is a paraphyletic class of generally marine annelid worms, commonly called bristle worms or polychaetes (). Each body segment has a pair of fleshy protrusions called parapodia that bear many bristles, called chaetae, which are made of chitin. More than 10,000 species are described in this class. Common representatives include the lugworm (Arenicola marina) and the sandworm or clam worm Alitta.
+
+### test_query1083 · negative_test_query1083_00007 · PARTIAL
+
+Windows 198330 / 1232038 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 7428 passage 8
+
+Both describe Band-e Amir irrigating 300 villages, while naming other distinct engineering projects.
+
+Evaluation | Training
+---|---
+টি বাঁধের বর্ণনা দিয়েছিলেন। তিনি জানিয়েছিলেন যে আহওয়াজের একটি 910 মিটার (3,000 ফুট) দীর্ঘ, [২ long] এবং এতে অনেক জল চাকা ছিল যা জলকে জলজালুতে প্রবাহিত করেছিল যার মধ্য দিয়ে এটি শহরের জলাশয়ে প্রবাহিত হয়েছিল। [২ 27] আর একটি, ব্যান্ড-ই-আমির বাঁধ, 300 টি গ্রামের জন্য সেচ সরবরাহ করেছিল। [২ 26] | -Muqaddasi also reports that he ordered the construction of a great dam between Shiraz and Estakhr in 960. The dam irrigated some 300 villages in Fars province and became known as &quot;Band-e Amir&quot; (Dam of the emir). Among his other major constructions was the digging of the Haffar channel, that joined the Karun river to the Shatt al-Arab river (the confluence of the Tigris and the Euphrates). The port of Khorramshahr was built on the Haffar, at its joining point with the Shatt al-Arab.
+
+### test_query1084 · negative_test_query1084_00000 · DIFFERENT
+
+Windows 198331 / 940129 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 1116 passage 13
+
+Both concern organized written reports, but training concerns laboratory procedures and evaluation gives a general definition.
+
+Evaluation | Training
+---|---
+প্রতিবেদন হলো এক প্রকার নথি, যা একটি নির্দিষ্ট শ্রোতা ও উদ্দেশ্যের জন্য একটি সংগঠিত বিন্যাসে তথ্য উপস্থাপন করে। যদিও প্রতিবেদনের সারাংশ মৌখিকভাবে প্রদান করা যেতে পারে, তবে সম্পূর্ণ প্রতিবেদন প্রায়শই লিখিত নথির আকারে প্রকাশ করা হয়। | grafía Qué es un reporte de laboratorio En primer lugar es importante saber que un reporte de laboratorio va más allá de un resumen experimental o una recolección sencilla de datos. El reporte de laboratorio es un documento formal que tiene una estructura específica que está orientada a describir a detalle cada uno de los procedimientos que se llevaron a cabo y cuáles fueron los resultados de dichas actividades. El reporte de laboratorio puede tener diferentes objetivos y debe ser redactado de forma organizada y con una estructura establecida, de manera que los lectores puedan comprender con claridad el método que se utilizó en la investigación científica. Para qué sirve un reporte de experimento
+
+### test_query1084 · negative_test_query1084_00003 · PARTIAL
+
+Windows 198335 / 1328532 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 14628 passage 10
+
+Both describe institutional reports conveying factual information, while giving different examples and training adds structure.
+
+Evaluation | Training
+---|---
+প্রাতিষ্ঠানিক প্রতিবেদন: কোনো প্রতিষ্ঠানের নিজস্ব প্রশাসনিক কাঠামো, কার্যাবলি, ঘটনা বা অবস্থা যাচাই করে সে সম্পর্কিত তথ্য, তত্ত্ব, উপাত্ত তুলে ধরে যে বিবরণী প্রণয়ন করা হয়, তাকে প্রাতিষ্ঠানিক প্রতিবেদন বলে। এই ধরনের প্রতিবেদন কোনো ব্যক্তি বা প্রতিষ্ঠান কর্তৃক আদিষ্ট হয়ে লেখা হয়। উদাহরণস্বরূপ, কোনো প্রতিষ্ঠানের বার্ষিক ভ্রমণ অথবা গ্রন্থাগার সম্পর্কে প্রতিবেদন, কোনো পরীক্ষাকেন্দ্রে গোলযোগ সম্পর্কিত | A business report is a document providing factual information about certain projects of an institution in a precise and accurate way. Business report writing, however, does not take a single format across different situations. It includes varieties of topics and objectives. It also has different purposes in different institutions. Examples of business reports are annual reports, monthly sales reports, feasibility studies, and progress reports. Because business reports are formal documents, they have to follow certain patterns to ensure that they address the needs of the company requiring it. Before writing the report, it is important to note the following essentials in outlining your report: the Terms of Reference, the Procedure, the Findings, and the Recommendations. In the first part of the report, it is important to determine the report’s purpose first. If it is a monthly sales report, the purpose is to give statistics of the company’s sales for a month. The following discussions will then center on these values and items of the company. It should also be indicated in this
+
+### test_query1085 · negative_test_query1085_00000 · PARTIAL
+
+Windows 198341 / 793867 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 13487 passage 9
+
+Both describe Honduras and the historical distinction from British Honduras, while giving different extra facts.
+
+Evaluation | Training
+---|---
+মধ্য আমেরিকার একটি দেশ এটি ।ইতিপূর্বে এটিকে স্প্যানিশ হন্ডুরাস বলা হতো ।কারণ ,ব্রিটিশ হন্ডুরাস নামের আরেকটি দেশ ছিলো ।সেটি এখন বেলিজের একটি অংশ। স্পেনের কাছ থেকে ১৮২১ সালে এই ছোট্ট দেশটি স্বাধীনতা লাভ করে । | Honduras ( ; ] ), officially the Republic of Honduras (Spanish: &quot;República de Honduras&quot; ), is a republic in Central America. It has at times been referred to as Spanish Honduras to differentiate it from British Honduras, which became modern-day Belize. Honduras is bordered to the west by Guatemala, to the southwest by El Salvador, to the southeast by Nicaragua, to the south by the Pacific Ocean at the Gulf of Fonseca, and to the north by the Gulf of Honduras, a large inlet of the Caribbean Sea.
+
+### test_query1085 · negative_test_query1085_00001 · PARTIAL
+
+Windows 198342 / 804530 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 59 passage 10
+
+Both place Maya in western Honduras within the Mesoamerican context, while training focuses on Copán.
+
+Evaluation | Training
+---|---
+প্রাচীন যুগে দেশটি Mesoamerican cultural area এর অংশ ছিলো। এরপর ,মধ্য আমেরিকাতে মায়া জাতির আধিপত্য তৈরি হয়। মায়ানরা হন্ডুরাসের পশ্চিম অংশে বাস করতো । তারা &#x27;চরতি&#x27; নামে পরিচিত ছিলো। ১৫০২ সালে প্রথম ইউরোপীয় হিসেবে কলম্বাস হন্ডুরাসে আসেন। | Copán is an archaeological site of the Maya civilization located in the Copán Department of western Honduras, not far from the border with Guatemala. It was the capital city of a major Classic period kingdom from the 5th to 9th centuries AD. The city was located in the extreme southeast of the Mesoamerican cultural region, on the frontier with the Isthmo - Colombian cultural region, and was almost surrounded by non-Maya peoples.
+
+### test_query1085 · negative_test_query1085_00002 · PARTIAL
+
+Windows 198343 / 610244 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17707 passage 15
+
+Both give Spanish colonial history and the 1821 and 1838 transitions, while adding different regional or local facts.
+
+Evaluation | Training
+---|---
+পরবর্তীতে ,Hernan Cortes এর নেতৃত্বে ১৫২৪ স্পানিশরা হন্ডুরাস দখল শুরু করে। পরবর্তী তিনশ শতাব্দী স্পানিশরাই তাদের শাসন করে। ১৮২১ সালে দেশটি স্বাধীন হবার পর United Provinces of Central America এ যোগ দেয় । ১৮৩৮ এ তারা এখান থেকে বের হয়ে সম্পূর্ণ স্বাধীন রাস্ট্র হিসেবে আত্মপ্রকাশ করে। ১৮৮০ সালে Comayagua থেকে তেগুচিগালাপায় হন্ডুরাসের রাজধানী স্হানান্তর করা হয়। স্বাধীনতার পর এদেশে ৩০০ এর মতো বিদ্রোহ হয় এবং ফলাফল হিসেবে বেশ কয়েকবার ক্ষমতায় | Volcanic eruptions and earthquakes occur frequently; these natural disasters have resulted in the loss of many lives and much property. In the Pre-Columbian era, Central America was inhabited by the indigenous peoples of Mesoamerica to the north and west and the Isthmo-Colombian peoples to the south and east. Soon after Christopher Columbus&#x27;s voyages to the Americas, the Spanish began to colonize the Americas. From 1609 until 1821, most of the territory within Central America—except for the lands that would become Belize and Panama—was governed as the Captaincy General of Guatemala. After achieving independence from Spain in 1821, the former Captaincy General was annexed to the First Mexican Empire, but soon seceded from Mexico to form the Federal Republic of Central America, which lasted from 1823 to 1838. The seven states finally became independent autonomous nations, beginning with Nicaragua, Honduras, Costa Rica, and Guatemala (1838), followed by El Salvador (1841), then Panama (1903), and finally Belize (1981). Different definitions &quot;Central America&quot; may mean different
+
+### test_query1086 · negative_test_query1086_00000 · PARTIAL
+
+Windows 198351 / 659250 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 4733 passage 13
+
+Both define an odd-sized median by sorting and selecting the middle, while using different examples and training adds the even case.
+
+Evaluation | Training
+---|---
+মধ্যক একটি ধারণা যা সংখ্যাতত্ত্বে সচরাচর ব্যবহৃত হয়। যদি এক প্রস্থ সংখ্যাকে মানানুক্রমিকভাবে সাজানো হয় তবে কেন্দ্রীয় সংখ্যাটিই হবে মধ্যক যার ওপরে থাকবে বড় মানের সংখ্যাগুলো এবং নিচে থাকবে ছোট সংখ্যাগুলো। ধরা যাক একটি পাড়ায় সাতজন বালক আছে যাদের বয়স ১৫, ৬, ১৪, ৮, ১০, ১৩ এবং ৯। মানানুক্রমে বয়সের উপাত্তটি হবে ৬, ৮, ৯, ১০, ১৩, ১৪ এবং ১৫ বৎসর। এ ক্ষেত্রে মধ্যক সংখ্যা হলো ১০। | Assistant: To find the median of a dot plot, follow these steps: 1. Arrange the dots in ascending order based on their values from left to right on the plot. 2. Count the number of dots on the plot (n). 3. If the number of dots is odd, find the dot in the middle. This dot represents the median. 4. If the number of dots is even, find the two dots in the middle. Take the average of these two dots to find the median. For example, let&#x27;s say you have a dot plot with the following values: 2, 4, 4, 5, 6, 7, 8. 1. Arrange the dots in ascending order: 2, 4, 4, 5, 6, 7, 8. 2. There are 7 dots on the plot. 3. Since the number of dots is odd, we look for the dot in the middle. In this case, it is the fourth dot. …
+
+### test_query1086 · negative_test_query1086_00002 · PARTIAL
+
+Windows 198353 / 659250 · Qwen rank 1 · Bison SAME · `final_mix/train/ctx_cm8k.jsonl` line 4733 passage 13
+
+Both explain sorting and odd and even medians, with an added worked example in training.
+
+Evaluation | Training
+---|---
+সসীম সংখ্যক উপাত্ত থেকে মধ্যক গণনা করতে হলে, প্রথমে সংখ্যাগুলোকে ছোট থেকে বড় মানের ক্রমানুসারে সাজিয়ে নিয়ে তারপর ঠিক মাঝের মানটিকে মধ্যক হিসেবে নির্বাচিত করতে হবে। জোড় সংখ্যক উপাত্তের ক্ষেত্রে কোনো মধ্যবর্তী মান পাওয়া যাবে না। সেক্ষেত্রে মধ্যক হবে মধ্যবর্তী দুটি মানের গড়। বর্ণিত সাধারণ পদ্ধতির মাধ্যমে গণনা করলে, সসীম উপাত্তের ক্ষেত্রে মধ্যক সর্বদাই অদ্বিতীয় একটি সংখ্যা। | Assistant: To find the median of a dot plot, follow these steps: 1. Arrange the dots in ascending order based on their values from left to right on the plot. 2. Count the number of dots on the plot (n). 3. If the number of dots is odd, find the dot in the middle. This dot represents the median. 4. If the number of dots is even, find the two dots in the middle. Take the average of these two dots to find the median. For example, let&#x27;s say you have a dot plot with the following values: 2, 4, 4, 5, 6, 7, 8. 1. Arrange the dots in ascending order: 2, 4, 4, 5, 6, 7, 8. 2. There are 7 dots on the plot. 3. Since the number of dots is odd, we look for the dot in the middle. In this case, it is the fourth dot. …
+
+### test_query1086 · negative_test_query1086_00003 · PARTIAL
+
+Windows 198354 / 627873 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 1460 passage 10
+
+Both explain the advantage of the median when outliers skew the mean, while evaluation gives additional conditions and limitations.
+
+Evaluation | Training
+---|---
+মধ্যক গড়-এর মতই কেন্দ্রীয় প্রবনতার পরিমাপক। কিন্তু বিন্যাসে বঙ্কিমতা থাকলে, বা বহিষ্কমানের উপস্থিতি অনুমিত হলে বা বিন্যাসের সর্বোচ্চ মান অজানা থাকলে কেন্দ্রীয় প্রবনতার পরিমাপক হিসেবে গড় অপেক্ষা মধ্যককেই শ্রেয় বলে গণ্য করা হয়। সমস্যা হলো তাত্ত্বিকভাবে মধ্যক গড়-এর মতন সুবিধাজনক নয়।gjjvfcbচসঃঠনঃটঠব | User: say it using simpler words: The median provides another layer of understanding, divesting the occasional outlier that might skew average results Assistant: The median gives us another way to look at the results. It helps us ignore the very high or very low numbers that could make the average seem different from what most people actually experienced.
+
+### test_query1087 · negative_test_query1087_00001 · PARTIAL
+
+Windows 198360 / 799915 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 14380 passage 2
+
+Both identify the joint venture, Joydeep and Shakib Khan, while training adds credits, plot and release details.
+
+Evaluation | Training
+---|---
+চলচ্চিত্রটি প্রাথমিকদিকে ভারত-বাংলাদেশ যৌথ প্রযোজনায় নির্মিত হওয়ার কথা ছিল, যা বাংলাদেশ থেকে কাট-অ্যাকশান এন্টারটেইনমেন্ট প্রোডাকশন হাউজের ব্যানারে পরিচালনার কথা ছিল অনন্য মামুন এবং ভারতের পশ্চিমবঙ্গ থেকে এসকে মুভিজের ব্যানারে পরিচালনার কথা ছিল জয়দীপ মুখার্জীর। যেখানে ভারত-বাংলাদেশ যৌথ প্রযোজনার চলচ্চিত্র হিসাবেই চুক্তিবদ্ধ হয়েছিলেন প্রধান অভিনেতা শাকিব খান। পরবর্তীতে বাংলাদেশে যৌথ প্রযোজনা | Nabab is a 2017 film directed by Joydeep Mukherjee and stars Bangladeshi film actor Shakib Khan. The film is an Indian-Bangladeshi joint venture produced by Abdul Aziz and Himanshu Dhanuka under the banner of Jaaz Multimedia and Eskay Movies. The story revolves around an intelligence agent from Bangladesh (Shakib Khan) tasked with a secret operation in West Bengal, India. The film also stars Subhasree Ganguly as Khan&#x27;s love interest and features Sabyasachi Chakrabarty, Amit Hasan, Kharaj Mukherjee, and Aparajita Adhya in supporting roles. The soundtrack album and background score of the film was composed by Savvy Gupta and Akassh. The film was released on 26 June 2017 on the occasion of Eid in Bangladesh and will be released in India on 28 July 2017.
+
+### test_query1088 · negative_test_query1088_00004 · PARTIAL
+
+Windows 198374 / 1603320 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22125 passage 0
+
+Both attribute basmati&#x27;s pandan-like aroma to the same compound, while adding different properties and examples.
+
+Evaluation | Training
+---|---
+বাসমতী চাল একটি সুগন্ধ যৌগ ২-অ্যাসিটাল-১-পাইরেলিনয়ের সুষম সংমিশ্রণ দ্বারা সৃষ্ট, যাতে একটি পণ্ডন-এর মত (পান্ডনস আম্যারলফোলিয়াস পাতার) গন্ধ আছে। এই সুগন্ধযুক্ত রাসায়নিক যৌগের প্রাকৃতিকভাবে প্রায় ০.০৯ পিপিএম-এর একটি স্তর ধারণ করে, যা অ-বাসমতী চাষের তুলনায় প্রায় ১২ গুণ বেশি হয়, যা বাসমতীকে তার স্বতন্ত্র সুবাস এবং স্বাদ দেয়। এটি মার্কিন যুক্তরাষ্ট্র এবং ইউরোপে অনুমোদিত একটি স্বাদযুক্ত এজেন্ট এবং সুবাসের | 2-Acetyl-1-pyrroline (2AP) is an aroma compound and flavor that gives freshly baked bread, jasmine rice and basmati rice, the herb pandan (Pandanus amaryllifolius), and bread flowers (Vallaris glabra) their customary smell. Many observers describe the smell as similar to &quot;hot, buttered popcorn&quot;, and it is credited for lending this odor to the scent of binturong (bearcat) urine. Fresh marking fluid (MF) and urine of the tiger (Indian, Amur or Siberian) and Indian leopard also have a strong aroma due to 2AP.
 
 ### test_query109 · negative_test_query109_00004 · PARTIAL
 
@@ -482,6 +942,156 @@ Evaluation | Training
 ---|---
 সৌরজগতের অতিকায় গ্রহগুলো যথা বৃহস্পতি, শনি, ইউরেনাস এবং নেপচুনের নিম্ন তাপমাত্রা এবং উচ্চতর মাধ্যাকর্ষণ তাদেরকে কম আণবিক ভরের গ্যাসসমূহকে আরও সহজেই ধরে রাখতে দেয়। এই গ্রহগুলোর হাইড্রোজেন – হিলিয়াম সমৃদ্ধ বায়ুমণ্ডল রয়েছে, সাথে সামান্য পরিমাণে জটিল যৌগ রয়েছে। | The atmosphere of Jupiter is the largest planetary atmosphere in the Solar System. It is mostly made of molecular hydrogen and helium in roughly solar proportions; other chemical compounds are present only in small amounts and include methane, ammonia, hydrogen sulfide, and water. Although water is thought to reside deep in the atmosphere, its directly measured concentration is very low. The nitrogen, sulfur, and noble gas abundances in Jupiter&#x27;s atmosphere exceed solar values by a factor of about three.
 
+### test_query1090 · negative_test_query1090_00001 · PARTIAL
+
+Windows 198388 / 547930 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13342 passage 1
+
+Both connect cobaltite and cobalt production to copper and nickel mines, while training adds extensive uses.
+
+Evaluation | Training
+---|---
+যৌগিক কোবাল্ট তামা ও নিকেলের খনিতে পাওয়া যায়। এটি প্রধান ধাতব উপাদান যা সালফার ও আর্সেনিকের সাথে যুক্ত হয়ে সালফারযুক্ত কোবাল্টাইট (CoAsS), স্যাফ্রোলাইট (CoAs2), গ্ল্যাকোডট ((Co,Fe)AsS) এবং স্কুটেরিওডাইট (CoAs3) খনিগুলোতে পাওয়া যায়। ক্যাটিয়েরাইট খনি পাইরাইটের মতোই এবং ভেসাইটের সাথে একসাথে কাতাঙ্গা প্রদেশের তামা খনিতে পাওয়া যায়। বায়ুমণ্ডলের সংস্পর্শে আসলে বিক্রিয়া ঘটে সালফাইড মিনারেল গুলো জারিত হয়ে গোলাপী বর্ণের | times), and this was ultimately named for the kobold. Today, some cobalt is produced specifically from various metallic-lustered ores, for example cobaltite (CoAsS), but the main source of the element is as a by-product of copper and nickel mining. The copper belt in the Democratic Republic of the Congo, Central African Republic and Zambia yields most of the cobalt mined worldwide. Cobalt is primarily used in the preparation of magnetic, wear-resistant and high-strength alloys. The compounds, cobalt silicate and cobalt(II) aluminate (CoAl2O4, cobalt blue) give a distinctive deep blue color to glass, ceramics, inks, paints and varnishes. Cobalt occurs naturally as only one stable isotope, cobalt-59. Cobalt-60 is a commercially important radioisotope, used as a radioactive tracer and for the production of high energy gamma rays. Cobalt is the active center of coenzymes called cobalamins, the most common example of which is vitamin B. As such, it is an essential trace dietary mineral for all animals. Cobalt in inorganic form is also micronutrient for bacteria, algae and fungi.
+
+### test_query1090 · negative_test_query1090_00001 · PARTIAL
+
+Windows 198388 / 547947 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13342 passage 11
+
+Both connect cobalt to copper and nickel mining and Katanga and name common ores, while adding different geological facts.
+
+Evaluation | Training
+---|---
+যৌগিক কোবাল্ট তামা ও নিকেলের খনিতে পাওয়া যায়। এটি প্রধান ধাতব উপাদান যা সালফার ও আর্সেনিকের সাথে যুক্ত হয়ে সালফারযুক্ত কোবাল্টাইট (CoAsS), স্যাফ্রোলাইট (CoAs2), গ্ল্যাকোডট ((Co,Fe)AsS) এবং স্কুটেরিওডাইট (CoAs3) খনিগুলোতে পাওয়া যায়। ক্যাটিয়েরাইট খনি পাইরাইটের মতোই এবং ভেসাইটের সাথে একসাথে কাতাঙ্গা প্রদেশের তামা খনিতে পাওয়া যায়। বায়ুমণ্ডলের সংস্পর্শে আসলে বিক্রিয়া ঘটে সালফাইড মিনারেল গুলো জারিত হয়ে গোলাপী বর্ণের | e, glaucodot and skutterudite (see above), but most cobalt is obtained by reducing the cobalt by-products of nickel and copper mining and smelting. In 2005, the copper deposits in the Katanga Province (former Shaba province) of the Democratic Republic of the Congo were the top producer of cobalt with almost 40% world share
+
+### test_query1090 · negative_test_query1090_00003 · PARTIAL
+
+Windows 198391 / 547936 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13342 passage 4
+
+Both mention cobaltite and reductive smelting, while training adds elemental properties and pigment history.
+
+Evaluation | Training
+---|---
+কোবাল্টের প্রধান আকরিকগুলো হলো কোবাল্টাইট, ইরিথ্রাইট, গ্লাওকোডট এবং স্কুটেরিওডাইট। কিন্তু, অধিকাংশ কোবাল্ট প্রস্তুত করা হয় নিকেল ও তামার খনি থেকে উত্তোলনের সময় উপজাত হিসেবে এবং বিগলনের মাধ্যমে। | Cobalt is a chemical element with symbol Co and atomic number 27. Like nickel, cobalt is found in the Earth&#x27;s crust only in chemically combined form, save for small deposits found in alloys of natural meteoric iron. The free element, produced by reductive smelting, is a hard, lustrous, silver-gray metal. Cobalt-based blue pigments (cobalt blue) have been used since ancient times for jewelry and paints, and to impart a distinctive blue tint to glass, but the color was later thought by alchemists to be due to the known metal bismuth. Miners had long used the name kobold ore (German for goblin ore) for some of the blue-pigment producing minerals; they were so named because they were poor in known metals, and gave poisonous arsenic-containing fumes upon smelting. In 1735, such ores were found to be reducible to a new metal (the first discovered since ancient times), and this was ultimately named for the kobold. Today, some cobalt is produced specifically from various metallic-lustered ores, for example cobaltite (CoAsS), but the main source of the element is as a by-
+
+### test_query1092 · negative_test_query1092_00002 · PARTIAL
+
+Windows 198412 / 1055107 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8360 passage 9
+
+Both connect cardinal inequality with a subset relationship, while training develops an infinite-set example.
+
+Evaluation | Training
+---|---
+উপসেটের প্রতীকগুলো মনে রাখার সহজ উপায় হল ⊆ ও ⊂ -এর সাথে ≤ ও &lt; -এর সাদৃশ্য লক্ষ করা। যেমন, যদি A, B-এর একটি উপসেট হয় (অর্থাৎ A ⊆ B), তবে A-এর উপাদানগুলোর সংখ্যা B-এর উপাদানগুলোর সংখ্যার চেয়ে হয় কম, না হলে সমান (অর্থাৎ &#124;A&#124; ≤ &#124;B&#124;)। একইভাবে যদি A ও B সসীম সেট হয়, তবে A ⊂ B নির্দেশ করে &#124;A&#124; &lt; &#124;B&#124;। | Kardynalnych Liczb Nierówność co to znaczy Definicja NIERÓWNOŚĆ LICZB KARDYNALNYCH: a i b, oznaczających moce zbiorów adekwatnie A i B, ustala się następująco: a ≤ b, gdy zestaw A jest równoliczny z częścią zbioru B, z kolei a &lt; b, gdy a ≤ b i zbiory A i B nie są równoliczne, na przykład jeżeli liczba kardynalna c znaczy moc continuum, a więc moc zbioru R wszystkich liczb rzeczywistych, a liczba kardynalna f - moc zbioru Φ wszystkich funkcji R R, to c ≤ f, ponieważ zestaw R jest równoliczny ze zbiorem wszystkich funkcji stałych R R, a więc z częścią zbioru Φ. Można jednak dowieść, iż zbiory R i Φ nie są równoliczne, co znaczy nierówność c &lt; f. Czym jest Kardynalnych Liczb Nierówność znaczenie w Słownik matematyka N .
+
+### test_query1093 · negative_test_query1093_00001 · PARTIAL
+
+Windows 198423 / 532797 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12369 passage 0
+
+Both report Perkin&#x27;s invention of the first aniline dye and its wider influence, with different discovery and fashion details.
+
+Evaluation | Training
+---|---
+৬ সালে ব্রিটিশ রসায়নবিদ উইলিয়াম হেনরি পার্কিন সিন্থেটিক কুইনাইন বানানোর চেষ্টা করেন।তার পরীক্ষার ফলে অন্য ফল আসার পরিবর্তে প্রথম সিন্থেটিক এনিলিন রঞ্জক তৈরী হয়,এটি একটি কড়া বেগুনী বর্ণ যাকে মভেন বলে,যাকে সংক্ষেপে মভ ও বলে।এ নামটি ম্যালো মভ ফুলের হালকা বর্ণ থেকে নেয়া।কাপড় রঙ করার ক্ষেত্রে যখন একে ব্যবহার করা হল,তখন সেটি ইউরোপের উচ্চশ্রেণীর লোকদের মধ্যে সর্বোচ্চ ফ্যাশনসম্মত হয়ে উঠল।ঠিকভাবে বললে যখন | nometallic pigment with overwhelming tinting power. Discoveries in color science created new industries and drove changes in fashion and taste. The discovery in 1856 of mauveine, the first aniline dye, was a forerunner for the development of hundreds of synthetic dyes and pigments like azo and diazo compounds which are the source of a wide spectrum of colors. Mauveine was discovered by an 18-year-old chemist named William Henry Perkin, who went on to exploit his discovery in industry and become wealthy. His success attracted a generation
+
+### test_query1093 · negative_test_query1093_00001 · PARTIAL
+
+Windows 198424 / 607202 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17460 passage 9
+
+Both connect Perkin&#x27;s factory and Queen Victoria to demand for the dye, while training adds details about his partners and publicity.
+
+Evaluation | Training
+---|---
+রেণীর লোকদের মধ্যে সর্বোচ্চ ফ্যাশনসম্মত হয়ে উঠল।ঠিকভাবে বললে যখন রাণি ভিক্টোরিয়া ১৮৬২ সালে রাজকীয় প্রদর্শনী তে যান।এর পূর্বে এমন রঙের বস্ত্র কেবল অভিজাত শ্রেণির লোকেরাই পরত।কিন্তু পার্কিন একটি বাণিজ্যিক পন্থা বললেন,এবং সে অনুযায়ী ফ্যাক্টরি তৈরী করলেন এবং রঞ্জকটি তৈরী শুরু করলেন।এটি প্রথম সে বর্তমান শিল্পকারখানা ছিলা যা রসায়ন এবং ফ্যাশন উভয় শিল্পকেই পরিবর্তন করে দেয়। | tive in all of these areas: he persuaded his father to put up the capital, and his brothers to partner him in the creation of a factory; he invented a mordant for cotton; he gave technical advice to the dyeing industry; and he publicised his invention of the dye. Public demand was increased when a similar colour was adopted by Queen Victoria in England and by Empress Eugénie, wife of Napoleon III, in France, and when the crinoline or hooped-skirt, whose manufacture used a large quantity of cloth, became fashionable. Everything seemed to fall into place
+
+### test_query1093 · negative_test_query1093_00001 · PARTIAL
+
+Windows 198423 / 607191 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17460 passage 2
+
+Both recount Perkin&#x27;s accidental first aniline dye during quinine synthesis, while training adds his early life.
+
+Evaluation | Training
+---|---
+৬ সালে ব্রিটিশ রসায়নবিদ উইলিয়াম হেনরি পার্কিন সিন্থেটিক কুইনাইন বানানোর চেষ্টা করেন।তার পরীক্ষার ফলে অন্য ফল আসার পরিবর্তে প্রথম সিন্থেটিক এনিলিন রঞ্জক তৈরী হয়,এটি একটি কড়া বেগুনী বর্ণ যাকে মভেন বলে,যাকে সংক্ষেপে মভ ও বলে।এ নামটি ম্যালো মভ ফুলের হালকা বর্ণ থেকে নেয়া।কাপড় রঙ করার ক্ষেত্রে যখন একে ব্যবহার করা হল,তখন সেটি ইউরোপের উচ্চশ্রেণীর লোকদের মধ্যে সর্বোচ্চ ফ্যাশনসম্মত হয়ে উঠল।ঠিকভাবে বললে যখন | Sir William Henry Perkin, FRS (12 March 1838 – 14 July 1907) was an English chemist best known for his accidental discovery, at the age of 18, of the first aniline dye, mauveine. In trying to synthesise quinine, the treatment for malaria, Henry failed; but succeeded in the field of dyes. Early years William Perkin was born in the East End of London, the youngest of the seven children of George Perkin, a successful carpenter. His mother, Sarah, was of Scottish descent but moved to east London as a child. He was baptised in the parish church of St Paul&#x27;s, Shadwell, which had been connected to such luminaries as James Cook, Jane Randolph Jefferson (mother of Thomas Jefferson) and John Wesley. At the age of 14, Perkin attended the City of London School, where he was taught by Thomas Hall, who fostered his scientific talent and encouraged him to pursue a career in chemistry. The accidental discovery of mauveine In 1853, at the precocious age of 15, Perkin entered the Royal College of Chemistry in London (now part of Imperial College London), where he began his studies under
+
+### test_query1093 · negative_test_query1093_00001 · PARTIAL
+
+Windows 198423 / 607188 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17460 passage 0
+
+Both connect Perkin&#x27;s quinine work to mauveine commercialization, with different testing and fashion details.
+
+Evaluation | Training
+---|---
+৬ সালে ব্রিটিশ রসায়নবিদ উইলিয়াম হেনরি পার্কিন সিন্থেটিক কুইনাইন বানানোর চেষ্টা করেন।তার পরীক্ষার ফলে অন্য ফল আসার পরিবর্তে প্রথম সিন্থেটিক এনিলিন রঞ্জক তৈরী হয়,এটি একটি কড়া বেগুনী বর্ণ যাকে মভেন বলে,যাকে সংক্ষেপে মভ ও বলে।এ নামটি ম্যালো মভ ফুলের হালকা বর্ণ থেকে নেয়া।কাপড় রঙ করার ক্ষেত্রে যখন একে ব্যবহার করা হল,তখন সেটি ইউরোপের উচ্চশ্রেণীর লোকদের মধ্যে সর্বোচ্চ ফ্যাশনসম্মত হয়ে উঠল।ঠিকভাবে বললে যখন | who had an interest in painting and photography, immediately became enthusiastic about this result and carried out further trials with his friend Arthur Church and his brother Thomas. Since these experiments were not part of the work on quinine which had been assigned to Perkin, the trio carried them out in a hut in Perkin&#x27;s garden, so as to keep them secret from Hofmann. They satisfied themselves that they might be able to scale up production of the purple substance and commercialise it as a dye, which they called mauveine. Their initial experiments indicated that it dyed silk in a way which was stable when washed or exposed to light. They sent some samples to a dye works in Perth, Scotland, and received a very promising reply from the general manager of the company, Robert Pullar. Perkin filed for a patent in August 1856, when he was still only 18. At the time, all dyes used for colouring cloth were natural substances, many of which were expensive and labour-intensive to extract. Furthermore, many lacked stability, or fastness. The colour purple, which had been a mark of
+
+### test_query1093 · negative_test_query1093_00001 · DIFFERENT
+
+Windows 198421 / 826116 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 5884 passage 7
+
+Both mention Van Gogh using complements in Arles in 1888, but describe different paintings.
+
+Evaluation | Training
+---|---
+ভিনসেন্ট ভন গফ (১৮৫৩-১৮৯০) বর্ণতত্ত্বের একজন উৎসুক ছাত্র ছিলেন।তিনি ১৮৮০ র দিকে তার বিভিন্ন চিত্রকর্মে (আইরিস,ঘূর্ণিজল এবং রহস্যময় আকাশের চিত্রকর্মসহ) বেগুনী ব্যবহার করেন,এবং প্রায়ই একে পূরক বর্ণ,হলুদের সাথে মিলিয়ে ফেলতেন।১৮৮৮ সালে তার করা আর্লেস এ তার বেডরুমের চিত্রে তিনি কয়েক ধরনের পূরক বর্ণ ব্যবহার করেন; বেগুনী এবং হলুদ,লাল এবং নীল, এবং কমলা এবং নীল।তার চিত্রকর্ম সম্বন্ধে তিনি তার ভাই থিও কে বলেছিলেন &quot;এই | Farmhouse in Provence also known as Entrance Gate to a Farm with Haystacks was made in 1888 by Vincent van Gogh in Arles in Provence at the height of his career. Partially due to having been inspired by painter Adolphe Monticelli, Van Gogh sought the Provence region of France to further expand his painting skill and experience. Van Gogh used several pairs of complementary colors in the &quot;Farmhouse in Provence&quot;, the color contrast bringing an intensity to his work. The painting is owned by the National Gallery of Art in Washington, D.C..
+
+### test_query1093 · negative_test_query1093_00004 · PARTIAL
+
+Windows 198429 / 608824 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17592 passage 8
+
+Both identify Tyrian purple and eastern Mediterranean murex, while training covers Phoenician trade and archaeology.
+
+Evaluation | Training
+---|---
+রিচিত বেগুনী-রক্তবর্ণ রঙ ছিল টাইরিয়ান বেগুনী,যা মেডিটেরানিয়ান এর কাছাকাছি পাওয়া ম্যুরেক্স নামক সামুদ্রিক শামুক থেকে তৈরী করা হত। | the region. Phoenician trade was founded on the Tyrian purple dye, a violet-purple dye derived from the shell of the Murex sea-snail, once profusely available in coastal waters of the eastern Mediterranean Sea but exploited to local extinction. James B. Pritchard&#x27;s excavations at Sarepta in present-day Lebanon revealed crushed Murex shells and pottery containers stained with the dye that was being produced at the site. The Phoenicians established a second production center for the
+
+### test_query1094 · negative_test_query1094_00000 · PARTIAL
+
+Windows 198435 / 784597 · Qwen rank 1 · Bison SAME · `final_mix/train/ctx_hpq.jsonl` line 12157 passage 9
+
+Both identify the founder, business type and film activities, while evaluation adds establishment date and soundtrack focus.
+
+Evaluation | Training
+---|---
+সুপার ক্যাসেটস ইন্ডাস্ট্রিজ প্রাইভেট লিমিটেড হলো একটি ভারতীয় সঙ্গীত কোম্পানী, গুলশান কুমার দ্বারা ১৯৮০-এর দশকে প্রতিষ্ঠিত। এটি বর্তমানে টি-সিরিজ নামে ব্যবসা করছে এবং প্রাথমিকভাবে বলিউড সঙ্গীত সাউণ্ডট্রেকের জন্য পরিচিত। এটি আবার চলচ্চিত্র প্রযোজনা এবং বিতরণেও জড়িত। | T-Series is an Indian music company founded by Gulshan Kumar which is also engaged in film production and distribution.
+
+### test_query1094 · negative_test_query1094_00002 · PARTIAL
+
+Windows 198437 / 784597 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 12157 passage 9
+
+Both credit Gulshan Kumar with founding T-Series, while evaluation adds early soundtracks and training adds film operations.
+
+Evaluation | Training
+---|---
+টি-সিরিজ প্রাথমিকভাবে একটি বলিউডের গানের পাইরেটেড বিক্রি করা ছোট কোম্পানী হিসেবে, ১৯৮০-এর দশকে গুলশান কুমার দ্বারা প্রতিষ্ঠা করা হয়। টি-সিরিজের প্রথম আসল চলচ্চিত্রের সাউণ্ডট্রেক মুক্তি পায় ১৯৮৪-তে লাল্লু রাম-এর জন্য, সঙ্গে রবীন্দ্র জৈন দ্বারা সঙ্গীত সাফল্যাঙ্কীত। আশিকি (১৯৯০)-এর সাথে কোম্পানীর বিরাট সাফল্য-অর্জন হয়, একটি চলচ্চিত্রের সাউণ্ডট্রেক অ্যালবাম যা মানিকজোড় নাদিম-শরাবণ (নাদিম আখতার সাঈফি এবং | T-Series is an Indian music company founded by Gulshan Kumar which is also engaged in film production and distribution.
+
+### test_query1096 · negative_test_query1096_00000 · PARTIAL
+
+Windows 198455 / 865735 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 4963 passage 1
+
+Both locate Jakarta, describe its role and status, and identify metropolitan satellites, while dates and counts differ.
+
+Evaluation | Training
+---|---
+জাকার্তা জাভা দ্বীপের উত্তর-পশ্চিমে অবস্থিত। জাকার্তা ইন্দোনেশিয়ার অর্থনৈতিক, সাংস্কৃতিক এবং রাজনৈতিক কেন্দ্রবিন্দু। এটির প্রদেশের সমমর্যাদা সম্পন্ন অবস্থা আছে যার আয়তন । ২০২০ অনুসারে ইহার জনসংখ্যা ১০,৫৬২,০৮৮। জাকার্তা মহানগরীর আয়তন তার মধ্যে বোগর, দিপক, টাংগেরাং, দক্ষিণ টাংগেরাং এবং বেকাসির মতো উপশহর অন্তর্ভুক্ত যার মোট জনসংখ্যা প্রায় সাড়ে তিন কোটি। | Jakarta (/ dʒ əˈkɑːrtə /, Indonesian pronunciation: (dʒaˈkarta)), officially the Special Capital Region of Jakarta, is the capital of Indonesia, which was formerly known as Batavia during Dutch East Indies and Sunda Kelapa during Sunda Kingdom. Located on the northwest coast of the world&#x27;s most populous island of Java, Jakarta is the center of economics, culture and politics of Indonesia, with a population of 10,075,310 as of 2014. Greater Jakarta metropolitan area, which is known as Jabodetabek (a name formed by combining the initial syllables of Jakarta, Bogor, Depok, Tangerang and Bekasi), is the second largest urban agglomeration and 2nd largest city area in the world after Tokyo, with a population of 30,214,303 inhabitants as of 2010 census. Jakarta&#x27;s business opportunities, as well as its potential to offer a higher standard of living, attract migrants from all over the Indonesian archipelago, making it a melting pot of many communities and cultures. Jakarta is officially a province with special capital region status, yet is commonly referred to as a city. The Jakarta
+
+### test_query1096 · negative_test_query1096_00000 · PARTIAL
+
+Windows 198455 / 1616854 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 24458 passage 12
+
+Both identify Greater Jakarta&#x27;s core and satellites, while training develops acronym history and evaluation gives city and population facts.
+
+Evaluation | Training
+---|---
+জাকার্তা জাভা দ্বীপের উত্তর-পশ্চিমে অবস্থিত। জাকার্তা ইন্দোনেশিয়ার অর্থনৈতিক, সাংস্কৃতিক এবং রাজনৈতিক কেন্দ্রবিন্দু। এটির প্রদেশের সমমর্যাদা সম্পন্ন অবস্থা আছে যার আয়তন । ২০২০ অনুসারে ইহার জনসংখ্যা ১০,৫৬২,০৮৮। জাকার্তা মহানগরীর আয়তন তার মধ্যে বোগর, দিপক, টাংগেরাং, দক্ষিণ টাংগেরাং এবং বেকাসির মতো উপশহর অন্তর্ভুক্ত যার মোট জনসংখ্যা প্রায় সাড়ে তিন কোটি। | The Jakarta metropolitan area or Greater Jakarta, known locally as Jabodetabek (an acronym of Jakarta–Bogor–Depok–Tangerang–Bekasi), and sometimes extended to Jabodetabekjur (with the acronym extended to include part of Cianjur Regency), or Jabodetabekpunjur (further extended to include Puncak and the Cipanas district), is the most populous metropolitan area in Indonesia. It includes the national capital (Jakarta Special Capital Region, as the core city) as well as five satellite cities and three complete regencies. The original term &quot;Jabotabek&quot; dated from the late 1970s and was revised to &quot;Jabodetabek&quot; in 1999 when &quot;De&quot; (for &quot;Depok&quot;) was inserted into the name following its formation. The term &quot;Jabodetabekjur&quot; or &quot;Jabodetabekpunjur&quot; was legalised on the Presidential Regulation Number 54 of 2008, although the name Jabodetabek is more commonly used.
+
+### test_query1099 · negative_test_query1099_00003 · PARTIAL
+
+Windows 198496 / 1420933 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 43233 passage 5
+
+Both define allergens through their effects and mention inhalation, while training describes sensitization and histamine.
+
+Evaluation | Training
+---|---
+এলার্জেন - একটি পদার্থ যা এলার্জিপ্রতিক্রিয়া সৃষ্টি করতে সক্ষম । এ প্রতিক্রিয়া ইনজেকশন নেওয়া, শ্বাস প্রশ্বাসের মাধ্যমে হতে পারে। | Se origina por una sustancia que generalmente es inofensiva para la gran mayoría de los individuos. Esta sustancia, conocida como alérgeno, puede ser inhalada, ingerida o puede entrar en contacto directo con la piel, causando una reacción alérgica. Ante el primer contacto con el alérgeno, el sistema inmune produce un anticuerpo o inmunoglobulina específico, la inmunoglobulina E (IgE) que se impregna en la superficie de los mastocitos (células que almacenan histamina). Cuando el alérgeno invade el organismo por segunda vez, se combina con las Inmunoglobulinas E del mastocito manteniendo un enlace cruzado. Este enlace cruzado hace que los gránulos de los mastocitos liberen histamina, causando una respuesta alérgica inmediata con estornudos, eczemas, moqueo… Cuando la liberación de histamina es excesiva, se produce una sobredefensa dirigida no sólo contra el alérgeno invasor, sino contra el propio organismo, dando lugar a la alergia. Se considera que la alergia es una Predisposición a segregar excesiva histamina. El organismo trata de frenar y contrarrestar esta
+
 ### test_query11 · negative_test_query11_00003 · PARTIAL
 
 Windows 185404 / 503567 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 8218 passage 0
@@ -512,6 +1122,116 @@ Evaluation | Training
 ---|---
 প্রতিটি ইলেকট্রন একটি ঋণাত্মক তড়িৎ আধান বহন করে। এটি তড়িৎ-চুম্বকীয় মিথষ্ক্রিয়ায় অংশগ্রহণ করে। পারমাণবিক কেন্দ্রীনের (নিউক্লিয়াসের) সঙ্গে একত্র হয়ে ইলেকট্রন পরমাণু তৈরি করে এবং এর রাসায়নিক বন্ধনে অংশগ্রহণ করে। মূলত ইলেকট্রন চলাচলের ফলেই কঠিন পরিবাহীতে বিদ্যুতের প্রবাহ ঘটে। ইলেকট্রনের স্পিন ও ইলেকট্রন প্রবাহের বর্তুলতা (চক্রাকার প্রবাহ) বা ত্বরণের জন্য চৌম্বকত্ব তৈরি হয়। | Les électrons sont des particules élémentaires qui portent une charge électrique. Tous les atomes possèdent des électrons. Ces électrons sont en général solidaires des atomes. Les atomes dans un métal conducteur d’électricité ont des électrons dits « libres » : ils ont la capacité de se déplacer dans tout le conducteur en sautant d’un atome à un autre. Ainsi, dans un fil électrique alimenté par une pile, les électrons se déplacent uniformément dans le même sens[1] : ils forment un déplacement uniforme des électrons dans le fil. On parle alors de courant électrique. ↑ Le courant électrique est un déplacement de charges électriques, ici des électrons. L’électricité ou le courant électrique est donc un déplacement d’électrons dans un conducteur[2]. Si le conducteur est assez gros (un fil de section plus grande par exemple), il y a plus d’électrons disponibles : l’intensité du courant peut augmenter. En fait, l’intensité du courant est une grandeur qui caractérise la quantité d’électricité qui traverse le fil chaque seconde.
 
+### test_query1101 · negative_test_query1101_00000 · PARTIAL
+
+Windows 198510 / 798637 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 14191 passage 1
+
+Both identify GoDaddy&#x27;s nationality, public status and services, with different corporate details.
+
+Evaluation | Training
+---|---
+গোড্যাডি ইনকর্পোরেটেড () হলো একটি আমেরিকান সর্বসমক্ষে ইন্টারনেট ডোমেইন রেজিস্ট্রার এবং ওয়েব হোস্টিং কোম্পানি। গোড্যাডির সদর দপ্তর টেম্পে, অ্যারিজোনায় অবস্থিত এবং ডেলাওয়্যারে অন্তর্ভুক্ত। | GoDaddy Inc. is an American publicly traded Internet domain registrar and web hosting company. s of May 2017 , GoDaddy has approximately 17 million customers and over 6,000 employees worldwide. The company is known for its advertising on the TV and in the newspapers. It has been involved in several controversies related to censorship.
+
+### test_query1101 · negative_test_query1101_00001 · PARTIAL
+
+Windows 198511 / 798637 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 14191 passage 1
+
+Both describe GoDaddy&#x27;s advertising and censorship disputes, while the staffing and customer numbers come from different years.
+
+Evaluation | Training
+---|---
+২০২২ সাল পর্যন্ত, গোড্যাডির ২ কোটি ১০ লাখেরও বেশি গ্রাহক এবং বিশ্বব্যাপী ৬,৯০০ এরও বেশি কর্মচারী রয়েছে। কোম্পানিটি টিভিতে এবং সংবাদপত্রে বিজ্ঞাপনের জন্য পরিচিত। এটি সেন্সরশিপ সম্পর্কিত বেশ কয়েকটি বিতর্কে জড়িয়ে পড়েছিল। | GoDaddy Inc. is an American publicly traded Internet domain registrar and web hosting company. s of May 2017 , GoDaddy has approximately 17 million customers and over 6,000 employees worldwide. The company is known for its advertising on the TV and in the newspapers. It has been involved in several controversies related to censorship.
+
+### test_query1101 · negative_test_query1101_00005 · PARTIAL
+
+Windows 198516 / 887719 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_msc.jsonl` line 5196 passage 6
+
+Both identify Michaels as the Biggest Loser trainer, while only evaluation mentions GoDaddy and training discusses exercise products.
+
+Evaluation | Training
+---|---
+২০১০ সালে, ব্যক্তিগত প্রশিক্ষক জিলিয়ান মাইকেলসকে গোড্যাডি অ্যাডভোকেট হিসেবে যোগ করেন। মাইকেলস এনবিসি&#x27;র শো &quot;দ্য বিগেস্ট লুজার&quot;-এ কোচ হিসেবে তার ভূমিকার জন্য পরিচিত। | Speaker 1: I have a jillian michaels pulley trainer. I love it. Speaker 2: Who in the world is jillian michaels? Speaker 1: She&#x27;s a famous trainer. Smart and pretty, too. Speaker 2: Oh yea!! From the biggest loser? Speaker 1: Yes that&#x27;s her. I just imagine her yelling at me to get busy and it works Speaker 2: I am going to buy her video. I need the motivation.
+
+### test_query1104 · negative_test_query1104_00002 · PARTIAL
+
+Windows 198544 / 1598172 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 21255 passage 2
+
+Both describe widespread Indian and nearby Asian distribution, while giving different ranges and seasonal details.
+
+Evaluation | Training
+---|---
+সাধারণত এই জাতীয় প্রজাপতিটি আন্দামান সহ ভারতের বিভিন্ন প্রান্তে প্রচুর পরিমাণে দেখা যায়। এছাড়া, বাংলাদেশ, আফগানিস্তান, পাকিস্তান, নেপাল, শ্রীলংকাসহ মায়ানমার ও জাপানএ দেখা যায়। বর্ষার আগে এবং পরে এদের প্রায় সর্বত্র দেখা যায়। | It is a common resident of the Indian peninsula. It migrates slightly south during winter. The distribution extends from Himalayan foothills to Southern India and to eastern Indian states Arunachal Pradesh, Nagaland, Manipur, Meghalaya and Assam. The species distribution extends to Pakistan, Burma, Vietnam, Sri Lanka and Yunnan province in southern China. Its altitude ranges from plains and goes up to 1000 meters (3280 ft) P. h. hodgsonii and up to 1800 meters (5900 ft) P. h. rufula in Meghalaya.
+
+### test_query1104 · negative_test_query1104_00003 · PARTIAL
+
+Windows 198546 / 766205 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9556 passage 1
+
+Both explain that pipevine feeding makes butterflies unpalatable to birds, with different chemicals, species and effects.
+
+Evaluation | Training
+---|---
+নবশত কদাচিৎ এদের প্রধান খাদক পাখিদের হাতে আক্রান্ত হয়। এই প্রজাতির বিষাক্ত ধরনের জন্য দায়ী মূল যৌগ হল অ্যারস্টোলোচিক অ্যাসিড এবং অন্যান্য যৌগ যা এদের দেহ থেকে নিঃসৃত হয়। পূর্নাঙ্গ প্রজাপতিটি এই বিষাক্ত যৌগ অ্যাসিড প্রাপ্ত হয়, এদের লার্ভা দশা থেকে যখন এই লার্ভা অ্যাস্টোলোচিয়া প্রজাতির গাছের পাতা খেয়ে বড় হয়। এদের গায়ে হাত দিলে অথবা বিরক্ত করলে, এরা একপ্রকার অস্বস্তিকর এবং কটু গণ্ধ নির্গত করে, সম্ভবত এই | Battus is a New World genus of butterflies that are usually found around pipevine (genus &quot;Aristolochia&quot;) plants. The caterpillars feed off the poisonous pipevines, making the insects poisonous themselves; they taste very bad to ward off predators. Since birds avoid these butterflies, other swallowtail species mimic their coloration. The common North American species are &quot;Battus polydamas&quot; and &quot;Battus philenor&quot;.
+
+### test_query1105 · negative_test_query1105_00002 · PARTIAL
+
+Windows 198557 / 594661 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16557 passage 14
+
+Both describe IgE-triggered activation of mast cells or basophils and ensuing inflammation, with differing detail.
+
+Evaluation | Training
+---|---
+েজ এ নামক উৎসেচক যা লিউকোট্রাইন নামক লিপিড-উদ্ভূত প্রদাহসৃষ্টিকারী বস্তু উৎপাদনের প্রাথমিক ধাপে অনুঘটক হিসেবে কাজ করে। মাস্ট কোষের ন্যায় বেসোফিলেও ইমিউনোগ্লোবিউলিন ই (IgE)-এর জন্য উচ্চ আসক্তির ঝিল্লি রিসেপ্টর থাকে এবং IgE অ্যান্টিবডি (প্রতিরক্ষিকা) দ্বারা আস্তরিত থাকে। যদি এটি কোনো অ্যান্টিজেনের (প্রতিজন) সাথে যুক্ত হয়, তাহলে কোষে ভাঙনের সৃষ্টি হয় ফলে বাহ-প্রসারণ (ভেজোডাইলেশন), রক্তবাহের ভেদ্যতা বৃদ্ধি, | stage, are sensitized to the allergen. If later exposure to the same allergen occurs, the allergen can bind to the IgE molecules held on the surface of the mast cells or basophils. Cross-linking of the IgE and Fc receptors occurs when more than one IgE-receptor complex interacts with the same allergenic molecule, and activates the sensitized cell. Activated mast cells and basophils undergo a process called degranulation, during which they release histamine and other inflammatory chemical mediators (cytokines, interleukins, leukotrienes, and prostaglandins) from their granules into the surrounding tissue causing several systemic effects, such as vasodilation, mucous secretion, nerve stimulation, and smooth muscle contraction. This results in rhinorrhea, itchiness, dyspnea, and anaphylaxis. Depending on the individual, allergen, and mode of introduction, the symptoms can be system-wide (classical anaphylaxis), or localized to particular body systems; asthma is localized to the respiratory system and eczema is localized to the dermis. Late-phase response After the chemical
+
+### test_query1105 · negative_test_query1105_00002 · PARTIAL
+
+Windows 198557 / 1362106 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 23572 passage 5
+
+Both describe IgE-associated cell activation and vascular changes, while training adds histamine and allergen classification.
+
+Evaluation | Training
+---|---
+েজ এ নামক উৎসেচক যা লিউকোট্রাইন নামক লিপিড-উদ্ভূত প্রদাহসৃষ্টিকারী বস্তু উৎপাদনের প্রাথমিক ধাপে অনুঘটক হিসেবে কাজ করে। মাস্ট কোষের ন্যায় বেসোফিলেও ইমিউনোগ্লোবিউলিন ই (IgE)-এর জন্য উচ্চ আসক্তির ঝিল্লি রিসেপ্টর থাকে এবং IgE অ্যান্টিবডি (প্রতিরক্ষিকা) দ্বারা আস্তরিত থাকে। যদি এটি কোনো অ্যান্টিজেনের (প্রতিজন) সাথে যুক্ত হয়, তাহলে কোষে ভাঙনের সৃষ্টি হয় ফলে বাহ-প্রসারণ (ভেজোডাইলেশন), রক্তবাহের ভেদ্যতা বৃদ্ধি, | bulinami) w odpowiedzi na niskie dawki alergenów. Przeciwciała klasy IgE łączą się z komórkami tucznymi, które to znajdują się w tkankach całego ciała i uwrażliwiają komórki tuczne na ponowny kontakt z alergenem. Przy kolejnym kontakcie z alergenem uwrażliwione komórki tuczne zostaną silnie pobudzone i będą wydzielać substancje odpowiedzialne za powstanie objawów alergii. Najważniejszą z tych substancji jest histamina, która, pobudzając odpowiednie receptory w mięśniach gładkich oraz naczyniach krwionośnych, powoduje m.in. skurcz mięśni gładkich oraz wzrost przepuszczalności naczyń krwionośnych i ich poszerzenie, wywołując widoczne objawy alergii w postaci: Jednym z takich objawów miejscowego działania alergenów jest właśnie stan zapalny błony śluzowej nosa. Alergenami mogą być różne substancje, zazwyczaj białka wchodzące w skład komórek roślin, zwierząt bądź fragmenty cząsteczek leków. Substancje te, czyli alergeny, dzielimy na: wziewne, kontaktowe, pokarmowe i iniekcyjne oraz ze względu na czas występowania objawów
+
+### test_query1105 · negative_test_query1105_00002 · PARTIAL
+
+Windows 198557 / 1016758 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 5512 passage 15
+
+Both describe IgE and allergen binding on mast cells and basophils, while discussing different downstream effects.
+
+Evaluation | Training
+---|---
+েজ এ নামক উৎসেচক যা লিউকোট্রাইন নামক লিপিড-উদ্ভূত প্রদাহসৃষ্টিকারী বস্তু উৎপাদনের প্রাথমিক ধাপে অনুঘটক হিসেবে কাজ করে। মাস্ট কোষের ন্যায় বেসোফিলেও ইমিউনোগ্লোবিউলিন ই (IgE)-এর জন্য উচ্চ আসক্তির ঝিল্লি রিসেপ্টর থাকে এবং IgE অ্যান্টিবডি (প্রতিরক্ষিকা) দ্বারা আস্তরিত থাকে। যদি এটি কোনো অ্যান্টিজেনের (প্রতিজন) সাথে যুক্ত হয়, তাহলে কোষে ভাঙনের সৃষ্টি হয় ফলে বাহ-প্রসারণ (ভেজোডাইলেশন), রক্তবাহের ভেদ্যতা বৃদ্ধি, | o da vespa, uma mesma seqüência de eventos irá ocorrer: - os anticorpos IgE se fixam na parede dos mastócitos e reconhecem os alérgenos; - os anticorpos IgE reagem ligando-se aos alérgenos enquanto permanecem grudados aos mastócitos ou aos basófilos; - esta ligação alerta um grupo especial de proteínas, chamado de complemento, que circula no sangue.
+
+### test_query1107 · negative_test_query1107_00000 · PARTIAL
+
+Windows 198588 / 527304 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12010 passage 13
+
+Both relate sarcomeres and myofibrils to striations, while giving different details on dimensions and cardiac structure.
+
+Evaluation | Training
+---|---
+কঙ্কাল পেশী ও হৃৎপেশীতে এদের স্পষ্ট দেখতে পাওয়া যায়। পেশীকলার গুরুত্বপূর্ণ উপাদান ও বৈশিষ্ট্য এগুলি। মানব কঙ্কাল পেশীর দৈর্ঘ্য কয়েক মিলিমিটার, যেখানে এই ফিলামেন্টগুলি অনেক মাইক্রন দৈর্ঘ্য পর্যন্ত বিস্তৃত। এদের অংশ সারকোমিয়ার প্রায় ৩ মাইক্রন দৈর্ঘ্যবিশিষ্ট। মায়োফাইব্রিল ও মায়োফিলামেন্টগুলি পেশীকোশের সমান্তরালে দৈর্ঘ্য বরাবর অবস্থান করে। এইরূপ সজ্জা কঙ্কাল পেশীর গাত্রে আড়াআড়ি দাগের সৃষ্টি করে, | Scattered throughout the muscles are muscle spindles that provide sensory feedback information to the central nervous system. (This grouping structure is analogous to the organization of nerves which uses epineurium, perineurium, and endoneurium). This same bundles-within-bundles structure is replicated within the muscle cells. Within the cells of the muscle are myofibrils, which themselves are bundles of protein filaments. The term &quot;myofibril&quot; should not be confused with &quot;myofiber&quot;, which is a simply another name for a muscle cell. Myofibrils are complex strands of several kinds of protein filaments organized together into repeating units called sarcomeres. The striated appearance of both skeletal and cardiac muscle results from the regular pattern of sarcomeres within their cells. Although both of these types of muscle contain sarcomeres, the fibers in cardiac muscle are typically branched to form a network. Cardiac muscle fibers are interconnected by intercalated discs, giving that tissue the appearance of a syncytium. The filaments in a sarcomere are composed of actin and
+
+### test_query1107 · negative_test_query1107_00005 · PARTIAL
+
+Windows 198594 / 637549 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 2473 passage 15
+
+Both describe actin, myosin and ATP in contraction, while evaluation specifies hydrolysis products and training adds binding sites.
+
+Evaluation | Training
+---|---
+অ্যাকটিনের সাথে মায়োসিন যুক্ত হয় ও অ্যাডিনোসিন ট্রাইফসফেট (ATP) ভেঙে শক্তি উৎপন্ন হয়। শক্তির দ্বারা মায়োসিন হেডে অবস্থিত ক্রস ব্রিজ অ্যাকটিনে টান উৎপন্ন করে। ATP ভেঙে ADP ও ফসফেট (Pi) তৈরী হয়। (ATPase উৎসেচকের সাহায্যে) | Assistant: Muscles contract through a process called the sliding filament theory. This theory describes how the thin and thick filaments within muscle cells (sarcomeres) interact to produce movement. Thick filaments are made up of the protein myosin, which has globular heads that can attach to the thin filaments made up of actin. When the appropriate chemical signals are received from nervous system cells, the myosin heads attach to the actin filaments and pull them along, causing the sarcomeres to shorten and the muscle to contract. The structure of myosin and actin are essential to their role in muscle contraction. The globular heads of myosin have ATP-binding sites that are required for energy, and they also have actin-binding sites that enable the attachment to the thin filaments. Actin, meanwhile, has binding sites for myosin heads and a structure that allows it to form long chains. Together, they allow for repeated attachments and …
+
+### test_query1107 · negative_test_query1107_00006 · PARTIAL
+
+Windows 198595 / 637549 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 2473 passage 15
+
+Both describe repeated ATP-dependent actin pulling, while evaluation specifies detachment and calcium dependence.
+
+Evaluation | Training
+---|---
+নতুন ATP অণু সেই স্থানে আসে ও মায়োসিন হেড অ্যাকটিন ছেড়ে সেটিকে গ্রহণ করে ও পুনরায় উপরোক্ত পদ্ধতি প্রয়োগের দ্বারা অ্যাকটিনে টান সৃষ্টি করে ও পেশীর সংকোচন ঘটায়। যতক্ষণ Ca2+ এর মাত্রা অনেক থাকে, ততক্ষণ ক্রিয়া চলতে থাকে। | Assistant: Muscles contract through a process called the sliding filament theory. This theory describes how the thin and thick filaments within muscle cells (sarcomeres) interact to produce movement. Thick filaments are made up of the protein myosin, which has globular heads that can attach to the thin filaments made up of actin. When the appropriate chemical signals are received from nervous system cells, the myosin heads attach to the actin filaments and pull them along, causing the sarcomeres to shorten and the muscle to contract. The structure of myosin and actin are essential to their role in muscle contraction. The globular heads of myosin have ATP-binding sites that are required for energy, and they also have actin-binding sites that enable the attachment to the thin filaments. Actin, meanwhile, has binding sites for myosin heads and a structure that allows it to form long chains. Together, they allow for repeated attachments and …
+
 ### test_query111 · negative_test_query111_00003 · DIFFERENT
 
 Windows 186687 / 456104 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4709 passage 1
@@ -522,982 +1242,262 @@ Evaluation | Training
 ---|---
 পটাসিয়ামের ইংরেজি নাম আসে ”পটাশ &quot; শব্দটি থেকে, যা বিভিন্ন পটাসিয়াম লবণ আহরণের একটি প্রাথমিক পদ্ধতি বোঝায় যা একটি পাত্রে পোড়া কাঠ বা গাছের পাতার ছাই ও পানি নিয়ে তাপ দিলে দ্রবন উবে গেলে পাওয়া যায়। 1807 সালে যখন হাম্ফ্রি ডেভি প্রথম তড়িৎ বিশ্লেষণ ব্যবহার করে বিশুদ্ধ উপাদানকে বিচ্ছিন্ন করেছিলেন, তখন তিনি এর নাম পটাসিয়াম রেখেছিলেন, যা তিনি পটাশ শব্দটি থেকে উদ্ভূত করেছিলেন। | was not isolated until 1807 by Sir Humphry Davy through the electrolysis of sodium hydroxide. In 1809, the German physicist and chemist Ludwig Wilhelm Gilbert proposed the names Natronium for Humphry Davy&#x27;s &quot;sodium&quot; and Kalium for Davy&#x27;s &quot;potassium&quot;. The chemical abbreviation for sodium was first published in 1814 by Jöns Jakob Berzelius in his system of atomic symbols, and is an abbreviation of the element&#x27;s New Latin name
 
-### test_query113 · negative_test_query113_00002 · DIFFERENT
+### test_query1112 · negative_test_query1112_00000 · SAME
 
-Windows 186707 / 601409 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17044 passage 14
+Windows 198657 / 813388 · Qwen rank 1 · Bison SAME · `final_mix/train/ctx_mhret.jsonl` line 1543 passage 10
 
-Colonial interpretations concern Hinduism generally rather than Tantra
+Both give the Greek letter forms, order, numeral value, origin and descendants.
 
 Evaluation | Training
 ---|---
-াস্ত্র, প্রাচীন বিজ্ঞান ইত্যাদির বিশ্বকোষও বলা যেতে পারে। ইউরোপীয় পণ্ডিতেরা তাঁদের ঔপনিবেশিকতাবাদী উদ্দেশ্যসাধনে তন্ত্রকে &#x27;গুহ্য সাধনা&#x27; (esoteric practice) বা &#x27;সাম্প্রদায়িক কার্যকলাপ&#x27; আখ্যা দিয়ে দিগভ্রান্ত করার চেষ্টা করেন। | perial times, when proselytizing missionaries and colonial officials sought to understand and portray Hinduism from their interests. Hinduism was construed as emanating not from a reason of spirit but fantasy and creative imagination, not conceptual but symbolical, not ethical but emotive, not rational or spiritual but of cognitive mysticism. This stereotype followed and fit, states Inden, with the imperial imperatives of the era, providing the moral justification
+জেটা (বড় হাতের Ζ, ছোট হাতের অক্ষর ব্যবহার ζ; , শাস্ত্রীয় বা zē̂ta ; zíta) গ্রীক বর্ণমালার ষষ্ঠ অক্ষর। গ্রিক সংখ্যা সিস্টেমে এর মান ৭। এটি ফিনিশীয় লিপি জায়েইন থেকে উদ্ভূত হয়েছে। জেটা থেকে যে অক্ষরগুলি এসেছে সেগুলির মধ্যে রোমান জেড এবং সিরিলিক З অন্তর্ভুক্ত। | Zeta (uppercase Ζ, lowercase ζ; Ancient Greek: ζῆτα, Demotic Greek: ζήτα, classical [d͡zɛ̌:ta] or [zdɛ̌:ta] zē̂ta; Modern Greek: [ˈzita] zíta) is the sixth letter of the Greek alphabet. In the system of Greek numerals, it has a value of 7. It was derived from the Phoenician letter zayin . Letters that arose from zeta include the Roman Z and Cyrillic З.
 
-### test_query114 · negative_test_query114_00004 · PARTIAL
+### test_query1112 · negative_test_query1112_00000 · PARTIAL
 
-Windows 186719 / 1466690 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1888 passage 14
+Windows 198657 / 408683 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2342 passage 0
 
-Biological phosphates comprise ATP and nucleic acids
+Both list zeta&#x27;s forms, order, value and origin, while training adds names and pronunciations.
 
 Evaluation | Training
 ---|---
-ফসফরাস জীবনধারনের জন্য গুরুত্বপূর্ণ। আমাদের জীবনধারনের অত্যাবশ্যকীয় উপাদান DNA,RNA ও ATP এর কম্পোনেন্ট হিসেবে কাজ করে ফসফেট। আবার,,কোষ ঝিল্লির অন্যতম উপাদান ফসফোলিপিড হিসেবেও এটির গুরুত্ব অপরিসীম। জীবন ও ফসফরাসের মধ্যে সংযোগ খুঁজতে গিয়ে সর্বপ্রথম এটি #ইউরিনে পাওয়া যায়।একসময় #হাড়ের_ভস্ম ছিল গুরুত্বপূর্ণ ফসফেটের উৎস। | Alkyl phosphates belong to a group of organic compounds called organophosphates. They are esters of phosphoric acid H3PO4 and corresponding alcohol. For example, the formula of methyl phosphate is CH3-H2PO4, dimethyl phosphate – (CH3)2HPO4 and trimethyl phosphate – (CH3)3PO4. Alkyl phosphates are widely distributed in nature, and form the basis of most biological processes. For example, high energy metabolites such as ATP and PEP are alkyl phosphates, as are nucleic acids such as DNA and RNA. Alkyl phosphates are also important medicinally, for example the HIV drug AZT is inactive until it becomes an alkyl phosphate in vivo.
+জেটা (বড় হাতের Ζ, ছোট হাতের অক্ষর ব্যবহার ζ; , শাস্ত্রীয় বা zē̂ta ; zíta) গ্রীক বর্ণমালার ষষ্ঠ অক্ষর। গ্রিক সংখ্যা সিস্টেমে এর মান ৭। এটি ফিনিশীয় লিপি জায়েইন থেকে উদ্ভূত হয়েছে। জেটা থেকে যে অক্ষরগুলি এসেছে সেগুলির মধ্যে রোমান জেড এবং সিরিলিক З অন্তর্ভুক্ত। | Zeta (uppercase Ζ, lowercase ζ; , classical or z��ta, zíta) is the sixth letter of the Greek alphabet. In the system of Greek numerals, it has a value of 7. It was derived from the Phoenician letter zayin . Letters that arose from zeta include the Roman Z and Cyrillic З. Name Unlike the other Greek letters, this letter did not take its name from the Phoenician letter from which it was derived; it was given a new name on the pattern of beta, eta and theta. The word zeta is the ancestor of zed (UK), the names of the Latin letter Z in English. However, Swedish and many Romanic languages (such as Italian and Spanish), do not distinguish between the Greek and Roman forms of the letter; &quot;zeta&quot; is used to refer to the Roman letter Z as well as the Greek letter. Uses Letter The letter ζ represents the voiced alveolar fricative in Modern Greek. The sound represented by zeta in Classical Greek is disputed. See Ancient Greek phonology and Pronunciation of Ancient Greek in teaching. Most handbooks agree on attributing to it the pronunciation (
 
-### test_query114 · negative_test_query114_00004 · PARTIAL
+### test_query1112 · negative_test_query1112_00002 · PARTIAL
 
-Windows 186719 / 590398 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16245 passage 14
+Windows 198659 / 408683 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2342 passage 0
 
-Phosphorus constituents of DNA RNA and ATP
+Both trace zed to zeta and describe Swedish and Romance usage, while training adds other details about the letter.
 
 Evaluation | Training
 ---|---
-ফসফরাস জীবনধারনের জন্য গুরুত্বপূর্ণ। আমাদের জীবনধারনের অত্যাবশ্যকীয় উপাদান DNA,RNA ও ATP এর কম্পোনেন্ট হিসেবে কাজ করে ফসফেট। আবার,,কোষ ঝিল্লির অন্যতম উপাদান ফসফোলিপিড হিসেবেও এটির গুরুত্ব অপরিসীম। জীবন ও ফসফরাসের মধ্যে সংযোগ খুঁজতে গিয়ে সর্বপ্রথম এটি #ইউরিনে পাওয়া যায়।একসময় #হাড়ের_ভস্ম ছিল গুরুত্বপূর্ণ ফসফেটের উৎস। | , carbon can form many groups of important biological compounds including sugars, lignans, chitins, alcohols, fats, and aromatic esters, carotenoids and terpenes. With nitrogen it forms alkaloids, and with the addition of sulfur also it forms antibiotics, amino acids, and rubber products. With the addition of phosphorus to these other elements, it forms DNA and RNA, the chemical-code carriers of life, and adenosine triphosphate (ATP), the most important energy-transfer molecule in all living cells. Inorganic compounds Commonly carbon-containing compounds which are associated
+শব্দ জেটা অক্ষরটি লাতিন অক্ষর নামের পূর্বপুরুষ জেড কমনওয়েলথ ইংরেজিতে। সুইডিশ এবং অনেক রোমানীয় ভাষা (যেমন ইতালিয়ান এবং স্পেনীয়) অক্ষর গ্রিক এবং রোমান রূপের মধ্যে পার্থক্য করে না; &quot; জেটা &quot; গ্রিক বর্ণের পাশাপাশি রোমান অক্ষরের জেড&#x27; উল্লেখ করতে ব্যবহৃত হয়। | Zeta (uppercase Ζ, lowercase ζ; , classical or z��ta, zíta) is the sixth letter of the Greek alphabet. In the system of Greek numerals, it has a value of 7. It was derived from the Phoenician letter zayin . Letters that arose from zeta include the Roman Z and Cyrillic З. Name Unlike the other Greek letters, this letter did not take its name from the Phoenician letter from which it was derived; it was given a new name on the pattern of beta, eta and theta. The word zeta is the ancestor of zed (UK), the names of the Latin letter Z in English. However, Swedish and many Romanic languages (such as Italian and Spanish), do not distinguish between the Greek and Roman forms of the letter; &quot;zeta&quot; is used to refer to the Roman letter Z as well as the Greek letter. Uses Letter The letter ζ represents the voiced alveolar fricative in Modern Greek. The sound represented by zeta in Classical Greek is disputed. See Ancient Greek phonology and Pronunciation of Ancient Greek in teaching. Most handbooks agree on attributing to it the pronunciation (
 
-### test_query114 · negative_test_query114_00004 · PARTIAL
+### test_query1113 · negative_test_query1113_00003 · PARTIAL
 
-Windows 186719 / 599665 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16912 passage 0
+Windows 198671 / 1470589 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2361 passage 3
 
-Phosphates occur in ATP and nucleic acid backbone
+Both give Nupedia&#x27;s review system, relationship to Wikipedia and limited output, while citing different counts and context.
 
 Evaluation | Training
 ---|---
-ফসফরাস জীবনধারনের জন্য গুরুত্বপূর্ণ। আমাদের জীবনধারনের অত্যাবশ্যকীয় উপাদান DNA,RNA ও ATP এর কম্পোনেন্ট হিসেবে কাজ করে ফসফেট। আবার,,কোষ ঝিল্লির অন্যতম উপাদান ফসফোলিপিড হিসেবেও এটির গুরুত্ব অপরিসীম। জীবন ও ফসফরাসের মধ্যে সংযোগ খুঁজতে গিয়ে সর্বপ্রথম এটি #ইউরিনে পাওয়া যায়।একসময় #হাড়ের_ভস্ম ছিল গুরুত্বপূর্ণ ফসফেটের উৎস। | Of the organic compounds with biological relevance, carbohydrates contain the largest proportion by mass of oxygen. All fats, fatty acids, amino acids, and proteins contain oxygen (due to the presence of carbonyl groups in these acids and their ester residues). Oxygen also occurs in phosphate () groups in the biologically important energy-carrying molecules ATP and ADP, in the backbone and the purines (except adenine) and pyrimidines of RNA and DNA, and in bones
+নুপিডিয়া তার পিয়ার-রিভিউ সিস্টেম দ্বারা সংযুক্ত ছিল, সাত পদক্ষেপ প্রক্রিয়ায় এর পর্যালোচনা এবং আনুলিপি সম্পাদনার কাজ চলছিলো যার ফলে উইকিপিডিয়া দ্রুত হারে বড় হয়ে উঠছিলো। ২০০০ সালের নভেম্বরে নুপিডিয়ায় ১১৫ টি সম্ভাব্য নিবন্ধ পর্যালোচনা প্রক্রিয়াটির অপেক্ষায় ছিলো। ২০০১ এর সেপ্টেম্বরের মধ্যে, বোমিস থেকে মোট ২৫০,০০০ মার্কিন ডলার বিনিয়োগের পরে, নুপিডিয়া ২০০০ থেকে ২০০৩ সাল পর্যন্ত ১২ টি নিবন্ধ তৈরি | Nupedia was an English-language online encyclopedia whose articles were written by volunteer contributors with appropriate subject matter expertise, reviewed by expert editors before publication, and licensed as free content. It was founded by Jimmy Wales and underwritten by Bomis, with Larry Sanger as editor-in-chief. Nupedia operated from October 1999 until September 2003. It is best known today as the predecessor of Wikipedia. Nupedia had a seven-step approval process to control content of articles before being posted, rather than live wiki-based updating. Nupedia was designed by a committee of experts who predefined the rules. It had only 21 articles in its first year, compared to Wikipedia having 200 articles in the first month, and 18,000 in the first year.
 
-### test_query115 · negative_test_query115_00001 · PARTIAL
+### test_query1113 · negative_test_query1113_00007 · PARTIAL
 
-Windows 186726 / 513455 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9758 passage 4
+Windows 198679 / 1475426 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2952 passage 12
 
-Heterosexuality denotes opposite-sex romantic or sexual relations
+Both describe the 2003 nonprofit transition from Bomis and fundraising, while training adds founder, location and funding sources.
 
 Evaluation | Training
 ---|---
-হেটারোসেক্সুয়াল বিশেষণটি নারী ও পুরুষের মাঝে আন্তরিক সম্পর্ক বা যৌন সম্পর্ককে বোঝাতে ব্যবহৃত হয়। i | Heterosexuality is romantic attraction, sexual attraction or sexual behavior between persons of the opposite sex or gender. As a sexual orientation, heterosexuality is &quot;an enduring pattern of emotional, romantic, and/or sexual attractions&quot; to persons of the opposite sex; it &quot;also refers to a person&#x27;s sense of identity based on those attractions, related behaviors, and membership in a community of others who share those attractions.&quot;
+২০০৩ সালের জুনে উইকিপিডিয়াকে একটি সদ্য অলাভজনক প্রতিষ্ঠান &quot;উইকিমিডিয়া ফাউন্ডেশনে&quot; স্থানান্তরিত করা হয়েছিল যা উইকিপিডিয়া এবং এর সাথে সম্পর্কিত উইকি ভিত্তিক সাইটগুলির তদারকি করার জন্য একটি দাতব্য সংস্থা হিসাবে গঠিত হয়েছিল। ফাউন্ডেশনটি প্রতিষ্ঠিত হওয়ার পরে এর কর্মীরা জনসাধারণের কাছ থেকে আর্থিক সাহায্য চাইতে শুরু করেছিলো এবং বমিস উইকিপিডিয়াকে অলাভজনকে পরিণত করে দেয়। উইকিপিডিয়া সম্পর্কিত | The Wikimedia Foundation was established in 2003 in St. Petersburg, Florida, by Jimmy Wales as a nonprofit way to fund Wikipedia, Wiktionary, and other crowdsourced wiki projects that had until then been hosted by Bomis, Wales&#x27;s for-profit company. The Foundation finances itself mainly through millions of small donations from Wikipedia readers, collected through email campaigns and annual fundraising banners placed on Wikipedia and its sister projects. These are complemented by grants from philanthropic organizations and tech companies, and starting in 2022, by services income from Wikimedia Enterprise.
 
-### test_query115 · negative_test_query115_00005 · PARTIAL
+### test_query1113 · negative_test_query1113_00007 · PARTIAL
 
-Windows 186732 / 568248 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14698 passage 9
+Windows 198680 / 1475426 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2952 passage 12
 
-Animals reproduce with sexes or asexually by cloning
+Both describe the transition from Bomis and early Florida location, while evaluation adds transfers of hardware and copyrights.
 
 Evaluation | Training
 ---|---
-প্রাণীজগতের অধিকাংশ প্রজননই বিপরীতকামী যৌনতার মাধ্যমে ঘটে থাকে&#124; এছাড়া কিছু কিছু প্রাণীর প্রজনন অযৌন প্রক্রিয়ায় ঘটে থাকে, যেমন কিছু প্রোটোজোয়া ও ব্যাকটেরিয়া। | monologue that expands upon the Green Porno films. The structure of the performance is in accordance with the types of reproductive systems: Some animals reproduce with male and female; some animals change sex – they start female and they end male or vice-versa. Some fish do that. Some animals are hermaphrodites – they don’t need anybody, they have both vaginas and penises. Then we have animals that don’t need sex at all, they just clone themselves.
+বমিস উইকিপিডিয়াকে অলাভজনকে পরিণত করে দেয়। উইকিপিডিয়া সম্পর্কিত ওয়েবসাইটগুলি চালানোর জন্য ব্যবহৃত বমিসের মালিকানাধীন সমস্ত হার্ডওয়্যার উইকিমিডিয়া ফাউন্ডেশনকে দান করা হয়েছিলো এবং ওয়েলস উইকিপিডিয়া সম্পর্কিত কপিরাইটগুলি বোমিস থেকে উইকিমিডিয়া ফাউন্ডেশনে সরিয়ে এনেছিলো। এটির প্রথম সদর দফতর ছিলো ফ্লোরিডার সেন্ট পিটার্সবার্গে, যেখানে বমিস ছিল। ফাউন্ডেশনটি বমিস থেকে উইকিপিডিয়ার নির্ভরতা সরিয়ে | The Wikimedia Foundation was established in 2003 in St. Petersburg, Florida, by Jimmy Wales as a nonprofit way to fund Wikipedia, Wiktionary, and other crowdsourced wiki projects that had until then been hosted by Bomis, Wales&#x27;s for-profit company. The Foundation finances itself mainly through millions of small donations from Wikipedia readers, collected through email campaigns and annual fundraising banners placed on Wikipedia and its sister projects. These are complemented by grants from philanthropic organizations and tech companies, and starting in 2022, by services income from Wikimedia Enterprise.
 
-### test_query117 · negative_test_query117_00000 · PARTIAL
+### test_query1113 · negative_test_query1113_00007 · PARTIAL
 
-Windows 186748 / 535794 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12548 passage 8
+Windows 198679 / 1475421 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2952 passage 6
 
-Brine electrolysis and oxidizing disinfectants, PVC use
+Both describe the nonprofit Wikimedia Foundation and its wiki projects, while evaluation adds transfer and fundraising history.
 
 Evaluation | Training
 ---|---
-বাণিজ্যিকভাবে ক্লোরিন মৌল ব্রাইন (সোডিয়াম ক্লোরাইডের গাঢ় জলীয় দ্রবণ) থেকে ইলেক্ট্রোলাইসিসের মাধ্যমে তৈরি করা হয়। উচ্চ জারণ মান থাকার কারণে ক্লোরিন ব্লিচ এবং ডিসইনফেক্টেন্ট (এমন পদার্থ যা দেহের বাইরে ক্ষতিকর রোগ সৃষ্টিকারী জীবাণু ধ্বংস করে) তৈরিতে ব্যবহার করা হয়। ক্লোরিন বিভিন্ন ধরনের ব্যবহারের প্রোডাক্ট তৈরিতে ব্যবহৃত হয়, যার দুই তৃতীয়াংশই হল জৈব রাসায়নিক পদার্থ, যেমন পলিভিনাইল ক্লোরাইড. এছাড়াও | pure element, and this was confirmed by Sir Humphry Davy in 1810, who named it from . Nearly all chlorine in the Earth&#x27;s crust is in the form of ionic chloride compounds, which includes table salt. It is the second most abundant halogen and 21st most abundant chemical element in Earth&#x27;s crust. Elemental chlorine is commercially produced from brine by electrolysis. The high oxidizing potential of elemental chlorine led to the development of commercial bleaches and disinfectants, and a reagent for many processes in the chemical industry. Chlorine is used in the manufacture of a wide range of consumer products, about two-thirds of them organic chemicals such as polyvinyl chloride, and many intermediates for production of plastics and other end products which do not contain the element. As a common disinfectant, elemental chlorine and chlorine-generating compounds are used more directly in swimming pools to keep them clean and sanitary. In the form of chloride ions, chlorine is necessary to all known species of life. Other types of chlorine compounds are rare in living organisms, and
+২০০৩ সালের জুনে উইকিপিডিয়াকে একটি সদ্য অলাভজনক প্রতিষ্ঠান &quot;উইকিমিডিয়া ফাউন্ডেশনে&quot; স্থানান্তরিত করা হয়েছিল যা উইকিপিডিয়া এবং এর সাথে সম্পর্কিত উইকি ভিত্তিক সাইটগুলির তদারকি করার জন্য একটি দাতব্য সংস্থা হিসাবে গঠিত হয়েছিল। ফাউন্ডেশনটি প্রতিষ্ঠিত হওয়ার পরে এর কর্মীরা জনসাধারণের কাছ থেকে আর্থিক সাহায্য চাইতে শুরু করেছিলো এবং বমিস উইকিপিডিয়াকে অলাভজনকে পরিণত করে দেয়। উইকিপিডিয়া সম্পর্কিত | The Wikimedia Foundation, Inc. (WMF) is an American 501(c)(3) nonprofit organization headquartered in San Francisco, California, and registered as a charitable foundation under local laws. Best known as the hosting platform for Wikipedia, a crowdsourced online encyclopedia, it also hosts other related projects and MediaWiki, a wiki software.
 
-### test_query117 · negative_test_query117_00000 · PARTIAL
+### test_query1115 · negative_test_query1115_00000 · PARTIAL
 
-Windows 186749 / 535808 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12548 passage 15
+Windows 198697 / 1467569 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2000 passage 6
 
-Pool sanitation PVC and wartime use overlap
+Both discuss scientific work on environmental water challenges, with different goals and methods.
 
 Evaluation | Training
 ---|---
-ৃতীয়াংশই হল জৈব রাসায়নিক পদার্থ, যেমন পলিভিনাইল ক্লোরাইড. এছাড়াও ক্লোরিন বিভিন্ন প্লাস্টিক তৈরিতে ব্যবহৃত হয়। একটি common disinfectant হিসেবে ক্লোরিন মৌল এবং ক্লোরিং উৎপন্নকারী পদার্থ সুইমিংপুলে ব্যবহার করা হয় পানিকে পরিষ্কার এবং জীবাণুমুক্ত রাখতে। তবে উচ্চ ঘনত্বের ক্লোরিন পরমাণু সকল জীবের জন্য খুবই বিপদজনক এবং বিষাক্ত। প্রথম বিশ্বযুদ্ধে রাসায়নিক (chemical walefare agent) হিসেবে প্রথম গ্যাস ক্লোরিন ব্যবহৃত হয়েছিল। | s, in France, long before the establishment of the germ theory of disease. This practice was pioneered by Antoine-Germain Labarraque, who adapted Berthollet&#x27;s &quot;Javel water&quot; bleach and other chlorine preparations (for a more complete history, see below). Elemental chlorine has since served a continuous function in topical antisepsis (wound irrigation solutions and the like) and public sanitation, particularly in swimming and drinking water. Chlorine gas was first used as a weapon on April 22, 1915, at Ypres by the German Army. The effect on the allies was devastating because the existing gas masks were difficult to deploy and had not been broadly distributed. Historically important chlorine compounds In 1826, silver chloride was used to produce photographic images for the first time. Chloroform was first used as an anesthetic in 1847. Polyvinyl chloride (PVC) was invented in 1912, initially without a purpose. Production In industry, elemental chlorine is usually produced by the electrolysis of sodium chloride dissolved in water. This method, the chloralkali process
+িশ্লেষণাত্মক পদ্ধতি এবং বৈজ্ঞানিক কলাকৌশল ব্যবহার করে তারা উপাত্ত সংগ্রহ ও বিশ্লেষণ করে পরিবেশ সংরক্ষণ, প্রাকৃতিক দুর্যোগ এবং জল ব্যবস্থাপনার মতো জলের সাথে সম্পর্কিত সমস্যা সমাধান করে থাকে। | Its stated mission is to &quot;creatively tackle water challenges of a rapidly changing environment and Earth’s biodiversity contribution of humanity’s carbon footprint affecting the water including climate change affecting food, energy, ecosystems and urbanization,&quot; by combining &quot;the rigor of scientific research with the impact of effective policy.&quot;
 
-### test_query117 · negative_test_query117_00000 · PARTIAL
+### test_query1116 · negative_test_query1116_00001 · PARTIAL
 
-Windows 186749 / 535794 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12548 passage 8
+Windows 198706 / 536462 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12587 passage 4
 
-PVC plastics and swimming pool disinfection match
+Both explain back-rank promotion and its choices, while training additionally discusses captures.
 
 Evaluation | Training
 ---|---
-ৃতীয়াংশই হল জৈব রাসায়নিক পদার্থ, যেমন পলিভিনাইল ক্লোরাইড. এছাড়াও ক্লোরিন বিভিন্ন প্লাস্টিক তৈরিতে ব্যবহৃত হয়। একটি common disinfectant হিসেবে ক্লোরিন মৌল এবং ক্লোরিং উৎপন্নকারী পদার্থ সুইমিংপুলে ব্যবহার করা হয় পানিকে পরিষ্কার এবং জীবাণুমুক্ত রাখতে। তবে উচ্চ ঘনত্বের ক্লোরিন পরমাণু সকল জীবের জন্য খুবই বিপদজনক এবং বিষাক্ত। প্রথম বিশ্বযুদ্ধে রাসায়নিক (chemical walefare agent) হিসেবে প্রথম গ্যাস ক্লোরিন ব্যবহৃত হয়েছিল। | pure element, and this was confirmed by Sir Humphry Davy in 1810, who named it from . Nearly all chlorine in the Earth&#x27;s crust is in the form of ionic chloride compounds, which includes table salt. It is the second most abundant halogen and 21st most abundant chemical element in Earth&#x27;s crust. Elemental chlorine is commercially produced from brine by electrolysis. The high oxidizing potential of elemental chlorine led to the development of commercial bleaches and disinfectants, and a reagent for many processes in the chemical industry. Chlorine is used in the manufacture of a wide range of consumer products, about two-thirds of them organic chemicals such as polyvinyl chloride, and many intermediates for production of plastics and other end products which do not contain the element. As a common disinfectant, elemental chlorine and chlorine-generating compounds are used more directly in swimming pools to keep them clean and sanitary. In the form of chloride ions, chlorine is necessary to all known species of life. Other types of chlorine compounds are rare in living organisms, and
+বোর্ডের বিপরীত দিকে সমস্ত পথ অগ্রসর হওয়া একটি সৈন্যের পরিবর্তে সেই খেলোয়াড়ের পছন্দের আরেকটি গুটিতে পদোন্নতি পেতে পারে: যেমন মন্ত্রী, নৌকা, হাতি বা ঘোড়া (একই রঙের)। | gonally ahead of the pawn, either left or right, then the pawn may capture that piece. A pawn can perform a special type of capture of an enemy pawn called en passant. If the pawn reaches a square on the back rank of the opponent, it promotes to the player&#x27;s choice of a queen, rook, bishop, or knight . Pieces other than pawns capture in the same way that they move. A capturing piece replaces the opponent piece on its square, except for an en passant capture
 
-### test_query117 · negative_test_query117_00000 · PARTIAL
+### test_query1116 · negative_test_query1116_00001 · PARTIAL
 
-Windows 186748 / 535809 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12548 passage 15
+Windows 198706 / 841238 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 2569 passage 11
 
-Industrial chlorine produced by sodium chloride electrolysis
+Both give the promotion rule and options, while training adds mechanics, strategy and terminology.
 
 Evaluation | Training
 ---|---
-বাণিজ্যিকভাবে ক্লোরিন মৌল ব্রাইন (সোডিয়াম ক্লোরাইডের গাঢ় জলীয় দ্রবণ) থেকে ইলেক্ট্রোলাইসিসের মাধ্যমে তৈরি করা হয়। উচ্চ জারণ মান থাকার কারণে ক্লোরিন ব্লিচ এবং ডিসইনফেক্টেন্ট (এমন পদার্থ যা দেহের বাইরে ক্ষতিকর রোগ সৃষ্টিকারী জীবাণু ধ্বংস করে) তৈরিতে ব্যবহার করা হয়। ক্লোরিন বিভিন্ন ধরনের ব্যবহারের প্রোডাক্ট তৈরিতে ব্যবহৃত হয়, যার দুই তৃতীয়াংশই হল জৈব রাসায়নিক পদার্থ, যেমন পলিভিনাইল ক্লোরাইড. এছাড়াও | ithout a purpose. Production In industry, elemental chlorine is usually produced by the electrolysis of sodium chloride dissolved in water. This method, the chloralkali process industrialized in 1892, now provides most industrial chlorine gas. Along with chlorine, the method yields hydrogen gas and sodium hydroxide, which is the most valuable product. The process proceeds according to the following chemical equation: 2 NaCl + 2 H2O → Cl2 + H2 + 2 NaOH The electrolysis of chloride solutions all proceed
+বোর্ডের বিপরীত দিকে সমস্ত পথ অগ্রসর হওয়া একটি সৈন্যের পরিবর্তে সেই খেলোয়াড়ের পছন্দের আরেকটি গুটিতে পদোন্নতি পেতে পারে: যেমন মন্ত্রী, নৌকা, হাতি বা ঘোড়া (একই রঙের)। | Promotion is a chess rule that requires a pawn that reaches its eighth rank to be immediately replaced by the player&#x27;s choice of a queen, knight, rook, or bishop of the same color. The new piece replaces the pawn on the same square, as part of the same move. The choice of new piece is not limited to pieces previously captured, thus promotion can result in a player owning, for example, two or more queens despite starting the game with one. Pawn promotion, or the threat of it, often decides the result in an endgame. Since the queen is the most powerful piece, the vast majority of promotions are to a queen. Promotion to a queen is often called queening; promotion to any other piece is referred to as underpromotion (Golombek 1977).
 
-### test_query117 · negative_test_query117_00000 · PARTIAL
+### test_query1116 · negative_test_query1116_00002 · PARTIAL
 
-Windows 186748 / 535808 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12548 passage 15
+Windows 198707 / 459086 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4871 passage 7
 
-Chlorine bleach disinfection and electrolysis facts overlap
+Both connect limited pawn mobility and structure to chess strategy, while training adds weaknesses and other position factors.
 
 Evaluation | Training
 ---|---
-বাণিজ্যিকভাবে ক্লোরিন মৌল ব্রাইন (সোডিয়াম ক্লোরাইডের গাঢ় জলীয় দ্রবণ) থেকে ইলেক্ট্রোলাইসিসের মাধ্যমে তৈরি করা হয়। উচ্চ জারণ মান থাকার কারণে ক্লোরিন ব্লিচ এবং ডিসইনফেক্টেন্ট (এমন পদার্থ যা দেহের বাইরে ক্ষতিকর রোগ সৃষ্টিকারী জীবাণু ধ্বংস করে) তৈরিতে ব্যবহার করা হয়। ক্লোরিন বিভিন্ন ধরনের ব্যবহারের প্রোডাক্ট তৈরিতে ব্যবহৃত হয়, যার দুই তৃতীয়াংশই হল জৈব রাসায়নিক পদার্থ, যেমন পলিভিনাইল ক্লোরাইড. এছাড়াও | s, in France, long before the establishment of the germ theory of disease. This practice was pioneered by Antoine-Germain Labarraque, who adapted Berthollet&#x27;s &quot;Javel water&quot; bleach and other chlorine preparations (for a more complete history, see below). Elemental chlorine has since served a continuous function in topical antisepsis (wound irrigation solutions and the like) and public sanitation, particularly in swimming and drinking water. Chlorine gas was first used as a weapon on April 22, 1915, at Ypres by the German Army. The effect on the allies was devastating because the existing gas masks were difficult to deploy and had not been broadly distributed. Historically important chlorine compounds In 1826, silver chloride was used to produce photographic images for the first time. Chloroform was first used as an anesthetic in 1847. Polyvinyl chloride (PVC) was invented in 1912, initially without a purpose. Production In industry, elemental chlorine is usually produced by the electrolysis of sodium chloride dissolved in water. This method, the chloralkali process
+পদ্ম কাঠামো, দাবাবোর্ডে প্যাঁদের কনফিগারেশন বেশিরভাগই গেমের কৌশলগত স্বাদ নির্ধারণ করে। অন্য টুকরাগুলি সাধারণত অস্থায়ীভাবে খারাপভাবে স্থাপন করা হলে আরও অনুকূল অবস্থানে চলে যেতে পারে, তবে খুব খারাপভাবে অবস্থিত প্যাঁচা তার চলাচলে সীমাবদ্ধ এবং প্রায়শই এতটা স্থানান্তর করা যায় না। | ok. These basic values are then modified by other factors like position of the piece (for example, advanced pawns are usually more valuable than those on their initial squares), coordination between pieces (for example, a pair of bishops usually coordinate better than a bishop and a knight), or the type of position (knights are generally better in closed positions with many pawns while bishops are more powerful in open positions). Another important factor in the evaluation of chess positions is the pawn structure (sometimes known as the pawn skeleton), or the configuration of pawns on the chessboard. Since pawns are the least mobile of the chess pieces, the pawn structure is relatively static and largely determines the strategic nature of the position. Weaknesses in the pawn structure, such as isolated, doubled, or backward pawns and holes, once created, are often permanent. Care must therefore be taken to avoid these weaknesses unless they are compensated by another valuable asset (for example, by the possibility of developing an attack). Phases Opening A chess opening is
 
-### test_query117 · negative_test_query117_00000 · PARTIAL
+### test_query1116 · negative_test_query1116_00007 · PARTIAL
 
-Windows 186749 / 535802 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12548 passage 12
+Windows 198713 / 776773 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 11019 passage 3
 
-High toxicity and historical warfare use match
+Both connect chess to chaturanga, while evaluation describes pawn movement and training lists other descendant games.
 
 Evaluation | Training
 ---|---
-ৃতীয়াংশই হল জৈব রাসায়নিক পদার্থ, যেমন পলিভিনাইল ক্লোরাইড. এছাড়াও ক্লোরিন বিভিন্ন প্লাস্টিক তৈরিতে ব্যবহৃত হয়। একটি common disinfectant হিসেবে ক্লোরিন মৌল এবং ক্লোরিং উৎপন্নকারী পদার্থ সুইমিংপুলে ব্যবহার করা হয় পানিকে পরিষ্কার এবং জীবাণুমুক্ত রাখতে। তবে উচ্চ ঘনত্বের ক্লোরিন পরমাণু সকল জীবের জন্য খুবই বিপদজনক এবং বিষাক্ত। প্রথম বিশ্বযুদ্ধে রাসায়নিক (chemical walefare agent) হিসেবে প্রথম গ্যাস ক্লোরিন ব্যবহৃত হয়েছিল। | been implicated in ozone depletion. Small quantities of elemental chlorine are generated by oxidation of chloride to hypochlorite in neutrophils as part of the immune response against bacteria. Elemental chlorine at high concentrations is extremely dangerous and poisonous for all living organisms, and was used in World War I as the first gaseous chemical warfare agent. Characteristics Physical characteristics of chlorine and its compounds At standard temperature and pressure, two chlorine atoms form the diatomic molecule Cl2, a yellow-green gas with a strong, distinctive odor, familiar to most people from common household bleach. The bonding between the two atoms is relatively weak (only 242.580 ± 0.004 kJ/mol), which makes the Cl2 molecule highly reactive. The boiling point at standard pressure is around −34 ˚C, but it liquefies at room temperature at 740 kPa (107 psi). Elemental chlorine is yellow-green, but the chloride ion, in common with other halide ions, has no color in either minerals or solutions (example, table salt). As with other halogens, chlorine atoms
+দাবা, চতুরঙ্গের প্রাচীনতম সংস্করণের উৎস রয়েছে এবং এই খেলার অন্যান্য উল্লেখযোগ্য সংস্করণও উপস্থিত রয়েছে। চতুরঙ্গে, এই গুটিগুলো সরাসরি এগিয়ে চলেছে, পাশাপাশি ক্যাপচার করে (এক বর্গক্ষেত্রটি বাম বা ডানদিকে তির্যকভাবে এগিয়ে)। | Chaturanga (Sanskrit: चतुरङ्ग ; &quot;caturaṅga &quot;), or catur for short, is an ancient Indian strategy game which is commonly theorized to be the common ancestor of the board games: chess, shogi, sittuyin, makruk, xiangqi and janggi.
 
-### test_query117 · negative_test_query117_00001 · SAME
+### test_query1119 · negative_test_query1119_00006 · PARTIAL
 
-Windows 186750 / 535795 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 12548 passage 8
+Windows 198753 / 1075930 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 10024 passage 2
 
-Chloride biology toxicity ozone depletion and immune roles align
+Both relate binary digits to high and low voltages, while training adds alternative encodings, units and early computers.
 
 Evaluation | Training
 ---|---
-ক্লোরিং আয়ন হিসেবে সকল জীবের জন্যই অত্যন্ত গুরুত্বপূর্ণ। আয়ন ছাড়া ক্লোরিন পদার্থ জীবের মাঝে প্রায় বিরল। কৃত্রিম উপায়ে যেসব জৈব ক্লোরিন তৈরি করা হয় তা নিস্ক্রিয় অথবা toxic হয়ে থাকে। ক্লোরিন যুক্ত জৈব পদার্থ, যেমন ক্লোরো ফ্লোরো কার্বণ ওজন স্তর ক্ষয়ের একটি মূল কারণ। আমাদের শরীরে ব্যাক্টেরিয়ার বিরুদ্ধে রোগ প্রতিরোধের ক্ষেত্রে সামান্য পরিমাণ ক্লোরিন মৌল তৈরি হয় নিউট্রোফিলে ক্লোরাইডের জারণে | eep them clean and sanitary. In the form of chloride ions, chlorine is necessary to all known species of life. Other types of chlorine compounds are rare in living organisms, and artificially produced chlorinated organics range from inert to toxic. In the upper atmosphere, chlorine-containing organic molecules such as chlorofluorocarbons have been implicated in ozone depletion. Small quantities of elemental chlorine are generated by oxidation of chloride to hypochlorite in neutrophils as part of the immune response against bacteria. Elemental chlorine at high concentrations is extremely dangerous and poisonous for
+য় বর্তনীগুলিতে উপস্থিত বৈদ্যুতিক বিভবের মাত্র দুইটি মান (উচ্চমান ও নিম্নমান) দিয়ে নির্দেশ করা হয়, তাহলে সেই যন্ত্রের প্রতীক শনাক্ত করার নির্ভরযোগ্যতা সর্বাধিক হয় ও এরূপ যান্ত্রিক ব্যবস্থাটি সবচেয়ে বেশি অর্থসাশ্রয়ী হয়। এই ব্যবহারিক প্রকৌশলগত সুবিধার কারণে বর্তমানে সর্বত্র ব্যবহৃত আধুনিক ইলেকট্রনীয় পরিগণন যন্ত্রের ভিত্তিমূলে শেষ বিচারে সবকিছুকে শূন্য (০) ও এক (১) - শুধুমাত্র এই দুইটি প্রতীকের দ্বারা | iepoprawnie używa się podstawowych przedrostków z układu SI (o mnożniku 1000), podczas gdy powinny być stosowane przedrostki binarne (mnożnik 1024). Należy więc zachować ostrożność przy interpretacji treści. Bit przyjmuje jedną z dwóch wartości, które zwykle określa się jako 0 (zero) i 1 (jeden), choć można przyjąć dowolną inną parę wartości, np. prawda i fałsz, tak lub nie czy -1 i +1. W pierwszym przypadku bit jest tożsamy z cyfrą w systemie dwójkowym. Binarny sposób zapisu informacji związany jest z tym, że komputer jako urządzenie cyfrowe rozpoznać może dwa stany napięciowe: - 0 – brak napięcia lub bardzo niskie (mniej niż 10% wartości wysokiego) - 1 – wysokie napięcie (np. 5V[1]). We wczesnej historii komputeryzacji istniały komputery opierające się na dziesiętnym systemie liczenia, lecz okazał się on mało efektywny w praktyce. Powstał także jeden komputer liczący w systemie trójkowym. Szybkość transmisji danych i przepustowość kanału transmisji mierzy się w bitach na sekundę (bps, b/s, bit/s), kilobitach na
 
-### test_query117 · negative_test_query117_00001 · PARTIAL
+### test_query1119 · negative_test_query1119_00006 · PARTIAL
 
-Windows 186750 / 535802 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12548 passage 12
+Windows 198754 / 1187767 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 10285 passage 12
 
-Chlorinated compounds deplete ozone; neutrophils oxidize chloride
+Both describe 0 and 1 as the basis of computing, while adding different explanations and contextual details.
 
 Evaluation | Training
 ---|---
-ক্লোরিং আয়ন হিসেবে সকল জীবের জন্যই অত্যন্ত গুরুত্বপূর্ণ। আয়ন ছাড়া ক্লোরিন পদার্থ জীবের মাঝে প্রায় বিরল। কৃত্রিম উপায়ে যেসব জৈব ক্লোরিন তৈরি করা হয় তা নিস্ক্রিয় অথবা toxic হয়ে থাকে। ক্লোরিন যুক্ত জৈব পদার্থ, যেমন ক্লোরো ফ্লোরো কার্বণ ওজন স্তর ক্ষয়ের একটি মূল কারণ। আমাদের শরীরে ব্যাক্টেরিয়ার বিরুদ্ধে রোগ প্রতিরোধের ক্ষেত্রে সামান্য পরিমাণ ক্লোরিন মৌল তৈরি হয় নিউট্রোফিলে ক্লোরাইডের জারণে | been implicated in ozone depletion. Small quantities of elemental chlorine are generated by oxidation of chloride to hypochlorite in neutrophils as part of the immune response against bacteria. Elemental chlorine at high concentrations is extremely dangerous and poisonous for all living organisms, and was used in World War I as the first gaseous chemical warfare agent. Characteristics Physical characteristics of chlorine and its compounds At standard temperature and pressure, two chlorine atoms form the diatomic molecule Cl2, a yellow-green gas with a strong, distinctive odor, familiar to most people from common household bleach. The bonding between the two atoms is relatively weak (only 242.580 ± 0.004 kJ/mol), which makes the Cl2 molecule highly reactive. The boiling point at standard pressure is around −34 ˚C, but it liquefies at room temperature at 740 kPa (107 psi). Elemental chlorine is yellow-green, but the chloride ion, in common with other halide ions, has no color in either minerals or solutions (example, table salt). As with other halogens, chlorine atoms
+বিচারে সবকিছুকে শূন্য (০) ও এক (১) - শুধুমাত্র এই দুইটি প্রতীকের দ্বারা গঠিত একটি প্রতীক ব্যবস্থার মাধ্যমে প্রতিনিধিত্ব করা হয়। শূন্য ও এক - এই দুইটি মাত্র অঙ্কের (ডিজিট) উপরে নির্ভরশীল বলে এগুলিকে আঙ্কিক বা ডিজিটাল যন্ত্র বলা হয়। এ কারণে আধুনিক পরিগণক যন্ত্রগুলিকে ইলেকট্রনীয় আঙ্কিক পরিগণক যন্ত্র বা ইংরেজি পরিভাষায় &quot;ইলেকট্রনিক ডিজিটাল কম্পিউটার&quot; নামেও ডাকা হয়। | In der Informatik und damit im Bereich des Computers stellt die Zahl 1 als Gegenteil von 0 zusammen mit dieser die Grundlage für alles dar, was in einem Computer abläuft. Das sogenannte binäre Zahlensystem besteht aus nur 2 Zahlen, gekennzeichnet durch 0 und 1. Man benötigt nur dieses einfache Zahlensystem in der Informatik, da sich mit technischen Bauteilen sehr leicht die Zustände AN und AUS erzeugen lassen können. Es wird aber nicht einfach der normale Unterrichtsstoff aus diesem Bereich den Schüler dargeboten, sondern die Lehrer haben sich für die jeweiligen Jahrgangsstufen und Klassen etwas ganz Besonderes überlegt. Mehr wird hier noch nicht verraten.
 
-### test_query117 · negative_test_query117_00001 · PARTIAL
+### test_query1119 · negative_test_query1119_00007 · PARTIAL
 
-Windows 186750 / 535794 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12548 passage 8
+Windows 198755 / 849353 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 12348 passage 12
 
-Chloride necessary for life and other forms rare
+Both describe numerical instructions and storing programs in memory, while training explains opcodes and architectural variations.
 
 Evaluation | Training
 ---|---
-ক্লোরিং আয়ন হিসেবে সকল জীবের জন্যই অত্যন্ত গুরুত্বপূর্ণ। আয়ন ছাড়া ক্লোরিন পদার্থ জীবের মাঝে প্রায় বিরল। কৃত্রিম উপায়ে যেসব জৈব ক্লোরিন তৈরি করা হয় তা নিস্ক্রিয় অথবা toxic হয়ে থাকে। ক্লোরিন যুক্ত জৈব পদার্থ, যেমন ক্লোরো ফ্লোরো কার্বণ ওজন স্তর ক্ষয়ের একটি মূল কারণ। আমাদের শরীরে ব্যাক্টেরিয়ার বিরুদ্ধে রোগ প্রতিরোধের ক্ষেত্রে সামান্য পরিমাণ ক্লোরিন মৌল তৈরি হয় নিউট্রোফিলে ক্লোরাইডের জারণে | pure element, and this was confirmed by Sir Humphry Davy in 1810, who named it from . Nearly all chlorine in the Earth&#x27;s crust is in the form of ionic chloride compounds, which includes table salt. It is the second most abundant halogen and 21st most abundant chemical element in Earth&#x27;s crust. Elemental chlorine is commercially produced from brine by electrolysis. The high oxidizing potential of elemental chlorine led to the development of commercial bleaches and disinfectants, and a reagent for many processes in the chemical industry. Chlorine is used in the manufacture of a wide range of consumer products, about two-thirds of them organic chemicals such as polyvinyl chloride, and many intermediates for production of plastics and other end products which do not contain the element. As a common disinfectant, elemental chlorine and chlorine-generating compounds are used more directly in swimming pools to keep them clean and sanitary. In the form of chloride ions, chlorine is necessary to all known species of life. Other types of chlorine compounds are rare in living organisms, and
+আধুনিক ইলেকট্রনীয় আঙ্কিক পরিগণক যন্ত্রগুলিকে নির্মাণের সময়েই এগুলিতে দ্বি-আঙ্কিক প্রতীকের ধারাকে পরিচালনা করার জন্য কিছু নির্দেশের সমষ্টি স্থাপন করা থাকে। এছাড়া এগুলিতে স্মৃতির (মেমরি) ব্যবস্থা থাকে যাতে বাইরে থেকে প্রবিষ্ট নির্দেশের অনুক্রম বা পদ্ধতি সেই স্মৃতিতে দ্বি-আঙ্কিক (বাইনারি) প্রতীকের ধারা হিসেবে সংরক্ষণ করা যায়। এই ব্যাপারটিকে পরিগণক যন্ত্রের পূর্বলিখন (Programming) বলা হয়। পরিগণক যন্ত্রগুলি | In most computers, individual instructions are stored as machine code with each instruction being given a unique number (its operation code or opcode for short). The command to add two numbers together would have one opcode; the command to multiply them would have a different opcode, and so on. The simplest computers are able to perform any of a handful of different instructions; the more complex computers have several hundred to choose from, each with a unique numerical code. Since the computer&#x27;s memory is able to store numbers, it can also store the instruction codes. This leads to the important fact that entire programs (which are just lists of these instructions) can be represented as lists of numbers and can themselves be manipulated inside the computer in the same way as numeric data. The fundamental concept of storing programs in the computer&#x27;s memory alongside the data they operate on is the crux of the von Neumann, or stored program[citation needed], architecture. In some cases, a computer might store some or all of its program in memory that is kept separate from the data
 
-### test_query117 · negative_test_query117_00002 · PARTIAL
+### test_query1119 · negative_test_query1119_00007 · PARTIAL
 
-Windows 186753 / 535788 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12548 passage 5
+Windows 198756 / 595383 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16602 passage 3
 
-Chlorine reported around 1630 and Scheele studied in 1774
+Both describe stored instructions and their execution as a defining feature, while training adds Turing completeness and definitions.
 
 Evaluation | Training
 ---|---
-়ে দিতে পারত,যেহেতু একুয়া রিজিয়ার সাথে সোনার বিক্রিয়ায় ক্লোরিন গ্যাস উতপন্ন হয়৷ যদিও তখন ক্লোরিন গ্যাসকে স্বতন্ত্র পদার্থের মর্যাদা দেয়া হয়নি। প্রায় 1630 শতাব্দীতে ফ্লেমিশ রসায়নবিদ এবং চিকিৎসক জন ব্যাপিস্ট ভন হেলমন্ট সর্বপ্রথম ক্লোরিনকে গ্যাস হিসেবে চিহ্নিত করেন৷ সুইডিশ রসায়নবিদ কার্ল উইলিউয়াম স্কিল (scheele) সর্বপ্রথম ক্লোরিন নিয়ে গবেষণা শুরু করেন 1774 সালে। scheele ম্যাঙ্গানিজ ডাই অক্সাইডের সাথে | Chlorine is a chemical element with symbol Cl and atomic number 17. It has a relative atomic mass of about 35.5. Chlorine is in the halogen group (17) and is the second lightest halogen, following fluorine. The element is a yellow-green diatomic gas under standard conditions. Chlorine has the highest electron affinity and the third highest electronegativity of all the reactive elements. For this reason, chlorine is a strong oxidizing agent. Free chlorine is rare on Earth, and is usually a result of direct or indirect oxidation by oxygen. The most common compound of chlorine, sodium chloride (common salt), has been known since ancient times. Around 1630, chlorine gas was first synthesized in a chemical reaction, but not recognized as a fundamentally important substance. Carl Wilhelm Scheele wrote a description of chlorine gas in 1774, supposing it to be an oxide of a new element. In 1809, chemists suggested that the gas might be a pure element, and this was confirmed by Sir Humphry Davy in 1810, who named it from . Nearly all chlorine in the Earth&#x27;s crust is in the form of ionic
+পারটিকে পরিগণক যন্ত্রের পূর্বলিখন (Programming) বলা হয়। পরিগণক যন্ত্রগুলি স্মৃতিতে পূর্বলিখিত ও সংরক্ষিত নির্দেশানুক্রম বা পদ্ধতিগুলি ভবিষ্যতে অন্য কোনও সময়ে বাস্তবে রূপদান (ইন্টারপ্রেট) করতে পারে অর্থাৎ এগুলি পড়তে (রিড) পারে ও নির্বাহ (এগজিকিউট) করতে পারে। একারণে আধুনিক ইলেকট্রনীয় পরিগণক যন্ত্রগুলিকে পূর্বলিখনযোগ্য যন্ত্রও (Programmable device) বলা হয়ে থাকে। | above digital or analog paradigms. The ability to store and execute lists of instructions called programs makes computers extremely versatile, distinguishing them from calculators. The Church–Turing thesis is a mathematical statement of this versatility: any computer with a minimum capability (being Turing-complete) is, in principle, capable of performing the same tasks that any other computer can perform. Therefore, any type of computer (netbook, supercomputer, cellular automaton, etc.) is able to perform the same computational tasks, given enough time and storage capacity. Misconceptions A computer does not need to be electronic, nor even have a processor, nor RAM, nor even a hard disk. While popular usage of the word &quot;computer&quot; is synonymous with a personal electronic computer, the modern definition of a computer is literally: &quot;A device that computes, especially a programmable [usually] electronic machine that performs high-speed mathematical or logical operations or that assembles, stores, correlates, or otherwise processes information.&quot; Any device which processes
 
-### test_query117 · negative_test_query117_00006 · SAME
+### test_query1119 · negative_test_query1119_00007 · PARTIAL
 
-Windows 186760 / 535779 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 12548 passage 0
+Windows 198755 / 603852 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17217 passage 2
 
-Inefficient Javel process and Tennant&#x27;s two forms match
+Both describe computers as programmable through instruction sequences, while evaluation focuses on memory and training on execution.
 
 Evaluation | Training
 ---|---
-javel)(জাভেলের পানি) যা ছিল সোডিয়াম হাইপোক্লোরাইটের একটি দূর্বল দ্রবণ । তবে এই পদ্ধতি খুব বেশি ফলপ্রসূ ছিল না, অন্যদিকে অন্যভাবে তৈরির পদ্ধতি ছিল। স্কটিশ কেমিস্ট চার্লস টেনান্ট সর্বপ্রথম ক্যলসিয়াম হাইপোক্লোরাইটের দ্রবণ তৈরি করেন, পরবর্তীতে সলিড ক্যলসিয়াম হাইপোক্লোরাইট অর্থাত ব্লিচিং পাউডার আবিষ্কার করেন। | a solution of sodium carbonate. The resulting liquid, known as &quot;Eau de Javel&quot; (&quot;Javel water&quot;), was a weak solution of sodium hypochlorite. This process was not very efficient, and alternative production methods were sought. Scottish chemist and industrialist Charles Tennant first produced a solution of calcium hypochlorite (&quot;chlorinated lime&quot;), then solid calcium hypochlorite
+আধুনিক ইলেকট্রনীয় আঙ্কিক পরিগণক যন্ত্রগুলিকে নির্মাণের সময়েই এগুলিতে দ্বি-আঙ্কিক প্রতীকের ধারাকে পরিচালনা করার জন্য কিছু নির্দেশের সমষ্টি স্থাপন করা থাকে। এছাড়া এগুলিতে স্মৃতির (মেমরি) ব্যবস্থা থাকে যাতে বাইরে থেকে প্রবিষ্ট নির্দেশের অনুক্রম বা পদ্ধতি সেই স্মৃতিতে দ্বি-আঙ্কিক (বাইনারি) প্রতীকের ধারা হিসেবে সংরক্ষণ করা যায়। এই ব্যাপারটিকে পরিগণক যন্ত্রের পূর্বলিখন (Programming) বলা হয়। পরিগণক যন্ত্রগুলি | es them from all other machines is that they can be programmed. That is to say that some type of instructions (the program) can be given to the computer, and it will process them. Modern computers based on the von Neumann architecture often have machine code in the form of an imperative programming language. In practical terms, a computer program may be just a few instructions or extend to many millions of instructions, as do the programs for word processors and web browsers for example. A typical modern computer can execute billions of instructions per second (gigaflops) and rarely makes a mistake over many
 
-### test_query117 · negative_test_query117_00006 · PARTIAL
+### test_query1119 · negative_test_query1119_00007 · PARTIAL
 
-Windows 186759 / 817355 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 2470 passage 4
+Windows 198756 / 603852 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17217 passage 2
 
-Berthollet pioneered chlorine bleaching and sodium hypochlorite
+Both say computers can receive and execute programs, while discussing different memory and architectural details.
 
 Evaluation | Training
 ---|---
-ফরাসী রসায়নবিদ ক্লড বার্থেলল সর্বপ্রথম কাপড় bleach করার জন্য ক্লোরিন গ্যাস ব্যবহার করেন 1785 সনে৷ বিজ্ঞানী বার্থেলট 1789 সনে javel শহরে তার ল্যাবরেটরিতে ক্লোরিন গ্যাসকে সোডিয়াম কার্বনেট দ্রবণের মধ্য দিয়ে পরিচালনা করে সর্বপ্রথম সোডিয়াম হাইপোক্লোরাইট আবিষ্কার করেন, যা ই আধুনিক ব্লিচ তৈরি করার পথ দেখিয়ে দিয়েছিল। যে তরলটি তৈরি হয়েছিল তার নাম ছিল (Eau de javel)(জাভেলের পানি) যা ছিল সোডিয়াম হাইপোক্লোরাইটের একটি দূর্বল দ্রবণ | Claude Louis Berthollet (9 December 1748 in Talloires, France – 6 November 1822 in Arcueil, France) was a Savoyard-French chemist who became vice president of the French Senate in 1804. He is known for his scientific contributions to theory of chemical equilibria via the mechanism of reverse chemical reactions, and for his contribution to modern chemical nomenclature. On a practical basis, Berthollet was the first to demonstrate the bleaching action of chlorine gas, and was first to develop a solution of sodium hypochlorite as a modern bleaching agent.
+পারটিকে পরিগণক যন্ত্রের পূর্বলিখন (Programming) বলা হয়। পরিগণক যন্ত্রগুলি স্মৃতিতে পূর্বলিখিত ও সংরক্ষিত নির্দেশানুক্রম বা পদ্ধতিগুলি ভবিষ্যতে অন্য কোনও সময়ে বাস্তবে রূপদান (ইন্টারপ্রেট) করতে পারে অর্থাৎ এগুলি পড়তে (রিড) পারে ও নির্বাহ (এগজিকিউট) করতে পারে। একারণে আধুনিক ইলেকট্রনীয় পরিগণক যন্ত্রগুলিকে পূর্বলিখনযোগ্য যন্ত্রও (Programmable device) বলা হয়ে থাকে। | es them from all other machines is that they can be programmed. That is to say that some type of instructions (the program) can be given to the computer, and it will process them. Modern computers based on the von Neumann architecture often have machine code in the form of an imperative programming language. In practical terms, a computer program may be just a few instructions or extend to many millions of instructions, as do the programs for word processors and web browsers for example. A typical modern computer can execute billions of instructions per second (gigaflops) and rarely makes a mistake over many
 
-### test_query117 · negative_test_query117_00006 · PARTIAL
+### test_query1120 · negative_test_query1120_00001 · PARTIAL
 
-Windows 186759 / 535779 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12548 passage 0
+Windows 198758 / 452298 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4502 passage 5
 
-Weak Javel solution is sodium hypochlorite
+Both connect arterial stiffness and atherosclerosis to heart disease or infarction, while training adds detailed disease mechanisms and treatments.
 
 Evaluation | Training
 ---|---
-ফরাসী রসায়নবিদ ক্লড বার্থেলল সর্বপ্রথম কাপড় bleach করার জন্য ক্লোরিন গ্যাস ব্যবহার করেন 1785 সনে৷ বিজ্ঞানী বার্থেলট 1789 সনে javel শহরে তার ল্যাবরেটরিতে ক্লোরিন গ্যাসকে সোডিয়াম কার্বনেট দ্রবণের মধ্য দিয়ে পরিচালনা করে সর্বপ্রথম সোডিয়াম হাইপোক্লোরাইট আবিষ্কার করেন, যা ই আধুনিক ব্লিচ তৈরি করার পথ দেখিয়ে দিয়েছিল। যে তরলটি তৈরি হয়েছিল তার নাম ছিল (Eau de javel)(জাভেলের পানি) যা ছিল সোডিয়াম হাইপোক্লোরাইটের একটি দূর্বল দ্রবণ | a solution of sodium carbonate. The resulting liquid, known as &quot;Eau de Javel&quot; (&quot;Javel water&quot;), was a weak solution of sodium hypochlorite. This process was not very efficient, and alternative production methods were sought. Scottish chemist and industrialist Charles Tennant first produced a solution of calcium hypochlorite (&quot;chlorinated lime&quot;), then solid calcium hypochlorite
+এথেরোস্ক্লেরোসিস একটি বার্ধক্যজনিত রোগ হিসাবে চিহ্নিত করা হয়। এটি হৃদরোগের দিকে ধাবিত করে (যেমনঃ স্ট্রোক এবং হার্ট অ্যাটাক ইত্যাদি), যা বিশ্বব্যাপী মৃত্যুর সবচেয়ে সাধারণ কারণ। ধমনীর বার্ধক্য ধমনী পুনর্নির্মাণ ঘটায় এবং ধমনীর স্থিতিস্থাপকতা হ্রাস করে যা ধমনীতে দৃঢ়তা সৃষ্টি করে। | which an artery wall thickens as the result of a build-up of fatty materials (e.g., cholesterol) and white blood cells (&quot;foam cells&quot;). Atherosclerosis of a coronary artery leads to coronary artery disease (CAD). Atherosclerosis is a broad term referring to loss of elasticity of arteries and more specific terms exist — arteriosclerosis and arteriolosclerosis — to narrow which arteries are diseased and can easily be confused due to similar spelling. Overall, atherosclerosis tends to affect the arteries of highest pressure: aorta, coronary, renal, femoral, cerebral, and carotid. ; Coronary artery disease (CAD): Coronary artery disease is a general term for any reduction in coronary circulation. One such cause is atherosclerosis. CAD can lead to ischemia (angina pectoris) or infarction (myocardial infarction). Treatment of CAD includes angioplasty, stenting, and coronary artery bypass surgery (CABG). ; Myocardial infarction (a.k.a. heart attack) : A myocardial infarction is the death of a part of the heart which is typically caused by a blockage of the coronary circulation but
 
-### test_query119 · negative_test_query119_00001 · PARTIAL
+### test_query1120 · negative_test_query1120_00002 · PARTIAL
 
-Windows 186774 / 410464 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2413 passage 13
+Windows 198759 / 864290 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 4303 passage 14
 
-Bharata legend constitutional name and Greek Indus designation
+Both report Calment&#x27;s verified age and death year, while training adds living supercentenarian data.
 
 Evaluation | Training
 ---|---
-পুরাণের বর্ণনা অনুযায়ী চন্দ্রবংশীয় রাজা ভরতের নামানুসারে তার সাম্রাজ্যকে ভারত এবং সেখানে বসবাসকারী মানুষদের ভারতীয় আখ্যা দেওয়া হয়েছে। এছাড়াও প্রাচীন গ্রিকরা ভারতীয়দের ইন্দাস (সিন্ধু নদী অববাহিকার অধিবাসী) নামে অভিহিত করতেন বলে কালক্রমে &quot;হিন্দু&quot; নামটি প্রচলিত হয়। যদিও পরবর্তীকালে এটি একটি বিশেষ ধর্ম সম্প্রদায়ের পরিচয় হয়ে ওঠে। কিন্তু স্বাধীনতার পর যেহেতু &quot;ভারত&quot; নামটি ভারতের সংবিধানে স্বীকৃত হয়, | ethnic society. It is also home to a diversity of wildlife in a variety of protected habitats. Etymology The name India is derived from Indus, which originates from the Old Persian word Sindhi. The latter term stems from the Sanskrit word Sindhu, which was the historical local appellation for the Indus River. The ancient Greeks referred to the Indians as Indoi (Ινδοί), which translates as &quot;The people of the Indus&quot;. The geographical term Bharat (,), which is recognised by the Constitution of India as an official name for the country, is used by many Indian languages in its variations. It is a modernisation of the historical name Bharatavarsha, which gained increasing currency from the mid-19th century onwards as a native name of India. Scholars believe it to be named after the Vedic tribe of Bharatas in the second millennium B.C.E. It is also traditionally associated with the rule of the legendary emperor Bharata. Gaṇarājya (literally, people&#x27;s State) is the Sanskrit/Hindi term for &quot;republic&quot; dating back to the ancient times. Hindustan is an ancient Persian name for
+সাম্প্রতিক প্রমাণগুলো ১০৫ বছর বয়সের পরে মৃত্যুর অধিক বয়স সম্পর্কিত ঝুঁকির পরামর্শ দেয়। মানুষের সর্বাধিক জীবনকাল ১১৫ বছর হওয়ার পরামর্শ দেওয়া হয়। বিশ্বস্তভাবে রেকর্ড করা সবচেয়ে বয়স্ক মানুষ ছিলেন জেন ক্যালমেন্ট যিনি ১২২ বছর বয়সে ১৯৯৭ সালে মারা যান। | This is a list of the 100 verified oldest people. The oldest verified person on record is French woman Jeanne Calment (1875 -- 1997), who lived to the age of 122 years, 164 days. There are seven verified living supercentenarians on this list, the oldest of whom is Japanese woman Nabi Tajima, aged 7004428720000000000 ♠ 117 years, 138 days.
 
-### test_query119 · negative_test_query119_00002 · PARTIAL
+### test_query1120 · negative_test_query1120_00002 · PARTIAL
 
-Windows 186776 / 836676 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 12616 passage 14
+Windows 198759 / 834454 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 11282 passage 5
 
-Indus and Harappan periods followed by Vedic era
+Both identify Calment&#x27;s verified record, age and death year, while training adds biography and verification methods.
 
 Evaluation | Training
 ---|---
-ভারতীয়দের ইতিহাস অতি প্রাচীন এবং সুদীর্ঘ। আনুমানিক খ্রিষ্টজন্মের প্রায় দশ লক্ষ বছর আগে এই মানব সভ্যতার উত্‍পত্তি হয়। কিন্তু প্রামান্য ইতিহাসের সূচনা হয় ৩৩০০ খ্রিষ্টপূর্বাব্দ থেকে ১৩০০ খ্রিষ্টপূর্বাব্দের মধ্যবর্তী সময়ে সিন্ধু সভ্যতা এবং তত্‍পরবর্তী ২৬০০ খ্রিষ্টপূর্বাব্দ থেকে ১৯০০ খ্রিষ্টপূর্বাব্দের মধ্যবর্তী সময়ে হরপ্পা সভ্যতার উন্মেষ ও প্রসারের সঙ্গে সঙ্গে। এরপর বৈদিক যুগ, লৌহ যুগ, ষোড়শ | Evidence of Anatomically modern humans in the Indian subcontinent is recorded as long as 75,000 years ago, or with earlier hominids including Homo erectus from about 500,000 years ago. The Indus Valley Civilization which spread and flourished in the northwestern part of the Indian subcontinent from c. 3200 to 1300 BCE, was the first major civilization in South Asia. A sophisticated and technologically advanced urban culture developed in the Mature Harappan period, from 2600 to 1900 BCE. This civilization collapsed at the start of the second millennium BCE and was later followed by the Iron Age Vedic Civilization, which extended over much of the Indo-Gangetic plain and which witnessed the rise of major polities known as the Mahajanapadas. In one of these kingdoms, Magadha, Mahavira and Gautama Buddha propagated their Shramanic philosophies during the fifth and sixth century BCE.
+সাম্প্রতিক প্রমাণগুলো ১০৫ বছর বয়সের পরে মৃত্যুর অধিক বয়স সম্পর্কিত ঝুঁকির পরামর্শ দেয়। মানুষের সর্বাধিক জীবনকাল ১১৫ বছর হওয়ার পরামর্শ দেওয়া হয়। বিশ্বস্তভাবে রেকর্ড করা সবচেয়ে বয়স্ক মানুষ ছিলেন জেন ক্যালমেন্ট যিনি ১২২ বছর বয়সে ১৯৯৭ সালে মারা যান। | According to this criterion, the longest human lifespan is that of Jeanne Calment of France (1875 -- 1997), who lived to the age of 122 years, 164 days. She met Vincent van Gogh when she was 12 or 13. She received news media attention in 1985, after turning 110. Subsequent investigation found documentation for Calment&#x27;s age, beyond any reasonable question, in the records of her native city, Arles, France. More evidence of Calment&#x27;s lifespan has been produced than for any other supercentenarian, such that her case serves as an archetype in the methodology for verifying the ages of the world&#x27;s oldest people.
 
-### test_query119 · negative_test_query119_00003 · PARTIAL
+### test_query1120 · negative_test_query1120_00002 · PARTIAL
 
-Windows 186778 / 778500 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 11264 passage 1
+Windows 198759 / 1341365 · Qwen rank 5 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 17787 passage 9
 
-India&#x27;s second population rank and 1.2 billion count
+Both discuss the 122-year record and mortality after 105, while training adds statistical patterns and methods.
 
 Evaluation | Training
 ---|---
-জনসংখ্যার বিচারে ভারতীয়রা পৃথিবীর দ্বিতীয় বৃহত্‍ জনগোষ্ঠী। ২০১১ সালের শেষ জনগণনা তথ্য অনুযায়ী, ভারতে ভারতীয়দের সংখ্যা ১২১ কোটিরও বেশি; যা সমগ্র বিশ্বের জনসংখ্যার এক-ষষ্ঠাংশ। সামগ্রিক বিশ্বের জনসংখ্যার নিরিখে ভারতীয়দের সংখ্যা ১৭.৫%। ভারতীয়দের জনসংখ্যা বৃদ্ধির হার যদিও ১.৪১%, যা বিশ্বে ৯৩তম। তবুও অনুমান করা হচ্ছে যে, ২০৫০ সাল নাগাদ ভারতীয়দের জনসংখ্যা প্রায় ১৬০ কোটি ছাড়িয়ে যাবে। | India is a country in South Asia. It is the seventh-largest country by area, the second-most populous country (with over 1.2 billion people), and the most populous democracy in the world.
+সাম্প্রতিক প্রমাণগুলো ১০৫ বছর বয়সের পরে মৃত্যুর অধিক বয়স সম্পর্কিত ঝুঁকির পরামর্শ দেয়। মানুষের সর্বাধিক জীবনকাল ১১৫ বছর হওয়ার পরামর্শ দেওয়া হয়। বিশ্বস্তভাবে রেকর্ড করা সবচেয়ে বয়স্ক মানুষ ছিলেন জেন ক্যালমেন্ট যিনি ১২২ বছর বয়সে ১৯৯৭ সালে মারা যান। | Höchstalter Wie alt können Menschen maximal werden? Dank besserer Medizin, Hygiene und Ernährung leben Menschen im Durchschnitt immer länger. Den bisherigen Altersrekord stellte eine Französin auf: Sie wurde 122 Jahre alt. Doch die maximale Lebensspanne des Menschen ist damit – statistisch gesehen – wohl noch nicht erreicht. Etwa ab dem Teenageralter wird es von Jahr zu Jahr wahrscheinlicher, zu sterben; ab dem 60. Geburtstag verdoppelt sich das Risiko circa alle acht Jahre. Hielte dieser Trend bis ins hohe Alter an, geriete der Mensch irgendwann an eine natürliche Altersgrenze: sobald die Sterbewahrscheinlichkeit 100 Prozent erreicht hätte. Doch vorangegangene Forschungen zeigten, dass bei einigen Tieren, etwa Fruchtfliegen und Fadenwürmern, die Wahrscheinlichkeit zu sterben ab einem gewissen Alter gleich bleibt. Ab 105 stagniert das Sterberisiko Ob Ähnliches auch für Menschen gilt, konnte nun ein Forscherteam aus Italien und den USA untersuchen. Dafür nutzten die Demografen Zahlen des italienischen Statistikamts: Die Behörde führt genau Buch über die Geburts- und
 
-### test_query119 · negative_test_query119_00007 · PARTIAL
+### test_query1120 · negative_test_query1120_00007 · PARTIAL
 
-Windows 186785 / 776235 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 10946 passage 1
+Windows 198766 / 1011571 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 5173 passage 0
 
-Cricket most popular and several other sports overlap
+Both describe caloric restriction and delayed disease or longer lifespan, while presenting different species and human indicators.
 
 Evaluation | Training
 ---|---
-ভারতীয়দের খেলাধুলার মধ্যে রয়েছে ক্রিকেট, ফুটবল, ফিল্ড হকি, কাবাডি, লন টেনিস, গল্‌ফ ও দাবা। ফিল্ড হকি দেশের জাতীয় খেলা হলেও, ক্রিকেট ভারতীয়দের সর্বাপেক্ষা জনপ্রিয় খেলা। | India is home to a diverse population playing many different sports across the country. Football is a popular sport in some of the Indian states. India have won all the Kabaddi World Cups to date. Football is a popular sport in some of the Indian states. The country has won eight Olympic gold medals in field hockey. Cricket is although most famous sport in India. Kabaddi, an indigenous sport is popular in rural India. Several games originated in India including chess, snooker and other regional games. India has won medals in badminton, kabaddi, hockey and many other sports and disciplines.
+ক্যালরির সীমাবদ্ধতা অনেক প্রাণীর জীবনকালকে বয়স-সম্পর্কিত রোগ বিলম্বিত করা বা প্রতিরোধ করার ক্ষমতা পরিবর্তন সহ বিভিন্ন ক্ষেত্রে উল্লেখযোগ্যভাবে প্রভাবিত করে। ।[ ইঁদুরের ক্ষেত্রে, এটি ৫০% পর্যন্ত জীবনকাল বৃদ্ধি করতে দেখা গেছে; ঈস্ট এবং ড্রসোফিলার জন্য অনুরূপ প্রভাব ঘটে। ক্যালোরি-সীমাবদ্ধ খাদ্যে মানুষের জীবনকালের কোনো তথ্য নেই, কিন্তু বেশ কিছু রিপোর্ট বয়স সংক্রান্ত রোগ থেকে সুরক্ষা সমর্থন করে। রিসাস বানরের | sophila melanogaster une augmentation de la durée de vie de 20 % en moyenne après adjonction d’oxaloacétate à la nourriture. Des résultats comparables ont été obtenus sur le ver C. elegans. La restriction calorique (de 30 à 50 %) est une méthode largement éprouvée pour prolonger la durée de vie des mammifères, y compris des primates. Elle a une influence bénéfique sur la plupart des paramètres biologiques et retarde l’apparition des maladies dégénératives. Chez l’humain, la restriction calorique réduit le risque d’athérosclérose, le pic glycémique à jeun, la pression artérielle, les triglycérides et le cholestérol. Apporter, par la supplémentation nutritionnelle, l’équivalent de la restriction calorique constitue un progrès majeur pour s’opposer au vieillissement et aux maladies dégénératives.
 
-### test_query12 · negative_test_query12_00005 · PARTIAL
+### test_query1120 · negative_test_query1120_00007 · PARTIAL
 
-Windows 185417 / 536300 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12579 passage 1
+Windows 198766 / 1050593 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8013 passage 11
 
-Gallup convinced atheist percentages match 2012 and 2015
+Both describe animal lifespan benefits and uncertainty in humans, while training adds Okinawan research methods.
 
 Evaluation | Training
 ---|---
-বৈশ্বিক উইন-গ্যালোপ ইন্টারন্যাশনাল জরিপ অনুযায়ী, ২০১২ সালে ১৩% উত্তরদাতা &quot;আশ্বস্ত নাস্তিক&quot;। ২০১৫ সালের হিসাবে ১১% আশ্বস্ত নাস্তিক (convinced atheists), and in 2017, 9% were &quot;convinced atheists&quot;. , নিজেদের আশ্বস্ত নাস্তিক হিসেবে দেখে এরূপ শীর্ষ ১০ টি দেশ হলোঃ চীন (৪৭%), জাপান (৩১%), চেক প্রজাতন্ত্র (৩০%), ফ্রান্স (২৯%), দক্ষিণ কোরিয়া (১৫%), জার্মানি (১৫%), নেদারল্যান্ডস (১৪%), অস্ট্রিয়া (১০%), আইসল্যান্ড (১০%), অস্ট্রেলিয়া (১০%), এবং আয়ারল্যান্ড (১০%). | global poll in 2012 surveyed 57 countries and reported that 59% of the world&#x27;s population identified as religious, 23% as not religious, 13% as &quot;convinced atheists&quot;, and also a 9% decrease in identification as &quot;religious&quot; when compared to the 2005 average from 39 countries. A follow up poll in 2015 found that 63% of the globe identified as religious, 22% as not religious, and 11% as &quot;convinced atheists&quot;. On average, women are &quot;more religious&quot; than men. Some people follow multiple religions or multiple religious principles at the same time, regardless of whether or not the religious principles they follow traditionally allow
+ক্যালরির সীমাবদ্ধতা অনেক প্রাণীর জীবনকালকে বয়স-সম্পর্কিত রোগ বিলম্বিত করা বা প্রতিরোধ করার ক্ষমতা পরিবর্তন সহ বিভিন্ন ক্ষেত্রে উল্লেখযোগ্যভাবে প্রভাবিত করে। ।[ ইঁদুরের ক্ষেত্রে, এটি ৫০% পর্যন্ত জীবনকাল বৃদ্ধি করতে দেখা গেছে; ঈস্ট এবং ড্রসোফিলার জন্য অনুরূপ প্রভাব ঘটে। ক্যালোরি-সীমাবদ্ধ খাদ্যে মানুষের জীবনকালের কোনো তথ্য নেই, কিন্তু বেশ কিছু রিপোর্ট বয়স সংক্রান্ত রোগ থেকে সুরক্ষা সমর্থন করে। রিসাস বানরের | Authors: Willcox BJ; Willcox DC; Todoriki H; Fujiyoshi A; Yano K; He Q; Curb JD; Suzuki M Abstract: Long-term caloric restriction (CR) is a robust means of reducing age-related diseases and extending life span in multiple species, but the effects in humans are unknown. The low caloric intake, long life expectancy, and the high prevalence of centenarians in Okinawa have been used as an argument to support the CR hypothesis in humans. However, no long-term, epidemiologic analysis has been conducted on traditional dietary patterns, energy balance, and potential CR phenotypes for the specific cohort of Okinawans who are purported to have had a calorically restricted diet. Nor has this cohort&#x27;s subsequent mortality experience been rigorously studied. Therefore, we investigated six decades of archived population data on the elderly cohort of Okinawans (aged 65-plus) for evidence of CR. Analyses included traditional diet composition, energy intake, energy expenditure, anthropometry, plasma DHEA, mortality from age-related diseases, and current survival patterns. Findings include low
 
-### test_query121 · negative_test_query121_00002 · PARTIAL
+### test_query1120 · negative_test_query1120_00007 · PARTIAL
 
-Windows 186804 / 1593555 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 20486 passage 7
+Windows 198766 / 1363264 · Qwen rank 5 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 23961 passage 3
 
-Linux kernel GPL permits modification and distribution
+Both describe longer animal lifespan under caloric restriction, while training adds insulin signaling and epigenetics.
 
 Evaluation | Training
 ---|---
-লিনাক্স কার্নেল ও বেশির ভাগ গ্নু উপাদান গ্নু জেনারেল পাবলিক লাইসেন্স (জিপিএল)-এর আওতাধীন। জিপিএলকৃত উৎসের কোডের সংশোধন ও এর থেকে উদ্ভূত সব কাজও জিপিএলের আওতাধীন হয়ে থাকে। লিনুস এ সম্পর্কে ১৯৯৭ সালে বলেন, “লিনাক্সের জিপিএলকরণ নিশ্চিতভাবেই আমার করা সেরা কাজ।“ লিনাক্সের অন্যান্য সহযোগী ব্যবস্থাগুলো অন্য লাইসেন্স ব্যবহার করে, যেমন অনেকগুলো কোড লাইব্রেরি এলজিপিএল ব্যবহার করে, আর এক্স-উইন্ডো ব্যবস্থা এমআইটি | Linux is one of the most prominent examples of free and open-source software collaboration. The source code may be used, modified and distributed commercially or non-commercially by anyone under the terms of its respective licenses, such as the GNU General Public License (GPL). The Linux kernel, for example, is licensed under the GPLv2, with an exception for system calls that allows code that calls the kernel via system calls not to be licensed under the GPL.
+ক্যালরির সীমাবদ্ধতা অনেক প্রাণীর জীবনকালকে বয়স-সম্পর্কিত রোগ বিলম্বিত করা বা প্রতিরোধ করার ক্ষমতা পরিবর্তন সহ বিভিন্ন ক্ষেত্রে উল্লেখযোগ্যভাবে প্রভাবিত করে। ।[ ইঁদুরের ক্ষেত্রে, এটি ৫০% পর্যন্ত জীবনকাল বৃদ্ধি করতে দেখা গেছে; ঈস্ট এবং ড্রসোফিলার জন্য অনুরূপ প্রভাব ঘটে। ক্যালোরি-সীমাবদ্ধ খাদ্যে মানুষের জীবনকালের কোনো তথ্য নেই, কিন্তু বেশ কিছু রিপোর্ট বয়স সংক্রান্ত রোগ থেকে সুরক্ষা সমর্থন করে। রিসাস বানরের | Depuis plusieurs années maintenant, les médecins savent qu’un des seuls moyens d’allonger la durée de vie des animaux et sans doute des hommes est de réduire leur apport calorique durant les repas. Des dizaines d’espèces différentes ont été soumises à des expériences de diète avec des résultats convergents : elles vivent plus longtemps si leur régime alimentaire est hypocalorique et tout particulièrement s’il est allégé en glucose. Jusqu’à présent, il n’y avait pas de réelles explications à ce phénomène. Un lien entre nutrition et longévité a été établi via un système hormonal, la voie de signalisation de l’insuline et du facteur de croissance IGF-1 (insulin like growth factor) et quelques gènes ont été identifiés sans que la question sit pour autant définitivement élucidée. Dans le journal FASEB, des chercheurs de l’université d’Alabama, à Birmingham expliquent ce phénomène par des effets épigénétiques (qui ne sont pas dus à des mutations génétiques mais à des différences d’expression des gènes) agissant sur les
 
-### test_query121 · negative_test_query121_00002 · PARTIAL
+### test_query1122 · negative_test_query1122_00002 · DIFFERENT
 
-Windows 186804 / 1605741 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22543 passage 3
+Windows 198780 / 1319331 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 12229 passage 13
 
-GPL Linux kernel and GNU examples overlap
+Pregnancy avoidance is the only overlapping advice, with nursing data and cardiovascular warnings elsewhere.
 
 Evaluation | Training
 ---|---
-লিনাক্স কার্নেল ও বেশির ভাগ গ্নু উপাদান গ্নু জেনারেল পাবলিক লাইসেন্স (জিপিএল)-এর আওতাধীন। জিপিএলকৃত উৎসের কোডের সংশোধন ও এর থেকে উদ্ভূত সব কাজও জিপিএলের আওতাধীন হয়ে থাকে। লিনুস এ সম্পর্কে ১৯৯৭ সালে বলেন, “লিনাক্সের জিপিএলকরণ নিশ্চিতভাবেই আমার করা সেরা কাজ।“ লিনাক্সের অন্যান্য সহযোগী ব্যবস্থাগুলো অন্য লাইসেন্স ব্যবহার করে, যেমন অনেকগুলো কোড লাইব্রেরি এলজিপিএল ব্যবহার করে, আর এক্স-উইন্ডো ব্যবস্থা এমআইটি | Historically, the GPL license family has been one of the most popular software licenses in the free and open-source software (FOSS) domain. Prominent free software programs licensed under the GPL include the Linux kernel and the GNU Compiler Collection (GCC). David A. Wheeler argues that the copyleft provided by the GPL was crucial to the success of Linux-based systems, giving the programmers who contributed to the kernel the assurance that their work would benefit the whole world and remain free, rather than being exploited by software companies that would not have to give anything back to the community.
-
-### test_query123 · negative_test_query123_00004 · PARTIAL
-
-Windows 186831 / 541065 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12877 passage 10
-
-Transsexual terminology concerns gender identity versus sexuality
-
-Evaluation | Training
----|---
-এলজিবিটি বা জিএলবিটি আদ্যাক্ষর সকলের কাছে সমান গ্রহণযোগ্যতা পায় না। অনেকেই রূপান্তরলিঙ্গের ও রূপান্তরকামীদের লেসবিয়ান, গে ও বাইসেক্সুয়ালদের (এলজিবি) সাথে একই তালিকায় ফেলা নিয়ে প্রশ্ন তুলেন। তাদের পক্ষে যুক্তি হল, রূপান্তরলিঙ্গ ও রূপান্তরকামিতা যৌন পরিচয়ের সাথে সম্পর্কযুক্ত, যৌন অভিমুখিতার সাথে নয় | ery (SRS) are fundamentally different from those who do, and that the two have different concerns, but this view is controversial, and others argue that merely having some medical procedures does not have such far-reaching consequences as to put those who have them and those who have not (e.g. because they cannot afford them) into such distinctive categories. Another reason for objecting to the term transsexual is the concern that it implies something to do with sexuality, when it is actually about gender identity. For example, Christine Jorgensen, the first widely known person to have sex reassignment surgery (in this case, male to female), rejected transsexual and instead
-
-### test_query125 · negative_test_query125_00000 · PARTIAL
-
-Windows 186846 / 807683 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 507 passage 2
-
-Landlocked Central Asian republic with matching borders
-
-Evaluation | Training
----|---
-তাজিকিস্তান (, , , ; , ) আনুষ্ঠানিকভাবে তাজিকিস্তান প্রজাতন্ত্র, (, ) মধ্য এশিয়ার স্থলবেষ্টিত রাষ্ট্র। এর উত্তরে কিরগিজস্তান, উত্তরে ও পশ্চিমে উজবেকিস্তান, পূর্বে গণচীন এবং দক্ষিণে আফগানিস্তান। দুশান্‌বে দেশের বৃহত্তম শহর ও রাজধানী। গোর্নো-বাদাখশান স্বায়ত্তশাসিত এলাকাটি তাজিকিস্তানে অবস্থিত; এটি একটি জাতিগত অঞ্চল যা দেশটির ৪৫% এলাকা জুড়ে অবস্থিত। | Tajikistan (i/tɑːˈdʒiːkᵻstɑːn/, /təˈdʒiːkᵻstæn/, or /tæˈdʒiːkiːstæn/; Persian: تاجيكستان‎‎ Тоҷикистон [tɔd͡ʒikɪsˈtɔn]), officially the Republic of Tajikistan (Persian: جمهورى تاجيكستان‎‎ Tajik: Ҷумҳурии Тоҷикистон, Çumhuriji Toçikiston/Jumhuriyi Tojikiston; Russian: Респу́блика Таджикистан, Respublika Tadzhikistan), is a mountainous, landlocked country in Central Asia with an estimated 8 million people in 2013, and an area of 143,100 km2 (55,300 sq mi). It is bordered by Afghanistan to the south, Uzbekistan to the west, Kyrgyzstan to the north, and China to the east. Pakistan lies to the south, separated by the narrow Wakhan Corridor. Traditional homelands of Tajik people included present-day Tajikistan, Afghanistan and Uzbekistan.
-
-### test_query125 · negative_test_query125_00000 · PARTIAL
-
-Windows 186846 / 477850 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 19 passage 2
-
-Tajikistan official name and four neighboring borders match
-
-Evaluation | Training
----|---
-তাজিকিস্তান (, , , ; , ) আনুষ্ঠানিকভাবে তাজিকিস্তান প্রজাতন্ত্র, (, ) মধ্য এশিয়ার স্থলবেষ্টিত রাষ্ট্র। এর উত্তরে কিরগিজস্তান, উত্তরে ও পশ্চিমে উজবেকিস্তান, পূর্বে গণচীন এবং দক্ষিণে আফগানিস্তান। দুশান্‌বে দেশের বৃহত্তম শহর ও রাজধানী। গোর্নো-বাদাখশান স্বায়ত্তশাসিত এলাকাটি তাজিকিস্তানে অবস্থিত; এটি একটি জাতিগত অঞ্চল যা দেশটির ৪৫% এলাকা জুড়ে অবস্থিত। | Tajikistan (i/tɑːˈdʒiːk���stɑːn/, /təˈdʒiːk���stæn/, or /tæˈdʒiːkiːstæn/; Persian: تاجيكستان‎‎ То��икистон [tɔd͡ʒikɪsˈtɔn]), officially the Republic of Tajikistan (Persian: جمهورى تاجيكستان‎‎ Tajik: ��ум��урии То��икистон, Çumhuriji Toçikiston/Jumhuriyi Tojikiston; Russian: Респу́блика Таджикистан, Respublika Tadzhikistan), is a mountainous, landlocked country in Central Asia with an estimated 8 million people in 2013, and an area of 143,100 km2 (55,300 sq mi). It is bordered by Afghanistan to the south, Uzbekistan to the west, Kyrgyzstan to the north, and China to the east. Pakistan lies to the south, separated by the narrow Wakhan
-
-### test_query125 · negative_test_query125_00000 · DIFFERENT
-
-Windows 186846 / 837500 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 13204 passage 4
-
-Landlocked geography amid unrelated topography and coordinates
-
-Evaluation | Training
----|---
-তাজিকিস্তান (, , , ; , ) আনুষ্ঠানিকভাবে তাজিকিস্তান প্রজাতন্ত্র, (, ) মধ্য এশিয়ার স্থলবেষ্টিত রাষ্ট্র। এর উত্তরে কিরগিজস্তান, উত্তরে ও পশ্চিমে উজবেকিস্তান, পূর্বে গণচীন এবং দক্ষিণে আফগানিস্তান। দুশান্‌বে দেশের বৃহত্তম শহর ও রাজধানী। গোর্নো-বাদাখশান স্বায়ত্তশাসিত এলাকাটি তাজিকিস্তানে অবস্থিত; এটি একটি জাতিগত অঞ্চল যা দেশটির ৪৫% এলাকা জুড়ে অবস্থিত। | Tajikistan is landlocked, and is the smallest nation in Central Asia by area. It lies mostly between latitudes 36° and 41° N (a small area is north of 41°), and longitudes 67° and 75° E (a small area is east of 75°). It is covered by mountains of the Pamir range, and more than fifty percent of the country is over 3,000 meters (9,800 ft) above sea level. The only major areas of lower land are in the north (part of the Fergana Valley), and in the southern Kofarnihon and Vakhsh river valleys, which form the Amu Darya. Dushanbe is located on the southern slopes above the Kofarnihon valley.
-
-### test_query125 · negative_test_query125_00000 · PARTIAL
-
-Windows 186846 / 477851 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 19 passage 5
-
-Same four Tajik border countries and orientations
-
-Evaluation | Training
----|---
-তাজিকিস্তান (, , , ; , ) আনুষ্ঠানিকভাবে তাজিকিস্তান প্রজাতন্ত্র, (, ) মধ্য এশিয়ার স্থলবেষ্টিত রাষ্ট্র। এর উত্তরে কিরগিজস্তান, উত্তরে ও পশ্চিমে উজবেকিস্তান, পূর্বে গণচীন এবং দক্ষিণে আফগানিস্তান। দুশান্‌বে দেশের বৃহত্তম শহর ও রাজধানী। গোর্নো-বাদাখশান স্বায়ত্তশাসিত এলাকাটি তাজিকিস্তানে অবস্থিত; এটি একটি জাতিগত অঞ্চল যা দেশটির ৪৫% এলাকা জুড়ে অবস্থিত। | ,300 sq mi). It is bordered by Afghanistan to the south, Uzbekistan to the west, Kyrgyzstan to the north, and China to the east. Pakistan lies to the south, separated by the narrow Wakhan Corridor. Traditional homelands of Tajik people included present-day Tajikistan, Afghanistan and Uzbekistan.
-
-### test_query125 · negative_test_query125_00001 · PARTIAL
-
-Windows 186847 / 862090 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 3356 passage 6
-
-1991 independence, civil war and recovery through aid
-
-Evaluation | Training
----|---
-দেশের অধিকাংশ জনগণ তাজিক জাতির লোক। এরা তাজিক নামের একটি ফার্সি জাতীয় ভাষায় কথা বলে। ১৯২৯ সালে তাজিকিস্তান সোভিয়েত ইউনিয়নের একটি অংশে পরিণত হয়। ১৯৯১ সালে এটি স্বাধীনতা লাভ করে। স্বাধীনতার ঠিক পর পরই দেশটিতে সাম্যবাদী সরকার ও বিরোধী দলগুলির মধ্যে গৃহযুদ্ধ শুরু হয়ে যায়। ১৯৯৭ সালের জুন মাসে দুই পক্ষ একটি শান্তি চুক্তি স্বাক্ষর করে। যুদ্ধ অবসানের পর রাজনৈতিক স্থিতিশীলতা এবং বৈদেশিক সাহায্য দেশটির | The territory that now constitutes Tajikistan was previously home to several ancient cultures, including the city of Sarazm of the Neolithic and the Bronze Age, and was later home to kingdoms ruled by people of different faiths and cultures, including the Oxus civilization, Andronovo culture, Buddhism, Nestorian Christianity, Zoroastrianism, and Manichaeism. The area has been ruled by numerous empires and dynasties, including the Achaemenid Empire, Sassanian Empire, Hephthalite Empire, Samanid Empire, Mongol Empire, Timurid dynasty, and the Russian Empire. As a result of the breakup of the Soviet Union, Tajikistan became an independent nation in 1991. A civil war was fought almost immediately after independence, lasting from 1992 to 1997. Since the end of the war, newly established political stability and foreign aid have allowed the country&#x27;s economy to grow.
-
-### test_query125 · negative_test_query125_00003 · PARTIAL
-
-Windows 186850 / 480329 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 1124 passage 7
-
-Kamboja Zeravshan Achaemenid rule and Alexander conquest
-
-Evaluation | Training
----|---
-তাজিকিস্তান নামে যে স্থানটি বর্তমানে পরিচিত তার পত্তন হয়েছিল খ্রিষ্টপূর্ব ৪০০০ বছর আগে। তখন থেকে এ ভূখণ্ডটি বিভিন্ন সম্রাটের শাসনাধীনে ছিল। বিশেষ করে পারস্যের সম্রাটদের অধীনে এ ভূখণ্ডটি থাকে দীর্ঘ সময় ধরে। বুদ্ধ-পূর্ব যুগে আধুনিক তাজিকিস্তান জারাভশান ভ্যালির অন্তর্ভুক্ত হয়ে কামবোজার অংশ ছিল। আর তখন কামবোজা সাম্রাজ্যটি শাসন করত পারস্যের আচেহমানিদ সম্রাটরা। আলেকজান্ডারের হাতে পারস্য সম্রাটদের পরাজিত | The earliest recorded history of the region dates back to about 500 BCE when much, if not all, of modern Tajikistan was part of the Achaemenid Empire. Some authors have also suggested that in the 7th and 6th century BCE parts of modern Tajikistan, including territories in the Zeravshan valley, formed part of Kambojas before it became part of the Achaemenid Empire. After the region&#x27;s conquest by Alexander the Great it became part of the Greco-Bactrian Kingdom, a successor state of Alexander&#x27;s empire. Northern Tajikistan (the cities of Khujand and Panjakent) was part of Sogdia, a collection of city-states which was overrun by Scythians and Yuezhi nomadic tribes around 150 BCE. The Silk Road passed through the region and following the expedition of Chinese explorer Zhang Qian during the reign of Wudi (141–87 BCE) commercial relations between Han China and Sogdiana flourished. Sogdians played a major role in facilitating trade and also worked in other capacities, as farmers, carpetweavers, glassmakers, and woodcarvers.
-
-### test_query125 · negative_test_query125_00004 · PARTIAL
-
-Windows 186852 / 859818 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 2468 passage 15
-
-Samanids enlarge Samarkand Bukhara following Arab rule
-
-Evaluation | Training
----|---
-সপ্তম খ্রিষ্টাব্দে আরবরা এ অঞ্চলে ইসলাম নিয়ে আসেন। সম্রাট সামানিড তখন আরবদের উচ্ছেদ করেন। সে সময় তিনি সমরকন্দ ও বোখারাকে আরো বড় ও সমৃদ্ধ করে তোলেন। এর পর থেকে উভয় শহর তাজিকদের সাংস্কৃতিক কেন্দ্রবিন্দু হিসেবে গণ্য হতে থাকে (উভয় শহরই এখন উজবেকিস্তানের অন্তর্গত)। এরপর মঙ্গোলরাও কিছু সময়ের জন্য এর নিয়ন্ত্রণ গ্রহণ করে। এমনিভাবে বিভিন্ন সাম্রাজ্যের অধীনে কখনো এই অংশের সাথে কখনো ওই অংশের সাথে যুক্ত হয়ে | It was temporarily under the control of the Tibetan empire and Chinese from 650–680 and then under the control of the Umayyads in 710. The Samanid Empire, 819 to 999, restored Persian control of the region and enlarged the cities of Samarkand and Bukhara (both cities are today part of Uzbekistan) which became the cultural centers of Iran and the region was known as Khorasan. The Kara-Khanid Khanate conquered Transoxania (which corresponds approximately with modern-day Uzbekistan, Tajikistan, southern Kyrgyzstan and southwest Kazakhstan) and ruled between 999–1211. Their arrival in Transoxania signaled a definitive shift from Iranian to Turkic predominance in Central Asia, but gradually the Kara-khanids became assimilated into the Perso-Arab Muslim culture of the region.
-
-### test_query125 · negative_test_query125_00005 · PARTIAL
-
-Windows 186854 / 388617 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 446 passage 0
-
-Imperial Russian expansion followed by postrevolution Soviet control
-
-Evaluation | Training
----|---
-ঊনবিংশ শতাব্দীতে রাশিয়ার সম্রাটরা মধ্য এশিয়ায় তাদের সাম্রাজ্য বিস্তার করতে থাকেন। ১৮৬৪ এবং ১৮৮৫ সালের মধ্যে রাশিয়া উত্তরে বর্তমান কাজাখস্তান, পশ্চিমে কাস্পিয়ান সাগর পর্যন্ত এবং দক্ষিণে আফগানিস্তান সীমান্ত পর্যন্ত নিজেদের নিয়ন্ত্রণে নিয়ে নেয়। ১৯১৭ সালে এ অঞ্চলে যখন রাশিয়ার ক্ষমতা কমিউনিস্টদের হাতে চলে যায়, তখন এ অঞ্চলের তুর্কিস্তানের অংশের ক্ষমতা দখল করে নেয় বলশেভিকরা। এ ক্ষোভ থেকেই বাসমাচি | The dominance of the nomads ended in the 16th century as firearms allowed settled people to gain control of the region. The Russian Empire, the Qing dynasty of China, and other powers expanded into the area and seized the bulk of Central Asia by the end of the 19th century. After the Russian Revolution of 1917, the Soviet Union incorporated most of Central Asia; only Mongolia and Afghanistan remained nominally independent, although Mongolia existed as a Soviet satellite state and Soviet troops invaded Afghanistan in the late 20th century. The Soviet areas of Central Asia saw much industrialisation and construction of infrastructure, but also the suppression of local cultures and a lasting legacy of ethnic tensions and environmental problems.
-
-### test_query125 · negative_test_query125_00005 · PARTIAL
-
-Windows 186855 / 861697 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 3176 passage 1
-
-Basmachi fight Bolsheviks four years; villages mosques burned
-
-Evaluation | Training
----|---
-িস্তানের অংশের ক্ষমতা দখল করে নেয় বলশেভিকরা। এ ক্ষোভ থেকেই বাসমাচি গোষ্ঠী গেরিলা কার্যক্রম শুরু করে। পরে তারা বলশেভিকদের বিরুদ্ধে যুদ্ধে লিপ্ত হয় এবং সোভিয়েত শাসনাধীন খিবা ও বোখারা জয় করে নেয়। কিন্তু এরপর বিভিন্ন কারণে তাদের এই স্বাধীনতা আন্দোলন ব্যর্থ হয়ে পড়ে। চার বছরব্যাপী এ যুদ্ধের পর বলশেভিক সৈন্যরা তাজিকিস্তানের গ্রাম ও মসজিদগুলো পুড়িয়ে দেয় এবং লোকজনকে ব্যাপক হারে গ্রেফতার করে। এর পর থেকে | After the Russian Revolution of 1917 guerrillas throughout Central Asia, known as basmachi, waged a war against Bolshevik armies in a futile attempt to maintain independence. The Bolsheviks prevailed after a four-year war, in which mosques and villages were burned down and the population heavily suppressed. Soviet authorities started a campaign of secularization, practicing Islam, Judaism, and Christianity was discouraged and repressed, and many mosques, churches, and synagogues were closed. As a consequence of the conflict and Soviet agriculture policies, Central Asia, Tajikistan included, suffered a famine that claimed many lives.
-
-### test_query125 · negative_test_query125_00005 · PARTIAL
-
-Windows 186856 / 518808 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 10632 passage 15
-
-Soviet secularization brought persecution of religious believers
-
-Evaluation | Training
----|---
-গুলো পুড়িয়ে দেয় এবং লোকজনকে ব্যাপক হারে গ্রেফতার করে। এর পর থেকে সোভিয়েত কর্তৃপক্ষ ধর্মনিরপেক্ষতাবাদের প্রচারণা শুরু করে। এ সময় তারা ধর্মপ্রাণ মুসলমান, ইহুদি ও খ্রিস্টানদের নির্যাতন করতে থাকে। একই সময় মসজিদ, চার্চ ও সিনাগগগুলোও বন্ধ করে দেয়া হয়। | The government of the Soviet Union followed an unofficial policy of state atheism, aiming to gradually eliminate religious belief within its borders. While it never officially made religion illegal, the state nevertheless made great efforts to reduce the prevalence of religious belief within society. To this end, at various times in its history it engaged in anti-religious persecutions of varying intensity and methodology. Believers were never officially attacked for being believers, but they were officially attacked for real or perceived political opposition to the state and to its policies. These attacks, however, in the broader ideological context were ultimately meant to serve the ultimate goal of eliminating religion, and the perceived political opposition acted as a legal pretext to carry this out. Thus, although the Soviet Union was officially a secular state and guaranteed freedom of religion in its constitutions, in practice believers suffered discrimination and were widely attacked for promoting religion.
-
-### test_query125 · negative_test_query125_00005 · PARTIAL
-
-Windows 186856 / 861697 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 3176 passage 1
-
-Same Soviet repression and worship places closed
-
-Evaluation | Training
----|---
-গুলো পুড়িয়ে দেয় এবং লোকজনকে ব্যাপক হারে গ্রেফতার করে। এর পর থেকে সোভিয়েত কর্তৃপক্ষ ধর্মনিরপেক্ষতাবাদের প্রচারণা শুরু করে। এ সময় তারা ধর্মপ্রাণ মুসলমান, ইহুদি ও খ্রিস্টানদের নির্যাতন করতে থাকে। একই সময় মসজিদ, চার্চ ও সিনাগগগুলোও বন্ধ করে দেয়া হয়। | After the Russian Revolution of 1917 guerrillas throughout Central Asia, known as basmachi, waged a war against Bolshevik armies in a futile attempt to maintain independence. The Bolsheviks prevailed after a four-year war, in which mosques and villages were burned down and the population heavily suppressed. Soviet authorities started a campaign of secularization, practicing Islam, Judaism, and Christianity was discouraged and repressed, and many mosques, churches, and synagogues were closed. As a consequence of the conflict and Soviet agriculture policies, Central Asia, Tajikistan included, suffered a famine that claimed many lives.
-
-### test_query125 · negative_test_query125_00006 · PARTIAL
-
-Windows 186857 / 806810 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 376 passage 1
-
-Tajik autonomy under Uzbekistan becomes separate republic 1929
-
-Evaluation | Training
----|---
-১৯২২ সালেই বাসমাচি আন্দোলন স্তব্ধ হয়ে গেলেও সোভিয়েত সরকার প্রতিবিপ্লব দমন করার জন্য মধ্য এশিয়াকে জাতিভিত্তিক পুনর্গঠন করার লক্ষ্যে উজবেকিস্তান ও তুর্কমেনিস্তান নামে দু’টি ইউনিয়ন প্রজাতন্ত্র স্থাপন করে। এ সময় তাজিক ও কিরগিজ নামের দুইটি স্বায়ত্তশাসিত প্রজাতন্ত্র স্থাপিত হলেও এগুলো ছিল উজবেক সোভিয়েত সমাজতান্ত্রিক প্রজাতন্ত্রের অংশ। ১৯২৯ সালে তাজিকিস্তানকে পূর্ণাঙ্গ ইউনিয়ন সমাজতান্ত্রিক | In 1924, the Tajik Autonomous Soviet Socialist Republic was created as a part of Uzbekistan, but in 1929 the Tajik Soviet Socialist Republic (Tajik SSR) was made a separate constituent republic, however the predominantly ethnic Tajik cities of Samarkand and Bukhara remained in the Uzbek SSR. Between 1927 and 1934, collectivization of agriculture and a rapid expansion of cotton production took place, especially in the southern region. Soviet collectivization policy brought violence against peasants and forced resettlement occurred throughout Tajikistan. Consequently, some peasants fought collectivization and revived the Basmachi movement. Some small scale industrial development also occurred during this time along with the expansion of irrigation infrastructure.
-
-### test_query126 · negative_test_query126_00006 · PARTIAL
-
-Windows 186869 / 1573311 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 17076 passage 9
-
-Thin leached alluvial red soil retains little water
-
-Evaluation | Training
----|---
-পুরনো পলিমাটি দিয়ে গঠিত এই অঞ্চলে ল্যাটেরাইট লাল মাটির প্রাধান্যই বেশি। মাটির স্তর এখানে অগভীর। মাটির জলধারণ ক্ষমতা কম। নদী অববাহিকাগুলি বাদে অন্যত্র তাই মাটি খুব একটা উর্বর নয়। | Red soil is a type of soil that typically develops in warm, temperate, and humid climates and comprise approximately 13% of Earth&#x27;s soils. It contains thin organic and organic-mineral layers of highly leached soil resting on a red layer of alluvium. Red soils contain large amounts of clay and are generally derived from the weathering of ancient crystalline and metamorphic rock. They are named after their rich red color, which can vary from reddish brown to reddish yellow as a result of their high iron content. Red soil can be good or poor growing soil depending on how it is managed. It is usually low in nutrients and humus and can be difficult to cultivate due to its low water holding capacity; however, the fertility of these soils can be optimized with liming and other farming techniques.
-
-### test_query127 · negative_test_query127_00000 · PARTIAL
-
-Windows 186871 / 1044132 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 7525 passage 8
-
-Translation moves text from source to target language
-
-Evaluation | Training
----|---
-ভাষান্তর বা অনুবাদ একটি ভাষা থেকে অন্য আরেকটি ভাষায় পরিকল্পনাগত রূপান্তর প্রক্রিয়া। ভাষার অনুবাদে দুটি ভাষার মধ্যে যে ভাষা থেকে অনুবাদ করা হয় তাকে &quot;উৎস ভাষা&quot;, এবং যে ভাষায় অনুবাদ করা হচ্ছে তাকে &quot;লক্ষ্য ভাষা&quot; বলা হয়। অর্থাৎ উৎস ভাষা থেকে লক্ষ্য ভাষায় ভাষাগত উপাদান এবং যোগ্যতার (বিষয়, বক্তব্য, ভঙ্গি ইত্যদি) দ্বারা পাঠ নির্ণয় করার রূপান্তরের প্রক্রিয়াই ‘ভাষানুবাদ’। | Traduction La traduction (dans son acception principale de traduction interlinguale) est le fait de faire passer un texte rédigé dans une langue (« langue source », ou « langue de départ ») dans une autre langue (« langue cible », ou « langue d&#x27;arrivée »). Elle met en relation au moins deux langues et deux cultures, et parfois deux époques. Une traduction (translation en ancien français[1]) représente toujours un texte original (ou « texte source », ou « texte de départ ») ; en cela, elle comporte un certain degré d&#x27;équivalence, bien que le concept d&#x27;équivalence stricte entre les langues soit désormais dépassé en traductologie. Le concept de traduction repose depuis longtemps sur des dichotomies telles que « fidélité » versus « liberté », « fidélité à la lettre » versus « fidélité à l&#x27;esprit », « traduction sourcière » versus « traduction cibliste », etc. La traduction tient compte d&#x27;un certain nombre de paramètres (contexte, grammaire, etc.), afin de se rendre compréhensible pour des personnes n&#x27;ayant pas de connaissance de la
-
-### test_query127 · negative_test_query127_00005 · PARTIAL
-
-Windows 186876 / 897311 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_qasper.jsonl` line 846 passage 5
-
-Same words take different meanings in context
-
-Evaluation | Training
----|---
-ভিন্নার্থক শব্দাবলি। বিষয় প্রসঙ্গে একই উচ্চারিত এবং লিখিত শব্দের অর্থ বদলে যায়। যেমন – অঙ্ক, মাথা, কাঁচা ইত্যাদি শব্দ বিভিন্ন শব্দ-সংলগ্ন হয়ে বিভিন্ন অর্থ তৈরী করে। | This view is motivated by the same word having a different meaning in a different context. Gottlob Frege has shown BIBREF9 that even such seemingly unambiguous words as numbers play distinct roles in different situations: “5 is a prime number” and “there are 5 cows on the meadow” are different at least in that the first “5” signifies a complete (abstract) object, while the second one needs to be supplemented with information that it is cattle of which there are 5 specimens, otherwise the expression would not be grammatical.
-
-### test_query129 · negative_test_query129_00000 · PARTIAL
-
-Windows 186897 / 806432 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 322 passage 7
-
-Fez oldest degree-granting institution and founder date
-
-Evaluation | Training
----|---
-আল-কারাওইন বিশ্ববিদ্যালয় পৃথিবীর বুকে গড়ে ওঠা সর্বপ্রথম বিশ্ববিদ্যালয়। মরক্কোর ফেজে গড়ে ওঠা এটি প্রাচীন সময়ের উচ্চশিক্ষা কেন্দ্র। ইউনেস্কো এবং গিনেস ওয়ার্ল্ড রেকর্ডস অনুসারে, মরক্কোর ফেজে অবস্থিত আল-কারাওইন বিশ্ববিদ্যালয় বিশ্বের প্রাচীনতম বিশ্ববিদ্যালয়। এটি ৮৫৭-৮৫৯ সালে ফাতিমা আল ফিহরি দ্বারা একটি মসজিদ হিসাবে প্রতিষ্ঠিত হয়েছিল এবং পরবর্তীকালে ঐতিহাসিক মুসলিম বিশ্বের অন্যতম প্রধান | al-Qarawīyīn University in Fez, Morocco is recognised by many historians as the oldest degree-granting university in the world, having been founded in 859 by Fatima al-Fihri. While the madrasa college could also issue degrees at all levels, the jāmiʻahs (such as al-Qarawīyīn and al-Azhar University) differed in the sense that they were larger institutions, more universal in terms of their complete source of studies, had individual faculties for different subjects, and could house a number of mosques, madaris, and other institutions within them. Such an institution has thus been described as an &quot;Islamic university&quot;.
-
-### test_query129 · negative_test_query129_00000 · PARTIAL
-
-Windows 186897 / 568021 · Qwen rank 3 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 14680 passage 7
-
-Fatima&#x27;s 859 mosque became oldest university in Fez
-
-Evaluation | Training
----|---
-আল-কারাওইন বিশ্ববিদ্যালয় পৃথিবীর বুকে গড়ে ওঠা সর্বপ্রথম বিশ্ববিদ্যালয়। মরক্কোর ফেজে গড়ে ওঠা এটি প্রাচীন সময়ের উচ্চশিক্ষা কেন্দ্র। ইউনেস্কো এবং গিনেস ওয়ার্ল্ড রেকর্ডস অনুসারে, মরক্কোর ফেজে অবস্থিত আল-কারাওইন বিশ্ববিদ্যালয় বিশ্বের প্রাচীনতম বিশ্ববিদ্যালয়। এটি ৮৫৭-৮৫৯ সালে ফাতিমা আল ফিহরি দ্বারা একটি মসজিদ হিসাবে প্রতিষ্ঠিত হয়েছিল এবং পরবর্তীকালে ঐতিহাসিক মুসলিম বিশ্বের অন্যতম প্রধান | ogue (Fes) Education Universities The University of Al Quaraouiyine is the oldest continually-operating university in the world. The al-Karaouine mosque was founded by Fatima al-Fihri in 859 with an associated school, or madrasa, which subsequently became one of the leading spiritual and educational centers
-
-### test_query129 · negative_test_query129_00000 · PARTIAL
-
-Windows 186897 / 1584670 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 18975 passage 15
-
-Fatima founded oldest university according to UNESCO Guinness
-
-Evaluation | Training
----|---
-আল-কারাওইন বিশ্ববিদ্যালয় পৃথিবীর বুকে গড়ে ওঠা সর্বপ্রথম বিশ্ববিদ্যালয়। মরক্কোর ফেজে গড়ে ওঠা এটি প্রাচীন সময়ের উচ্চশিক্ষা কেন্দ্র। ইউনেস্কো এবং গিনেস ওয়ার্ল্ড রেকর্ডস অনুসারে, মরক্কোর ফেজে অবস্থিত আল-কারাওইন বিশ্ববিদ্যালয় বিশ্বের প্রাচীনতম বিশ্ববিদ্যালয়। এটি ৮৫৭-৮৫৯ সালে ফাতিমা আল ফিহরি দ্বারা একটি মসজিদ হিসাবে প্রতিষ্ঠিত হয়েছিল এবং পরবর্তীকালে ঐতিহাসিক মুসলিম বিশ্বের অন্যতম প্রধান | As the capital for his newly acquired empire, Idris ibn Abdallah chose to build a new town on the right bank of the Fez River in AD 789. Many of the first inhabitants were refugees fleeing from an uprising in Cordoba (modern-day Spain). However, in 809 his son, Idris II, decided to found a capital of his own on the opposite bank of the Fez River. Even though they were only separated by a relatively small river the cities developed separately and became two individual cities until they were unified in the 11th century by the Almoravids. There were many refugees who decided to settle in the new city this time too, however this time they fled from an uprising in Kairouan (in modern Tunisia). The University of Al-Karaouine (or al-Qarawiyyin) is recorded by traditional sources as having been founded by one of these refugees, Fatima al-Fihri, in 859. UNESCO and Guinness World Records consider it the oldest continuously operating university in the world. The Al-Andalusiyyin Mosque (or Mosque of the Andalusians), on the opposite shore of the river, is likewise traditionally believed to have
-
-### test_query129 · negative_test_query129_00002 · PARTIAL
-
-Windows 186900 / 1589609 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 19826 passage 10
-
-Research universities are leading centers of knowledge production
-
-Evaluation | Training
----|---
-আধুনিক সময়ে বিশ্ববিদ্যালয়ের প্রয়োজনীয়তা এক কথায় অপরীসীম ও বিস্তৃত এবং ব্যাপক।আধুনিক জ্ঞান -বিজ্ঞান, শিল্প -সাহিত্য, আর্ট,কলা,সামাজিক -বিজ্ঞানের বিস্তৃত বিষয়াদি সহ এক কথায় সবকিছুই বিশ্ববিদ্যালয়ের সৃষ্টি। একাডেমিক ডিসকোর্সে জ্ঞান জগতের বিস্তৃতি বিশ্ববিদ্যালয়ের সৃষ্টি। গবেষণার কাজে আধুনিক বিশ্ববিদ্যালয়ের ভূমিকা অপরিসীম। নতুন নতুন জ্ঞান উৎপাদনের ক্ষেত্রে বিশ্ববিদ্যালয়গুলো অগ্রগামী ভূমিকা | A research university or a research-intensive university is a university that is committed to research as a central part of its mission. They are the most important sites at which knowledge production occurs, along with &quot;intergenerational knowledge transfer and the certification of new knowledge&quot; through the awarding of doctoral degrees. They can be public or private, and often have well-known brand names.
-
-### test_query13 · negative_test_query13_00000 · PARTIAL
-
-Windows 185421 / 519023 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 10668 passage 0
-
-Anarchism advocates stateless societies and rejects government
-
-Evaluation | Training
----|---
-নৈরাজ্যবাদ – এটি এমন একটি রাজনৈতিক দর্শন যা রাষ্ট্রকে অপ্রয়োজনীয়, ক্ষতিকর ও অবাঞ্ছনীয় মনে করে এবং রাষ্ট্রহীন সমাজের সপক্ষে মতপ্রকাশ করে। | Anarchy is the condition of a society, entity, group of people, or a single person that rejects hierarchy. The word originally meant leaderlessness, but in 1840 Pierre-Joseph Proudhon adopted the term in his treatise &quot;What Is Property?&quot; to refer to a new political philosophy: anarchism, which advocates stateless societies based on voluntary associations. In practical terms, anarchy can refer to the curtailment or abolition of traditional forms of government. It can also designate a nation (or anywhere on earth that is inhabited) that has no system of government or central rule.
-
-### test_query13 · negative_test_query13_00000 · PARTIAL
-
-Windows 185421 / 732644 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 5195 passage 2
-
-Anarchist philosophy eliminates state in favor of self-governance
-
-Evaluation | Training
----|---
-নৈরাজ্যবাদ – এটি এমন একটি রাজনৈতিক দর্শন যা রাষ্ট্রকে অপ্রয়োজনীয়, ক্ষতিকর ও অবাঞ্ছনীয় মনে করে এবং রাষ্ট্রহীন সমাজের সপক্ষে মতপ্রকাশ করে। | Anarcho-capitalism is a political philosophy and school of anarchist thought that advocates the elimination of the state in favor of self-ownership, private property, and free markets. Anarcho-capitalists hold that, in the absence of statute (law by centralized decrees and legislation), society tends to contractually self-regulate and civilize through the discipline of the free market (in what its proponents describe as a &quot;voluntary society&quot;).
-
-### test_query13 · negative_test_query13_00002 · PARTIAL
-
-Windows 185423 / 405884 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2225 passage 15
-
-Constitutional monarch has limited powers under parliamentary government
-
-Evaluation | Training
----|---
-সাংবিধানিক রাজতন্ত্র – এই জাতীয় সরকারে একটি রাজতন্ত্র বিদ্যমান; কিন্তু উক্ত রাজতন্ত্রের ক্ষমতা আইন বা ঘোষিত সংবিধানের দ্বারা সীমাবদ্ধ। উদাহরণ: যুক্তরাজ্য। | confidential. The monarch may express his or her views, but, as a constitutional ruler, must ultimately accept the decisions of the Prime Minister and the Cabinet (providing they command the support of the House). In Bagehot&#x27;s words: &quot;the Sovereign has, under a constitutional monarchy ... three rights – the right to be consulted, the right to encourage, the right to warn.&quot; Although the Royal Prerogative is extensive and parliamentary approval is not formally required for its exercise, it is limited. Many Crown prerogatives have fallen out of use or have been permanently transferred to Parliament. For example
-
-### test_query13 · negative_test_query13_00003 · PARTIAL
-
-Windows 185425 / 485499 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 3966 passage 11
-
-Direct democracy denied enslaved people voting rights
-
-Evaluation | Training
----|---
-ছিল গণতান্ত্রিক দেশ; কিন্তু ক্রীতদাসদের সেযুগে ভোটদানের অধিকার ছিল না। | It was a system of direct democracy, in which participating citizens voted directly on legislation and executive bills. Participation was not open to all residents: to vote one had to be an adult, male citizen, i.e., not a foreign resident, a slave or a woman, and the number of these was ``probably no more than 30 percent of the total adult population. &#x27;&#x27;
-
-### test_query13 · negative_test_query13_00003 · PARTIAL
-
-Windows 185425 / 840589 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 1937 passage 15
-
-Democratic voting excluded enslaved residents
-
-Evaluation | Training
----|---
-ছিল গণতান্ত্রিক দেশ; কিন্তু ক্রীতদাসদের সেযুগে ভোটদানের অধিকার ছিল না। | It was a system of direct democracy, in which participating citizens voted directly on legislation and executive bills. Participation was not open to all residents: to vote one had to be an adult, male citizen i.e. neither a foreign resident, slave or a woman and the number of these ``varied between 30,000 and 50,000 out of a total population of around 250,000 to 300,000 &#x27;&#x27;or`` no more than 30 percent of the total adult population.&#x27;&#x27;
-
-### test_query13 · negative_test_query13_00005 · PARTIAL
-
-Windows 185427 / 491395 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 6391 passage 1
-
-Totalitarian government controls public and private life
-
-Evaluation | Training
----|---
-সর্বনিয়ন্ত্রণবাদী সরকার – এই জাতীয় সরকার সরকার ও ব্যক্তিগত জীবনের প্রতিটি ক্ষেত্রে নিজ কর্তৃত্ব আরোপ করে। | Totalitarianism is a political system in which the state recognizes no limits to its authority and strives to regulate every aspect of public and private life wherever feasible. A distinctive feature of totalitarian governments is an &quot;elaborate ideology, a set of ideas that gives meaning and direction to the whole society&quot;.
-
-### test_query132 · negative_test_query132_00003 · PARTIAL
-
-Windows 186927 / 473689 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5745 passage 9
-
-Free radical chlorination yields multiple chlorinated products
-
-Evaluation | Training
----|---
-শিল্পপদ্ধতিতে ক্লোরিন এবং ক্লোরোমিথেন অথবা মিথেনের মিশ্রণকে একত্রে উত্তপ্ত করে ক্লোরোফর্ম উৎপাদন করা হয়। ৪০০-৫০০ °C তাপমাত্রায় মুক্ত মূলক হ্যালোজিনেশান সংঘটিত হয়। যুগপৎ বিক্রিয়ার মাধ্যমে আরো কিছু ক্লোরিনেটেড যৌগ উৎপন্ন হয়। | X2 + UV → 2 X• X• + CH4 → HX + CH3• CH3• + X2 → CH3X + X• where X is a halogen: fluorine (F), chlorine (Cl), bromine (Br), or iodine (I). This mechanism for this process is called free radical halogenation. It is initiated with UV light or some other radical initiator. A chlorine atom is generated from elemental chlorine, which abstracts a hydrogen atom from methane, resulting in the formation of hydrogen chloride. The resulting methyl radical, CH3•, can combine with another chlorine molecule to give methyl chloride (CH3Cl) and a chlorine atom. This chlorine atom can then react with another methane (or methyl chloride) molecule, repeating the chlorination cycle. Similar reactions can produce dichloromethane (CH2Cl2), chloroform (CHCl3), and, ultimately, carbon tetrachloride (CCl4), depending upon reaction conditions and the chlorine to methane ratio. Uses Methane is used in industrial chemical processes and may be transported as a refrigerated liquid (liquefied natural gas, or LNG). While leaks from a refrigerated liquid container are initially heavier than
-
-### test_query133 · negative_test_query133_00003 · PARTIAL
-
-Windows 186935 / 1281582 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 3297 passage 7
-
-Mint aids digestion, reduces acidity and bacterial growth
-
-Evaluation | Training
----|---
-হজমে সহায়ক: ‘অ্যান্টি-অক্সিডেন্ট’, ‘মেন্থল’ আর ‘ফাইটোনিউট্রিয়েন্ট’য়ের প্রাচুর্য থাকে পুদিনা পাতায়। এই উপাদানগুলো হজমের জন্য প্রয়োজনীয় ‘এনজাইম’ তৈরি করে। পুদিনা পাতার ‘এসেন্সিয়াল অয়েল’য়ের আছে শক্তিশালী জীবাণুনাশক ক্ষমতা। পাশাপাশি তা পাকস্থলিকে শীতল করে, অম্লীয় খাবার সামাল দিতে সাহায্য করে। ফলে পেটের গোলমাল কমে। | o síntoma. 1. Menta Esta maravillosa planta medicinal tiene propiedades digestivas que ayudan a controlar la producción excesiva de jugos ácidos y el crecimiento bacteriano. Su efecto refrescante ayuda a neutralizar el mal olor de la boca y favorece la regulación del pH de la saliva. Ingredientes - 1 cucharadita de menta (5 g) - 1 taza de agua (250 ml) Preparación - Sumerge una cucharadita de menta en una taza de agua hirviendo. - Tapa la bebida, deja que repose 10 minutos y cuélala. Modo de uso - Toma 2 o 3 tazas de infusión de menta al día. 2. Perejil y vinagre de manzana Por su riqueza de clorofila, el perejil es uno de los mejores remedios para controlar la halitosis que proviene de diversos problemas digestivos. En este caso potenciamos sus efectos con un poco de vinagre de sidra de manzana orgánico, ingrediente que regula el exceso de acidez en el estómago. Ingredientes - 2 ramas de perejil
-
-### test_query133 · negative_test_query133_00006 · DIFFERENT
-
-Windows 186938 / 1178361 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 9198 passage 7
-
-Acne and inflammation claims concern an unidentified extract
-
-Evaluation | Training
----|---
-ত্বকের যত্নে: প্রদাহ ও ব্যাকটেরিয়ানাশক গুণ থাকার কারণে ত্বকের ব্রণের সমস্যা সারাতে পুদিনা পাতার জুড়ি নেই। এই পাতার উচ্চমাত্রায় ‘স্যালিসাইলিক অ্যাসিড’ থাকে যা ব্রণ দূর করে। ত্বক পরিষ্কার করতেও এটি বেশ কার্যকর। মৃত কোষ দূর করতে এবং কড়া পড়া অংশ স্বাভাবিক করতেও পুদিনা পাতা ভা‌লো কাজ দেয়। | Possui ação anti-inflamatória e antiedema, capaz de acalmar a pele, sendo indicado para o tratamento de dermatites, eczemas e psoríase. Ajuda a reduzir as reações inflamatórias, a vermelhidão e o desconforto da pele sensível, reativa e/ou fragilizada por procedimentos dermatológicos (peeling, laser) ou cirúrgicos (pré e pós-operatório) devido a sua potente ação descongestionante; suas enzimas estimulam a desintoxicação e auxiliam a limpeza da pele, sendo um grande aliado no combate à acne. Seu efeito adstringente promove uma limpeza eficaz e a neutralização de fortes odores. Age também na aceleração de processos como queima de celulite e gordura localizada porque permite inibir a absorção e acumulação de gordura e, por outro lado, estimula a lipólise e o metabolismo da gordura. Também contém triacilgliceróis e ésteres diterpênicos, que estimulam a síntese das fibras dérmicas, e resultam em efeito firmador e regenerador, auxiliando ainda a formação das ceramidas. A cafeína promove a regeneração do tecido conjuntivo, contribuindo para a firmeza
-
-### test_query135 · negative_test_query135_00000 · PARTIAL
-
-Windows 186950 / 1095605 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 680 passage 1
-
-Android is open source and developers reuse code
-
-Evaluation | Training
----|---
-অ্যান্ড্রয়েড (অপারেটিং সিস্টেম) একটি ওপেন সোর্স মোবাইল অপারেটিং সিস্টেম যা বিভিন্ন মুক্ত সোর্স প্রজেক্টের ওপর ভিত্তি করে তৈরি। একজন অ্যান্ড্রয়েড ডেভেলপার এই প্ল্যাটফর্মের ওপর তৈরি ফোনের সোর্সকোড প্রবেশাধিকার রাখে। সহজ কথায় একজন ডেভেলপার চাইলে ইন্টারফেস নিয়ন্ত্রণ করে এবং বিভিন্ন ছোটখাটো কাজ করে প্ল্যাটফর্মের ভালোমন্দ নির্ধারণে সাহায্য করতে পারে। গুগলের অ্যান্ড্রয়েড মুক্ত সোর্স হিসেবে থাকায় বড় | 素。采用开放源代码技术的嵌入式系统开发要求开发商/卖方充分理解嵌入式软件组件的许可证。Android是非常有吸引力的，因为依据Apache 2.0授权许可的条款，所有内核包封装都是开放的，这就允许大家将其源代码用于自己的开源应用程序中，不管是商业盈利用途还是免费提供出去。
-
-### test_query135 · negative_test_query135_00000 · PARTIAL
-
-Windows 186950 / 1306870 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 9179 passage 7
-
-Google&#x27;s smartphone system builds on open Linux software
-
-Evaluation | Training
----|---
-অ্যান্ড্রয়েড (অপারেটিং সিস্টেম) একটি ওপেন সোর্স মোবাইল অপারেটিং সিস্টেম যা বিভিন্ন মুক্ত সোর্স প্রজেক্টের ওপর ভিত্তি করে তৈরি। একজন অ্যান্ড্রয়েড ডেভেলপার এই প্ল্যাটফর্মের ওপর তৈরি ফোনের সোর্সকোড প্রবেশাধিকার রাখে। সহজ কথায় একজন ডেভেলপার চাইলে ইন্টারফেস নিয়ন্ত্রণ করে এবং বিভিন্ন ছোটখাটো কাজ করে প্ল্যাটফর্মের ভালোমন্দ নির্ধারণে সাহায্য করতে পারে। গুগলের অ্যান্ড্রয়েড মুক্ত সোর্স হিসেবে থাকায় বড় | Muitos se perguntam o que é o Android, se você é um desses que tem pesquisado por celulares ou smartphones a expressão “sistema operacional Android” sem dúvidas aparece no resultado de suas buscas diversas vezes, se a dúvida é essa, saiba que você chegou ao lugar certo, afinal aqui é o Blog Aplicativosandroid e o nosso assunto é Android. Tecnicamente falando, o Android é… Android é o sistema operacional que o Google criou para smartphones, ele roda sobre o Linux que é um software livre. Imagine seu computador, sem o Windows ele seria apenas um amontoado de peças sem uso nenhum, ou seja, o Windows dá uso para o seu computador. O Android é a mesma coisa, ele dá uso ao seu celular, que é um pequeno computador. Esse sistema permite que desenvolvedores usem a linguagem de programação Java, controlando o dispositivo via bibliotecas desenvolvidas pelo Google. Existem, atualmente, mais de 100 mil aplicações disponíveis para Android que possui 12 milhões de linhas de código – sendo eles em Java, XML, C e C++. Na prática, o Android é… Ele é um sistema que
-
-### test_query135 · negative_test_query135_00002 · PARTIAL
-
-Windows 186953 / 1015938 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 5458 passage 7
-
-Android Linux platform and compatible apps overlap
-
-Evaluation | Training
----|---
-২। অ্যান্ড্রয়েড একটি ওপেন সোর্স প্লাটফর্ম যা লিনাক্স কার্নেল এবং একাধিক ওপেন সোর্স লাইব্রেরির ওপর ভিত্তি করে তৈরি। অ্যান্ড্রয়েড অ্যাপসগুলো অ্যান্ড্রয়েড ডিভাইসে চালানো যাবে। ডেভেলপাররা বিনামূল্যে অ্যান্ড্রয়েড প্ল্যাটফর্ম প্রসারিত করতে ভূমিকা রাখতে পারে। | ielen und Apps Android-App zum Erstellen angepasster Emoticons Android ist das mobile Betriebssystem von Google und entsprang 2007 einem Konsortium aus zahlreichen Herstellern von Mobilgeräte-Hersteller und Software- und Telekommunikationsunternehmen, der sogenannten Open Handset Alliance. Android basiert auf Linux und auf offenen Standards für Mobilgeräte, ist aber derzeit auch in Wearables, Fernsehgeräten, Autos, Spielkonsolen und vielen weiteren Geräten zu finden. Android verfügt über einen eigenen Shop für Anwendungen namens Google Play. Malavida sucht und analysiert die relevantesten Anwendungen für Android, damit Benutzer wie du über optimale Informationen beim Installieren der Apps auf eurem Smartphone verfügen.
-
-### test_query135 · negative_test_query135_00002 · PARTIAL
-
-Windows 186953 / 1306870 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 9179 passage 7
-
-Android rests on free Linux and supports developers
-
-Evaluation | Training
----|---
-২। অ্যান্ড্রয়েড একটি ওপেন সোর্স প্লাটফর্ম যা লিনাক্স কার্নেল এবং একাধিক ওপেন সোর্স লাইব্রেরির ওপর ভিত্তি করে তৈরি। অ্যান্ড্রয়েড অ্যাপসগুলো অ্যান্ড্রয়েড ডিভাইসে চালানো যাবে। ডেভেলপাররা বিনামূল্যে অ্যান্ড্রয়েড প্ল্যাটফর্ম প্রসারিত করতে ভূমিকা রাখতে পারে। | Muitos se perguntam o que é o Android, se você é um desses que tem pesquisado por celulares ou smartphones a expressão “sistema operacional Android” sem dúvidas aparece no resultado de suas buscas diversas vezes, se a dúvida é essa, saiba que você chegou ao lugar certo, afinal aqui é o Blog Aplicativosandroid e o nosso assunto é Android. Tecnicamente falando, o Android é… Android é o sistema operacional que o Google criou para smartphones, ele roda sobre o Linux que é um software livre. Imagine seu computador, sem o Windows ele seria apenas um amontoado de peças sem uso nenhum, ou seja, o Windows dá uso para o seu computador. O Android é a mesma coisa, ele dá uso ao seu celular, que é um pequeno computador. Esse sistema permite que desenvolvedores usem a linguagem de programação Java, controlando o dispositivo via bibliotecas desenvolvidas pelo Google. Existem, atualmente, mais de 100 mil aplicações disponíveis para Android que possui 12 milhões de linhas de código – sendo eles em Java, XML, C e C++. Na prática, o Android é… Ele é um sistema que
-
-### test_query136 · negative_test_query136_00001 · PARTIAL
-
-Windows 186960 / 535662 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12542 passage 7
-
-Radioactive stable categories and carbon isotope examples
-
-Evaluation | Training
----|---
-কিছু সমস্থানিক তেজস্ক্রিয়, এদেরকে বলে তেজস্ক্রিয় সমস্থানিক বা রেডিও নিউক্লাইড। আবার কিছু সমস্থানিক তেজস্ক্রিয় ক্ষয় প্রদর্শন করে না, এদেরকে বলে স্থায়ী সমস্থানিক। যেমন- একটি কার্বনের তেজস্ক্রিয় সমস্থানিক আবার এবং কার্বনের স্থায়ী সমস্থানিক। প্রাকৃতিকভাবে উৎপন্ন সমস্থানিকের সংখ্যা ৩৩৯, এদের মধ্যে ২৮ টি হল প্রাইমর্ডিয়াল বা আদিম এবং ২৫৯ টি স্থায়ী সমস্থানিক। প্রাইমোর্ডিয়াল সমস্থানিক হল সেসব | , the three isotopes of carbon are known as carbon-12, carbon-13, and carbon-14, often abbreviated to 12C, 13C, and 14C. Carbon in everyday life and in chemistry is a mixture of 12C (about 98.9%), 13C (about 1.1%) and about 1 atom per trillion of 14C. Except in the case of the isotopes of hydrogen (which differ greatly from each other in relative mass—enough to cause chemical effects), the isotopes of a given element are chemically nearly indistinguishable. All of the elements have some isotopes that are radioactive (radioisotopes), although not all of these radioisotopes occur naturally. The radioisotopes typically decay into other elements upon radiating an alpha or beta particle. If an element has isotopes that are not radioactive, these are termed &quot;stable&quot; isotopes. All of the known stable isotopes occur naturally (see primordial isotope). The many radioisotopes that are not found in nature have been characterized after being artificially made. Certain elements have no stable isotopes and are composed only of radioactive isotopes: specifically the elements without any stable
-
-### test_query136 · negative_test_query136_00001 · PARTIAL
-
-Windows 186961 / 521279 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 11042 passage 2
-
-Primordial isotopes predate Earth and include long-lived radioactive species
-
-Evaluation | Training
----|---
-িম এবং ২৫৯ টি স্থায়ী সমস্থানিক। প্রাইমোর্ডিয়াল সমস্থানিক হল সেসব সমস্থানিক যেগুলো পৃথিবী সৃষ্টির পূর্ব হতে বর্তমান অবস্থা পর্যন্ত একই রূপে অক্ষত রয়েছে। ধারণা করা হয় যে কিছু কিছু স্থায়ী সমস্থানিকও তেজস্ক্রিয় যাদের অর্ধায়ু বা হাফ-লাইফ অত্যন্ত দীর্ঘ। প্রাকৃতিক ও কৃত্রিমভাবে সৃষ্ট মোট সমস্থানিকের সংখ্যা হল ৩১০০ টি। | In geochemistry, geophysics and geonuclear physics, primordial nuclides, also known as primordial isotopes, are nuclides found on Earth that have existed in their current form since before Earth was formed. Primordial nuclides were present in the interstellar medium from which the solar system was formed, and were formed in the Big Bang, by nucleosynthesis in stars and supernovae followed by mass ejection, by cosmic ray spallation, and potentially from other processes. They are the stable nuclides plus the long-lived fraction of radionuclides surviving in the primordial solar nebula through planet accretion until the present. Only 286 such nuclides are known.
-
-### test_query136 · negative_test_query136_00002 · PARTIAL
-
-Windows 186963 / 551968 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13606 passage 6
-
-Standard isotope notation uses mass and proton numbers
-
-Evaluation | Training
----|---
-যেমন— , , , , , ইত্যাদি।). প্রতিটি মৌলের প্রতীক একটি নির্দিষ্ট পারমাণবিক সংখ্যা নির্দেশ করায় অনেক সময় শুধুমাত্র ভরসংখ্যা উল্লেখ করা হয় (যেমন— , , , , , ইত্যাদি)। কখনো কখনো নিউক্লিয় আইসোমার নির্দেশ করতে ভরসংখ্যার শেষে m যুক্ত করা হয় (যেমন— (ট্যান্টালাম-180m)। উল্লেখিত সংকেত ব্যবস্থাটি হল আইসোটোপের আদর্শ সংকেত যা এখন &quot;AZE সংকেত&quot; নামে পরিচিত যেখানে A হল ভরসংখ্যা, Z হল পারমাণবিক সংখ্যা এবং E হল মৌলটির প্রতীক। | elements use 3-letter symbols based on their atomic numbers. For example, &quot;Uno&quot; was the temporary symbol for hassium which had the temporary name of unniloctium and &quot;Uuo&quot; is the symbol for ununoctium (temporary name) with the atomic number 118. Chemical symbols may be modified by the use of prepended superscripts or subscripts to specify a particular isotope of an atom. Additionally, appended superscripts may be used to indicate the ionization or oxidation state of an element. They are widely used in chemistry and they have been officially chosen by the International Union of Pure and Applied Chemistry. There are also some historical symbols that are no longer officially used. Attached subscripts or superscripts specifying a nucleotide or molecule have the following meanings and positions: &#42; The nucleon number (mass number) is shown in the left superscript position (e.g., 14N) &#42; The proton number (atomic number) may be indicated in the left subscript position (e.g., 64Gd) &#42; If necessary, a state of ionization or an excited state may be indicated in the right superscript
-
-### test_query136 · negative_test_query136_00002 · PARTIAL
-
-Windows 186962 / 551968 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13606 passage 6
-
-Isotope mass superscript and atomic number subscript match
-
-Evaluation | Training
----|---
-কোন মৌলিক পদার্থের আইসোটোপ বা নিউক্লাইডকে মৌলিক পদার্থটির নামের পর হাইফেন বসিয়ে এর ভরসংখ্যা যোগ করে প্রকাশ করা হয় (যেমন— হিলিয়াম-3, হিলিয়াম-4, কার্বন-12, কার্বন-14, ইউরেনিয়াম-235, ইউরেনিয়ান-239 ইত্যাদি)। রাসায়নিক প্রতীক দিয়ে আইসোটোপ লেখার ক্ষেত্রে প্রতীকটির বাম পার্শ্বে উপরে ভরসংখ্যা এবং বাম পার্শ্বে নিচে পারমাণবিক সংখ্যা উল্লেখ করতে হয় (যেমন— , , , , , ইত্যাদি।). প্রতিটি মৌলের প্রতীক একটি নির্দিষ্ট পারমাণবিক | elements use 3-letter symbols based on their atomic numbers. For example, &quot;Uno&quot; was the temporary symbol for hassium which had the temporary name of unniloctium and &quot;Uuo&quot; is the symbol for ununoctium (temporary name) with the atomic number 118. Chemical symbols may be modified by the use of prepended superscripts or subscripts to specify a particular isotope of an atom. Additionally, appended superscripts may be used to indicate the ionization or oxidation state of an element. They are widely used in chemistry and they have been officially chosen by the International Union of Pure and Applied Chemistry. There are also some historical symbols that are no longer officially used. Attached subscripts or superscripts specifying a nucleotide or molecule have the following meanings and positions: &#42; The nucleon number (mass number) is shown in the left superscript position (e.g., 14N) &#42; The proton number (atomic number) may be indicated in the left subscript position (e.g., 64Gd) &#42; If necessary, a state of ionization or an excited state may be indicated in the right superscript
-
-### test_query136 · negative_test_query136_00005 · PARTIAL
-
-Windows 186966 / 419809 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2835 passage 15
-
-Same protons electrons determine nearly identical isotope chemistry
-
-Evaluation | Training
----|---
-একটি নিরপেক্ষ পরমাণুতে সমসংখ্যক ইলেকট্রন এবং প্রোটন থাকে। তাই, কোন মৌলের সকল সমস্থানিকে সমান সংখ্যক ইলেকট্রন ও প্রোটন থাকে, এমনকি এদের ইলেকট্রন বিন্যাসও একই, কারণ একটি পরমাণুর রাসায়নিক বৈশিষ্ট্য এর ইলেকট্রন বিন্যাসের উপর নির্ভরশীল। একারণে একই মৌলের সমস্থানিকসমূহ প্রায় অভিন্ন রাসায়নিক বৈশিষ্ট্য প্রদর্শন করে। | number of protons in the atomic nucleus also determines its electric charge, which in turn determines the number of electrons of the atom in its non-ionized state. The electrons are placed into atomic orbitals that determine the atom&#x27;s various chemical properties. The number of neutrons in a nucleus usually has very little effect on an element&#x27;s chemical properties (except in the case of hydrogen and deuterium). Thus, all carbon isotopes have nearly identical chemical properties because they all have six protons and six electrons, even though carbon atoms may, for example, have 6 or 8 neutrons. That is why the atomic number, rather than mass number or atomic weight, is considered the identifying characteristic of a chemical element. The symbol for atomic number is Z. Isotopes Isotopes are atoms of the same element (that is, with the same number of protons in their atomic nucleus), but having different numbers of neutrons. Most (66 of 94) naturally occurring elements have more than one stable isotope. Thus, for example, there are three main isotopes of carbon. All carbon atoms
-
-### test_query136 · negative_test_query136_00005 · PARTIAL
-
-Windows 186966 / 476295 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5907 passage 5
-
-Neutral atoms&#x27; equal counts and electron-determined chemistry
-
-Evaluation | Training
----|---
-একটি নিরপেক্ষ পরমাণুতে সমসংখ্যক ইলেকট্রন এবং প্রোটন থাকে। তাই, কোন মৌলের সকল সমস্থানিকে সমান সংখ্যক ইলেকট্রন ও প্রোটন থাকে, এমনকি এদের ইলেকট্রন বিন্যাসও একই, কারণ একটি পরমাণুর রাসায়নিক বৈশিষ্ট্য এর ইলেকট্রন বিন্যাসের উপর নির্ভরশীল। একারণে একই মৌলের সমস্থানিকসমূহ প্রায় অভিন্ন রাসায়নিক বৈশিষ্ট্য প্রদর্শন করে। | the chemical element to which the atom belongs. For example, the atomic number of chlorine is 17; this means that each chlorine atom has 17 protons and that all atoms with 17 protons are chlorine atoms. The chemical properties of each atom are determined by the number of (negatively charged) electrons, which for neutral atoms is equal to the number of (positive) protons so that the total charge is zero. For example, a neutral chlorine atom has 17 protons and 17 electrons, whereas a Cl− anion has 17 protons and 18 electrons for a total charge of −1. All atoms of a given element are not necessarily identical, however, as the number of neutrons may vary to form different isotopes, and energy levels may differ forming different nuclear isomers. For example, there are two stable isotopes of chlorine: with 35 − 17 18 neutrons and with 37 − 17 20 neutrons. Hydrogen ion In chemistry, the term proton refers to the hydrogen ion, . Since the atomic number of hydrogen is 1, a hydrogen ion has no electrons and corresponds to a bare nucleus, consisting of a proton (and 0 neutrons
-
-### test_query136 · negative_test_query136_00006 · PARTIAL
-
-Windows 186967 / 419809 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2835 passage 15
-
-Isotopes same proton count but varying neutron count
-
-Evaluation | Training
----|---
-সমস্থানিকসমূহের ইলেকট্রন ও প্রোটন সংখ্যা সমান থাকলেও নিউট্রন সংখ্যা ভিন্ন থাকে। তাই এদের ভরসংখ্যাও ভিন্ন হয়। যেমনঃ- ওজোন ও অক্সিজেন। | number of protons in the atomic nucleus also determines its electric charge, which in turn determines the number of electrons of the atom in its non-ionized state. The electrons are placed into atomic orbitals that determine the atom&#x27;s various chemical properties. The number of neutrons in a nucleus usually has very little effect on an element&#x27;s chemical properties (except in the case of hydrogen and deuterium). Thus, all carbon isotopes have nearly identical chemical properties because they all have six protons and six electrons, even though carbon atoms may, for example, have 6 or 8 neutrons. That is why the atomic number, rather than mass number or atomic weight, is considered the identifying characteristic of a chemical element. The symbol for atomic number is Z. Isotopes Isotopes are atoms of the same element (that is, with the same number of protons in their atomic nucleus), but having different numbers of neutrons. Most (66 of 94) naturally occurring elements have more than one stable isotope. Thus, for example, there are three main isotopes of carbon. All carbon atoms
-
-### test_query136 · negative_test_query136_00006 · PARTIAL
-
-Windows 186967 / 468142 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5405 passage 5
-
-Atomic number fixed, isotope neutron count varies
-
-Evaluation | Training
----|---
-সমস্থানিকসমূহের ইলেকট্রন ও প্রোটন সংখ্যা সমান থাকলেও নিউট্রন সংখ্যা ভিন্ন থাকে। তাই এদের ভরসংখ্যাও ভিন্ন হয়। যেমনঃ- ওজোন ও অক্সিজেন। | element is equal to the number of protons in each atom, and defines the element. For example, all carbon atoms contain 6 protons in their atomic nucleus; so the atomic number of carbon is 6. Carbon atoms may have different numbers of neutrons; atoms of the same element having different numbers of neutrons are known as isotopes of the element. The number of protons in the atomic nucleus also determines its electric charge, which in turn determines the number of electrons of the atom in its non-ionized state. The electrons are placed into atomic orbitals that determine the atom&#x27;s various chemical properties. The
-
-### test_query137 · negative_test_query137_00001 · PARTIAL
-
-Windows 186970 / 1221100 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 5072 passage 1
-
-Mirabai married Rana Sanga&#x27;s eldest son Bhojraj
-
-Evaluation | Training
----|---
-শৈশবেই চিতোর-রাজ রানা সঙ্গার জ্যেষ্ঠ পুত্র ভোজ রাজের সাথে মীরার বিয়ের হয়। যোদ্ধা পরিবারের সদস্য হয়ে মীরা উল্লেখ করেন যে তিনি প্রকৃতই শ্রীকৃষ্ণের সাথে বিবাহবন্ধনে আবদ্ধ হয়েছেন। ফলে, শ্বশুরবাড়ীর লোকজন তার ঈশ্বর ভক্তি নিয়ে প্রশ্ন তোলেন। | Bhojraj Singh Sisodia (c. 14??–1526) was the eldest son of Rana Sanga, ruler of Mewar in western India. He is best known as the husband of the reputed bhakti poet-saint Meerabai.
-
-### test_query138 · negative_test_query138_00007 · PARTIAL
-
-Windows 186986 / 1333639 · Qwen rank 5 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 15782 passage 7
-
-Lutein antioxidants and vitamin A protect eye health
-
-Evaluation | Training
----|---
-ঢেঁড়সে আছে বেটা ক্যারোটিন, ভিটামিন এ, অ্যান্টি অক্সিডেন্ট, লিউটিন; যা চোখের গ্লুকোমা, চোখের ছানি প্রতিরোধে সাহায্য করে। | de las radiaciones solares como pasa en nuestra retina, además tiene un efecto antioxidante que nos puede proteger de los radicales libres debido a la incidencia de la luz. Otro compuesto importante para proteger nuestra visión de los ataques diarios es la zeaxantina, que está fuertemente relacionada con la luteína y los dos son conocidos como xantofilas pertenecientes al grupo de los carotenoides. Tanto la Luteína y la zeaxantina unidas a la vitamina A, ayudan a mantener el tejido epitelial de nuestros ojos y contribuyen a mantener nuestra vista protegida de los radicales libres. Las cataratas se producen por esos radicales libres que no puede manejar de forma adecuada el cristalino, este exceso de radicales libres da lugar a lo que se conoce con el nombre de catarata. La ingesta diaria de antioxidantes como es la luteína y zexantina ayudan a drenar y a detoxificar esos radicales libres que tienden a acumularse el cristalino dando lugar a la catarata.
-
-### test_query139 · negative_test_query139_00000 · PARTIAL
-
-Windows 186987 / 422504 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2970 passage 13
-
-WWE owner disclosed predetermined nature of wrestling
-
-Evaluation | Training
----|---
-অন্যান্য পেশাদার রেসলিং প্রচারণার মতো, ডাব্লিউডাব্লিউইর অনুষ্ঠানগুলো বৈধ প্রতিযোগিতা নয়, তবে খাঁটি বিনোদন-ভিত্তিক, কাহিনীরেখা, স্ক্রিপ্টযুক্ত এবং পূর্ব নির্ধারিত ম্যাচসমৃদ্ধ, যদিও এসকল ম্যাচে প্রায়ই এমন পদক্ষেপ অন্তর্ভুক্ত থাকে যা কুস্তিগীরদের আঘাত, এমনকি যদি না সঠিকভাবে সঞ্চালন না করলে মৃত্যু ঝুঁকিতে ফেলতে পারে। অ্যাথলেটিক কমিশন থেকে শুল্ক এড়াতে, ১৯৮৯ সালে ডাব্লিউডাব্লিউইর মালিক ভিন্স ম্যাকম্যান এই | ing said. Occasionally a performer will deviate from the intended sequence of events. This is known as a shoot. Sometimes shoot-like elements are included in wrestling stories to blur the line between performance and reality. These are known as &quot;worked shoots&quot;. However, the vast majority of events in professional wrestling are preplanned and improvised within accepted boundaries. Gradually, the predetermined nature of professional wrestling became an open secret, as prominent figures in the wrestling business (primarily WWE owner Vince McMahon) began to publicly admit that wrestling was entertainment, not competition. This public reveal has garnered mixed
-
-### test_query139 · negative_test_query139_00000 · PARTIAL
-
-Windows 186987 / 422482 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2970 passage 1
-
-Wrestling entertainment choreographs outcomes and protective movements
-
-Evaluation | Training
----|---
-অন্যান্য পেশাদার রেসলিং প্রচারণার মতো, ডাব্লিউডাব্লিউইর অনুষ্ঠানগুলো বৈধ প্রতিযোগিতা নয়, তবে খাঁটি বিনোদন-ভিত্তিক, কাহিনীরেখা, স্ক্রিপ্টযুক্ত এবং পূর্ব নির্ধারিত ম্যাচসমৃদ্ধ, যদিও এসকল ম্যাচে প্রায়ই এমন পদক্ষেপ অন্তর্ভুক্ত থাকে যা কুস্তিগীরদের আঘাত, এমনকি যদি না সঠিকভাবে সঞ্চালন না করলে মৃত্যু ঝুঁকিতে ফেলতে পারে। অ্যাথলেটিক কমিশন থেকে শুল্ক এড়াতে, ১৯৮৯ সালে ডাব্লিউডাব্লিউইর মালিক ভিন্স ম্যাকম্যান এই | Professional wrestling (colloquially abbreviated to pro wrestling or wrestling) is an athletic form of entertainment based on a portrayal of a combat sport. Taking the form of live events held by touring promotions, it portrays a unique style of combat based on a combination of adopted styles, which include classical wrestling, catch wrestling and various forms of martial arts, as well as an innovative style based on grappling (holds/throws), striking, and aerialism. Various forms of weaponry are sometimes used. The content including match outcomes is choreographed and the combative actions and reactions are executed in special manners designed to both protect from, yet simulate, pain. These facts were once kept highly secret, but they are now openly declared as the truth. By and large, the true nature of the content is ignored by the performing promotion in official media in order to sustain and promote the willing suspension of disbelief for the audience by maintaining an aura of verisimilitude. Fan communications by individual wrestlers and promotions through outside media
-
-### test_query139 · negative_test_query139_00000 · PARTIAL
-
-Windows 186988 / 422504 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2970 passage 13
-
-Vince McMahon describes WWE wrestling as entertainment
-
-Evaluation | Training
----|---
-শুল্ক এড়াতে, ১৯৮৯ সালে ডাব্লিউডাব্লিউইর মালিক ভিন্স ম্যাকম্যান এই সংস্থাটিকে সর্বপ্রথম প্রকাশ্যে নিজ অধীনস্থ সংস্থা হিসেবে ঘোষণা করেছিলেন। ১৯৮০-এর দশক থেকে, ডাব্লিউডাব্লিউই প্রতিযোগিতামূলক খেলাধুলা এবং নাটকীয় আবহের মাধ্যমে তাদের কার্যক্রমকে ক্রীড়া বিনোদন হিসাবে অভিহিত করে। | ing said. Occasionally a performer will deviate from the intended sequence of events. This is known as a shoot. Sometimes shoot-like elements are included in wrestling stories to blur the line between performance and reality. These are known as &quot;worked shoots&quot;. However, the vast majority of events in professional wrestling are preplanned and improvised within accepted boundaries. Gradually, the predetermined nature of professional wrestling became an open secret, as prominent figures in the wrestling business (primarily WWE owner Vince McMahon) began to publicly admit that wrestling was entertainment, not competition. This public reveal has garnered mixed
-
-### test_query139 · negative_test_query139_00002 · PARTIAL
-
-Windows 186991 / 807820 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 526 passage 15
-
-WWF renamed World Wrestling Entertainment in 2002
-
-Evaluation | Training
----|---
-পরিবর্তন করে ওয়ার্ল্ড রেসলিং ফেডারেশন, ১৯৯৯ সালে ওয়ার্ল্ড রেসলিং ফেডারেশন এন্টারটেনমেন্ট এবং ২০০২ সালে ওয়ার্ল্ড রেসলিং এন্টারটেনমেন্ট রাখা হয়েছে। ২০১১ সাল হতে, এই সংস্থাটি আনুষ্ঠানিকভাবে নিজেদের ডাব্লিউডাব্লিউই হিসেবে পরিচয় প্রদান করে থাকে; যদিও এই সংস্থার মূল নামের কোন পরিবর্তন করা হয়নি। | On May 5, 2002, the World Wrestling Federation announced it was changing both its company name and the name of its wrestling promotion to World Wrestling Entertainment (WWE). Although mainly caused by an unfavorable ruling in its dispute with the World Wildlife Fund regarding the ``WWF &#x27;&#x27;initialism, the company noted it provided an opportunity to emphasize its focus on entertainment.
-
-### test_query139 · negative_test_query139_00002 · PARTIAL
-
-Windows 186991 / 782116 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 11798 passage 6
-
-WWF previously and WWE adopted in 2002
-
-Evaluation | Training
----|---
-পরিবর্তন করে ওয়ার্ল্ড রেসলিং ফেডারেশন, ১৯৯৯ সালে ওয়ার্ল্ড রেসলিং ফেডারেশন এন্টারটেনমেন্ট এবং ২০০২ সালে ওয়ার্ল্ড রেসলিং এন্টারটেনমেন্ট রাখা হয়েছে। ২০১১ সাল হতে, এই সংস্থাটি আনুষ্ঠানিকভাবে নিজেদের ডাব্লিউডাব্লিউই হিসেবে পরিচয় প্রদান করে থাকে; যদিও এই সংস্থার মূল নামের কোন পরিবর্তন করা হয়নি। | The history of WWE dates back to the early 1950s when it was founded by Jess McMahon and Toots Mondt in 1952 as Capitol Wrestling Corporation (CWC). It underwent numerous name changes throughout the years, from World Wide Wrestling Federation (WWWF) to World Wrestling Federation (WWF) to World Wrestling Entertainment (WWE) in 2002.
-
-### test_query139 · negative_test_query139_00003 · PARTIAL
-
-Windows 186992 / 763284 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9166 passage 0
-
-Jess McMahon and Toots Mondt found CWC in 1952
-
-Evaluation | Training
----|---
-১৯৫২ সালে রডরিক জেমস &quot;জেস&quot; ম্যাকম্যান এবং টুটস মোন্ট ক্যাপিটল রেসলিং কর্পোরেশন লিমিটেড (সিডাব্লিউসি) প্রতিষ্ঠা করেছিলেন, যেটি ১৯৫৩ সালে ন্যাশনাল রেসলিং এলায়েন্সে (এনডাব্লিউএ) যোগদান করেছিল। জেস ম্যাকম্যান, যিনি একজন সফল বক্সিং প্রবর্তক ছিলেন, ১৯২৬ সালে টেক্স রিকার্ডের সাথে কাজ শুরু করেছিলেন। রিকার্ডের সহায়তায় তিনি তৃতীয় মেডিসন স্কয়ার গার্ডেনে বক্সিং এবং রেসলিংয়ের প্রচার শুরু করেছিলেন। | Roderick James &quot;Jess&quot; McMahon Sr. (May 26, 1882 – November 22, 1954) was an American professional wrestling and professional boxing promoter, and the patriarch of the McMahon family. He founded the Capitol Wrestling Corporation with Toots Mondt in 1952. McMahon&#x27;s son, Vince Sr., later took over and founded the World Wide Wrestling Federation (WWWF) (today known as WWE).
-
-### test_query139 · negative_test_query139_00003 · PARTIAL
-
-Windows 186992 / 763291 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9166 passage 6
-
-Same CWC founders despite differing founding date
-
-Evaluation | Training
----|---
-১৯৫২ সালে রডরিক জেমস &quot;জেস&quot; ম্যাকম্যান এবং টুটস মোন্ট ক্যাপিটল রেসলিং কর্পোরেশন লিমিটেড (সিডাব্লিউসি) প্রতিষ্ঠা করেছিলেন, যেটি ১৯৫৩ সালে ন্যাশনাল রেসলিং এলায়েন্সে (এনডাব্লিউএ) যোগদান করেছিল। জেস ম্যাকম্যান, যিনি একজন সফল বক্সিং প্রবর্তক ছিলেন, ১৯২৬ সালে টেক্স রিকার্ডের সাথে কাজ শুরু করেছিলেন। রিকার্ডের সহায়তায় তিনি তৃতীয় মেডিসন স্কয়ার গার্ডেনে বক্সিং এবং রেসলিংয়ের প্রচার শুরু করেছিলেন। | Capitol Wrestling Corporation Ltd. was an American professional wrestling promotion and the sanctioning body for the World Wide Wrestling Federation (WWWF) and later World Wrestling Federation (WWF). Founded by Jess McMahon and Toots Mondt in 1953, Capitol Wrestling Corporation is the precursor to today&#x27;s WWE, run by Jess&#x27; grandson, Vincent Kennedy McMahon.
-
-### test_query139 · negative_test_query139_00003 · PARTIAL
-
-Windows 186992 / 782116 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 11798 passage 6
-
-Capitol Wrestling founded by same pair in 1952
-
-Evaluation | Training
----|---
-১৯৫২ সালে রডরিক জেমস &quot;জেস&quot; ম্যাকম্যান এবং টুটস মোন্ট ক্যাপিটল রেসলিং কর্পোরেশন লিমিটেড (সিডাব্লিউসি) প্রতিষ্ঠা করেছিলেন, যেটি ১৯৫৩ সালে ন্যাশনাল রেসলিং এলায়েন্সে (এনডাব্লিউএ) যোগদান করেছিল। জেস ম্যাকম্যান, যিনি একজন সফল বক্সিং প্রবর্তক ছিলেন, ১৯২৬ সালে টেক্স রিকার্ডের সাথে কাজ শুরু করেছিলেন। রিকার্ডের সহায়তায় তিনি তৃতীয় মেডিসন স্কয়ার গার্ডেনে বক্সিং এবং রেসলিংয়ের প্রচার শুরু করেছিলেন। | The history of WWE dates back to the early 1950s when it was founded by Jess McMahon and Toots Mondt in 1952 as Capitol Wrestling Corporation (CWC). It underwent numerous name changes throughout the years, from World Wide Wrestling Federation (WWWF) to World Wrestling Federation (WWF) to World Wrestling Entertainment (WWE) in 2002.
-
-### test_query139 · negative_test_query139_00007 · PARTIAL
-
-Windows 187000 / 1526772 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 9909 passage 9
-
-WrestleMania success and same three celebrity guests
-
-Evaluation | Training
----|---
-াফল্য অর্জন করেছিল এবং পেশাদার কুস্তির সুপার বোল হিসাবে পরিচিতি লাভ করেছিল (যা এখনও রয়েছে)। উত্তর আমেরিকায় রেসলিং সুপারকার্ডের ধারণাটি নতুন কিছু ছিল না; এনডাব্লিউএ কয়েক বছর পূর্বে স্টারকেড শুরু করেছিল। ম্যাকম্যান রেসলম্যানিয়াকে অন্যান্য সুপারকার্ড থেকে আলাদা করার জন্য তিনি যারা কখনো কুস্তি দেখেননি তাদের জন্য সহজলভ্য করেছিলেন। তিনি মি. টি, মুহাম্মদ আলী এবং সিন্ডি লপারের মতো সেলিব্রিটিদের অনুষ্ঠানে অংশ | The widespread success of WrestleMania helped transform professional wrestling. The annual event has facilitated the rise to stardom of several top WWE wrestlers. Celebrities such as Aretha Franklin, Cyndi Lauper, Muhammad Ali, Mr. T, Mike Tyson, Donald Trump, Floyd Mayweather Jr., Snoop Dogg, Ronda Rousey, Rob Gronkowski, Shaquille O&#x27;Neal, and Bad Bunny, among many others, have made special appearances within the events, with some participating in matches. Rousey herself later became a full-time professional wrestler and was one of three women to compete in the first women&#x27;s match to headline a WrestleMania in 2019.
-
-### test_query139 · negative_test_query139_00007 · PARTIAL
-
-Windows 187001 / 1541526 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 12108 passage 4
-
-Cyndi Lauper, MTV and Rock &#x27;n&#x27; Wrestling Connection
-
-Evaluation | Training
----|---
-টি, মুহাম্মদ আলী এবং সিন্ডি লপারের মতো সেলিব্রিটিদের অনুষ্ঠানে অংশ নেওয়ার জন্য আমন্ত্রণ জানিয়েছিলেন, পাশাপাশি সম্প্রচারের জন্য এমটিভির সাথে একটি চুক্তি স্বাক্ষর করেছিলেন। জনপ্রিয় সংস্কৃতি এবং পেশাদার কুস্তির ক্রস-প্রচারের কারণে এই সংস্থার অনুষ্ঠান এবং জনপ্রিয়তা রক &#x27;এন&#x27; রেসলিং কালনেকশন শব্দটিকে জনপ্রিয় করে তুলেছিল। | The following year, music artist Cyndi Lauper began a verbal feud with her manager &quot;Captain&quot; Lou Albano; this brought professional wrestling into mainstream culture in a storyline that became known as the &quot;Rock &#x27;n&#x27; Wrestling Connection&quot;. When it was finally time for Lauper and Albano to settle their differences in the ring, a match-up was scheduled with Albano&#x27;s represented wrestler Moolah against the challenge of Lauper&#x27;s protégé, Wendi Richter. Moolah lost the title at The Brawl to End It All, broadcast live on MTV. Richter then lost the title to Leilani Kai the following year, but won it back at WrestleMania I on March 31, 1985.
-
-### test_query14 · negative_test_query14_00002 · PARTIAL
-
-Windows 185432 / 425945 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 726 passage 7
-
-Divine authorization above earthly authority and popular will
-
-Evaluation | Training
----|---
-জনগণের কাছ থেকে শাসকের কাছে (সার্বভৌম হিসাবেও পরিচিত) সার্বভৌমত্ব স্থানান্তরের ধারণা বোদিন প্রত্যাখ্যান করেছিলেন; প্রাকৃতিক নিয়ম এবং ঐশ্বরিক আইন সার্বভৌম শাসন করার অধিকার প্রদান করে। এবং সার্বভৌম ব্যক্তি ঐশ্বরিক আইন বা প্রাকৃতিক নিয়মের ঊর্ধ্বে নন, বরং তিনি কেবল মানবসৃষ্ট আইনের উর্ধ্বে। তিনি ঐশ্বরিক আইন থেকে উদ্ভূত কিছু মৌলিক নিয়ম, প্রাকৃতিক নিয়ম, যুক্তি, সকল দেশের জন্য প্রযোজ্য সাধারণ আইন এবং সার্বভৌম ও | The divine right of kings, divine right, or God&#x27;s mandate is a political and religious doctrine of royal and political legitimacy. It asserts that a monarch is subject to no earthly authority, deriving the right to rule directly from the will of God. The king is thus not subject to the will of his people, the aristocracy, or any other estate of the realm. It implies that only God can judge an unjust king and that any attempt to depose, dethrone or restrict his powers runs contrary to the will of God and may constitute a sacrilegious act. It is often expressed in the phrase ``by the Grace of God &#x27;&#x27;, attached to the titles of a reigning monarch.
-
-### test_query14 · negative_test_query14_00004 · PARTIAL
-
-Windows 185437 / 817144 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 2415 passage 9
-
-Absolute sovereign avoids conflict through social contract
-
-Evaluation | Training
----|---
-লেভিয়াথানে থমাস হোবস বোদিনের মতই সার্বভৌমত্বের একটি ধারণায় পৌঁছান, যেটি অন্য কারণে &quot;পিস অব ওয়েস্টফেলিয়া&quot;য় আইনি কাঠামো লাভ করে। তিনি প্রথমবারের মত সামাজিক চুক্তির একটি আধুনিক সংস্করণ তৈরি করেন, এবং যুক্তি দেখান যে মানুষের মধ্যে পারস্পারিক সহযোগিতা ছাড়া জীবনের কদর্য, পাশবিক ও ইতর গুণগুলোকে কাটিয়ে উঠতে মানূষের অবশ্যই একটি রাষ্ট্রীয় কাঠামোর আসতে হবে এবং একটি সার্বভৌম শক্তির কাছে নিজেকে সমর্পণ করতে হবে যা | Leviathan or The Matter, Forme and Power of a Common - Wealth Ecclesiasticall and Civil -- commonly referred to as Leviathan -- is a book written by Thomas Hobbes (1588 -- 1679) and published in 1651 (revised Latin edition 1668). Its name derives from the biblical Leviathan. The work concerns the structure of society and legitimate government, and is regarded as one of the earliest and most influential examples of social contract theory. Leviathan ranks as a classic western work on statecraft comparable to Machiavelli&#x27;s The Prince. Written during the English Civil War (1642 -- 1651), Leviathan argues for a social contract and rule by an absolute sovereign. Hobbes wrote that civil war and the brute situation of a state of nature (``the war of all against all &#x27;&#x27;) could only be avoided by strong, undivided government.
-
-### test_query14 · negative_test_query14_00004 · PARTIAL
-
-Windows 185437 / 758278 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 8504 passage 3
-
-Leviathan prescribes social contract and strong sovereign
-
-Evaluation | Training
----|---
-লেভিয়াথানে থমাস হোবস বোদিনের মতই সার্বভৌমত্বের একটি ধারণায় পৌঁছান, যেটি অন্য কারণে &quot;পিস অব ওয়েস্টফেলিয়া&quot;য় আইনি কাঠামো লাভ করে। তিনি প্রথমবারের মত সামাজিক চুক্তির একটি আধুনিক সংস্করণ তৈরি করেন, এবং যুক্তি দেখান যে মানুষের মধ্যে পারস্পারিক সহযোগিতা ছাড়া জীবনের কদর্য, পাশবিক ও ইতর গুণগুলোকে কাটিয়ে উঠতে মানূষের অবশ্যই একটি রাষ্ট্রীয় কাঠামোর আসতে হবে এবং একটি সার্বভৌম শক্তির কাছে নিজেকে সমর্পণ করতে হবে যা | Leviathan or The Matter, Forme and Power of a Common Wealth Ecclesiasticall and Civil—commonly referred to as Leviathan—is a book written by Thomas Hobbes (1588–1679) and published in 1651 (revised Latin edition 1668). Its name derives from the biblical Leviathan. The work concerns the structure of society and legitimate government, and is regarded as one of the earliest and most influential examples of social contract theory. &quot;Leviathan&quot; ranks as a classic western work on statecraft comparable to Machiavelli&#x27;s &quot;The Prince&quot;. Written during the English Civil War (1642–1651), &quot;Leviathan&quot; argues for a social contract and rule by an absolute sovereign. Hobbes wrote that civil war and the brute situation of a state of nature (&quot;the war of all against all&quot;) could only be avoided by strong, undivided government.
-
-### test_query14 · negative_test_query14_00004 · PARTIAL
-
-Windows 185437 / 732642 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 5195 passage 0
-
-Hobbes&#x27;s Leviathan develops modern social contract theory
-
-Evaluation | Training
----|---
-লেভিয়াথানে থমাস হোবস বোদিনের মতই সার্বভৌমত্বের একটি ধারণায় পৌঁছান, যেটি অন্য কারণে &quot;পিস অব ওয়েস্টফেলিয়া&quot;য় আইনি কাঠামো লাভ করে। তিনি প্রথমবারের মত সামাজিক চুক্তির একটি আধুনিক সংস্করণ তৈরি করেন, এবং যুক্তি দেখান যে মানুষের মধ্যে পারস্পারিক সহযোগিতা ছাড়া জীবনের কদর্য, পাশবিক ও ইতর গুণগুলোকে কাটিয়ে উঠতে মানূষের অবশ্যই একটি রাষ্ট্রীয় কাঠামোর আসতে হবে এবং একটি সার্বভৌম শক্তির কাছে নিজেকে সমর্পণ করতে হবে যা | Thomas Hobbes ( ; 5 April 1588 – 4 December 1679), in some older texts Thomas Hobbes of Malmesbury, was an English philosopher who is considered one of the founders of modern political philosophy. Hobbes is best known for his 1651 book &quot;Leviathan&quot;, which established the social contract theory that has served as the foundation for most later Western political philosophy. In addition to political philosophy, Hobbes also contributed to a diverse array of other fields, including history, jurisprudence, geometry, the physics of gases, theology, ethics, and general philosophy.
-
-### test_query14 · negative_test_query14_00004 · PARTIAL
-
-Windows 185437 / 1043806 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 7490 passage 15
-
-Hobbes argues submission to state ends natural warfare
-
-Evaluation | Training
----|---
-লেভিয়াথানে থমাস হোবস বোদিনের মতই সার্বভৌমত্বের একটি ধারণায় পৌঁছান, যেটি অন্য কারণে &quot;পিস অব ওয়েস্টফেলিয়া&quot;য় আইনি কাঠামো লাভ করে। তিনি প্রথমবারের মত সামাজিক চুক্তির একটি আধুনিক সংস্করণ তৈরি করেন, এবং যুক্তি দেখান যে মানুষের মধ্যে পারস্পারিক সহযোগিতা ছাড়া জীবনের কদর্য, পাশবিক ও ইতর গুণগুলোকে কাটিয়ে উঠতে মানূষের অবশ্যই একটি রাষ্ট্রীয় কাঠামোর আসতে হবে এবং একটি সার্বভৌম শক্তির কাছে নিজেকে সমর্পণ করতে হবে যা | Noticias de Cataluña y España Ha nacido el Leviatán español En 1651, el filósofo inglés Thomas Hobbes recurrió al monstruo bíblico Leviatán para definir el poder del Estado al que los hombres deben someterse para poder huir de la guerra perpetua y la falta de moral intrínsecas a la naturaleza humana. Desde entonces, se utiliza la figura del Leviatán cuando los Estados se exceden y rompen el contrato social. Esta semana, el Tribunal Constitucional se ha convertido en un Leviatán español. Declaró constitucional una norma que le atribuye poderes sin límites ni controles. Los jueces se colocan por encima de todo el ordenamiento jurídico y pueden apartar a cualquier funcionario o cargo electo de sus funciones. Su decisión no se puede recurrir a ningún otro tribunal ni instancia internacional. Y déjenme hacer una caricatura para entender la dimensión de esta norma antidemocrática: si mañana cambian las mayorías y el Congreso aprueba una ley que deroga las nuevas atribuciones del TC, los jueces podrían apartar a los diputados de sus funciones por el hecho de ir en
-
-### test_query14 · negative_test_query14_00007 · PARTIAL
-
-Windows 185441 / 1269816 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 753 passage 1
-
-People surrender their rights for sovereign protection
-
-Evaluation | Training
----|---
-তাদের নিরাপত্তা নিশ্চিত করার জন্য জনগণ শাসককে সার্বভৌমত্ব দেয় হোবস এই অনুমান থেকে এই সিদ্ধান্তে আসেন যে শাসক কখনো ব্যর্থ হলে নিজেদের রক্ষা করার ক্ষমতা নতুন একটি সামাজিক চুক্তি করার মাধ্যমে ফিরে পায়। | Une fondation de l&#x27;Etat basée sur une convention Définitions : que crée ce contrat ? Les caractéristiques de la souveraineté dans la République La concentration des pouvoirs et sa légitimation La condition de sujet Extraits du commentaire de texte [...] Il n&#x27;invente pas la souveraineté (Bodin) mais première idée de l&#x27;Etat fondé sur un mécanisme politique rationnel. L&#x27;idée est que chaque homme dans le cadre d&#x27;un contrat confie sa force, son droit illimité à une autorité supérieure, comme s&#x27;il disait aux autres hommes : j&#x27;autorise cet homme ou cette assemblée, et je lui abandonne mon droit de me gouverner moi-même, à cette condition que tu lui abandonnes ton droit et que tu autorises toutes ses actions de la même manière Cet homme ou cette assemblée, c&#x27;est le souverain qui assurera sa sécurité en échange de son droit naturel - Contrat entre personnes qui remettent à un tiers non-contractant leurs responsabilités et leur droit naturel (puissance, intelligence, capacité de nuire, force ) de telle façon que ce tiers détenant exclusivement toute la force
-
-### test_query141 · negative_test_query141_00002 · PARTIAL
-
-Windows 187016 / 1615610 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 24240 passage 14
-
-Vientiane is Laos&#x27;s largest city and capital
-
-Evaluation | Training
----|---
-লাওসের জনসংখ্যা ২০১৬ সালে ৬.৮ মিলিয়ন মার্কিন ডলারে আনুমানিকভাবে ছড়িয়ে পড়ে। অধিকাংশ লোক মেকং নদী এবং এর উপনদীগুলির উপত্যকায় বাস করে। ভিয়েতীয়ান প্রিফেকচার, রাজধানী এবং বৃহত্তম শহর, ২০০৮ সালে প্রায় ৭,৪০,০১০ বাসিন্দা ছিল। দেশের জনসংখ্যার ঘনত্ব ছিল বর্গ কিমিতে ২৭ জন। | Vientiane ( , ; , Viangchan, ) is the capital and largest city of Laos. Comprising the five urban districts of Vientiane Prefecture, the city is located on the banks of the Mekong, right at the border with Thailand. Vientiane was the administrative capital during French rule and, due to economic growth in recent times, is now the economic center of Laos. The city had a population of 1,001,477 as of the 2023 Census.
-
-### test_query141 · negative_test_query141_00005 · PARTIAL
-
-Windows 187019 / 1553867 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 13955 passage 1
-
-Lao Loum lowland category comprises sixty-eight percent
-
-Evaluation | Training
----|---
-জাতিগত উৎস অনুযায়ী, জনসংখ্যার জনসংখ্যার মাপকাঠিটি অনিশ্চিত কারণ সরকার মানুষকে তিনটি গোষ্ঠীতে ভাগ করে দেয়, যেখানে তারা বসবাস করে। নিম্নভূমি লাও (লাও লাওম) এর পরিমাণ ৬৮%, উপকূলীয় লাও (লাও থুং) ২২% এবং পর্বতারোহা লাও (হং ও ইয়াও সহ লাও সাউং) ৯%। | The Lao Loum (; , , ) is an official Lao People&#x27;s Democratic Republic designation for lowland dwelling Tai peoples, including the majority Lao people. The Lao Loum, literally meaning &#x27;lowland Lao&#x27;, are the inhabitants of the river valleys and lowlands along the Mekong River and make up over 68% of the population of Laos, of whom half are of the Lao ethnic group. Other members categorised as Lao Loum are the other large Tai groups, such as the Phuan and Phu Thai and other closely related members of Tai ethnic groups.
-
-### test_query141 · negative_test_query141_00006 · PARTIAL
-
-Windows 187020 / 1553867 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 13955 passage 1
-
-Lao Loum includes dominant Lao ethnic group
-
-Evaluation | Training
----|---
-জাতিগত লাও, প্রধান নিম্নভূমি বাসিন্দা এবং রাজনৈতিক এবং সাংস্কৃতিকভাবে প্রভাবশালী গোষ্ঠী, লাও লাওম এবং ৬০% মোট জনসংখ্যার প্রায়শই বড়। লাও তাইওয়ের একটি শাখা যা প্রথম সহস্রাব্দে চীন থেকে দক্ষিণ দিকে স্থানান্তরিত হয়। উত্তরে, মিয়াও-ইয়াও, অস্টো-এশিয়াটিক, তিব্বো-বর্মণ হং, ইয়াও, আখা এবং লাহু পর্বতমালার পর্বতমালা রয়েছে। ১৯ শতকের অঞ্চলের মধ্যে একত্রে, তারা লাও সুং বা হাইল্যান্ড লাও নামে পরিচিত। | The Lao Loum (; , , ) is an official Lao People&#x27;s Democratic Republic designation for lowland dwelling Tai peoples, including the majority Lao people. The Lao Loum, literally meaning &#x27;lowland Lao&#x27;, are the inhabitants of the river valleys and lowlands along the Mekong River and make up over 68% of the population of Laos, of whom half are of the Lao ethnic group. Other members categorised as Lao Loum are the other large Tai groups, such as the Phuan and Phu Thai and other closely related members of Tai ethnic groups.
-
-### test_query144 · negative_test_query144_00000 · PARTIAL
-
-Windows 187040 / 946000 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 1393 passage 3
-
-Rupatadine second generation antihistamine and PAF antagonist
-
-Evaluation | Training
----|---
-রুপাটাডিন () হচ্ছে একটি দ্বিতীয় প্রজন্মের এন্টিহিস্টামিন ও প্লেটলেট-এক্টিভেটিং ফ্যাক্টর (PAF) অ্যান্টাগনিস্ট যা অ্যালার্জির চিকিৎসায় ব্যবহার করা হয়। এটি আবিষ্কার ও উদ্ভাবন করে J. Uriach y Cia, S. A. এটি বাজারে রুপা, রুপাট্রল, রুপামিন, রুপিন, প্রভৃতি নামে পাওয়া যায়। এর অন্যতম সুবিধা হলো এটি খেলে প্রথম প্রজন্মের এন্টিহিস্টামিনের মত ঝিমুনি করে না। | 2017年11月、抗アレルギー薬のルパフィンⓇ錠（一般名：ルパタジンフマル酸塩）が発売されました。抗ヒスタミン作用と抗PAF（platelet activating factor：血小板活性化因子）作用を持つ第二世代の抗ヒスタミン薬です。 抗ヒスタミン薬は、くしゃみや鼻水には有効ですが、鼻閉にはあまり効果がありません。PAFは、血管拡張や血管透過性の亢進、知覚神経刺激、白血球の活性化などを誘導するケミカルメディエーターで、鼻粘膜に対しては鼻閉を引き起こします。ヒスタミンとPAFに拮抗することで、くしゃみ・鼻水、鼻閉などの鼻炎症状や皮膚疾患への効果が期待されています。ルパタジンの抗PAF作用は、メディエーター遊離抑制作用ではなく、PAF受容体拮抗作用によります。
-
-### test_query144 · negative_test_query144_00001 · PARTIAL
-
-Windows 187041 / 1113794 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 2381 passage 10
-
-Rupatadine oral dose age groups and indications align
-
-Evaluation | Training
----|---
-রুপাটাডিন ফিউমারেট অ্যালার্জিক রাইনাইটিস (সর্দি) ও ক্রনিক আর্টকেরিয়ার চিকিৎসায় ব্যবহারের জন্য অনুমতি প্রাপ্ত। এটি ১২ বছরের বেশি বয়সী শিশু ও প্রাপ্ত বয়স্কদের ক্ষেত্রে ব্যবহার করা হয়। এর নির্ধারিত ডোজ হচ্ছে দৈনিক ১০ মি.গ্রা. ট্যাবলেট মুখে খেতে হবে। | します。 &#124;商品名&#124;&#124;ルパフィンⓇ錠&#124; &#124;一般名&#124;&#124;ルパタジンフマル酸塩&#124; &#124;会社&#124;&#124;販売／田辺三菱製薬（株）、製造販売元／帝國製薬（株）&#124; &#124;用法・用量&#124;&#124;通常、12歳以上の小児及び成人にはルパタジンとして1回10mgを1日1回経口投与する。なお、症状に応じて、ルパタジンとして1回20mgに増量できる。（食事による影響は受けない）&#124; &#124;適応&#124;&#124;アレルギー性鼻炎、蕁麻疹、皮膚疾患（湿疹・皮膚炎、皮膚そう痒症）に伴うそう痒&#124; &#124;重要な基本的注意&#124;&#124;自動車の運転等危険を伴う機械の操作に従事させないよう十分注意すること&#124; &#124;小児への投与&#124;&#124;12歳未満の小児等に対する安全性は確立していない&#124; &#124;副作用&#124;&#124;眠気 、口渇 、倦怠感 、ALT（GPT）上昇 、AST（GOT）上昇 、尿糖 、尿蛋白等&#124;
-
-### test_query144 · negative_test_query144_00002 · DIFFERENT
-
-Windows 187042 / 1148602 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 5908 passage 13
-
-Alfuzosin side effects describe a different drug
-
-Evaluation | Training
----|---
-এর প্রধান পার্শ্বপ্রতিক্রিয়াসমুহ হচ্ছে তন্দ্রাচ্ছন্নতা, মাথাব্যথা, ক্লান্তি,অসুস্থতা বোধ, বমি বমি লাগা, এছাড়াও ক্ষুধা বেড়ে যাওয়া, জয়েন্ট ও মাংসপেশিতে ব্যথা হতে পারে। | somnolence, mais il peut causer d’autres effets secondaires. Effets secondaires plus fréquents Les effets secondaires les plus courants qui peuvent survenir avec l’alfuzosine comprennent: - vertiges - mal de tête - fatigue
-
-### test_query144 · negative_test_query144_00003 · PARTIAL
-
-Windows 187043 / 946000 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 1393 passage 3
-
-Rupatadine second-generation antihistamine and PAF receptor blocker
-
-Evaluation | Training
----|---
-রুপাটাডিন একটি দ্বিতীয় প্রজন্মের দীর্ঘক্ষণ ক্রিয়াশীল হিস্টামিন অ্যান্টাগনিস্ট যা নির্দিষ্টভাবে প্রান্তীয় H1 রিসেপ্টরকে বন্ধ করে। এছাড়া এটি প্লেটলেট এক্টিভেটিং ফ্যাক্টরের রিসেপ্টরের বিরুদ্ধেও কাজ করতে পারে। | 2017年11月、抗アレルギー薬のルパフィンⓇ錠（一般名：ルパタジンフマル酸塩）が発売されました。抗ヒスタミン作用と抗PAF（platelet activating factor：血小板活性化因子）作用を持つ第二世代の抗ヒスタミン薬です。 抗ヒスタミン薬は、くしゃみや鼻水には有効ですが、鼻閉にはあまり効果がありません。PAFは、血管拡張や血管透過性の亢進、知覚神経刺激、白血球の活性化などを誘導するケミカルメディエーターで、鼻粘膜に対しては鼻閉を引き起こします。ヒスタミンとPAFに拮抗することで、くしゃみ・鼻水、鼻閉などの鼻炎症状や皮膚疾患への効果が期待されています。ルパタジンの抗PAF作用は、メディエーター遊離抑制作用ではなく、PAF受容体拮抗作用によります。
-
-### test_query144 · negative_test_query144_00004 · PARTIAL
-
-Windows 187044 / 946001 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 1393 passage 3
-
-Desloratadine active metabolite and fast onset
-
-Evaluation | Training
----|---
-রুপাটাডিনের কতিপয় সক্রিয় মেটাবোলাইট রয়েছে যেমন ডেসলোরাটাডিন, ৩- হাইড্রক্সিডেসলোরাটাডিন, ৫-হাইড্রক্সিডেসলোরাটাডিন, ৬-হাইড্রক্সিডেসলোরাটাডিন। বিভিন্ন গবেষণায় দেখা গেছে এই ওষুধ খুব দ্রুত কাজ করতে সক্ষম এবং দীর্ঘদিন ব্যবহারেও নিরাপদ। | 疾患への効果が期待されています。ルパタジンの抗PAF作用は、メディエーター遊離抑制作用ではなく、PAF受容体拮抗作用によります。 ルパタジンは、tmaxが約1時間と比較的速効性で、活性代謝物であるデスロラタジンはt1/2が約20時間と作用が持続します。デスロラタジンは、デザレックスⓇ錠（一般名：デスロラタジン）やクラリチンⓇ錠（一般名：ロラタジン）の主要活性代謝物と同じ成分です。
-
-### test_query145 · negative_test_query145_00001 · PARTIAL
-
-Windows 187049 / 550291 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13491 passage 2
-
-Thuban became pole star and magnitude approximately 3.7
-
-Evaluation | Training
----|---
-বিষুব (পাশাপাশি নক্ষত্রের সঠিক গতির) অগ্রগতির কারণে, উত্তর নক্ষত্রের ভূমিকা অতীতে (এবং দূরবর্তী ভবিষ্যতে) এক নক্ষত্র থেকে অন্য তারকায় চলে গেছে (এবং পাস হবে)। ৩০০০ খ্রিস্টপূর্বাব্দে, ড্র্যাকো নক্ষত্রমণ্ডলের অস্পষ্ট নক্ষত্র থুবান ছিল উত্তর নক্ষত্র, যা আকাশের মেরু থেকে ০.১° দূরত্বের মধ্যে সারিবদ্ধ ছিল, যা যে কোনো দৃশ্যমান মেরু নক্ষত্রের সবচেয়ে কাছের। যাইহোক, ৩.৬৭ মাত্রায় (চতুর্থ মাত্রা) এটি পোলারিসের মতো মাত্র | Draco is a constellation in the far northern sky. Its name is Latin for dragon. It was one of the 48 constellations listed by the 2nd century astronomer Ptolemy, and remains one of the 88 modern constellations today. The north pole of the ecliptic is in Draco. Draco is circumpolar (that is, never setting), and can be seen all year from northern latitudes. Notable features Stars Thuban (α Draconis) was the northern pole star from 3942 BC, when it moved farther north than Theta Boötis, until 1793 BC. The Egyptian Pyramids were designed to have one side facing north, with an entrance passage geometrically aligned so that Thuban would be visible at night. Due to the effects of precession, it will again be the pole star around the year AD 21000. It is a blue-white giant star of magnitude 3.7, 309 light-years from Earth. The traditional name of Alpha Draconis, Thuban, means &quot;head of the serpent&quot;. There are two other stars above magnitude 3 in Draco. The brighter of the two—and the brightest star in Draco—is Gamma Dra
-
-### test_query145 · negative_test_query145_00001 · PARTIAL
-
-Windows 187049 / 560805 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14184 passage 10
-
-Precession changes role of current pole star Polaris
-
-Evaluation | Training
----|---
-বিষুব (পাশাপাশি নক্ষত্রের সঠিক গতির) অগ্রগতির কারণে, উত্তর নক্ষত্রের ভূমিকা অতীতে (এবং দূরবর্তী ভবিষ্যতে) এক নক্ষত্র থেকে অন্য তারকায় চলে গেছে (এবং পাস হবে)। ৩০০০ খ্রিস্টপূর্বাব্দে, ড্র্যাকো নক্ষত্রমণ্ডলের অস্পষ্ট নক্ষত্র থুবান ছিল উত্তর নক্ষত্র, যা আকাশের মেরু থেকে ০.১° দূরত্বের মধ্যে সারিবদ্ধ ছিল, যা যে কোনো দৃশ্যমান মেরু নক্ষত্রের সবচেয়ে কাছের। যাইহোক, ৩.৬৭ মাত্রায় (চতুর্থ মাত্রা) এটি পোলারিসের মতো মাত্র | multitude of concentric arcs (portions of perfect circles) from which the exact center can be readily derived, and which corresponds to the Celestial pole, which lies directly above the position of the true pole (North or South) on the horizon. A published [http://astro.wsu.edu/worthey/astro/html/im-sky/south-pole-star-trails.jpg photograph] exposed for nearly 8 hours demonstrates this effect. The Northern Celestial pole is currently (but not permanently) within a fraction of 1 degree of the bright star Polaris. The exact position of the pole changes over thousands of years due to the precession of the equinoxes. Polaris is also known as the North Star, and is generically called a pole star or lodestar. Polaris is only visible during fair weather at night to inhabitants of the Northern Hemisphere. The asterism &quot;Big Dipper&quot; may be used to find Polaris. The 2 corner stars of the &quot;pan&quot; (those opposite from the handle) point above the top of the &quot;pan&quot; to Polaris. While observers in the Northern hemisphere can use the star Polaris to determine the Northern celestial pole, the Octans
-
-### test_query147 · negative_test_query147_00000 · PARTIAL
-
-Windows 187069 / 768085 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9818 passage 5
-
-Citizenship rights obligations and statelessness definition
-
-Evaluation | Training
----|---
-নাগরিকত্ব বা নাগরিকতা হল কোনো সার্বভৌম রাষ্ট্র বা জাতির একজন আইনস্বীকৃত সদস্য হিসেবে পাওয়া কোনো ব্যক্তির পদমর্যাদা। অন্যভাবে যেকোন অঞ্চলের অধিবাসীর সে অঞ্চলে বসবাস করার স্বীকৃতি ও তা স্বরূপ যেসব সুবিধা ও দায়িত্ব বর্তায় তার সামষ্টিকরূপকে নাগরিকতা বলে। একজন ব্যক্তির একাধিক নাগরিকত্ব থাকতে পারে। যদি কোনো ব্যক্তির কোনো দেশেরই নাগরিকত্ব না থাকে তবে তাকে রাষ্ট্রহীন বলা যায়। যখন কেউ রাষ্ট্রের সীমানায় | Nationality law (or citizenship law) is the law in each country and in each jurisdiction within each country which defines the rights and obligations of citizenship within the jurisdiction and the manner in which citizenship is acquired as well as how citizenship may be lost. A person who is not a citizen of the country is generally regarded as a foreigner, also referred to as an alien. A person who has no recognised nationality or citizenship is regarded as stateless.
-
-### test_query147 · negative_test_query147_00000 · PARTIAL
-
-Windows 187069 / 1567471 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 16097 passage 5
-
-Multiple countries can simultaneously recognize citizenship
-
-Evaluation | Training
----|---
-নাগরিকত্ব বা নাগরিকতা হল কোনো সার্বভৌম রাষ্ট্র বা জাতির একজন আইনস্বীকৃত সদস্য হিসেবে পাওয়া কোনো ব্যক্তির পদমর্যাদা। অন্যভাবে যেকোন অঞ্চলের অধিবাসীর সে অঞ্চলে বসবাস করার স্বীকৃতি ও তা স্বরূপ যেসব সুবিধা ও দায়িত্ব বর্তায় তার সামষ্টিকরূপকে নাগরিকতা বলে। একজন ব্যক্তির একাধিক নাগরিকত্ব থাকতে পারে। যদি কোনো ব্যক্তির কোনো দেশেরই নাগরিকত্ব না থাকে তবে তাকে রাষ্ট্রহীন বলা যায়। যখন কেউ রাষ্ট্রের সীমানায় | Multiple/dual citizenship (or multiple/dual nationality) is a person&#x27;s legal status in which the person is at the one time recognized by more than one country under its nationality and citizenship law as a national or citizen of that country. There is no international convention which determines the nationality or citizenship status of a person, which is consequently determined exclusively under national laws, that often conflict with each other, thus allowing for multiple citizenship situations to arise.
-
-### test_query147 · negative_test_query147_00000 · PARTIAL
-
-Windows 187069 / 748926 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 7282 passage 8
-
-Legal relationship to state confers duties and protection
-
-Evaluation | Training
----|---
-নাগরিকত্ব বা নাগরিকতা হল কোনো সার্বভৌম রাষ্ট্র বা জাতির একজন আইনস্বীকৃত সদস্য হিসেবে পাওয়া কোনো ব্যক্তির পদমর্যাদা। অন্যভাবে যেকোন অঞ্চলের অধিবাসীর সে অঞ্চলে বসবাস করার স্বীকৃতি ও তা স্বরূপ যেসব সুবিধা ও দায়িত্ব বর্তায় তার সামষ্টিকরূপকে নাগরিকতা বলে। একজন ব্যক্তির একাধিক নাগরিকত্ব থাকতে পারে। যদি কোনো ব্যক্তির কোনো দেশেরই নাগরিকত্ব না থাকে তবে তাকে রাষ্ট্রহীন বলা যায়। যখন কেউ রাষ্ট্রের সীমানায় | Nationality is a legal relationship between an individual person and a state. Nationality affords the state jurisdiction over the person and affords the person the protection of the state. What these rights and duties are vary from state to state.
+এটি গর্ভবতী মহিলাদের বা গর্ভবতী পশুদের মধ্যে পরীক্ষা করা হয়নি তাই গর্ভবতী মহিলাদের এটি গ্রহণ করা উচিত নয়; এটি বুকের দুধে কম মাত্রায় তৈরি হয়, যদিও শিশুদের মধ্যে কোন প্রতিকূল প্রভাব রিপোর্ট করা হয়নি। স্তন্যপান করানো মহিলাদের এই ওষুধটি গ্রহণ করা উচিত নয়। | t ! Bitte bewahren Sie dieses Produkt für Kinder und Haustieren unzugänglich auf. Dieses Produkt ist für Schwangere oder Menschen mit Kreislauferkrankungen nicht geeignet. Für Nähere Informationen fragen Sie Ihren Arzt oder lesen Sie die Packungsbeilage.

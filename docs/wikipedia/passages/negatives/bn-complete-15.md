@@ -2,1502 +2,1502 @@
 
 [Review summary](README.md)
 
-### test_query72 · negative_test_query72_00000 · PARTIAL
+### test_query399 · negative_test_query399_00001 · PARTIAL
 
-Windows 186179 / 598391 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16821 passage 0
+Windows 190038 / 1461305 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1268 passage 7
 
-Same islands, eastern Rodrigues and 2040 total area
+Indus treaty allocates Sutlej and three hydropower locations
 
 Evaluation | Training
 ---|---
-দেশটিতে মরিশাস নামের একটি বৃহৎ দ্বীপ (আয়তন ১৮৬৫ বর্গকিলোমিটার) আছে, যার পূর্বে রোদ্রিগেস নামের আরেকটি দ্বীপ (১০৪ বর্গকিলোমিটার), উত্তর-পূর্বে কার্গাদোস কারাজোস (সেন্ট ব্র্যান্ডন) নামের কিছু চড়া এবং ৫০০ কিলোমিটার উত্তরে আগালেগা নামের ক্ষুদ্র দ্বীপপুঞ্জ আছে। সব মিলিয়ে দেশটির আয়তন প্রায় ২০৪০ বর্গকিলোমিটার (ঢাকা নগরীর প্রায় ৭ গুণ বা কলকাতা নগরীর প্রায় ১০ গুণ)। এছাড়া দ্বীপটি ২৩ লক্ষ বর্গকিলোমিটার | Mauritius (; ), officially the Republic of Mauritius (), is an island nation in the Indian Ocean about 2000 km off the southeast coast of the African continent. The country includes the island of Mauritius, Rodrigues [560 km east], and the outer islands (Agaléga, St. Brandon and two disputed territories). The islands of Mauritius and Rodrigues (172 km southwest) form part of the Mascarene Islands, along with nearby Réunion, a French overseas department. The area of the country is 2,040 km2. The capital and largest city is Port Louis. The island of Mauritius was visited during the Middle Ages by the Arabs and then by the Portuguese, who named it Dina Arobi and Cirne, respectively. The island was uninhabited until the Dutch Republic established a colony in 1638, with the Dutch naming the island after Prince Maurice van Nassau. The Dutch colony was abandoned in 1710, and, five years later, the island became a French colony and was named Isle de France. Due to its strategic position, Mauritius was known as the &quot;star and key&quot; of the Indian Ocean. Mauritius became an important base
+সিন্ধু জল চুক্তির অধীনে, শতদ্রুর জল, ভারত ও পাকিস্তানের মধ্যে ভারতের জন্য বরাদ্দ করা হয় এবং বেশিরভাগটি ভারতের সেচ খালগুলিতে ঘুরিয়ে দেয়া হয়। শতদ্রু উপর ১০০০ মেগাওয়াট ভাকরা-নাঙ্গাল বাঁধ, ১০০০ মেগাওয়াট করচম ওয়াংতু জলবিদ্যুৎ কেন্দ্র এবং ১৫৩০ মেগাওয়াট নাথপা ঝাকরি বাঁধ সহ বেশ কয়েকটি প্রধান জলবিদ্যুৎ প্রকল্প আছে। | The waters of the Sutlej are allocated to India under the Indus Waters Treaty between India and Pakistan, and are mostly diverted to irrigation canals in India like the Sirhind Canal, Bhakra Main Line and the Rajasthan canal. The mean annual flow is 14 million acre feet (MAF) (roughly 1.727 × 1013 L) upstream of Ropar barrage, downstream of the Bhakra dam. It has several major hydroelectric points, including the 1,325 MW Bhakra Dam, the 1,000 MW Karcham Wangtoo Hydroelectric Plant, and the 1,500 MW Nathpa Jhakri Dam. The drainage basin in India includes the states and union territories of Himachal Pradesh, Punjab, Ladakh and Haryana.
 
-### test_query72 · negative_test_query72_00000 · PARTIAL
+### test_query4 · negative_test_query4_00000 · PARTIAL
 
-Windows 186179 / 1583251 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 18731 passage 11
+Windows 185301 / 560083 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14143 passage 6
 
-Rodrigues east and same outlying island names
+Paired abdominal kidneys, right lower because of liver
 
 Evaluation | Training
 ---|---
-দেশটিতে মরিশাস নামের একটি বৃহৎ দ্বীপ (আয়তন ১৮৬৫ বর্গকিলোমিটার) আছে, যার পূর্বে রোদ্রিগেস নামের আরেকটি দ্বীপ (১০৪ বর্গকিলোমিটার), উত্তর-পূর্বে কার্গাদোস কারাজোস (সেন্ট ব্র্যান্ডন) নামের কিছু চড়া এবং ৫০০ কিলোমিটার উত্তরে আগালেগা নামের ক্ষুদ্র দ্বীপপুঞ্জ আছে। সব মিলিয়ে দেশটির আয়তন প্রায় ২০৪০ বর্গকিলোমিটার (ঢাকা নগরীর প্রায় ৭ গুণ বা কলকাতা নগরীর প্রায় ১০ গুণ)। এছাড়া দ্বীপটি ২৩ লক্ষ বর্গকিলোমিটার | Rodrigues ( ; Creole: ) is a autonomous outer island of the Republic of Mauritius in the Indian Ocean, about East of Mauritius. It is part of the Mascarene Islands, which include Mauritius and Réunion. Like Agaléga, Rodrigues is a constituent island of the Republic of Mauritius, under the Constitution of Mauritius and still remains, as explicitly defined by the same Constitution, part of the Sovereignty of Mauritius, together with the following islands &quot;Agalega, Tromelin, Cargados Carajos (Saint Brandon), Chagos Archipelago (…) Diego Garcia and other islands included in the State of Mauritius&#x27;&#x27;
+মানব দেহের অভ্যন্তরভাগে উদর গহ্বরের পশ্চাৎভাগে মেরুদণ্ডের দুই পাশে দুটি বৃক্ক অবস্থিত। বৃক্কের দৈর্ঘ‍্য ৪ থেকে ৫ ইঞ্চি। আকারে অনেকটা শিমের মতো। রং খানিকটা লালচে বাদামী। প্রতিটি বৃক্ক স্বচ্ছ ও পাতলা পেরিটোনিয়াম ঝিল্লি দ্বারা আবৃত থাকে। এর ভেতর দিয়ে ইউরেটার ও রেনাল শিরা বের হয় এবং রেনাল ধমনী ও স্নায়ূ বৃক্কে প্রবেশ করে। যকৃতের অবস্থানের কারণে ডান বৃক্ক বাম বৃক্ক অপেক্ষা সামান্য নিচে থাকে। | differs among cultures. Steak and kidney pie is an example dish from traditional British cuisine. Structure Location In humans, the kidneys are located high in the abdominal cavity, one on each side of the spine, and lie in a retroperitoneal position at a slightly oblique angle. The asymmetry within the abdominal cavity, caused by the position of the liver, typically results in the right kidney being slightly lower and smaller than the left, and being placed slightly more to the middle than the left kidney. The left kidney is approximately at the vertebral level T12 to L3, and the right is slightly lower. The right kidney sits just below the diaphragm and posterior to the liver. The left sits below the diaphragm and posterior to the spleen. On top of each kidney is an adrenal gland. The upper parts of the kidneys are partially protected by the 11th and 12th ribs. Each kidney, with its adrenal gland is surrounded by two layers of fat: the perinephric fat present between renal fascia and renal capsule and paranephric fat superior to the renal fascia. Structure The kidney
 
-### test_query72 · negative_test_query72_00001 · PARTIAL
+### test_query4 · negative_test_query4_00000 · PARTIAL
 
-Windows 186181 / 767300 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9707 passage 8
+Windows 185301 / 1442862 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 52038 passage 13
 
-Mauritius Rodrigues Réunion group and Port Louis capital
+Bean shape, size, spinal positions and liver asymmetry
 
 Evaluation | Training
 ---|---
-মূল মরিশাস দ্বীপটি একটি আগ্নেয় দ্বীপ যেটি চারপাশে প্রবালপ্রাচীর দিয়ে বেষ্টিত। রাজধানী পোর্ট লুইসে একটি চমৎকার প্রাকৃতিক পোতাশ্রয় আছে যাতে মহাসমুদ্রগামী জাহাজগুলি নোঙর ফেলতে পারে। ভৌগোলিকভাবে এটি মাসাকারিন দ্বীপপুঞ্জের অন্তর্গত একটি দ্বীপ, যাতে রদ্রিগেস দ্বীপ ও ফরাসি রেউনিওঁ দ্বীপটি অন্তর্ভুক্ত। উত্তর-দক্ষিণে ৬১ কিলোমিটার দীর্ঘ এবং পূর্ব-পশ্চিমে ৪৭ কিলোমিটার প্রশস্ত এই দ্বীপটির উত্তরভাগে একটি সরু | Mauritius ( or ; French: &quot;Maurice&quot; ), officially the Republic of Mauritius (French: &quot;République de Maurice&quot; ), is an island nation in the Indian Ocean about 2000 km off the southeast coast of the African continent. The country includes the islands of Mauritius and Rodrigues, 560 km east of Mauritius, and the outer islands (Agaléga, St. Brandon and two disputed territories). The islands of Mauritius and Rodrigues form part of the Mascarene Islands, along with nearby Réunion, a French overseas department. The area of the country is 2,040 km2 . The capital and largest city is Port Louis.
+মানব দেহের অভ্যন্তরভাগে উদর গহ্বরের পশ্চাৎভাগে মেরুদণ্ডের দুই পাশে দুটি বৃক্ক অবস্থিত। বৃক্কের দৈর্ঘ‍্য ৪ থেকে ৫ ইঞ্চি। আকারে অনেকটা শিমের মতো। রং খানিকটা লালচে বাদামী। প্রতিটি বৃক্ক স্বচ্ছ ও পাতলা পেরিটোনিয়াম ঝিল্লি দ্বারা আবৃত থাকে। এর ভেতর দিয়ে ইউরেটার ও রেনাল শিরা বের হয় এবং রেনাল ধমনী ও স্নায়ূ বৃক্কে প্রবেশ করে। যকৃতের অবস্থানের কারণে ডান বৃক্ক বাম বৃক্ক অপেক্ষা সামান্য নিচে থাকে। | L’être humain possède deux reins, essentiels à sa vie. Cependant l’éventualité de n’avoir qu’un seul rein ne la compromet pas. Ils se localisent dans l’abdomen de part et d’autre de la colonne vertébrale, en position rétropéritonéale. Le rein droit supporte le poids du foie, ce qui lui confère une position légèrement plus basse que le gauche d’une demi-vertèbre. Ils occupent donc un espace compris entre la 11e et la 3e vertèbre respectivement thoracique et lombaire. Le rein ressemble à un haricot dont les dimensions sont les suivantes : – Longueur : 10 à 12 cm – Largeur : 5 à 7 cm – Epaisseur : 3 cm . Il pèse en moyenne 150 grammes, soit 300 grammes pour la paire de reins, et a une consistance ferme. Structure interne macroscopique Le rein est entouré d’une membrane de protection, appelée la capsule fibreuse, et de graisse. Il est composé de deux parties : – Un parenchyme rénal – Un sinus Le parenchyme rénal : Premièrement, le parenchyme rénal est lui-même divisé en deux zones : – La corticale, ou cortex rénal, située
 
-### test_query72 · negative_test_query72_00001 · PARTIAL
+### test_query4 · negative_test_query4_00001 · PARTIAL
 
-Windows 186182 / 598406 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16821 passage 8
+Windows 185302 / 560085 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14143 passage 7
 
-Mauritius central plateau and southwestern 828-meter mountain
+Kidney coverings, liver and spleen, sex-specific weights
 
 Evaluation | Training
 ---|---
-পূর্ব-পশ্চিমে ৪৭ কিলোমিটার প্রশস্ত এই দ্বীপটির উত্তরভাগে একটি সরু সমতল নিম্নভূমি আছে যেখানে দ্বীপের অধিবাসীদের সিংহভাগ বাস করে। দ্বীপের মধ্যভাগে একটি উঁচুভূমি ও দক্ষিণে একটি পার্বত্য অঞ্চল অবস্থিত। দ্বীপের দক্ষিণ-পশ্চিমে এর সর্বোচ্চ পর্বতটি অবস্থিত, যার নাম পিতোঁ দ্য লা প্যতিত রিভিয়ের নোয়ার (উচ্চতা ৮২৮ মিটার)। দ্বীপের মধ্যভাগে বেশকিছু হ্রদ রয়েছে, যাদের মধ্যে ভাকোয়াস হ্রদ দ্বীপটির স্বাদু পানির প্রধান | er Réunion Island. Mauritius is encircled by a broken ring of mountain ranges, varying in height from 300–800 m above sea level. The land rises from coastal plains to a central plateau where it reaches a height of 670 m; the highest peak is in the southwest, Piton de la Petite Rivière Noire at 828 m. Streams and rivers speckle the island, a lot of them are formed in the cracks created by lava flows. Territorial dispute
+বৃক্ক উদরীয় গহ্বরে পেরিটোনিয়ামের পিছনে অবস্থান করে। ডান বৃক্ক মধ্যচ্ছদার নিচেই যকৃৎ এর পিছনে এবং বাম বৃক্ক মধ্যচ্ছদার নিচে প্লীহার পিছনে থাকে।বৃক্কের উপরিভাগ ১১ তম এবং ১২ তম পর্শুকা(RIB)দ্বারা আংশিক আবৃত থাকে।এখানে অ্যাড্রেনাল গ্রন্থি রয়েছে।সমস্ত বৃক্ক পেরিরেনাল ও প্যারারেনাল ফ্যাট এবং রেনাল পর্দা (Renal Fascia) দ্বারা আবৃত। পুরুষের বৃক্কের ওজন ১৫০ - ১৭০ গ্রাম এবং স্ত্রীর ১৩০ - ১৫০ গ্রাম।সচরাচর বাম বৃক্ক ডান বৃক্ক | ed area on the concave border is the renal hilum, where the renal artery enters the kidney and the renal vein and ureter leave. The kidney is surrounded by tough fibrous tissue, the renal capsule, which is itself surrounded by perirenal fat (adipose capsule), renal fascia, and pararenal fat (paranephric body). The anterior (front) surface of these tissues is the peritoneum, while the posterior (rear) surface is the transversalis fascia. The superior pole of the right kidney is adjacent to the liver. For the left kidney, it&#x27;s next to the spleen. Both, therefore, move down upon inhalation. In adult males, the kidney weighs between 125 and 170 grams. In females the weight of the kidney is between 115 and 155 grams. A Danish study measured the median renal length to be on the left side and on the right side in adults. Median renal volumes were 146 cm3 on the left and 134 cm3 on the right. The substance, or parenchyma, of the kidney is divided into two major structures: the outer renal cortex and the inner renal medulla. Grossly, these structures take the shape of eight to 18
 
-### test_query72 · negative_test_query72_00001 · PARTIAL
+### test_query4 · negative_test_query4_00001 · PARTIAL
 
-Windows 186181 / 598391 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16821 passage 0
+Windows 185302 / 459000 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4865 passage 9
 
-Port Louis capital and Mascarene island grouping
+Adrenals near kidneys, diaphragm and shared renal fascia
 
 Evaluation | Training
 ---|---
-মূল মরিশাস দ্বীপটি একটি আগ্নেয় দ্বীপ যেটি চারপাশে প্রবালপ্রাচীর দিয়ে বেষ্টিত। রাজধানী পোর্ট লুইসে একটি চমৎকার প্রাকৃতিক পোতাশ্রয় আছে যাতে মহাসমুদ্রগামী জাহাজগুলি নোঙর ফেলতে পারে। ভৌগোলিকভাবে এটি মাসাকারিন দ্বীপপুঞ্জের অন্তর্গত একটি দ্বীপ, যাতে রদ্রিগেস দ্বীপ ও ফরাসি রেউনিওঁ দ্বীপটি অন্তর্ভুক্ত। উত্তর-দক্ষিণে ৬১ কিলোমিটার দীর্ঘ এবং পূর্ব-পশ্চিমে ৪৭ কিলোমিটার প্রশস্ত এই দ্বীপটির উত্তরভাগে একটি সরু | Mauritius (; ), officially the Republic of Mauritius (), is an island nation in the Indian Ocean about 2000 km off the southeast coast of the African continent. The country includes the island of Mauritius, Rodrigues [560 km east], and the outer islands (Agaléga, St. Brandon and two disputed territories). The islands of Mauritius and Rodrigues (172 km southwest) form part of the Mascarene Islands, along with nearby Réunion, a French overseas department. The area of the country is 2,040 km2. The capital and largest city is Port Louis. The island of Mauritius was visited during the Middle Ages by the Arabs and then by the Portuguese, who named it Dina Arobi and Cirne, respectively. The island was uninhabited until the Dutch Republic established a colony in 1638, with the Dutch naming the island after Prince Maurice van Nassau. The Dutch colony was abandoned in 1710, and, five years later, the island became a French colony and was named Isle de France. Due to its strategic position, Mauritius was known as the &quot;star and key&quot; of the Indian Ocean. Mauritius became an important base
+বৃক্ক উদরীয় গহ্বরে পেরিটোনিয়ামের পিছনে অবস্থান করে। ডান বৃক্ক মধ্যচ্ছদার নিচেই যকৃৎ এর পিছনে এবং বাম বৃক্ক মধ্যচ্ছদার নিচে প্লীহার পিছনে থাকে।বৃক্কের উপরিভাগ ১১ তম এবং ১২ তম পর্শুকা(RIB)দ্বারা আংশিক আবৃত থাকে।এখানে অ্যাড্রেনাল গ্রন্থি রয়েছে।সমস্ত বৃক্ক পেরিরেনাল ও প্যারারেনাল ফ্যাট এবং রেনাল পর্দা (Renal Fascia) দ্বারা আবৃত। পুরুষের বৃক্কের ওজন ১৫০ - ১৭০ গ্রাম এবং স্ত্রীর ১৩০ - ১৫০ গ্রাম।সচরাচর বাম বৃক্ক ডান বৃক্ক | he right adrenal gland is pyramidal in shape, whereas the left is semilunar and somewhat larger. The glands are usually about 5x3 cm in size, and their combined weight in an adult human ranges from 7 to 10 grams. The glands are yellowish in colour. The adrenal glands are surrounded by a fatty capsule and lie within the renal fascia, which also surrounds the kidneys. A weak wall of connective tissue separates the glands from the kidneys. The adrenal glands are directly below the diaphragm, and are attached to the crura of the diaphragm by the renal fascia.
 
-### test_query72 · negative_test_query72_00002 · PARTIAL
+### test_query4 · negative_test_query4_00001 · PARTIAL
 
-Windows 186186 / 1501368 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 6319 passage 5
+Windows 185302 / 1442862 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 52038 passage 13
 
-Multiethnic Mauritius includes same four descent groups
+Retroperitoneal kidneys, protective fat and approximate weight
 
 Evaluation | Training
 ---|---
-মরিশাসে সব মিলিয়ে প্রায় ১৩ লক্ষ লোকের বাস। এখানকার জনঘনত্ব (প্রতি বর্গকিলোমিটারে ১৬৩৮ জন) বিশ্বের সর্বোচ্চগুলির একটি। এখানকার জাতিগত বৈচিত্র্য উচ্চ। বর্তমানে দেশটির প্রায় দুই-তৃতীয়াংশ (৬৮%) লোক ১৯শ শতকে দক্ষিণ এশিয়া থেকে আগত আখচাষীদের বংশধর। প্রায় এক-চতুর্থাংশ (২৭%) লোক &quot;ক্রেওল&quot; নামক শ্বেতাঙ্গ, এশীয় ও আফ্রিকান কৃষ্ণাঙ্গ নরগোষ্ঠীর লোকের সংমিশ্রণে গঠিত একটি নরগোষ্ঠী। এছাড়া চীনা (৩%) ও ইউরোপীয় (২%, মূলত ফরাসি) | Mauritians (singular Mauritian; ; Creole: Morisien) are nationals or natives of the Republic of Mauritius and their descendants. Mauritius is a multi-ethnic society, with notable groups of people of South Asian (notably Indian), Sub-Saharan African (Mauritian Creoles), European (White/European Mauritians), and Chinese descent, as well those of a mixed background from any combination of the aforementioned ethnic groups.
+বৃক্ক উদরীয় গহ্বরে পেরিটোনিয়ামের পিছনে অবস্থান করে। ডান বৃক্ক মধ্যচ্ছদার নিচেই যকৃৎ এর পিছনে এবং বাম বৃক্ক মধ্যচ্ছদার নিচে প্লীহার পিছনে থাকে।বৃক্কের উপরিভাগ ১১ তম এবং ১২ তম পর্শুকা(RIB)দ্বারা আংশিক আবৃত থাকে।এখানে অ্যাড্রেনাল গ্রন্থি রয়েছে।সমস্ত বৃক্ক পেরিরেনাল ও প্যারারেনাল ফ্যাট এবং রেনাল পর্দা (Renal Fascia) দ্বারা আবৃত। পুরুষের বৃক্কের ওজন ১৫০ - ১৭০ গ্রাম এবং স্ত্রীর ১৩০ - ১৫০ গ্রাম।সচরাচর বাম বৃক্ক ডান বৃক্ক | L’être humain possède deux reins, essentiels à sa vie. Cependant l’éventualité de n’avoir qu’un seul rein ne la compromet pas. Ils se localisent dans l’abdomen de part et d’autre de la colonne vertébrale, en position rétropéritonéale. Le rein droit supporte le poids du foie, ce qui lui confère une position légèrement plus basse que le gauche d’une demi-vertèbre. Ils occupent donc un espace compris entre la 11e et la 3e vertèbre respectivement thoracique et lombaire. Le rein ressemble à un haricot dont les dimensions sont les suivantes : – Longueur : 10 à 12 cm – Largeur : 5 à 7 cm – Epaisseur : 3 cm . Il pèse en moyenne 150 grammes, soit 300 grammes pour la paire de reins, et a une consistance ferme. Structure interne macroscopique Le rein est entouré d’une membrane de protection, appelée la capsule fibreuse, et de graisse. Il est composé de deux parties : – Un parenchyme rénal – Un sinus Le parenchyme rénal : Premièrement, le parenchyme rénal est lui-même divisé en deux zones : – La corticale, ou cortex rénal, située
 
-### test_query72 · negative_test_query72_00004 · PARTIAL
+### test_query4 · negative_test_query4_00003 · PARTIAL
 
-Windows 186195 / 690313 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 192 passage 7
+Windows 185305 / 560086 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 14143 passage 7
 
-Chagos detached 1965 and deportation enables military base
+Cortex medulla, eight to eighteen lobes and columns
 
 Evaluation | Training
 ---|---
-১৯৬৫ সালে মরিশাসের স্বাধীনতালাভের কিছু আগে যুক্তরাজ্য চাগোস দ্বীপপুঞ্জকে মরিশাস উপনিবেশ থেকে বিচ্ছিন্ন করে ফেলে, সেখানকার স্থানীয় অধিবাসীদেরকে উৎপাটন করে মরিশাসে পুনর্বাসন করে এবং সেখানে (বিশেষ করে দিয়েগো গার্সিয়া দ্বীপে) একটি যৌথ ব্রিটিশ-মার্কিন ভারতীয় মহাসামুদ্রিক সামরিক ঘাঁটি স্থাপন করে। ১৯৬৮ সালের ১২ই মে তারিখে এসে মরিশাস ব্রিটিশ কমনওয়েলথের অধীনে থেকে যুক্তরাজ্য থেকে স্বাধীনতা লাভ করে। ১৯৬৮ সাল | Diego Garcia is an atoll just south of the equator in the central Indian Ocean, and the largest of 60 small islands comprising the Chagos Archipelago. It was settled by the French in the 1790s and was transferred to British rule after the Napoleonic Wars. It was one of the &quot;Dependencies&quot; of the British Colony of Mauritius until it was detached for inclusion in the newly created British Indian Ocean Territory (BIOT) in 1965. Between 1968 and 1973, the population was forcibly removed by the United Kingdom and the United States (in order to establish an American base) through intimidation of locals and denying the return of any who left the island. Many were deported to Mauritius and Seychelles, following which the United States built a large naval and military base on Diego Garcia, which has been in continuous operation ever since. s of 2015 , Diego Garcia is the only inhabited island of the BIOT; the population is composed of military personnel and supporting contractors.
+বৃক্কের গাঠনিক এবং কার্যকরী একককে নেফ্রন বলে। বৃক্কের প্যারেনকাইমা দুই ভাগে ভাগ হয়।বৃক্কীয় কর্টেক্স এবং বৃক্কীয় মেডুলা।এরা ৮ - ১৮ টি বৃক্কীয় লোবিউল এ বিভক্ত হয়।এদেরকে বৃক্কীয় পিরামিড বলে যেখানে বৃক্কীয় কর্টেক্সের চারপাশে মেডুলার কিছু অংশ বেষ্টন করে রাখে।দুটো বৃক্কীয় পিরামিডের মধ্যবর্তী অংশে বৃক্কীয় কর্টেক্সের কিছু অংশকে বৃক্কীয় কলাম বলে। | nce, or parenchyma, of the kidney is divided into two major structures: the outer renal cortex and the inner renal medulla. Grossly, these structures take the shape of eight to 18 cone-shaped renal lobes, each containing renal cortex surrounding a portion of medulla called a renal pyramid (of Malpighi). Between the renal pyramids are projections of cortex called renal columns (
 
-### test_query72 · negative_test_query72_00005 · PARTIAL
+### test_query4 · negative_test_query4_00003 · PARTIAL
 
-Windows 186198 / 598411 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16821 passage 11
+Windows 185305 / 560077 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14143 passage 3
 
-President prime minister and Assembly composition overlap
+Nephrons, lobes, pyramids and columns align
 
 Evaluation | Training
 ---|---
-মরিশাসের রাষ্ট্রপতি আইনসভা কর্তৃক ৫ বছর মেয়াদের জন্য রাষ্ট্রপ্রধান হিসেবে নির্বাচিত হন। তিনি ঐতিহ্যগতভাবে আইনসভার সংখ্যাগুরু দলের নেতাকে প্রধানমন্ত্রী হিসেবে নিয়োগ দান করেন, যিনি সরকার তথা নির্বাহী বিভাগের প্রধান। আইনসভা বা জাতীয় সংসদটি সরাসরি নির্বাচিত ৬২ জন সদস্য নিয়ে গঠিত। এছাড়া সর্বোচ্চ আদালত সুপ্রিম কোর্ট বিভিন্ন নৃগোষ্ঠীর প্রতিনিধি হিসেবে আরও ৪ জন সংসদ সদস্যকে নিয়োগদান করেন। জাতীয় সংসদের | period of time that a truth commission has ever covered. Published 25 November 2011, the report outlined over 300 recommendations detailing ways to bring those affected by slavery and indentured labour out of poverty. Politics The politics of Mauritius take place in a framework of a parliamentary representative democratic republic, in which the President is the head of state and the Prime Minister is the head of government who is assisted by a Council of Ministers. Mauritius has a multi-party system. Executive power is exercised by the Government. Legislative power is vested in both the Government and the National Assembly. The absolute power is split between two positions: the President and the Prime Minister. Parliament The National Assembly is Mauritius&#x27;s unicameral parliament, which was called the Legislative Assembly until 1992, when the country became a republic. It consists of 70 members, 62 elected for four-year terms in multi-member constituencies and eight additional members, known as &quot;best losers&quot;, appointed by the Supreme Court to ensure that ethnic and religious
+বৃক্কের গাঠনিক এবং কার্যকরী একককে নেফ্রন বলে। বৃক্কের প্যারেনকাইমা দুই ভাগে ভাগ হয়।বৃক্কীয় কর্টেক্স এবং বৃক্কীয় মেডুলা।এরা ৮ - ১৮ টি বৃক্কীয় লোবিউল এ বিভক্ত হয়।এদেরকে বৃক্কীয় পিরামিড বলে যেখানে বৃক্কীয় কর্টেক্সের চারপাশে মেডুলার কিছু অংশ বেষ্টন করে রাখে।দুটো বৃক্কীয় পিরামিডের মধ্যবর্তী অংশে বৃক্কীয় কর্টেক্সের কিছু অংশকে বৃক্কীয় কলাম বলে। | , these structures take the shape of eight to 18 cone-shaped renal lobes, each containing renal cortex surrounding a portion of medulla called a renal pyramid (of Malpighi). Between the renal pyramids are projections of cortex called renal columns (or Bertin columns). Nephrons, the urine-producing functional structures of the kidney, span the cortex and medulla. The initial filtering portion of a nephron is the renal corpuscle which is located in the cortex. This is followed by a renal tubule that passes from the cortex deep into the medullary pyramids. Part of the renal cortex, a medullary ray is a collection of renal tubules that drain into a single collecting duct. The tip, or papilla, of each pyramid empties urine into a minor calyx; minor calyces empty into major calyces, and major calyces empty into the renal pelvis. This becomes the ureter. At the hilum, the ureter and renal vein exit the kidney and the renal artery enters. Hilar fat and lymphatic tissue with lymph nodes surrounds these structures. The hilar fat is contiguous with a fat-filled cavity called the renal sinus.
 
-### test_query72 · negative_test_query72_00005 · PARTIAL
+### test_query4 · negative_test_query4_00003 · PARTIAL
 
-Windows 186198 / 598412 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16821 passage 11
+Windows 185305 / 1442863 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 52038 passage 13
 
-Parliamentary five-year presidency and ethnic representation appointments
+Renal parenchyma comprises cortex and pyramidal medulla
 
 Evaluation | Training
 ---|---
-মরিশাসের রাষ্ট্রপতি আইনসভা কর্তৃক ৫ বছর মেয়াদের জন্য রাষ্ট্রপ্রধান হিসেবে নির্বাচিত হন। তিনি ঐতিহ্যগতভাবে আইনসভার সংখ্যাগুরু দলের নেতাকে প্রধানমন্ত্রী হিসেবে নিয়োগ দান করেন, যিনি সরকার তথা নির্বাহী বিভাগের প্রধান। আইনসভা বা জাতীয় সংসদটি সরাসরি নির্বাচিত ৬২ জন সদস্য নিয়ে গঠিত। এছাড়া সর্বোচ্চ আদালত সুপ্রিম কোর্ট বিভিন্ন নৃগোষ্ঠীর প্রতিনিধি হিসেবে আরও ৪ জন সংসদ সদস্যকে নিয়োগদান করেন। জাতীয় সংসদের | elected for four-year terms in multi-member constituencies and eight additional members, known as &quot;best losers&quot;, appointed by the Supreme Court to ensure that ethnic and religious minorities are equitably represented. The president is elected for a five-year term by the parliament. The island of Mauritius is divided into 20 constituencies that return three members each, while Rodrigues is a single constituency that returns two members. After a general election, the Electoral Supervisory Commission may nominate up to a maximum of eight additional members with a view to correct any imbalance in community representation in Parliament. This system of nominating
+বৃক্কের গাঠনিক এবং কার্যকরী একককে নেফ্রন বলে। বৃক্কের প্যারেনকাইমা দুই ভাগে ভাগ হয়।বৃক্কীয় কর্টেক্স এবং বৃক্কীয় মেডুলা।এরা ৮ - ১৮ টি বৃক্কীয় লোবিউল এ বিভক্ত হয়।এদেরকে বৃক্কীয় পিরামিড বলে যেখানে বৃক্কীয় কর্টেক্সের চারপাশে মেডুলার কিছু অংশ বেষ্টন করে রাখে।দুটো বৃক্কীয় পিরামিডের মধ্যবর্তী অংশে বৃক্কীয় কর্টেক্সের কিছু অংশকে বৃক্কীয় কলাম বলে। | – Un parenchyme rénal – Un sinus Le parenchyme rénal : Premièrement, le parenchyme rénal est lui-même divisé en deux zones : – La corticale, ou cortex rénal, située directement sous la capsule fibreuse entourant le parenchyme. – La médullaire constituée des pyramides de Malpighi et des pyramides de Ferrein.
 
-### test_query720 · negative_test_query720_00000 · PARTIAL
+### test_query4 · negative_test_query4_00004 · PARTIAL
 
-Windows 193995 / 723649 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 4087 passage 5
+Windows 185306 / 560078 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 14143 passage 3
 
-Entertainment holds attention, gives pleasure and includes same arts
+Fat and lymphatics, sinus contains pelvis and calyces
 
 Evaluation | Training
 ---|---
-বিনোদন, চিত্তবিনোদন বা মনোরঞ্জন এমন এক ধরনের কাজ যা দর্শক বা শ্রোতার আকর্ষণ বা আগ্রহের বিষয় এবং যা তাদের আনন্দ প্রদান করে। বিনোদন কোন ধারণা বা কাজ হতে পারে কিন্তু হাজার বছর ধরে দর্শক বা শ্রোতা আগ্রহ ধরে রেখেছে এমন কাজ হতে হবে। যদিও মানুষের বিভিন্ন বিষয়ে আগ্রহ থাকে, কারণ বিনোদনে মানুষের ভিন্ন ভিন্ন পছন্দ থাকে, এবং বেশির ভাগই স্বীকৃত ও পরিচিত। সংস্কৃতিতে গল্পবলা, সঙ্গীত, নাটক, নৃত্য, ও বিভিন্ন ধরনের প্রদর্শন কলা | Entertainment is a form of activity that holds the attention and interest of an audience, or gives pleasure and delight. It can be an idea or a task, but is more likely to be one of the activities or events that have developed over thousands of years specifically for the purpose of keeping an audience&#x27;s attention. Although people&#x27;s attention is held by different things, because individuals have different preferences in entertainment, most forms are recognisable and familiar. Storytelling, music, drama, dance, and different kinds of performance exist in all cultures, were supported in royal courts, developed into sophisticated forms and over time became available to all citizens. The process has been accelerated in modern times by an entertainment industry that records and sells entertainment products. Entertainment evolves and can be adapted to suit any scale, ranging from an individual who chooses a private entertainment from a now enormous array of pre-recorded products; to a banquet adapted for two; to any size or type of party, with appropriate music and dance; to performances
+হাইলামের ভিতর দিয়ে মূত্রনালি এবং বৃক্কীয় শিরা বের হয় এবং বৃক্কীয় ধমনী ও স্নায়ু বৃক্কে প্রবেশ করে।এদের চারপাশে হাইলার ফ্যাট(Hilar Fat) লসিকা গ্রন্থি থাকে।হাইলার ফ্যাট, বৃক্কীয় সাইনাস নামক আরেকটি ফ্যাটি গহ্বরের সাথে সংযুক্ত থাকে।সামগ্রিকভাবে এরা বৃক্কীয় পেলভিস এবং ক্যালিক্স ধারণ করে এবং এদের বৃক্কীয় মেডুলারি টিস্যু থেকে পৃথক করে। | d the renal artery enters. Hilar fat and lymphatic tissue with lymph nodes surrounds these structures. The hilar fat is contiguous with a fat-filled cavity called the renal sinus. The renal sinus collectively contains the renal pelvis and calyces and separates these structures from the renal medullary tissue. Blood supply The renal circulation supplies the blood to the kidneys via the renal arteries, left and right, which branch directly from the abdominal aorta. Despite their
 
-### test_query720 · negative_test_query720_00000 · PARTIAL
+### test_query4 · negative_test_query4_00004 · PARTIAL
 
-Windows 193996 / 723649 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 4087 passage 5
+Windows 185306 / 560077 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14143 passage 3
 
-Diverse performing arts evolved, accelerated by entertainment industry
+Renal hilum vessels, surrounding fat and sinus continuity
 
 Evaluation | Training
 ---|---
-সংস্কৃতিতে গল্পবলা, সঙ্গীত, নাটক, নৃত্য, ও বিভিন্ন ধরনের প্রদর্শন কলা বিদ্যমান। এসব বিনোদনের রূপ সময়ের সাথে সাথে আধুনিকীকরণ হয়েছে। বিনোদন শিল্প গড়ে ওঠার সাথে সাথে এই আধুনিকীকরণ পদ্ধতি তরান্বিত হয়েছে। | Entertainment is a form of activity that holds the attention and interest of an audience, or gives pleasure and delight. It can be an idea or a task, but is more likely to be one of the activities or events that have developed over thousands of years specifically for the purpose of keeping an audience&#x27;s attention. Although people&#x27;s attention is held by different things, because individuals have different preferences in entertainment, most forms are recognisable and familiar. Storytelling, music, drama, dance, and different kinds of performance exist in all cultures, were supported in royal courts, developed into sophisticated forms and over time became available to all citizens. The process has been accelerated in modern times by an entertainment industry that records and sells entertainment products. Entertainment evolves and can be adapted to suit any scale, ranging from an individual who chooses a private entertainment from a now enormous array of pre-recorded products; to a banquet adapted for two; to any size or type of party, with appropriate music and dance; to performances
+হাইলামের ভিতর দিয়ে মূত্রনালি এবং বৃক্কীয় শিরা বের হয় এবং বৃক্কীয় ধমনী ও স্নায়ু বৃক্কে প্রবেশ করে।এদের চারপাশে হাইলার ফ্যাট(Hilar Fat) লসিকা গ্রন্থি থাকে।হাইলার ফ্যাট, বৃক্কীয় সাইনাস নামক আরেকটি ফ্যাটি গহ্বরের সাথে সংযুক্ত থাকে।সামগ্রিকভাবে এরা বৃক্কীয় পেলভিস এবং ক্যালিক্স ধারণ করে এবং এদের বৃক্কীয় মেডুলারি টিস্যু থেকে পৃথক করে। | , these structures take the shape of eight to 18 cone-shaped renal lobes, each containing renal cortex surrounding a portion of medulla called a renal pyramid (of Malpighi). Between the renal pyramids are projections of cortex called renal columns (or Bertin columns). Nephrons, the urine-producing functional structures of the kidney, span the cortex and medulla. The initial filtering portion of a nephron is the renal corpuscle which is located in the cortex. This is followed by a renal tubule that passes from the cortex deep into the medullary pyramids. Part of the renal cortex, a medullary ray is a collection of renal tubules that drain into a single collecting duct. The tip, or papilla, of each pyramid empties urine into a minor calyx; minor calyces empty into major calyces, and major calyces empty into the renal pelvis. This becomes the ureter. At the hilum, the ureter and renal vein exit the kidney and the renal artery enters. Hilar fat and lymphatic tissue with lymph nodes surrounds these structures. The hilar fat is contiguous with a fat-filled cavity called the renal sinus.
 
-### test_query720 · negative_test_query720_00003 · PARTIAL
+### test_query4 · negative_test_query4_00004 · PARTIAL
 
-Windows 194001 / 608121 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17526 passage 4
+Windows 185306 / 560084 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14143 passage 6
 
-Radio comedy became books, film, television, stage and comics
+Hilum admits renal artery, passes vein and ureter
 
 Evaluation | Training
 ---|---
-মাধ্যমে বিভিন্ন রকম ভাবে উপস্থাপন করেছে এমন একটি সৃজনশীল কাজ হল দ্য হিচিকার্‌স গাইড টু দ্য গ্যালাক্সি। প্রকৃতপক্ষে এটি একটি রেডিও কমেডি, গল্পটি এত জনপ্রিয় হয়েছিল যে পরে এই গল্প উপন্যাস, চলচ্চিত্র, টেলিভিশন সিরিজ, মঞ্চ নাটক, কমিক, অডিও বই, এলপি রেকর্ড, রোমাঞ্চকর গেম ও অনলাইন গেম এ গৃহীত হয়, কিছু ধারণা বাগধারা (দ্য হিচিকার্‌স গাইড টু দ্য গ্যালাক্সির বাগধারা) হিসেবে ব্যবহৃত হয় এবং বিভিন্ন ভাষায় অনূদিত হতে থাকে। এর | Douglas Noel Adams (11 March 1952 – 11 May 2001) was an English author, scriptwriter, essayist, humorist, satirist and dramatist. Adams is best known as the author of The Hitchhiker&#x27;s Guide to the Galaxy, which originated in 1978 as a BBC radio comedy before developing into a &quot;trilogy&quot; of five books that sold more than 15 million copies in his lifetime and generated a television series, several stage plays, comics, a computer game, and in 2005 a feature film. Adams&#x27;s contribution to UK radio is commemorated in The Radio Academy&#x27;s Hall of Fame. Adams also wrote Dirk Gently&#x27;s Holistic Detective Agency (1987) and The Long Dark Tea-Time of the Soul (1988), and co-wrote The Meaning of Liff (1983), The Deeper Meaning of Liff (1990), Last Chance to See (1990), and three stories for the television series Doctor Who; he also served as script editor for the show&#x27;s seventeenth season in 1979. A posthumous collection of his works, including an unfinished novel, was published as The Salmon of Doubt in 2002. Adams was known
+হাইলামের ভিতর দিয়ে মূত্রনালি এবং বৃক্কীয় শিরা বের হয় এবং বৃক্কীয় ধমনী ও স্নায়ু বৃক্কে প্রবেশ করে।এদের চারপাশে হাইলার ফ্যাট(Hilar Fat) লসিকা গ্রন্থি থাকে।হাইলার ফ্যাট, বৃক্কীয় সাইনাস নামক আরেকটি ফ্যাটি গহ্বরের সাথে সংযুক্ত থাকে।সামগ্রিকভাবে এরা বৃক্কীয় পেলভিস এবং ক্যালিক্স ধারণ করে এবং এদের বৃক্কীয় মেডুলারি টিস্যু থেকে পৃথক করে। | nd is surrounded by two layers of fat: the perinephric fat present between renal fascia and renal capsule and paranephric fat superior to the renal fascia. Structure The kidney has a bean-shaped structure having a convex and a concave border. A recessed area on the concave border is the renal hilum, where the renal artery enters the kidney and the renal vein and ureter leave. The kidney is surrounded by tough fibrous tissue, the renal capsule, which is itself surrounded by perirena
 
-### test_query720 · negative_test_query720_00006 · PARTIAL
+### test_query4 · negative_test_query4_00005 · PARTIAL
 
-Windows 194006 / 1482118 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 3795 passage 8
+Windows 185307 / 560088 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14143 passage 8
 
-Public punishment served as spectacle and deterrent
+Glucose cotransport, saturation and glucosuria thresholds align
 
 Evaluation | Training
 ---|---
-যদিও বিনোদনের বেশির ভাগ রুপই প্রবর্তিত হয়ে দীর্ঘ সময় পর্যন্ত চলেছে, একসময়ের কিছু জনপ্রিয় রূপ পরে আর গ্রহণযোগ্য হয়ে ওঠে নি। উদাহরণস্বরূপ, ইউরোপে প্রারম্ভিক কয়েক শতাব্দীতে অপরাধী ও সমাজচ্যুতদের শাস্তি প্রদানে অংশগ্রহণ করা বিনোদনের গ্রহণযোগ্য এবং জনপ্রিয় রূপ ছিল। অতীতে জনগণকে অপদস্ত করাও স্থানীয় বিনোদন হিসেবে গৃহীত হত। এমনকি ফাঁসিতে ঝুলিয়ে বা মস্তকচ্ছেদ করে মৃত্যুদন্ডও জনগণকে সতর্ক করে দেওয়ার জন্য | The execution was practised in public places. The &quot;public spectacle&quot; character of the execution was meant to deter the people from committing crimes, and demonstrate the authority of the Government, while simultaneously acting as a form of entertainment for the masses. For this purpose, the scaffold was often higher than a podium setup, and was therefore also called scaffold.
+পরাবর্ত নালিকায় গ্লুকোজ সম্পূর্ণ পুনর্শোষিত হয়।এটি Na+/গ্লুকোজ কোট্রান্সপোর্টের মাধ্যমে হয়। প্লাজমায় ৩৬০ mg/dL এর মত গ্লুকোজ থাকলে বাহক সম্পৃক্ত হবে এবং মূত্রে গ্লুকোজের উপস্থিতি পাওয়া যাবে।গ্লাইকোজ-ইউরিয়া হবার জন্য প্লাজমায় ১৬০ mg/dL গ্লুকোজ থাকাই যথেষ্ট,যা বহুমূত্র রোগের নির্ণায়ক। | normal plasma levels is completely reabsorbed in the proximal tubule. The mechanism for this is the Na+/glucose cotransporter. A plasma level of 350 mg/dL will fully saturate the transporters and glucose will be lost in the urine. A plasma glucose level of approximately 160 is sufficient to allow glucosuria, which is an important clinical clue to diabetes mellitus. Amino acids are reabsorbed by sodium dependent transporters in the proximal tubule. Hartnup disease is a deficiency of the tryptophan amino acid transporter, which results in pellagra. Pregn
 
-### test_query720 · negative_test_query720_00006 · PARTIAL
+### test_query40 · negative_test_query40_00000 · PARTIAL
 
-Windows 194007 / 1482118 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 3795 passage 8
+Windows 185749 / 573415 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15067 passage 7
 
-Public execution deterred crime and entertained crowds
+Iron-containing hemoglobin in vertebrate red blood cells
 
 Evaluation | Training
 ---|---
-ুলিয়ে বা মস্তকচ্ছেদ করে মৃত্যুদন্ডও জনগণকে সতর্ক করে দেওয়ার জন্য প্রদর্শিত হত এবং তাও বিনোদনের অংশ হিসেবে গৃহীত হত। এই ধরনের শাস্তি বিনোদন হিসেবে ১৯শ শতাব্দী পর্যন্ত স্থায়ী ছিল এবং এরপর এই ধরনের জনসম্মুখে ফাঁসিতে ঝুলানো লেখক ও দার্শনিকদের কাছে ঘৃণ্য হয়ে ওঠে। চার্লস ডিকেন্স ও উইলিয়াম মেকপিস থেকারি ১৮৪০ সালে নিউগেট জেলে একটি ফাঁসিতে ঝুলিয়ে মৃত্যু সম্পর্কে লিখেন &quot;প্রাণদণ্ড একপ্রকার কদর্য বিনোদন&quot;। | The execution was practised in public places. The &quot;public spectacle&quot; character of the execution was meant to deter the people from committing crimes, and demonstrate the authority of the Government, while simultaneously acting as a form of entertainment for the masses. For this purpose, the scaffold was often higher than a podium setup, and was therefore also called scaffold.
+হিমোগ্লোবিন একটি অক্সিজেনবাহী লৌহসমৃদ্ধ মেটালোপ্রোটিন যা মেরুদণ্ডী প্রাণিদের লোহিত কণিকা এবং কিছু অমেরুদণ্ডী প্রাণির কলায় পাওয়া যায়। | the red color of blood comes from hemoglobin, the iron-containing protein found in the red blood cells of all vertebrates. The red color of the Grand Canyon and other geological features is caused by hematite or red ochre, both
 
-### test_query721 · negative_test_query721_00001 · PARTIAL
+### test_query40 · negative_test_query40_00001 · PARTIAL
 
-Windows 194011 / 859652 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 2415 passage 3
+Windows 185750 / 538133 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12691 passage 10
 
-Age of majority usually 18, younger people minors
+Hemoglobin-rich erythrocytes deliver oxygen from respiratory organs
 
 Evaluation | Training
 ---|---
-শৈশবকালের নিদ্দিষ্ট কোন বয়স পরিসীমা নেই। সাধারণত জন্মের পর থেকে শৈশবকাল শুরু হয় এবং বয়ঃসন্ধিকা্লে শেষ হয়। বিশ্বের অনেক দেশে শৈশবকালের একটি বয়স সীমা বেধে দেওয়া হয়েছে যা অতিক্রম করার পর তারা পূর্নবয়স্ক হিসাবে বিবেচিত হয়। এই বয়স সীমা বিভিন্ন দেশভেদে ১৫-২১ বছরের মধ্য কিন্তু অধিকাংশ দেশে তা ১৮ বছর । | Adolescence is a period frequently marked by increased rights and privileges for individuals. While cultural variation exists for legal rights and their corresponding ages, considerable consistency is found across cultures. Furthermore, since the advent of the Convention on the Rights of the Child in 1989 (children here defined as under 18), almost every country in the world (except the U.S. and South Sudan) has legally committed to advancing an anti-discriminatory stance towards young people of all ages. This includes protecting children against unchecked child labor, enrollment in the military, prostitution, and pornography. In many societies, those who reach a certain age (often 18, though this varies) are considered to have reached the age of majority and are legally regarded as adults who are responsible for their actions. People below this age are considered minors or children. A person below the age of majority may gain adult rights through legal emancipation.
+স্তন্যপায়ী প্রাণিদের ক্ষেত্রে লোহিত রক্তকণিকার শুষ্ক ওজনের ৯৬-৯৭%ই হয় হিমোগ্লোবিনের প্রোটিন অংশ, এবং জলসহ মোট ওজনের তা ৩৫%। হিমোগ্লোবিন ফুসফুস হতে অক্সিজেন দেহের বাকি অংশে নিয়ে যায় এবং কোষীয় ব্যবহারের জন্য অবমুক্ত করে। এটি অন্যান্য গ্যাস পরিবহনেও অবদান রাখে, যেমন এটি কোষকলা হতে CO2 পরিবহন করে ফুসফুসে নিয়ে যায়। | Red blood cells (RBCs), also called erythrocytes, are the most common type of blood cell and the vertebrate organism&#x27;s principal means of delivering oxygen (O2) to the body tissues—via blood flow through the circulatory system. RBCs take up oxygen in the lungs or gills and release it into tissues while squeezing through the body&#x27;s capillaries. The cytoplasm of erythrocytes is rich in hemoglobin, an iron-containing biomolecule that can bind oxygen and is responsible for the red color of the cells. The cell membrane is composed of proteins and lipids, and this structure provides properties essential for physiological cell function such as deformability and stability while traversing the circulatory system and specifically the capillary network. In humans, mature red blood cells are flexible and oval biconcave disks. They lack a cell nucleus and most organelles, in order to accommodate maximum space for hemoglobin; they can be viewed as sacks of hemoglobin, with a plasma membrane as the sack. Approximately 2.4 million new erythrocytes are produced per second in human adults. The
 
-### test_query721 · negative_test_query721_00001 · PARTIAL
+### test_query40 · negative_test_query40_00001 · PARTIAL
 
-Windows 194011 / 387554 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 286 passage 14
+Windows 185750 / 538129 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12691 passage 8
 
-Legal adulthood varies by jurisdiction but generally 18
+Hemoglobin transports oxygen and returns tissue carbon dioxide
 
 Evaluation | Training
 ---|---
-শৈশবকালের নিদ্দিষ্ট কোন বয়স পরিসীমা নেই। সাধারণত জন্মের পর থেকে শৈশবকাল শুরু হয় এবং বয়ঃসন্ধিকা্লে শেষ হয়। বিশ্বের অনেক দেশে শৈশবকালের একটি বয়স সীমা বেধে দেওয়া হয়েছে যা অতিক্রম করার পর তারা পূর্নবয়স্ক হিসাবে বিবেচিত হয়। এই বয়স সীমা বিভিন্ন দেশভেদে ১৫-২১ বছরের মধ্য কিন্তু অধিকাংশ দেশে তা ১৮ বছর । | In law, a minor is a person under a certain age, usually the age of majority, which legally demarcates childhood from adulthood. The age of majority depends upon jurisdiction and application, but it is generally 18. Minor may also be used in contexts that are unconnected to the overall age of majority. For example, the drinking age in the United States is usually 21, and younger people are sometimes called minors in the context of alcohol law, even if they are at least 18. The term underage often refers to those under the age of majority, but it may also refer to persons under a certain age limit, such as the drinking age, smoking age, age of consent, marriageable age, driving age, voting age, etc. Such age limits are often different from the age of majority.
+স্তন্যপায়ী প্রাণিদের ক্ষেত্রে লোহিত রক্তকণিকার শুষ্ক ওজনের ৯৬-৯৭%ই হয় হিমোগ্লোবিনের প্রোটিন অংশ, এবং জলসহ মোট ওজনের তা ৩৫%। হিমোগ্লোবিন ফুসফুস হতে অক্সিজেন দেহের বাকি অংশে নিয়ে যায় এবং কোষীয় ব্যবহারের জন্য অবমুক্ত করে। এটি অন্যান্য গ্যাস পরিবহনেও অবদান রাখে, যেমন এটি কোষকলা হতে CO2 পরিবহন করে ফুসফুসে নিয়ে যায়। | gills and release them throughout the body. Oxygen can easily diffuse through the red blood cell&#x27;s cell membrane. Hemoglobin in the erythrocytes also carries some of the waste product carbon dioxide back from the tissues; most waste carbon dioxide, however, is transported back to the pulmonary capillaries of the lungs as bicarbonate (HCO3−) dissolved in the blood plasma. Myoglobin, a compound related to hemoglobin, acts to store oxygen in muscle cells. The color of erythrocytes is due to the heme group of hemoglobin. The blood plasma alone is straw-colored, but the red blood cells change color depending on the state of the hemoglobin: when combined with oxygen the resulting oxyhemoglobin is scarlet, and when oxygen has been released the resulting deoxyhemoglobin is of a dark red burgundy color. However, blood can appear bluish when seen through the vessel wall and skin. Pulse oximetry takes advantage of the hemoglobin color change to directly measure the arterial blood oxygen saturation using colorimetric techniques. Hemoglobin also has a very high affinity for carbon
 
-### test_query721 · negative_test_query721_00002 · PARTIAL
+### test_query40 · negative_test_query40_00003 · PARTIAL
 
-Windows 194012 / 1509245 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 7379 passage 9
+Windows 185752 / 406915 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2267 passage 11
 
-Early childhood education extends through age eight
+Genes specify polypeptide sequences that determine protein function
 
 Evaluation | Training
 ---|---
-শৈশবের গোড়ার দিকে শিশুরা কথা বলতে এবং স্বাধীনভাবে হাঁটতে শুরু করে। National Association for the Education of Young Children এর মতে শৈশবের প্রাথমিক পর্যায় ৮ বছর বয়স পর্যন্ত। এই পর্যায়ে শিশুরা দেখে , পরীক্ষা-নিরীক্ষা করে এবং অন্যদের সাথে যোগাযোগ করে বিভিন্ন জিনিস শিখে থাকে। বড়রা পরামর্শ এবং সাহায্য করে তাদের উন্নয়নে ভূমিকা রাখে। এর ফলে বড়দের এবং শিশুদের মধ্য মায়ার বন্ধন গড়ে ওঠে। এই পর্যায়ে শিশুরা সমাজ থেকে প্রাথমিক শিক্ষা নিয়ে থাকে। | Early childhood education (ECE), also known as nursery education, is a branch of education theory that relates to the teaching of children (formally and informally) from birth up to the age of eight. Traditionally, this is up to the equivalent of third grade. ECE is described as an important period in child development.
+হিমোগ্লোবিন প্রোটিন সাবইউনিট (গ্লোবিন অণু) নিয়ে গঠিত এবং এই প্রোটিনগুলি পালাক্রমে পলিপেপটাইড নামক ভিন্ন অ্যামিনো অ্যাসিডের চেনে ভাঁজ এর মধ্যে থাকে। কোষের মাধ্যমে সৃষ্ট যেকনো পলিপেপটাইডের অ্যামিনো অ্যাসিডের পালাক্রমটি জিন নামক ডিএনএ প্রসারণের দ্বারা নির্ধারিত হয়। সমস্ত রকম প্রোটিনের মধ্যে কেবল অ্যামিনো অ্যাসিডের ক্রমটি প্রোটিনের রাসায়নিক বৈশিষ্ট্য এবং কার্যকারিতা নির্ধারণ করে। | Proteins ( or) are large biomolecules, or macromolecules, consisting of one or more long chains of amino acid residues. Proteins perform a vast array of functions within organisms, including catalysing metabolic reactions, DNA replication, responding to stimuli, and transporting molecules from one location to another. Proteins differ from one another primarily in their sequence of amino acids, which is dictated by the nucleotide sequence of their genes, and which usually results in protein folding into a specific three-dimensional structure that determines its activity. A linear chain of amino acid residues is called a polypeptide. A protein contains at least one long polypeptide. Short polypeptides, containing less than 20–30 residues, are rarely considered to be proteins and are commonly called peptides, or sometimes oligopeptides. The individual amino acid residues are bonded together by peptide bonds and adjacent amino acid residues. The sequence of amino acid residues in a protein is defined by the sequence of a gene, which is encoded in the genetic code. In general, the
 
-### test_query721 · negative_test_query721_00004 · PARTIAL
+### test_query40 · negative_test_query40_00003 · PARTIAL
 
-Windows 194015 / 429750 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 2063 passage 0
+Windows 185752 / 406916 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2267 passage 11
 
-Locke&#x27;s tabula rasa treats newborn mind as blank slate
+Protein amino acid sequence specified by genes
 
 Evaluation | Training
 ---|---
-ইংরেজ দার্শনিক জন লক বিশেষ অবদান রাখে। তার থিওরী টেবুলা রাসাতে তিনি শিশুদের মস্তিককে খালি সেলেট হিসাবে উল্লেখ করেছেন। এই মত্ববাদ মতে শিশুদের মস্তিক ফাঁকা থাকে ফলে তাদের বাবা-মা কে শিশুদেরকে ভালভাবে লালন পালন করতে হয়। পুঁজিবাদী সমাজের গোড়ার দিকে ডাচ রিপাবলিকের কিছু দেশ এবং ইংল্যান্ড পরিবার নিয়ে একটি ভাবার্দশের জন্ম দেয় যেটি শিশুদের কীভাবে লালন পালন করতে হবে তাকে কেন্দ্র করে গড়ে ওঠে। | The modern idea of the theory, however, is attributed mostly to John Locke&#x27;s expression of the idea in Essay Concerning Human Understanding (he uses the term ``white paper &#x27;&#x27;in Book II, Chap. I, 2). In Locke&#x27;s philosophy, tabula rasa was the theory that at birth the (human) mind is a`` blank slate&#x27;&#x27; without rules for processing data, and that data is added and rules for processing are formed solely by one&#x27;s sensory experiences. The notion is central to Lockean empiricism. As understood by Locke, tabula rasa meant that the mind of the individual was born blank, and it also emphasized the freedom of individuals to author their own soul. Individuals are free to define the content of their character -- but basic identity as a member of the human species can not be altered. This presumption of a free, self - authored mind combined with an immutable human nature leads to the Lockean doctrine of ``natural &#x27;&#x27;rights. Locke&#x27;s idea of tabula rasa is frequently compared with Thomas Hobbes&#x27;s viewpoint of human nature, in which humans are endowed with inherent mental content -- particularly with
+হিমোগ্লোবিন প্রোটিন সাবইউনিট (গ্লোবিন অণু) নিয়ে গঠিত এবং এই প্রোটিনগুলি পালাক্রমে পলিপেপটাইড নামক ভিন্ন অ্যামিনো অ্যাসিডের চেনে ভাঁজ এর মধ্যে থাকে। কোষের মাধ্যমে সৃষ্ট যেকনো পলিপেপটাইডের অ্যামিনো অ্যাসিডের পালাক্রমটি জিন নামক ডিএনএ প্রসারণের দ্বারা নির্ধারিত হয়। সমস্ত রকম প্রোটিনের মধ্যে কেবল অ্যামিনো অ্যাসিডের ক্রমটি প্রোটিনের রাসায়নিক বৈশিষ্ট্য এবং কার্যকারিতা নির্ধারণ করে। | onds and adjacent amino acid residues. The sequence of amino acid residues in a protein is defined by the sequence of a gene, which is encoded in the genetic code. In general, the genetic code specifies 20 standard amino acids; however, in certain organisms the genetic code can include selenocysteine and—in certain archaea—pyrrolysine. Shortly after or even during synthesis, the residues in a protein
 
-### test_query721 · negative_test_query721_00006 · PARTIAL
+### test_query40 · negative_test_query40_00003 · PARTIAL
 
-Windows 194018 / 853544 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 570 passage 7
+Windows 185752 / 582636 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15709 passage 0
 
-Industrial child labor helped poor families survive
+Polypeptide chains consist of genetically ordered amino acids
 
 Evaluation | Training
 ---|---
-শিল্প বিপ্লবের শুরুতে শিশু শ্রম ব্যাপক হারে বেড়ে যায়। এ সময় গরিব পরিবারের শিশুদের কাজ করা ছিল বাধ্যতামূলক। এ সময় বিশেষত শিশুদের খনি ও রাসায়নিক কারখানায় কাজ করানো হত। শিল্প বিপ্লবের শুরুতে শিশুরা অল্প পারিশ্রমিকে ঘণ্টার পর ঘণ্টা কাজ করত। | Many factors played a role in Britain’s long-term economic growth, such as the industrial revolution in the late 1700s and the prominent presence of child labour during the industrial age. Children who worked at an early age were often not forced; but did so because they needed to help their family survive financially. Due to poor employment opportunities for many parents, sending their children to work on farms and in factories was a way to help feed and support the family. Child Labour first started to occur in England when household businesses were turned into local labour markets that mass-produced the once homemade goods. Because children often helped produce the goods out of their homes, working in a factory to make those same goods was a simple change for many of these youths. Although there are many counts of children under the age of ten working for factories, the majority of children workers were between the ages of ten and fourteen. This age range was an important time for many youths as they were first helping to provide for their families; while also transitioning to
+হিমোগ্লোবিন প্রোটিন সাবইউনিট (গ্লোবিন অণু) নিয়ে গঠিত এবং এই প্রোটিনগুলি পালাক্রমে পলিপেপটাইড নামক ভিন্ন অ্যামিনো অ্যাসিডের চেনে ভাঁজ এর মধ্যে থাকে। কোষের মাধ্যমে সৃষ্ট যেকনো পলিপেপটাইডের অ্যামিনো অ্যাসিডের পালাক্রমটি জিন নামক ডিএনএ প্রসারণের দ্বারা নির্ধারিত হয়। সমস্ত রকম প্রোটিনের মধ্যে কেবল অ্যামিনো অ্যাসিডের ক্রমটি প্রোটিনের রাসায়নিক বৈশিষ্ট্য এবং কার্যকারিতা নির্ধারণ করে। | point and some amino acids (in particular, with non-polar side-chains) can be isolated by precipitation from water by adjusting the pH to the required isoelectric point. Occurrence and functions in biochemistry Proteinogenic amino acids Amino acids are the structural units (monomers) that make up proteins. They join together to form short polymer chains called peptides or longer chains called either polypeptides or proteins. These polymers are linear and unbranched, with each amino acid within the chain attached to two neighboring amino acids. The process of making proteins is called translation and involves the step-by-step addition of amino acids to a growing protein chain by a ribozyme that is called a ribosome. The order in which the amino acids are added is read through the genetic code from an mRNA template, which is a RNA copy of one of the organism&#x27;s genes. Twenty-two amino acids are naturally incorporated into polypeptides and are called proteinogenic or natural amino acids. Of these, 20 are encoded by the universal genetic code. The remaining 2, selenocysteine and
 
-### test_query721 · negative_test_query721_00006 · PARTIAL
+### test_query404 · negative_test_query404_00000 · PARTIAL
 
-Windows 194018 / 454036 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4600 passage 9
+Windows 190100 / 412513 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2499 passage 15
 
-Children worked in early industrial factories and mines
+Adele won 2009 Grammy for Best New Artist
 
 Evaluation | Training
 ---|---
-শিল্প বিপ্লবের শুরুতে শিশু শ্রম ব্যাপক হারে বেড়ে যায়। এ সময় গরিব পরিবারের শিশুদের কাজ করা ছিল বাধ্যতামূলক। এ সময় বিশেষত শিশুদের খনি ও রাসায়নিক কারখানায় কাজ করানো হত। শিল্প বিপ্লবের শুরুতে শিশুরা অল্প পারিশ্রমিকে ঘণ্টার পর ঘণ্টা কাজ করত। | will&quot; (without any legal motive) was &quot;unreasonable&quot;, and contrary to convention. Child labour Child labour was not seen as a problem throughout most of history, only disputed with the beginning of universal schooling and the concepts of labourers&#x27; and children&#x27;s rights. Use of child labour was commonplace, often in factories. In England and Scotland in 1788, about two-thirds of persons working in water-powered textile factories were children. Child labour can be factory work, mining or quarrying, agriculture, helping in the parents&#x27; business, operating a small business (such as selling food),
+২০০৯ সালের গ্র্যামী পুরস্কার অণুষ্ঠানে, আডেল নবাগত শিল্পী এবং সেরা নারী পপ কণ্ঠশিল্পীর পুরস্কার অর্জন করেন। | ump of 35 places over the previous week. In November 2008 Adele moved to Notting Hill, London after leaving her mother&#x27;s house, a move that prompted her to give up drinking. The album was certified as gold in February 2009 by the RIAA. By July 2009, the album had sold 2.2 million copies worldwide. At the 51st Annual Grammy Awards in February 2009, Adele received the award for Best New Artist,
 
-### test_query721 · negative_test_query721_00006 · PARTIAL
+### test_query404 · negative_test_query404_00001 · PARTIAL
 
-Windows 194018 / 486955 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 4836 passage 4
+Windows 190101 / 408409 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2331 passage 6
 
-Young children worked long factory and mining shifts
+2011 second album earned acclaim and six Grammys
 
 Evaluation | Training
 ---|---
-শিল্প বিপ্লবের শুরুতে শিশু শ্রম ব্যাপক হারে বেড়ে যায়। এ সময় গরিব পরিবারের শিশুদের কাজ করা ছিল বাধ্যতামূলক। এ সময় বিশেষত শিশুদের খনি ও রাসায়নিক কারখানায় কাজ করানো হত। শিল্প বিপ্লবের শুরুতে শিশুরা অল্প পারিশ্রমিকে ঘণ্টার পর ঘণ্টা কাজ করত। | The Victorian era in particular became notorious for the conditions under which children were employed. Children as young as four were employed in production factories and mines working long hours in dangerous, often fatal, working conditions. In coal mines, children would crawl through tunnels too narrow and low for adults. Children also worked as errand boys, crossing sweepers, shoe blacks, or selling matches, flowers and other cheap goods. Some children undertook work as apprentices to respectable trades, such as building or as domestic servants (there were over 120,000 domestic servants in London in the mid-18th century). Working hours were long: builders worked 64 hours a week in summer and 52 in winter, while domestic servants worked 80 hour weeks.
+২০১১ সালে আডেল তার দ্বিতীয় এ্যালবাম ২১ প্রকাশ করেন। যা ব্যাপক সমালোচনার সাথে গৃহীত হয় এবং বছরের সেরা এ্যালবাম পুরস্কারসহ তাকে মোট ছয়টি গ্র্যামী পুরস্কার এনে দেয়। | Adele Laurie Blue AdkinsFrehsée, Nicole (22 January 2009), &quot;Meet Adele, the U.K.&#x27;s Newest Soul Star,&quot; Rolling Stone. (1070):26. MBE (; born 5 May 1988) is an English singer and songwriter. Graduating from the BRIT School for Performing Arts and Technology in 2006, Adele was given a recording contract by XL Recordings after a friend posted her demo on Myspace the same year. In 2007, she received the Brit Awards &quot;Critics&#x27; Choice&quot; award and won the BBC Sound of 2008 poll. Her debut album, 19, was released in 2008 to commercial and critical success. It is certified seven times platinum in the UK, and double platinum in the US. An appearance she made on Saturday Night Live in late 2008 boosted her career in the US. At the 51st Grammy Awards in 2009, Adele received the awards for Best New Artist and Best Female Pop Vocal Performance. Adele released her second studio album, 21, in early 2011. The album was well received critically and surpassed the success of her debut, earning the singer numerous awards in 2012, among them a record-tying six
 
-### test_query722 · negative_test_query722_00000 · PARTIAL
+### test_query404 · negative_test_query404_00002 · PARTIAL
 
-Windows 194020 / 535104 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12509 passage 10
+Windows 190102 / 598981 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16861 passage 7
 
-Mendel challenged blending by showing discrete inherited traits
+Brit Awards, three American Music Awards and sixteen platinum
 
 Evaluation | Training
 ---|---
-১৮শ শতকের মাঝামাঝি সময়ে মেন্ডেলের তত্ত্বগত ও ব্যবহারিক কাজের মাধ্যমে বংশাণুবিজ্ঞানের সূচনা হলেও তার আগেও বংশবৈশিষ্ট্য সম্বন্ধে কিছু ধারণা প্রচলিত ছিলো। মিশ্র উত্তরাধিকার নামক একটি তত্ত্ব মেন্ডেলের আমলে খুব জনপ্রিয় ছিল। এ সরল তত্ত্ব অনুযায়ী কোন জীব তার বাবা-মার বৈশিষ্ট্য সমূহের যথাযথ মিশ্রণের অধিকারী হয়। মেন্ডেলের কাজ এই তত্ত্বকে ভুল প্রমাণিত করে এবং দেখায় যে চরিত্র বৈশিষ্ট্য বংশাণু মিশ্রণ নয়, বরং | in Kőszeg before Gregor Mendel, was the first who used the word &quot;genetics&quot;. He described several rules of genetic inheritance in his work The genetic law of the Nature (Die genetische Gesätze der Natur, 1819). His second law is the same as what Mendel published. In his third law, he developed the basic principles of mutation (he can be considered a forerunner of Hugo de Vries.) Other theories of inheritance preceded his work. A popular theory during Mendel&#x27;s time was the concept of blending inheritance: the idea that individuals inherit a smooth blend of traits from their parents. Mendel&#x27;s work provided examples where traits were definitely not blended after hybridization, showing that traits are produced by combinations of distinct genes rather than a continuous blend. Blending of traits in the progeny is now explained by the action of multiple genes with quantitative effects. Another theory that had some support at that time was the inheritance of acquired characteristics: the belief that individuals inherit traits strengthened by their parents. This theory (commonly
+এই অ্যালবামটির জন্য আডেল ২০১২ ব্রিট এয়ার্ড এবং তিনটি আমেরিকান মিউজিক এওয়ার্ডসহ আরও অসংখ্য পুরস্কার অর্জন করে। এই অ্যালবামটিকে যুক্তরাজ্যে ১৬ বার প্লাটিনাম খেতাব দেয়া হয়। | al Performance. Adele released her second studio album, 21, in early 2011. The album was well received critically and surpassed the success of her debut, earning the singer numerous awards in 2012, among them a record-tying six Grammy Awards, including Album of the Year; two Brit Awards, including British Album of the Year, and three American Music Awards. The album has been certified 16 times platinum in the UK, and is the fourth best-selling album in the UK of all time. In the US it has held the top position longer than any album since 1985, and is certified Diamond. Keith Caulfield (27 November 2012). [http://www.billboard.com/articles/news/473979/adeles-21-hits-10-million-in-us-sales &quot;Adele&#x27;s &#x27;21&#x27; Hits 10 Million in U.S. Sales&quot;]. Billboard. Retrieved 29 November 2012. The album has sold 31 million copies worldwide. The success of 21 earned Adele numerous mentions in the Guinness Book of World Records. She is the first woman in the history of the Billboard Hot 100 to have three simultaneous top 10 singles as a lead artist, and the first female artist to simultaneously have
 
-### test_query722 · negative_test_query722_00000 · PARTIAL
+### test_query404 · negative_test_query404_00007 · PARTIAL
 
-Windows 194021 / 535105 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12509 passage 10
+Windows 190107 / 406496 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2251 passage 6
 
-Lamarckian strengthened traits and experience-based inheritance rejected
+Bond film theme earned Golden Globe and Oscar
 
 Evaluation | Training
 ---|---
-ল প্রমাণিত করে এবং দেখায় যে চরিত্র বৈশিষ্ট্য বংশাণু মিশ্রণ নয়, বরং ভিন্ন ভিন্ন বংশাণুর সমন্বয়। সে সময় আরেকটি মতবাদ প্রচলিত ছিল: পিতা-মাতার শক্তিশালী বংশাণুগুলোই তাদের উত্তরপ্রজন্ম পরিগ্রহ করে। এই তত্ত্বটি (যা কিনা জ্যঁ বাপ্তিস্ত লামার্কের সাথে জড়িত)বর্তমানে ভুল প্রমাণিত হয়েছে: কোন একক সত্ত্বার বৈশিষ্ট্য ও অভিজ্ঞতার ওপর তার ভবিষ্যত প্রজন্মে বংশাণুর অতিক্রমণ নির্ভর করে না। অন্যান্য তত্ত্বের মধ্যে | that had some support at that time was the inheritance of acquired characteristics: the belief that individuals inherit traits strengthened by their parents. This theory (commonly associated with Jean-Baptiste Lamarck) is now known to be wrong—the experiences of individuals do not affect the genes they pass to their children, although evidence in the field of epigenetics has revived some aspects of Lamarck&#x27;s theory. Other theories included the pangenesis of Charles Darwin (which had both acquired and inherited aspects) and Francis Galton&#x27;s reformulation of pangenesis as both particulate and inherited.
+২০১৩ সালে আডেল জেমস বন্ড সিরিজের ২৩তম ছবি স্কাইফল এর থিমসং স্কাইফলের জন্য ৮৫ তম একাডেমী পুরস্কার এবং গোল্ডেন গ্লোব সেরা মৌলিক গানের পুরস্কার অর্জন করেন। | last decade in the US to earn an RIAA Diamond certification for a one disc album in less than two years. In October 2012, Adele confirmed that she had been writing, composing and recording the theme song for Skyfall, the twenty-third James Bond film. The song &quot;Skyfall,&quot; written and composed in collaboration with producer Paul Epworth, was recorded at Abbey Road Studios, and features orchestrations by J. A. C. Redford. Adele stated recording &quot;Skyfall&quot; was &quot;one of the proudest moments of my life.&quot; On 14 October, &quot;Skyfall&quot; rose to number 2 on the UK Singles Chart with sales of 92,000 copies bringing its overall sales to 176,000, and &quot;Skyfall&quot; entered the Billboard Hot 100 at number 8, selling 261,000 copies in the US in its first three days. This tied &quot;Skyfall&quot; with Duran Duran&#x27;s &quot;A View to a Kill&quot; as the highest-charting James Bond theme song on the UK Singles Chart; a record surpassed in 2015 by Sam Smith&#x27;s &quot;Writing&#x27;s on the Wall&quot;. &quot;Skyfall&quot; has sold more than two million copies worldwide and earned Adele the Golden Globe Award for Best Original Song and the Academy Award
 
-### test_query722 · negative_test_query722_00000 · PARTIAL
+### test_query404 · negative_test_query404_00007 · PARTIAL
 
-Windows 194022 / 535105 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12509 passage 10
+Windows 190107 / 406497 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2251 passage 6
 
-Darwin&#x27;s pangenesis and Galton&#x27;s particulate reformulation match
+Skyfall won Golden Globe and Academy original-song awards
 
 Evaluation | Training
 ---|---
-ত প্রজন্মে বংশাণুর অতিক্রমণ নির্ভর করে না। অন্যান্য তত্ত্বের মধ্যে রয়েছে চার্লস ডারউইনের প্যানজেনেসিস (যার মধ্যে উত্তরাধিকার ও আহরণ দুটো প্রক্রিয়াই ছিল) এবং ফ্রান্সিস গ্যালটনের ব্যক্তিগত ও উত্তরাধিকারে প্যানজেনেসিসের পুনর্বিন্যাস। | that had some support at that time was the inheritance of acquired characteristics: the belief that individuals inherit traits strengthened by their parents. This theory (commonly associated with Jean-Baptiste Lamarck) is now known to be wrong—the experiences of individuals do not affect the genes they pass to their children, although evidence in the field of epigenetics has revived some aspects of Lamarck&#x27;s theory. Other theories included the pangenesis of Charles Darwin (which had both acquired and inherited aspects) and Francis Galton&#x27;s reformulation of pangenesis as both particulate and inherited.
+২০১৩ সালে আডেল জেমস বন্ড সিরিজের ২৩তম ছবি স্কাইফল এর থিমসং স্কাইফলের জন্য ৮৫ তম একাডেমী পুরস্কার এবং গোল্ডেন গ্লোব সেরা মৌলিক গানের পুরস্কার অর্জন করেন। | Smith&#x27;s &quot;Writing&#x27;s on the Wall&quot;. &quot;Skyfall&quot; has sold more than two million copies worldwide and earned Adele the Golden Globe Award for Best Original Song and the Academy Award for Best Original Song. In December 2012, Adele was named Billboard Artist of the Year, and 21 was named Album of the Year, making her the first artist to
 
-### test_query722 · negative_test_query722_00000 · PARTIAL
+### test_query404 · negative_test_query404_00007 · PARTIAL
 
-Windows 194020 / 485370 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 3860 passage 2
+Windows 190107 / 547784 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13332 passage 8
 
-Blending inheritance mixed parental traits before Mendel
+Adele&#x27;s Skyfall won at 85th Oscars
 
 Evaluation | Training
 ---|---
-১৮শ শতকের মাঝামাঝি সময়ে মেন্ডেলের তত্ত্বগত ও ব্যবহারিক কাজের মাধ্যমে বংশাণুবিজ্ঞানের সূচনা হলেও তার আগেও বংশবৈশিষ্ট্য সম্বন্ধে কিছু ধারণা প্রচলিত ছিলো। মিশ্র উত্তরাধিকার নামক একটি তত্ত্ব মেন্ডেলের আমলে খুব জনপ্রিয় ছিল। এ সরল তত্ত্ব অনুযায়ী কোন জীব তার বাবা-মার বৈশিষ্ট্য সমূহের যথাযথ মিশ্রণের অধিকারী হয়। মেন্ডেলের কাজ এই তত্ত্বকে ভুল প্রমাণিত করে এবং দেখায় যে চরিত্র বৈশিষ্ট্য বংশাণু মিশ্রণ নয়, বরং | Prior to Mendel&#x27;s work, the dominant theory of heredity was one of blending inheritance, which suggested that each parent contributed fluids to the fertilisation process and that the traits of the parents blended and mixed to produce the offspring. Charles Darwin developed a theory of inheritance he termed pangenesis, which used the term gemmule to describe hypothetical particles that would mix during reproduction. Although Mendel&#x27;s work was largely unrecognized after its first publication in 1866, it was &#x27;rediscovered&#x27; in 1900 by three European scientists, Hugo de Vries, Carl Correns, and Erich von Tschermak, who claimed to have reached similar conclusions in their own research.
+২০১৩ সালে আডেল জেমস বন্ড সিরিজের ২৩তম ছবি স্কাইফল এর থিমসং স্কাইফলের জন্য ৮৫ তম একাডেমী পুরস্কার এবং গোল্ডেন গ্লোব সেরা মৌলিক গানের পুরস্কার অর্জন করেন। | Paul McCartney&#x27;s &quot;Live and Let Die&quot;, Carly Simon&#x27;s &quot;Nobody Does It Better&quot;, Sheena Easton&#x27;s &quot;For Your Eyes Only&quot;, Adele&#x27;s &quot;Skyfall&quot;, and Sam Smith&#x27;s &quot;Writing&#x27;s on the Wall&quot;. Adele won the award at the 85th Academy Awards, and Smith won at the 88th Academy Awards. For the non-Eon produced Casino Royale, Burt Bacharach&#x27;s score included &quot;The Look of Love&quot;, which was nominated for an Academy Award for Best
 
-### test_query722 · negative_test_query722_00000 · PARTIAL
+### test_query404 · negative_test_query404_00007 · PARTIAL
 
-Windows 194021 / 535104 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12509 passage 10
+Windows 190107 / 579648 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15488 passage 12
 
-Mendel showed distinct genes; acquired-character theory also described
+Adele performed Bond&#x27;s Skyfall, winner of original-song Oscar
 
 Evaluation | Training
 ---|---
-ল প্রমাণিত করে এবং দেখায় যে চরিত্র বৈশিষ্ট্য বংশাণু মিশ্রণ নয়, বরং ভিন্ন ভিন্ন বংশাণুর সমন্বয়। সে সময় আরেকটি মতবাদ প্রচলিত ছিল: পিতা-মাতার শক্তিশালী বংশাণুগুলোই তাদের উত্তরপ্রজন্ম পরিগ্রহ করে। এই তত্ত্বটি (যা কিনা জ্যঁ বাপ্তিস্ত লামার্কের সাথে জড়িত)বর্তমানে ভুল প্রমাণিত হয়েছে: কোন একক সত্ত্বার বৈশিষ্ট্য ও অভিজ্ঞতার ওপর তার ভবিষ্যত প্রজন্মে বংশাণুর অতিক্রমণ নির্ভর করে না। অন্যান্য তত্ত্বের মধ্যে | in Kőszeg before Gregor Mendel, was the first who used the word &quot;genetics&quot;. He described several rules of genetic inheritance in his work The genetic law of the Nature (Die genetische Gesätze der Natur, 1819). His second law is the same as what Mendel published. In his third law, he developed the basic principles of mutation (he can be considered a forerunner of Hugo de Vries.) Other theories of inheritance preceded his work. A popular theory during Mendel&#x27;s time was the concept of blending inheritance: the idea that individuals inherit a smooth blend of traits from their parents. Mendel&#x27;s work provided examples where traits were definitely not blended after hybridization, showing that traits are produced by combinations of distinct genes rather than a continuous blend. Blending of traits in the progeny is now explained by the action of multiple genes with quantitative effects. Another theory that had some support at that time was the inheritance of acquired characteristics: the belief that individuals inherit traits strengthened by their parents. This theory (commonly
+২০১৩ সালে আডেল জেমস বন্ড সিরিজের ২৩তম ছবি স্কাইফল এর থিমসং স্কাইফলের জন্য ৮৫ তম একাডেমী পুরস্কার এবং গোল্ডেন গ্লোব সেরা মৌলিক গানের পুরস্কার অর্জন করেন। | in the United Kingdom and on 6 November 2012 in the United States. In October 2012 British singer-songwriter Adele confirmed that she had written and recorded the film&#x27;s theme song with her regular songwriter, Paul Epworth. She later posted the cover for the &quot;Skyfall&quot; sheet music on Twitter, crediting the songwriting to herself and Epworth, with arrangements to both Epworth and orchestrator J. A. C. Redford. The song was released online at 0:07 am BST on 5 October 2012, a day dubbed &quot;James Bond Day&quot; by the producers as it marked 50 years to the day of the release of Dr. No. The song was nominated for and won the Academy Award for Best Original Song. It was the first time a Bond song had won, and only the fourth time one had been nominated. &quot;Skyfall&quot; also won the Brit Award for Best British Single at the 2013 BRIT Awards. The film also features Charles Trenet&#x27;s 1938 song, &quot;Boum !&quot; during scenes in which Silva shows Bond around his abandoned island, and The Animals&#x27; 1964 cover of John Lee Hooker&#x27;s song, &quot;Boom Boom&quot; when Silva assaults Skyfall in the film&#x27;s finale.
 
-### test_query722 · negative_test_query722_00000 · PARTIAL
+### test_query405 · negative_test_query405_00004 · DIFFERENT
 
-Windows 194020 / 485374 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 3860 passage 14
+Windows 190115 / 446632 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4207 passage 14
 
-Mendel&#x27;s experiments disproved blending through discrete inheritance
+Red-green color blindness versus ocular albinism
 
 Evaluation | Training
 ---|---
-১৮শ শতকের মাঝামাঝি সময়ে মেন্ডেলের তত্ত্বগত ও ব্যবহারিক কাজের মাধ্যমে বংশাণুবিজ্ঞানের সূচনা হলেও তার আগেও বংশবৈশিষ্ট্য সম্বন্ধে কিছু ধারণা প্রচলিত ছিলো। মিশ্র উত্তরাধিকার নামক একটি তত্ত্ব মেন্ডেলের আমলে খুব জনপ্রিয় ছিল। এ সরল তত্ত্ব অনুযায়ী কোন জীব তার বাবা-মার বৈশিষ্ট্য সমূহের যথাযথ মিশ্রণের অধিকারী হয়। মেন্ডেলের কাজ এই তত্ত্বকে ভুল প্রমাণিত করে এবং দেখায় যে চরিত্র বৈশিষ্ট্য বংশাণু মিশ্রণ নয়, বরং | In breeding experiments between 1856 and 1865, Gregor Mendel first traced inheritance patterns of certain traits in pea plants and showed that they obeyed simple statistical rules with some traits being dominant and others being recessive. These patterns of Mendelian inheritance demonstrated that application of statistics to inheritance could be highly useful; they also contradicted 19th century theories of blending inheritance as the traits remained discrete through multiple generation of hybridization.
+অকুলার অ্যালবিনিজম এক্স-লিংকড বংশানুক্রমে বিস্তার লাভ করে। যেহেতু পুরুষদের এক্স ও ওয়াই দুই ধরনের ক্রোমোজোম থাকে অপরদিকে নারীরা দুইটি এক্স ক্রোমোজমের ধারক হয়। তাই এই ধরনের অ্যালবিনিজম নারীদের চেয়ে পুরুষদের মাঝে বেশি হতে দেখা যায়। | deuteranopia, protanomaly, and deuteranomaly are commonly inherited forms of red-green color blindness which affect a substantial portion of the human population. Those affected have difficulty with discriminating red and green hues due to the absence or mutation of the red or green retinal photoreceptors. This deficiency does not cause difficulty discerning red from green. It is sex-linked: genetic red–green color blindness affects males much more often than females, because the genes for the red and green color receptors are located on the X chromosome, of which males have only one and females have two. Females (46, XX) are red–green color blind only if both their X chromosomes are defective with a similar deficiency, whereas males (46, XY) are color blind if their single X chromosome is defective. The gene for red–green color blindness is transmitted from a color blind male to all his daughters who are heterozygote carriers and are usually unaffected. In turn, a carrier woman has a fifty percent chance of passing on a mutated X chromosome region to each of her male
 
-### test_query722 · negative_test_query722_00001 · PARTIAL
+### test_query405 · negative_test_query405_00007 · PARTIAL
 
-Windows 194023 / 810909 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 1063 passage 3
+Windows 190118 / 1548614 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 13169 passage 9
 
-Augustinian friar in Brno founded genetics through pea experiments
+Ero was first UN albinism rights expert
 
 Evaluation | Training
 ---|---
-আধুনিক বংশাণুবিজ্ঞানের সূচনাপর্ব অনুসন্ধান করলে দেখা যায় গ্রেগর ইয়োহান মেন্ডেল নামক এক জার্মান-চেক অগাস্টিনিয়ান সন্ন্যাসী ও বিজ্ঞানী প্রথম উদ্ভিদে বংশবৈশিষ্ট্য প্রবাহ পর্যবেক্ষণ করেন। তার নিবন্ধ &quot;Versuche über Pflanzenhybriden&quot; (উদ্ভিদ সঙ্করায়নের পরীক্ষা), যা তিনি ১৮৬৫ খ্রিষ্টাব্দে ব্রুনোর Naturforschender Verein (প্রকৃতি গবেষণা সমাজ)-এ উপস্থাপন করেন, তাতে তিনি নির্দিষ্ট কিছু মটরশুঁটি গাছের বৈশিষ্ট্যসমূহের বংশগতিগত উদ্ভব অনুসন্ধান | Gregor Johann Mendel (Czech: Řehoř Jan Mendel; 20 July 1822 -- 6 January 1884) (English: / ˈmɛndəl /) was a scientist, Augustinian friar and abbot of St. Thomas&#x27; Abbey in Brno, Margraviate of Moravia. Mendel was born in a German - speaking family in the Silesian part of the Austrian Empire (today&#x27;s Czech Republic) and gained posthumous recognition as the founder of the modern science of genetics. Though farmers had known for millennia that crossbreeding of animals and plants could favor certain desirable traits, Mendel&#x27;s pea plant experiments conducted between 1856 and 1863 established many of the rules of heredity, now referred to as the laws of Mendelian inheritance.
+জাতিসংঘের সাধারণ পরিষদের গৃহীত এক প্রস্তাবনা অনুসারে ২০১৫ সাল থেকে প্রতি বছর ১৩ই জুন আন্তর্জাতিক অ্যালবিনিজম সতর্কতা দিবস পালন করা হয়। অ্যালবিনিজম আক্রান্ত ব্যক্তিদের মানবাধিকার নিয়ে স্বাধীনভাবে কর্মরত নাইজেরিয়ার প্রথম নারী কর্মী ইকপোনওয়াসা এরোর উদ্যোগে জাতিসংঘের মানবাধিকার পরিষদের সৃষ্ট ম্যান্ডেটে দিনটি জাতিসংঘ কর্তৃক স্বীকৃতি পায়। | Ikponwosa &quot;I.K.&quot; Lauretta Ero is a lawyer and advocate in the field of international human rights. She is the first United Nations Independent Expert on the enjoyment of human rights by persons with albinism. Ero was a key player in drawing global attention to the human rights issues faced by people with albinism worldwide, particularly in the region of Africa where they were being attacked for their body parts.
 
-### test_query722 · negative_test_query722_00001 · PARTIAL
+### test_query406 · negative_test_query406_00000 · PARTIAL
 
-Windows 194023 / 1037794 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 7029 passage 4
+Windows 190119 / 537868 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12675 passage 6
 
-Augustinian Mendel&#x27;s pea crossing experiments founded genetics
+Viscosity drives explosive versus freely flowing eruptions
 
 Evaluation | Training
 ---|---
-আধুনিক বংশাণুবিজ্ঞানের সূচনাপর্ব অনুসন্ধান করলে দেখা যায় গ্রেগর ইয়োহান মেন্ডেল নামক এক জার্মান-চেক অগাস্টিনিয়ান সন্ন্যাসী ও বিজ্ঞানী প্রথম উদ্ভিদে বংশবৈশিষ্ট্য প্রবাহ পর্যবেক্ষণ করেন। তার নিবন্ধ &quot;Versuche über Pflanzenhybriden&quot; (উদ্ভিদ সঙ্করায়নের পরীক্ষা), যা তিনি ১৮৬৫ খ্রিষ্টাব্দে ব্রুনোর Naturforschender Verein (প্রকৃতি গবেষণা সমাজ)-এ উপস্থাপন করেন, তাতে তিনি নির্দিষ্ট কিছু মটরশুঁটি গাছের বৈশিষ্ট্যসমূহের বংশগতিগত উদ্ভব অনুসন্ধান | Genetik Die Genetik (moderne Wortschöpfung zu griechisch γενεά geneá ‚Abstammung‘, γένεσις génesis ‚Ursprung‘)[1][2] oder Vererbungslehre ist ein Teilgebiet der Biologie. Sie befasst sich mit den Gesetzmäßigkeiten und materiellen Grundlagen der Ausbildung von erblichen Merkmalen und der Weitergabe von Erbanlagen (Genen) an die nächste Generation (Vererbung). Das Wissen, dass individuelle Merkmale über mehrere Generationen hinweg weitergegeben werden, ist relativ jung; Vorstellungen von solchen natürlichen Vererbungsprozessen prägten sich erst im 18. und frühen 19. Jahrhundert aus.[3] Als Begründer der Genetik gilt der Augustinermönch und Hilfslehrer Gregor Mendel, der in den Jahren 1856 bis 1865 im Garten seines Klosters systematisch Kreuzungsexperimente mit Erbsen durchführte und diese statistisch auswertete. So entdeckte er die später nach ihm benannten Mendelschen Regeln, die in der Wissenschaft allerdings erst im Jahr 1900 rezipiert und bestätigt wurden. Der heute weitaus wichtigste Teilbereich der Genetik ist die Molekulargenetik, die in den
+ম্যান্টেল বা লোয়ার ক্রাস্ট থেকে ম্যাগমা ভূত্বকের মধ্য দিয়ে পৃষ্ঠের দিকে উঠে যায়। যদি ম্যাগমা উপরিভাগে পৌঁছে যায় তবে এর আচরণটি গলিত উপাদান শিলাটির সান্দ্রতার উপর নির্ভর করে। ঘন ম্যাগমা বিস্ফোরক বিস্ফোরণগুলির দ্বারা চিহ্নিত অগ্ন্যুৎপাত উৎপাদন করে, কিন্তু পাতলা ম্যাগমা ভূপৃষ্ঠে বৃহৎ পরিমাণে লাভা ঢালা দ্বারা চিহ্নিত। | In general, the composition of a lava determines its behavior more than the temperature of its eruption. The viscosity of lava is important because it determines how the lava will behave. Lavas with high viscosity are rhyolite, dacite, andesite and trachyte, with cooled basaltic lava also quite viscous; those with low viscosities are freshly erupted basalt, carbonatite and occasionally andesite. Highly viscous lava shows the following behaviors: &#42;tends to flow slowly, clog, and form semi-solid blocks which resist flow &#42;tends to entrap gas, which form vesicles (bubbles) within the rock as they rise to the surface &#42;correlates with explosive or phreatic eruptions and is associated with tuff and pyroclastic flows Highly viscous lavas do not usually flow as liquid, and usually form explosive fragmental ash or tephra deposits. However, a degassed viscous lava or one which erupts somewhat hotter than usual may form a lava flow. Lava with low viscosity shows the following behaviors: &#42;tends to flow easily, forming puddles, channels, and rivers of molten rock &#42;tends to easily
 
-### test_query722 · negative_test_query722_00001 · PARTIAL
+### test_query406 · negative_test_query406_00007 · PARTIAL
 
-Windows 194024 / 485374 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 3860 passage 14
+Windows 190126 / 411785 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2467 passage 5
 
-Pea experiments applied statistics and showed discrete traits
+Magma solidifies, composition and cooling shape basaltic rock
 
 Evaluation | Training
 ---|---
-িষ্ট কিছু মটরশুঁটি গাছের বৈশিষ্ট্যসমূহের বংশগতিগত উদ্ভব অনুসন্ধান করেন এবং তাদের গাণিতিকভাবে সূত্রাবদ্ধ করেন। যদিও বংশগতির এই বিন্যাস কেবল অল্প কিছু আচরণের ব্যাখ্যা দিতে পারত, এই তত্ত্বটির সাফল্য ছিল তা দেখায় বংশগতি কণাসদৃশ পদার্থে তৈরি এবং তা আহরণযোগ্য নয়। | In breeding experiments between 1856 and 1865, Gregor Mendel first traced inheritance patterns of certain traits in pea plants and showed that they obeyed simple statistical rules with some traits being dominant and others being recessive. These patterns of Mendelian inheritance demonstrated that application of statistics to inheritance could be highly useful; they also contradicted 19th century theories of blending inheritance as the traits remained discrete through multiple generation of hybridization.
+যখন ম্যাগমা শীতল হয় তখন তা শক্ত হয় এবং শিলা তৈরি করে। গঠিত শিলাটির ধরনটি ম্যাগমার রাসায়নিক সংমিশ্রণের উপর নির্ভর করে এবং এটি কত দ্রুত শীতল হয়। যে ম্যাগমা পৃথিবীর ত্বকে পৌছায়,সেগুলো লাভা হয়ে খুব দ্রুত ঠান্ডা হয়। ফলস্বরূপ ব্যাসল্টের মতো ছোটো স্ফটিক সহ শিলার সৃষ্টি হয়। এই ম্যাগমাগুলির মধ্যে কিছু খুব দ্রুত শীতল হতে পারে এবং আগ্নেয়গিরির কাচ (স্ফটিকবিহীন শিলা) যেমন ওবসিডিয়ান তৈরি করবে। পাতলা অনুপ্রবেশে | rock (derived from the Latin word igneus meaning of fire, from ignis meaning fire) forms through the cooling and solidification of magma or lava. This magma can be derived from partial melts of pre-existing rocks in either a planet&#x27;s mantle or crust. Typically, the melting of rocks is caused by one or more of three processes: an increase in temperature, a decrease in pressure, or a change in composition. Igneous rocks are divided into two main categories: plutonic rock and volcanic. Plutonic or intrusive rocks result when magma cools and crystallizes slowly within the Earth&#x27;s crust. A common example of this type is granite. Volcanic or extrusive rocks result from magma reaching the surface either as lava or fragmental ejecta, forming minerals such as pumice or basalt. The chemical abundance and the rate of cooling of magma typically forms a sequence known as Bowen&#x27;s reaction series. Most major igneous rocks are found along this scale. About 64.7% of the Earth&#x27;s crust by volume consists of igneous rocks; making it the most plentiful category. Of these, 66% are basalts and gabbros,
 
-### test_query722 · negative_test_query722_00001 · PARTIAL
+### test_query408 · negative_test_query408_00000 · DIFFERENT
 
-Windows 194023 / 485374 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 3860 passage 14
+Windows 190143 / 1163471 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 7553 passage 1
 
-Mendel traced pea trait inheritance using breeding experiments
+Retail counters share materials with desks
 
 Evaluation | Training
 ---|---
-আধুনিক বংশাণুবিজ্ঞানের সূচনাপর্ব অনুসন্ধান করলে দেখা যায় গ্রেগর ইয়োহান মেন্ডেল নামক এক জার্মান-চেক অগাস্টিনিয়ান সন্ন্যাসী ও বিজ্ঞানী প্রথম উদ্ভিদে বংশবৈশিষ্ট্য প্রবাহ পর্যবেক্ষণ করেন। তার নিবন্ধ &quot;Versuche über Pflanzenhybriden&quot; (উদ্ভিদ সঙ্করায়নের পরীক্ষা), যা তিনি ১৮৬৫ খ্রিষ্টাব্দে ব্রুনোর Naturforschender Verein (প্রকৃতি গবেষণা সমাজ)-এ উপস্থাপন করেন, তাতে তিনি নির্দিষ্ট কিছু মটরশুঁটি গাছের বৈশিষ্ট্যসমূহের বংশগতিগত উদ্ভব অনুসন্ধান | In breeding experiments between 1856 and 1865, Gregor Mendel first traced inheritance patterns of certain traits in pea plants and showed that they obeyed simple statistical rules with some traits being dominant and others being recessive. These patterns of Mendelian inheritance demonstrated that application of statistics to inheritance could be highly useful; they also contradicted 19th century theories of blending inheritance as the traits remained discrete through multiple generation of hybridization.
+রাখা হয়। ডেস্ক সাধারণত তৈরি হয় কাঠ অথবা ধাতু দ্বারা যদিও মাঝে মাঝে অন্যান্য জিনিস যেমন কাচের ব্যবহার দেখা যায়। | In der Regel werden unsere Ladentheken aus Holz gefertigt. Eine Vielzahl an Dekoren, Farbvarianten sind bei jeder Theke möglich. Aber auch Kombinationen mit Metall und Glas sind möglich. Rufen Sie uns einfach an oder schicken Sie uns eine E-Mail wie Sie sich Ihre individuelle Ladentheke oder den perfekten Kassentisch vorstellen. Tresen mit Sonderausstattung
 
-### test_query722 · negative_test_query722_00001 · PARTIAL
+### test_query408 · negative_test_query408_00000 · PARTIAL
 
-Windows 194023 / 830747 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 8719 passage 11
+Windows 190142 / 627985 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 1470 passage 4
 
-Mendel was Brno friar who studied pea inheritance
+Flat work furniture with drawers and wood or metal
 
 Evaluation | Training
 ---|---
-আধুনিক বংশাণুবিজ্ঞানের সূচনাপর্ব অনুসন্ধান করলে দেখা যায় গ্রেগর ইয়োহান মেন্ডেল নামক এক জার্মান-চেক অগাস্টিনিয়ান সন্ন্যাসী ও বিজ্ঞানী প্রথম উদ্ভিদে বংশবৈশিষ্ট্য প্রবাহ পর্যবেক্ষণ করেন। তার নিবন্ধ &quot;Versuche über Pflanzenhybriden&quot; (উদ্ভিদ সঙ্করায়নের পরীক্ষা), যা তিনি ১৮৬৫ খ্রিষ্টাব্দে ব্রুনোর Naturforschender Verein (প্রকৃতি গবেষণা সমাজ)-এ উপস্থাপন করেন, তাতে তিনি নির্দিষ্ট কিছু মটরশুঁটি গাছের বৈশিষ্ট্যসমূহের বংশগতিগত উদ্ভব অনুসন্ধান | Gregor Mendel was an Augustinian priest and scientist born on 20 July 1822 in Austria - Hungary and is well known for discovering genetics. He went to the Abbey of St. Thomas in Brno. He is often called the father of genetics for his study of the inheritance of certain traits in pea plants. Mendel showed that the inheritance of these traits follows particular laws, which were later named after him. The significance of Mendel&#x27;s work was not recognized until the turn of the 20th century. Its rediscovery prompted the foundation of the discipline of genetics allows geneticists today to accurately predict the outcome of such crosses and in determining the phenotypical effects of the crosses. He died on 6 January 1884 from chronic nephritis.
+একটি ডেস্ক অথবা লিখার টেবিল হচ্ছে একটি আসবাবপত্র যাতে টেবিলের-মত সমান উপরিভাগ থাকে এবং বিদ্যালয়, অফিস, বাসায় অধ্যয়ন বিষয়ক কাজ, পেশাদারী অথবা ঘড়ের কাজের জন্য ব্যবহার করা হয় যেমন পড়া, লেখা অথবা কম্পিউটার এর মত যন্ত্র ব্যবহারের জন্য। ডেস্কের প্রায়ই এক বা একাধিক দেরাজ, প্রকোষ্ঠ খুপরি থাকে যার মধ্যে বিভিন্ন জিনিস যেমন অফিসের সরঞ্জাম এবং কাগজ রাখা হয়। ডেস্ক সাধারণত তৈরি হয় কাঠ অথবা ধাতু দ্বারা যদিও মাঝে মাঝে | Assistant: A table is a piece of furniture that typically has a flat horizontal surface and one or more legs to support it. Tables are commonly used for eating, working, studying, playing games, making crafts or displaying items. They come in a wide variety of sizes, styles, and materials, including wood, metal, plastic, glass, and stone. Tables may also have additional features like drawers, shelves, or extensions to increase their versatility and functionality. In computer science, a table refers to an organized collection of data arranged in rows and columns for easy reference and analysis. User: what is an office chair?
 
-### test_query722 · negative_test_query722_00002 · PARTIAL
+### test_query409 · negative_test_query409_00002 · PARTIAL
 
-Windows 194025 / 827650 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 6798 passage 6
+Windows 190159 / 595694 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16624 passage 0
 
-Bateson first used word genetics in 1905
+Geb&#x27;s heir Osiris killed by brother Set, Horus heir
 
 Evaluation | Training
 ---|---
-মেন্ডেলের কাজ ১৮৯০&#x27;র দশকের পূর্ব পর্যন্ত লোকচক্ষুর আড়ালেই রয়ে গিয়েছিল, তার মৃত্যুর পর একই সমস্যা নিয়ে গবেষণারত বিজ্ঞানীরা তার সূত্রগুলো পুনঃআবিষ্কার করেন। উইলিয়াম বেটসন, মেন্ডেলের কাজের একজন প্রস্তাবক, ১৯০৫ খ্রিষ্টাব্দে জেনেটিক্স শব্দটির প্রচলন করেন। (বংশাণুবিজ্ঞান শব্দটি এসেছে গ্রিক শব্দ জেনেসিস - γένεσις , &quot;উৎপত্তি&quot; থেকে এবং এই শব্দটির বিশেষ্য জেনো - γεννώ, &quot;জন্ম দেওয়া&quot; আগেই ১৮৬০ সালে জীববিজ্ঞানগত অর্থে | The word gene is derived (via pangene) from the Ancient Greek word γένος (génos) meaning &quot;race, offspring&quot;. Gene was coined in 1909 by Danish botanist Wilhelm Johannsen to describe the fundamental physical and functional unit of heredity, while the related word genetics was first used by William Bateson in 1905.
+গ্রন্থটির ব্যাখ্যাটিতে গেবকে আদিকালের পৌরাণিক সাপ নেহেবকাউ -এর পিতা হিসাবে বর্ণনা করা হয়েছিল। আরও পৌরাণিক কাহিনীতে, গেব প্রায়শই মিশরের আদিম ঐশ্বরিক রাজা হিসাবে দেখা যায়, যার কাছ থেকে তার পুত্র ওসিরিস এবং তার নাতি হোরাস, ওসিরিসের ভাই এবং হত্যাকারী, বিঘ্নকারী দেবতা সেটের সাথে অনেক বিরোধের পরে পৃথিবীর স্থল উত্তরাধিকার সূত্রে পেয়েছিলেন । গেবকে মূর্ত উর্বর পৃথিবী এবং অনুর্বর মরুভূমি হিসাবেও গণ্য করা যেতে পারে, | -Atum to his descendants Shu and Geb—in which the kingship passes to the male in each generation of the Ennead—is common. Both of them face revolts that parallel those in the reign of the sun god, but the revolt that receives the most attention in Egyptian sources is the one in the reign of Geb&#x27;s heir Osiris. Osiris myth The collection of episodes surrounding Osiris&#x27; death and succession is the most elaborate of all Egyptian myths, and it had the most widespread influence in Egyptian culture. In the first portion of the myth, Osiris, who is associated with both fertility and kingship, is killed and his position usurped by his brother Set. In some versions of the myth, Osiris is actually dismembered and the pieces of his corpse scattered across Egypt. Osiris&#x27; sister and wife, Isis, finds her husband&#x27;s body and restores it to wholeness. She is assisted by funerary deities such as Nephthys and Anubis, and the process of Osiris&#x27; restoration reflects Egyptian traditions of embalming and burial. Isis then briefly revives Osiris to conceive an heir with him: the god Horus. The
 
-### test_query722 · negative_test_query722_00002 · PARTIAL
+### test_query41 · negative_test_query41_00000 · PARTIAL
 
-Windows 194026 / 535109 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12509 passage 14
+Windows 185760 / 1613579 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 23893 passage 7
 
-Bateson popularized genetics at 1906 London conference
+Moroccan-American friendship treaty 1786 and enduring relationship
 
 Evaluation | Training
 ---|---
-ির বিশেষ্য জেনো - γεννώ, &quot;জন্ম দেওয়া&quot; আগেই ১৮৬০ সালে জীববিজ্ঞানগত অর্থে ব্যবহার করা হয়।) বেটসন ১৯০৬ সালে লন্ডনে অনুষ্ঠিত তৃতীয় আন্তর্জাতিক উদ্ভিদ সংকরায়ণ আলোচনাসভায় তার উদ্বোধনী বক্তৃতায় বংশগতিবিদ্যার অধ্যয়ন বোঝাতে বংশাণুবিজ্ঞান শব্দটি ব্যবহার করেন। | (The adjective genetic, derived from the Greek word genesis—γένεσις, &quot;origin&quot;, predates the noun and was first used in a biological sense in 1860.) Bateson both acted as a mentor and was aided significantly by the work of women scientists from Newnham College at Cambridge, specifically the work of Becky Saunders, Nora Darwin Barlow, and Muriel Wheldale Onslow. Bateson popularized the usage of the word genetics to describe the study of inheritance in his inaugural address to the Third International Conference on Plant Hybridization in London, England, in 1906. After the rediscovery of Mendel&#x27;s work, scientists tried to determine which molecules in the cell were responsible for inheritance. In 1911, Thomas Hunt Morgan argued that genes are on chromosomes, based on observations of a sex-linked white eye mutation in fruit flies. In 1913, his student Alfred Sturtevant used the phenomenon of genetic linkage to show that genes are arranged linearly on the chromosome. Molecular genetics Although genes were known to exist on chromosomes, chromosomes are composed of both
+ের সুরক্ষার অধীনে থাকবে এবং এইভাবে তারা নিরাপদ পথ উপভোগ করতে পারবে। মরোক্কা-মার্কিন বন্ধুত্বের চুক্তি ১৭৮৬ সালে স্বাক্ষরিত হয় এবং এটি মার্কিন যুক্তরাষ্ট্রের প্রাচীনতম নির্বিচ্ছিন্ন বন্ধুত্ব চুক্তি হিসাবে দাঁড়ায়। | The Moroccan–American Treaty of Peace and Friendship, also known as the Treaty of Marrakesh, was a bilateral agreement signed in 1786 that established diplomatic and commercial relations between the United States and Morocco. It was the first treaty between the U.S. and an Arab, African, and Muslim nation, and initiated the longest unbroken diplomatic relationship in U.S. history.
 
-### test_query722 · negative_test_query722_00002 · PARTIAL
+### test_query41 · negative_test_query41_00002 · PARTIAL
 
-Windows 194025 / 1037795 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 7029 passage 4
+Windows 185764 / 1458232 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 902 passage 9
 
-Mendel rediscovery and Bateson&#x27;s 1905 terminology match
+1912 French protectorate and Spanish coastal zones
 
 Evaluation | Training
 ---|---
-মেন্ডেলের কাজ ১৮৯০&#x27;র দশকের পূর্ব পর্যন্ত লোকচক্ষুর আড়ালেই রয়ে গিয়েছিল, তার মৃত্যুর পর একই সমস্যা নিয়ে গবেষণারত বিজ্ঞানীরা তার সূত্রগুলো পুনঃআবিষ্কার করেন। উইলিয়াম বেটসন, মেন্ডেলের কাজের একজন প্রস্তাবক, ১৯০৫ খ্রিষ্টাব্দে জেনেটিক্স শব্দটির প্রচলন করেন। (বংশাণুবিজ্ঞান শব্দটি এসেছে গ্রিক শব্দ জেনেসিস - γένεσις , &quot;উৎপত্তি&quot; থেকে এবং এই শব্দটির বিশেষ্য জেনো - γεννώ, &quot;জন্ম দেওয়া&quot; আগেই ১৮৬০ সালে জীববিজ্ঞানগত অর্থে | ln, die in der Wissenschaft allerdings erst im Jahr 1900 rezipiert und bestätigt wurden. Der heute weitaus wichtigste Teilbereich der Genetik ist die Molekulargenetik, die in den 1940er Jahren begründet wurde und sich mit den molekularen Grundlagen der Vererbung befasst. Aus ihr ging die Gentechnik hervor, in der die Erkenntnisse der Molekulargenetik praktisch angewendet werden. Inhaltsverzeichnis Etymologie[Bearbeiten] Das Adjektiv „genetisch“ wurde schon um 1800 von Johann Wolfgang von Goethe in dessen Arbeiten zur Morphologie der Pflanzen und in der Folgezeit häufig in der romantischen Naturphilosophie sowie in der deskriptiven Embryologie verwendet.[4] Anders als heute meinte man damit eine „Methode&#x27;“ („genetische Methode“) der Untersuchung und Beschreibung der Individualentwicklung (Ontogenese) von Organismen. Das Substantiv „Genetik“ gebrauchte erstmals William Bateson 1905 zur Bezeichnung der neuen Forschungsdisziplin.
+১৯১২ সালের ফেজ-চুক্তি মরক্কোকে ফ্রান্সের একটি আশ্রিত রাজ্য করে তোলে এবং ফেজ-দাঙ্গার সূত্রপাত ঘটায়। একই চুক্তির মাধ্যমে স্পেন উত্তর উপকূলীয় ও দক্ষিণ সাহারা অঞ্চলে ক্ষমতা রক্ষার ভূমিকা গ্রহণ করে। তখন মরক্কো পরাশক্তিগুলির বাটোয়ারায় পরিণত হয়ে খণ্ড বিখণ্ড হয়ে যায়। | French Algeria, thus formally creating a short Algerian frontier with Spanish Saguia el-Hamra. Another Franco-Spanish treaty was signed on 27 November 1912 which created a French protectorate over most of Morocco, whilst ceding parts of the country to Spain viz. the Mediterranean littoral (the &#x27;Northern Zone&#x27;, or more commonly Spanish Morocco), the exclave of Ifni and the Cape Juby/Tarfaya Strip (aka the &#x27;Southern Zone&#x27;), the latter forming what is now the far south of Morocco proper, between the Draa River and the Saguia el-Hamra border at 27°40&#x27;N agreed upon in 1904. The entire French
 
-### test_query722 · negative_test_query722_00003 · PARTIAL
+### test_query41 · negative_test_query41_00004 · PARTIAL
 
-Windows 194027 / 535109 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12509 passage 14
+Windows 185768 / 506506 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 8666 passage 0
 
-Morgan&#x27;s white-eye evidence and Sturtevant&#x27;s linear gene order
+Ceuta and Melilla remain Spanish beside Morocco
 
 Evaluation | Training
 ---|---
-মেন্ডেলের কাজের পুনঃআবিষ্কারের পর বিজ্ঞানীরা জীবকোষে বংশগতির বাহক বংশাণুসমূহের শনাক্তকরণের কাজ শুরু করেন। ১৯১০ খ্রিষ্টাব্দে টমাস হান্ট মর্গান ফ্রুট ফ্লাইতে সাদা চোখের সেক্স-লিংকড মিউটেশানের ওপর ভিত্তি করে দাবী করেন বংশাণু জীবকোষের অন্তর্গত ক্রোমোসোমে অবস্থান করে। ১৯১৩ খ্রিষ্টাব্দে তার ছাত্র আলফ্রেড স্টার্টেভান্ট বংশাণুগত লিংকেজ ব্যবহার করে দেখান বংশাণু ক্রোমোসোমে রৈখিকভাবে সাজানো থাকে। | (The adjective genetic, derived from the Greek word genesis—γένεσις, &quot;origin&quot;, predates the noun and was first used in a biological sense in 1860.) Bateson both acted as a mentor and was aided significantly by the work of women scientists from Newnham College at Cambridge, specifically the work of Becky Saunders, Nora Darwin Barlow, and Muriel Wheldale Onslow. Bateson popularized the usage of the word genetics to describe the study of inheritance in his inaugural address to the Third International Conference on Plant Hybridization in London, England, in 1906. After the rediscovery of Mendel&#x27;s work, scientists tried to determine which molecules in the cell were responsible for inheritance. In 1911, Thomas Hunt Morgan argued that genes are on chromosomes, based on observations of a sex-linked white eye mutation in fruit flies. In 1913, his student Alfred Sturtevant used the phenomenon of genetic linkage to show that genes are arranged linearly on the chromosome. Molecular genetics Although genes were known to exist on chromosomes, chromosomes are composed of both
+তি দেয় এবং পরের বছর মরক্কোর স্বাধীনতার নিয়ে আলোচনা শুরু হয়। ১৯৫৬ সালের মার্চে ফরাসি উপনিবেশবাদের অবসান ঘটে এবং মরক্কো একটি রাষ্ট্র হিসাবে ফ্রান্সের কাছ থেকে তার স্বাধীনতা পুনরুদ্ধার করে। এক মাস পরে স্পেন উত্তর মরোক্কোতে তার দখলে থাকা অঞ্চল ছেড়ে চলে যায়। কিন্তু ভূমধ্যসাগরীয় উপকূলে তার দুটি উপকূলীয় ছিটমহল সেউতা ও মেলিলা দখলে রাখে। এই শহর দুটি একেবারে মরক্কোর উপকূল ঘেঁষে এবং অতীতে মরক্কোর অন্তর্ভুক্ত | Melilla ( ; ] , ] ; Berber: ; Arabic: ‎ ‎ , &quot;Maliliyyah&quot;) is a Spanish autonomous city located on the north coast of Africa, sharing a border with Morocco, with an area of 12.3 km2 . Melilla, along with Ceuta, is one of two permanently inhabited Spanish cities in mainland Africa. It was part of the Province of Málaga until 14 March 1995, when the city&#x27;s Statute of Autonomy was passed.
 
-### test_query722 · negative_test_query722_00004 · PARTIAL
+### test_query41 · negative_test_query41_00005 · PARTIAL
 
-Windows 194028 / 1619090 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 24849 passage 1
+Windows 185770 / 1205179 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 1928 passage 6
 
-DNA double helix attribution includes the same four researchers
+Hassan II succeeded Mohammed V in 1961
 
 Evaluation | Training
 ---|---
-জেমস ডি. ওয়াটসন এবং ফ্রান্সিস ক্রিক ১৯৫৩ খ্রিষ্টাব্দে মরিস উইলকিন্স ও রোসালিন্ড ফ্রাঙ্কলিনের এক্স-রে ক্রিস্টালোগ্রাফি ব্যবহার করে করা কাজ, যা ডিএনএ সর্পিলাকার (অর্থাৎ কর্ক-স্ক্রূর মত) নির্ধারণ করে তা থেকে ডিএনএ&#x27;র গঠন উদ্‌ঘাটন করেন। তাদের দ্বি-সর্পিল মডেলে দুটো সুতোর মতো অংশ থাকে , যাতে একট সুতোর নিউক্লিওটাইডগুলো ভেতরের দিকে অপর সুতোয় থাকা নিজ-নিজ সম্পূরক নিউক্লিওটাইডের সাথে যুক্ত হয়, যা দেখতে অনেকটা | The Double Helix Medal is named for the iconic structure of the DNA molecule, discovered by James D. Watson, Francis Crick, Maurice Wilkins, and Rosalind Franklin. The study of DNA is central to biological research, and is at the heart of work at CSHL.
+পঞ্চম মোহাম্মদ মৃত্যুর পর ১৯৬১ সালে দ্বিতীয় হাসান মরক্কোর রাজা হন। ১৯৬৩ সালে মরক্কোয় প্রথম সাধারণ নির্বাচন অনুষ্ঠিত হয়। ১৯৬৫ সালে বাদশাহ হাসান জরুরি অবস্থা ঘোষণা করেন এবং সংসদ স্থগিত করেন। ১৯৭১ সালে রাজাকে ক্ষমতাচ্যুত করে প্রজাতন্ত্র প্রতিষ্ঠার একটি ব্যর্থ প্রচেষ্টা করা হয়। ট্রুথ কমিশনের তথ্য অনুসারে হাসানের শাসনামলে বিভিন্ন সহিংসতায় প্রায় ৫৯২ জন মৃত্যুবরণ করেন। | King Hassan II (MSA: (a)l-ḥasan aṯ-ṯānī, Maghrebi Arabic: el-ḥasan ett(s)âni; 9 July 1929 – 23 July 1999) was King of Morocco from 1961 until his death in 1999. He is descended from the Alaouite dynasty. He was the eldest son of Mohammed V, Sultan, then King of Morocco (1909–1961), and his second wife, Lalla Abla bint Tahar (1909–1992). Hassan was known to be one of the most severe rulers of Morocco, widely accused of authoritarian practices and of being an autocrat and a dictator, particularly during the Years of Lead.
 
-### test_query722 · negative_test_query722_00004 · SAME
+### test_query41 · negative_test_query41_00006 · PARTIAL
 
-Windows 194029 / 535112 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 12509 passage 15
+Windows 185771 / 414705 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2594 passage 13
 
-Complementary bases encode sequence information and template copying
+Ifni transfer Polisario foundation and Green March match
 
 Evaluation | Training
 ---|---
-থাকা নিজ-নিজ সম্পূরক নিউক্লিওটাইডের সাথে যুক্ত হয়, যা দেখতে অনেকটা প্যাঁচানো সিঁড়ির ধাপের মতো হয়। এই গঠন নির্দেশ করে যে বংশাণুগত তথ্য ডিএনএ&#x27;র সুতোয় নিউক্লিওটাইডের ক্রমের ওপর নির্ভর করে। এই মডেল ডিএনএ&#x27;র দ্বৈতকরণেরও (duplication) একটি সহজ ব্যাখ্যা দেয়: যদি সুতোগুলো বিচ্ছিন্ন হয়ে যায় তবে পূর্বের সুতোর গঠন অনুসরণ করেই নতুন সম্পূরক সুতো তৈরি হয়। | like a corkscrew). Their double-helix model had two strands of DNA with the nucleotides pointing inward, each matching a complementary nucleotide on the other strand to form what looks like rungs on a twisted ladder. This structure showed that genetic information exists in the sequence of nucleotides on each strand of DNA. The structure also suggested a simple method for replication: if the strands are separated, new partner strands can be reconstructed for each based on the sequence of the old strand. This property is what gives DNA its semi-conservative nature where one
+১৯৬৯ সালে দক্ষিণে ইফনির স্পেনীয় ছিটমহল মরক্কোকে ফিরিয়ে দেওয়া হয়। ১৯৭৩ সালে স্প্যানিশ সাহারায় একটি স্বাধীন রাষ্ট্র প্রতিষ্ঠার লক্ষ্যে পলিসারিও আন্দোলন গঠিত হয়। ১৯৭৫ সালের ৬ নভেম্বর রাজা হাসান মরক্কোর স্বেচ্ছাসেবক বাহিনীকে স্প্যানিশ সাহারায় প্রবেশ করতে বলেন। তখন প্রায় ৩৫০,০০০ বেসামরিক নাগরিক এই বাহিনীর সাথে জড়িত ছিল বলে জানা গেছে। একমাস পরে স্পেন স্প্যানিশ সাহারা ছেড়ে দিয়ে এবং আলজেরিয়ার সামরিক | forced exile. Some 592 people were recorded killed during Hassan&#x27;s rule according to the truth commission. The Spanish enclave of Ifni in the south was returned to Morocco in 1969. The Polisario movement was formed in 1973, with the aim of establishing an independent state in the Spanish Sahara. On 6 November 1975 King Hassan asked for volunteers to cross into the Spanish Sahara. Some 350,000 civilians were reported as being involved in the &quot;Green March&quot;. A month later, Spain agreed to leave the Spanish Sahara, soon to become Western Sahara, and to transfer it to joint Moroccan-Mauritanian control, despite the objections and threats of military intervention by Algeria. Moroccan forces occupied the territory. Moroccan and Algerian troops soon clashed in Western Sahara. Morocco and Mauritania divided up Western Sahara. Fighting between the Moroccan military and Polisario forces continued for many years. The prolonged war was a considerable financial drain on Morocco. In 1983, Hassan cancelled planned elections amid political unrest and economic crisis. In 1984, Morocco left the
 
-### test_query722 · negative_test_query722_00004 · PARTIAL
+### test_query41 · negative_test_query41_00006 · PARTIAL
 
-Windows 194028 / 535111 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12509 passage 15
+Windows 185772 / 1497199 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5771 passage 8
 
-1953 DNA model, X-ray work and paired strands match
+Moroccan and Mauritanian takeover met Algerian opposition
 
 Evaluation | Training
 ---|---
-জেমস ডি. ওয়াটসন এবং ফ্রান্সিস ক্রিক ১৯৫৩ খ্রিষ্টাব্দে মরিস উইলকিন্স ও রোসালিন্ড ফ্রাঙ্কলিনের এক্স-রে ক্রিস্টালোগ্রাফি ব্যবহার করে করা কাজ, যা ডিএনএ সর্পিলাকার (অর্থাৎ কর্ক-স্ক্রূর মত) নির্ধারণ করে তা থেকে ডিএনএ&#x27;র গঠন উদ্‌ঘাটন করেন। তাদের দ্বি-সর্পিল মডেলে দুটো সুতোর মতো অংশ থাকে , যাতে একট সুতোর নিউক্লিওটাইডগুলো ভেতরের দিকে অপর সুতোয় থাকা নিজ-নিজ সম্পূরক নিউক্লিওটাইডের সাথে যুক্ত হয়, যা দেখতে অনেকটা | discovered the phenomenon of transformation (see Griffith&#x27;s experiment): dead bacteria could transfer genetic material to &quot;transform&quot; other still-living bacteria. Sixteen years later, in 1944, the Avery–MacLeod–McCarty experiment identified DNA as the molecule responsible for transformation. Reprint: The role of the nucleus as the repository of genetic information in eukaryotes had been established by Hämmerling in 1943 in his work on the single celled alga Acetabularia. The Hershey–Chase experiment in 1952 confirmed that DNA (rather than protein) is the genetic material of the viruses that infect bacteria, providing further evidence that DNA is the molecule responsible for inheritance. James Watson and Francis Crick determined the structure of DNA in 1953, using the X-ray crystallography work of Rosalind Franklin and Maurice Wilkins that indicated DNA had a helical structure (i.e., shaped like a corkscrew). Their double-helix model had two strands of DNA with the nucleotides pointing inward, each matching a complementary nucleotide on the other strand to form what
+একমাস পরে স্পেন স্প্যানিশ সাহারা ছেড়ে দিয়ে এবং আলজেরিয়ার সামরিক হস্তক্ষেপের হুমকি সত্ত্বেও এটিকে যৌথভাবে মরক্কো-মোরিতানীয় নিয়ন্ত্রণে স্থানান্তর করতে সম্মত হয়। তখন মরক্কোর বাহিনী এলাকাটি দখল করে নেয়। | From 1974, refugees from the contested Spanish Sahara started arriving to the Tindouf area, following an earlier wave from the 1958 unrest. This turned into a major exodus from 1975 onwards, when Morocco and Mauritania seized control of what was then called Western Sahara, and Algeria retaliated by allowing the Polisario Front, a nationalist Sahrawi movement, to use the area as its main base. Sahrawi refugee camps were established in 1975-6 here. The Polisario remains in the province, running the large refugee camps located south of Tindouf city.
 
-### test_query722 · negative_test_query722_00004 · PARTIAL
+### test_query41 · negative_test_query41_00007 · PARTIAL
 
-Windows 194029 / 535097 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12509 passage 5
+Windows 185773 / 414706 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2594 passage 13
 
-Separated strands serve as templates for replication
+War&#x27;s financial cost and 1983 election cancellation
 
 Evaluation | Training
 ---|---
-থাকা নিজ-নিজ সম্পূরক নিউক্লিওটাইডের সাথে যুক্ত হয়, যা দেখতে অনেকটা প্যাঁচানো সিঁড়ির ধাপের মতো হয়। এই গঠন নির্দেশ করে যে বংশাণুগত তথ্য ডিএনএ&#x27;র সুতোয় নিউক্লিওটাইডের ক্রমের ওপর নির্ভর করে। এই মডেল ডিএনএ&#x27;র দ্বৈতকরণেরও (duplication) একটি সহজ ব্যাখ্যা দেয়: যদি সুতোগুলো বিচ্ছিন্ন হয়ে যায় তবে পূর্বের সুতোর গঠন অনুসরণ করেই নতুন সম্পূরক সুতো তৈরি হয়। | mation, redundant with its partner strand. This structure of DNA is the physical basis for inheritance: DNA replication duplicates the genetic information by splitting the strands and using each strand as a template for synthesis of a new partner strand. Genes are arranged linearly along long chains of DNA base-pair sequences. In bacteria, each cell usually contains a single circular genophore, while eukaryotic organisms (such as plants and animals) have their DNA arranged in multiple linear chromosomes. These DNA strands are often extremely long; the largest human chromosome,
+কিছুদিন পর পশ্চিম সাহারায় মরোক্কা ও আলজেরীয় সেনাদের মধ্যে সংঘর্ষ হয় শুরু। তখন মরক্কো এবং মৌরিতানিয়া পশ্চিম সাহারাকে বিভক্ত করে। মরক্কোর সামরিক বাহিনী ও পলিসারিও বাহিনীর মধ্যে লড়াই বহু বছর ধরে চলতে থাকে। দীর্ঘায়িত যুদ্ধ মরক্কোর জন্য একটি উল্লেখযোগ্য আর্থিক হুমকি ছিল। ১৯৮৩ সালে হাসান রাজনৈতিক অস্থিরতা ও অর্থনৈতিক সংকটের মধ্যে পরিকল্পিত নির্বাচন বাতিল করেন। ১৯৮৪ সালে আংশিক স্বীকৃত সাহরাউই গণতান্ত্রিক | . The prolonged war was a considerable financial drain on Morocco. In 1983, Hassan cancelled planned elections amid political unrest and economic crisis. In 1984, Morocco left the Organisation of African Unity in protest at the SADR&#x27;s admission to the body. Polisario claimed to have killed more than 5,000 Moroccan soldiers between 1982 and 1985. Algerian authorities have estimated the number of Sahrawi refugees in Algeria to be 165,000. Diplomatic relations with Algeria were restored in 1988. In 19
 
-### test_query722 · negative_test_query722_00004 · PARTIAL
+### test_query41 · negative_test_query41_00007 · PARTIAL
 
-Windows 194028 / 491485 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 6403 passage 4
+Windows 185773 / 414705 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2594 passage 13
 
-Watson and Crick discovered DNA structure in 1953 with Franklin
+Western Sahara clashes partition and 1983 cancellation
 
 Evaluation | Training
 ---|---
-জেমস ডি. ওয়াটসন এবং ফ্রান্সিস ক্রিক ১৯৫৩ খ্রিষ্টাব্দে মরিস উইলকিন্স ও রোসালিন্ড ফ্রাঙ্কলিনের এক্স-রে ক্রিস্টালোগ্রাফি ব্যবহার করে করা কাজ, যা ডিএনএ সর্পিলাকার (অর্থাৎ কর্ক-স্ক্রূর মত) নির্ধারণ করে তা থেকে ডিএনএ&#x27;র গঠন উদ্‌ঘাটন করেন। তাদের দ্বি-সর্পিল মডেলে দুটো সুতোর মতো অংশ থাকে , যাতে একট সুতোর নিউক্লিওটাইডগুলো ভেতরের দিকে অপর সুতোয় থাকা নিজ-নিজ সম্পূরক নিউক্লিওটাইডের সাথে যুক্ত হয়, যা দেখতে অনেকটা | James Dewey Watson (born April 6, 1928) is an American molecular biologist, geneticist and zoologist, best known as one of the co-discoverers of the structure of DNA in 1953 with Francis Crick and Rosalind Franklin. Watson, Crick, and Maurice Wilkins were awarded the 1962 Nobel Prize in Physiology or Medicine &quot;for their discoveries concerning the molecular structure of nucleic acids and its significance for information transfer in living material&quot;.
+কিছুদিন পর পশ্চিম সাহারায় মরোক্কা ও আলজেরীয় সেনাদের মধ্যে সংঘর্ষ হয় শুরু। তখন মরক্কো এবং মৌরিতানিয়া পশ্চিম সাহারাকে বিভক্ত করে। মরক্কোর সামরিক বাহিনী ও পলিসারিও বাহিনীর মধ্যে লড়াই বহু বছর ধরে চলতে থাকে। দীর্ঘায়িত যুদ্ধ মরক্কোর জন্য একটি উল্লেখযোগ্য আর্থিক হুমকি ছিল। ১৯৮৩ সালে হাসান রাজনৈতিক অস্থিরতা ও অর্থনৈতিক সংকটের মধ্যে পরিকল্পিত নির্বাচন বাতিল করেন। ১৯৮৪ সালে আংশিক স্বীকৃত সাহরাউই গণতান্ত্রিক | forced exile. Some 592 people were recorded killed during Hassan&#x27;s rule according to the truth commission. The Spanish enclave of Ifni in the south was returned to Morocco in 1969. The Polisario movement was formed in 1973, with the aim of establishing an independent state in the Spanish Sahara. On 6 November 1975 King Hassan asked for volunteers to cross into the Spanish Sahara. Some 350,000 civilians were reported as being involved in the &quot;Green March&quot;. A month later, Spain agreed to leave the Spanish Sahara, soon to become Western Sahara, and to transfer it to joint Moroccan-Mauritanian control, despite the objections and threats of military intervention by Algeria. Moroccan forces occupied the territory. Moroccan and Algerian troops soon clashed in Western Sahara. Morocco and Mauritania divided up Western Sahara. Fighting between the Moroccan military and Polisario forces continued for many years. The prolonged war was a considerable financial drain on Morocco. In 1983, Hassan cancelled planned elections amid political unrest and economic crisis. In 1984, Morocco left the
 
-### test_query722 · negative_test_query722_00004 · PARTIAL
+### test_query411 · negative_test_query411_00000 · PARTIAL
 
-Windows 194028 / 487648 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 5278 passage 1
+Windows 190183 / 531660 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12299 passage 1
 
-Watson, Crick and Wilkins clarified DNA structure in 1953
+Curies reported polonium in July 1898 honoring Poland
 
 Evaluation | Training
 ---|---
-জেমস ডি. ওয়াটসন এবং ফ্রান্সিস ক্রিক ১৯৫৩ খ্রিষ্টাব্দে মরিস উইলকিন্স ও রোসালিন্ড ফ্রাঙ্কলিনের এক্স-রে ক্রিস্টালোগ্রাফি ব্যবহার করে করা কাজ, যা ডিএনএ সর্পিলাকার (অর্থাৎ কর্ক-স্ক্রূর মত) নির্ধারণ করে তা থেকে ডিএনএ&#x27;র গঠন উদ্‌ঘাটন করেন। তাদের দ্বি-সর্পিল মডেলে দুটো সুতোর মতো অংশ থাকে , যাতে একট সুতোর নিউক্লিওটাইডগুলো ভেতরের দিকে অপর সুতোয় থাকা নিজ-নিজ সম্পূরক নিউক্লিওটাইডের সাথে যুক্ত হয়, যা দেখতে অনেকটা | tics, which became a major field of research for both scientific and industrial research. By 1953, James D. Watson, Francis Crick and Maurice Wilkins clarified the basic structure of DNA, the genetic material for expressing life in all its forms. In the late 20th century, the possibilities of genetic engineering became practical for the first time, and a massive international effort began
+১৮৯৮ সালের ১৮ জুলাই প্যারিস বিজ্ঞান একাডেমির বিজ্ঞান সভায় ক্যুরি দম্পতি এক বিবৃতি পেশ করেন যার নাম ছিল, &quot;পিচব্লেন্ডে অবস্থিত একটি নতুন তেজস্ক্রিয় পদার্থ সম্বন্ধে&quot;। এখানে তারা একটি নতুন মৌল আবিষ্কারের ইঙ্গিত দেন। মারি ক্যুরি জানান, নতুন মৌলের আবিষ্কার নিশ্চিত হলে তার নাম যেন পোল্যান্ড দেশটির সম্মানে পোলোনিয়াম রাখা হয়। কারণ মারি ক্যুরি পোল্যান্ডে জন্মগ্রহণ করেন এবং তার শৈশব ও কৈশোর সেখানেই কাটে। | a 100-gram sample of pitchblende and ground it with a pestle and mortar. They did not realize at the time that what they were searching for was present in such minute quantities that they would eventually have to process tons of the ore. In July 1898, Curie and her husband published a joint paper announcing the existence of an element which they named &quot;polonium&quot;, in honour of her native Poland, which would for another twenty years remain partitioned among three empires. On 26 December 1898, the Curies announced the existence of a second element, which they named &quot;radium&quot;, from the Latin word for &quot;ray&quot;. In the course of their research, they also coined the word &quot;radioactivity&quot;. To prove their discoveries beyond any doubt, the Curies sought to isolate polonium and radium in pure form. Pitchblende is a complex mineral; the chemical separation of its constituents was an arduous task. The discovery of polonium had been relatively easy; chemically it resembles the element bismuth, and polonium was the only bismuth-like substance in the ore. Radium, however, was more elusive; it is
 
-### test_query722 · negative_test_query722_00004 · PARTIAL
+### test_query411 · negative_test_query411_00000 · PARTIAL
 
-Windows 194028 / 676973 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 6586 passage 9
+Windows 190183 / 531659 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12299 passage 0
 
-Watson and Crick presented helical structure, date differs
+Marie Curie named 1898 polonium after Poland
 
 Evaluation | Training
 ---|---
-জেমস ডি. ওয়াটসন এবং ফ্রান্সিস ক্রিক ১৯৫৩ খ্রিষ্টাব্দে মরিস উইলকিন্স ও রোসালিন্ড ফ্রাঙ্কলিনের এক্স-রে ক্রিস্টালোগ্রাফি ব্যবহার করে করা কাজ, যা ডিএনএ সর্পিলাকার (অর্থাৎ কর্ক-স্ক্রূর মত) নির্ধারণ করে তা থেকে ডিএনএ&#x27;র গঠন উদ্‌ঘাটন করেন। তাদের দ্বি-সর্পিল মডেলে দুটো সুতোর মতো অংশ থাকে , যাতে একট সুতোর নিউক্লিওটাইডগুলো ভেতরের দিকে অপর সুতোয় থাকা নিজ-নিজ সম্পূরক নিউক্লিওটাইডের সাথে যুক্ত হয়, যা দেখতে অনেকটা | User: (I) The sentence “This structure has novel features which are of considerable biological interest” may be one of science’s most famous understatements. I used to live in San Francisco, but I moved to Boston last year. It appeared in April 1963 in the scientific paper where James Watson and Francis Crick presented the structure of the DNA-helix, the molecule that carries genetic information from one generation to the other. But nine years later, in 1962, they shared the Nobel Prize in Physiology or Medicine with Maurice Wilkins, for solving one of the most important of all biological riddles. Half a century later, important new implications of this contribution to science are still coming to light. (II) The common appreciation is that American biologist James Watson and English physicist Francis Crick discovered DNA in the …
+১৮৯৮ সালের ১৮ জুলাই প্যারিস বিজ্ঞান একাডেমির বিজ্ঞান সভায় ক্যুরি দম্পতি এক বিবৃতি পেশ করেন যার নাম ছিল, &quot;পিচব্লেন্ডে অবস্থিত একটি নতুন তেজস্ক্রিয় পদার্থ সম্বন্ধে&quot;। এখানে তারা একটি নতুন মৌল আবিষ্কারের ইঙ্গিত দেন। মারি ক্যুরি জানান, নতুন মৌলের আবিষ্কার নিশ্চিত হলে তার নাম যেন পোল্যান্ড দেশটির সম্মানে পোলোনিয়াম রাখা হয়। কারণ মারি ক্যুরি পোল্যান্ডে জন্মগ্রহণ করেন এবং তার শৈশব ও কৈশোর সেখানেই কাটে। | She named the first chemical element that she discoveredpolonium, which she isolated in 1898after her native country. Curie died in 1934, aged 66, at a sanatorium in Sancellemoz (Haute-Savoie), France, due to aplastic anemia brought on by exposure to radiation while carrying test tubes of radium in her pockets during research, and in the course of her service in World War I mobile X-ray units that she had set up. Biography Early years Maria Skłodowska was born in Warsaw,
 
-### test_query722 · negative_test_query722_00005 · PARTIAL
+### test_query411 · negative_test_query411_00003 · PARTIAL
 
-Windows 194030 / 1345348 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 18880 passage 15
+Windows 190189 / 531669 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12299 passage 6
 
-Protein-coding genes copied to mRNA then translated
+April 12 Academy paper and unusually radioactive pitchblende
 
 Evaluation | Training
 ---|---
-যদিও ডিএনএ&#x27;র গঠন থেকে বংশগতির ব্যাখ্যা প্রদান করা সম্ভব হয়, কিন্তু ডিএনএ কেমন করে কোষের আচরণ নিয়ন্ত্রণ করে তা জানা সম্ভব হয়নি। পরবর্তী বছরগুলোতে বিজ্ঞানীরা ডিএনএ কী করে প্রোটিন তৈরির কাজটি নিয়ন্ত্রণ করে তা বুঝতে চেষ্টা করেন। জানা যায় ডিএনএ ছাঁচ হিসেবে ব্যবহার করে কোষ অনুরুপ বার্তাবাহক আরএনএ (messenger RNA) (নিউক্লিওটাইড যুক্ত অণু, অনেকটা ডিএনএ&#x27;র মতো) তৈরি করে। বার্তাবাহক আরএনএ&#x27;র নিউক্লিওটাইড ক্রম থেকে প্রোটিনে | In much the same way that we use short search queries to navigate the World Wide Web, cells use short segments of genetic code to find and regulate matching information. The proteins that mediate these searches are highly conserved in plants and animals and are essential for viability and fertility. Craig Mello is investigating how these search mechanisms work and how organisms use them to regulate, share, and propagate genetic information. Cells have been living in the &quot;information age&quot; for billions of years and have highly sophisticated ways of handling information. At any given moment cells express thousands of genes, which produce RNA and protein products that carry out all the many functions required for life. For genes that encode proteins, gene expression copies the genetic information into long messenger RNA (mRNA) molecules. Cellular machines called ribosomes then slide along the mRNA, reading the information and assembling the specified protein from chemical building blocks called amino acids. Each of the 20 different amino acids is specified by three-letter words of
+াতব ইউরেনিয়ামের তেজস্ক্রিয়তা বেশি বলে প্রতীয়মান হয়। ধাতবগুলোর মধ্যে আবার পিচব্লেন্ড নামক ইউরেনিয়াম আকরিকের তেজস্ক্রিয়তা ছিল সবচেয়ে বেশি। এ থেকে তারা স্পষ্টতই বুঝতে পারেন, পিচব্লেন্ডে এমন একটি মৌল উপাদান আছে যার তেজস্ক্রিয়তা ইউরেনিয়ামের থেকে অনেক বেশি। এখান থেকেই সন্দেহের সূত্রপাত। ১৮৯৮ সালের ১২ এপ্রিল ক্যুরি দম্পতি তাদের গবেষণা প্রকল্পটির বিবরণ প্যারিস আকাদেমি অফ সাইন্সে পেশ করেন। ১৪ এপ্রিল জি | querel, two years earlier, presented his discovery to the Académie des Sciences the day after he made it, credit for the discovery of radioactivity, and even a Nobel Prize, would instead have gone to Silvanus Thompson. Curie chose the same rapid means of publication. Her paper, giving a brief and simple account of her work, was presented for her to the Académie on 12 April 1898 by her former professor, Gabriel Lippmann. Even so, just as Thompson had been beaten by Becquerel, so Curie was beaten in the race to tell of her discovery that thorium gives off rays in the same way as uranium; two months earlier, Gerhard Carl Schmidt had published his own finding in Berlin. At that time, no one else in the world of physics had noticed what Curie recorded in a sentence of her paper, describing how much greater were the activities of pitchblende and chalcolite than uranium itself: &quot;The fact is very remarkable, and leads to the belief that these minerals may contain an element which is much more active than uranium.&quot; She later would recall how she felt &quot;a passionate desire to verify this
 
-### test_query722 · negative_test_query722_00005 · PARTIAL
+### test_query411 · negative_test_query411_00003 · PARTIAL
 
-Windows 194031 / 1452685 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 269 passage 9
+Windows 190189 / 531670 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12299 passage 6
 
-RNA nucleotide order determines amino acids via genetic code
+Highly radioactive ore suggested element, April 14 work
 
 Evaluation | Training
 ---|---
-র মতো) তৈরি করে। বার্তাবাহক আরএনএ&#x27;র নিউক্লিওটাইড ক্রম থেকে প্রোটিনে অ্যামিনো অ্যাসিডের]] ক্রম তৈরি হয়; নিউক্লিওটাইড ও অ্যামিনো অ্যাসিডের ক্রমের মধ্যে এই রূপান্তরকে বংশগতীয় সঙ্কেত বলে। | In biology, translation is the process in living cells in which proteins are produced using RNA molecules as templates. The generated protein is a sequence of amino acids. This sequence is determined by the sequence of nucleotides in the RNA. The nucleotides are considered three at a time. Each such triple results in addition of one specific amino acid to the protein being generated. The matching from nucleotide triple to amino acid is called the genetic code. The translation is performed by a large complex of functional RNA and proteins called ribosomes. The entire process is called gene expression.
+াতব ইউরেনিয়ামের তেজস্ক্রিয়তা বেশি বলে প্রতীয়মান হয়। ধাতবগুলোর মধ্যে আবার পিচব্লেন্ড নামক ইউরেনিয়াম আকরিকের তেজস্ক্রিয়তা ছিল সবচেয়ে বেশি। এ থেকে তারা স্পষ্টতই বুঝতে পারেন, পিচব্লেন্ডে এমন একটি মৌল উপাদান আছে যার তেজস্ক্রিয়তা ইউরেনিয়ামের থেকে অনেক বেশি। এখান থেকেই সন্দেহের সূত্রপাত। ১৮৯৮ সালের ১২ এপ্রিল ক্যুরি দম্পতি তাদের গবেষণা প্রকল্পটির বিবরণ প্যারিস আকাদেমি অফ সাইন্সে পেশ করেন। ১৪ এপ্রিল জি | and leads to the belief that these minerals may contain an element which is much more active than uranium.&quot; She later would recall how she felt &quot;a passionate desire to verify this hypothesis as rapidly as possible.&quot; On 14 April 1898, the Curies optimistically weighed out a 100-gram sample of pitchblende and ground it with a pestle and mortar. They did not realize at the time that what they were searching for was present in such minute quantities that they would eventually have to process tons of the
 
-### test_query722 · negative_test_query722_00005 · PARTIAL
+### test_query412 · negative_test_query412_00000 · PARTIAL
 
-Windows 194031 / 535095 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12509 passage 4
+Windows 190200 / 1602276 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 21946 passage 6
 
-Nucleotide sequence maps to protein amino acid sequence
+Orissa Trunk main road and Highway 16 connection
 
 Evaluation | Training
 ---|---
-র মতো) তৈরি করে। বার্তাবাহক আরএনএ&#x27;র নিউক্লিওটাইড ক্রম থেকে প্রোটিনে অ্যামিনো অ্যাসিডের]] ক্রম তৈরি হয়; নিউক্লিওটাইড ও অ্যামিনো অ্যাসিডের ক্রমের মধ্যে এই রূপান্তরকে বংশগতীয় সঙ্কেত বলে। | rd (e.g. udkslk). Nonetheless, all words have letters, like all genes must have nucleotides. A quick heuristic that is often used (but not always true) is &quot;one gene, one protein&quot; meaning a singular gene codes for a singular protein type in a cell (enzyme, transcription factor, etc.). The sequence of nucleotides in a gene is read and translated by a cell to produce a chain of amino acids which in turn folds into a protein
+উলুবেড়িয়ায় বিস্তীর্ণ অঞ্চলজুড়ে রয়েছে ১৬ নম্বর জাতীয় সড়ক। এবং শহরের মধ্য দিয়ে চলে গিয়েছে ও.টি. রোড; যা এই নগরের প্রধান সড়ক বা রাজপথ হিসেবে পরিচিত। মুম্ব‌ই রোড এবং ও.টি. রোডের মধ্যে সংযোগকারীর ভূমিকা পালন করে ডোমপাড়া এলাকায় রেলপথের উপরে অবস্থিত উলুবেড়িয়া উড়ালপুল। | Uluberia is located at . It has an average elevation of . It is situated on the banks of the river Hooghly. The main road passing through the heart of the city is Orissa trunk road and is also well connected by National Highway 16. This is an unplanned city hence waterlogging is very common during heavy rainfall. One of the other problems is erosion of the Hooghly River and encroachment of land.
 
-### test_query722 · negative_test_query722_00005 · PARTIAL
+### test_query412 · negative_test_query412_00000 · PARTIAL
 
-Windows 194030 / 1088153 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 50 passage 15
+Windows 190200 / 1602274 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 21946 passage 3
 
-DNA gene copy into RNA templates protein assembly
+National Highway 16 and Odisha Trunk Road cross city
 
 Evaluation | Training
 ---|---
-যদিও ডিএনএ&#x27;র গঠন থেকে বংশগতির ব্যাখ্যা প্রদান করা সম্ভব হয়, কিন্তু ডিএনএ কেমন করে কোষের আচরণ নিয়ন্ত্রণ করে তা জানা সম্ভব হয়নি। পরবর্তী বছরগুলোতে বিজ্ঞানীরা ডিএনএ কী করে প্রোটিন তৈরির কাজটি নিয়ন্ত্রণ করে তা বুঝতে চেষ্টা করেন। জানা যায় ডিএনএ ছাঁচ হিসেবে ব্যবহার করে কোষ অনুরুপ বার্তাবাহক আরএনএ (messenger RNA) (নিউক্লিওটাইড যুক্ত অণু, অনেকটা ডিএনএ&#x27;র মতো) তৈরি করে। বার্তাবাহক আরএনএ&#x27;র নিউক্লিওটাইড ক্রম থেকে প্রোটিনে | speichert. Die DNA liegt im Zellkern, Proteine werden außerhalb davon synthetisiert. Soll nun ein Protein gebaut werden, muss zuerst die Sequenz des zugehörigen Gens übertragen werden. Dazu liest die RNA-Polymerase II dessen Sequenz Baustein für Baustein ab und baut entsprechend wieder Baustein für Baustein ein RNA-Molekül, das die Gensequenz widerspiegelt. Dieses RNA-Molekül kann den Zellkern verlassen und den Ribosomen, den Proteinfabriken der Zelle, als Bauplan dienen.
+উলুবেড়িয়ায় বিস্তীর্ণ অঞ্চলজুড়ে রয়েছে ১৬ নম্বর জাতীয় সড়ক। এবং শহরের মধ্য দিয়ে চলে গিয়েছে ও.টি. রোড; যা এই নগরের প্রধান সড়ক বা রাজপথ হিসেবে পরিচিত। মুম্ব‌ই রোড এবং ও.টি. রোডের মধ্যে সংযোগকারীর ভূমিকা পালন করে ডোমপাড়া এলাকায় রেলপথের উপরে অবস্থিত উলুবেড়িয়া উড়ালপুল। | This city has National Highway 16, South Eastern Railway zone and Cuttack Road pass through it. The Hooghly River surrounds the south part of this town. There is also ferry service from Uluberia to Budge Budge and other towns of Howrah and South 24 Parganas. The town is served by Uluberia railway station. The rapid growth of this city in past few decades have caused bottlenecks in the traffic flow of the city, the station Road, the Odisha trunk and the road connecting Uluberia court and Uluberia Kalibari is highly congested in the peak hours.
 
-### test_query722 · negative_test_query722_00005 · PARTIAL
+### test_query412 · negative_test_query412_00001 · PARTIAL
 
-Windows 194030 / 406904 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2267 passage 5
+Windows 190201 / 1602274 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 21946 passage 3
 
-Messenger RNA transcribed from DNA directs protein synthesis
+South Eastern Railway serves Uluberia station between roads
 
 Evaluation | Training
 ---|---
-যদিও ডিএনএ&#x27;র গঠন থেকে বংশগতির ব্যাখ্যা প্রদান করা সম্ভব হয়, কিন্তু ডিএনএ কেমন করে কোষের আচরণ নিয়ন্ত্রণ করে তা জানা সম্ভব হয়নি। পরবর্তী বছরগুলোতে বিজ্ঞানীরা ডিএনএ কী করে প্রোটিন তৈরির কাজটি নিয়ন্ত্রণ করে তা বুঝতে চেষ্টা করেন। জানা যায় ডিএনএ ছাঁচ হিসেবে ব্যবহার করে কোষ অনুরুপ বার্তাবাহক আরএনএ (messenger RNA) (নিউক্লিওটাইড যুক্ত অণু, অনেকটা ডিএনএ&#x27;র মতো) তৈরি করে। বার্তাবাহক আরএনএ&#x27;র নিউক্লিওটাইড ক্রম থেকে প্রোটিনে | some amino acids specified by more than one codon. Genes encoded in DNA are first transcribed into pre-messenger RNA (mRNA) by proteins such as RNA polymerase. Most organisms then process the pre-mRNA (also known as a primary transcript) using various forms of Post-transcriptional modification to form the mature mRNA, which is then used as a template for protein synthesis by the ribosome. In prokaryotes the mRNA may either be used as soon as it is produced, or
+এখানে অবস্থান করছে দক্ষিণ-পূর্ব রেল‌ওয়ে জোন। উলুবেড়িয়া রেলওয়ে স্টেশন এবং আংশিকভাবে ফুলেশ্বর স্টেশন দ্বারা শহরটি রেল-পরিষেবাপ্রাপ্ত। উলুবেড়িয়া স্টেশনের উত্তর দিকের স্টেশন রোড জাতীয় সড়কে এবং দক্ষিণের স্টেশন রোড ও.টি রোডে গিয়ে মিশছে। অর্থাৎ, উলুবেড়িয়া রেল স্টেশনের অবস্থান শহরের প্রধান দুই সড়কের ঠিক মধ্যবর্তী অঞ্চলে। | This city has National Highway 16, South Eastern Railway zone and Cuttack Road pass through it. The Hooghly River surrounds the south part of this town. There is also ferry service from Uluberia to Budge Budge and other towns of Howrah and South 24 Parganas. The town is served by Uluberia railway station. The rapid growth of this city in past few decades have caused bottlenecks in the traffic flow of the city, the station Road, the Odisha trunk and the road connecting Uluberia court and Uluberia Kalibari is highly congested in the peak hours.
 
-### test_query722 · negative_test_query722_00006 · PARTIAL
+### test_query414 · negative_test_query414_00000 · PARTIAL
 
-Windows 194032 / 865238 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 4714 passage 14
+Windows 190224 / 938916 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 1065 passage 4
 
-Sanger developed chain-termination DNA sequencing in 1977
+Two fruit-fly families distinguished from genus Drosophila
 
 Evaluation | Training
 ---|---
-বংশাণুবিজ্ঞানের এই ব্যাপক অগ্রগতির পর নতুন গবেষণার স্বর্ণদুয়ার খুলে যায়। এদের মধ্যে গুরুত্বপূর্ণ একটি গবেষণা ছিলো ১৯৭৭ সালে ফ্রেডেরিক স্যাঙ্গারের ডিএনএ সিকুয়েন্সিং এর শৃংখল-পরিসমাপ্তি: এই প্রযুক্তি ব্যবহার করে বিজ্ঞানীরা ডিএনএ অণুর নিউক্লিওটাইড অনুক্রম পড়তে সক্ষম হন। ১৯৮৩ সালে ক্যারি ব্যাংকস মুলিস পলিমারেজ শৃংখল বিক্রিয়া উদ্ভাবন করেন, যা কোন মিশ্রণ থেকে ডিএনএ&#x27;র নির্দিষ্ট অংশ আলাদা করার দ্রুত পথ | In 1972, Walter Fiers and his team at the University of Ghent were the first to determine the sequence of a gene: the gene for Bacteriophage MS2 coat protein. The subsequent development of chain-termination DNA sequencing in 1977 by Frederick Sanger improved the efficiency of sequencing and turned it into a routine laboratory tool. An automated version of the Sanger method was used in early phases of the Human Genome Project.
+ড্রসোফিলা হল ছোট মাছিদের একটি গণ যা ড্রসোফিলিডি গোত্রের অন্তর্ভুক্ত। এই গণের সদস্যদেরকে প্রায়ই “ফলের মাছি” অথবা (মাঝেমাঝে) ছোবড়া মাছি, সির্কা মাছি, বা ওয়াইন মাছি বলা হয় কারণ এদের অনেককেই অতিপক্ব বা পচাগলা ফলাদির আশেপাশে ঘুরঘুর করতে দেখা যায়। অনেক সময় এই গণের মাছিগুলোকে আরেকটি ভিন্ন গণের মাছির সাথে গুলিয়ে ফেলা হয়। ঐ গণটির নাম টেফ্রিটিডি যেটি ড্রসোফিলিডি&#x27;&#x27;&#x27;র মতোই ফলের উপর নির্ভরশীল, তবে একে মাঝেমাঝে | The Tephritidae are one of two fly families referred to as fruit flies, the other family being the Drosophilidae. The family Tephritidae does not include the biological model organisms of the genus Drosophila (in the family Drosophilidae), which is often called the &quot;common fruit fly&quot;. Nearly 5,000 described species of tephritid fruit fly are categorized in almost 500 genera of the Tephritidae. Description, recategorization, and genetic analyses are constantly changing the taxonomy of this family. To distinguish them from the Drosophilidae, the Tephritidae are sometimes called peacock flies, in reference to their elaborate and colorful markings. The name comes from the Greek τεφρος, tephros, meaning &quot;ash grey&quot;. They are found in all the biogeographic realms.
 
-### test_query722 · negative_test_query722_00007 · PARTIAL
+### test_query414 · negative_test_query414_00000 · PARTIAL
 
-Windows 194034 / 1074981 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 9955 passage 7
+Windows 190225 / 1620467 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 25083 passage 0
 
-Mendel found discrete heritable units in peas
+Drosophila melanogaster widely used in genetics research
 
 Evaluation | Training
 ---|---
-সবচেয়ে প্রাথমিক স্তরে বংশ হতে বংশান্তরে জীবদেহে বৈশিষ্ট্য স্থানান্তরিত হয় বংশাণুর মাধ্যমে। এই বৈশিষ্ট্যটি প্রথম আবিষ্কার করেন গ্রেগর মেন্ডেল, যখন তিনি মটরশুটিঁর বিভিন্ন বৈশিষ্ট্য পরবর্তী প্রজন্মে পৃথক হয়ে যাওয়া পর্যবেক্ষণ করছিলেন। | La ciencia de la genética nació en 1900, cuando varios investigadores de la reproducción de las plantas descubrieron el trabajo del monje austriaco Gregor Mendel, que aunque fue publicado en 1866 había sido ignorado en la práctica. Mendel, que trabajó con la planta del guisante (chícharo), describió los patrones de la herencia en función de siete pares de rasgos contrastantes que aparecían en siete variedades diferentes de esta planta. Observó que los caracteres se heredaban como unidades separadas, y cada una de ellas lo hacía de forma independiente con respecto a las otras. Señaló que cada progenitor tiene pares de unidades, pero que sólo aporta una unidad de cada pareja a su descendiente. Más tarde, las unidades descritas por Mendel recibieron el nombre de genes. Poco después del redescubrimiento de los trabajos de Mendel, los científicos se dieron cuenta de que los patrones hereditarios que él había descrito eran comparables a la acción de los cromosomas en las células en división, y sugirieron que las unidades mendelianas de la herencia, los genes, se
+রিটিডি যেটি ড্রসোফিলিডি&#x27;&#x27;&#x27;র মতোই ফলের উপর নির্ভরশীল, তবে একে মাঝেমাঝে “প্রকৃত ফলের মাছি” বলা হয়। টেফ্রিটিডি গণের মাছিরা মূলত অপরিপক্ব অথবা পক্ব ফলমূল খেয়ে জীবন ধারণ করে যদিও এদেরকে ফসলের ক্ষতিকারক বালাই বলে গণ্য করা হয়। এমন একটি সংহারক প্রজাতি হল ভূমধ্যসাগরীয় ফলের মাছি। ড্রসোফিলিডি গণের সবচাইতে জনপ্রিয় প্রজাতির নাম ড্রসোফিলা মেলানোগেস্টার (D. melanogaster), কারণ এটি জিনতত্ত্ব গবেষণায় ব্যাপকভাবে ব্যবহৃত হয়েছে, | Drosophila melanogaster is a species of fly (the taxonomic order Diptera) in the family Drosophilidae. The species is often referred to as the fruit fly or lesser fruit fly, or less commonly the &quot;vinegar fly&quot;, &quot;pomace fly&quot;, or &quot;banana fly&quot;. Starting with Charles W. Woodworth&#x27;s 1901 proposal of the use of this species as a model organism, D. melanogaster continues to be widely used for biological research in genetics, physiology, microbial pathogenesis, and life history evolution. As of 2017, six Nobel Prizes have been awarded to drosophilists for their work using the insect.
 
-### test_query722 · negative_test_query722_00007 · PARTIAL
+### test_query414 · negative_test_query414_00000 · PARTIAL
 
-Windows 194034 / 1037794 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 7029 passage 4
+Windows 190226 / 1620467 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 25083 passage 0
 
-Genes transmit traits and Mendel experimented with peas
+Drosophila melanogaster fruit fly model used in genetics
 
 Evaluation | Training
 ---|---
-সবচেয়ে প্রাথমিক স্তরে বংশ হতে বংশান্তরে জীবদেহে বৈশিষ্ট্য স্থানান্তরিত হয় বংশাণুর মাধ্যমে। এই বৈশিষ্ট্যটি প্রথম আবিষ্কার করেন গ্রেগর মেন্ডেল, যখন তিনি মটরশুটিঁর বিভিন্ন বৈশিষ্ট্য পরবর্তী প্রজন্মে পৃথক হয়ে যাওয়া পর্যবেক্ষণ করছিলেন। | Genetik Die Genetik (moderne Wortschöpfung zu griechisch γενεά geneá ‚Abstammung‘, γένεσις génesis ‚Ursprung‘)[1][2] oder Vererbungslehre ist ein Teilgebiet der Biologie. Sie befasst sich mit den Gesetzmäßigkeiten und materiellen Grundlagen der Ausbildung von erblichen Merkmalen und der Weitergabe von Erbanlagen (Genen) an die nächste Generation (Vererbung). Das Wissen, dass individuelle Merkmale über mehrere Generationen hinweg weitergegeben werden, ist relativ jung; Vorstellungen von solchen natürlichen Vererbungsprozessen prägten sich erst im 18. und frühen 19. Jahrhundert aus.[3] Als Begründer der Genetik gilt der Augustinermönch und Hilfslehrer Gregor Mendel, der in den Jahren 1856 bis 1865 im Garten seines Klosters systematisch Kreuzungsexperimente mit Erbsen durchführte und diese statistisch auswertete. So entdeckte er die später nach ihm benannten Mendelschen Regeln, die in der Wissenschaft allerdings erst im Jahr 1900 rezipiert und bestätigt wurden. Der heute weitaus wichtigste Teilbereich der Genetik ist die Molekulargenetik, die in den
+্টার (D. melanogaster), কারণ এটি জিনতত্ত্ব গবেষণায় ব্যাপকভাবে ব্যবহৃত হয়েছে, তাছাড়া বিকাশমূলক জীববিজ্ঞানে এটি একটি প্রচলিত মডেল জীব। জীববিজ্ঞানের আধুনিক গবেষণাপত্রগুলিতে “ফলের মাছি” ও ড্রসোফিলা উভয় পদকে সমার্থকরূপে ব্যবহার করা হয়। তথাপি, ড্রসোফিলার সম্পূর্ণ গণ ১৫০০-এরও অধিক প্রজাতি নিয়ে গঠিত যাদের বাহ্যিক চেহারা, আচরণ, এবং প্রজনন আবাস অত্যন্ত বৈচিত্রপূর্ণ। | Drosophila melanogaster is a species of fly (the taxonomic order Diptera) in the family Drosophilidae. The species is often referred to as the fruit fly or lesser fruit fly, or less commonly the &quot;vinegar fly&quot;, &quot;pomace fly&quot;, or &quot;banana fly&quot;. Starting with Charles W. Woodworth&#x27;s 1901 proposal of the use of this species as a model organism, D. melanogaster continues to be widely used for biological research in genetics, physiology, microbial pathogenesis, and life history evolution. As of 2017, six Nobel Prizes have been awarded to drosophilists for their work using the insect.
 
-### test_query722 · negative_test_query722_00007 · PARTIAL
+### test_query414 · negative_test_query414_00000 · PARTIAL
 
-Windows 194034 / 1088365 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 71 passage 4
+Windows 190224 / 1620467 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 25083 passage 0
 
-Genes transmit traits; Mendel&#x27;s pea experiments established inheritance
+Drosophilidae fruit flies also called vinegar and pomace
 
 Evaluation | Training
 ---|---
-সবচেয়ে প্রাথমিক স্তরে বংশ হতে বংশান্তরে জীবদেহে বৈশিষ্ট্য স্থানান্তরিত হয় বংশাণুর মাধ্যমে। এই বৈশিষ্ট্যটি প্রথম আবিষ্কার করেন গ্রেগর মেন্ডেল, যখন তিনি মটরশুটিঁর বিভিন্ন বৈশিষ্ট্য পরবর্তী প্রজন্মে পৃথক হয়ে যাওয়া পর্যবেক্ষণ করছিলেন। | Cuando se habla de caracteres hereditarios, se hace referencia a los rasgos (morfológicos, anatómicos, fisiológicos, conductuales, bioquímicos, citológicos, moleculares…) transmitidos por los genes. O, de una forma más simple, estos caracteres hereditarios son esos rasgos por los que popularmente se dice eso de “te pareces a…”, “eres igual a… cuando tenía tu edad”, “tienes los mismos… (ojos, gestos) que…”. Pero, como la propia definición indica, no solo son rasgos visibles o de comportamiento, sino que, también se refieren a aspectos como la salud, como es el caso de enfermedades hereditarias, es decir patologías de los padres o abuelos que también padecen los hijos. De los guisantes a la doble hélice En este punto se hace necesario hablar de Gregor Johann Mendel (1822-1884). El científico fue un monje y naturalista austriaco. Conocido por llevar a cabo experimentos con guisantes que le permitieron formular las tres conocidas “Leyes de Mendel” (postuladas en el año 1865), fueron estas leyes las que asentaron la base de la herencia genética.
+ড্রসোফিলা হল ছোট মাছিদের একটি গণ যা ড্রসোফিলিডি গোত্রের অন্তর্ভুক্ত। এই গণের সদস্যদেরকে প্রায়ই “ফলের মাছি” অথবা (মাঝেমাঝে) ছোবড়া মাছি, সির্কা মাছি, বা ওয়াইন মাছি বলা হয় কারণ এদের অনেককেই অতিপক্ব বা পচাগলা ফলাদির আশেপাশে ঘুরঘুর করতে দেখা যায়। অনেক সময় এই গণের মাছিগুলোকে আরেকটি ভিন্ন গণের মাছির সাথে গুলিয়ে ফেলা হয়। ঐ গণটির নাম টেফ্রিটিডি যেটি ড্রসোফিলিডি&#x27;&#x27;&#x27;র মতোই ফলের উপর নির্ভরশীল, তবে একে মাঝেমাঝে | Drosophila melanogaster is a species of fly (the taxonomic order Diptera) in the family Drosophilidae. The species is often referred to as the fruit fly or lesser fruit fly, or less commonly the &quot;vinegar fly&quot;, &quot;pomace fly&quot;, or &quot;banana fly&quot;. Starting with Charles W. Woodworth&#x27;s 1901 proposal of the use of this species as a model organism, D. melanogaster continues to be widely used for biological research in genetics, physiology, microbial pathogenesis, and life history evolution. As of 2017, six Nobel Prizes have been awarded to drosophilists for their work using the insect.
 
-### test_query722 · negative_test_query722_00007 · PARTIAL
+### test_query415 · negative_test_query415_00000 · PARTIAL
 
-Windows 194034 / 485374 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 3860 passage 14
+Windows 190245 / 1474050 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2777 passage 3
 
-Mendel studied discrete inheritance patterns in peas
+Vithoba&#x27;s main temple debated, existed by thirteenth century
 
 Evaluation | Training
 ---|---
-সবচেয়ে প্রাথমিক স্তরে বংশ হতে বংশান্তরে জীবদেহে বৈশিষ্ট্য স্থানান্তরিত হয় বংশাণুর মাধ্যমে। এই বৈশিষ্ট্যটি প্রথম আবিষ্কার করেন গ্রেগর মেন্ডেল, যখন তিনি মটরশুটিঁর বিভিন্ন বৈশিষ্ট্য পরবর্তী প্রজন্মে পৃথক হয়ে যাওয়া পর্যবেক্ষণ করছিলেন। | In breeding experiments between 1856 and 1865, Gregor Mendel first traced inheritance patterns of certain traits in pea plants and showed that they obeyed simple statistical rules with some traits being dominant and others being recessive. These patterns of Mendelian inheritance demonstrated that application of statistics to inheritance could be highly useful; they also contradicted 19th century theories of blending inheritance as the traits remained discrete through multiple generation of hybridization.
+বিঠোবার ইতিহাস অনুসন্ধান করতে গিয়ে গবেষকরা প্রায়শই পণ্ঢরপুরে বিঠোবার প্রধান মন্দিরটির কাল নিরুপণকে গুরুত্ব দেন। এই মন্দিরটিকেই বিঠোবার প্রাচীনতম মন্দির মনে করা হয়। এই মন্দিরের সবচেয়ে পুরনো অংশটি খ্রিস্টীয় ১২শ ও ১৩শ শতাব্দীতে নির্মিত। মন্দিরের অধিকাংশ অংশ নির্মিত হয়েছিল খ্রিস্টীয় ১৭শ শতাব্দীতে। উল্লেখ্য, মন্দিরটি এর মধ্যে কখনই বিলুপ্ত হয়নি। ভাণ্ডারকরের মতে, এই মন্দির প্রথম কবে প্রতিষ্ঠিত হয়েছিল | The historiography of Vithoba and his sect is an area of continuing debate, even regarding his name. Though the origins of both his sect and his main temple are likewise debated, there is clear evidence that they already existed by the 13th century.
 
-### test_query723 · negative_test_query723_00001 · PARTIAL
+### test_query415 · negative_test_query415_00000 · PARTIAL
 
-Windows 194037 / 763593 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9206 passage 1
+Windows 190246 / 1474050 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2777 passage 3
 
-Early Christian caregivers and British senior nurse title Sister
+Main temple&#x27;s uncertain origins and thirteenth-century existence
 
 Evaluation | Training
 ---|---
-আধুনিককালে নার্সিং সেবা গড়ে উঠার পূর্বে খ্রীষ্টান যাজিকা বা নান এবং সামরিক বাহিনীতে প্রায়শঃই নার্সিংজাতীয় সেবাকার্য্য পরিচালিত হতো। ধর্মীয় এবং সামরিক বাহিনীর ব্যবহৃত সেবাকার্য্যের বিষয়গুলো বর্তমানে পৃথিবীর বিভিন্ন দেশে প্রতিপালিত হয়। যুক্তরাজ্যে জ্যেষ্ঠা নারী সেবিকাগণ সিস্টার নামে পরিগণিত হয়ে থাকেন। | The History of Nursing in the United Kingdom tells of the development of the profession of Nursing in the United Kingdom since the 1850s. The history of nursing itself dates back to ancient times, where the sick could be cared for in temples and houses of worship. In the early Christian era nursing duties were undertaken by certain women in the Church, their services being extended to patients in their homes. These women had no real training by today&#x27;s standards, but experience taught them valuable skills, especially in the use of herbs and folk drugs, and some gained fame as the physicians of their era. Remnants of the religious nature of nurses remains in Britain today, especially with the retention of the term &quot;Sister&quot; for a senior female nurse.
+ুপ্ত হয়নি। ভাণ্ডারকরের মতে, এই মন্দির প্রথম কবে প্রতিষ্ঠিত হয়েছিল তার তারিখটি অস্পষ্ট। তবে তিনি মনে করেন, খ্রিস্টীয় ১৩শ শতাব্দীতে এই মন্দিরটির অস্তিত্ব ছিল। এস. জি. তুলপুলের মতে, ১১৮৯ সালেও এই মন্দিরটির অস্তিত্ব ছিল। মন্দিরের বর্তমান স্থানে একটি ছোটো বিঠোবা মন্দিরের প্রতিষ্ঠার কথা ১১৮৯ সালের একটি স্মারকে উৎকীর্ণ রয়েছে। এর থেকেই তুলপুলে এই সিদ্ধান্তে উপনীত হয়েছেন যে, বিঠোবা উপাসনা ১১৮৯ খ্রিষ্টাব্দের | The historiography of Vithoba and his sect is an area of continuing debate, even regarding his name. Though the origins of both his sect and his main temple are likewise debated, there is clear evidence that they already existed by the 13th century.
 
-### test_query723 · negative_test_query723_00002 · PARTIAL
+### test_query415 · negative_test_query415_00004 · PARTIAL
 
-Windows 194038 / 858583 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 2033 passage 9
+Windows 190257 / 1474051 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2777 passage 4
 
-Nightingale professionalized nursing after Crimea and authored Notes
+Mate says Pundalik persuaded Vishnuvardhana to build temple
 
 Evaluation | Training
 ---|---
-ক্রিমিয়ার যুদ্ধে নার্সিং ইতিহাসে বৈপ্লবিক উন্নয়ন ও পরিবর্তন ঘটেছিল। এতে ইংরেজ নার্স ফ্লোরেন্স নাইটিঙ্গেল পেশাদারী পর্যায়ে নার্সিংয়ের পরিধি এবং নীতিমালা প্রণয়ন ও বিশ্লেষণপূর্বক তার প্রণীত নোটস অন নার্সিং গ্রন্থে উল্লেখ করেছেন। | Florence Nightingale laid the foundations of professional nursing after the Crimean War. Her Notes on Nursing (1859) became popular. The Nightingale model of professional education, having set up the first school of nursing that is connected to a continuously operating hospital and medical school, spread widely in Europe and North America after 1870. Nightingale was also a pioneer of the graphical presentation of statistical data.
+ড় উৎসের তত্ত্বটি স্বীকার করেন না। এম. এস. মেটের মতে, পুন্ডলিক হোয়সল রাজা বিষ্ণুবর্ধনকে পণ্ঢরপুরের বিষ্ণু মন্দিরটি নির্মাণে রাজি করানোর কাজে প্রধান ভূমিকা গ্রহণ করেছিলেন। সেই হিসেবে তিনি নিজে ছিলেন খ্রিস্টীয় ১২শ শতাব্দীর ব্যক্তিত্ব। রিসিড (১৯৬৫), ধনপালবর (১৯৭২) ও ভডেভিল (১৯৭৪) পুন্ডরিকের ঐতিহাসিকতা নিয়ে প্রশ্ন তুলেছেন। তারা তাকে পৌরাণিক চরিত্র হিসেবে খারিজ করে দিয়েছেন। | According to research scholar M. S. Mate of the Deccan College, Pundalik—who is assumed to be a historical figure—was instrumental in persuading the Hoysala king Vishnuvardhana alias Bittidev to build the Pandharpur temple dedicated to Vishnu. The deity was subsequently named as Vitthala, a derivative of Bittidev, by the builder-king. Other variants of the name include (King Vitthala), and (Mother Vitthala). The people of Gujarat add the suffix -nath (Lord) to Vitthala, which yields the name Vitthal-nath. The additional honorific suffix -ji may be added, giving the name Vitthalnathji. This name is generally used in the Pushtimarg sect.
 
-### test_query723 · negative_test_query723_00002 · PARTIAL
+### test_query415 · negative_test_query415_00006 · PARTIAL
 
-Windows 194038 / 481707 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 1830 passage 1
+Windows 190260 / 1474052 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 2777 passage 5
 
-Crimean War prompted Nightingale&#x27;s professionalization of nursing
+Vithoba&#x27;s possible Shaiva status and Pandharpur Shiva worship
 
 Evaluation | Training
 ---|---
-ক্রিমিয়ার যুদ্ধে নার্সিং ইতিহাসে বৈপ্লবিক উন্নয়ন ও পরিবর্তন ঘটেছিল। এতে ইংরেজ নার্স ফ্লোরেন্স নাইটিঙ্গেল পেশাদারী পর্যায়ে নার্সিংয়ের পরিধি এবং নীতিমালা প্রণয়ন ও বিশ্লেষণপূর্বক তার প্রণীত নোটস অন নার্সিং গ্রন্থে উল্লেখ করেছেন। | The Crimean War was one of the first conflicts to use modern technologies such as explosive naval shells, railways, and telegraphs.(Preface) The war was one of the first to be documented extensively in written reports and photographs. As the legend of the &quot;Charge of the Light Brigade&quot; demonstrates, the war quickly became an iconic symbol of logistical, medical and tactical failures and mismanagement. The reaction in the UK was a demand for professionalization, most famously achieved by Florence Nightingale, who gained worldwide attention for pioneering modern nursing while treating the wounded.
+কোনও কোনও সম্প্রদায়ে বিঠোবাকে শিবের রূপভেদ হিসেবেও পূজা করা হয়। ধাঙ্গরেরা এখনও বিঠোবাকে বীরোবা নামে এক দেবতার ভ্রাতা এবং এক শৈব দেবতা মনে করে। তারা বিঠোবাকে বৈষ্ণব দেবতা মনে করে না। আন্ডারহিলের মতে, পণ্ঢরপুরের মন্দিরটি বিষ্ণু-শিব উপাসক ভাগবত সম্প্রদায়ের প্রতিষ্ঠা করা বিষ্ণু-শিব যুগলের মন্দির। ভাগবত সম্প্রদায়ের কাছে ‘ভাগবত’ বলতে বিষ্ণু-শিব রূপী ঈশ্বরকেই বোঝায়। যদিও পণ্ঢরপুর মন্দিরের প্রধান পুরোহিত | Panduranga (, , ; all ), also spelt as Pandurang and Pandaranga, is another popular epithet for Vithoba, which means &#x27;the white god&#x27; in Sanskrit. The Jain author-saint Hemachandra (1089–1172 AD) notes it is also used as an epithet for the god Rudra-Shiva. Even though Vithoba is depicted with dark complexion, he is called a &quot;white god&quot;. Bhandarkar explains this paradox, proposing that Panduranga may be an epithet for the form of Shiva worshipped in Pandharpur, and whose temple still stands. Later, with the increasing popularity of Vithoba&#x27;s cult, this was also transferred to Vithoba. Another theory suggests that Vithoba may initially have been a Shaiva god (related to Shiva), only later identified with Vishnu, thus explaining the usage of Panduranga for Vithoba. Crooke, however, proposed that Panduranga is a Sanskritised form of Pandaraga (belonging to Pandarga), referring to the old name of Pandharpur. Another name, Pandharinath, also refers to Vithoba as the lord of Pandhari (yet another variant for Pandharpur).
 
-### test_query723 · negative_test_query723_00002 · PARTIAL
+### test_query417 · negative_test_query417_00000 · PARTIAL
 
-Windows 194038 / 454646 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4632 passage 0
+Windows 190276 / 595695 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16624 passage 0
 
-Nightingale organized Crimean nursing and founded professional training
+Isis briefly revives Osiris to conceive Horus
 
 Evaluation | Training
 ---|---
-ক্রিমিয়ার যুদ্ধে নার্সিং ইতিহাসে বৈপ্লবিক উন্নয়ন ও পরিবর্তন ঘটেছিল। এতে ইংরেজ নার্স ফ্লোরেন্স নাইটিঙ্গেল পেশাদারী পর্যায়ে নার্সিংয়ের পরিধি এবং নীতিমালা প্রণয়ন ও বিশ্লেষণপূর্বক তার প্রণীত নোটস অন নার্সিং গ্রন্থে উল্লেখ করেছেন। | Florence Nightingale, (; 12 May 1820 – 13 August 1910) was a celebrated English social reformer and statistician, and the founder of modern nursing. She came to prominence while serving as a manager of nurses trained by her during the Crimean War, where she organised the tending to wounded soldiers. She gave nursing a highly favourable reputation and became an icon of Victorian culture, especially in the persona of &quot;The Lady with the Lamp&quot; making rounds of wounded soldiers at night. Some recent commentators have asserted Nightingale&#x27;s achievements in the Crimean War were exaggerated by the media at the time, to satisfy the public&#x27;s need for a hero. Nevertheless, critics agree on the decisive importance of her follow-up achievements in professionalising nursing roles for women. In 1860, Nightingale laid the foundation of professional nursing with the establishment of her nursing school at St Thomas&#x27; Hospital in London. It was the first secular nursing school in the world, now part of King&#x27;s College London. In recognition of her pioneering work in nursing, the Nightingale
+মিথের একটি সংস্করণে, আইসিস ওসিরিসকে সংক্ষিপ্তভাবে পুনরুজ্জীবিত করার জন্য একটি জাদুমন্ত্র ব্যবহার করেছিল যাতে সে তাকে গর্ভধারণ করতে পারে। ওসিরিসকে সুগন্ধিকরণ এবং কবর দেওয়ার পর, আইসিস গর্ভধারণ করে এবং তাদের পুত্র হোরাসকে জন্ম দেয়। তারপরে ওসিরিস পাতালের দেবতা হিসাবে বেঁচে ছিলেন। তার মৃত্যু এবং পুনরুত্থানের কারণে, ওসিরিস নীল নদের বন্যা এবং পশ্চাদপসরণ এবং এইভাবে নীল উপত্যকা বরাবর ফসলের বার্ষিক বৃদ্ধি এবং | s, and the process of Osiris&#x27; restoration reflects Egyptian traditions of embalming and burial. Isis then briefly revives Osiris to conceive an heir with him: the god Horus. The next portion of the myth concerns Horus&#x27; birth and childhood. Isis gives birth to and raises her son in secluded places, hidden from the menace of Set. The episodes in this phase of the myth concern Isis&#x27; efforts to protect her
 
-### test_query723 · negative_test_query723_00002 · PARTIAL
+### test_query417 · negative_test_query417_00000 · PARTIAL
 
-Windows 194038 / 1615160 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 24162 passage 2
+Windows 190276 / 595694 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16624 passage 0
 
-Nightingale founded modern nursing through Crimean War service
+Isis restored Osiris and conceived Horus
 
 Evaluation | Training
 ---|---
-ক্রিমিয়ার যুদ্ধে নার্সিং ইতিহাসে বৈপ্লবিক উন্নয়ন ও পরিবর্তন ঘটেছিল। এতে ইংরেজ নার্স ফ্লোরেন্স নাইটিঙ্গেল পেশাদারী পর্যায়ে নার্সিংয়ের পরিধি এবং নীতিমালা প্রণয়ন ও বিশ্লেষণপূর্বক তার প্রণীত নোটস অন নার্সিং গ্রন্থে উল্লেখ করেছেন। | Florence Nightingale (; 12 May 1820 – 13 August 1910) was an English social reformer, statistician and the founder of modern nursing. Nightingale came to prominence while serving as a manager and trainer of nurses during the Crimean War, in which she organised care for wounded soldiers at Constantinople. She significantly reduced death rates by improving hygiene and living standards. Nightingale gave nursing a favourable reputation and became an icon of Victorian culture, especially in the persona of &quot;The Lady with the Lamp&quot; making rounds of wounded soldiers at night.
+মিথের একটি সংস্করণে, আইসিস ওসিরিসকে সংক্ষিপ্তভাবে পুনরুজ্জীবিত করার জন্য একটি জাদুমন্ত্র ব্যবহার করেছিল যাতে সে তাকে গর্ভধারণ করতে পারে। ওসিরিসকে সুগন্ধিকরণ এবং কবর দেওয়ার পর, আইসিস গর্ভধারণ করে এবং তাদের পুত্র হোরাসকে জন্ম দেয়। তারপরে ওসিরিস পাতালের দেবতা হিসাবে বেঁচে ছিলেন। তার মৃত্যু এবং পুনরুত্থানের কারণে, ওসিরিস নীল নদের বন্যা এবং পশ্চাদপসরণ এবং এইভাবে নীল উপত্যকা বরাবর ফসলের বার্ষিক বৃদ্ধি এবং | -Atum to his descendants Shu and Geb—in which the kingship passes to the male in each generation of the Ennead—is common. Both of them face revolts that parallel those in the reign of the sun god, but the revolt that receives the most attention in Egyptian sources is the one in the reign of Geb&#x27;s heir Osiris. Osiris myth The collection of episodes surrounding Osiris&#x27; death and succession is the most elaborate of all Egyptian myths, and it had the most widespread influence in Egyptian culture. In the first portion of the myth, Osiris, who is associated with both fertility and kingship, is killed and his position usurped by his brother Set. In some versions of the myth, Osiris is actually dismembered and the pieces of his corpse scattered across Egypt. Osiris&#x27; sister and wife, Isis, finds her husband&#x27;s body and restores it to wholeness. She is assisted by funerary deities such as Nephthys and Anubis, and the process of Osiris&#x27; restoration reflects Egyptian traditions of embalming and burial. Isis then briefly revives Osiris to conceive an heir with him: the god Horus. The
 
-### test_query723 · negative_test_query723_00003 · PARTIAL
+### test_query417 · negative_test_query417_00001 · PARTIAL
 
-Windows 194039 / 1548476 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 13150 passage 8
+Windows 190278 / 595694 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16624 passage 0
 
-Linda Richards first trained American nurse founded programs
+Osiris murdered by Set and body dismembered
 
 Evaluation | Training
 ---|---
-পেশাদারী পর্যায়ে এ পেশার মানোন্নয়নে অন্যান্য গুরুত্বপূর্ণ নার্স ব্যক্তিত্বরূপে ম্যারি সীকোল, এগনেস এলিজাবেথ জোন্স এবং লিন্ডা রিচার্ড ইতিহাসে চিহ্নিত হয়ে আছেন। ম্যারি সীকোল ক্রিমিয়ায় কাজ করেছেন; এগনেস এলিজাবেথ জোন্স ও লিন্ডা রিচার্ডস গুণগত মানসম্পন্ন নার্সিং বিদ্যালয় মার্কিন যুক্তরাষ্ট্র ও জাপানে প্রতিষ্ঠা করেন। তন্মধ্যে - লিন্ডা রিচার্ডস আমেরিকার প্রথম পেশাদার ও প্রশিক্ষিত নার্সরূপে ১৮৭৩ সালে | Linda Richards (July 27, 1841 – April 16, 1930) was the first professionally trained American nurse. She established nursing training programs in the United States and Japan, and created the first system for keeping individual medical records for hospitalized patients.
+ডিওডোরাস সিকুলাস পৌরাণিক কাহিনীর আরেকটি সংস্করণ মতে ওসিরিসকে একজন প্রাচীন রাজা হিসাবে বর্ণনা করা হয়েছিল যিনি মিশরীয়দের কৃষি সহ সভ্যতার শিল্প শিখিয়েছিলেন, তারপরে মিসরে ফিরে আসার আগে তার বোন আইসিস, সাট্যার এবং নয়টি মিউজের সাথে বিশ্ব ভ্রমণ করেছিলেন। ওসিরিস তার দুষ্ট ভাই টাইফন দ্বারা খুন হয়েছিল, যিনি সেটের সাথে চিহ্নিত হয়েছিল। টাইফন মৃতদেহটিকে ছাব্বিশটি টুকরোতে বিভক্ত করেছিল, যা সে তার সহযোগী | -Atum to his descendants Shu and Geb—in which the kingship passes to the male in each generation of the Ennead—is common. Both of them face revolts that parallel those in the reign of the sun god, but the revolt that receives the most attention in Egyptian sources is the one in the reign of Geb&#x27;s heir Osiris. Osiris myth The collection of episodes surrounding Osiris&#x27; death and succession is the most elaborate of all Egyptian myths, and it had the most widespread influence in Egyptian culture. In the first portion of the myth, Osiris, who is associated with both fertility and kingship, is killed and his position usurped by his brother Set. In some versions of the myth, Osiris is actually dismembered and the pieces of his corpse scattered across Egypt. Osiris&#x27; sister and wife, Isis, finds her husband&#x27;s body and restores it to wholeness. She is assisted by funerary deities such as Nephthys and Anubis, and the process of Osiris&#x27; restoration reflects Egyptian traditions of embalming and burial. Isis then briefly revives Osiris to conceive an heir with him: the god Horus. The
 
-### test_query723 · negative_test_query723_00003 · PARTIAL
+### test_query417 · negative_test_query417_00002 · PARTIAL
 
-Windows 194040 / 1548476 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 13150 passage 8
+Windows 190282 / 595694 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16624 passage 0
 
-Linda Richards was first professionally trained American nurse
+Dismembered Osiris restored by Isis, who conceives Horus
 
 Evaluation | Training
 ---|---
-া রিচার্ডস আমেরিকার প্রথম পেশাদার ও প্রশিক্ষিত নার্সরূপে ১৮৭৩ সালে বোস্টনের নিউ ইংল্যান্ড হসপিটাল ফর উইম্যান এন্ড চিল্ড্রেন থেকে স্নাতক ডিগ্রী অর্জন করেছিলেন। | Linda Richards (July 27, 1841 – April 16, 1930) was the first professionally trained American nurse. She established nursing training programs in the United States and Japan, and created the first system for keeping individual medical records for hospitalized patients.
+] উর্বরতার এন্ড্রোজিনাস চরিত্র&quot; এর উপর জোর দিয়েছেন। উদাহরণ স্বরূপ, ওসিরিসের উর্বরতা কাস্ট্রেটেড/টুকরো টুকরো হওয়া এবং দেবী আইসিস দ্বারা পুনরায় একত্রিত হওয়া উভয় থেকেই আসতে হবে, যার আলিঙ্গন তার ওসিরিস অনুরূপ নিখুত রাজা, হোরাস তৈরি করে। আরও, সমাধি-শিলালিপি দ্বারা প্রমাণিত, মহিলা এবং পুরুষ উভয়েই তাদের মৃত্যুর সময় ওসিরিসের সাথে একত্রিত (শনাক্তকরণ) করতে পারে, আরেকটি প্রমাণ যা ওসিরিসের অ্যান্ড্রোজিনাস | -Atum to his descendants Shu and Geb—in which the kingship passes to the male in each generation of the Ennead—is common. Both of them face revolts that parallel those in the reign of the sun god, but the revolt that receives the most attention in Egyptian sources is the one in the reign of Geb&#x27;s heir Osiris. Osiris myth The collection of episodes surrounding Osiris&#x27; death and succession is the most elaborate of all Egyptian myths, and it had the most widespread influence in Egyptian culture. In the first portion of the myth, Osiris, who is associated with both fertility and kingship, is killed and his position usurped by his brother Set. In some versions of the myth, Osiris is actually dismembered and the pieces of his corpse scattered across Egypt. Osiris&#x27; sister and wife, Isis, finds her husband&#x27;s body and restores it to wholeness. She is assisted by funerary deities such as Nephthys and Anubis, and the process of Osiris&#x27; restoration reflects Egyptian traditions of embalming and burial. Isis then briefly revives Osiris to conceive an heir with him: the god Horus. The
 
-### test_query724 · negative_test_query724_00000 · PARTIAL
+### test_query417 · negative_test_query417_00003 · PARTIAL
 
-Windows 194047 / 1555899 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 14280 passage 8
+Windows 190284 / 557276 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13949 passage 13
 
-Varahamihira&#x27;s astronomical compendium belongs to late Gupta era
+Sprouting crops signify Osiris&#x27;s resurrection at annual festival
 
 Evaluation | Training
 ---|---
-বরাহমিহির প্রাচীন ভারতের গুপ্ত সাম্রাজ্যের সমসাময়িক (আনুমানিক ৫০৫ - ৫৮৭) একজন বিখ্যাত দার্শনিক, জ্যোতির্বিজ্ঞানী, গণিতবিদ ও কবি। তিনি পঞ্চসিদ্ধান্তিকা নামের একটি মহাসংকলনগ্রন্থ রচনা করেন, যাতে তার জীবদ্দশার সময়কার গ্রিক, মিশরীয়, রোমান ও ভারতীয় জ্যোতির্বিজ্ঞানের সার লিপিবদ্ধ হয়েছে। তিনি দক্ষিণ এশিয়ার ইতিহাসের সবচেয়ে বিখ্যাত ও জনপ্রিয় বিজ্ঞানীদের অন্যতম। জ্যোতির্বিজ্ঞান ছাড়াও গণিতশাস্ত্র, | The classical era of Indian astronomy begins in the late Gupta era, in the 5th to 6th centuries. The Pañcasiddhāntikā by Varāhamihira (505 CE) approximates the method for determination of the meridian direction from any three positions of the shadow using a gnomon. By the time of Aryabhata the motion of planets was treated to be elliptical rather than circular. Other topics included definitions of different units of time, eccentric models of planetary motion, epicyclic models of planetary motion, and planetary longitude corrections for various terrestrial locations.
+প্লুটার্ক এবং অন্যরা উল্লেখ করেছেন যে ওসিরিসের জন্য বলিদান ছিল &quot;বিষণ্ণ, গম্ভীর এবং শোকাবহ।।&quot; (আইসিস এবং ওসিরিস, ৬৯) এবং যে মহান রহস্য উৎসব , যা উদযাপিত হয় দুটি পর্বে , Abydos এ দেবতার মৃত্যুর স্মরণে শুরু হয়েছিল, সে একই দিনে মাটিতে শস্য রোপণ করা হয়েছিল (আইসিস এবং ওসিরিস, ১৩)। বার্ষিক উৎসবে &quot;ওসিরিস বেডস&quot; নির্মাণ জড়িতঅঙ্কুরিত বীজটি মৃতদের মধ্য থেকে ওসিরিসের পুনরুত্থানের প্রতীক। তুতানখামুনের সমাধিতে প্রায় আদিম উদাহরণ | in addition to maintaining maat for the gods, celebrated deities&#x27; life-giving generosity and encouraged them to remain benevolent rather than vengeful. Festivals often involved a ceremonial procession in which a cult image was carried out of the temple in a barque-shaped shrine. These processions served various purposes. In Roman times, when local deities of all kinds were believed to have power over the Nile inundation, processions in many communities carried temple images to the riverbanks so the gods could invoke a large and fruitful flood. Processions also traveled between temples, as when the image of Hathor from Dendera Temple visited her consort Horus at the Temple of Edfu. Rituals for a god were often based in that deity&#x27;s mythology. Such rituals were meant to be repetitions of the events of the mythic past, renewing the beneficial effects of the original events. In the Khoiak festival in honor of Osiris, his death and resurrection were ritually reenacted at a time when crops were beginning to sprout. The returning greenery symbolized the renewal of the god&#x27;s own life.
 
-### test_query724 · negative_test_query724_00000 · PARTIAL
+### test_query418 · negative_test_query418_00006 · PARTIAL
 
-Windows 194047 / 596089 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16649 passage 11
+Windows 190302 / 404635 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2177 passage 3
 
-Varahamihira compiled foreign astronomy in Pañca-siddhāntikā
+Eris thought bigger, prompting IAU definition in 2006
 
 Evaluation | Training
 ---|---
-বরাহমিহির প্রাচীন ভারতের গুপ্ত সাম্রাজ্যের সমসাময়িক (আনুমানিক ৫০৫ - ৫৮৭) একজন বিখ্যাত দার্শনিক, জ্যোতির্বিজ্ঞানী, গণিতবিদ ও কবি। তিনি পঞ্চসিদ্ধান্তিকা নামের একটি মহাসংকলনগ্রন্থ রচনা করেন, যাতে তার জীবদ্দশার সময়কার গ্রিক, মিশরীয়, রোমান ও ভারতীয় জ্যোতির্বিজ্ঞানের সার লিপিবদ্ধ হয়েছে। তিনি দক্ষিণ এশিয়ার ইতিহাসের সবচেয়ে বিখ্যাত ও জনপ্রিয় বিজ্ঞানীদের অন্যতম। জ্যোতির্বিজ্ঞান ছাড়াও গণিতশাস্ত্র, | was translated from Greek to Sanskrit by Yavanesvara during the 2nd century, under the patronage of the Western Satrap Saka king Rudradaman I. Rudradaman&#x27;s capital at Ujjain &quot;became the Greenwich of Indian astronomers and the Arin of the Arabic and Latin astronomical treatises; for it was he and his successors who encouraged the introduction of Greek horoscopy and astronomy into India.&quot; Later in the 6th century, the Romaka Siddhanta (&quot;Doctrine of the Romans&quot;), and the Paulisa Siddhanta (&quot;Doctrine of Paul&quot;) were considered as two of the five main astrological treatises, which were compiled by Varahamihira in his Pañca-siddhāntikā (&quot;Five Treatises&quot;). Varahamihira wrote in the Brihat-Samhita: &quot;For, the Greeks are foreigners. This science is well established among them. Although they are revered as sages, how much more so is a twice-born person who knows the astral science.&quot; Sources for Greek astronomy Many Greek astronomical texts are known only by name, and perhaps by a description or quotations. Some elementary works have survived because they were largely
+যেহেতু এরিসকে প্রাথমিকভাবে প্লুটোর চেয়ে বড় বলে মনে করা হয়েছিল, এর আবিষ্কারের মিডিয়া রিপোর্টে এটিকে নাসা &quot;দশম গ্রহ&quot; হিসাবে বর্ণনা করেছিল। এর স্থিতি নিয়ে অনিশ্চয়তার প্রতিক্রিয়ায়, এবং প্লুটোকে একটি গ্রহ হিসাবে শ্রেণীবদ্ধ করা উচিত কিনা তা নিয়ে চলমান বিতর্কের কারণে, আইএইউ একটি জ্যোতির্বিজ্ঞানীদের একটি দলকে গ্রহ শব্দটির একটি যথেষ্ট সুনির্দিষ্ট সংজ্ঞা তৈরি করার জন্য ভার অর্পণ করে। ২৪শে আগস্ট, ২০০৬ এ গৃহীত | ed in the popular press as the tenth planet, failing to receive widespread scientific recognition. The announcement of Eris in 2005, an object then thought of as 27% more massive than Pluto, created the necessity and public desire for an official definition of a planet. Acknowledging the problem, the IAU set about creating the definition of planet, and produced one in August 2006. The number of planets dropped to the eight significantly larger bodies that had cleared their orbit (Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune), and a new class of dwarf planets was created, initially containing three objects (Ceres, Pluto and Eris). Extrasolar planets There is no official definition of extrasolar planets. In 2003, the International Astronomical Union (IAU) Working Group on Extrasolar Planets issued a position statement, but this position statement was never proposed as an official IAU resolution and was never voted on by IAU members. The positions statement incorporates the following guidelines, mostly focused upon the boundary between planets and brown
 
-### test_query724 · negative_test_query724_00006 · PARTIAL
+### test_query418 · negative_test_query418_00006 · PARTIAL
 
-Windows 194055 / 1555892 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 14280 passage 1
+Windows 190303 / 404635 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2177 passage 3
 
-Vedanga Jyotisha dates to about fourteenth century BCE
+August 2006 planet definition made Eris and Pluto dwarfs
 
 Evaluation | Training
 ---|---
-বরাহমিহিরকে আধুনিক ভারতীয় জ্যোতির্বিজ্ঞানের জনক বলা হয়। তার আগে ভারতবর্ষের জ্যোতিবির্জ্ঞানের মূল গ্রন্থ ছিল বেদাঙ্গ জ্যোতিষ, যা খ্রিস্টপূর্ব ১৪শ শতকে রচিত হয়েছিল। এটি অনুসারে ৬৭টি চান্দ্র মাস নিয়ে গঠিত পাঁচ বছরে একটি যুগ হয় এবং এটিতে রাহু ও কেতু নামের দুইটি ধারণা দিয়ে সূর্যগ্রহণ ও চন্দ্রগ্রহণ ব্যাখ্যা করা হয়েছিল। বেদাঙ্গ জ্যোতিষ প্রায় ১৫০০ বছর ধরে দক্ষিণ এশিয়ার জ্যোতির্বিজ্ঞানের প্রধান | Indian astronomy refers to astronomy practiced in Indian subcontinent. It has a long history stretching from pre-historic to modern times. Some of the earliest roots of Indian astronomy can be dated to the period of Indus Valley civilisation or earlier. Astronomy later developed as a discipline of Vedanga, or one of the &quot;auxiliary disciplines&quot; associated with the study of the Vedas dating 1500 BCE or older. The oldest known text is the Vedanga Jyotisha, dated to 1400–1200 BCE (with the extant form possibly from 700 to 600 BCE).
+র্দিষ্ট সংজ্ঞা তৈরি করার জন্য ভার অর্পণ করে। ২৪শে আগস্ট, ২০০৬ এ গৃহীত সৌরজগতের একটি গ্রহের সংজ্ঞা হিসাবে এটি ঘোষণা করা হয়েছিল। এই সময়ে, এরিস এবং প্লুটো উভয়কেই বামন গ্রহ হিসাবে শ্রেণীবদ্ধ করা হয়েছিল, যা গ্রহের নতুন সংজ্ঞা থেকে আলাদা একটি বিভাগ। ব্রাউন এই শ্রেণীবিভাগে তার অনুমোদনের কথা বলেছে। আইএইউ পরবর্তীতে এরিসকে তার মাইনর প্ল্যানেট ক্যাটালগে যুক্ত করে, এটি (১৩৬১৯৯) এরিস&#x27;&#x27;-কে মনোনীত করে। | ed in the popular press as the tenth planet, failing to receive widespread scientific recognition. The announcement of Eris in 2005, an object then thought of as 27% more massive than Pluto, created the necessity and public desire for an official definition of a planet. Acknowledging the problem, the IAU set about creating the definition of planet, and produced one in August 2006. The number of planets dropped to the eight significantly larger bodies that had cleared their orbit (Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune), and a new class of dwarf planets was created, initially containing three objects (Ceres, Pluto and Eris). Extrasolar planets There is no official definition of extrasolar planets. In 2003, the International Astronomical Union (IAU) Working Group on Extrasolar Planets issued a position statement, but this position statement was never proposed as an official IAU resolution and was never voted on by IAU members. The positions statement incorporates the following guidelines, mostly focused upon the boundary between planets and brown
 
-### test_query724 · negative_test_query724_00007 · PARTIAL
+### test_query42 · negative_test_query42_00000 · PARTIAL
 
-Windows 194057 / 596089 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16649 passage 11
+Windows 185775 / 1608037 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22931 passage 7
 
-Varahamihira compiled Western treatises in Pañca-siddhāntikā
+Military suspends Algerian election and forces accused of repression
 
 Evaluation | Training
 ---|---
-পশ্চিমা জ্যোতির্বিজ্ঞানে বরাহমিহিরের জ্ঞান ছিল অনুপুঙ্খ। তার মহাগ্রন্থ পঞ্চসিদ্ধান্তিকায় তিনি প্রথমে ভারতীয় স্থানীয় জ্যোতির্বিজ্ঞানের ধারাগুলির বর্ণনা দেন এবং শেষের দুইটি খণ্ডে পশ্চিমা জ্যোতির্বিজ্ঞান নিয়ে আলোচনা করেন। এগুলিতে গ্রিক ও আলেকজান্দ্রীয় ঘরানার গণনা, এমনকি টলেমীয় গাণিতিক সারণি ও ছকের পূর্ণাঙ্গ রূপ স্থান পেয়েছে। | was translated from Greek to Sanskrit by Yavanesvara during the 2nd century, under the patronage of the Western Satrap Saka king Rudradaman I. Rudradaman&#x27;s capital at Ujjain &quot;became the Greenwich of Indian astronomers and the Arin of the Arabic and Latin astronomical treatises; for it was he and his successors who encouraged the introduction of Greek horoscopy and astronomy into India.&quot; Later in the 6th century, the Romaka Siddhanta (&quot;Doctrine of the Romans&quot;), and the Paulisa Siddhanta (&quot;Doctrine of Paul&quot;) were considered as two of the five main astrological treatises, which were compiled by Varahamihira in his Pañca-siddhāntikā (&quot;Five Treatises&quot;). Varahamihira wrote in the Brihat-Samhita: &quot;For, the Greeks are foreigners. This science is well established among them. Although they are revered as sages, how much more so is a twice-born person who knows the astral science.&quot; Sources for Greek astronomy Many Greek astronomical texts are known only by name, and perhaps by a description or quotations. Some elementary works have survived because they were largely
+সামরিক শক্তি প্রয়োগ করে তৎকালীন সরকার নির্বাচন বাতিল করে দেয়া আলজেরিয়ার ইতিহাসের ও রাজনীতির কালো অধ‍্যায় এবং ইসলামী দলসমূহের উপর ঐ সরকারের নির্যাতন অব‍্যাহত থাকে এবং এই অবস্থা এখনো বিদ‍্যমান। | The war broke out after Algerian military authorities suspended the country&#x27;s first democratic national elections in the early nineties, to prevent an Islamist electoral victory. It is estimated to have caused around 200,000 dead or missing Algerians, with extremist fundamentalist groups generally held responsible for the most deaths, including atrocious massacres of civilians; but also with much criticism directed towards Algerian Special Forces and other military units for torture and &quot;disappearances&quot;. Violence subsided in the mid-to late 1990s after a largely successful government campaign, but it still claims tens of lives each year, and some minor fundamentalist organizations continue to attack government and civilian targets.
 
-### test_query726 · negative_test_query726_00006 · PARTIAL
+### test_query42 · negative_test_query42_00002 · PARTIAL
 
-Windows 194074 / 710616 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 2531 passage 7
+Windows 185777 / 838339 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 218 passage 12
 
-Senegal lies in West Africa within stated coordinate ranges
+Military cancels imminent FIS victory in 1991
 
 Evaluation | Training
 ---|---
-সেনেগাল আফ্রিকা মহাদেশের পশ্চিমে অবস্থিত। এটি ১২° ও ১৭°উত্তর অক্ষাংশ এবং ১১° ও ১৮°পশ্চিম দ্রাঘিমাংশের মধ্যে অবস্থিত। | Senegal is a coastal West African nation located 14 degrees north of the Equator and 14 degrees west of the Prime Meridian. The country&#x27;s total area is 196 190 km² of which 192 000 km² is land and 4 190 km² is water.
+১৯৯১ সালে প্রথমবারের মতো আলজেরিয়াতে যে গণতান্ত্রিক নির্বাচন সম্পন্ন হয়েছিলো তা তৎকালীন সরকার অবৈধ ভাবে ও সামরিক বাহিনীর সহায়তায় বাতিল না করলে ইসলামপন্থী দল &#x27;ফ্রোঁ ইসলামিক দে সালভাসিওঁ&#x27; (এফইএস) সরকার গঠন করতো এবং আলজেরিয়া একটি ইসলামী বিধান সম্পন্ন দেশ তথা ইসলামী দলের শাসনাধীন দেশ হিসেবে গর্বিত হওয়ার সুযোগ পেতো। | An Islamist movement influenced by Salafism and the jihad in Afghanistan, as well as the Muslim Brotherhood, was the FIS or Front Islamique de Salut (the Islamic Salvation Front) in Algeria. Founded as a broad Islamist coalition in 1989 it was led by Abbassi Madani, and a charismatic Islamist young preacher, Ali Belhadj. Taking advantage of economic failure and unpopular social liberalization and secularization by the ruling leftist-nationalist FLN government, it used its preaching to advocate the establishment of a legal system following Sharia law, economic liberalization and development program, education in Arabic rather than French, and gender segregation, with women staying home to alleviate the high rate of unemployment among young Algerian men. The FIS won sweeping victories in local elections and it was going to win national elections in 1991 when voting was canceled by a military coup d&#x27;état.
 
-### test_query726 · negative_test_query726_00007 · PARTIAL
+### test_query42 · negative_test_query42_00002 · PARTIAL
 
-Windows 194075 / 602060 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17088 passage 0
+Windows 185777 / 1608037 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22931 passage 7
 
-Senegal&#x27;s neighbors and Gambian enclave geography match
+Algerian army cancels first election to prevent Islamist victory
 
 Evaluation | Training
 ---|---
-সেনেগাল বাহ্যিকভাবে পশ্চিমে আটলান্টিক মহাসাগর, উত্তরে মৌরিতানিয়া, পূর্বে মালি এবং দক্ষিণে গিনি ও গিনি-বিসাউ দ্বারা বেষ্টিত; গাম্বিয়ার সংক্ষিপ্ত আটলান্টিক উপকূলরেখা ব্যতীত অভ্যন্তরীণভাবে এটি উত্তর, পূর্ব এবং দক্ষিণে প্রায় সম্পূর্ণভাবে গাম্বিয়াকে ঘিরে রয়েছে। | Senegal (; ), officially the Republic of Senegal (), is a country located in West Africa. Senegal is bordered by the North African country of Mauritania in the north, Mali to the east, Guinea to the southeast, and Guinea-Bissau to the southwest. Senegal further borders the country of The Gambia, a sovereign enclave occupying a narrow sliver of land along the banks of the Gambia river, which separates Senegal&#x27;s southern region of Casamance from the rest of the country. Senegal also shares a maritime border with the country of Cape Verde. Senegal&#x27;s economical and political capital is Dakar. It is the westernmost country in the mainland of the Old World, or Afro-Eurasia, and owes its name to the Senegal River, which borders it to the east and north. The name &quot;Senegal&quot; comes from the Wolof &quot;Sunuu Gaal,&quot; which means &quot;Our Boat.&quot; Senegal covers a land area of almost 197000 km2}} and has an estimated population of about 13 million. The climate is Sahelian, but there is a rainy season. Cultures and influences The territory of modern Senegal has been inhabited by various ethnic groups
+১৯৯১ সালে প্রথমবারের মতো আলজেরিয়াতে যে গণতান্ত্রিক নির্বাচন সম্পন্ন হয়েছিলো তা তৎকালীন সরকার অবৈধ ভাবে ও সামরিক বাহিনীর সহায়তায় বাতিল না করলে ইসলামপন্থী দল &#x27;ফ্রোঁ ইসলামিক দে সালভাসিওঁ&#x27; (এফইএস) সরকার গঠন করতো এবং আলজেরিয়া একটি ইসলামী বিধান সম্পন্ন দেশ তথা ইসলামী দলের শাসনাধীন দেশ হিসেবে গর্বিত হওয়ার সুযোগ পেতো। | The war broke out after Algerian military authorities suspended the country&#x27;s first democratic national elections in the early nineties, to prevent an Islamist electoral victory. It is estimated to have caused around 200,000 dead or missing Algerians, with extremist fundamentalist groups generally held responsible for the most deaths, including atrocious massacres of civilians; but also with much criticism directed towards Algerian Special Forces and other military units for torture and &quot;disappearances&quot;. Violence subsided in the mid-to late 1990s after a largely successful government campaign, but it still claims tens of lives each year, and some minor fundamentalist organizations continue to attack government and civilian targets.
 
-### test_query726 · negative_test_query726_00007 · DIFFERENT
+### test_query42 · negative_test_query42_00003 · PARTIAL
 
-Windows 194075 / 388066 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 363 passage 8
+Windows 185778 / 730245 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 4898 passage 9
 
-Guinea-Bissau is Senegal&#x27;s neighbor, not same geography
+Algerian army succeeds independence liberation force
 
 Evaluation | Training
 ---|---
-সেনেগাল বাহ্যিকভাবে পশ্চিমে আটলান্টিক মহাসাগর, উত্তরে মৌরিতানিয়া, পূর্বে মালি এবং দক্ষিণে গিনি ও গিনি-বিসাউ দ্বারা বেষ্টিত; গাম্বিয়ার সংক্ষিপ্ত আটলান্টিক উপকূলরেখা ব্যতীত অভ্যন্তরীণভাবে এটি উত্তর, পূর্ব এবং দক্ষিণে প্রায় সম্পূর্ণভাবে গাম্বিয়াকে ঘিরে রয়েছে। | Guinea-Bissau is bordered by Senegal to the north and Guinea to the south and east, with the Atlantic Ocean to its west. It lies mostly between latitudes 11° and 13°N (a small area is south of 11°), and longitudes 13° and 17°W.
+আলজেরিয়ার রাষ্ট্রপতি আলজেরিয়ার সামরিক বাহিনীসমূহের সর্বাধিনায়ক। ২০০৪ সালে আলজেরিয়ার প্রতিরক্ষা বাহিনীর সদস্যসংখ্যা ছিল ১,৩৭,৫০০। এদের মধ্যে স্থল সামরিক বাহিনীতে আছেন প্রায় ১,২০,০০০ জন সেনা। আলজেরিয়ার স্বাধীনতা যুদ্ধের মুক্তিবাহিনীর সদস্যদের নিয়েই সামরিক বাহিনী গঠন করা হয়। এই সামরিক বাহিনী উত্তর আফ্রিকার ২য় বৃহত্তম,যার আগে রয়ছে মিশর। | The Algerian People’s National Armed Forces (Armée nationale populaire) is the armed forces of the People&#x27;s Democratic Republic of Algeria. Algeria has a large military to counter foreign and domestic threats. It is the direct successor of the Armée de Libération Nationale (ALN), the armed wing of the nationalist National Liberation Front, which fought French colonial rule during the Algerian War of Independence (1954-1962).
 
-### test_query727 · negative_test_query727_00003 · PARTIAL
+### test_query42 · negative_test_query42_00003 · PARTIAL
 
-Windows 194079 / 385112 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 25 passage 15
+Windows 185778 / 1583873 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 18842 passage 13
 
-Ghana gained independence as former Gold Coast in 1957
+Military originated with national liberation fighters
 
 Evaluation | Training
 ---|---
-ঘানা শব্দের অর্থ যোদ্ধা রাজা মধ্যযুগীয় ঘানা সাম্রাজ্য থেকে এ নামের উৎপত্তি। বর্তমান ঘানা থেকে উত্তর ও পশ্চিম দিকে অবস্থান ছিল ঘানা সাম্রাজ্য-এর। ১৯৫৭ সালে ব্রিটিশ কলোনী গোল্ড কোস্ট স্বাধীনতা লাভ করে। স্বাধীনতার ছয়মাসের ১৯৫৭ সালে গোল্ড কোস্টের নাম ঘানা হিসেবে রাখা হয়। | On 6 March 1957, Ghana (formerly the Gold Coast) became the first sub-Saharan African country to gain its independence from European colonization in the twentieth century.
+আলজেরিয়ার রাষ্ট্রপতি আলজেরিয়ার সামরিক বাহিনীসমূহের সর্বাধিনায়ক। ২০০৪ সালে আলজেরিয়ার প্রতিরক্ষা বাহিনীর সদস্যসংখ্যা ছিল ১,৩৭,৫০০। এদের মধ্যে স্থল সামরিক বাহিনীতে আছেন প্রায় ১,২০,০০০ জন সেনা। আলজেরিয়ার স্বাধীনতা যুদ্ধের মুক্তিবাহিনীর সদস্যদের নিয়েই সামরিক বাহিনী গঠন করা হয়। এই সামরিক বাহিনী উত্তর আফ্রিকার ২য় বৃহত্তম,যার আগে রয়ছে মিশর। | The Algerian People&#x27;s National Army (; ) is the military force of Algeria. It is the direct successor of the National Liberation Army (ALN), the armed wing of the nationalist National Liberation Front, which fought French colonial rule during the Algerian War of Independence (1954-1962).
 
-### test_query727 · negative_test_query727_00003 · PARTIAL
+### test_query42 · negative_test_query42_00004 · PARTIAL
 
-Windows 194079 / 384885 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 9 passage 10
+Windows 185779 / 1143425 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 5380 passage 9
 
-Former Gold Coast gained independence in 1957
+Algeria&#x27;s neighbors and world and African size ranks
 
 Evaluation | Training
 ---|---
-ঘানা শব্দের অর্থ যোদ্ধা রাজা মধ্যযুগীয় ঘানা সাম্রাজ্য থেকে এ নামের উৎপত্তি। বর্তমান ঘানা থেকে উত্তর ও পশ্চিম দিকে অবস্থান ছিল ঘানা সাম্রাজ্য-এর। ১৯৫৭ সালে ব্রিটিশ কলোনী গোল্ড কোস্ট স্বাধীনতা লাভ করে। স্বাধীনতার ছয়মাসের ১৯৫৭ সালে গোল্ড কোস্টের নাম ঘানা হিসেবে রাখা হয়। | On May 6, 1957, Ghana (formerly Gold Coast) became the first sub-Saharan African country to gain its independence from European colonization in the twentieth century.
+আলজেরিয়ার উত্তরে ভূমধ্যসাগর, পূর্বে তিউনিসিয়া ও লিবিয়া, দক্ষিণে নাইজার, মালি এবং মোরিতানিয়া, পশ্চিমে মরক্কো ও পশ্চিম সাহারা। এটি একটি বিশাল দেশ। এটি আফ্রিকার বৃহত্তম এবং বিশ্বের ১০ম বৃহত্তম রাষ্ট্র। দেশটিকে দুইটি সুস্পষ্ট ভৌগোলিক অঞ্চলে ভাগ করা যায়। উত্তরপ্রান্তে অবস্থিত অঞ্চলটি তেল নামে পরিচিত। এটি মূলত তেল অ্যাটলাস পর্বতমালাটি নিয়ে গঠিত, যা উপকূলীয় সমভূমিগুলিকে দক্ষিণের দ্বিতীয় অঞ্চলটি থেকে | Algeria, officially the People&#x27;s Democratic Republic of Algeria, is a country in North Africa. Algeria is bordered to the northeast by Tunisia; to the east by Libya; to the southeast by Niger; to the southwest by Mali, Mauritania, and Western Sahara; to the west by Morocco; and to the north by the Mediterranean Sea. It is considered part of the Maghreb region of North Africa. It has a semi-arid geography, with most of the population living in the fertile north and the Sahara dominating the geography of the south. Algeria covers an area of , making it the world&#x27;s tenth largest nation by area, and the largest nation in Africa, more than 200 times as large as the continent&#x27;s smallest country, The Gambia. With a population of 44 million, Algeria is the tenth-most populous country in Africa, and the 32nd-most populous country in the world. The capital and largest city is Algiers, located in the far north on the Mediterranean coast.
 
-### test_query727 · negative_test_query727_00003 · PARTIAL
+### test_query42 · negative_test_query42_00004 · PARTIAL
 
-Windows 194079 / 553024 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13675 passage 1
+Windows 185779 / 781401 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 11691 passage 9
 
-Gold Coast declared independence and established Ghana in 1957
+Algeria largest African country with mountainous Mediterranean north
 
 Evaluation | Training
 ---|---
-ঘানা শব্দের অর্থ যোদ্ধা রাজা মধ্যযুগীয় ঘানা সাম্রাজ্য থেকে এ নামের উৎপত্তি। বর্তমান ঘানা থেকে উত্তর ও পশ্চিম দিকে অবস্থান ছিল ঘানা সাম্রাজ্য-এর। ১৯৫৭ সালে ব্রিটিশ কলোনী গোল্ড কোস্ট স্বাধীনতা লাভ করে। স্বাধীনতার ছয়মাসের ১৯৫৭ সালে গোল্ড কোস্টের নাম ঘানা হিসেবে রাখা হয়। | Gold Coast legislative election, 1951 for the Gold Coast Legislative Assembly in 1952, Nkrumah was appointed leader of the Gold Coast&#x27;s government business. The Gold Coast region declared independence from the United Kingdom on 6 March 1957 and established the nation of Ghana. Independence (1957) On 6 March 1957 at 12 a.m Kwame Nkrumah declared Ghana&#x27;s establishment and autonomy as the first Prime Minister of Ghana and on 1 July 1960, following the Ghanaian constitutional referendum
+আলজেরিয়ার উত্তরে ভূমধ্যসাগর, পূর্বে তিউনিসিয়া ও লিবিয়া, দক্ষিণে নাইজার, মালি এবং মোরিতানিয়া, পশ্চিমে মরক্কো ও পশ্চিম সাহারা। এটি একটি বিশাল দেশ। এটি আফ্রিকার বৃহত্তম এবং বিশ্বের ১০ম বৃহত্তম রাষ্ট্র। দেশটিকে দুইটি সুস্পষ্ট ভৌগোলিক অঞ্চলে ভাগ করা যায়। উত্তরপ্রান্তে অবস্থিত অঞ্চলটি তেল নামে পরিচিত। এটি মূলত তেল অ্যাটলাস পর্বতমালাটি নিয়ে গঠিত, যা উপকূলীয় সমভূমিগুলিকে দক্ষিণের দ্বিতীয় অঞ্চলটি থেকে | Algeria comprises 2,381,741 square kilometers of land, more than four-fifths of which is desert, in northern Africa, between Morocco and Tunisia. It is the largest country in Africa. Its Arabic name, Al Jazair (the islands), derives from the name of the capital Algiers (&quot;Al Jazair&quot; in Arabic), after the small islands formerly found in its harbor. It has a long Mediterranean coastline, most of which is more properly termed the Alboran Sea, which is the westernmost element of the Mediterranean Sea. The northern portion, an area of mountains, valleys, and plateaus between the Mediterranean Sea and the Sahara Desert, forms an integral part of the section of North Africa known as the Maghreb. This area includes Morocco, Tunisia, and the northwestern portion of Libya known historically as Tripolitania.
 
-### test_query727 · negative_test_query727_00003 · PARTIAL
+### test_query42 · negative_test_query42_00005 · PARTIAL
 
-Windows 194079 / 484002 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 3049 passage 0
+Windows 185781 / 609999 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17681 passage 2
 
-British Gold Coast became independent Ghana in 1957
+Tell and Saharan Atlas form parallel ranges
 
 Evaluation | Training
 ---|---
-ঘানা শব্দের অর্থ যোদ্ধা রাজা মধ্যযুগীয় ঘানা সাম্রাজ্য থেকে এ নামের উৎপত্তি। বর্তমান ঘানা থেকে উত্তর ও পশ্চিম দিকে অবস্থান ছিল ঘানা সাম্রাজ্য-এর। ১৯৫৭ সালে ব্রিটিশ কলোনী গোল্ড কোস্ট স্বাধীনতা লাভ করে। স্বাধীনতার ছয়মাসের ১৯৫৭ সালে গোল্ড কোস্টের নাম ঘানা হিসেবে রাখা হয়। | Gold Coast, which is now Ghana, gained its independence in 1957 from Britain, and had control of the castle. Elmina Castle is a historical site, and was a major filming location for Werner Herzog&#x27;s 1987 drama film &quot;Cobra Verde&quot;. The castle is recognized by UNESCO as a World Heritage Site.
+আলজেরিয়ার ভূমিরূপের মূল গাঠনিক বৈশিষ্ট্যগুলি আফ্রিকান ও ইউরেশীয় ভূত্বকীয় পাতগুলির মধ্যে সংঘর্ষের ফলে ভূমধ্যসাগরীয় সীমারেখা বরাবর সৃষ্টি হয়েছে। ফলে দেশটি দুইটি ভিন্ন ভৌগোলিক অঞ্চলে বিভক্ত। উত্তরের তেল নামক অঞ্চলটিতে দেশের বেশির ভাগ নাগরিক বাস করেন। এখানে দুইটি ভৌগোলিকভাবে নবীন স্তুপপর্বতমালা রয়েছে: তেল অ্যাটলাস পর্বতমালা এবং সাহারান অ্যাটলাস পর্বতমালা। এগুলি সমান্তরালভাবে পূর্ব-পশ্চিমে চলে গেছে | . Today most of the population of the region are Berbers (Imazighen). Tell Atlas range The Tell Atlas is a mountain chain over 1500 km in length, belonging to the Atlas mountain ranges and stretching from Morocco, through Algeria to Tunisia. It parallels the Mediterranean coast. Together with the Saharan Atlas to the south it forms the northernmost of two more or less parallel ranges which gradually approach one another towards the east, merging in Eastern Algeria. At the western ends at the Middle Atlas range in Morocco. The area immediately to the south of this range is the high plateau of the Hautes Plaines, with lakes in the wet season and salt flats in the dry. Aurès mountain range The Aurès Mountains of Algeria and Tunisia are the farthest eastern portion of the Atlas mountain range. The Aurès natural region is named after the range.
 
-### test_query728 · negative_test_query728_00004 · PARTIAL
+### test_query42 · negative_test_query42_00007 · PARTIAL
 
-Windows 194090 / 475929 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5886 passage 1
+Windows 185787 / 781352 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 11685 passage 5
 
-Euclid used self-evident axioms and mathematical deduction
+Algerian Imazighen speak Berber and Arabic
 
 Evaluation | Training
 ---|---
-ইউক্লিডের জ্যামিতির প্রধান বৈশিষ্ট্য হলো—কতকগুলো ব্যাপার বিনা প্রমাণে মেনে নিতে হবে। তাদের বলা হয় স্বতঃসিদ্ধ । অথাৎ এগুলো ধ্রুব সত্য। অঙ্ক দিয়ে এর কোনো প্রমাণ দেওয়া যাবে না, অর্থাৎ বুদ্ধিতে যার ব্যাখ্যা মেলে না। যেমন : ইউক্লিডের একটি সিদ্ধান্ত হলো---কোনো একটি সরল রেখার বহিঃস্থ কোনো বিন্দু থেকে একটিমাত্র সমান্তরাল সরলরেখা আঁকা যেতে পারে। ইউক্লিডে বলেন, z বিন্দুর ভেতর দিয়ে XY সরলরেখার সমান্তরাল একটিমাত্রই | gorean theorem, circumference and area of a circle, area of a triangle, volume of a cylinder, sphere, and a pyramid. A method of computing certain inaccessible distances or heights based on similarity of geometric figures is attributed to Thales. The development of astronomy led to the emergence of trigonometry and spherical trigonometry, together with the attendant computational techniques. Axiomatic geometry Euclid took a more abstract approach in his Elements, one of the most influential books ever written. Euclid introduced certain axioms, or postulates, expressing primary or self-evident properties of points, lines, and planes. He proceeded to rigorously deduce other properties by mathematical reasoning. The characteristic feature of Euclid&#x27;s approach to geometry was its rigor, and it has come to be known as axiomatic or synthetic geometry. At the start of the 19th century, the discovery of non-Euclidean geometries by Nikolai Ivanovich Lobachevsky (1792–1856), János Bolyai (1802–1860) and Carl Friedrich Gauss (1777–1855) and others led to a revival of interest in this
+া শেখানো হয়। আলজেরিয়ার ইমাজিগেন নৃগোষ্ঠীর মানুষেরা আমাজিগ ভাষার বিভিন্ন ভৌগোলিক উপভাষাতে কথা বলে, তবে এদের বেশিরভাগই আরবি ভাষাতেও সমানভাবে কথা বলতে পারে। | The Berbers (autonym: &quot;Imazighen&quot;) are an indigenous ethnic group of the Maghreb region of North Africa. Following the Muslim conquest of the Maghreb, most Berber tribes eventually became Muslims, and today Arab-Berber (of mixed Arab and Berber ancestry) and Arabized Berbers (Berbers who have assimilated into the Arab population). Presently, about one-sixth of the population of Maghreb speaks one of the Berber languages (mostly in Algeria and Morocco), but most of them also speak some form of Arabic.
 
-### test_query728 · negative_test_query728_00007 · PARTIAL
+### test_query422 · negative_test_query422_00000 · PARTIAL
 
-Windows 194096 / 475952 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5886 passage 15
+Windows 190336 / 760282 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 8769 passage 3
 
-Euclid organized known geometry into enduring axiomatic framework
+Southern Kandahar provincial capital and Afghanistan&#x27;s second-largest city
 
 Evaluation | Training
 ---|---
-যদিও এলিমেন্টস এর বহু কাজই পূর্বতন গণিতবিদরা সম্পন্ন করেছেন, তবুও ইউক্লিডের বিশেষত্ব ছিল এই কাজগুলো একত্রীকরণে। তিনি বিচ্ছিন্ন কাজগুলোকে জড়ো করে একক গ্রন্থে প্রাসঙ্গিকভাবে সাজিয়ে দেয়ায় যেকোনো কাজের তথ্যসূত্র উদ্ধৃতিকরণ সহজ হয়ে যায়। ২৩ শতাব্দী পরও তাই গাণিতিক প্রমাণগুলো যথাযথভাবে গণিতের ভিত্তি হয়ে রয়েছে। | 0 BC, geometry was revolutionized by Euclid, whose Elements, widely considered the most successful and influential textbook of all time, introduced mathematical rigor through the axiomatic method and is the earliest example of the format still used in mathematics today, that of definition, axiom, theorem, and proof. Although most of the contents of the Elements were already known, Euclid arranged them into a single, coherent logical framework. The Elements was known to all educated people in the West until the middle of the
+কান্দাহার ( ; ) দক্ষিণ আফগানিস্তানের একটি শহর এবং কান্দাহার প্রদেশের রাজধানী।এটি কাবুলের পরে আফগানিস্তানের দ্বিতীয় বৃহত্তম শহর , যার জনসংখ্যা প্রায় ৬১৪,১১৮ জন। কান্দাহার আফগানিস্তানের প্রধান বাণিজ্যিক কেন্দ্র। শহরটি একটি উর্বর, জলসেচিত সমভূমিতে সমুদ্র সমতল থেকে উচ্চতায় অবস্থিত। প্রদেশের প্রধান উৎপন্ন দ্রব্যগুলি হল ফল, খাদ্যশস্য, তামাক, রেশম এবং পশম। কান্দাহার শহরে ফল প্রক্রিয়াকরণ ও টিনজাতকরণের কারখানা | Kandahar ( ) or Qandahar (Pashto: کندهار‎ &quot;Kandahār&quot; ; Dari: قندهار‎ ‎ &quot;Qandahār&quot; , known in older literature as Candahar) is the second-largest city in Afghanistan, with a population of about 491,500 as of 2012 . Formerly called Alexandria Arachosia, the city is named after Alexander the Great, who founded it in 329 BC around a small ancient Arachosian town. Kandahar is the capital of Kandahar Province, located in the south of the country at an altitude of 1,010 m above sea level. The Arghandab River runs along the west of the city. The city of Kandahar has a population of 557,118. It has 15 districts and a total land area of 27,337 hectares. The total number of dwellings in Kandahar is 61,902.
 
-### test_query731 · negative_test_query731_00001 · PARTIAL
+### test_query422 · negative_test_query422_00002 · PARTIAL
 
-Windows 194121 / 1233991 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 7884 passage 4
+Windows 190341 / 396128 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 1556 passage 3
 
-Tanuja&#x27;s parents were Shobhna and Kumarsen Samarth
+Alexander founded Old Kandahar in 330 BCE
 
 Evaluation | Training
 ---|---
-মুম্বাইয়ের (সাবেক: বোম্বে) মারাঠি পরিবারে তিনি জন্মগ্রহণ করেন &#x27;তনুজা সমর্থ&#x27; নামে। বাবা কুমারসেন সমর্থ এবং মা শোভনা সমর্থের চার সন্তানের মধ্যে তিনি একজন। কুমারসেন সমর্থ ছিলেন একজন কবি ও চলচ্চিত্র পরিচালক। &#x27;শোভনা সমর্থ&#x27; ১৯৩০ ও ১৯৪০ এর দশকে ভারতের অন্যতম জনপ্রিয় অভিনেত্রী ছিলেন। শৈশবকালেই পিতা-মাতার মধ্যে বিবাহ-বিচ্ছেদ ঘটে। বড় বোন নূতন ছিলেন বলিউডের জনপ্রিয় অভিনেত্রী। তার &#x27;চতুরা&#x27; নাম্নী আরেকটি বোন রয়েছে, যিনি | Tanuja Samarth, popularly known as Tanuja, is an Indian film actress, who predominantly works in the Hindi film industry. Part of the Mukherjee-Samarth family, she is the daughter of actress Shobhna Samarth and producer Kumarsen Samarth, and was married to filmmaker Shomu Mukherjee, with whom she has two daughters, actresses Kajol and Tanisha. A recipient of two Filmfare Awards, Tanuja is best known for her roles in the Hindi films like &quot; Memdidi&quot; (1961), &quot;Chand Aur Suraj&quot; (1965), &quot;Baharen Phir Bhi Aayengi&quot; (1966), &quot;Jewel Thief&quot; (1967), &quot;Nai Roshni&quot; (1967), &quot;Jeene Ki Raah&quot; (1969), &quot;Haathi Mere Saathi&quot; (1971), &quot;Anubhav&quot; (1971), &quot;Mere Jeevan Saathi&quot; (1972) and &quot;Do Chor&quot; (1972). Her pairing with actors Sanjeev Kumar, Rajesh Khanna and Dharmendra used to be popular in late 60s and early 70s.
+বর্তমানে &quot;পুরাতন কান্দাহার&quot; খ্রিস্টপূর্ব ৩৩০ সালে আলেকজান্ডার দ্য গ্রেট দ্বারা প্রতিষ্ঠিত হয়েছিল, প্রাচীন শহর মুন্ডিগাক (প্রায় ৩০০০ খ্রিস্টপূর্বাব্দে প্রতিষ্ঠিত) এর কাছে । মুন্ডিগাক আরাকোসিয়া প্রাদেশিক রাজধানী হিসাবে কাজ করেছিল এবং মেসিডোনিয়া থেকে গ্রিকদের আগমনের আগ পর্যন্ত অচেমেনিডদের অনুসরণ করে মেডিদের দ্বারা শাসিত হয়েছিল। | Old Kandahar (locally known as Zorr Shaar; Pashto: زو�� ��ار‎ , meaning &quot;Old City&quot;) is a historical section of the city of Kandahar in southern Afghanistan. It is thought its foundation was laid out by Alexander the Great in 330 BC under the name Alexandria Arachosia. and served as the local seat of power for many rulers in the last 2,000 years. It became part of many empires, including the Mauryans (322 BC–185 BC), Indo-Scythians (200 BC–400 AD), Sassanids, Arabs, Zunbils, Saffarids, Ghaznavids, Ghorids, Timurids, Mughals, Safavids, Hotakis and others. It was one of the main cities of Arachosia, a historical region sitting between Greater Iran and the Indus Valley Civilization. The city has been a frequent target for conquest because of its strategic location in Southern Asia, controlling the main trade route linking the Indian subcontinent with the Middle East, Central Asia and the Persian Gulf.
 
-### test_query731 · negative_test_query731_00003 · PARTIAL
+### test_query422 · negative_test_query422_00002 · PARTIAL
 
-Windows 194126 / 1233991 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 7884 passage 4
+Windows 190341 / 958446 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 2035 passage 2
 
-Tanuja won Filmfare and starred in four matching films
+Alexander&#x27;s circa 330 BCE foundation in Achaemenid Arachosia
 
 Evaluation | Training
 ---|---
-বে ছবিটি ব্যবসা সফল হয়। ঐ বছরই তনুজা পয়সা ইয়ে পেয়ার ছবির মাধ্যমে &#x27;ফিল্ম ফেয়ারঃ সেরা সহ-অভিনেত্রীর পুরস্কার&#x27; পান। হাতি মেরে সাথী (১৯৭১) চলচ্চিত্রটি সফলতা লাভ করে। পরবর্তীতে মেরে জীবন সাথী, দো চোর এবং এক বার মুসকরা দো (১৯৭২) ছবিতেও তিনি অভিনয় করেন। এছাড়াও, পবিত্র পাপী (১৯৭০), ভুত বাংলা, অনুভব ইত্যাদি তার কিছু উল্লেখযোগ্য ছবি। | Tanuja Samarth, popularly known as Tanuja, is an Indian film actress, who predominantly works in the Hindi film industry. Part of the Mukherjee-Samarth family, she is the daughter of actress Shobhna Samarth and producer Kumarsen Samarth, and was married to filmmaker Shomu Mukherjee, with whom she has two daughters, actresses Kajol and Tanisha. A recipient of two Filmfare Awards, Tanuja is best known for her roles in the Hindi films like &quot; Memdidi&quot; (1961), &quot;Chand Aur Suraj&quot; (1965), &quot;Baharen Phir Bhi Aayengi&quot; (1966), &quot;Jewel Thief&quot; (1967), &quot;Nai Roshni&quot; (1967), &quot;Jeene Ki Raah&quot; (1969), &quot;Haathi Mere Saathi&quot; (1971), &quot;Anubhav&quot; (1971), &quot;Mere Jeevan Saathi&quot; (1972) and &quot;Do Chor&quot; (1972). Her pairing with actors Sanjeev Kumar, Rajesh Khanna and Dharmendra used to be popular in late 60s and early 70s.
+বর্তমানে &quot;পুরাতন কান্দাহার&quot; খ্রিস্টপূর্ব ৩৩০ সালে আলেকজান্ডার দ্য গ্রেট দ্বারা প্রতিষ্ঠিত হয়েছিল, প্রাচীন শহর মুন্ডিগাক (প্রায় ৩০০০ খ্রিস্টপূর্বাব্দে প্রতিষ্ঠিত) এর কাছে । মুন্ডিগাক আরাকোসিয়া প্রাদেশিক রাজধানী হিসাবে কাজ করেছিল এবং মেসিডোনিয়া থেকে গ্রিকদের আগমনের আগ পর্যন্ত অচেমেনিডদের অনুসরণ করে মেডিদের দ্বারা শাসিত হয়েছিল। | Alexandria in Arachosia () also known as Alexandropolis (Ἀλεξανδρόπολις) was a city in ancient times that is now called Kandahar in Afghanistan. It was one of more than twenty cities founded or renamed by Alexander the Great. It was founded around 330 BC, on the foundations of an earlier Achaemenid fortress. Arachosia is the Greek name of an ancient province of the Achaemenid, Seleucid and Parthian empires. The province of Arachosia was centered around the Argandab valley in Kandahar. It did not reach the Hindu Kush, but it apparently extended east as far as the Indus River, although its exact extents are not yet clear.
 
-### test_query731 · negative_test_query731_00006 · PARTIAL
+### test_query422 · negative_test_query422_00003 · PARTIAL
 
-Windows 194129 / 1193871 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 45 passage 5
+Windows 190342 / 760282 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 8769 passage 3
 
-Shomu&#x27;s father, marriage, daughters and fatal heart attack match
+West-side river, 15 districts, exact land and dwellings
 
 Evaluation | Training
 ---|---
-তনুজা শশধর মুখার্জির সন্তান ও পরিচালক শমু মুখার্জি&#x27;র সাথে এক বার মুসকরা দো (১৯৭২) ছবিতে কাজ করার সময় প্রেমে পড়ে যান। প্রেম থেকে পরিণয়সূত্রে আবদ্ধ হন ১৯৭৩ সালে। তাদের সংসারে কাজল মুখার্জি এবং তানিশা মুখার্জি নামে দু&#x27;টো মেয়ে রয়েছে। পরবর্তীতে তাদের সম্পর্কে ভাটা পড়লে পৃথকভাবে বসবাস করেন। কিন্তু তারা কখনো বিবাহ-বিচ্ছেদ ঘটাননি। ১০ এপ্রিল, ২০০৮ সালে শমু মুখার্জি হৃদজনিত কারণে পরলোকগমন করেন। | Shomu Mukherjee( or Shomu Mukherji)( 19 June 1943- 10 April 2008) was a Bengali Indian director, writer and producer. Born in 1943, he was the fourth son of Sashadhar Mukherjee, the owner of Filmalaya studios, and Sati Rani Devi. His mother was the only sister of the Ganguly brothers. He married actress Tanuja. Their daughters are actresses Kajol Mukherjee and Tanisha Mukherjee, part of the Mukherjee- Samarth family. His elder brothers are Late Rono Mukherjee, Late Joy Mukherjee( a successful actor in the 1960s) and Deb Mukherjee and he has a younger brother Subir Mukherjee. Actresses Rani Mukerji and Sharbani Mukherjee are his nieces and director Ayan Mukerji is his nephew. He died of a heart attack on 10 April 2008 at the age of 64.
+আরঘানদাব নদীটি কান্দাহারের পশ্চিম দিক দিয়ে প্রবাহিত হয়েছে। শহরটির ১৫ টি জেলায় বিভক্ত এবং মোট জমির পরিমাণ ২৭,৩৩৭ হেক্টর। কান্দাহারে মোট আবাসের সংখ্যা ৬১,৯০২। | Kandahar ( ) or Qandahar (Pashto: کندهار‎ &quot;Kandahār&quot; ; Dari: قندهار‎ ‎ &quot;Qandahār&quot; , known in older literature as Candahar) is the second-largest city in Afghanistan, with a population of about 491,500 as of 2012 . Formerly called Alexandria Arachosia, the city is named after Alexander the Great, who founded it in 329 BC around a small ancient Arachosian town. Kandahar is the capital of Kandahar Province, located in the south of the country at an altitude of 1,010 m above sea level. The Arghandab River runs along the west of the city. The city of Kandahar has a population of 557,118. It has 15 districts and a total land area of 27,337 hectares. The total number of dwellings in Kandahar is 61,902.
 
-### test_query731 · negative_test_query731_00006 · PARTIAL
+### test_query423 · negative_test_query423_00003 · PARTIAL
 
-Windows 194129 / 1214811 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 3783 passage 6
+Windows 190354 / 1605135 · Qwen rank 5 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22436 passage 15
 
-Tanuja marriage and daughters; Shomu death date and cause match
+Three seasons and June–September southwest monsoon
 
 Evaluation | Training
 ---|---
-তনুজা শশধর মুখার্জির সন্তান ও পরিচালক শমু মুখার্জি&#x27;র সাথে এক বার মুসকরা দো (১৯৭২) ছবিতে কাজ করার সময় প্রেমে পড়ে যান। প্রেম থেকে পরিণয়সূত্রে আবদ্ধ হন ১৯৭৩ সালে। তাদের সংসারে কাজল মুখার্জি এবং তানিশা মুখার্জি নামে দু&#x27;টো মেয়ে রয়েছে। পরবর্তীতে তাদের সম্পর্কে ভাটা পড়লে পৃথকভাবে বসবাস করেন। কিন্তু তারা কখনো বিবাহ-বিচ্ছেদ ঘটাননি। ১০ এপ্রিল, ২০০৮ সালে শমু মুখার্জি হৃদজনিত কারণে পরলোকগমন করেন। | Shomu Mukherjee (or Shomu Mukherji) (19 June 1943 - 10 April 2008) was a Bengali Indian director, writer and producer. Born in 1943, he was the fourth son of Sashadhar Mukherjee, the owner of Filmalaya studios, and Sati Rani Devi. His mother was the only sister of the Ganguly brothers. He married actress Tanuja. Their daughters are actresses Kajol Mukherjee and Tanisha Mukherjee, part of the Mukherjee-Samarth family. His elder brothers are Late Rono Mukherjee, Late Joy Mukherjee (a successful actor in the 1960s) and Deb Mukherjee and he has a younger brother Subir Mukherjee. Actresses Rani Mukerji and Sharbani Mukherjee are his nieces and director Ayan Mukerji is his nephew. He died of a heart attack on 10 April 2008 at the age of 64.
+বছরে সাধারণত তিনটি ঋতু দেখা যায় ঃ গ্রীষ্মকাল, বর্ষাকাল এবং শীতকাল। গ্রীষ্মকাল চৈত্র মাস থেকে জৈষ্ঠ (মধ্য মার্চ থেকে মধ্য মে)। গ্রীষ্মকালীন গড় তাপমাত্রা ৩৭ ডিগ্রি সেন্টিগ্রেড, যা সাধারণত কয়েক দিনের মধ্যে প্রায় ৪০ ডিগ্রি সেন্টিগ্রেড পেরিয়ে যায়। বর্ষা শুরু হয় আষাঢ়ের মাঝামাঝি থেকে (মধ্য জুন) বৃষ্টিপাত শুরু হয় এবং আশ্বিন (সেপ্টেম্বর) পর্যন্ত চলে। বেশিরভাগ বৃষ্টি দক্ষিণ-পশ্চিম মৌসুমি বায়ুর প্রভাবে হয়, | Pathanamthitta has a Tropical monsoon climate bordering a Tropical rainforest climate, more or less the same as is prevalent elsewhere in Kerala. Annual temperatures range between 20 °C (68 °F) and 39 °C (102 °F). The district experiences three distinct weather conditions: winter, summer and the monsoon. The winter season is experienced from December to February and summer season from March to May. There are two rainy seasons: The South-West monsoon (June to September) and the North-East monsoon (October to November). The South-West monsoon is usually very heavy. About 75% of its annual rainfall is received during this season.
 
-### test_query731 · negative_test_query731_00006 · PARTIAL
+### test_query425 · negative_test_query425_00007 · PARTIAL
 
-Windows 194129 / 1233991 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 7884 passage 4
+Windows 190380 / 1274308 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 1696 passage 13
 
-Tanuja&#x27;s marriage to Shomu and daughters Kajol and Tanisha
+Livestock welfare requires nutrition, shelter and disease care
 
 Evaluation | Training
 ---|---
-তনুজা শশধর মুখার্জির সন্তান ও পরিচালক শমু মুখার্জি&#x27;র সাথে এক বার মুসকরা দো (১৯৭২) ছবিতে কাজ করার সময় প্রেমে পড়ে যান। প্রেম থেকে পরিণয়সূত্রে আবদ্ধ হন ১৯৭৩ সালে। তাদের সংসারে কাজল মুখার্জি এবং তানিশা মুখার্জি নামে দু&#x27;টো মেয়ে রয়েছে। পরবর্তীতে তাদের সম্পর্কে ভাটা পড়লে পৃথকভাবে বসবাস করেন। কিন্তু তারা কখনো বিবাহ-বিচ্ছেদ ঘটাননি। ১০ এপ্রিল, ২০০৮ সালে শমু মুখার্জি হৃদজনিত কারণে পরলোকগমন করেন। | Tanuja Samarth, popularly known as Tanuja, is an Indian film actress, who predominantly works in the Hindi film industry. Part of the Mukherjee-Samarth family, she is the daughter of actress Shobhna Samarth and producer Kumarsen Samarth, and was married to filmmaker Shomu Mukherjee, with whom she has two daughters, actresses Kajol and Tanisha. A recipient of two Filmfare Awards, Tanuja is best known for her roles in the Hindi films like &quot; Memdidi&quot; (1961), &quot;Chand Aur Suraj&quot; (1965), &quot;Baharen Phir Bhi Aayengi&quot; (1966), &quot;Jewel Thief&quot; (1967), &quot;Nai Roshni&quot; (1967), &quot;Jeene Ki Raah&quot; (1969), &quot;Haathi Mere Saathi&quot; (1971), &quot;Anubhav&quot; (1971), &quot;Mere Jeevan Saathi&quot; (1972) and &quot;Do Chor&quot; (1972). Her pairing with actors Sanjeev Kumar, Rajesh Khanna and Dharmendra used to be popular in late 60s and early 70s.
+প্রাণিসম্পদের যথাযথ পরিচর্যা, স্বাস্থ্যকর পরিবেশে লালন পালন এবং প্রয়োজনীয় পুষ্টিকর খাবার প্রদান অপরিহার্য। বিভিন্ন দেশে প্রাণির পরিচর্যার জন্য নীতিমালা রয়েছে। এছাড়াও প্রাণিসম্পদের চিকিৎসার জন্যে প্রতি জেলা ও উপজেলা পর্যায়ে রয়েছে পশু হাসপাতাল, সেবা, পরিচর্যা ও প্রশিক্ষন কেন্দ্র। বিভিন্ন রকমের ফ্লু, অপুষ্টি ও পরিচ্ছন্নতার অভাবে পশু-পাখির দেহে বিভিন্ন রকম রোগের সৃষ্টি করে। প্রাণিসম্পদ থেকে সোয়াইন | Ing Agr. PhD. Marcia del Campo. Bienestar Animal y Calidad de Carne – Programa Nacional de Carne y Lana Introducción Cuando hablamos de Bienestar animal, ¿hablamos de tratar a los animales como humanos? NO. Hablamos de tratarlos como lo que son, considerando las necesidades de cada especie y categoría. En el caso de los animales de producción, nos referimos al cumplimiento de 4 criterios: CORRECTA ALIMENTACIÓN: Se debe evitar que los animales pasen hambre y sed por períodos prolongados. Se debe tener un plan de acción para las situaciones imprevistas (escasez forrajera, sequías, inundaciones). CORRECTO MANEJO Y CONDICIONES DE VIDA: los animales deben manejarse de forma tranquila y sin violencia, de forma de evitar o minimizar las situaciones de dolor y/ó estrés. Se les debe proporcionar espacios de sombra, refugio y establecer medidas de seguridad contra predadores en las especies y categorías vulnerables. ADECUADA SANIDAD: se debe prevenir la aparición de parasitosis y enfermedades, así como asegurar su rápida detección y tratamiento en caso de que aparezcan. El
 
-### test_query731 · negative_test_query731_00007 · PARTIAL
+### test_query426 · negative_test_query426_00000 · PARTIAL
 
-Windows 194130 / 517009 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 10331 passage 4
+Windows 190382 / 543792 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13051 passage 8
 
-Zee family dance show with Kajol and Ajay, third judge differs
+Da Porto&#x27;s version and Arthur Brooke&#x27;s English poem
 
 Evaluation | Training
 ---|---
-২০০৮ সালে জি টিভি&#x27;র পারিবারিক নাচের অনুষ্ঠান &quot;রক এন্ড রোল ফ্যামিলি&quot;তে বিচারক হিসেবে তনুজা তার মেয়ে কাজল এবং মেয়ে জামাই অজয় দেবগন অংশগ্রহণ করেছিলেন। | Rock-N-Roll Family was a dance competition and singing competition show that is similar to the Sa Re Ga Ma Pa series, and it first broadcast on Zee TV, the date it first broadcast on is March 15, 2008 &#x27;til June 14, 2008. The &#x27;Grand-Finale&#x27; of the show was held in Indore, Madhya Pradesh on June 14, 2008. It is first of its kind show that will target audience of all age groups and all segments of Indian society. Like from most of the other reality shows, &quot;Rock-N-Roll Family&quot; will be different because it will create a platform where 3 generation of family members will be able to participate. It will broadcast every Saturday and Sunday. The judges of the shows were the Bollywood actors Ajay Devgn, Kajol and Shobhna Samarth, all of whom are related to each other.
+রোমিও চরিত্রটির পাইরামাস চরিত্রের সাথে মিল খুঁজে পাওয়া যায়। পাইরামাস ওভিডের মেটামরফসিস-এর একটি চরিত্র। কিন্তু রোমিও চরিত্রের প্রথম আধুনিক রূপ ছিল মাসুচ্চিও সালেরনিটানোর ইল নভেলিনো (১৪৭৬) এর মারিওত্তোর সাথে। গল্পটি লুইজি দা পোর্তো তার জিউলিয়েটা এ রোমিও (১৫৩০) এ গ্রহণ করেন এবং শেকসপিয়রের প্রধান সূত্র ছিল এই বইয়ের আর্থার ব্রোকের ইংরেজি অনুবাদ দ্য ট্র্যাজিকাল হিস্ট্রি অফ রোমিউস অ্যান্ড জুলিয়েট। যদিও | the families&#x27; reconciliation after the lovers&#x27; suicides. In da Porto&#x27;s version Romeo takes poison and Giulietta stabs herself with his dagger. In 1554, Matteo Bandello published the second volume of his Novelle, which included his version of Giuletta e Romeo, probably written between 1531 and 1545. Bandello lengthened and weighed down the plot, while leaving the storyline basically unchanged (though he did introduce Benvolio). Bandello&#x27;s story was translated into French by Pierre Boaistuau in 1559 in the first volume of his Histories Tragiques. Boaistuau adds much moralising and sentiment, and the characters indulge in rhetorical outbursts. In his 1562 narrative poem The Tragical History of Romeus and Juliet, Arthur Brooke translated Boaistuau faithfully, but adjusted it to reflect parts of Chaucer&#x27;s Troilus and Criseyde. There was a trend among writers and playwrights to publish works based on Italian novelles—Italian tales were very popular among theatre-goers—and Shakespeare may well have been familiar with William Painter&#x27;s 1567 collection of Italian tales titled
 
-### test_query731 · negative_test_query731_00007 · PARTIAL
+### test_query426 · negative_test_query426_00002 · PARTIAL
 
-Windows 194130 / 1262193 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 14892 passage 3
+Windows 190385 / 543800 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13051 passage 12
 
-Kajol judged Zee&#x27;s Rock-N-Roll Family and married Ajay
+Ephesiaca and Ovid parallels include falsely reported death
 
 Evaluation | Training
 ---|---
-২০০৮ সালে জি টিভি&#x27;র পারিবারিক নাচের অনুষ্ঠান &quot;রক এন্ড রোল ফ্যামিলি&quot;তে বিচারক হিসেবে তনুজা তার মেয়ে কাজল এবং মেয়ে জামাই অজয় দেবগন অংশগ্রহণ করেছিলেন। | in 2008. She has featured as a talent judge for Zee TV&#x27;s reality show &quot;Rock-N-Roll Family&quot; and holds a managerial position at Devgn Entertainment and Software Ltd. Kajol has been married to actor Ajay Devgn since 1999, with whom she has two children.
+শেকসপিয়রের রোমিও অ্যান্ড জুলিয়েটের মিল পাওয়া যায় ইফেসাসের জেনোফোনের ইফেসিয়াকায়। রোমিও চরিত্রটি ওভিডের মেটামরফসিস-এর পাইরামাস চরিত্রের সাথে মিল রয়েছে। এই গল্পে পাইরামাস নামে যুবক পারিবারিক দ্বন্দ্বের কারণে তার প্রিয়াকে পায় না এবং তার মৃত্যুর ভুল খবর বিশ্বাস করে আত্মহত্যা করে। যদিও শেকসপিয়র সরাসরি ওভিডের থেকে গল্প নেন নি তবুও গল্পে এই ইতালীয় লেখকের প্রভাব থাকায় তিনি তার কাছে ঋণী। দুইটি সূত্র | and her Romeo.&quot; Sources Romeo and Juliet borrows from a tradition of tragic love stories dating back to antiquity. One of these is Pyramus and Thisbe, from Ovid&#x27;s Metamorphoses, which contains parallels to Shakespeare&#x27;s story: the lovers&#x27; parents despise each other, and Pyramus falsely believes his lover Thisbe is dead. The Ephesiaca of Xenophon of Ephesus, written in the 3rd century, also contains several similarities to the play, including the separation of the lovers, and a potion that induces a deathlike sleep. One of the earliest references to the names Montague and Capulet is from Dante&#x27;s Divine Comedy, who mentions the Montecchi (Montagues) and the Cappelletti (Capulets) in canto six of Purgatorio: However, the reference is part of a polemic against the moral decay of Florence, Lombardy and the Italian Peninsula as a whole; Dante, through his characters, chastises German King Albert I for neglecting his responsibilities towards Italy (&quot;you who are negligent&quot;), and successive popes for their encroachment from purely spiritual affairs, thus leading to a climate of
 
-### test_query732 · negative_test_query732_00002 · PARTIAL
+### test_query426 · negative_test_query426_00002 · PARTIAL
 
-Windows 194134 / 464728 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5203 passage 13
+Windows 190386 / 543793 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13051 passage 8
 
-Separated cloud charge causes electric discharge and lightning
+Painter&#x27;s Goodly History was another Romeo and Juliet source
 
 Evaluation | Training
 ---|---
-্পারিক বন্ধন ধরে রাখতে পাড়ে না। তখন এরা আলাদা হয়ে যায়। ফলে সেখানে বৈদ্যুতিক আধানের এর সৃষ্টি হয়। আর এ আধানের মান নিচের অংশের চেয়ে বেশি হয়। এরকম বিভব পার্থক্যের কারণেই ওপর হতে নিচের দিকে বৈদ্যুতিক আধানের নির্গমন হয়। এ সময় আমরা আলোর ঝলকানি বা ব্রজপাত দেখতে পাই। | tends to arc across small gaps at electric field strengths which exceed 30 kV per centimetre. Over larger gaps, its breakdown strength is weaker, perhaps 1 kV per centimetre. The most visible natural occurrence of this is lightning, caused when charge becomes separated in the clouds by rising columns of air, and raises the electric field in the air to greater than it can withstand. The voltage of a large lightning cloud may be as high as 100 MV and have discharge energies as great as 250 kWh. The field strength is greatly affected by nearby conducting objects, and it is particularly intense when it is forced to curve
+ল্পে এই ইতালীয় লেখকের প্রভাব থাকায় তিনি তার কাছে ঋণী। দুইটি সূত্র শেকসপিয়র ব্যবহার করেছেন, যার মধ্যে একটি হল ব্রোকের দা পোর্তোর জিউলিয়েটা এ রোমিও বইয়ের অনুবাদ এবং ডব্লিউ. পেইন্টারের দ্য গুডলি হিস্ট্রি অফ দ্য ট্রু, অ্যান্ড কন্সট্যান্ট লাভ বিটুইন রোমিও অ্যান্ড জুলিয়েট। | Italian novelles—Italian tales were very popular among theatre-goers—and Shakespeare may well have been familiar with William Painter&#x27;s 1567 collection of Italian tales titled Palace of Pleasure. This collection included a version in prose of the Romeo and Juliet story named &quot;The goodly History of the true and constant love of Romeo and Juliett&quot;. Shakespeare took advantage of this popularity: The Merchant of Venice, Much Ado About Nothing, All&#x27;s Well That Ends Well, Measure for Measure
 
-### test_query734 · negative_test_query734_00002 · PARTIAL
+### test_query426 · negative_test_query426_00002 · PARTIAL
 
-Windows 194155 / 1353559 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 21088 passage 2
+Windows 190385 / 543779 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13051 passage 1
 
-Insult led Drona to seek and train Kuru princes
+Ovid&#x27;s Pyramus and Thisbe parallels Romeo and Juliet
 
 Evaluation | Training
 ---|---
-একবার তার বাল্যকালের মিত্র রাজা দ্রুপদের কাছে গেলে তিনি গুরু দ্রোণকে অপমান করেন। আর সেই অপমানের প্রতিশোধ নিতে তিনি হস্তিনাপুরে এসে তার যোগ্য শিষ্য খুঁজতে থাকেন। সেখানে তিনি কৌরব কুমারদের সাথে তার একমাত্র পুত্র অশ্বত্থামাকে যুদ্ধ শিক্ষা দিতে আরম্ভ করেন। গুরু দ্রোন দেখতে পেলেন সেখানে ধনু বিদ্যাতে অর্জুন বিশেষ দক্ষতা অর্জন করছে, তাই তিনি তার পুত্র অশ্বত্থামাকে সেরা ধনুর্বি‌দ হবার জন্য আপ্রাণ চেষ্টা করতে | Drona becomes infuriated and vows to avenge the insult. After leaving the palace, he wanders about in search of disciples who are capable of confronting Drupada. He is later employed by Bhishma to train the Kuru princes—the Pandava brothers and the Kaurava brothers. After their military education ends, Drona asks them to defeat and capture Drupada as his gurudakshina (fees). The princes attack Drupada, but the latter is able to defeat all the Kauravas. Then the Pandavas, led by Arjuna, capture Drupada, binding him in ropes and bringing him to Drona. Upon Drupada&#x27;s request, Drona agrees to maintain friendly relations in future. He is set free, but the country of Panchala is divided into two parts, giving its one part to Drupada, and the other part to Drona.
+শেকসপিয়রের রোমিও অ্যান্ড জুলিয়েটের মিল পাওয়া যায় ইফেসাসের জেনোফোনের ইফেসিয়াকায়। রোমিও চরিত্রটি ওভিডের মেটামরফসিস-এর পাইরামাস চরিত্রের সাথে মিল রয়েছে। এই গল্পে পাইরামাস নামে যুবক পারিবারিক দ্বন্দ্বের কারণে তার প্রিয়াকে পায় না এবং তার মৃত্যুর ভুল খবর বিশ্বাস করে আত্মহত্যা করে। যদিও শেকসপিয়র সরাসরি ওভিডের থেকে গল্প নেন নি তবুও গল্পে এই ইতালীয় লেখকের প্রভাব থাকায় তিনি তার কাছে ঋণী। দুইটি সূত্র | &quot;. The families are reconciled by their children&#x27;s deaths and agree to end their violent feud. The play ends with the Prince&#x27;s elegy for the lovers: &quot;For never was a story of more woe/Than this of Juliet and her Romeo.&quot; Sources Romeo and Juliet borrows from a tradition of tragic love stories dating back to antiquity. One of these is Pyramus and Thisbe, from Ovid&#x27;s Metamorphoses, which contains parallels to
 
-### test_query735 · negative_test_query735_00003 · PARTIAL
+### test_query426 · negative_test_query426_00004 · PARTIAL
 
-Windows 194170 / 480017 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 989 passage 8
+Windows 190388 / 496286 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 7106 passage 3
 
-Pre-Columbian wheeled toys circa 1500 BCE, no widespread transport
+Cukor&#x27;s 1936 film starred Howard and Shearer
 
 Evaluation | Training
 ---|---
-মধ্য ও দক্ষিণ আমেরিকার বিভিন্ন সভ্যতায় চাকার ব্যবহার দেখা যায় না। তবে অলমেক ও অন্যান্য কিছু আমেরিকার সভ্যতার নিদর্শনের মধ্যে শিশুদের খেলনা হিসাবে চাকাযুক্ত গাড়ি পাওয়া গেছে। প্রায় ১৫০০ খ্রিষ্টপূর্বাব্দের এসব খেলনাতে চাকার ব্যবহার থাকলেও আমেরিকার সভ্যতাগুলোতে যানবাহনের যন্ত্রাংশ হিসাবে চাকার প্রচলন ছিলো না। | Although large - scale use of wheels did not occur in the Americas prior to European contact, numerous small wheeled artifacts, identified as children&#x27;s toys, have been found in Mexican archeological sites, some dating to about 1500 BC. It is thought that the primary obstacle to large - scale development of the wheel in the Americas was the absence of domesticated large animals which could be used to pull wheeled carriages. The closest relative of cattle present in Americas in pre-Columbian times, the American Bison, is difficult to domesticate and was never domesticated by Native Americans; several horse species existed until about 12,000 years ago, but ultimately became extinct. The only large animal that was domesticated in the Western hemisphere, the llama, did not spread far beyond the Andes by the time of the arrival of Columbus.
+লেসলি হাউয়ার্ড - জর্জ কুকর পরিচালিত ১৯৩৬ সালের রোমিও অ্যান্ড জুলিয়েট চলচ্চিত্রে রোমিওর ভূমিকায় অভিনয় করেন; জুলিয়েট চরিত্রে অভিনয় করেন নর্মা শীরার। | William Shakespeare&#x27;s Romeo and Juliet may be one of the most-screened plays of all time. The most notable theatrical releases were George Cukor&#x27;s multi-Oscar-nominated 1936 production &quot;Romeo and Juliet&quot;, Franco Zeffirelli&#x27;s 1968 film &quot;Romeo and Juliet&quot;, and Baz Luhrmann&#x27;s 1996 MTV-inspired &quot;Romeo + Juliet&quot;. The latter two were both, at the time, the highest-grossing Shakespeare films. Cukor featured the mature actors Norma Shearer and Leslie Howard as the teenage lovers while Zeffirelli populated his film with beautiful young people, and Baz Luhrmann produced a heavily cut fast-paced version aimed at teenage audiences.
 
-### test_query735 · negative_test_query735_00006 · PARTIAL
+### test_query426 · negative_test_query426_00005 · PARTIAL
 
-Windows 194175 / 414113 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2570 passage 1
+Windows 190389 / 727350 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 4540 passage 3
 
-Wheels and gears enabled many modern machines
+1968 Romeo and Juliet adapted Shakespeare&#x27;s play
 
 Evaluation | Training
 ---|---
-সামগ্রিক ভাবে চাকার আবিষ্কার কেবল পরিবহন ব্যবস্থায় নয়, বরং প্রযুক্তির নানা দিকে নতুন নতুন যন্ত্র উদ্ভাবনে গুরুত্বপূর্ণ অবদান রাখে। চাকা ব্যবহার করে জল চক্র (পানি তোলার এবং পানি হতে শক্তি আহরণের চাকা), গিয়ার চাকা, চরকা, ইত্যাদি তৈরি করা হয়। সাম্প্রতিক কালের প্রপেলার, জেট ইঞ্জিন, জাইরোস্কোপ, এবং টারবাইন—এর সবই চাকারই পরিবর্তিত রূপ। | plant stalk blowing in the wind on sand, which forms a circle shape in the sand. The circle is the basis for the wheel, which, with related inventions such as gears, makes much of modern machinery possible. In mathematics, the study of the circle has helped inspire the development of geometry, astronomy, and calculus. Early science, particularly geometry and astrology and astronomy, was connected to the
+লিওনার্দ হুইটিং - ফ্রাঙ্কো জেফিরেলি পরিচালিত ১৯৬৮ সালের রোমিও অ্যান্ড জুলিয়েট চলচ্চিত্রে রোমিও চরিত্রে অভিনয় করেন; তার বিপরীতে জুলিয়েট ছিলেন ওলিভিয়া হাসি। | Romeo and Juliet is a 1968 British-Italian romance film based on the tragic play of the same name (1591–1595) by William Shakespeare.
 
-### test_query738 · negative_test_query738_00004 · PARTIAL
+### test_query426 · negative_test_query426_00007 · PARTIAL
 
-Windows 194209 / 1511944 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 7742 passage 2
+Windows 190391 / 845651 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 7926 passage 0
 
-Veterinary diclofenac threatens scavenging vultures and drove declines
+1996 modern adaptation stars DiCaprio opposite Danes
 
 Evaluation | Training
 ---|---
-বাংলাদেশে ডাইক্লোফেনাকের যথেচ্ছ ব্যবহারের কারণে শকুন বিলুপ্তির মুখে। একই বিষক্রিয়া দেখা গেছে কিটোপ্রোফেনের বেলাতেও। বিশেষজ্ঞদের মতে, মৃত পশুর মাংস শকুনের কোনো ক্ষতি করে না; কিন্তু ডাইক্লোফেনাক দেওয়া হয়েছে, এমন মৃত পশুর মাংস খেলে কিডনি নষ্ট হয়ে ২-৩ দিনের মধ্যে শকুনের মৃত্যু ঘটে। এ কারণে গত তিন দশকে (২০১০) উপমহাদেশে ৭৫% শকুন মারা গেছে। ১৯৮০&#x27;র দশকে সার্কভুক্ত দেশে প্রায় ৪,০০,০০,০০০ শকুনের অস্তিত্ব ছিলো, অথচ এই | The veterinary use of diclofenac has been banned in veterinary medicine as it poses a threat to birds such as vultures that feed on animal carcasses. Given the alarming decline in the number of vultures since the 1990s, the Forest Department and other conservation organizations have made significant efforts to protect the existing population and allow it to thrive. As the number of vultures is declining, the Forest Department has started a Vulture Breeding Center at Ramadevarabetta.
+লিওনার্দো ডিক্যাপ্রিও - বাজ লুরম্যান পরিচালিত রোমিও অ্যান্ড জুলিয়েট-এর আধুনিক ভার্সন রোমিও + জুলিয়েট (১৯৯৬) চলচ্চিত্রে রোমিও চরিত্রে অভিনয় করেন, তার বিপরীতে জুলিয়েট ছিলেন ক্লেয়ার ড্যানেস। | William Shakespeare&#x27;s Romeo and Juliet (shortened to Romeo + Juliet) is a 1996 American romantic crime film directed, co-produced, and co-written by Baz Luhrmann, co-produced by Gabriella Martinelli, and co-written by Craig Pearce, being an adaptation and modernization of William Shakespeare&#x27;s tragedy Romeo and Juliet. The film stars Leonardo DiCaprio and Claire Danes in the leading roles of Romeo and Juliet, who instantly fall in love when Romeo crashes a party and meets her, despite their being members of the Montague and Capulet family; Brian Dennehy, John Leguizamo, Pete Postlethwaite, Paul Sorvino, and Diane Venora star in supporting roles.
 
-### test_query738 · negative_test_query738_00004 · PARTIAL
+### test_query426 · negative_test_query426_00007 · PARTIAL
 
-Windows 194209 / 1488662 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4655 passage 8
+Windows 190391 / 392669 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 1201 passage 12
 
-Diclofenac kidney failure drove severe vulture population decline
+Luhrmann&#x27;s 1996 modernization starred DiCaprio and Danes
 
 Evaluation | Training
 ---|---
-বাংলাদেশে ডাইক্লোফেনাকের যথেচ্ছ ব্যবহারের কারণে শকুন বিলুপ্তির মুখে। একই বিষক্রিয়া দেখা গেছে কিটোপ্রোফেনের বেলাতেও। বিশেষজ্ঞদের মতে, মৃত পশুর মাংস শকুনের কোনো ক্ষতি করে না; কিন্তু ডাইক্লোফেনাক দেওয়া হয়েছে, এমন মৃত পশুর মাংস খেলে কিডনি নষ্ট হয়ে ২-৩ দিনের মধ্যে শকুনের মৃত্যু ঘটে। এ কারণে গত তিন দশকে (২০১০) উপমহাদেশে ৭৫% শকুন মারা গেছে। ১৯৮০&#x27;র দশকে সার্কভুক্ত দেশে প্রায় ৪,০০,০০,০০০ শকুনের অস্তিত্ব ছিলো, অথচ এই | The white-rumped vulture (Gyps bengalensis) is an Old World vulture native to South and Southeast Asia. It has been listed as Critically Endangered on the IUCN Red List since 2000, as the population severely declined. White-rumped vultures die of kidney failure caused by diclofenac poisoning. In the 1980s, the global population was estimated at several million individuals, and it was thought to be &quot;the most abundant large bird of prey in the world&quot;. As of 2021, the global population was estimated at less than 6,000 mature individuals.
+লিওনার্দো ডিক্যাপ্রিও - বাজ লুরম্যান পরিচালিত রোমিও অ্যান্ড জুলিয়েট-এর আধুনিক ভার্সন রোমিও + জুলিয়েট (১৯৯৬) চলচ্চিত্রে রোমিও চরিত্রে অভিনয় করেন, তার বিপরীতে জুলিয়েট ছিলেন ক্লেয়ার ড্যানেস। | William Shakespeare&#x27;s Romeo + Juliet (shortened to Romeo + Juliet) is a 1996 American romantic drama film directed, co-produced, and co-written by Baz Luhrmann, co-produced by Gabriella Martinelli, and co-written by Craig Pearce, being an adaptation and modernization of William Shakespeare&#x27;s tragedy &quot;Romeo and Juliet&quot;. The film stars Leonardo DiCaprio and Claire Danes in the leading roles of Romeo and Juliet, who instantly fall in love when Romeo crashes a party and meets her, despite their being members of the Montague and Capulet family; Brian Dennehy, John Leguizamo, Pete Postlethwaite, Paul Sorvino, and Diane Venora star in supporting roles.
 
-### test_query739 · negative_test_query739_00001 · PARTIAL
+### test_query429 · negative_test_query429_00000 · PARTIAL
 
-Windows 194216 / 722403 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 3935 passage 8
+Windows 190412 / 853386 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 537 passage 4
 
-Bell credited with first practical telephone patent
+Monica&#x27;s actor, personality, childhood weight, career and Richard
 
 Evaluation | Training
 ---|---
-১৮৭৬ সালে মার্কিন উদ্ভাবক আলেকজান্ডার গ্রাহাম বেল বৈদ্যুতিক তারের মাধ্যমে মুখের কথা পাঠানোর যন্ত্রের জন্য মার্কিন যুক্তরাষ্ট্রের প্যাটেন্ট বা সরকারি সনদ লাভ করেন। এর ২০ বছরের মধ্যে টমাস ওয়াটসন, এমিল বার্লিনার, টমাস আলভা এডিসন ও অন্যান্যদের গবেষণার ফলশ্রুতিতে টেলিফোন যন্ত্রের নকশা এমন একটি স্থিতিশীল রূপ নেয় যা পরবর্তী প্রায় এক শতাব্দীরও বেশি সময় ধরে মৌলিকভাবে অপরিবর্তিত থাকে। ১৯৪৭ সালে ট্রানজিস্টরের | Alexander Graham Bell (March 3, 1847 – August 2, 1922) was a Scottish-born scientist, inventor, engineer, and innovator who is credited with patenting the first practical telephone and founding the American Telephone and Telegraph Company (AT&amp;T) in 1885.
+কোর্টনি কক্স অভিনয় করেছেন মনিকা গেলার, দলের পালক মাতা এবং একজন শেফ, যে কিনা তার পূর্ণতাবাদিতা, কর্তৃত্বপ্রেম, প্রতিযোগী মনোভাবীতা এবং অতিরিক্ত-বাধ্যতামূলক প্রকৃতির জন্য পরিচিত। মনিকার সঙ্গে প্রায়ই তার ছেলেবেলার মাত্রাতিরিক্ত ওজন নিয়ে ঠাট্টা করা হয়। সিরিজে মনিকাকে বিভিন্ন রেস্তোরাঁয় শেফ হিসেবে কাজ করতে দেখা যায়। মনিকা এর প্রথম গুরুতর ভালবাসা হয় তার দীর্ঘদিনের পারিবারিক বন্ধু রিচার্ড বুর্কের সাথে, | Courteney Cox Monica Geller The mother hen of the group and a chef, known for her perfectionist, bossy, competitive, and obsessive - compulsive nature. Monica was overweight as a child. She works as a chef in various restaurants throughout the show. Monica&#x27;s first serious relationship is with long - time family friend Richard Burke, who is twenty - one years her senior. The couple maintains a strong relationship for some time until Richard expresses that he does not want to have children. Monica and Chandler Bing later start a relationship after spending a night with each other in London in the season four finale, leading to their marriage in season seven and adoption of twins at the end of the series.
 
-### test_query739 · negative_test_query739_00001 · PARTIAL
+### test_query429 · negative_test_query429_00000 · PARTIAL
 
-Windows 194216 / 855357 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 1048 passage 7
+Windows 190412 / 474366 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5793 passage 5
 
-Graham Bell invented and patented practical telephone
+Cox plays Monica, perfectionist chef who dates Richard
 
 Evaluation | Training
 ---|---
-১৮৭৬ সালে মার্কিন উদ্ভাবক আলেকজান্ডার গ্রাহাম বেল বৈদ্যুতিক তারের মাধ্যমে মুখের কথা পাঠানোর যন্ত্রের জন্য মার্কিন যুক্তরাষ্ট্রের প্যাটেন্ট বা সরকারি সনদ লাভ করেন। এর ২০ বছরের মধ্যে টমাস ওয়াটসন, এমিল বার্লিনার, টমাস আলভা এডিসন ও অন্যান্যদের গবেষণার ফলশ্রুতিতে টেলিফোন যন্ত্রের নকশা এমন একটি স্থিতিশীল রূপ নেয় যা পরবর্তী প্রায় এক শতাব্দীরও বেশি সময় ধরে মৌলিকভাবে অপরিবর্তিত থাকে। ১৯৪৭ সালে ট্রানজিস্টরের | Alexander Graham Bell (March 3, 1847 -- August 2, 1922) was a Scottish - born scientist, inventor, engineer, and innovator who is credited with inventing and patenting the first practical telephone. He also founded the American Telephone and Telegraph Company (AT&amp;T) in 1885.
+কোর্টনি কক্স অভিনয় করেছেন মনিকা গেলার, দলের পালক মাতা এবং একজন শেফ, যে কিনা তার পূর্ণতাবাদিতা, কর্তৃত্বপ্রেম, প্রতিযোগী মনোভাবীতা এবং অতিরিক্ত-বাধ্যতামূলক প্রকৃতির জন্য পরিচিত। মনিকার সঙ্গে প্রায়ই তার ছেলেবেলার মাত্রাতিরিক্ত ওজন নিয়ে ঠাট্টা করা হয়। সিরিজে মনিকাকে বিভিন্ন রেস্তোরাঁয় শেফ হিসেবে কাজ করতে দেখা যায়। মনিকা এর প্রথম গুরুতর ভালবাসা হয় তার দীর্ঘদিনের পারিবারিক বন্ধু রিচার্ড বুর্কের সাথে, | In the final episode of the series, Ross and Rachel finally confess their love for each other, and Rachel gives up a job in Paris to be with him. &#42; Courteney Cox portrays Monica Geller, the mother hen of the group and a chef, known for her perfectionist, bossy, competitive, and obsessive-compulsive nature. Monica is often jokingly teased by the others for having been extremely overweight as a child, especially by her brother Ross. Monica works as a chef in various restaurants throughout the show. Monica’s first serious relationship is with long-time family friend Richard Burke, who is twenty-one years her senior. The couple maintains a strong relationship for some time, until Richard expresses that he does not want to have children, much to Monica’s dismay. Monica and Chandler Bing later start a relationship after spending a night with each other in London in the season four finale, leading to their marriage in season seven and adoption of twins at the end of the series. &#42; Lisa Kudrow portrays Phoebe Buffay, an eccentric masseuse and self-taught musician. As a child,
 
-### test_query74 · negative_test_query74_00000 · PARTIAL
+### test_query429 · negative_test_query429_00000 · PARTIAL
 
-Windows 186219 / 1477103 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 3150 passage 2
+Windows 190413 / 474366 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5793 passage 5
 
-Bogura northern trading city in Rajshahi Division
+Richard declines children, Monica marries Chandler, twins adopted
 
 Evaluation | Training
 ---|---
-বগুড়া বাংলাদেশের উত্তরবঙ্গের বগুড়া জেলার একটি শিল্প ও বাণিজ্যিক শহর। এটি রাজশাহী বিভাগ-এর অন্তর্গত একটি গুরুত্বপূর্ণ শহর। বগুড়া শহরে &quot;শহীদ চান্দু স্টেডিয়াম&quot; নামে একটি আন্তর্জাতিক মানের ক্রিকেট স্টেডিয়াম রয়েছে; এছাড়া শহীদ জিয়াউর রহমান মেডিকেল কলেজ (শজিমেক) শহর থেকে সামান্য দূরেই অবস্থিত। বগুড়া দইয়ের জন্য খুব বিখ্যাত। বগুড়া শহরে থেকে ১১ কি.মি. উত্তরে মহাস্থানগড় অবস্থিত, যা একসময় প্রাচীন বাংলার | Bogra (), officially known as Bogura, is a city located in Bogra District, Rajshahi Division, Bangladesh. The city is a major commercial hub in Northern Bangladesh. It is the second largest city in area and population in Rajshahi Division. The Bogra bridge connects the Rajshahi Division and Rangpur Division.
+তর ভালবাসা হয় তার দীর্ঘদিনের পারিবারিক বন্ধু রিচার্ড বুর্কের সাথে, যিনি তার থেকে একুশ বছর বড় ছিলেন। দম্পতিটি কিছু সময়ের জন্য একটি দৃঢ় সম্পর্ক বজায় রাখে, যতক্ষণ না রিচার্ড প্রকাশ করেন যে তিনি সন্তান চান না। এরপর মনিকা এবং চ্যান্ডলার বিং মৌসুম চারের শেষ পর্বে লন্ডনে একে অপরের সাথে রাত কাটানোর পর একে অপরকে ভালোবাসতে শুরু করে, যার ফলে সিরিজের শেষে তাদের বিয়ে হয় এবং সিরিজের শেষে যমজ বাচ্চা দত্তক নেয়। | In the final episode of the series, Ross and Rachel finally confess their love for each other, and Rachel gives up a job in Paris to be with him. &#42; Courteney Cox portrays Monica Geller, the mother hen of the group and a chef, known for her perfectionist, bossy, competitive, and obsessive-compulsive nature. Monica is often jokingly teased by the others for having been extremely overweight as a child, especially by her brother Ross. Monica works as a chef in various restaurants throughout the show. Monica’s first serious relationship is with long-time family friend Richard Burke, who is twenty-one years her senior. The couple maintains a strong relationship for some time, until Richard expresses that he does not want to have children, much to Monica’s dismay. Monica and Chandler Bing later start a relationship after spending a night with each other in London in the season four finale, leading to their marriage in season seven and adoption of twins at the end of the series. &#42; Lisa Kudrow portrays Phoebe Buffay, an eccentric masseuse and self-taught musician. As a child,
 
-### test_query740 · negative_test_query740_00000 · PARTIAL
+### test_query429 · negative_test_query429_00001 · SAME
 
-Windows 194228 / 1428102 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 45922 passage 4
+Windows 190414 / 474367 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train2.jsonl` line 5793 passage 5
 
-DSM-IV dependence criteria include tolerance and impaired control
+Kudrow&#x27;s guitar-playing Phoebe, childhood and twin Ursula
 
 Evaluation | Training
 ---|---
-ডায়াগনস্টিক এবং মানসিক রোগের পরিসংখ্যান সারগ্রন্থ (ডিএসএম-৪) ৪র্থ সংস্করণের কাঠামোর মধ্যে, মাদক নির্ভরতাকে ঔষধ আসক্তি হিসাবে সংজ্ঞায়িত করা হয়, এবং যা একটি বাধ্যতামূলক প্রত্যাহার উপসর্গ ঘটনার হিসাবে নির্ণয় করা যেতে পারে। এটি এই অনুসারে বর্ণনা করা হয়েছে: &quot;When an individual persists in use of alcohol or other drugs despite problems related to use of the substance, substance dependence may be diagnosed. Compulsive and repetitive use may result in tolerance to the effect of the drug and withdrawal symptoms when use is reduced or stopped. This, along with Substance Abuse are considered Substance Use Disorders.&quot; উক্ত পরিসংখ্যানের | Todas las adicciones a sustancias, incluyendo la marihuana, están definidas por las directrices establecidas en el Manual Diagnóstico y Estadístico de los Trastornos Mentales (DSM-IV). Aún así, la adicción a la marihuana, también conocida como la dependencia del cannabis, es a la vez ampliamente debatida e incomprendida. Aquí hay 4 mitos sobre la adicción a la marihuana que deberían haber sido desacreditados hace mucho tiempo. Mito 1 – No es adictivo. A pesar de lo que algunos pueden argumentar, el uso de marihuana puede calificarse como una adicción en virtud de las directrices médicas actualmente aceptadas. Según el DSM-IV, la adicción a la marihuana se define de acuerdo con los criterios generales para todas las formas de la dependencia de sustancias. Es cierto que la definición abarca una gama de escenarios y puede ser subjetivo a veces. Pero, como un ejemplo: Si alguna vez has pasado por experimentar la tolerancia, la dificultad para recortar y “un tiempo considerable” invertido en obtener marihuana, entonces has cumplido con los criterios de adicción a la
+লিসা কুড্রো অভিনয় করেছেন ফিবি বুফে, একজন খামখেয়ালী অঙ্গমর্দিকা এবং স্বশিক্ষিত সঙ্গীতজ্ঞ। ছোটবেলায়, ফিবি তার মায়ের সঙ্গে আপটাউন নিউ ইয়র্কে বাস করত, যতক্ষণ না তিনি আত্মহত্যা করেন এবং ফিবি রাস্তায় বাস করতে শুরু করে। ফিবি বিচলিত কিন্তু রাস্তার রাজা। সে নিজের বিচিত্র গান লেখে ও গায়, সঙ্গে থাকে তার গিটার। তার একটি &quot;দুষ্ট&quot; অভিন্ন যমজ বোন রয়েছে আর্সলা নামে, যে ফিবিরই মত বিচিত্র, তবে ফিবির বিপরীতে স্বার্থপর | o their marriage in season seven and adoption of twins at the end of the series. &#42; Lisa Kudrow portrays Phoebe Buffay, an eccentric masseuse and self-taught musician. As a child, Phoebe lived in uptown New York with her mother, until she committed suicide and Phoebe took to the streets. Phoebe is ditsy but street smart. She writes and sings her own quirky songs, accompanying herself on the guitar. She has an &quot;evil&quot; identical twin named Ursula, who shares Phoebe’s quir
 
-### test_query740 · negative_test_query740_00000 · PARTIAL
+### test_query429 · negative_test_query429_00001 · PARTIAL
 
-Windows 194228 / 1422462 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 43803 passage 1
+Windows 190416 / 474364 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5793 passage 4
 
-Compulsive repetition and absence produce dependence symptoms
+Gary&#x27;s badge, David&#x27;s return and Mike&#x27;s marriage
 
 Evaluation | Training
 ---|---
-ডায়াগনস্টিক এবং মানসিক রোগের পরিসংখ্যান সারগ্রন্থ (ডিএসএম-৪) ৪র্থ সংস্করণের কাঠামোর মধ্যে, মাদক নির্ভরতাকে ঔষধ আসক্তি হিসাবে সংজ্ঞায়িত করা হয়, এবং যা একটি বাধ্যতামূলক প্রত্যাহার উপসর্গ ঘটনার হিসাবে নির্ণয় করা যেতে পারে। এটি এই অনুসারে বর্ণনা করা হয়েছে: &quot;When an individual persists in use of alcohol or other drugs despite problems related to use of the substance, substance dependence may be diagnosed. Compulsive and repetitive use may result in tolerance to the effect of the drug and withdrawal symptoms when use is reduced or stopped. This, along with Substance Abuse are considered Substance Use Disorders.&quot; উক্ত পরিসংখ্যানের | 依存症の専門相談 依存症とは、精神的に作用する物質の摂取や、ある種の快感や高揚感を伴う特定の行為を繰り返し行ったことにより、それらの刺激を求めるための抑えられない欲求が起こり、その刺激を追い求める行動が優位となって、その刺激がないと不快な精神的・身体的症状を生じる精神的、身体的、行動的状態のことです。 依存症には、物質に依存するもの、行為や過程に依存するもの、人間や関係に依存するものがあります。 物質依存（アルコール・酒タバコ・薬物・摂食障害等） 物質依存は、アルコールに依存するアルコール依存症、薬物に依存する薬物依存症、食べ物に依存する摂食障害があります。 行為依存（ギャンブル・買物・ゲーム・仕事・性行為等）
+ণে সম্পর্ক শেষ করে দেয়; গ্যারি, একটি পুলিশ অফিসার যার ব্যাজ সে খুঁজে পায়, পঞ্চম মৌসুমে; এবং মাইক হ্যানিগানের সঙ্গে বারবার ভাঙা-গড়া সম্পর্ক নবম ও দশম মৌসুমে। নবম মৌসুমে ফিবি এবং মাইক বিয়ে করতে না চাওয়ার কারণে সম্পর্ক ভেঙে দেয়। ডেভিড মিনস্ক থেকে ফিরে আসে, ফলে দুজনে একত্রিত হয়, কিন্তু উভয়েই বিয়ের প্রস্তাব রাখলে সে তাকে মাইকের জন্য ছেড়ে দেয়। ফিবি ও মাইক একে অপরকে দশম মৌসুমে বিয়ে করে। | took to the streets. Phoebe is ditsy but street smart. She writes and sings her own quirky songs, accompanying herself on the guitar. She has an &quot;evil&quot; identical twin named Ursula, who shares Phoebe’s quirkiness, but, unlike Phoebe, seems to be selfish and uncaring. Phoebe is childlike and innocent in disposition. She tends to use her past misfortunes such as her mother’s suicide as sympathy ploys – or rather, to mock others&#x27; self-indulgent self-pity. Phoebe has three serious relationships over the show&#x27;s run: David, a scientist, in season one, whom she breaks up with when he moves to Minsk on a research grant; Gary, a police officer whose badge she finds, in season five; and an on-and-off relationship with Mike Hannigan in seasons nine and ten. In season nine, Phoebe and Mike break up due to his desire not to marry. David returns from Minsk, leading to the two getting back together, but she eventually rejects him for Mike when both of them propose to her. Phoebe and Mike marry in season ten. &#42; Matt LeBlanc portrays Joey Tribbiani, a struggling actor and food lover who
 
-### test_query740 · negative_test_query740_00001 · PARTIAL
+### test_query429 · negative_test_query429_00002 · PARTIAL
 
-Windows 194231 / 994737 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4077 passage 4
+Windows 190417 / 474365 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train2.jsonl` line 5793 passage 4
 
-Withdrawal causes physical and psychological symptoms
+LeBlanc&#x27;s struggling actor Joey plays Dr. Ramoray
 
 Evaluation | Training
 ---|---
-হতি বা পুনরায় এর সেবন এড়াতে ব্যবহৃত হয়। প্রত্যাহার অবস্থার মধ্যে শারীরিক-সোমাটিক উপসর্গ (শারীরিক নির্ভরতা) এবং মানসিক-প্রেরণামূলক উপসর্গ (মনস্তাত্ত্বিক নির্ভরতা) উভয়ই অন্তর্ভুক্ত হতে পারে। পুনরায় মাদকের ব্যবহার বা সেবন চালু না হলে রাসায়নিক এবং হরমোন জনিত ভারসাম্যহীনতা দেখা দিতে পারে। এমনকি পুনরায় মাদকের ব্যবহার বা সেবন না করা হলে মানসিক চাপ সৃষ্টি হতে পারে। শিশুরাও এছাড়াও মাদক প্রত্যাহার কারণে | cias psicoativas provoca mudanças verdadeiras no cérebro e em seu funcionamento. Essas mudanças começam a fazer com que o organismo exija a ingestão (aspiração/aplicação) daquela substância e, quando o dependente não cede a essa exigência, começa a ter sintomas reais e se sentir mal, do ponto de vista físico. Tem tremores, ansiedade, fica irritado e pode até mesmo sofrer com alucinações. É o que chamamos de crise de abstinência. Então, a pessoa recorre à substância da qual depende em uma tentativa desesperada de aliviar esses sintomas. Ou seja, não é mais uma vontade de beber ou de usar algum outro tipo de droga, mas, sim, uma necessidade do corpo. É tudo isso que configura a dependência como uma doença que precisa ser tratada.
+ম্যাট লেব্লাঙ্ক অভিনয় করেছেন জোয়ি ট্রিবিয়ানি, একজন সংগ্রামরত অভিনেতা এবং খাদ্যপ্রেমী, যে ডেজ্ অফ আওয়ার লাইভস্ নামক ধারাবাহিক নাটকে ডাঃ ড্রেক রেমোরায়ের ভূমিকায় অভিনয়ের জন্য বিখ্যাত হয়েছিল। জোয়ি একজন সিধাসাধা স্বতঃপ্রণোদিত মহিলাবাদী যার অনেক স্বল্পমেয়াদী প্রেমিকা ছিল। তা সত্ত্বেও, জোয়ি সরল, যত্নশীল এবং সুপ্রশিত। জোয়ি প্রায়ই তার প্রিয় পিক-আপ লাইন &quot;কী চলছে?&quot; (&quot;How you doin&#x27;?&quot;) ব্যবহার করে অধিকাংশ মহিলাদের মন | tually rejects him for Mike when both of them propose to her. Phoebe and Mike marry in season ten. &#42; Matt LeBlanc portrays Joey Tribbiani, a struggling actor and food lover who becomes famous for his role on soap opera Days of Our Lives as Dr. Drake Ramoray. Joey is a simple-minded womanizer with many short-term girlfriends. Despite his woman
 
-### test_query740 · negative_test_query740_00004 · PARTIAL
+### test_query429 · negative_test_query429_00002 · PARTIAL
 
-Windows 194235 / 1428102 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 45922 passage 4
+Windows 190417 / 398262 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 1818 passage 3
 
-DSM-IV general substance dependence criteria include tolerance
+Matt LeBlanc plays struggling actor Joey Tribbiani
 
 Evaluation | Training
 ---|---
-&quot;Substance dependence&quot;, as defined in the DSM-IV, can be diagnosed with physiological dependence, evidence of tolerance or withdrawal, or without physiological dependence. | Todas las adicciones a sustancias, incluyendo la marihuana, están definidas por las directrices establecidas en el Manual Diagnóstico y Estadístico de los Trastornos Mentales (DSM-IV). Aún así, la adicción a la marihuana, también conocida como la dependencia del cannabis, es a la vez ampliamente debatida e incomprendida. Aquí hay 4 mitos sobre la adicción a la marihuana que deberían haber sido desacreditados hace mucho tiempo. Mito 1 – No es adictivo. A pesar de lo que algunos pueden argumentar, el uso de marihuana puede calificarse como una adicción en virtud de las directrices médicas actualmente aceptadas. Según el DSM-IV, la adicción a la marihuana se define de acuerdo con los criterios generales para todas las formas de la dependencia de sustancias. Es cierto que la definición abarca una gama de escenarios y puede ser subjetivo a veces. Pero, como un ejemplo: Si alguna vez has pasado por experimentar la tolerancia, la dificultad para recortar y “un tiempo considerable” invertido en obtener marihuana, entonces has cumplido con los criterios de adicción a la
+ম্যাট লেব্লাঙ্ক অভিনয় করেছেন জোয়ি ট্রিবিয়ানি, একজন সংগ্রামরত অভিনেতা এবং খাদ্যপ্রেমী, যে ডেজ্ অফ আওয়ার লাইভস্ নামক ধারাবাহিক নাটকে ডাঃ ড্রেক রেমোরায়ের ভূমিকায় অভিনয়ের জন্য বিখ্যাত হয়েছিল। জোয়ি একজন সিধাসাধা স্বতঃপ্রণোদিত মহিলাবাদী যার অনেক স্বল্পমেয়াদী প্রেমিকা ছিল। তা সত্ত্বেও, জোয়ি সরল, যত্নশীল এবং সুপ্রশিত। জোয়ি প্রায়ই তার প্রিয় পিক-আপ লাইন &quot;কী চলছে?&quot; (&quot;How you doin&#x27;?&quot;) ব্যবহার করে অধিকাংশ মহিলাদের মন | Joseph Francis &quot;Joey&quot; Tribbiani, Jr. is a fictional character from the NBC sitcoms &quot;Friends&quot; and its spin-off &quot;Joey&quot;, portrayed by Matt LeBlanc. An Italian-American struggling actor, he lives in New York City with his roommate and best friend, Chandler Bing, and hangs out in a tight-knit group of friends - Chandler Bing, Ross Geller, Monica Geller-Bing, Rachel Green and Phoebe Buffay.
 
-### test_query741 · negative_test_query741_00000 · PARTIAL
+### test_query429 · negative_test_query429_00003 · DIFFERENT
 
-Windows 194241 / 1461911 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1332 passage 9
+Windows 190422 / 853386 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 537 passage 4
 
-Ancient Lahore, medieval dynasties and Mughal peak match
+Marriage and twins alone amid Monica&#x27;s profile
 
 Evaluation | Training
 ---|---
-স্যার গঙ্গা রামকে &#x27;আধুনিক লাহোরের জনক&#x27; হিসেবে বিবেচনা করা হয়। লাহোরের উৎস প্রাচীনত্বে পৌঁছেছে। শহরটি তার ইতিহাসের পুরো সময় জুড়ে অসংখ্য সাম্রাজ্য দ্বারা নিয়ন্ত্রিত হয়েছে, যার মধ্যে রয়েছে মধ্যযুগীয় যুগে হিন্দু শাহী, গজনবী, ঘুরি এবং দিল্লি সালতানাত। ১৬ শতকের শেষ থেকে ১৮ শতকের শুরুর দিকে মুঘল সাম্রাজ্যের অধীনে লাহোর তার জাঁকজমকের উচ্চতায় পৌঁছেছিল এবং বহু বছর ধরে এর রাজধানী শহর হিসাবে কাজ করেছিল। শহরটি | Lahore&#x27;s origins reach into antiquity. The city has been inhabited for at least two millennia, although it rose to prominence in the 10th century. Lahore was the capital of multiple empires throughout its history, including the Hindu Shahis, Ghaznavids, and Delhi Sultanate in the medieval era. Lahore reached the height of its splendor under the Mughal Empire between the late 16th and early 18th century and served as its capital city for many years. During this period, it was one of the largest cities in the medieval world. The city was captured by the forces of the Afsharid ruler Nader Shah in 1739. Although the Mughal authority was re-established, it fell into a period of decay while being contested among the Afghans and the Sikhs between 1748 and 1798. Lahore eventually became the capital of the Sikh Empire in the early 19th century, regaining some of its lost grandeur. Lahore was annexed to the British Raj in 1849 and became the capital of British Punjab. Lahore was central to the independence movements of both India and Pakistan, with the city being the site of both the
+ার মনিকাকে বিয়ে করে, এবং সিরিজের শেষে যমজ বাচ্চা দত্তক নেয়। মনিকার সঙ্গে সম্পর্কের আগে, চ্যান্ডলার প্রথম মৌসুমে জ্যানিস্ হস্টেনস্টাইনকে ডেট করে এবং তার পরে অনেকবার তার সঙ্গে ব্রেক-আপও হয়। ম্যাথিউ পেরি তার চরিত্রের সাথে তার নিজের মিলগুলো প্রকাশ করেছেন, যেমন শোটি শুরুর প্রথমদিকে মহিলাদের সঙ্গে কথা বলতে অসুবিধা বা অদ্ভুত নীরবতা ভাঙ্গার জন্য রসিকতার সাহায্য নেওয়া। | Courteney Cox Monica Geller The mother hen of the group and a chef, known for her perfectionist, bossy, competitive, and obsessive - compulsive nature. Monica was overweight as a child. She works as a chef in various restaurants throughout the show. Monica&#x27;s first serious relationship is with long - time family friend Richard Burke, who is twenty - one years her senior. The couple maintains a strong relationship for some time until Richard expresses that he does not want to have children. Monica and Chandler Bing later start a relationship after spending a night with each other in London in the season four finale, leading to their marriage in season seven and adoption of twins at the end of the series.
 
-### test_query741 · negative_test_query741_00000 · PARTIAL
+### test_query429 · negative_test_query429_00003 · PARTIAL
 
-Windows 194242 / 1461911 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1332 passage 9
+Windows 190421 / 853386 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 537 passage 4
 
-Nader Shah capture, decline, Sikh capital and British annexation
+Chandler marries Monica in season seven and adopts twins
 
 Evaluation | Training
 ---|---
-ায় পৌঁছেছিল এবং বহু বছর ধরে এর রাজধানী শহর হিসাবে কাজ করেছিল। শহরটি ১৭৩৯ সালে আফশারি শাসক নাদের শাহের বাহিনী দ্বারা দখল করা হয়েছিল, তারপরে আফগান এবং শিখদের মধ্যে প্রতিদ্বন্দ্বিতা করার সময় এটি ক্ষয়ের সময় পড়েছিল। লাহোর অবশেষে ১৯ শতকের গোড়ার দিকে শিখ সাম্রাজ্যের রাজধানী হয়ে ওঠে এবং এর কিছু হারানো মহিমা ফিরে পায়। লাহোর তখন ব্রিটিশ সাম্রাজ্যের সাথে যুক্ত হয় এবং ব্রিটিশ পাঞ্জাবের রাজধানী করা হয়। লাহোর | Lahore&#x27;s origins reach into antiquity. The city has been inhabited for at least two millennia, although it rose to prominence in the 10th century. Lahore was the capital of multiple empires throughout its history, including the Hindu Shahis, Ghaznavids, and Delhi Sultanate in the medieval era. Lahore reached the height of its splendor under the Mughal Empire between the late 16th and early 18th century and served as its capital city for many years. During this period, it was one of the largest cities in the medieval world. The city was captured by the forces of the Afsharid ruler Nader Shah in 1739. Although the Mughal authority was re-established, it fell into a period of decay while being contested among the Afghans and the Sikhs between 1748 and 1798. Lahore eventually became the capital of the Sikh Empire in the early 19th century, regaining some of its lost grandeur. Lahore was annexed to the British Raj in 1849 and became the capital of British Punjab. Lahore was central to the independence movements of both India and Pakistan, with the city being the site of both the
+ছেড়ে দেয়। পরে সে মৌসুমের পরবর্তী অংশে একটি বিজ্ঞাপন সংস্থার একজন জুনিয়র কপিরাইটারের চাকরি নেয়। চ্যান্ডলারের একটি অদ্ভুত পারিবারিক ইতিহাস রয়েছে, সে একজন কামদ ঔপন্যাসিক মাতা এবং একজন সমকামী(gay), ক্রস-ড্রেসিং লাস ভেগাস খ্যাত বাবার ছেলে। চ্যান্ডলার তার হাস্যরসাত্মক বৈশিষ্ট্য এবং ভালবাসায় দুর্ভাগ্য়ের জন্য পরিচিত। সপ্তম মৌসুমে চ্যান্ডলার মনিকাকে বিয়ে করে, এবং সিরিজের শেষে যমজ বাচ্চা দত্তক নেয়। মনিকার | Courteney Cox Monica Geller The mother hen of the group and a chef, known for her perfectionist, bossy, competitive, and obsessive - compulsive nature. Monica was overweight as a child. She works as a chef in various restaurants throughout the show. Monica&#x27;s first serious relationship is with long - time family friend Richard Burke, who is twenty - one years her senior. The couple maintains a strong relationship for some time until Richard expresses that he does not want to have children. Monica and Chandler Bing later start a relationship after spending a night with each other in London in the season four finale, leading to their marriage in season seven and adoption of twins at the end of the series.
 
-### test_query741 · negative_test_query741_00000 · PARTIAL
+### test_query429 · negative_test_query429_00004 · PARTIAL
 
-Windows 194243 / 1461912 · Qwen rank 1 · Bison SAME · `wikipedia_chains/ctx_wtrain.jsonl` line 1332 passage 9
+Windows 190425 / 474368 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5793 passage 6
 
-British Punjab, both independence declarations and partition unrest match
+Million-dollar salaries and 2000 syndication royalties
 
 Evaluation | Training
 ---|---
-রাজ্যের সাথে যুক্ত হয় এবং ব্রিটিশ পাঞ্জাবের রাজধানী করা হয়। লাহোর ছিল ভারত ও পাকিস্তান উভয়ের স্বাধীনতা আন্দোলনের কেন্দ্রবিন্দু, এই শহরটি ছিল ভারতের স্বাধীনতার ঘোষণা এবং পাকিস্তান প্রতিষ্ঠার আহ্বান জানানোর প্রস্তাবের স্থান। এটি পাকিস্তানের স্বাধীনতার পূর্বে দেশভাগের সময় সবচেয়ে খারাপ কিছু দাঙ্গার সম্মুখীন হয়েছিল। ১৯৪৭ সালে পাকিস্তান আন্দোলন এবং পরবর্তীকালে ভারত বিভাগের সাফল্যের পর, লাহোরকে | British Raj in 1849 and became the capital of British Punjab. Lahore was central to the independence movements of both India and Pakistan, with the city being the site of both the declaration of Indian Independence and the resolution calling for the establishment of Pakistan. It experienced some of the worst riotings during the Partition period preceding Pakistan&#x27;s independence. Following the success of the Pakistan Movement and the subsequent partition of British India in 1947, Lahore was declared the capital of Pakistan&#x27;s Punjab province.
+০০ মার্কিন ডলার, এবং নবম ও দশম মৌসুমে ১ মিলিয়ন মার্কিন ডলার পায়, ফলে অ্যানিস্টন, কক্স, এবং কুড্রো সর্বকালের সর্বাধিক বেতনপ্রাপক টিভি অভিনেত্রী হয়ে ওঠে। ২০০০ সালে পুনর্বিবেচনার পর থেকে অভিনেতারা সিন্ডিকেশন রয়্যালটিও পেতে শুরু করে। সেই সময়ে, শো এর লাভজনক ব্যাক এন্ড মুনাফার একটি অংশ যে আর্থিক সুবিধা শুধুমাত্র যেসব অভিনেতাদের মালিকানা আছে তাদের দেওয়া হত, যেমন জেরি সেইনফিল্ড ও বিল কসবি। | and $1 million in seasons nine and ten, making Aniston, Cox, and Kudrow the highest paid TV actresses of all-time. The cast also received syndication royalties beginning in 2000 after renegotiations. At the time, that financial benefit of a piece of the show&#x27;s lucrative back end profits had only been given out to stars who had ownership rights in a show, like Jerry Seinfeld and Bill Cosby. Series creator David Crane wanted all six actors to be equally prominent, and the series was lauded as being &quot;the first true &#x27;ensemble&#x27; show.&quot; The cast members made efforts to keep the ensemble format and not allow one member to dominate; they entered themselves in the same acting categories for awards, opted for collective salary negotiations, and asked to appear together on magazine cover photos in the first season. The cast members also became best friends off-screen, and guest star Tom Selleck reported sometimes feeling left out. The cast remained good friends after the series run, most notably Cox and Aniston, with Aniston being godmother to Cox and David Arquette&#x27;s daughter,
 
-### test_query741 · negative_test_query741_00000 · PARTIAL
+### test_query429 · negative_test_query429_00004 · PARTIAL
 
-Windows 194243 / 1461911 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1332 passage 9
+Windows 190423 / 540061 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12818 passage 13
 
-Lahore became British Punjab capital and independence hub
+Three seasons&#x27; salary terms and collective negotiation
 
 Evaluation | Training
 ---|---
-রাজ্যের সাথে যুক্ত হয় এবং ব্রিটিশ পাঞ্জাবের রাজধানী করা হয়। লাহোর ছিল ভারত ও পাকিস্তান উভয়ের স্বাধীনতা আন্দোলনের কেন্দ্রবিন্দু, এই শহরটি ছিল ভারতের স্বাধীনতার ঘোষণা এবং পাকিস্তান প্রতিষ্ঠার আহ্বান জানানোর প্রস্তাবের স্থান। এটি পাকিস্তানের স্বাধীনতার পূর্বে দেশভাগের সময় সবচেয়ে খারাপ কিছু দাঙ্গার সম্মুখীন হয়েছিল। ১৯৪৭ সালে পাকিস্তান আন্দোলন এবং পরবর্তীকালে ভারত বিভাগের সাফল্যের পর, লাহোরকে | Lahore&#x27;s origins reach into antiquity. The city has been inhabited for at least two millennia, although it rose to prominence in the 10th century. Lahore was the capital of multiple empires throughout its history, including the Hindu Shahis, Ghaznavids, and Delhi Sultanate in the medieval era. Lahore reached the height of its splendor under the Mughal Empire between the late 16th and early 18th century and served as its capital city for many years. During this period, it was one of the largest cities in the medieval world. The city was captured by the forces of the Afsharid ruler Nader Shah in 1739. Although the Mughal authority was re-established, it fell into a period of decay while being contested among the Afghans and the Sikhs between 1748 and 1798. Lahore eventually became the capital of the Sikh Empire in the early 19th century, regaining some of its lost grandeur. Lahore was annexed to the British Raj in 1849 and became the capital of British Punjab. Lahore was central to the independence movements of both India and Pakistan, with the city being the site of both the
+তাদের প্রথম মৌসুমের মূল চুক্তিতে, অভিনেতাদেরকে প্রতি পর্বের জন্য ২২,৫০০ মার্কিন ডলার বেতন দেওয়া হয়। দ্বিতীয় মৌসুমে অভিনেতাদের একেকজনকে এক এক রকম বেতন দেওয়া হয়, প্রতি পর্বের জন্য ২০,০০০ থেকে ৪০,০০০ মার্কিন ডলারের মধ্যে। তৃতীয় মৌসুমে তাদের বেতন বিষয়ে আলোচনার আগে, ওয়ার্নার ব্রাদার্স পৃথকভাবে আলোচনা করতে চাইলেও তারা একত্রিতভাবে আলোচনার সিদ্ধান্ত নেয়। ফলে অভিনেতাদের সবাইকে তাদের মধ্যে সর্বনিম্ন | name instead of hers during their wedding vows; and Rachel, as the two drunkenly marry in Las Vegas. His failed love life is potentially due to his paranoia and jealousy in relationships, and his divorces become a running joke within the series. Following a one-night stand, he and Rachel have a daughter, Emma, by the end of season eight. They finally confess that they are still in love with each other in the series finale. Cast In their original contracts for the first season, cast members were paid $22,500 per episode. The cast members received different salaries in the second season, beginning from the $20,000 range to $40,000 per episode. Before their salary negotiations for the third season, the cast decided to enter collective negotiations, despite Warner Bros.&#x27; preference for individual deals. The actors were given the salary of the least-paid cast member, meaning Aniston and Schwimmer had their salaries reduced. The stars were paid $75,000 per episode in season three, $85,000 in season four, $100,000 in season five, $125,000 in season six, $750,000 in seasons seven and
 
-### test_query741 · negative_test_query741_00000 · PARTIAL
+### test_query429 · negative_test_query429_00005 · PARTIAL
 
-Windows 194244 / 503300 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 8180 passage 0
+Windows 190426 / 474368 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5793 passage 6
 
-Lahore is capital of Pakistan&#x27;s Punjab province
+Crane&#x27;s equal ensemble, shared awards and collective bargaining
 
 Evaluation | Training
 ---|---
-াকিস্তান আন্দোলন এবং পরবর্তীকালে ভারত বিভাগের সাফল্যের পর, লাহোরকে পাকিস্তানের পাঞ্জাব প্রদেশের রাজধানী ঘোষণা করা হয়। | Lahore ( ) (Punjabi: ; Urdu: ‎ ) is the capital city of the Pakistani province of Punjab. It is the second-most populous city in Pakistan after Karachi. The city is located in the north-eastern end of Pakistan&#x27;s Punjab province, near the border with the Indian state of Punjab. Lahore is ranked as a beta-world city, and is one of Pakistan&#x27;s wealthiest cities with an estimated GDP of $58.14 billion (PPP) as of 2014.
+সিরিজ স্রষ্টা ডেভিড ক্রেন ছয়জন অভিনেতাকে সমানভাবে বিশিষ্ট হতে চেয়েছিলেন, এবং এই সিরিজটি &quot;প্রথম সত্যিকারের &#x27;পাঁচমিশেলি&#x27; অনুষ্ঠান&quot; হিসাবে প্রশংসিত হয়েছিল। সকল অভিনেতাই এই ঐক্যবদ্ধতা বজায় রাখে এবং কাউকেই কর্তৃত্ব করার অনুমতি দেয়নি; তারা পুরষ্কারের জন্য একই অভিনেত্র শ্রেণিতে প্রবেশ করে, সম্মিলিতভাবে বেতনের কথাবার্তা করা বেছে নেয়, এবং প্রথম মৌসুমে ম্যাগাজিনের কভার ফটোতে একসঙ্গে উপস্থিত হওয়ার জন্য বলা | and $1 million in seasons nine and ten, making Aniston, Cox, and Kudrow the highest paid TV actresses of all-time. The cast also received syndication royalties beginning in 2000 after renegotiations. At the time, that financial benefit of a piece of the show&#x27;s lucrative back end profits had only been given out to stars who had ownership rights in a show, like Jerry Seinfeld and Bill Cosby. Series creator David Crane wanted all six actors to be equally prominent, and the series was lauded as being &quot;the first true &#x27;ensemble&#x27; show.&quot; The cast members made efforts to keep the ensemble format and not allow one member to dominate; they entered themselves in the same acting categories for awards, opted for collective salary negotiations, and asked to appear together on magazine cover photos in the first season. The cast members also became best friends off-screen, and guest star Tom Selleck reported sometimes feeling left out. The cast remained good friends after the series run, most notably Cox and Aniston, with Aniston being godmother to Cox and David Arquette&#x27;s daughter,
 
-### test_query741 · negative_test_query741_00001 · PARTIAL
+### test_query429 · negative_test_query429_00007 · PARTIAL
 
-Windows 194246 / 720138 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 3666 passage 7
+Windows 190429 / 474372 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5793 passage 8
 
-Lollywood film production shifted from Lahore to Karachi
+Season one introductions, Barry wedding and Ross&#x27;s crush
 
 Evaluation | Training
 ---|---
-রয়েছে। বহু বছর ধরে, লাহোর ছিল পাকিস্তানের চলচ্চিত্র শিল্প, ললিউডের আবাসস্থল, যদিও সাম্প্রতিক বছরগুলিতে বেশিরভাগ চিত্রগ্রহণ করাচিতে স্থানান্তরিত হয়েছে। লাহোর হল কাওয়ালি সঙ্গীতের একটি প্রধান কেন্দ্র। এছাড়াও এই শহরটি পাকিস্তানের বেশিরভাগ পর্যটন শিল্পের আয়োজক, [35][36] ওয়ার্ল্ড সিটি, বিখ্যাত বাদশাহী মসজিদ এবং ওয়াজির খান মসজিদের পাশাপাশি বেশ কয়েকটি শিখ ও সুফি মাজার সহ প্রধান আকর্ষণগুলির সাথে। লাহোরে লাহোর | Lahore, home to the nation&#x27;s largest film industry (nicknamed Lollywood). Pakistani films during this period attracted large audiences and had a strong cult following, was part of the cultural mainstream, widely available and imitated by the masses. During the early 1970s, Pakistan was the world&#x27;s fourth largest producer of feature films. However, between 1977 and 2007, the film industry of Pakistan went into decline due to Islamization, strengthening of censorship laws and an overall lack of quality. Throughout the 1980s and 1990s, the film industry went through several periods of ups and downs, a reflection of its dependency on state funding and incentives. By 2000, the film industry in Lahore had collapsed and saw a gradual shift of Pakistani actors, actresses, producers and filmmakers from Lahore to Karachi. By 2007, the wounds of Pakistan&#x27;s collapsed film industry began to heal and Karachi had cemented itself as the centre of Pakistani cinema. Quality and new technology led to an explosion of alternative form of Pakistani cinema. The shift has been seen by many as the leading
+প্রথম মৌসুমে ছয়টি মূল চরিত্রের পরিচয় করানো হয়েছে: রেচেল, মনিকা, ফিবি, জোই, চ্যান্ডেলার এবং রস্। রেচেল তার বাগ্দত্ত ব্যারির থেকে বিয়ের দিন পালিয়ে সেন্ট্রাল পার্কে চলে আসে এবং হাইস্কুলের বন্ধু মনিকার সঙ্গে তার অ্যাপার্টমেন্টে থাকা শুরু করে। রস্, যে কিনা রেচেলকে হাইস্কুলের সময় থেকে পছন্দ করে, তার মনের ভাবনা রেচেলকে বলার চেষ্টা করছে। কিন্তু তার সামনে অনেক বাধা রয়েছে, যেমন সে তার প্রাক্তন লেসবিয়ান স্ত্রী | separately acknowledged in interviews that the cast had become their family. Episodes Season 1 The first season introduces the six main characters: Rachel, Monica, Phoebe, Joey, Chandler, and Ross. Rachel arrives at Central Perk after running away from her wedding to her fiancé Barry and moves into an apartment with her friend Monica from high school. Ross, who has had a crush on Rachel since the two of them were in high school, constantly attempts to tell her how he feels about her. However, many obstacles stand in his way, such as the fact that he is expecting a baby with his lesbian ex-wife, Carol. Joey is shown to be a bachelor and struggling actor, while Phoebe works as a masseuse and portrays a sort of &quot;crazy&quot; attribute to her personality based on her troubles as a child after her mother committed suicide. However the rest of the group loves her regardless. Chandler breaks up with girlfriend Janice (Maggie Wheeler), who frequently returns in later seasons. At the end of the season, Chandler accidentally reveals that Ross loves Rachel, who realizes that she feels the
 
-### test_query741 · negative_test_query741_00002 · PARTIAL
+### test_query429 · negative_test_query429_00007 · PARTIAL
 
-Windows 194250 / 1461911 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1332 passage 9
+Windows 190429 / 474356 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5793 passage 0
 
-Lahore served Mughal and Sikh capitals before 1849 annexation
+Six friends, Rachel leaves Barry and moves with Monica
 
 Evaluation | Training
 ---|---
-ঙ্গোল হানাদারেরা লাহোরের উপর উপর্যুপরি আক্রমণ চালায়, কিন্তু লাহোর তা সত্ত্বেও টিকে থাকে এবং ১৫২৪ সালে এটিকে ভারতের মুঘল সাম্রাজ্যের রাজধানী বানানো হয়। মুঘলদের পতনের পর ১৭৬৭ সালে লাহোর একটি শিখ রাজ্যের রাজধানীতে পরিণত হয়। শিখরা পরবর্তীকালে ব্রিটিশদের কাছে পরাজিত হলে ১৮৪৯ সাল থেকে ১৯৪৭ সালে পাকিস্তানের স্বাধীনতা লাভের আগ পর্যন্ত এটি ব্রিটিশ ভারতের একটি শহর ছিল। | Lahore&#x27;s origins reach into antiquity. The city has been inhabited for at least two millennia, although it rose to prominence in the 10th century. Lahore was the capital of multiple empires throughout its history, including the Hindu Shahis, Ghaznavids, and Delhi Sultanate in the medieval era. Lahore reached the height of its splendor under the Mughal Empire between the late 16th and early 18th century and served as its capital city for many years. During this period, it was one of the largest cities in the medieval world. The city was captured by the forces of the Afsharid ruler Nader Shah in 1739. Although the Mughal authority was re-established, it fell into a period of decay while being contested among the Afghans and the Sikhs between 1748 and 1798. Lahore eventually became the capital of the Sikh Empire in the early 19th century, regaining some of its lost grandeur. Lahore was annexed to the British Raj in 1849 and became the capital of British Punjab. Lahore was central to the independence movements of both India and Pakistan, with the city being the site of both the
+প্রথম মৌসুমে ছয়টি মূল চরিত্রের পরিচয় করানো হয়েছে: রেচেল, মনিকা, ফিবি, জোই, চ্যান্ডেলার এবং রস্। রেচেল তার বাগ্দত্ত ব্যারির থেকে বিয়ের দিন পালিয়ে সেন্ট্রাল পার্কে চলে আসে এবং হাইস্কুলের বন্ধু মনিকার সঙ্গে তার অ্যাপার্টমেন্টে থাকা শুরু করে। রস্, যে কিনা রেচেলকে হাইস্কুলের সময় থেকে পছন্দ করে, তার মনের ভাবনা রেচেলকে বলার চেষ্টা করছে। কিন্তু তার সামনে অনেক বাধা রয়েছে, যেমন সে তার প্রাক্তন লেসবিয়ান স্ত্রী | include Ross and Monica&#x27;s parents in Long Island, Ross&#x27;s ex-wife and their son, Central Perk barista Gunther, Chandler&#x27;s ex-girlfriend Janice, and Phoebe&#x27;s twin sister Ursula. Characters The series featured six main characters throughout its run: &#42; Jennifer Aniston portrays Rachel Green, a fashion enthusiast and Monica Geller&#x27;s best friend from childhood. Rachel first moves in with Monica in season one after nearly marrying Barry Farber, whom she realizes she does not love. Rachel and Ross Geller are later involved in an on-again-off-again relationship throughout the series. Rachel dates other men during the series, such as an Italian neighbor, Paolo, in season one; Joshua Bergin, a client from Bloomingdale&#x27;s, in season four; Tag Jones, her assistant, in season seven; and Joey Tribbiani in season ten. Rachel’s first job is as a waitress at the coffeehouse Central Perk, but she later becomes an assistant buyer at Bloomingdale&#x27;s in season three, and a buyer at Ralph Lauren in season five. Rachel and Ross have a daughter named Emma in &quot;The One Where Rachel Has a Baby, Part Two&quot;
 
-### test_query741 · negative_test_query741_00002 · PARTIAL
+### test_query429 · negative_test_query429_00007 · PARTIAL
 
-Windows 194248 / 1310040 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 9967 passage 7
+Windows 190429 / 474358 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5793 passage 1
 
-Tradition credits Rama&#x27;s son Lava with founding Lahore
+Runaway bride Rachel moves in with Monica, six friends
 
 Evaluation | Training
 ---|---
-লাহোর শহরটি দক্ষিণ এশিয়া ও মধ্য এশিয়াকে সংযুক্তকারী একটি গুরুত্বপূর্ণ বাণিজ্যপথের উপর অবস্থিত। ফলে দীর্ঘ ইতিহাস জুড়ে বহু রাজ্য ও রাজবংশের রাজধানী হিসেবে শহরটি ব্যবহৃত হয়েছে। হিন্দু পুরাণমতে, রামের সন্তান লাভা বা লোহ এই শহরের পত্তন করেন। ৬৩০ খ্রিস্টাব্দে চীনা পুরোহিত চুয়ান জাং ভারতে তীর্থযাত্রায় যাওয়ার পথে লাহোর দিয়ে যান এবং তিনি এখানকার বিবরণ দিয়ে গেছেন। ১১শ শতকে মুসলিম গজনভিরা ব্রাহ্মণদের হাত | Kusha () and his younger twin brother Lava were the children of Rama and Sita. Their story is recounted in the Hindu epic, the Ramayana. Hindu traditions claim he ruled the entire region of Kashmir, Indus River and Hindu Kush as frontier lands of India known as Hindu Kush Kshetra and founded the city of Kashmir in the valley and Kasur with Lavapuri of Lava in base lands, though local lore contends Kasur was founded in 1525 by Pashtun migrants. His brother Lava is traditionally believed to have founded Lavapuri (current day city of Lahore).
+প্রথম মৌসুমে ছয়টি মূল চরিত্রের পরিচয় করানো হয়েছে: রেচেল, মনিকা, ফিবি, জোই, চ্যান্ডেলার এবং রস্। রেচেল তার বাগ্দত্ত ব্যারির থেকে বিয়ের দিন পালিয়ে সেন্ট্রাল পার্কে চলে আসে এবং হাইস্কুলের বন্ধু মনিকার সঙ্গে তার অ্যাপার্টমেন্টে থাকা শুরু করে। রস্, যে কিনা রেচেলকে হাইস্কুলের সময় থেকে পছন্দ করে, তার মনের ভাবনা রেচেলকে বলার চেষ্টা করছে। কিন্তু তার সামনে অনেক বাধা রয়েছে, যেমন সে তার প্রাক্তন লেসবিয়ান স্ত্রী | flees her wedding day and seeks out childhood friend Monica Geller, a New York City chef. They become roommates, and Rachel joins Monica&#x27;s social circle of single people in their mid-20s: struggling actor Joey Tribbiani, business professional Chandler Bing, masseuse and musician Phoebe Buffay, and newly divorced paleontologist Ross Geller, Monica&#x27;s older brother. To support herself, Rachel becomes a waitress at Central Perk, a Manhattan coffeehouse where the group often hangs out; when not there, the six are usually at Monica and Rachel&#x27;s nearby West Village apartment, or Joey and Chandler&#x27;s across the hall. Episodes typically depict the friends&#x27; comedic and romantic adventures and career issues, such as Joey auditioning for roles or Rachel seeking jobs in the fashion industry. The six characters each have many dates and serious relationships, such as Monica with Richard Burke and Ross with Emily Waltham. Ross and Rachel&#x27;s intermittent relationship is the most often-recurring storyline; during the ten seasons of the show they repeatedly date and break up, even while Ross briefly
 
-### test_query741 · negative_test_query741_00002 · DIFFERENT
+### test_query429 · negative_test_query429_00007 · PARTIAL
 
-Windows 194250 / 1461910 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1332 passage 8
+Windows 190429 / 470452 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5540 passage 8
 
-Rawalpindi colonial garrison history differs from Lahore
+Ross&#x27;s school crush, Monica connection and prior marriage
 
 Evaluation | Training
 ---|---
-ঙ্গোল হানাদারেরা লাহোরের উপর উপর্যুপরি আক্রমণ চালায়, কিন্তু লাহোর তা সত্ত্বেও টিকে থাকে এবং ১৫২৪ সালে এটিকে ভারতের মুঘল সাম্রাজ্যের রাজধানী বানানো হয়। মুঘলদের পতনের পর ১৭৬৭ সালে লাহোর একটি শিখ রাজ্যের রাজধানীতে পরিণত হয়। শিখরা পরবর্তীকালে ব্রিটিশদের কাছে পরাজিত হলে ১৮৪৯ সাল থেকে ১৯৪৭ সালে পাকিস্তানের স্বাধীনতা লাভের আগ পর্যন্ত এটি ব্রিটিশ ভারতের একটি শহর ছিল। | the British Raj in 1849, and in the late 19th century became the largest garrison town of the British Indian Army&#x27;s Northern command as its climate suited the British authorities. Britain&#x27;s army elevated the city from a small town to the third largest city in Punjab by 1921. Following the partition of British India in 1947, the city became home to the headquarters of the Pakistan Army.
+প্রথম মৌসুমে ছয়টি মূল চরিত্রের পরিচয় করানো হয়েছে: রেচেল, মনিকা, ফিবি, জোই, চ্যান্ডেলার এবং রস্। রেচেল তার বাগ্দত্ত ব্যারির থেকে বিয়ের দিন পালিয়ে সেন্ট্রাল পার্কে চলে আসে এবং হাইস্কুলের বন্ধু মনিকার সঙ্গে তার অ্যাপার্টমেন্টে থাকা শুরু করে। রস্, যে কিনা রেচেলকে হাইস্কুলের সময় থেকে পছন্দ করে, তার মনের ভাবনা রেচেলকে বলার চেষ্টা করছে। কিন্তু তার সামনে অনেক বাধা রয়েছে, যেমন সে তার প্রাক্তন লেসবিয়ান স্ত্রী | feelings for him and he decides he wants to be with her instead. Rachel Green Rachel is Ross&#x27;s most significant relationship in the series. His attraction to her is established early on; Ross met Rachel through his sister Monica, who was Rachel&#x27;s best friend in high school. He developed an unrequited crush on her, but never followed through on it. After leaving college, Ross married Carol, whom he had met at college, and had seemingly put his feelings for Rachel aside before he met her again in the pilot episode. Their early
 
-### test_query742 · negative_test_query742_00004 · PARTIAL
+### test_query43 · negative_test_query43_00006 · PARTIAL
 
-Windows 194262 / 1463784 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1551 passage 12
+Windows 185794 / 1140186 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 5023 passage 0
 
-Ship ice accumulation and iceberg collisions are hazards
+Oral hygiene prevents cavities and periodontal disease
 
 Evaluation | Training
 ---|---
-জাহাজের জন্য, বরফ দুটি স্বতন্ত্র বিপদ উপস্থাপন করে। প্রথমত, স্প্রে এবং হিমায়িত বৃষ্টি একটি জাহাজের উপরিভাগে একটি বরফ তৈরি করতে পারে যা এটিকে অস্থির করে তুলতে পারে এবং এটিকে হ্যাক করা বা বাষ্পের পায়ের পাতার মোজাবিশেষ দিয়ে গলানোর প্রয়োজন হয়। দ্বিতীয়ত, আইসবার্গ - জলে ভাসমান বরফের বিশাল বিশাল অংশ (সাধারণত যখন হিমবাহ সমুদ্রে পৌঁছায় তখন তৈরি হয়) - চলমান অবস্থায় জাহাজ দ্বারা আঘাত করা হলে বিপজ্জনক হতে পারে। | Ice navigation is a specialist area of navigation involving the use of maritime skills to determine and monitor the position of ships in cold waters, where ice is a hazard to the safety of navigation. The presence of sea ice requires a ship to exercise caution, for example by avoiding icebergs, slowly sailing through a lead, or by working with an icebreaker to follow a course through the ice to a destination. Additionally ships must also deal with the extreme cold of the climate in regions such as the poles; this involves removal of ice accumulation from the ship, as well as protecting the crew from the elements while working on the deck. Ships and their crews operating in ice will follow established rules of seamanship, as well as complying with national and international regulations such as the Polar Code.
+মুখের সুস্থতা অনেকাংশেই মুখ পরিষ্কার রাখা সংক্রান্ত নিয়মিত চর্চার উপর নির্ভর করে। মুখ পরিষ্কার রাখার ফলে দাঁতের ক্ষয়রোগ, গিংগিভিটিজ, পিরিওডন্টাল রোগ, হ্যালিটোসিস বা মুখের দুর্গন্ধ এবং অন্যান্য দন্তজনিত সমস্যা থেকে ব্যক্তি রক্ষা পায়। পেশাদারী এবং ব্যক্তিগত - উভয় পর্যায়েই এ ধরনের সচেতনতা প্রয়োজন। সচেতনভাবে দাঁত ব্রাশ করার পাশাপাশি নিয়মিত দন্তচিকিৎসকের মাধ্যমে দাঁত পরিষ্কার করলে দাঁতের ক্যালকুলাস বা | MEXICALI, B. C.- En el marco del Día de la Salud Bucodental que se conmemora el 20 de marzo, el Gobierno del Estado que encabeza el Mandatario Francisco Vega de Lamadrid, a través de la Secretaría de Salud, promueve el autocuidado en la higiene bucal. El titular de la dependencia, Guillermo Trejo Dozal, señaló que la salud bucal es parte importante para gozar de una buena salud y calidad de vida; existen afectaciones bucales como las caries, cáncer de boca o garganta, infecciones y llagas, enfermedades periodontales (de las encías), pérdida de dientes, que limitan en la persona la capacidad de morder, masticar, sonreír y hablar, lo que al tiempo puede repercutir en su bienestar psicosocial. Comentó que para prevenir estos padecimientos, son necesarias utilizar técnicas de higiene bucal desde los primeros años de vida, así mismo, existen factores de riesgo como la mala alimentación, el tabaquismo, el consumo nocivo de alcohol, el exceso de azúcar y la falta de higiene. Mencionó que de acuerdo con la Organización Mundial de la Salud (OMS), las enfermedades bucales de
 
-### test_query742 · negative_test_query742_00005 · PARTIAL
+### test_query430 · negative_test_query430_00000 · PARTIAL
 
-Windows 194265 / 422085 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2949 passage 9
+Windows 190432 / 837700 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 13422 passage 11
 
-Same Alcock–Brown flight in Vickers Vimy
+Freshwater ice breaks from glacier, mostly submerged
 
 Evaluation | Training
 ---|---
-য়, ব্রিটিশ বিমানচালক ক্যাপ্টেন জন অ্যালকক এবং লেফটেন্যান্ট আর্থার হুইটেন ব্রাউন এই ধরনের আইসিং অবস্থার সম্মুখীন হন - ব্রাউন ককপিট ছেড়ে যান এবং বরফ অপসারণের জন্য বেশ কয়েকবার ডানায় আরোহণ করেন যা ইঞ্জিনের বায়ু গ্রহণকে ঢেকে রেখেছিল। ভিকার্স ভিমি বিমান তারা উড়ছিল। | dley Page team were conducting yet another test, the Vickers plane took off from Lester&#x27;s Field. Alcock and Brown flew the modified Vickers Vimy, powered by two Rolls-Royce Eagle 360 hp engines. It was not an easy flight. The overloaded aircraft had difficulty taking off the rough field and only barely missed the tops of the trees. At 17:20 the wind-driven electrical generator failed, depriving them of radio contact, their intercom and heating.
+হিমশৈল () হলো পরিষ্কার পানির বরফের একটি বৃহৎ টুকরো , যা হিমবাহ বা একটি বরফের বড় তাক ভেঙে গিয়ে তৈরী হয় এবং খোলা পানিতে অবাধে ভেসে বেড়ায়। হিমশৈলের ছোট বিটগুলিকে &quot;গ্রোয়ার&quot; বা &quot;বার্গি বিট&quot; বলা হয়। একটি আইসবার্গের বেশিরভাগ অংশ পানির নিচে থাকে যা &quot;আইসবার্গের ডগা&quot; হিসেবে অভিব্যক্ত করা হয়। এটি পানির উপর থেকে দেখা না যাওয়ায় একে অদৃশ্য অংশ বলে অভিহিত করা হয়। আইসবার্গ সমুদ্রপথের মারাত্মক ঝুঁকি হিসাবে বিবেচনা করা | An iceberg or ice mountain is a large piece of freshwater ice that has broken off a glacier or an ice shelf and is floating freely in open water. It may subsequently become frozen into pack ice (one form of sea ice). As it drifts into shallower waters, it may come into contact with the seabed, a process referred to as seabed gouging by ice. Also, about 91% of an iceberg is below the surface of the water.
 
-### test_query742 · negative_test_query742_00006 · PARTIAL
+### test_query430 · negative_test_query430_00000 · PARTIAL
 
-Windows 194267 / 712668 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 2773 passage 0
+Windows 190433 / 463710 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5150 passage 0
 
-Carburetor intake heat prevents icing in aircraft
+Ice Patrol established to watch shipping lanes
 
 Evaluation | Training
 ---|---
-র সরবরাহকে অবরুদ্ধ করবে এবং এটি ব্যর্থ হবে। এই কারণে, কার্বুরেটর সহ এয়ারক্রাফ্ট রেসিপ্রোকেটিং ইঞ্জিনগুলি কার্বুরেটর এয়ার ইনটেক হিটারগুলির সাথে সরবরাহ করা হয়। ফুয়েল ইনজেকশনের ক্রমবর্ধমান ব্যবহার-যার জন্য কার্বুরেটরের প্রয়োজন হয় না-ইঞ্জিনের আদান-প্রদানের জন্য &quot;কার্ব আইসিং&quot;-কে কম সমস্যা করে তুলেছে। | Carburetor, carburettor, carburator, carburettor heat (usually abbreviated to &#x27;carb heat&#x27;) is a system used in automobile and piston-powered light aircraft engines to prevent or clear carburetor icing. It consists of a moveable flap which draws hot air into the engine intake. The air is drawn from the heat stove, a metal plate around the (very hot) exhaust manifold.
+হিত করা হয়। আইসবার্গ সমুদ্রপথের মারাত্মক ঝুঁকি হিসাবে বিবেচনা করা হয়। এই ঝুঁকি মোকাবেলা করার জন্য ১৯১২ সালের টইটানিক জাহাজ ডুবির ঘটনাকে কেন্দ্র করে পরবর্তীতে ১৯১৪ সালে আন্তর্জাতিক আইস প্যাট্রোল গঠিত হয়েছে। গ্রিনল্যান্ডের চারপাশের সমুদ্রে বিভিন্ন হিমবাহ দ্বারা সজ্জিত আইসবার্গগুলি অনিয়মিত আকারের হয়। অ্যান্টার্কটিকায় বরফের তাকগুলি বড় টেবুলার অর্থাৎ টেবিলের মতো বিস্তর এবং সমতল হয়। সর্বকালের | quire all ocean liners to carry enough lifeboats for all passengers and crew. In addition, the International Ice Patrol was established to monitor the busy North Atlantic shipping lanes for icebergs, and the Convention for the Safety of Life at Sea, first signed in January 1914, required continuous radio watches. The outbreak of World War I greatly disrupted commercial trans-Atlantic travel. While some companies continued to maintain a regular schedule of voyages, the sinking of the Lu
 
-### test_query746 · negative_test_query746_00004 · PARTIAL
+### test_query430 · negative_test_query430_00000 · DIFFERENT
 
-Windows 194309 / 848921 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 11990 passage 18
+Windows 190433 / 463709 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5150 passage 0
 
-Hunter-gatherers commonly have substantial gender equality
+Titanic sinking prompted patrol amid liner history
 
 Evaluation | Training
 ---|---
-নৃতাত্ত্বিক সাক্ষ্য-প্রমাণগুলো থেকে দেখা যায় প্রাগৈতিহাসিক শিকারি-সংরক্ষণকারী সমাজগুলোতে তুলনামূলকভাবে বেশি লৈঙ্গিক সমতা ছিল, এবং প্লেইস্টোসিন যুগের শেষের অনেক পর কৃষি ও পশুর গৃহায়ণ (domestication) এর মত প্রযুক্তিগত ও সামাজিক উন্নয়নের আগ পর্যন্ত পিতৃতান্ত্রিক সমাজব্যবস্থা তৈরি হয় নি। রবার্ট এম. স্ট্রোজিয়ার এর মতে, ঐতিহাসিক গবেষণা থেকে এখনও পর্যন্ত পিতৃতন্ত্রের নির্দিষ্ট সূচনা ঘটনা পাওয়া সম্ভব হয় নি। কোন | Hunter-gatherers tend to have an egalitarian social ethos, although settled hunter-gatherers (for example, those inhabiting the Northwest Coast of North America) are an exception to this rule. Nearly all African hunter-gatherers are egalitarian, with women roughly as influential and powerful as men.
+হিত করা হয়। আইসবার্গ সমুদ্রপথের মারাত্মক ঝুঁকি হিসাবে বিবেচনা করা হয়। এই ঝুঁকি মোকাবেলা করার জন্য ১৯১২ সালের টইটানিক জাহাজ ডুবির ঘটনাকে কেন্দ্র করে পরবর্তীতে ১৯১৪ সালে আন্তর্জাতিক আইস প্যাট্রোল গঠিত হয়েছে। গ্রিনল্যান্ডের চারপাশের সমুদ্রে বিভিন্ন হিমবাহ দ্বারা সজ্জিত আইসবার্গগুলি অনিয়মিত আকারের হয়। অ্যান্টার্কটিকায় বরফের তাকগুলি বড় টেবুলার অর্থাৎ টেবিলের মতো বিস্তর এবং সমতল হয়। সর্বকালের | their crossings pleasurable. Hamburg-America Line also ordered three giant ships, , and , all over 51,500 gross tons. Imperator was launched in 1912, and Bismarck would be the largest ship in the world until 1935. These ships did little or no service with Hamburg-America before World War I. After the war, they were awarded as war reparations and given to British and American lines. Vaterland became the SS Leviathan of United States Lines; Imperator became RMS Berengaria and Bismarck (completed only five weeks before the beginning of World War I) became RMS Majestic, both of Cunard/White Star. The surge in ocean liner size outpaced the shipping regulations. In 1912, the Titanic sank after hitting an iceberg, with more than 1,500 fatalities. A factor contributing to the high loss of life was that there were not enough lifeboats for everyone. After the Titanic disaster, regulations were revised to require all ocean liners to carry enough lifeboats for all passengers and crew. In addition, the International Ice Patrol was established to monitor the busy North Atlantic shipping
 
-### test_query747 · negative_test_query747_00003 · PARTIAL
+### test_query430 · negative_test_query430_00004 · DIFFERENT
 
-Windows 194323 / 527400 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12014 passage 13
+Windows 190442 / 463709 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5150 passage 0
 
-Casino games mathematically favor house over players
+1912 Titanic deaths amid ship chronology
 
 Evaluation | Training
 ---|---
-খরিদ্দারেরা ক্যাসিনো গেমস দ্বারা জুয়া খেলে থাকে। কিছু ক্ষেত্রে অভিজ্ঞতা বা দক্ষতারও প্রয়োজন হয়। অধিকাংশ গেমস গাণিতিকভাবে এমনভাবে বিন্যাস করা থাকে যে প্রায়শই খেলোয়ারদের চেয়ে বাড়িগুলো সুবিধা পেয়ে থাকে। এই সুবিধাকে হাউজ এজ বলা হয়ে থাকে। পোকারের মতো খেলাগুলো যেখানে একজন খেলোয়াড় অপর খেলোয়ারের সাথে খেলে সেখানে বাড়িগুলো রেক নামে কমিশন নিয়ে থাকে। | asino, all bets have a house advantage. That is, it can be shown mathematically that a player will (with probability 100%) lose all his or her money to the casino in the long run, while in the short run the player is more likely to lose money than make money. There may be players who are lucky and get ahead for a period of time, but in the long run these winning
+ইস্পাতের জাহাজ নির্মাণ উদ্ভাবনের ফলে ডিজাইনাররা তাদের জাহাজগুলিকে &quot;অবিচ্ছিন্ন&quot; হিসাবে ঘোষণা করে। কিন্তু ১৯১২ সালের এপ্রিলে টাইটানিকের ডুবে যাওয়া এবং তার ২,২২৩ জন যাত্রী ও কর্মচারীদের মধ্যে ১,৫১৮ জন মৃত্যু, এই দাবিটিকে অস্বীকার করেছিল। ফলে সে বছর অবশিষ্ট শীতকাল জুড়ে মার্কিন যুক্তরাষ্ট্রের নৌবাহিনী জলের উপর টহল দেয় এবং বরফের প্রবাহ পর্যবেক্ষণ করে। ১৯১৩ সালের নভেম্বরে আইসবার্গগুলি পর্যবেক্ষণের আরও স্থায়ী | their crossings pleasurable. Hamburg-America Line also ordered three giant ships, , and , all over 51,500 gross tons. Imperator was launched in 1912, and Bismarck would be the largest ship in the world until 1935. These ships did little or no service with Hamburg-America before World War I. After the war, they were awarded as war reparations and given to British and American lines. Vaterland became the SS Leviathan of United States Lines; Imperator became RMS Berengaria and Bismarck (completed only five weeks before the beginning of World War I) became RMS Majestic, both of Cunard/White Star. The surge in ocean liner size outpaced the shipping regulations. In 1912, the Titanic sank after hitting an iceberg, with more than 1,500 fatalities. A factor contributing to the high loss of life was that there were not enough lifeboats for everyone. After the Titanic disaster, regulations were revised to require all ocean liners to carry enough lifeboats for all passengers and crew. In addition, the International Ice Patrol was established to monitor the busy North Atlantic shipping
 
-### test_query749 · negative_test_query749_00001 · PARTIAL
+### test_query430 · negative_test_query430_00004 · PARTIAL
 
-Windows 194342 / 1534495 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 11055 passage 15
+Windows 190442 / 399210 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 1939 passage 1
 
-Byzantine world era began September 1, 5509 BCE
+April 1912 sinking killed over 1,500 aboard
 
 Evaluation | Training
 ---|---
-দে। পরবর্তী যুগের বাইজেন্টাইন পঞ্জিকাবিদেরা সৃষ্টাব্দের প্রথম বছর বাইজেন্টাইন বর্ষপঞ্জির ১ সেপ্টেম্বর ৫৫০৯ খ্রিস্টপূর্বাব্দে নির্ধারণ করে। কোন নির্দিষ্ট সৃষ্টাব্দ পদ্ধতি পুরো খ্রিস্টীয় বিশ্ব জুড়ে প্রচলিত ছিলো না। ইউসেবিয়াস তার ঘটনাপঞ্জিতে আব্রাহামের জন্মের বছর ২০১৬ খ্রিস্টপূর্বাব্দে শুরু করেছেন (১ খ্রিস্টাব্দ = ২০১৭ আব্রাহামাব্দ বা অ্যানো আব্রাহামি)। | He introduced a world era calculation, which reckoned 5,904 years from Adam (in Greek &quot;από κτίσεως κόσμου&quot;, &quot;apo ktiseos kosmou&quot; or &quot;έτος κόσμου&quot;, &quot;aetos kosmou&quot;, that is &#x27;since world&#x27;s creation&#x27; or &quot;Anno Mundi&quot;) to the year 412 CE, about which time he lived. This era is usually termed the Antiochian, sometimes the Alexandrian era. Its new year was also transferred to September 1, in which case the eight latter months of its year 5493 are the eight former months of the year one of our chronology. More important than this is the Byzantine World Era, which long served as the standard of computation in the Eastern Empire, in Russia, among the Albanians, Servians, and Modern Greeks. It counts sixteen years in excess of the Antiochian era, though likewise beginning the year with September 1; its year 5509 began with September 1 of the year one before Christ. This era was in use in Russia until 1700; whence it originated appears not to be known. By the 10th century, this dating system (its beginning fixed at 5509 BCE) became standard in the Byzantine Empire and
+ইস্পাতের জাহাজ নির্মাণ উদ্ভাবনের ফলে ডিজাইনাররা তাদের জাহাজগুলিকে &quot;অবিচ্ছিন্ন&quot; হিসাবে ঘোষণা করে। কিন্তু ১৯১২ সালের এপ্রিলে টাইটানিকের ডুবে যাওয়া এবং তার ২,২২৩ জন যাত্রী ও কর্মচারীদের মধ্যে ১,৫১৮ জন মৃত্যু, এই দাবিটিকে অস্বীকার করেছিল। ফলে সে বছর অবশিষ্ট শীতকাল জুড়ে মার্কিন যুক্তরাষ্ট্রের নৌবাহিনী জলের উপর টহল দেয় এবং বরফের প্রবাহ পর্যবেক্ষণ করে। ১৯১৩ সালের নভেম্বরে আইসবার্গগুলি পর্যবেক্ষণের আরও স্থায়ী | RMS &quot;Titanic&quot; ( ) was a British passenger liner that sank in the North Atlantic Ocean in the early morning hours of 15 April 1912, after it collided with an iceberg during its maiden voyage from Southampton to New York City. There were an estimated 2,224 passengers and crew aboard the ship, and more than 1,500 died, making it one of the deadliest commercial peacetime maritime disasters in modern history. The RMS &quot;Titanic&quot; was the largest ship afloat at the time it entered service and was the second of three &quot;Olympic&quot;-class ocean liner s operated by the White Star Line. The Titanic was built by the Harland and Wolff shipyard in Belfast. Thomas Andrews, her architect, died in the disaster.
 
-### test_query749 · negative_test_query749_00004 · PARTIAL
+### test_query430 · negative_test_query430_00004 · PARTIAL
 
-Windows 194346 / 851922 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 222 passage 14
+Windows 190442 / 1001807 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4540 passage 4
 
-Anno Domini numbering directly joins 1 BC to AD 1
+April 1912 sinking killed over 1,500
 
 Evaluation | Training
 ---|---
-খ্রিস্টাব্দ বর্ষ সংখ্যা পদ্ধতিতে, হোক সেটা জুলীয় বর্ষপঞ্জি কিংবা গ্রেগরীয় বর্ষপঞ্জি, ১ খ্রিস্টাব্দের পূর্বে ১ খ্রিস্টপূর্ব আসে এবং কোন শূন্য বর্ষ থাকেনা। নতুন শতাব্দী, সহস্রাব্দ বা যুগ শূন্য বর্ষ থেকে নাকি ১ থেকে শুরু হয়েছে সেটা নিয়ে প্রচুর বিতর্ক হয়েছে। | This calendar era is based on the traditionally reckoned year of the conception or birth of Jesus of Nazareth, with AD counting years from the start of this epoch, and BC denoting years before the start of the era. There is no year zero in this scheme, so the year AD 1 immediately follows the year 1 BC. This dating system was devised in 525 by Dionysius Exiguus of Scythia Minor, but was not widely used until after 800.
+ইস্পাতের জাহাজ নির্মাণ উদ্ভাবনের ফলে ডিজাইনাররা তাদের জাহাজগুলিকে &quot;অবিচ্ছিন্ন&quot; হিসাবে ঘোষণা করে। কিন্তু ১৯১২ সালের এপ্রিলে টাইটানিকের ডুবে যাওয়া এবং তার ২,২২৩ জন যাত্রী ও কর্মচারীদের মধ্যে ১,৫১৮ জন মৃত্যু, এই দাবিটিকে অস্বীকার করেছিল। ফলে সে বছর অবশিষ্ট শীতকাল জুড়ে মার্কিন যুক্তরাষ্ট্রের নৌবাহিনী জলের উপর টহল দেয় এবং বরফের প্রবাহ পর্যবেক্ষণ করে। ১৯১৩ সালের নভেম্বরে আইসবার্গগুলি পর্যবেক্ষণের আরও স্থায়ী | RMS Titanic was a British passenger liner, operated by the White Star Line, that sank in the North Atlantic Ocean on 15 April 1912 after striking an iceberg during her maiden voyage from Southampton, England, to New York City, United States. Of the estimated 2,224 passengers and crew aboard, more than 1,500 died, making it the deadliest sinking of a single ship up to that time. It remains the deadliest peacetime sinking of an ocean liner or cruise ship. The disaster drew public attention, spurred major changes in maritime safety regulations, and inspired many artistic works.
 
-### test_query749 · negative_test_query749_00004 · PARTIAL
+### test_query434 · negative_test_query434_00004 · DIFFERENT
 
-Windows 194346 / 752341 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 7728 passage 6
+Windows 190487 / 1595140 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 20731 passage 0
 
-AD 1 immediately follows 1 BC without year zero
+Barfi and peda are distinct milk sweets
 
 Evaluation | Training
 ---|---
-খ্রিস্টাব্দ বর্ষ সংখ্যা পদ্ধতিতে, হোক সেটা জুলীয় বর্ষপঞ্জি কিংবা গ্রেগরীয় বর্ষপঞ্জি, ১ খ্রিস্টাব্দের পূর্বে ১ খ্রিস্টপূর্ব আসে এবং কোন শূন্য বর্ষ থাকেনা। নতুন শতাব্দী, সহস্রাব্দ বা যুগ শূন্য বর্ষ থেকে নাকি ১ থেকে শুরু হয়েছে সেটা নিয়ে প্রচুর বিতর্ক হয়েছে। | AD 1 (I), 1 AD or 1 CE is the epoch year for the Anno Domini calendar era. It was a common year starting on Saturday or Sunday, a common year starting on Saturday by the proleptic Julian calendar, and a common year starting on Monday by the proleptic Gregorian calendar. In its time, year 1 was known as the Year of the Consulship of Caesar and Paullus, named after Roman consuls Gaius Caesar and Lucius Aemilius Paullus, and less frequently, as year 754 AUC (&quot;ab urbe condita&quot;) within the Roman Empire. The denomination &quot;AD 1&quot; for this year has been in consistent use since the mid-medieval period when the anno Domini (AD) calendar era became the prevalent method in Europe for naming years. It was the beginning of the Christian/Common era. The preceding year is 1 BC; there is no year 0 in this numbering scheme. The &quot;Anno Domini&quot; dating system was devised in AD 525 by Dionysius Exiguus.
+আরেক ধরনের লাড্ডু যা ভারত ও পাকিস্তানে খুবই জনপ্রিয়। দুধ হতে উৎপন্ন ছানা হতে এ লাড্ডু প্রস্তুত করা হয়ে থাকে। ভারতে এ লাড্ডুকে পেঢাহ বলা হয় এবং প্রায়ই পূজার ভোগ হিসাবে ব্যবহার করা হয়। | Barfi or burfi is a milk-based sweet from the Indian subcontinent with a fudge-like consistency. Its name comes from the Persian and Urdu word (barf) for snow. Barfi is consumed throughout India and Pakistan and is especially popular in North India. It is often served at celebrations and religious festivals such as Diwali and Holi.
 
-### test_query749 · negative_test_query749_00005 · PARTIAL
+### test_query438 · negative_test_query438_00001 · PARTIAL
 
-Windows 194347 / 1201306 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 1245 passage 7
+Windows 190530 / 1571002 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 16683 passage 6
 
-Astronomical year zero immediately precedes AD 1
+Antioch fell in 1268 during Baibars&#x27;s campaigns
 
 Evaluation | Training
 ---|---
-গণনার সুবিধার্থে জ্যোতির্বিজ্ঞানীয় বর্ষ সংখ্যা পদ্ধতি ও আইএসও ৮৬০১ সুস্পষ্ট অবস্থানগত বছর সংখ্যার উপর ভিত্তি করে যার ফলে ১ খ্রিস্টাব্দ = বর্ষ ১, ১ খ্রিস্টপূর্ব = বর্ষ ০ (শূন্য বর্ষ), ২ খ্রিস্টপূর্ব = -১, ইত্যাদি এভাবে বর্ষ সংখ্যা লেখা হয়। সাধারণ অর্থে প্রাচীন তারিখগুলো জুলীয় বর্ষপঞ্জিতে দেখানো হলেও আইএসও ৮৬০১ গ্রেগরীয় বর্ষপঞ্জি ব্যবহার করে এবং জ্যোতির্বিজ্ঞানীরা উদ্দেশ্য অনুযায়ী বিভিন্ন পদ্ধতি ব্যবহার | Year zero is the year before 1 AD used in astronomical calculations. Year Zero may also refer to:
+১২৬৮ সালে সুলতান বাইবার্স এশিয়ায় খ্রিস্টানদের দোলনা ও দুর্ভেদ্য ঘাটি খ্যাত এন্টিয়ক জয় করেন। এ সময় ১৬ হাজার ক্রুসেডারকে হত্যা এবং বন্দি করা হয় আরও ১ লাখ ক্রুসেডারকে। এন্টিয়োকের পতনের সঙ্গে সঙ্গে আশেপাশের ছোটখাটো ক্রুসেড রাজ্যগুলিও ভেঙ্গে পড়ে। আর এভাবেই সুলতান বাইবারসের মাধ্যমে মুসলিম ভূখণ্ডগুলো থেকে স্থায়িভাবে ক্রুসেডাররা বিতাড়িত হয়, মুসলিম উম্মাহ ফিরে পায় তার হারানো গৌরব। ক্রুসেডের ইতিহাসে | The 1271 siege of Tripoli was initiated by the Mamluk ruler Baibars against the Frankish ruler of the Principality of Antioch and the County of Tripoli, Bohemond VI. It followed the dramatic fall of Antioch in 1268, and was an attempt by the Mamluks to completely destroy the Crusader states of Antioch and Tripoli.
 
-### test_query749 · negative_test_query749_00005 · PARTIAL
+### test_query438 · negative_test_query438_00007 · PARTIAL
 
-Windows 194347 / 539241 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12765 passage 8
+Windows 190541 / 589903 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16205 passage 15
 
-ISO 8601 uses Gregorian calendar, year zero and negatives
+Ibn al-Nafis described heart-lung blood circulation
 
 Evaluation | Training
 ---|---
-গণনার সুবিধার্থে জ্যোতির্বিজ্ঞানীয় বর্ষ সংখ্যা পদ্ধতি ও আইএসও ৮৬০১ সুস্পষ্ট অবস্থানগত বছর সংখ্যার উপর ভিত্তি করে যার ফলে ১ খ্রিস্টাব্দ = বর্ষ ১, ১ খ্রিস্টপূর্ব = বর্ষ ০ (শূন্য বর্ষ), ২ খ্রিস্টপূর্ব = -১, ইত্যাদি এভাবে বর্ষ সংখ্যা লেখা হয়। সাধারণ অর্থে প্রাচীন তারিখগুলো জুলীয় বর্ষপঞ্জিতে দেখানো হলেও আইএসও ৮৬০১ গ্রেগরীয় বর্ষপঞ্জি ব্যবহার করে এবং জ্যোতির্বিজ্ঞানীরা উদ্দেশ্য অনুযায়ী বিভিন্ন পদ্ধতি ব্যবহার | (as Spain used the Gregorian calendar, but Britain used the Julian calendar). This coincidence encouraged UNESCO to make 23 April the World Book and Copyright Day. Astronomers avoid this ambiguity by the use of the Julian day number. For dates before the year 1, unlike the proleptic Gregorian calendar used in the international standard ISO 8601, the traditional proleptic Gregorian calendar (like the Julian calendar) does not have a year 0 and instead uses the ordinal numbers 1, 2, … both for years AD and BC. Thus the traditional time line is 2 BC, 1 BC, AD 1, and AD 2. ISO 8601 uses astronomical year numbering which includes a year 0 and negative numbers before it. Thus the ISO 8601 time line is , 0000, 0001, and 0002. Months of the year English speakers sometimes remember the number of days in each month by memorising a traditional mnemonic verse: Thirty days hath September, April, June, and November. All the rest have thirty-one, Excepting February alone, Which hath but twenty-eight days clear, And twenty-nine in each leap year. For variations and alternate endings,
+সাম্রাজ্যে নানা প্রকার জনহিতকর কাজের পাশাপাশি তিনি জ্ঞান-বিজ্ঞানের একজন অন্যতম প্রধান পৃষ্ঠপোষক ছিলেন। তিনি ছিলেন প্রখ্যাত চিকিৎসক আবু-আল-হাসান আলী ইবনে-আল-নাফিস এর প্রধান পৃষ্ঠপোষক যিনি ফুসফুসে রক্ত চলাচল সম্পর্কে স্পস্ট ধারণার কথা জানিয়েছেন। অথচ এই আবিষ্কারের কৃতিত্ব দেয়া হয় স্পেনের সারভেটাসকে যার তত্ত্ব রচিত আলী-ইবনে নাফিসের ২৫০ বছর পরে। সর্বকালের শ্রেষ্ঠতম জীবনী রচয়িতাদের অন্যতম ইবনে-খাল্লিকান | went unchallenged for almost a thousand years. Pre-modern The earliest descriptions of the coronary and pulmonary circulation systems can be found in the Commentary on Anatomy in Avicenna&#x27;s Canon, published in 1242 by Ibn al-Nafis. In his manuscript, al-Nafis wrote that blood passes through the pulmonary circulation instead of moving from the right to the left ventricle as previously believed by Galen. His work was later translated into Latin by Andrea Alpago. In Europe,
 
-### test_query75 · negative_test_query75_00000 · PARTIAL
+### test_query44 · negative_test_query44_00000 · PARTIAL
 
-Windows 186233 / 836741 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 12659 passage 0
+Windows 185797 / 422064 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2948 passage 13
 
-Eastern Roman continuity with Byzantine and Constantinople names
+Countable civilization usage and synonymy with culture match
 
 Evaluation | Training
 ---|---
-রাজ্য দুই ভাগে বিভক্ত হয়ে যায়; একভাগের নাম পূর্ব রোমান সম্রাজ্য যা গ্রিকদের সাম্রাজ্য নামে প্রতিষ্ঠা পায় এবং পরবর্তীকালে বাইজান্টাইন সম্রাজ্য নাম ধারণ করে। অন্য অংশ ছিল কনস্টান্টিনোপ্‌ল কেন্দ্রিক যার নাম ছিল বাইজান্টিয়াম। বাইজান্টাইন রাজত্বের সময় গ্রিক আগ্রাসী সকল শক্তির মধ্যে হেলেনীয় ভাবধারার প্রভাব সৃষ্টিতে সমর্থ হয় এবং এ সময়েই সিসিলি ও এশিয়া মাইনর থেকে অনেকে গ্রিসে বসতি স্থাপন করে। একাদশ ও | The Byzantine Empire, also referred to as the Eastern Roman Empire, was the continuation of the Roman Empire in the East during Late Antiquity and the Middle Ages, when its capital city was Constantinople (modern - day Istanbul, which had been founded as Byzantium). It survived the fragmentation and fall of the Western Roman Empire in the 5th century AD and continued to exist for an additional thousand years until it fell to the Ottoman Turks in 1453. During most of its existence, the empire was the most powerful economic, cultural, and military force in Europe. Both ``Byzantine Empire &#x27;&#x27;and`` Eastern Roman Empire&#x27;&#x27; are historiographical terms created after the end of the realm; its citizens continued to refer to their empire as the Roman Empire (Greek: Βασιλεία τῶν Ῥωμαίων, tr. Basileia tôn Rhōmaiōn; Latin: Imperium Romanum), or Romania (Ῥωμανία), and to themselves as ``Romans. &#x27;&#x27;
+১৭০০ সালের শেষ দিকে ও ১৮০০ সালের শুরুর দিকে ফরাসি বিপ্লব এর সময় সিভিলাইজেশন শব্দটি একবচন হিসেবে ব্যবহৃত হতো, বহুবচন হিসেবে না। অর্থাৎ, সমগ্র মানবজাতিকে এক ধরে সেটির উন্নয়ন বিবেচনা করা হতো। এখনো ফ্রান্সে এই ধারণাই বিদ্যমান। ১৯ শতকে কখনো কখনো সিভিলাইজেশন শব্দটি গণনাবাচক বিশেষ্য হিসেবে ব্যবহৃত হয়েছিল কিন্তু ২০ শতকে এটি সাধারণ হয়ে দাঁড়ায় এবং কখনো কখনো সংস্কৃতি ও সভ্যতাকে এক ধরা হয়েছিল। (সভ্যতা বা culture | in French. The use of civilizations as a countable noun was in occasional use in the 19th century, but has become much more common in the later 20th century, sometimes just meaning culture (itself in origin an uncountable noun, made countable in the context of ethnography). Only in this generalized sense does it become possible to speak of a &quot;medieval civilization,&quot; which in Elias&#x27;s sense would have been an oxymoron. Already in the 18th century, civilization was not always seen as an improvement. One historically important distinction between culture and civilization is from the writings of Rousseau, particularly his work about education, Emile. Here, civilization, being more rational and socially driven, is not fully in accord with human nature, and &quot;human wholeness is achievable only through the recovery of or approximation to an original prediscursive or prerational natural unity&quot; (see noble savage). From this, a new approach was developed, especially in Germany, first by Johann Gottfried Herder, and later by philosophers such as Kierkegaard and Nietzsche. This sees
 
-### test_query75 · negative_test_query75_00000 · PARTIAL
+### test_query44 · negative_test_query44_00001 · PARTIAL
 
-Windows 186233 / 442103 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 3957 passage 9
+Windows 185799 / 422064 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2948 passage 13
 
-Byzantine names and Constantinople capital, division described differently
+Rousseau distinguishes civilization and culture in Emile
 
 Evaluation | Training
 ---|---
-রাজ্য দুই ভাগে বিভক্ত হয়ে যায়; একভাগের নাম পূর্ব রোমান সম্রাজ্য যা গ্রিকদের সাম্রাজ্য নামে প্রতিষ্ঠা পায় এবং পরবর্তীকালে বাইজান্টাইন সম্রাজ্য নাম ধারণ করে। অন্য অংশ ছিল কনস্টান্টিনোপ্‌ল কেন্দ্রিক যার নাম ছিল বাইজান্টিয়াম। বাইজান্টাইন রাজত্বের সময় গ্রিক আগ্রাসী সকল শক্তির মধ্যে হেলেনীয় ভাবধারার প্রভাব সৃষ্টিতে সমর্থ হয় এবং এ সময়েই সিসিলি ও এশিয়া মাইনর থেকে অনেকে গ্রিসে বসতি স্থাপন করে। একাদশ ও | The Byzantine Empire, also referred to as the Eastern Roman Empire, was the continuation of the Roman Empire in the East during Late Antiquity and the Middle Ages, when its capital city was Constantinople (modern-day Istanbul, which had been founded as Byzantium). It survived the fragmentation and fall of the Western Roman Empire in the 5th century AD and continued to exist for an additional thousand years until it fell to the Ottoman Turks in 1453. During most of its existence, the empire was the most powerful economic, cultural, and military force in Europe. Both &quot;Byzantine Empire&quot; and &quot;Eastern Roman Empire&quot; are historiographical terms created after the end of the realm; its citizens continued to refer to their empire as the &quot;Roman Empire&quot; (Greek: Βασιλεία τῶν ���ωμαίων , tr. &quot;Basileia tôn Rhōmaiōn&quot; ; Latin: &quot;Imperium Romanum&quot; ), or &quot;Romania&quot; (���ωμανία ), and to themselves as &quot;Romans&quot;.
+১৮ শতকের দিকেও সভ্যতাকে উন্নয়ন হিসেবে গণ্য করা হতো না। জেনেভা এর দার্শনিক জিন জ্যাক্স রোজিয়াওয়ের বই ইমাইল, অর অন এডুকেশনতে সাংস্কৃতি ও সভ্যতার একটি ঐতিহাসিক পার্থক্য উল্লেখিত রয়েছে। তাঁর মতে, সভ্যতা বিষয়টি সামাজিকভাবে পরিচালিত এবং মানুষের আচার-আচরণের সাথে পুরোপুরি সদৃশ নয় এবং মানুষের পরিপূর্ণতা অর্জন করা সম্ভব সঠিকভাবে প্রাকৃতিক ঐক্যের মাধ্যমে। এর ফলে একটি নতুন দ্বার উন্মোচিত হয়। (সর্বপ্রথম | in French. The use of civilizations as a countable noun was in occasional use in the 19th century, but has become much more common in the later 20th century, sometimes just meaning culture (itself in origin an uncountable noun, made countable in the context of ethnography). Only in this generalized sense does it become possible to speak of a &quot;medieval civilization,&quot; which in Elias&#x27;s sense would have been an oxymoron. Already in the 18th century, civilization was not always seen as an improvement. One historically important distinction between culture and civilization is from the writings of Rousseau, particularly his work about education, Emile. Here, civilization, being more rational and socially driven, is not fully in accord with human nature, and &quot;human wholeness is achievable only through the recovery of or approximation to an original prediscursive or prerational natural unity&quot; (see noble savage). From this, a new approach was developed, especially in Germany, first by Johann Gottfried Herder, and later by philosophers such as Kierkegaard and Nietzsche. This sees
 
-### test_query75 · negative_test_query75_00000 · PARTIAL
+### test_query44 · negative_test_query44_00001 · PARTIAL
 
-Windows 186233 / 425477 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 595 passage 15
+Windows 185800 / 422065 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2948 passage 13
 
-Byzantine Empire identified as Eastern Roman and Constantinople
+Herder Kierkegaard Nietzsche and natural folk culture
 
 Evaluation | Training
 ---|---
-রাজ্য দুই ভাগে বিভক্ত হয়ে যায়; একভাগের নাম পূর্ব রোমান সম্রাজ্য যা গ্রিকদের সাম্রাজ্য নামে প্রতিষ্ঠা পায় এবং পরবর্তীকালে বাইজান্টাইন সম্রাজ্য নাম ধারণ করে। অন্য অংশ ছিল কনস্টান্টিনোপ্‌ল কেন্দ্রিক যার নাম ছিল বাইজান্টিয়াম। বাইজান্টাইন রাজত্বের সময় গ্রিক আগ্রাসী সকল শক্তির মধ্যে হেলেনীয় ভাবধারার প্রভাব সৃষ্টিতে সমর্থ হয় এবং এ সময়েই সিসিলি ও এশিয়া মাইনর থেকে অনেকে গ্রিসে বসতি স্থাপন করে। একাদশ ও | The Byzantine Empire, also referred to as the Eastern Roman Empire, was the continuation of the Roman Empire in the East during Late Antiquity and the Middle Ages, when its capital city was Constantinople (modern - day Istanbul, which had been founded as Byzantium). It survived the fragmentation and fall of the Western Roman Empire in the 5th century AD and continued to exist for an additional thousand years until it fell to the Ottoman Turks in 1453. During most of its existence, the empire was the most powerful economic, cultural, and military force in Europe. Both ``Byzantine Empire &#x27;&#x27;and`` Eastern Roman Empire&#x27;&#x27; are historiographical terms created after the end of the realm; its citizens continued to refer to their empire as the Roman Empire (Greek: Βασιλεία τῶν ���ωμαίων, tr. Basileia tôn Rhōmaiōn; Latin: Imperium Romanum), or Romania (���ωμανία), and to themselves as ``Romans. &#x27;&#x27;
+তিক ঐক্যের মাধ্যমে। এর ফলে একটি নতুন দ্বার উন্মোচিত হয়। (সর্বপ্রথম জার্মানিতে)।এর পেছনে ভূমিকা রাখেন জার্মান দার্শনিক জোহান গটফ্রাইড হার্ডার, ফ্রেডরিক নিয়েশ এবং ড্যানিশ দার্শনিক কিয়েরকেগার্ড। তাঁদের বক্তব্য অনুযায়ী সংস্কৃতি একটি প্রাকৃতিক ব্যাপার হয়ে দাঁড়ায়, যার সাথে মনস্তাত্তিক কোনো কিছুর মিল থাকে না। সভ্যতা যদিও মনস্তাত্ত্বিক ব্যাপার কিন্তু এটির সফলতা অনেকাংশে নির্ভর করে পদার্থগত উন্নয়নের | e savage). From this, a new approach was developed, especially in Germany, first by Johann Gottfried Herder, and later by philosophers such as Kierkegaard and Nietzsche. This sees cultures as natural organisms, not defined by &quot;conscious, rational, deliberative acts&quot; but a kind of pre-rational &quot;folk spirit.&quot; Civilization, in contrast, though more rational and more successful in material progress, is unnatural and leads to &quot;vices of social life&quot; such as guile, hypocrisy, envy, and avarice. In World War II, Leo Strauss
 
-### test_query75 · negative_test_query75_00001 · PARTIAL
+### test_query44 · negative_test_query44_00001 · PARTIAL
 
-Windows 186235 / 853750 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 628 passage 5
+Windows 185801 / 422066 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2948 passage 15
 
-Greek prime minister heads government and exercises power
+Strauss links civilization critique to Nazism and militarism
 
 Evaluation | Training
 ---|---
-গ্রিসের রাজনীতি একটি সংসদীয় প্রতিনিধিত্বমূলক বহুদলীয় গণতান্ত্রিক প্রজাতন্ত্র কাঠামোয় সংঘটিত হয়। সরকারপ্রধান হলেন প্রধানমন্ত্রী। রাষ্ট্রের নির্বাহী ক্ষমতা সরকারের উপর ন্যস্ত। আইন প্রণয়নের ক্ষমতা সরকার এবং আইনসভা উভয়ের উপর ন্যস্ত। বিচার বিভাগ নির্বাহী বিভাগ ও আইনসভা হতে স্বাধীন। | According to the Constitution, executive power is exercised by the President of the Republic and the Government. From the Constitutional amendment of 1986 the President&#x27;s duties were curtailed to a significant extent, and they are now largely ceremonial; most political power thus lies in the hands of the Prime Minister. The position of Prime Minister, Greece&#x27;s head of government, belongs to the current leader of the political party that can obtain a vote of confidence by the Parliament. The President of the Republic formally appoints the Prime Minister and, on his recommendation, appoints and dismisses the other members of the Cabinet.
+ক ব্যাপার কিন্তু এটির সফলতা অনেকাংশে নির্ভর করে পদার্থগত উন্নয়নের মাধ্যমে। তবে পদার্থগত উন্নয়নের ফলে সমাজে প্রতারণা, ভন্ডামি, বিদ্বেষ ও অর্থলিপ্সা বেড়ে যায় যার ফলে সমাজে ক্ষতিসাধন হয়। দ্বিতীয় বিশ্বযুদ্ধ এর সময় জার্মান-আমেরিকান রাজনৈতিক দার্শনিক লিও স্ট্রস জার্মানি থেকে পালিয়ে আমেরিকা গিয়ে ব্যাখা দেন যে গটফ্রাইড হার্ডারদের বক্তব্যে যা উঠে এসেছে তা জার্মান নাৎসিবাদ, সামরিকতা ও নাস্তিক্যবাদ এর মূল | , in contrast, though more rational and more successful in material progress, is unnatural and leads to &quot;vices of social life&quot; such as guile, hypocrisy, envy, and avarice. In World War II, Leo Strauss, having fled Germany, argued in New York that this opinion of civilization was behind Nazism and German militarism and nihilism. Characteristics Social scientists such as V. Gordon Childe have named a number of traits that distinguish a civilization from other kinds of society. Civilizations have been distinguished by their means of subsistence, types of livelihood, settlement patterns, forms of government, social stratification, economic systems, literacy, and other cultural traits. Andrew Nikiforuk argues that &quot;civilizations relied on shackled human muscle. It took the energy of slaves to plant crops, clothe emperors, and build cities&quot; and considers slavery to be a common feature of pre-modern civilisations. All civilizations have depended on agriculture for subsistence. Grain farms can result in accumulated storage and a surplus of food, particularly when people use
 
-### test_query75 · negative_test_query75_00001 · DIFFERENT
+### test_query44 · negative_test_query44_00001 · PARTIAL
 
-Windows 186235 / 388459 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 419 passage 3
+Windows 185801 / 422065 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2948 passage 13
 
-Norway monarchy and Greece republic are distinct governments
+Material progress linked to same four social vices
 
 Evaluation | Training
 ---|---
-গ্রিসের রাজনীতি একটি সংসদীয় প্রতিনিধিত্বমূলক বহুদলীয় গণতান্ত্রিক প্রজাতন্ত্র কাঠামোয় সংঘটিত হয়। সরকারপ্রধান হলেন প্রধানমন্ত্রী। রাষ্ট্রের নির্বাহী ক্ষমতা সরকারের উপর ন্যস্ত। আইন প্রণয়নের ক্ষমতা সরকার এবং আইনসভা উভয়ের উপর ন্যস্ত। বিচার বিভাগ নির্বাহী বিভাগ ও আইনসভা হতে স্বাধীন। | The politics of Norway take place in the framework of a Parliamentary representative democratic constitutional monarchy. Executive power is exercised by the Council of State, the cabinet, led by the Prime Minister of Norway. Legislative power is vested in both the government and the legislature, the Storting, elected within a multi-party system. The judiciary is independent of the executive branch and the legislature.
+ক ব্যাপার কিন্তু এটির সফলতা অনেকাংশে নির্ভর করে পদার্থগত উন্নয়নের মাধ্যমে। তবে পদার্থগত উন্নয়নের ফলে সমাজে প্রতারণা, ভন্ডামি, বিদ্বেষ ও অর্থলিপ্সা বেড়ে যায় যার ফলে সমাজে ক্ষতিসাধন হয়। দ্বিতীয় বিশ্বযুদ্ধ এর সময় জার্মান-আমেরিকান রাজনৈতিক দার্শনিক লিও স্ট্রস জার্মানি থেকে পালিয়ে আমেরিকা গিয়ে ব্যাখা দেন যে গটফ্রাইড হার্ডারদের বক্তব্যে যা উঠে এসেছে তা জার্মান নাৎসিবাদ, সামরিকতা ও নাস্তিক্যবাদ এর মূল | e savage). From this, a new approach was developed, especially in Germany, first by Johann Gottfried Herder, and later by philosophers such as Kierkegaard and Nietzsche. This sees cultures as natural organisms, not defined by &quot;conscious, rational, deliberative acts&quot; but a kind of pre-rational &quot;folk spirit.&quot; Civilization, in contrast, though more rational and more successful in material progress, is unnatural and leads to &quot;vices of social life&quot; such as guile, hypocrisy, envy, and avarice. In World War II, Leo Strauss
 
-### test_query75 · negative_test_query75_00004 · PARTIAL
+### test_query44 · negative_test_query44_00004 · PARTIAL
 
-Windows 186239 / 1400196 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 35847 passage 6
+Windows 185809 / 606993 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17444 passage 7
 
-Athens metro occupies peninsula projecting into Aegean
+Fried Service classify culture by politics and inequality
 
 Evaluation | Training
 ---|---
-রাজধানী এবং এর অভ্যন্তরীণ অঞ্চলটি বিস্তৃত উপদ্বীপে অবস্থিত যা এজিয়ান সাগরে প্রবেশ করে। অ্যাথেন্সে এখন স্বয়ং ৪,৪,০০,০০০ লোক রয়েছে এবং তিনটি পর্বতমালা এবং সমুদ্রের মধ্যবর্তী সমভূমিটি পূর্ণ করেছে বিমানবন্দর (এলিথেরিয়াস ভেনিজেলোস) ইমিটোস রেঞ্জের সুদূর পাশে পূর্বদিকে অবস্থিত তবে এটি রাজধানীর সাথে অত্যন্ত সুসংযুক্ত। অ্যাটিকা তার উৎপাদিত জলপাইয়ের তেলের গুণগতমানের জন্য বিখ্যাত ছিল, তবে রাজধানীতে অফার | Attica (, Ancient Greek Attikḗ or , or ), or the Attic Peninsula, is a historical region that encompasses the entire Athens metropolitan area, which consists of the city of Athens, the capital of Greece and the core city of the metroplitan area, as well as its surrounding suburban cities and towns. It is a peninsula projecting into the Aegean Sea, bordering on Boeotia to the north and Megaris to the west. The southern tip of the peninsula, known as Laurion, was an important mining region.
+সভ্যতার আরেকটি বৈশিষ্ট্য হলো জটিল রাজনৈতিক ব্যবস্থা, যা রাষ্ট্র গঠন করে। রাষ্ট্রের কয়েকটি সামাজিক শ্রেণির দেখা পাওয়া যায়। যেমনঃ শাসক শ্রেণি, যারা রাষ্ট্রের সরকার ব্যবস্থার সাথে সরাসরি জড়িত ও রাষ্ট্র শাসনে ভূমিকা রাখে। নৃতাত্ত্বিক মর্টন ফ্রাইড ও ইলম্যান সার্ভিস মানব সমাজ ও সংস্কৃতিকে রাজনৈতিক ব্যবস্থা ও সামাজিক বৈষম্যের ভিত্তিতে শ্রেণিবিভাগ করেছেন। উক্ত শ্রেণিবিভাগ ৪টি ক্যাটাগরি নিয়ে তৈরি। | the cities, has control over much of the surplus and exercises its will through the actions of a government or bureaucracy. Morton Fried, a conflict theorist, and Elman Service, an integration theorist, have classified human cultures based on political systems and social inequality. This system of classification contains four categories &#42; Hunter-gatherer bands, which are generally egalitarian. &#42; Horticultural/pastoral societies in which there are generally two inherited social classes; chief and commoner. &#42; Highly stratified structures, or chiefdoms, with several inherited social classes: king, noble, freemen, serf and slave. &#42; Civilizations, with complex social hierarchies and organized, institutional governments. Economically, civilizations display more complex patterns of ownership and exchange than less organized societies. Living in one place allows people to accumulate more personal possessions than nomadic people. Some people also acquire landed property, or private ownership of the land. Because a percentage of people in civilizations do not grow their own food,
 
-### test_query75 · negative_test_query75_00005 · PARTIAL
+### test_query44 · negative_test_query44_00006 · PARTIAL
 
-Windows 186241 / 1339367 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 17312 passage 4
+Windows 185811 / 529320 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12139 passage 11
 
-Peloponnese attached by neck of Corinth
+Civilizations have hierarchical classes and centralized organization
 
 Evaluation | Training
 ---|---
-পেলোপনিজ একটি বিশাল উপদ্বীপ যা করিন্থ শহরের কাছে উত্তর-পূর্বে সরু ইস্টমাস দ্বারা সবেমাত্র মূল ভূখণ্ডের সাথে সংযুক্ত ছিল। যেহেতু এই ফালাটি এখন করিন্থ খাল দিয়ে কেটে ফেলা হয়েছে (যা উপদ্বীপের চারপাশে বিপজ্জনক ভ্রমণকে তীব্রভাবে সংক্ষিপ্ত করে তোলে) এটি প্রযুক্তিগতভাবে একটি দ্বীপে পরিণত হয়েছে; গ্রীক রাষ্ট্রকে সংজ্ঞায়িত করে এমন অনেকের মধ্যে সর্বশেষতম। | The Peloponnese ( ), Peloponnesus ( ; , ) or Morea (; ) is a peninsula and geographic region in southern Greece. It is connected to the central part of the country by the Isthmus of Corinth land bridge which separates the Gulf of Corinth from the Saronic Gulf. From the late Middle Ages until the 19th century, the peninsula was known as the Morea, a name still in colloquial use in its demotic form.
+৪. সভ্যতা : যা জটিল সামাজিক অনুক্রম ও পূর্নাঙ্গ ও প্রাতিষ্ঠানিক রাজনৈতিক ব্যবস্থা নিয়ে গঠিত। সামাজিক অনুক্রম বলতে বোঝায় রাষ্ট্রে বসবাসরত নাগরিকদের জাতি, ধর্ম, বর্ণ, লিঙ্গ ইত্যাদির ভিত্তিতে শ্রেণিবিভাগ। | tures of nomadic pastoralists, egalitarian horticultural subsistence neolithic societies or hunter-gatherers. As an uncountable noun, civilization also refers to the process of a society developing into a centralized, urbanized, stratified structure. Civilizations are organized in densely populated settlements divided into hierarchical social classes with a ruling elite and subordinate urban and rural populations, which engage in intensive agriculture,
 
-### test_query75 · negative_test_query75_00005 · PARTIAL
+### test_query442 · negative_test_query442_00005 · PARTIAL
 
-Windows 186241 / 1564966 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 15701 passage 4
+Windows 190604 / 389531 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 585 passage 1
 
-Corinth Canal effectively made Peloponnese an island
+Gulf War prompted criticism of US forces in Saudi Arabia
 
 Evaluation | Training
 ---|---
-পেলোপনিজ একটি বিশাল উপদ্বীপ যা করিন্থ শহরের কাছে উত্তর-পূর্বে সরু ইস্টমাস দ্বারা সবেমাত্র মূল ভূখণ্ডের সাথে সংযুক্ত ছিল। যেহেতু এই ফালাটি এখন করিন্থ খাল দিয়ে কেটে ফেলা হয়েছে (যা উপদ্বীপের চারপাশে বিপজ্জনক ভ্রমণকে তীব্রভাবে সংক্ষিপ্ত করে তোলে) এটি প্রযুক্তিগতভাবে একটি দ্বীপে পরিণত হয়েছে; গ্রীক রাষ্ট্রকে সংজ্ঞায়িত করে এমন অনেকের মধ্যে সর্বশেষতম। | To the west of the Isthmus is the Gulf of Corinth, and to the east the Saronic Gulf. Since 1893 the Corinth Canal has run through the wide isthmus, effectively making the Peloponnese an island. Today, two road bridges, two railway bridges and two submersible bridges at both ends of the canal connect the mainland side of the isthmus with the Peloponnese side. Also a military emergency bridge is located at the west end of the canal.
+ছিল, মূলত মিশরীয় সালাফি পন্ডিত আবু আবদুল্লাহ আবদ আল-রহমান বিন আবদুল খালিক, যিনি বিশ্বাস করতেন যে ইসলাম একটি সর্বব্যাপী ব্যবস্থা যা রাজনীতিকেও অন্তর্ভুক্ত করতে হবে। এই ধরনের চিন্তাভাবনা উপসাগরীয় যুদ্ধের পরে বিতর্কিত হয়ে ওঠে, তবে, সেই সময়ে সৌদি সাহাওয়া এবং ইবনে আবদ আল-খালিকের অনুসারী উভয়েই আমেরিকান সৈন্যদের রাজ্যে প্রবেশের অনুমতি দেওয়ার সৌদি সিদ্ধান্তের সমালোচনা করেছিলেন। এর ফলে ইবনে আবদ আল-খালিক | Another factor in the early 1990s that worked to radicalize the Islamist movement was the Gulf War, which brought several hundred thousand US and allied non-Muslim military personnel to Saudi Arabian soil to put an end to Saddam Hussein&#x27;s occupation of Kuwait. Prior to 1990 Saudi Arabia played an important role in restraining the many Islamist groups that received its aid. But when Saddam, secularist and Ba&#x27;athist dictator of neighboring Iraq, attacked Saudi Arabia (his enemy in the war), western troops came to protect the Saudi monarchy. Islamists accused the Saudi regime of being a puppet of the west.
 
-### test_query75 · negative_test_query75_00005 · PARTIAL
+### test_query442 · negative_test_query442_00007 · PARTIAL
 
-Windows 186241 / 1564963 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 15701 passage 1
+Windows 190612 / 427651 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 1276 passage 6
 
-Corinth narrow land bridge links peninsula to mainland
+1979 Soviet entry mobilized Muslims against anti-religious power
 
 Evaluation | Training
 ---|---
-পেলোপনিজ একটি বিশাল উপদ্বীপ যা করিন্থ শহরের কাছে উত্তর-পূর্বে সরু ইস্টমাস দ্বারা সবেমাত্র মূল ভূখণ্ডের সাথে সংযুক্ত ছিল। যেহেতু এই ফালাটি এখন করিন্থ খাল দিয়ে কেটে ফেলা হয়েছে (যা উপদ্বীপের চারপাশে বিপজ্জনক ভ্রমণকে তীব্রভাবে সংক্ষিপ্ত করে তোলে) এটি প্রযুক্তিগতভাবে একটি দ্বীপে পরিণত হয়েছে; গ্রীক রাষ্ট্রকে সংজ্ঞায়িত করে এমন অনেকের মধ্যে সর্বশেষতম। | The Isthmus of Corinth (Greek: Ισθμός της Κορίνθου) is the narrow land bridge which connects the Peloponnese peninsula with the rest of the mainland of Greece, near the city of Corinth. The Isthmus was known in the ancient world as the landmark separating the Peloponnese from mainland Greece. In the first century AD the geographer Strabo noted a stele on the Isthmus of Corinth, which bore two inscriptions. One towards the East, i.e. towards Megara, reading: &quot;Here is not Peloponnesus, but Ionia&quot; () and the one towards the West, i.e. towards the Peloponnese: &quot;Here is Peloponnesus, not Ionia&quot; (); Plutarch ascribed the erection of the stele to the Attic hero Theseus, on his way to Athens.
+এই ধরনের ধারণার গঠনের একটি গুরুত্বপূর্ণ পর্যায় ছিল ১৯৭৯ থেকে ১৯৭৯ সাল পর্যন্ত আফগানিস্তানে যুদ্ধ। যখন সোভিয়েত ইউনিয়ন বিভিন্ন দেশে কমিউনিস্ট শাসনকে দমন করার জন্য তার শীতল যুদ্ধের প্রচেষ্টার অংশ হিসাবে ১৯৭৯ সালে এই মুসলিম রাষ্ট্র আক্রমণ করেছিল, তখন আরব বিশ্বের অনেক মুসলিম এটিকে &quot;ধর্মহীন&quot; সোভিয়েতদের বিরুদ্ধে জিহাদ চালানোর একটি সুযোগ হিসেবে দেখেছিল। যদিও সোভিয়েত আগ্রাসন অনেক উপায়ে একটি &quot;ধ্রুপদী জিহাদ&quot; ছিল | In 1979, the Soviet Union deployed its 40th Army into Afghanistan, attempting to suppress an Islamic rebellion against an allied Marxist regime in the Afghan Civil War. The conflict, pitting indigenous impoverished Muslims (mujahideen) against an anti-religious superpower, galvanized thousands of Muslims around the world to send aid and sometimes to go themselves to fight for their faith. Leading this pan-Islamic effort was Palestinian sheikh Abdullah Yusuf Azzam. While the military effectiveness of these &quot;Afghan Arabs&quot; was marginal, an estimated 16,000 to 35,000 Muslim volunteers came from around the world came to fight in Afghanistan.
 
-### test_query75 · negative_test_query75_00007 · PARTIAL
+### test_query444 · negative_test_query444_00000 · PARTIAL
 
-Windows 186243 / 860236 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 2612 passage 18
+Windows 190637 / 429738 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 2058 passage 4
 
-Five conventional Aegean archipelagos in common
+Olympias&#x27;s father Neoptolemus, brother Alexander and marriage
 
 Evaluation | Training
 ---|---
-এজিয়ান দ্বীপপুঞ্জগুলি প্রচলিতভাবে বিভিন্ন গ্রুপে বিভক্ত: আরগো-সারোনিক, সাইক্ল্যাডিক, স্পোরাদিস, ডোডেকানিজ, পূর্ব এজিয়ান দ্বীপপুঞ্জ (সামোস, চিয়স, লেসবোস ইত্যাদি) এবং আরও কয়েকটি যেমন such ক্রিট এবং সামোথ্রেস যা হয় এত বড় যে তারা নিজেরাই দাঁড়াতে পারে বা অন্যের থেকে খুব দূরে একটি সহজে সংজ্ঞায়িত গোষ্ঠীতে অন্তর্ভুক্ত হয়। | The Greek islands are traditionally grouped into the following clusters: The Argo-Saronic Islands in the Saronic gulf near Athens, the Cyclades, a large but dense collection occupying the central part of the Aegean Sea, the North Aegean islands, a loose grouping off the west coast of Turkey, the Dodecanese, another loose collection in the southeast between Crete and Turkey, the Sporades, a small tight group off the coast of northeast Euboea, and the Ionian Islands, located to the west of the mainland in the Ionian Sea.
+অলিম্পিয়াস এপাইরাসের রাজা প্রথম নিওপ্তলেমাসের কন্যা ও প্রথম আলেকজান্ডারের ভগিনী ছিলেন। প্লুতার্ক তার এথিকা নামক গ্রন্থে উল্লেখ করেছেন যে, অলিম্পিয়াসের আসল নাম ছিল পলিক্সেনা এবং দ্বিতীয় ফিলিপের সঙ্গে বিবাহের পূর্বে তিনি নিজের নাম পরিবর্তন করে মার্তালে রাখেন। | Olympias (, , c. 375–316 BC) was a daughter of king Neoptolemus I of Epirus, sister to Alexander I of Epirus, fourth wife of Philip II, the king of the ancient Greek kingdom of Macedonia, and mother of Alexander the Great. According to the 1st century AD biographer, Plutarch, she was a devout member of the orgiastic snake-worshiping cult of Dionysus, and he suggests that she slept with snakes in her bed.
 
-### test_query75 · negative_test_query75_00007 · PARTIAL
+### test_query444 · negative_test_query444_00000 · PARTIAL
 
-Windows 186243 / 1510905 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 7606 passage 4
+Windows 190637 / 1254695 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 12950 passage 1
 
-Same Aegean groups including Crete and Lesbos
+Neoptolemus&#x27;s daughter, Alexander&#x27;s sister and Philip&#x27;s wife
 
 Evaluation | Training
 ---|---
-এজিয়ান দ্বীপপুঞ্জগুলি প্রচলিতভাবে বিভিন্ন গ্রুপে বিভক্ত: আরগো-সারোনিক, সাইক্ল্যাডিক, স্পোরাদিস, ডোডেকানিজ, পূর্ব এজিয়ান দ্বীপপুঞ্জ (সামোস, চিয়স, লেসবোস ইত্যাদি) এবং আরও কয়েকটি যেমন such ক্রিট এবং সামোথ্রেস যা হয় এত বড় যে তারা নিজেরাই দাঁড়াতে পারে বা অন্যের থেকে খুব দূরে একটি সহজে সংজ্ঞায়িত গোষ্ঠীতে অন্তর্ভুক্ত হয়। | The Aegean Islands can be divided into several island groups, including the Dodecanese, the Cyclades, the Sporades, the Saronic islands and the North Aegean Islands, as well as Crete and its surrounding islands. The Dodecanese, located to the southeast, includes the islands of Rhodes, Kos, and Patmos; the islands of Delos and Naxos are within the Cyclades to the south of the sea. Lesbos is part of the North Aegean Islands. Euboea, the second-largest island in Greece, is located in the Aegean, despite being administered as part of Central Greece. Nine out of twelve of the Administrative regions of Greece border the sea, along with the Turkish provinces of Edirne, Çanakkale, Balıkesir, Izmir, Aydın and Muğla to the east of the sea. Various Turkish islands in the sea are Imbros, Tenedos, Cunda Island, and the Foça Islands.
+অলিম্পিয়াস এপাইরাসের রাজা প্রথম নিওপ্তলেমাসের কন্যা ও প্রথম আলেকজান্ডারের ভগিনী ছিলেন। প্লুতার্ক তার এথিকা নামক গ্রন্থে উল্লেখ করেছেন যে, অলিম্পিয়াসের আসল নাম ছিল পলিক্সেনা এবং দ্বিতীয় ফিলিপের সঙ্গে বিবাহের পূর্বে তিনি নিজের নাম পরিবর্তন করে মার্তালে রাখেন। | Olympias( c. 375–316 BC) was the daughter of king Neoptolemus I of Epirus, the sister of Alexander I of Epirus, the fourth wife of Philip II, the king of the ancient Greek kingdom of Macedonia and the mother of Alexander the Great. According to the 1st century AD biographer, Plutarch, she was a devout member of the orgiastic snake- worshiping cult of Dionysus, and he suggests that she slept with snakes in her bed.
 
-### test_query75 · negative_test_query75_00007 · PARTIAL
+### test_query444 · negative_test_query444_00003 · PARTIAL
 
-Windows 186243 / 461372 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5007 passage 2
+Windows 190642 / 1526018 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 9801 passage 5
 
-Same island grouping names with different scope
+Philip&#x27;s polygamy and Eurydice marriage fractured family
 
 Evaluation | Training
 ---|---
-এজিয়ান দ্বীপপুঞ্জগুলি প্রচলিতভাবে বিভিন্ন গ্রুপে বিভক্ত: আরগো-সারোনিক, সাইক্ল্যাডিক, স্পোরাদিস, ডোডেকানিজ, পূর্ব এজিয়ান দ্বীপপুঞ্জ (সামোস, চিয়স, লেসবোস ইত্যাদি) এবং আরও কয়েকটি যেমন such ক্রিট এবং সামোথ্রেস যা হয় এত বড় যে তারা নিজেরাই দাঁড়াতে পারে বা অন্যের থেকে খুব দূরে একটি সহজে সংজ্ঞায়িত গোষ্ঠীতে অন্তর্ভুক্ত হয়। | brown bear, the lynx, the roe deer and the wild goat. Islands Greece features a vast number of islands, between 1,200 and 6,000, depending on the definition, 227 of which are inhabited. Crete is the largest and most populous island; Euboea, separated from the mainland by the 60m-wide Euripus Strait, is the second largest, followed by Lesbos and Rhodes. The Greek islands are traditionally grouped into the following clusters: The Argo-Saronic Islands in the Saronic gulf near Athens, the Cyclades, a large but dense collection occupying the central part of the Aegean Sea, the North Aegean islands, a loose grouping off the west coast of Turkey, the Dodecanese, another loose collection in the southeast between Crete and Turkey, the Sporades, a small tight group off the coast of northeast Euboea, and the Ionian Islands, located to the west of the mainland in the Ionian Sea. Climate The climate of Greece is primarily Mediterranean, featuring mild, wet winters and hot, dry summers. This climate occurs at all coastal locations, including Athens, the Cyclades, the Dodecanese, Crete,
+ফিলিপের বহুগামিতা ও অলিম্পিয়াসের সন্দেহপ্রবণতার কারণে তাদের বৈবাহিক জীবন সুখকর ছিল না। এই সম্পর্ক আরো জটিল হয় যখন, ফিলিপ তার সেনাপতি আত্তালোসের ভ্রাতুষ্পুত্রী ক্লিওপাত্রা ইউরিদিকেকে বিবাহ করেন।ক্লিওপাত্রার যে কোন সন্তান পিতা-মাতা উভয় দিক থেকেই ম্যাসিডোনিয় হওয়ায় এই বিবাহের ফলে সিংহাসনের উত্তরাধিকারী হিসেবে আলেকজান্ডারের অবস্থান কিছুটা অসুরক্ষিত হয়ে পড়ে, কারণ আলেকজান্ডার পিতার দিক থেকে | Alexander greatly admires his father and his military achievements. He is also very close to his sister, Cleopatra, and to his mother. However, when Philip marries Eurydice Alexander grows harsher towards his father but much closer to his mother, jealous and unhappy about the polygamy of Philip. Things go out of hand during the banquet of the wedding, when Alexander, after Attalus offends his mother Olympias, insults Attalus and his father and is obliged to leave the palace, taking refuge to his uncle&#x27;s palace.
 
-### test_query750 · negative_test_query750_00002 · PARTIAL
+### test_query444 · negative_test_query444_00003 · PARTIAL
 
-Windows 194353 / 1175019 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 8805 passage 3
+Windows 190643 / 407749 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2301 passage 14
 
-IPv6 fragmentation responsibility shifts from routers to source
+Attalus toasts heir, Alexander throws cup, Philip intervenes
 
 Evaluation | Training
 ---|---
-আরও ঠিকানা দেওয়ার পাশাপাশি, আইপিভি ৬ আইপিভি ৪-তে উপস্থিত না হয়ে এমন বৈশিষ্ট্যগুলি প্রয়োগ করে যা নেটওয়ার্ক সংযোগ প্রদানকারী সরবরাহকারীগুলিকে পরিবর্তন করার সময় এটি ঠিকানা কনফিগারেশন, নেটওয়ার্ক রাউটারের ঘোষণার দিকগুলি সহজতর করে। এটি পয়েন্টগুলি বিভাজনের জন্য শেষ পয়েন্টগুলিতে দায়বদ্ধ করে রাউটারগুলিতে প্যাকেটগুলির প্রক্রিয়াজাতকরণকে সহজতর করে।আইপিভি ৬ সাবনেট আকারটি কোনও ঠিকানার হোস্ট শনাক্তকারী | In contrast to IPv4, routers do not fragment IPv6 packets larger than the maximum transmission unit (MTU), it is the sole responsibility of the originating node. A minimum MTU of 1,280 octets is mandated by IPv6, but hosts are &quot;strongly recommended&quot; to use Path MTU Discovery to take advantage of MTUs greater than the minimum.
+অবস্থান কিছুটা অসুরক্ষিত হয়ে পড়ে, কারণ আলেকজান্ডার পিতার দিক থেকে ম্যাসিডোনিয় হলেও মাতার দিক থেকে এপাইরাসীয় ছিলেন। বিবাহের সময় মদ্যপ অবস্থায় আত্তালোস ফিলিপ ও ক্লিওপাত্রা ইউরিদিকের মিলনের ফলে একজন বৈধ উত্তরাধিকারীর কথা উল্লেখ করলে দৃশ্যতঃ ক্ষুব্ধ আলেকজান্ডার তার মাথায় পানপাত্র ছুঁড়ে মারেন, কিন্তু মদ্যপ ফিলিপ আত্তালোসের পক্ষ গ্রহণ করলে আলেকজান্ডার দোদোনা শহরে তার মাতুল প্রথম আলেকজান্ডারের নিকট | father’s victories, expecting that he would be a part of them. There was a source of disaffection, however. Plutarch reports that Alexander and his mother bitterly reproached him for his numerous affairs among the women of his court. Alexander was at the wedding banquet when Attalus, Cleopatra&#x27;s uncle, made a remark that seemed inappropriate to him. He asked the Macedonians to pray for an &quot;heir to the kingship&quot; (diadochon tes basileias). Rising to his feet Alexander shouted, using the royal &quot;we,&quot; &quot;Do we seem like bastards (nothoi) to you, evil-minded man?&quot; and threw a cup at him. The inebriated Philip, rising to his feet, drawing his sword, presumably to defend his wife&#x27;s uncle, promptly fell. Making a comment that the man who was preparing to cross from Europe to Asia could not cross from one couch to another, Alexander departed, to escort his mother to her native Epirus and to wait himself in Illyria. Not long after, prompted by Demaratus the Corinthian to mend the dissension in his house, Philip sent Demaratus to bring Alexander home. The expectation by virtue of which
 
-### test_query750 · negative_test_query750_00007 · PARTIAL
+### test_query444 · negative_test_query444_00003 · PARTIAL
 
-Windows 194362 / 1391112 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 32685 passage 0
+Windows 190643 / 1526018 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 9801 passage 5
 
-IPv6 security risks arise from protocols and flawed implementations
+Attalus offends Alexander at wedding, Alexander leaves
 
 Evaluation | Training
 ---|---
-আইপিভি৬ ব্যবহার থেকে বেশ কয়েকটি সুরক্ষা রয়েছে। এর মধ্যে কিছু আইপিভি প্রোটোকলের সাথে নিজেরাই সম্পর্কিত হতে পারে, আবার কিছুগুলি বাস্তবায়নের ত্রুটির সাথে সম্পর্কিত হতে পারে। | Download our in-depth report: The Ultimate Guide to IT Security Vendors Changing from IPv4 to IPv6 means messing with the veins and arteries of the Internet itself. When bridging and transitioning between IPv4 and IPv6, youre not just considering the specific set of security issues associated with either one youre considering the security aspects of both. This greatly increases the potential for attacks many of which will be the result of poor, flaw-ridden implementations or misconfigured systems. Theres a lot to consider (too much to mention in one sitting) but here are several things that will ring a bell for those familiar with IPv4: Poor implementation and misconfiguration - When things go wrong, its almost always at the implementation level. Even though many elements of IPv6 will be familiar from IPv4, were going to be treading on an immense amount of new territory, and this lack of experience could do us in, if we dont make strides in education; this is especially crucial for those who will be involved in the configuration
+অবস্থান কিছুটা অসুরক্ষিত হয়ে পড়ে, কারণ আলেকজান্ডার পিতার দিক থেকে ম্যাসিডোনিয় হলেও মাতার দিক থেকে এপাইরাসীয় ছিলেন। বিবাহের সময় মদ্যপ অবস্থায় আত্তালোস ফিলিপ ও ক্লিওপাত্রা ইউরিদিকের মিলনের ফলে একজন বৈধ উত্তরাধিকারীর কথা উল্লেখ করলে দৃশ্যতঃ ক্ষুব্ধ আলেকজান্ডার তার মাথায় পানপাত্র ছুঁড়ে মারেন, কিন্তু মদ্যপ ফিলিপ আত্তালোসের পক্ষ গ্রহণ করলে আলেকজান্ডার দোদোনা শহরে তার মাতুল প্রথম আলেকজান্ডারের নিকট | Alexander greatly admires his father and his military achievements. He is also very close to his sister, Cleopatra, and to his mother. However, when Philip marries Eurydice Alexander grows harsher towards his father but much closer to his mother, jealous and unhappy about the polygamy of Philip. Things go out of hand during the banquet of the wedding, when Alexander, after Attalus offends his mother Olympias, insults Attalus and his father and is obliged to leave the palace, taking refuge to his uncle&#x27;s palace.
 
-### test_query752 · negative_test_query752_00003 · PARTIAL
+### test_query444 · negative_test_query444_00004 · PARTIAL
 
-Windows 194385 / 972684 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 2807 passage 8
+Windows 190645 / 1526017 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 9801 passage 4
 
-Organic unity and mutual dependence shared; metaphysics differs
+Eurydice&#x27;s children killed, Eurydice commits suicide after accession
 
 Evaluation | Training
 ---|---
-কিছুই সংযুক্ত, জীব একে অপরকে প্রভাবিত করে, জৈব প্রাণী অজৈব প্রকৃতিকে প্রভাবিত করে, অজৈব প্রকৃতি জৈব প্রাণীকে প্রভাবিত করে, একটি হল অন্যটির &quot;মধু&quot; (ফলাফল, খাদ্য) প্রত্যেকের এবং সবকিছু একে অপরকে পরস্পর নির্ভরশীল, পুষ্টিকর এবং লালন-পালন করে, কারণ এটি এক ব্রহ্ম থেকে এসেছে, কারণ এটি সমস্ত এক ব্রহ্ম, কারণ সমস্ত অস্তিত্বই আনন্দময় একতা। এই তত্ত্বটি বিভিন্ন প্রারম্ভিক এবং মধ্যবর্তী উপনিষদে প্রদর্শিত হয় এবং ইমানুয়েল | To understand this fact, we turn to the Theosophical explanation of the structure of life, which shows that the entire Universal economy is built or arranged as an organic unity, each part being not only an essential adjunct to every other part, but also an essential component of the whole. This law runs throughout all existence whether on the lowly scale of the atomic, physical structure of things, or on the higher phases of nature which we call consciousness and intelligence. Even in the structure and workings of the living human body, as Aesop so aptly discerned, this principle shows itself with striking clearness. Every tiny atom in the fabric of the body has its part to play in the well-being of the organ which contains it. Every organ likewise has its particular essential part to play in promoting the harmonious functioning of the body as a whole. Thus every lower part, by the very nature of things, serves all that is greater than itself. The greater reciprocates by being the link which holds each lower part in harmonious association with its neighbours. Health is nothing more
+ফিলিপের মৃত্যুর পর অলিম্পিয়াস আলেকজান্ডারের শাসনকে কন্টকমুক্ত করতে ক্লিওপাত্রা ইউরিদিকের দুই সন্তান ইউরোপা ও কারানোসকে হত্যা করান, যার ফলে ক্লিওপাত্রা ইউরিদিকে আত্মহত্যা করতে বাধ্য হন। আলেকজান্ডারের সামরিক অভিযানের সময় অলিম্পিয়াস ম্যাসিডনে রাজনৈতিকভাবে গুরত্বপূর্ণ হয়ে ওঠেন এবং রাজপ্রতিনিধি আন্তিপাত্রোসকে বিবিধ সমস্যার সম্মুখীন করেন। ৩৩০ খ্রিস্টপূর্বাব্দে তিনি এপাইরাসের নতুন রাজা প্রথম | Thanks to the help of Eumenes, the court secretary, he reconciled with his father and returned to the Royal Palace just in time for Cleopatra&#x27;s marriage. However, Philip is murdered during the ceremony, which causes great sorrow to the young prince. The sorrow is then replaced by anger towards the murderer and the desire to catch the responsible. He then decidedly steps up to the throne. However, many people are not convinced by the new King Alexander, mostly due to his young age and lack of experience. Shortly after Alexander becomes king, Eurydice&#x27;s children and Attalus are killed, and Eurydice herself takes her own life shortly after due to the unbearable sorrow. Alexander immediately decided to undertake a campaign in Greece and Asia to affirm Macedonia&#x27;s position amongst the Pan-Hellenic League and expand its frontiers, just like his father wished to do when alive. His expedition first leads them to Thessaly, and his army, now featuring many of his boyhood friends but still a few veterans from Philip&#x27;s army, records the first of a long sequence of victories.
 
-### test_query752 · negative_test_query752_00005 · PARTIAL
+### test_query444 · negative_test_query444_00007 · PARTIAL
 
-Windows 194391 / 1476611 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 3087 passage 12
+Windows 190651 / 407748 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2301 passage 13
 
-Vedic sage Gargi debates Yajnavalkya on atman
+Olympias kills royal couple, Cassander subsequently captures her
 
 Evaluation | Training
 ---|---
-যেখানে হতাশা ও দুঃখ থেকে মুক্তি রয়েছে। বৃহদারণ্যক উপনিষদের তৃতীয় অধ্যায়ের ষষ্ঠ ও অষ্টম শ্লোকে রয়েছে গার্গী বাচক্নবী — নারী বৈদিক ঋষি ও যাজ্ঞবল্কের মধ্যে মহাবিশ্বের প্রকৃতির সংলাপ। সপ্তম শ্লোক আলোচনা করে যে কীভাবে ও কেন আত্মা আন্তঃসংযোগ করে এবং সমস্ত জৈব প্রাণী, সমস্ত অজৈব প্রকৃতি, সমস্ত মহাবিশ্বের মাধ্যমে একতা রাখে। | Gargi Vachaknavi (Sans: गार्गी वाचक्नवी (Devanagari); Gargi Vacaknavi (HK)), was an ancient Indian sage and philosopher. In Vedic literature, she is honored as a great natural philosopher, renowned expounder of the Vedas, and known as Brahmavadini, a person with knowledge of Brahma Vidya. In the Sixth and the eighth Brahmana of Brihadaranyaka Upanishad, her name is prominent as she participates in the brahmayajna, a philosophic debate organized by King Janaka of Videha and she challenges the sage Yajnavalkya with perplexing questions on the issue of atman (soul). She is also said to have written many hymns in the Rigveda. She remained a celibate all her life and was held in veneration by the conventional Hindus.
+যুদ্ধে জয়লাভের পর ৩১৭ খ্রিস্টপূর্বাব্দের অক্টোবর মাসে অলিম্পিয়াস তৃতীয় ফিলিপ ও তার পত্নী ইউরিদিকেকে বন্দী ও হত্যা করান। এছাড়া তার দ্বারা কাসান্দ্রোসের ভাই ও শতাধিক সমর্থকও খুন হন। কাসান্দ্রোস পিদনা শহরটি অবরোধ করে অলিম্পিয়াসকে হত্যা না করার শর্তে আত্মসমর্পণে বাধ্য করেন। অলিম্পিয়াসের বন্দীত্বের পর কাসান্দ্রোস তাকে মৃত্যুদণ্ড দেওয়ার সিদ্ধান্ত নেন, কিন্তু সৈনিকেরা মহান আলেকজান্ডারের মাতাকে হত্যা | by an army commanded by King Philip Arrhidaeus and his wife Eurydice, which immediately defected, leaving the king and Eurydice to Olympias&#x27;s not so tender mercies, and they were killed (317 BC). Soon after, though, the tide turned, and Cassander was victorious, capturing and killing Olympias, and attaining control of Macedon, the boy king, and his mother. Wars of
 
-### test_query752 · negative_test_query752_00005 · PARTIAL
+### test_query446 · negative_test_query446_00000 · PARTIAL
 
-Windows 194391 / 399436 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 1969 passage 14
+Windows 190663 / 426205 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 795 passage 7
 
-Gargi questions Yajnavalkya in sixth and eighth Brahmanas
+Caesar&#x27;s 46 BCE reform, 45 start, Gregorian replacement
 
 Evaluation | Training
 ---|---
-যেখানে হতাশা ও দুঃখ থেকে মুক্তি রয়েছে। বৃহদারণ্যক উপনিষদের তৃতীয় অধ্যায়ের ষষ্ঠ ও অষ্টম শ্লোকে রয়েছে গার্গী বাচক্নবী — নারী বৈদিক ঋষি ও যাজ্ঞবল্কের মধ্যে মহাবিশ্বের প্রকৃতির সংলাপ। সপ্তম শ্লোক আলোচনা করে যে কীভাবে ও কেন আত্মা আন্তঃসংযোগ করে এবং সমস্ত জৈব প্রাণী, সমস্ত অজৈব প্রকৃতি, সমস্ত মহাবিশ্বের মাধ্যমে একতা রাখে। | Gargi Vachaknavi (born about c. 700 BCE) was an ancient Indian philosopher. In Vedic Literature, she is honored as a great natural philosopher, renowned expounder of the Vedas, and known as Brahmavadini, a person with knowledge of Brahma Vidya. In the Sixth and the eighth Brahmana of Brihadaranyaka Upanishad, her name is prominent as she participates in the &quot;brahmayajna&quot;, a philosophic debate organized by King Janaka of Videha and challenges the sage Yajnavalkya with perplexing questions on the issue of &quot;atman&quot; (soul). She is also said to have written many hymns in the Rigveda. She remained a celibate all her life and was held in veneration by the conventional Hindus.
+জুলিয়ান বর্ষপঞ্জী খৃষ্টপূর্ব ৪৬ খ্রিষ্টাব্দে জুলিয়াস সিজার কর্তৃক প্রবর্তিত একটি ঐতিহ্যবাহী ক্যালেন্ডার। এটি রোমান বর্ষপঞ্জীর ভিত্তি করে প্রবর্তন করা হয়। এ বর্ষপঞ্জি খৃষ্টপূর্ব ৪৫ খ্রিষ্টাব্দে মিশরের রোমান বিজয়ের পর থেকে কার্যকর করা হয়। এটি রোমান সাম্রাজ্য, অধিকাংশ ইউরোপের একটি উদিয়মান ক্যালেন্ডার ছিল। এটি ধীরে ধীরে উন্নতিসাধনের মাধ্যমে ১৫৮২ সালে পোপ গ্রেগরি ১৩ কর্তৃক গ্রেগরীয় বর্ষপঞ্জী রুপে | The Julian calendar, proposed by Julius Caesar in 46 BC (708 AUC), was a reform of the Roman calendar. It took effect on 1 January 45 BC (AUC 709), by edict. It was the predominant calendar in the Roman world, most of Europe, and in European settlements in the Americas and elsewhere, until it was refined and gradually replaced by the Gregorian calendar, promulgated in 1582 by Pope Gregory XIII. The Julian calendar gains against the mean tropical year at the rate of one day in 128 years. For the Gregorian the figure is one day in 3,030 years. The difference in the average length of the year between Julian (365.25 days) and Gregorian (365.2425 days) is 0.002%.
 
-### test_query753 · negative_test_query753_00000 · PARTIAL
+### test_query446 · negative_test_query446_00000 · PARTIAL
 
-Windows 194396 / 577932 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15370 passage 7
+Windows 190664 / 809445 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 800 passage 11
 
-Uninvited Shiva and outraged Sati at Daksha&#x27;s sacrifice
+Gregorian calendar was a Julian refinement in 1582
 
 Evaluation | Training
 ---|---
-শাক্ত মহা-ভাগবত পুরাণের একটি গল্পে, যা সমস্ত মহাবিদ্যার সৃষ্টির বর্ণনা করে, দক্ষের কন্যা এবং দেবতা শিবের স্ত্রী সতী অপমানিত বোধ করেন যে তিনি এবং শিবকে দক্ষযজ্ঞে আমন্ত্রণ জানানো হয়নি (&quot;অগ্নি আহূতি&quot;) এবং শিবের প্রতিবাদ সত্ত্বেও সেখানে যাওয়ার জন্য জোর দেয়। শিবকে বোঝানোর ব্যর্থ প্রচেষ্টার পর, ক্রুদ্ধ সতী মাতঙ্গী সহ মহাবিদ্যায় রূপান্তরিত হয়। তখন মহাবিদ্যা দশটি মূল দিক থেকে শিবকে ঘিরে ফেলে; উত্তর-পশ্চিমে | , the Dawn (Usas). The Creator, terribly frightened, made Rudra Lord of Animals (Pasupati) for sparing his life. A key theme that first appears in later Vedic literature is the god&#x27;s rather ambiguous relation to the sacrificial oblations and offerings. Originally Rudra-Shiva seems to have been at least partly excluded from orthodox Vedic sacrifices and thus has to demand his share of the offerings, sometimes described as the share that is &#x27;left-over&#x27; (ucchista). In the classical mythology of Hinduism, this theme is incorporated into Shiva&#x27;s conflict with his first father-in-law, the Brahmin named Daksha, who did not invite Shiva to a sacrifice organized by him and an enraged Sati(Daksha&#x27;s daughter) goes to reproach her father for the same. However Daksha insults Shiva and Sati enraged by this says that she, being born of a being as lowly as Daksha does not deserve to be Shiva&#x27;s consort and immolates herself. Shiva, furious in the loss of his love, beheads Daksha and then replaces it with that of a goat, the sacrificial animal. Many of the main episodes in the Shiva myth cycle
+ের মাধ্যমে ১৫৮২ সালে পোপ গ্রেগরি ১৩ কর্তৃক গ্রেগরীয় বর্ষপঞ্জী রুপে প্রবর্তন করা হয়। | The Gregorian calendar was introduced as a refinement of the Julian calendar in 1582, and is today in worldwide use as the de facto calendar for secular purposes.
 
-### test_query753 · negative_test_query753_00000 · PARTIAL
+### test_query446 · negative_test_query446_00000 · PARTIAL
 
-Windows 194396 / 745708 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6868 passage 9
+Windows 190663 / 1286026 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 4271 passage 15
 
-Sati is Daksha&#x27;s daughter and Shiva&#x27;s consort
+Caesar&#x27;s 46 BCE calendar dominated Roman world
 
 Evaluation | Training
 ---|---
-শাক্ত মহা-ভাগবত পুরাণের একটি গল্পে, যা সমস্ত মহাবিদ্যার সৃষ্টির বর্ণনা করে, দক্ষের কন্যা এবং দেবতা শিবের স্ত্রী সতী অপমানিত বোধ করেন যে তিনি এবং শিবকে দক্ষযজ্ঞে আমন্ত্রণ জানানো হয়নি (&quot;অগ্নি আহূতি&quot;) এবং শিবের প্রতিবাদ সত্ত্বেও সেখানে যাওয়ার জন্য জোর দেয়। শিবকে বোঝানোর ব্যর্থ প্রচেষ্টার পর, ক্রুদ্ধ সতী মাতঙ্গী সহ মহাবিদ্যায় রূপান্তরিত হয়। তখন মহাবিদ্যা দশটি মূল দিক থেকে শিবকে ঘিরে ফেলে; উত্তর-পশ্চিমে | Satī (ˈsʌti: ) (Sanskrit: सती ), is also known as Dākṣāyaṇī (Sanskrit: दाक्षायणी, lit. &quot;daughter of Daksha&quot;). In the Tamil tradition, Sati is called Tamil: தாட்சாயிணி &quot;Tāṭcāyiṇi&quot;, and in Telugu tradition she is known as Perantalu. Sati is the goddess of marital felicity and longevity in Hinduism. An aspect of Adi Parashakti, Dakshayani is the first consort of Shiva, the second being Parvati who is the reincarnation of Sati.
+জুলিয়ান বর্ষপঞ্জী খৃষ্টপূর্ব ৪৬ খ্রিষ্টাব্দে জুলিয়াস সিজার কর্তৃক প্রবর্তিত একটি ঐতিহ্যবাহী ক্যালেন্ডার। এটি রোমান বর্ষপঞ্জীর ভিত্তি করে প্রবর্তন করা হয়। এ বর্ষপঞ্জি খৃষ্টপূর্ব ৪৫ খ্রিষ্টাব্দে মিশরের রোমান বিজয়ের পর থেকে কার্যকর করা হয়। এটি রোমান সাম্রাজ্য, অধিকাংশ ইউরোপের একটি উদিয়মান ক্যালেন্ডার ছিল। এটি ধীরে ধীরে উন্নতিসাধনের মাধ্যমে ১৫৮২ সালে পোপ গ্রেগরি ১৩ কর্তৃক গ্রেগরীয় বর্ষপঞ্জী রুপে | The Julian calendar, proposed by Julius Caesar in 46 BC, was a reform of the Roman calendar. It took effect on , by edict. The calendar became the predominant calendar in the Roman Empire and subsequently, most of the Western world for more than 1,600 years. The Roman calendar began the year on 1 January, and this remained the start of the year after the Julian reform. However, even after local calendars were aligned to the Julian calendar, they started the new year on different dates. The Alexandrian calendar in Egypt started on 29 August (30 August after an Alexandrian leap year). Several local provincial calendars were aligned to start on the birthday of the Emperor Augustus, 23 September. The indiction caused the Byzantine year, which used the Julian calendar, to begin on 1 September; this date is still used in the Eastern Orthodox Church for the beginning of the liturgical year.
 
-### test_query755 · negative_test_query755_00000 · PARTIAL
+### test_query446 · negative_test_query446_00000 · PARTIAL
 
-Windows 194431 / 536010 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12563 passage 1
+Windows 190664 / 1005292 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4780 passage 7
 
-Area and density ranks, principal cities and capital
+Gregory&#x27;s 1582 decree modified Julian calendar
 
 Evaluation | Training
 ---|---
-পেনসিলভেনিয়া আয়তন অনুসারে ৩৩তম বৃহৎ রাজ্য এবং মার্কিন যুক্তরাষ্ট্রের ২০১০ সালের আদমশুমারির হিসাব অনুসারে ৫ম বৃহৎ জনবহুল রাজ্য। এটি ৫০ টি রাজ্যের মধ্যে ৯ম সর্বাধিক ঘনবসতিপূর্ণ রাজ্য। পেনসিলভেনিয়ার দুটি সর্বাধিক জনবহুল শহর হল ফিলাডেলফিয়া (১৫,৮০,৮৬৩) ও পিটসবার্গ (৩,০২,৪০৭)। হ্যারিসবুর্গ হল রাজ্যের রাজধানী ও ১৩তম বৃহৎ শহর। পেনসিলভেনিয়া ইরি হ্রদ ও ডেলাওয়্যার নদীর বরাবর ১৪০ মাইল (২২৫ কিলোমিটার) বা উপকূলরেখা | Pennsylvania (Pennsylvania German: Pennsilfaani), officially the Commonwealth of Pennsylvania, is a state located in the northern and Mid-Atlantic regions of the United States. The Appalachian Mountains run through its middle. The commonwealth borders Delaware to the southeast, Maryland to the south, West Virginia to the southwest, Ohio to the west, Lake Erie and the Canadian province of Ontario to the northwest, New York to the north, and New Jersey to the east. Pennsylvania is the 33rd largest, the 6th most populous, and the 9th most densely populated of the 50 United States. The state&#x27;s five most populous cities are Philadelphia (1,560,297), Pittsburgh (305,801), Allentown (118,577), Erie (100,671), and Reading (89,893). The state capital is Harrisburg. Pennsylvania has 51 mi of coastline along Lake Erie and 57 mi of shoreline along the Delaware Estuary. The state is one of the 13 original founding states of the United States; it came into being in 1681 as a result of a royal land grant to William Penn, the son of the state&#x27;s namesake
+ের মাধ্যমে ১৫৮২ সালে পোপ গ্রেগরি ১৩ কর্তৃক গ্রেগরীয় বর্ষপঞ্জী রুপে প্রবর্তন করা হয়। | The Gregorian calendar is the calendar used in most parts of the world. It went into effect in October 1582 following the papal bull issued by Pope Gregory XIII, which introduced it as a modification of, and replacement for, the Julian calendar. The principal change was to space leap years differently so as to make the average calendar year 365.2425 days long, more closely approximating the 365.2422-day &#x27;tropical&#x27; or &#x27;solar&#x27; year that is determined by the Earth&#x27;s revolution around the Sun.
 
-### test_query755 · negative_test_query755_00001 · PARTIAL
+### test_query446 · negative_test_query446_00000 · PARTIAL
 
-Windows 194433 / 1480873 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 3637 passage 5
+Windows 190663 / 809445 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 800 passage 11
 
-William Penn received royal land grant in 1681
+Gregorian calendar refined Julian system in 1582
 
 Evaluation | Training
 ---|---
-রাজ্যটি মার্কিন যুক্তরাষ্ট্রের ১৩ টি মূল প্রতিষ্ঠাতা রাজ্যের মধ্যে একটি; এটি রাজ্যের নামসত্তার পুত্র উইলিয়াম পেনকে একটি রাজকীয় জমি অনুদানের ফলে ১৬৮১ সালে প্রতিষ্ঠিত হয়। পেনসিলভেনিয়ার কিছু অংশ (ডেলাওয়্যার নদীর তীরে) বর্তমান ডেলাওয়্যার রাজ্যের সাথে একত্রে নিউ সুইডেনের কলোনি হিসাবে সংগঠিত হয়েছিল। এটি মার্কিন যুক্তরাষ্ট্রের সংবিধানকে অনুমোদনকারী দ্বিতীয় রাষ্ট্র, অনুমোদনটি ১৭৮৭ সালের ১২ ডিসেম্বর | The Province of Pennsylvania, also known as the Pennsylvania Colony, was a British North American colony founded by William Penn, who received the land through a grant from Charles II of England in 1681. The name Pennsylvania was derived from &quot;Penn&#x27;s Woods&quot;, referring to William&#x27;s father Admiral Sir William Penn.
+জুলিয়ান বর্ষপঞ্জী খৃষ্টপূর্ব ৪৬ খ্রিষ্টাব্দে জুলিয়াস সিজার কর্তৃক প্রবর্তিত একটি ঐতিহ্যবাহী ক্যালেন্ডার। এটি রোমান বর্ষপঞ্জীর ভিত্তি করে প্রবর্তন করা হয়। এ বর্ষপঞ্জি খৃষ্টপূর্ব ৪৫ খ্রিষ্টাব্দে মিশরের রোমান বিজয়ের পর থেকে কার্যকর করা হয়। এটি রোমান সাম্রাজ্য, অধিকাংশ ইউরোপের একটি উদিয়মান ক্যালেন্ডার ছিল। এটি ধীরে ধীরে উন্নতিসাধনের মাধ্যমে ১৫৮২ সালে পোপ গ্রেগরি ১৩ কর্তৃক গ্রেগরীয় বর্ষপঞ্জী রুপে | The Gregorian calendar was introduced as a refinement of the Julian calendar in 1582, and is today in worldwide use as the de facto calendar for secular purposes.
 
-### test_query755 · negative_test_query755_00001 · PARTIAL
+### test_query446 · negative_test_query446_00000 · PARTIAL
 
-Windows 194434 / 536015 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12563 passage 4
+Windows 190664 / 423907 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 188 passage 5
 
-Ratification, Independence Hall, Gettysburg and Valley Forge
+Pope Gregory XIII introduced Gregorian calendar in 1582
 
 Evaluation | Training
 ---|---
-নকে অনুমোদনকারী দ্বিতীয় রাষ্ট্র, অনুমোদনটি ১৭৮৭ সালের ১২ ডিসেম্বর প্রদান করা হয়। রাজ্যের বৃহত্তম শহর ফিলাডেলফিয়ায় অবস্থিত ইন্ডিপেন্ডেন্স হলে মার্কিন যুক্তরাষ্ট্রের স্বাধীনতা ও মার্কিন যুক্তরাষ্ট্রের সংবিধানের খসড়া তৈরি করা হয়। আমেরিকান গৃহযুদ্ধের সময়, গেটিসবার্গে‌র যুদ্ধ রাজ্যের দক্ষিণ-মধ্য অঞ্চলে লড়াই হয়েছিল। ১৭৭৭–৭৮ সালের তীব্র শীতের সময় ফিলাডেলফিয়ার নিকটবর্তী ভ্যালি ফোর্জ ছিল জেনারেল | line along the Delaware Estuary. The state is one of the 13 original founding states of the United States; it came into being in 1681 as a result of a royal land grant to William Penn, the son of the state&#x27;s namesake. Part of Pennsylvania (along the Delaware River), together with the present State of Delaware, had earlier been organized as the Colony of New Sweden. It was the second state to ratify the United States Constitution, on December 12, 1787. Independence Hall, where the United States Declaration of Independence and United States Constitution were drafted, is located in the state&#x27;s largest city of Philadelphia. During the American Civil War, the Battle of Gettysburg, which turned the tide of the war, was fought in the south central region of the state. Valley Forge near Philadelphia was General Washington&#x27;s headquarters during the bitter winter of 1777-78. Geography Pennsylvania is 170 mi north to south and 283 mi east to west. Of a total 46055 sqmi, 44817 sqmi are land, 490 sqmi are inland waters, and 749 sqmi are waters in Lake
+ের মাধ্যমে ১৫৮২ সালে পোপ গ্রেগরি ১৩ কর্তৃক গ্রেগরীয় বর্ষপঞ্জী রুপে প্রবর্তন করা হয়। | The Gregorian calendar is the most widely used civil calendar in the world. It is named after Pope Gregory XIII, who introduced it in October 1582. The calendar spaces leap years to make the average year 365.2425 days long, approximating the 365.2422 day tropical year that is determined by the Earth&#x27;s revolution around the Sun. The rule for leap years is as follows:
 
-### test_query755 · negative_test_query755_00001 · PARTIAL
+### test_query446 · negative_test_query446_00000 · PARTIAL
 
-Windows 194433 / 536015 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12563 passage 4
+Windows 190663 / 426204 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 795 passage 6
 
-Penn grant, New Sweden and 1787 constitutional ratification
+Gregory XIII introduced Gregorian calendar in 1582
 
 Evaluation | Training
 ---|---
-রাজ্যটি মার্কিন যুক্তরাষ্ট্রের ১৩ টি মূল প্রতিষ্ঠাতা রাজ্যের মধ্যে একটি; এটি রাজ্যের নামসত্তার পুত্র উইলিয়াম পেনকে একটি রাজকীয় জমি অনুদানের ফলে ১৬৮১ সালে প্রতিষ্ঠিত হয়। পেনসিলভেনিয়ার কিছু অংশ (ডেলাওয়্যার নদীর তীরে) বর্তমান ডেলাওয়্যার রাজ্যের সাথে একত্রে নিউ সুইডেনের কলোনি হিসাবে সংগঠিত হয়েছিল। এটি মার্কিন যুক্তরাষ্ট্রের সংবিধানকে অনুমোদনকারী দ্বিতীয় রাষ্ট্র, অনুমোদনটি ১৭৮৭ সালের ১২ ডিসেম্বর | line along the Delaware Estuary. The state is one of the 13 original founding states of the United States; it came into being in 1681 as a result of a royal land grant to William Penn, the son of the state&#x27;s namesake. Part of Pennsylvania (along the Delaware River), together with the present State of Delaware, had earlier been organized as the Colony of New Sweden. It was the second state to ratify the United States Constitution, on December 12, 1787. Independence Hall, where the United States Declaration of Independence and United States Constitution were drafted, is located in the state&#x27;s largest city of Philadelphia. During the American Civil War, the Battle of Gettysburg, which turned the tide of the war, was fought in the south central region of the state. Valley Forge near Philadelphia was General Washington&#x27;s headquarters during the bitter winter of 1777-78. Geography Pennsylvania is 170 mi north to south and 283 mi east to west. Of a total 46055 sqmi, 44817 sqmi are land, 490 sqmi are inland waters, and 749 sqmi are waters in Lake
+জুলিয়ান বর্ষপঞ্জী খৃষ্টপূর্ব ৪৬ খ্রিষ্টাব্দে জুলিয়াস সিজার কর্তৃক প্রবর্তিত একটি ঐতিহ্যবাহী ক্যালেন্ডার। এটি রোমান বর্ষপঞ্জীর ভিত্তি করে প্রবর্তন করা হয়। এ বর্ষপঞ্জি খৃষ্টপূর্ব ৪৫ খ্রিষ্টাব্দে মিশরের রোমান বিজয়ের পর থেকে কার্যকর করা হয়। এটি রোমান সাম্রাজ্য, অধিকাংশ ইউরোপের একটি উদিয়মান ক্যালেন্ডার ছিল। এটি ধীরে ধীরে উন্নতিসাধনের মাধ্যমে ১৫৮২ সালে পোপ গ্রেগরি ১৩ কর্তৃক গ্রেগরীয় বর্ষপঞ্জী রুপে | The Gregorian calendar is internationally the most widely used civil calendar. It is named after Pope Gregory XIII, who introduced it in October 1582.
 
-### test_query755 · negative_test_query755_00001 · DIFFERENT
+### test_query446 · negative_test_query446_00001 · PARTIAL
 
-Windows 194433 / 536010 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12563 passage 1
+Windows 190665 / 426209 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 795 passage 15
 
-Founding state and Penn grant amid geography
+Julian year 365.25 days with quadrennial February leap
 
 Evaluation | Training
 ---|---
-রাজ্যটি মার্কিন যুক্তরাষ্ট্রের ১৩ টি মূল প্রতিষ্ঠাতা রাজ্যের মধ্যে একটি; এটি রাজ্যের নামসত্তার পুত্র উইলিয়াম পেনকে একটি রাজকীয় জমি অনুদানের ফলে ১৬৮১ সালে প্রতিষ্ঠিত হয়। পেনসিলভেনিয়ার কিছু অংশ (ডেলাওয়্যার নদীর তীরে) বর্তমান ডেলাওয়্যার রাজ্যের সাথে একত্রে নিউ সুইডেনের কলোনি হিসাবে সংগঠিত হয়েছিল। এটি মার্কিন যুক্তরাষ্ট্রের সংবিধানকে অনুমোদনকারী দ্বিতীয় রাষ্ট্র, অনুমোদনটি ১৭৮৭ সালের ১২ ডিসেম্বর | Pennsylvania (Pennsylvania German: Pennsilfaani), officially the Commonwealth of Pennsylvania, is a state located in the northern and Mid-Atlantic regions of the United States. The Appalachian Mountains run through its middle. The commonwealth borders Delaware to the southeast, Maryland to the south, West Virginia to the southwest, Ohio to the west, Lake Erie and the Canadian province of Ontario to the northwest, New York to the north, and New Jersey to the east. Pennsylvania is the 33rd largest, the 6th most populous, and the 9th most densely populated of the 50 United States. The state&#x27;s five most populous cities are Philadelphia (1,560,297), Pittsburgh (305,801), Allentown (118,577), Erie (100,671), and Reading (89,893). The state capital is Harrisburg. Pennsylvania has 51 mi of coastline along Lake Erie and 57 mi of shoreline along the Delaware Estuary. The state is one of the 13 original founding states of the United States; it came into being in 1681 as a result of a royal land grant to William Penn, the son of the state&#x27;s namesake
+জুলিয়ান পঞ্জিকায় বছর হিসাব করা হত ৩৬৫ দিনে এবং দিনগুলো ১২ টি মাসে ভাগ ছিল। প্রতি ৪বছর পর ফেব্রুয়ারি মাস অধিবর্ষ হত। জুলিয়ান বর্ষপঞ্জীতে গড়ে ৩৬৫.২৫ দিনে এক বছর হত। এটি ছিল একটি সম্পূর্ণ সৌর ভিত্তিক বর্ষপঞ্জী। | The Julian calendar has a regular year of 365 days divided into 12 months, as listed in the table below. A leap day is added to February every four years. The Julian year is, therefore, on average 365.25 days long. It was intended to approximate the tropical (solar) year. Although Greek astronomers had known, at least since Hipparchus, a century before the Julian reform, that the tropical year was slightly shorter than 365.25 days, the calendar did not compensate for this difference. As a result, the calendar year gains about three days every four centuries compared to observed equinox times and the seasons. This discrepancy was corrected by the Gregorian reform of 1582. The Gregorian calendar has the same months and month lengths as the Julian calendar, but, in the Gregorian calendar, years evenly divisible by 100 are not leap years, except that years evenly divisible by 400 remain leap years. Consequently -- since 16 February Julian / 1 March 1900 Gregorian and until 15 February Julian / 28 February 2100 Gregorian -- the Julian calendar is currently 13 days behind the Gregorian
 
-### test_query755 · negative_test_query755_00001 · PARTIAL
+### test_query446 · negative_test_query446_00001 · PARTIAL
 
-Windows 194433 / 1480874 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 3637 passage 6
+Windows 190665 / 582897 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15724 passage 10
 
-Pennsylvania became one of thirteen original states
+Julian calendar adds February leap every four years
 
 Evaluation | Training
 ---|---
-রাজ্যটি মার্কিন যুক্তরাষ্ট্রের ১৩ টি মূল প্রতিষ্ঠাতা রাজ্যের মধ্যে একটি; এটি রাজ্যের নামসত্তার পুত্র উইলিয়াম পেনকে একটি রাজকীয় জমি অনুদানের ফলে ১৬৮১ সালে প্রতিষ্ঠিত হয়। পেনসিলভেনিয়ার কিছু অংশ (ডেলাওয়্যার নদীর তীরে) বর্তমান ডেলাওয়্যার রাজ্যের সাথে একত্রে নিউ সুইডেনের কলোনি হিসাবে সংগঠিত হয়েছিল। এটি মার্কিন যুক্তরাষ্ট্রের সংবিধানকে অনুমোদনকারী দ্বিতীয় রাষ্ট্র, অনুমোদনটি ১৭৮৭ সালের ১২ ডিসেম্বর | The Province of Pennsylvania was one of the two major Restoration colonies. The proprietary colony&#x27;s charter remained in the Penn family until they were later ousted following the American Revolution and the Commonwealth of Pennsylvania was established as one of the original thirteen states. The lower counties on Delaware, a separate colony within the Pennsylvania Province, broke away during the American Revolution and was established as the Delaware State and also became one of the original thirteen states.
+জুলিয়ান পঞ্জিকায় বছর হিসাব করা হত ৩৬৫ দিনে এবং দিনগুলো ১২ টি মাসে ভাগ ছিল। প্রতি ৪বছর পর ফেব্রুয়ারি মাস অধিবর্ষ হত। জুলিয়ান বর্ষপঞ্জীতে গড়ে ৩৬৫.২৫ দিনে এক বছর হত। এটি ছিল একটি সম্পূর্ণ সৌর ভিত্তিক বর্ষপঞ্জী। | S.), or whether a date conforms to the Julian calendar (O.S.) rather than the Gregorian (N.S.). The Gregorian calendar continued to use the previous calendar era (year-numbering system), which counts years from the traditional date of the nativity (Anno Domini), originally calculated in the 6th century by Dionysius Exiguus. This year-numbering system, also known as Dionysian era or Common Era, is the predominant international standard today. __TOC__ Description The Gregorian calendar is a solar calendar. A regular Gregorian year consists of 365 days, but as in the Julian calendar, in a leap year, a leap day is added to February. In the Julian calendar a leap year occurs every 4 years, but the Gregorian calendar omits 3 leap days every 400 years. In the Julian calendar, this leap day was inserted by doubling 24 February, and the Gregorian reform did not change the date of the leap day. In the modern period, it has become customary to number the days from the beginning of the month, and February 29th is often considered as the leap day. Some churches, notably the Roman Catholic
 
-### test_query755 · negative_test_query755_00001 · PARTIAL
+### test_query446 · negative_test_query446_00001 · PARTIAL
 
-Windows 194434 / 689840 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 140 passage 7
+Windows 190665 / 809444 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 800 passage 10
 
-Philadelphia Independence Hall and two founding documents
+Julian leap day occurs every four years
 
 Evaluation | Training
 ---|---
-নকে অনুমোদনকারী দ্বিতীয় রাষ্ট্র, অনুমোদনটি ১৭৮৭ সালের ১২ ডিসেম্বর প্রদান করা হয়। রাজ্যের বৃহত্তম শহর ফিলাডেলফিয়ায় অবস্থিত ইন্ডিপেন্ডেন্স হলে মার্কিন যুক্তরাষ্ট্রের স্বাধীনতা ও মার্কিন যুক্তরাষ্ট্রের সংবিধানের খসড়া তৈরি করা হয়। আমেরিকান গৃহযুদ্ধের সময়, গেটিসবার্গে‌র যুদ্ধ রাজ্যের দক্ষিণ-মধ্য অঞ্চলে লড়াই হয়েছিল। ১৭৭৭–৭৮ সালের তীব্র শীতের সময় ফিলাডেলফিয়ার নিকটবর্তী ভ্যালি ফোর্জ ছিল জেনারেল | Independence Hall is the building where both the United States Declaration of Independence and the United States Constitution were debated and adopted. It is now the centerpiece of the Independence National Historical Park in Philadelphia, Pennsylvania.
+জুলিয়ান পঞ্জিকায় বছর হিসাব করা হত ৩৬৫ দিনে এবং দিনগুলো ১২ টি মাসে ভাগ ছিল। প্রতি ৪বছর পর ফেব্রুয়ারি মাস অধিবর্ষ হত। জুলিয়ান বর্ষপঞ্জীতে গড়ে ৩৬৫.২৫ দিনে এক বছর হত। এটি ছিল একটি সম্পূর্ণ সৌর ভিত্তিক বর্ষপঞ্জী। | The Gregorian calendar is a solar calendar. A regular Gregorian year consists of 365 days, but as in the Julian calendar, in a leap year, a leap day is added to February. In the Julian calendar a leap year occurs every 4 years, but the Gregorian calendar omits 3 leap days every 400 years. In the Julian calendar, this leap day was inserted by doubling 24 February, and the Gregorian reform did not change the date of the leap day. In the modern period, it has become customary to number the days from the beginning of the month, and February 29th is often considered as the leap day. Some churches, notably the Roman Catholic Church, delay February festivals after the 23rd by one day in leap years.
 
-### test_query755 · negative_test_query755_00004 · PARTIAL
+### test_query446 · negative_test_query446_00002 · PARTIAL
 
-Windows 194438 / 536008 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12563 passage 0
+Windows 190666 / 426204 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 795 passage 6
 
-Sixty-seven counties, Philadelphia consolidation and Cameron smallest
+Widespread Gregorian calendar introduced by Gregory XIII
 
 Evaluation | Training
 ---|---
-পেনসিলভেনিয়া ৬৭ টি কাউন্টিতে বিভক্ত। কাউন্টিকে আরও অনেকগুলি পৌরসভায় বিভক্ত হয়, যার মধ্যে শহর, নগর বা শহরতলি অন্তর্ভুক্ত থাকে। ফিলাডেলফিয়া কাউন্টি নামে একটি কাউন্টি, ফিলাডেলফিয়া শহরের সাথে সংঘবদ্ধ হওয়ার পরে, এটি ১৮৫৪ সালে একত্রিত হয়। পেনসিলভেনিয়ার সর্বাধিক জনবহুল কাউন্টি ফিলাডেলফিয়া এবং সবচেয়ে কম জনবহুল কাউন্টি ক্যামেরন। (৫,০৮৮)। | of congressional districts Municipalities Pennsylvania is divided into 67 counties. Counties are further subdivided into municipalities that are either incorporated as cities, boroughs, or townships. One county, Philadelphia County, is coterminous with the city of Philadelphia after it was consolidated in 1854. The most populous county in Pennsylvania is Philadelphia, while the least populous is Cameron (5,085). There are a total of 56 cities in Pennsylvania, which are classified, by population, as either first, second, or third class cities. Philadelphia, Pennsylvania&#x27;s largest city, has a population of 1,526,006 and is the state&#x27;s only first class city. Pittsburgh (305,704) and Scranton (76,089) are second class and second class &#x27;A&#x27; cities, respectively. The rest of the cities, like the third and fourth largest—Allentown (118,032) and Erie (101,786)—to the smallest—Parker with a population of only 840—are third class cities. First and second class cities are governed by a &quot;strong mayor&quot; form of mayor–council government, whereas third class cities are governed
+গ্রেগরীয় বর্ষপঞ্জী, গ্রেগোরিয়ান বর্ষপঞ্জী, পাশ্চাত্য বর্ষপঞ্জী, ইংরেজি বর্ষপঞ্জি বা খ্রিষ্টাব্দ হল আন্তর্জাতিকভাবে প্রায় সর্বত্র স্বীকৃত বর্ষপঞ্জী। ১৫৮২ সালের ২৪ ফেব্রুয়ারি পোপ ত্রয়োদশ গ্রোগোরির এক আদেশানুসারে এই বর্ষপঞ্জীর প্রচলন ঘটে। সেই বছর কিছু মুষ্টিমেয় রোমান ক্যাথলিক দেশ গ্রেগোরিয় বর্ষপঞ্জী গ্রহণ করে এবং পরবর্তীকালে ক্রমশ অন্যান্য দেশসমূহেও এটি গৃহীত হয়। | The Gregorian calendar is internationally the most widely used civil calendar. It is named after Pope Gregory XIII, who introduced it in October 1582.
 
-### test_query756 · negative_test_query756_00000 · PARTIAL
+### test_query446 · negative_test_query446_00002 · PARTIAL
 
-Windows 194443 / 1366663 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 24931 passage 10
+Windows 190666 / 539225 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12765 passage 0
 
-Worldwide LaTeX use, commands generate PDF output
+Gregory&#x27;s Gregorian reform first adopted in Catholic countries
 
 Evaluation | Training
 ---|---
-এটি বিশ্বজুড়ে গণিতবিদ, বিজ্ঞানী, দার্শনিক, প্রকৌশলী, উচ্চ স্তরের শিক্ষক ও শিক্ষার্থী এবং অন্যান্য পেশার মানুষের মাঝে বহুল ব্যবহৃত হয়। ল্যাটেক মূলত টেক টাইপসেটিং এর গুণগত উচ্চ মানের কারণে প্রাথমিক অথবা মাধ্যমিক (বিভিন্ন ডকুমেন্ট ও এক্সএমএল ফরম্যাটকে পিডিএফ এ রুপান্তর করতে) মাধ্যম হিসেবে ব্যবহৃত হয়। এই টাইপসেটিং এর একটি বৈশিষ্ট্য হলো এটি ডেক্সটপ প্রকাশনার জন্য প্রোগ্রামিং সমর্থন করে। এছাড়া ডেক্সটপ | trutura do documento do que na sua formatação. Ao contrário do editores de texto, como Microsoft Word, LibreOffice Writer e Apple Pages, em que o texto que você digita aparece na tela da mesma forma que vai ser impresso, no Latex o texto a ser impresso e os comandos de formatação são escritos em um arquivo de extensão . tex. Este arquivo é compilado e gera um arquivo de saída que pode ser visualizado em DVI, PDF etc. Como ocorre um processo de compilação para produzir os resultados desejados, o documento em Latex pode ser escrito em qualquer editor de texto. O Latex é utilizado no mundo inteiro para a produção de documentos como relatórios, livros, artigos, apresentações, apostilas, lista de exercícios entre outros, é gratuito e livre.
+গ্রেগরীয় বর্ষপঞ্জী, গ্রেগোরিয়ান বর্ষপঞ্জী, পাশ্চাত্য বর্ষপঞ্জী, ইংরেজি বর্ষপঞ্জি বা খ্রিষ্টাব্দ হল আন্তর্জাতিকভাবে প্রায় সর্বত্র স্বীকৃত বর্ষপঞ্জী। ১৫৮২ সালের ২৪ ফেব্রুয়ারি পোপ ত্রয়োদশ গ্রোগোরির এক আদেশানুসারে এই বর্ষপঞ্জীর প্রচলন ঘটে। সেই বছর কিছু মুষ্টিমেয় রোমান ক্যাথলিক দেশ গ্রেগোরিয় বর্ষপঞ্জী গ্রহণ করে এবং পরবর্তীকালে ক্রমশ অন্যান্য দেশসমূহেও এটি গৃহীত হয়। | The Gregorian calendar, also called the Western calendar and the Christian calendar, is internationally the most widely used civil calendar. It is named for Pope Gregory XIII, who introduced it in October 1582. The calendar was a refinement to the Julian calendarSee Wikisource English translation of the (Latin) 1582 papal bull Inter gravissimas. amounting to a 0.002% correction in the length of the year. The motivation for the reform was to bring the date for the celebration of Easter to the time of the year in which it was celebrated when it was introduced by the early Church. Because the celebration of Easter was tied to the spring equinox, the Roman Catholic Church considered the steady drift in the date of Easter caused by the year being slightly too long to be undesirable. The reform was adopted initially by the Catholic countries of Europe. Protestants and Eastern Orthodox countries continued to use the traditional Julian calendar and adopted the Gregorian reform after a time, for the sake of convenience in international trade. The last European country to adopt the reform
 
-### test_query756 · negative_test_query756_00001 · PARTIAL
+### test_query446 · negative_test_query446_00002 · PARTIAL
 
-Windows 194445 / 1366662 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 24931 passage 10
+Windows 190666 / 809445 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 800 passage 11
 
-High-level LaTeX macros ease TeX document formatting
+Gregorian calendar introduced in 1582 and widely adopted
 
 Evaluation | Training
 ---|---
-ল্যাটেককে উচ্চ স্তরের ভাষা হিসেবে তৈরি করার চিন্তাভাবনা করা হয়েছিল যা টেক এর ক্ষমতার পুরোটা ব্যবহার করতে পারে। ল্যাটেক মূলত বিভিন্ন টেক ম্যাক্রো এবং একটি প্রোগ্রাম নিয়ে গঠিত যা ল্যাটেক ডকুমেন্ট প্রক্রিয়ার কাজে ব্যবহৃত হয়। যেহেতু টেক এর ফরম্যাটিং নির্দেশগুলো বেশ নিচু-স্তরের তাই ল্যাটেক নির্দেশগুলো সাধারণত ব্যবহারকারীদের জন্য সহজ করে লেখা হয়। | Resumo O Tex foi criado por Donald Knuth no final dos anos 70, com o objetivo de produzir textos com representação gráfica de qualidade. Como o Tex é considerado muito técnico e complicado para a maioria dos usuários, na década de 80, Leslie Lamport desenvolveu o Latex. O Latex é um pacote de macros (comandos adicionais) para o Tex, que permite aos autores produzir trabalhos de alta qualidade tipográfica com um layout profissional pré-definido. Uma vez que, a construção de um layout não é simples sendo muitas vezes confundido com a estética, mas na verdade a facilidade da leitura e a compreensão são mais importantes que a aparência. A formatação, numeração de páginas e capítulos, estruturas complexas entre outras questões estruturais do documento são facilmente geradas, pois é feito de maneira automática através de comandos definidos, permitindo o autor concentrar-se mais na estrutura do documento do que na sua formatação. Ao contrário do editores de texto, como Microsoft Word, LibreOffice Writer e Apple Pages, em que o texto que você digita aparece
+গ্রেগরীয় বর্ষপঞ্জী, গ্রেগোরিয়ান বর্ষপঞ্জী, পাশ্চাত্য বর্ষপঞ্জী, ইংরেজি বর্ষপঞ্জি বা খ্রিষ্টাব্দ হল আন্তর্জাতিকভাবে প্রায় সর্বত্র স্বীকৃত বর্ষপঞ্জী। ১৫৮২ সালের ২৪ ফেব্রুয়ারি পোপ ত্রয়োদশ গ্রোগোরির এক আদেশানুসারে এই বর্ষপঞ্জীর প্রচলন ঘটে। সেই বছর কিছু মুষ্টিমেয় রোমান ক্যাথলিক দেশ গ্রেগোরিয় বর্ষপঞ্জী গ্রহণ করে এবং পরবর্তীকালে ক্রমশ অন্যান্য দেশসমূহেও এটি গৃহীত হয়। | The Gregorian calendar was introduced as a refinement of the Julian calendar in 1582, and is today in worldwide use as the de facto calendar for secular purposes.
 
-### test_query756 · negative_test_query756_00001 · PARTIAL
+### test_query446 · negative_test_query446_00002 · PARTIAL
 
-Windows 194445 / 1144828 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 5524 passage 10
+Windows 190666 / 1005292 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4780 passage 7
 
-LaTeX macros simplify technical TeX and automate formatting
+Widespread calendar took effect through Gregory&#x27;s 1582 bull
 
 Evaluation | Training
 ---|---
-ল্যাটেককে উচ্চ স্তরের ভাষা হিসেবে তৈরি করার চিন্তাভাবনা করা হয়েছিল যা টেক এর ক্ষমতার পুরোটা ব্যবহার করতে পারে। ল্যাটেক মূলত বিভিন্ন টেক ম্যাক্রো এবং একটি প্রোগ্রাম নিয়ে গঠিত যা ল্যাটেক ডকুমেন্ট প্রক্রিয়ার কাজে ব্যবহৃত হয়। যেহেতু টেক এর ফরম্যাটিং নির্দেশগুলো বেশ নিচু-স্তরের তাই ল্যাটেক নির্দেশগুলো সাধারণত ব্যবহারকারীদের জন্য সহজ করে লেখা হয়। | Introdução a edição de textos em Latex utilizando a plataforma Overleaf Resumo O Tex foi criado por Donald Knuth no final dos anos 70, com o objetivo de produzir textos com representação gráfica de qualidade. Como o Tex é considerado muito técnico e complicado para a maioria dos usuários, na década de 80, Leslie Lamport desenvolveu o Latex. O Latex é um pacote de macros (comandos adicionais) para o Tex, que permite aos autores produzir trabalhos de alta qualidade tipográfica com um layout profissional pré-definido. Uma vez que, a construção de um layout não é simples sendo muitas vezes confundido com a estética, mas na verdade a facilidade da leitura e a compreensão são mais importantes que a aparência. A formatação, numeração de páginas e capítulos, estruturas complexas entre outras questões estruturais do documento são facilmente geradas, pois é feito de maneira automática através de comandos definidos, permitindo o autor concentrar-se mais na estrutura do documento do que na sua formatação. Ao contrário do editores de texto, como Microsoft
+গ্রেগরীয় বর্ষপঞ্জী, গ্রেগোরিয়ান বর্ষপঞ্জী, পাশ্চাত্য বর্ষপঞ্জী, ইংরেজি বর্ষপঞ্জি বা খ্রিষ্টাব্দ হল আন্তর্জাতিকভাবে প্রায় সর্বত্র স্বীকৃত বর্ষপঞ্জী। ১৫৮২ সালের ২৪ ফেব্রুয়ারি পোপ ত্রয়োদশ গ্রোগোরির এক আদেশানুসারে এই বর্ষপঞ্জীর প্রচলন ঘটে। সেই বছর কিছু মুষ্টিমেয় রোমান ক্যাথলিক দেশ গ্রেগোরিয় বর্ষপঞ্জী গ্রহণ করে এবং পরবর্তীকালে ক্রমশ অন্যান্য দেশসমূহেও এটি গৃহীত হয়। | The Gregorian calendar is the calendar used in most parts of the world. It went into effect in October 1582 following the papal bull issued by Pope Gregory XIII, which introduced it as a modification of, and replacement for, the Julian calendar. The principal change was to space leap years differently so as to make the average calendar year 365.2425 days long, more closely approximating the 365.2422-day &#x27;tropical&#x27; or &#x27;solar&#x27; year that is determined by the Earth&#x27;s revolution around the Sun.
 
-### test_query756 · negative_test_query756_00002 · PARTIAL
+### test_query446 · negative_test_query446_00002 · PARTIAL
 
-Windows 194446 / 1155290 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 6660 passage 0
+Windows 190666 / 539247 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12765 passage 11
 
-Lamport created LaTeX in 1983, with later revisions
+Gregory XIII&#x27;s papal bull dated February 24, 1582
 
 Evaluation | Training
 ---|---
-ল্যাটেক প্রথম লেখা হয় ১৯৮০ দশকের শুরুতে। লেসলি ল্যামপোর্ট এসআরআই ইন্টারল্যাশনাল এ কর্মরত অবস্থায় ল্যাটেক লিখেন। এরপর থেকে টেক ব্যবহার করার জন্য এটিই প্রধান মাধ্যমে রুপান্তরিত হয়। খুব কম লোকই বর্তমানে আসল টেক ব্যবহার করেন। বর্তমান ল্যাটেকের ভার্শন হচ্ছে ল্যাটেক ২য় সংস্করন যাকে ল্যাটেক দিয়ে লেখা হয় এভাবে ( | Le Club Linux Atomic (CLA) tenait sa rencontre du 21 juin 2012 à la Maison Notman. Dix-sept (17) personnes assistent à cette rencontre dont deux (2) nouveaux. On décide de disposer en début de rencontre de la date de la prochaine réunion. La réunion du 21 juillet aura lieu à un endroit laissé à la discrétion de Pierre et sera divulguée sur le blogue dans prochains les jours. Une présentation de LaTeX Alexandre Pachot, nous présente un outil de mise en page et de publication performant : LaTeX. LaTeX est un langage et un système de composition de documents créé par Leslie Lamport en 1983. Plus exactement, il s’agit d’une collection de macro-commandes destinées à faciliter l’utilisation du « processeur de texte » TeX de Donald Knuth. Depuis 1993, il est maintenu par le LATEX3 Project team. La première version utilisée largement, appelée LaTeX2.09, est sortie en 1984. Une révision majeure, appelée LaTeX2? est sortie en 1991. Le nom est l’abréviation de Lamport TeX. On écrit souvent LATEX, le logiciel permettant les mises en forme correspondant au
+গ্রেগরীয় বর্ষপঞ্জী, গ্রেগোরিয়ান বর্ষপঞ্জী, পাশ্চাত্য বর্ষপঞ্জী, ইংরেজি বর্ষপঞ্জি বা খ্রিষ্টাব্দ হল আন্তর্জাতিকভাবে প্রায় সর্বত্র স্বীকৃত বর্ষপঞ্জী। ১৫৮২ সালের ২৪ ফেব্রুয়ারি পোপ ত্রয়োদশ গ্রোগোরির এক আদেশানুসারে এই বর্ষপঞ্জীর প্রচলন ঘটে। সেই বছর কিছু মুষ্টিমেয় রোমান ক্যাথলিক দেশ গ্রেগোরিয় বর্ষপঞ্জী গ্রহণ করে এবং পরবর্তীকালে ক্রমশ অন্যান্য দেশসমূহেও এটি গৃহীত হয়। | is fully specified by the year (numbered by some scheme beyond the scope of the calendar itself), the month (identified by name or number), and the day of the month (numbered sequentially starting at 1). Although the calendar year currently runs from 1 January to 31 December, at previous times year numbers were based on a different starting point within the calendar (see the &quot;beginning of the year&quot; section below). Gregorian reform The Gregorian calendar was a reform of the Julian calendar instituted in 1582 by Pope Gregory XIII, after whom the calendar was named, by papal bull Inter gravissimas dated 24 February 1582. The motivation for the adjustment was to bring the date for the celebration of Easter to the time of year in which it was celebrated when it was introduced by the early Church. Although a recommendation of the First Council of Nicaea in 325 specified that all Christians should celebrate Easter on the same day, it took almost five centuries before virtually all Christians achieved that objective by adopting the rules of the Church of Alexandria (see Easter for the
 
-### test_query756 · negative_test_query756_00002 · PARTIAL
+### test_query446 · negative_test_query446_00003 · PARTIAL
 
-Windows 194446 / 1366662 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 24931 passage 10
+Windows 190668 / 1005294 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4780 passage 9
 
-Lamport developed LaTeX macros for TeX in 1980s
+Ten-day correction restored equinox basis for Easter
 
 Evaluation | Training
 ---|---
-ল্যাটেক প্রথম লেখা হয় ১৯৮০ দশকের শুরুতে। লেসলি ল্যামপোর্ট এসআরআই ইন্টারল্যাশনাল এ কর্মরত অবস্থায় ল্যাটেক লিখেন। এরপর থেকে টেক ব্যবহার করার জন্য এটিই প্রধান মাধ্যমে রুপান্তরিত হয়। খুব কম লোকই বর্তমানে আসল টেক ব্যবহার করেন। বর্তমান ল্যাটেকের ভার্শন হচ্ছে ল্যাটেক ২য় সংস্করন যাকে ল্যাটেক দিয়ে লেখা হয় এভাবে ( | Resumo O Tex foi criado por Donald Knuth no final dos anos 70, com o objetivo de produzir textos com representação gráfica de qualidade. Como o Tex é considerado muito técnico e complicado para a maioria dos usuários, na década de 80, Leslie Lamport desenvolveu o Latex. O Latex é um pacote de macros (comandos adicionais) para o Tex, que permite aos autores produzir trabalhos de alta qualidade tipográfica com um layout profissional pré-definido. Uma vez que, a construção de um layout não é simples sendo muitas vezes confundido com a estética, mas na verdade a facilidade da leitura e a compreensão são mais importantes que a aparência. A formatação, numeração de páginas e capítulos, estruturas complexas entre outras questões estruturais do documento são facilmente geradas, pois é feito de maneira automática através de comandos definidos, permitindo o autor concentrar-se mais na estrutura do documento do que na sua formatação. Ao contrário do editores de texto, como Microsoft Word, LibreOffice Writer e Apple Pages, em que o texto que você digita aparece
+নের ব্যবধান ঘটত। পোপ ত্রয়োদশ গ্রেগরির সময়ে এই ব্যবধান ক্রমশ বেড়ে দাঁড়িয়েছিল ১০ দিনের এবং ফলস্বরূপ মহাবিষুব ২১ মার্চের পরিবর্তে ১১ মার্চ পড়েছিল। যেহেতু খ্রিস্টীয় উৎসব ইস্টারের দিন নির্ণয়ের সাথে মহাবিষুব জড়িত সেহেতু মহাবিষুবের সাথে জুলিয়ান বর্ষপঞ্জীর এই ব্যবধান রোমান ক্যাথলিক গির্জার কাছে অনভিপ্রেত ছিল। | There were two reasons to establish the Gregorian calendar. First, the Julian calendar assumed incorrectly that the average solar year is exactly 365.25 days long, an overestimate of a little under one day per century, and thus has a leap year every four years without exception. The Gregorian reform shortened the average (calendar) year by 0.0075 days to stop the drift of the calendar with respect to the equinoxes. Second, in the years since the First Council of Nicaea in AD 325, the excess leap days introduced by the Julian algorithm had caused the calendar to drift such that the (Northern) spring equinox was occurring well before its nominal 21 March date. This date was important to the Christian churches because it is fundamental to the calculation of the date of Easter. To reinstate the association, the reform advanced the date by 10 days: Thursday 4 October 1582 was followed by Friday 15 October 1582. In addition, the reform also altered the lunar cycle used by the Church to calculate the date for Easter, because astronomical new moons were occurring four days before the
 
-### test_query756 · negative_test_query756_00002 · PARTIAL
+### test_query446 · negative_test_query446_00003 · PARTIAL
 
-Windows 194446 / 1144828 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 5524 passage 10
+Windows 190667 / 821619 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 3729 passage 10
 
-Leslie Lamport developed LaTeX in the 1980s
+Julian 365.25 days and three-day quadricentennial drift
 
 Evaluation | Training
 ---|---
-ল্যাটেক প্রথম লেখা হয় ১৯৮০ দশকের শুরুতে। লেসলি ল্যামপোর্ট এসআরআই ইন্টারল্যাশনাল এ কর্মরত অবস্থায় ল্যাটেক লিখেন। এরপর থেকে টেক ব্যবহার করার জন্য এটিই প্রধান মাধ্যমে রুপান্তরিত হয়। খুব কম লোকই বর্তমানে আসল টেক ব্যবহার করেন। বর্তমান ল্যাটেকের ভার্শন হচ্ছে ল্যাটেক ২য় সংস্করন যাকে ল্যাটেক দিয়ে লেখা হয় এভাবে ( | Introdução a edição de textos em Latex utilizando a plataforma Overleaf Resumo O Tex foi criado por Donald Knuth no final dos anos 70, com o objetivo de produzir textos com representação gráfica de qualidade. Como o Tex é considerado muito técnico e complicado para a maioria dos usuários, na década de 80, Leslie Lamport desenvolveu o Latex. O Latex é um pacote de macros (comandos adicionais) para o Tex, que permite aos autores produzir trabalhos de alta qualidade tipográfica com um layout profissional pré-definido. Uma vez que, a construção de um layout não é simples sendo muitas vezes confundido com a estética, mas na verdade a facilidade da leitura e a compreensão são mais importantes que a aparência. A formatação, numeração de páginas e capítulos, estruturas complexas entre outras questões estruturais do documento são facilmente geradas, pois é feito de maneira automática através de comandos definidos, permitindo o autor concentrar-se mais na estrutura do documento do que na sua formatação. Ao contrário do editores de texto, como Microsoft
+পোপ ত্রয়োদশ গ্রেগরি কর্তৃক বর্ষপঞ্জী সংস্কারের প্রয়োজনীয়তা ছিল কারণ পূর্ববর্তী জুলিয়ান বর্ষপঞ্জীর গণনা অনুসারে একটি মহাবিষুব থেকে আরেকটি মহাবিষুব পর্যন্ত সময়কাল ধরা হয়েছিল ৩৬৫.২৫ দিন, যা প্রকৃত সময়কাল থেকে প্রায় ১১ মিনিট কম। এই ১১ মিনিটের পার্থক্যের ফলে প্রতি ৪০০ বছর অন্তর মূল ঋতু থেকে জুলিয়ান বর্ষপঞ্জীর প্রায় তিন দিনের ব্যবধান ঘটত। পোপ ত্রয়োদশ গ্রেগরির সময়ে এই ব্যবধান ক্রমশ বেড়ে | Lilius&#x27;s proposals had two components. Firstly, he proposed a correction to the length of the year. The mean tropical year is 365.24219 days long. As the average length of a Julian year is 365.25 days, the Julian year is almost 11 minutes longer than the mean tropical year. The discrepancy results in a drift of about three days every 400 years. Lilius&#x27;s proposal resulted in an average year of 365.2425 days (see Accuracy). At the time of Gregory&#x27;s reform there had already been a drift of 10 days since the Council of Nicaea, resulting in the vernal equinox falling on 10 or 11 March instead of the ecclesiastically fixed date of 21 March, and if unreformed it would drift further. Lilius proposed that the 10-day drift should be corrected by deleting the Julian leap day on each of its ten occurrences over a period of forty years, thereby providing for a gradual return of the equinox to 21 March.
 
-### test_query756 · negative_test_query756_00003 · PARTIAL
+### test_query446 · negative_test_query446_00003 · PARTIAL
 
-Windows 194447 / 1366662 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 24931 passage 10
+Windows 190668 / 539225 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12765 passage 0
 
-LaTeX automatically formats chapters and document structure
+Equinox drift disrupted Catholic calculation of Easter
 
 Evaluation | Training
 ---|---
-লেখক কি লিখছেন তার উপর যাতে মনোনিবেশ করেন, এবং লেখাটি কীভাবে দেখাবে সে চিন্তা থেকে যাতে তিনি মুক্ত থাকেন, এটিই মূলত ল্যাটেকের মূল প্রেরণা। ল্যাটেকে লেখার সময় লেখক কিছু যৌক্তিক গঠন নির্ধারন করে দেন, যেমন- অধ্যায় (chapter), অনুচ্ছেদ (section), টেবিল, চিত্র ইত্যাদি। ল্যাটেক ব্যবস্থা এগুলো কীভাবে প্রদর্শন করা হবে তা প্রক্রিয়াকরন করে, ব্যবহারকারীর কোন হস্তক্ষেপ দরকার পড়েনা। এটি মূল লেখা থেকে ফরম্যাটিং নির্দেশাবলী আলাদা করার | Resumo O Tex foi criado por Donald Knuth no final dos anos 70, com o objetivo de produzir textos com representação gráfica de qualidade. Como o Tex é considerado muito técnico e complicado para a maioria dos usuários, na década de 80, Leslie Lamport desenvolveu o Latex. O Latex é um pacote de macros (comandos adicionais) para o Tex, que permite aos autores produzir trabalhos de alta qualidade tipográfica com um layout profissional pré-definido. Uma vez que, a construção de um layout não é simples sendo muitas vezes confundido com a estética, mas na verdade a facilidade da leitura e a compreensão são mais importantes que a aparência. A formatação, numeração de páginas e capítulos, estruturas complexas entre outras questões estruturais do documento são facilmente geradas, pois é feito de maneira automática através de comandos definidos, permitindo o autor concentrar-se mais na estrutura do documento do que na sua formatação. Ao contrário do editores de texto, como Microsoft Word, LibreOffice Writer e Apple Pages, em que o texto que você digita aparece
+নের ব্যবধান ঘটত। পোপ ত্রয়োদশ গ্রেগরির সময়ে এই ব্যবধান ক্রমশ বেড়ে দাঁড়িয়েছিল ১০ দিনের এবং ফলস্বরূপ মহাবিষুব ২১ মার্চের পরিবর্তে ১১ মার্চ পড়েছিল। যেহেতু খ্রিস্টীয় উৎসব ইস্টারের দিন নির্ণয়ের সাথে মহাবিষুব জড়িত সেহেতু মহাবিষুবের সাথে জুলিয়ান বর্ষপঞ্জীর এই ব্যবধান রোমান ক্যাথলিক গির্জার কাছে অনভিপ্রেত ছিল। | The Gregorian calendar, also called the Western calendar and the Christian calendar, is internationally the most widely used civil calendar. It is named for Pope Gregory XIII, who introduced it in October 1582. The calendar was a refinement to the Julian calendarSee Wikisource English translation of the (Latin) 1582 papal bull Inter gravissimas. amounting to a 0.002% correction in the length of the year. The motivation for the reform was to bring the date for the celebration of Easter to the time of the year in which it was celebrated when it was introduced by the early Church. Because the celebration of Easter was tied to the spring equinox, the Roman Catholic Church considered the steady drift in the date of Easter caused by the year being slightly too long to be undesirable. The reform was adopted initially by the Catholic countries of Europe. Protestants and Eastern Orthodox countries continued to use the traditional Julian calendar and adopted the Gregorian reform after a time, for the sake of convenience in international trade. The last European country to adopt the reform
 
-### test_query756 · negative_test_query756_00003 · PARTIAL
+### test_query446 · negative_test_query446_00006 · PARTIAL
 
-Windows 194447 / 1144829 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 5524 passage 10
+Windows 190672 / 823963 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 4774 passage 15
 
-LaTeX separates structural writing and formatting commands
+Iran and Afghanistan&#x27;s calendar begins at March equinox
 
 Evaluation | Training
 ---|---
-লেখক কি লিখছেন তার উপর যাতে মনোনিবেশ করেন, এবং লেখাটি কীভাবে দেখাবে সে চিন্তা থেকে যাতে তিনি মুক্ত থাকেন, এটিই মূলত ল্যাটেকের মূল প্রেরণা। ল্যাটেকে লেখার সময় লেখক কিছু যৌক্তিক গঠন নির্ধারন করে দেন, যেমন- অধ্যায় (chapter), অনুচ্ছেদ (section), টেবিল, চিত্র ইত্যাদি। ল্যাটেক ব্যবস্থা এগুলো কীভাবে প্রদর্শন করা হবে তা প্রক্রিয়াকরন করে, ব্যবহারকারীর কোন হস্তক্ষেপ দরকার পড়েনা। এটি মূল লেখা থেকে ফরম্যাটিং নির্দেশাবলী আলাদা করার | tica através de comandos definidos, permitindo o autor concentrar-se mais na estrutura do documento do que na sua formatação. Ao contrário do editores de texto, como Microsoft Word, LibreOffice Writer e Apple Pages, em que o texto que você digita aparece na tela da mesma forma que vai ser impresso, no Latex o texto a ser impresso e os comandos de formatação são escritos em um arquivo de extensão . tex. Este arquivo é compilado e gera um arquivo de saída que pode ser visualizado em DVI, PDF etc. Como ocorre um processo de compilação para produzir os resultados desejados, o documento em Latex pode ser escrito em qualquer editor de texto. No entanto, os editores mais utilizados são o WinEdit, TexmaKer, TeXnicCenter e também existem algumas plataformas online. O Latex é utilizado no mundo inteiro para a produção de documentos como relatórios, livros, artigos, apresentações, apostilas, lista de exercícios entre outros, é gratuito e livre.
+অধুনা ইরানি বর্ষপঞ্জী বা সৌর হিজরি হল ইরান ও আফগানিস্তানের জাতীয় বর্ষপঞ্জী। এই বর্ষপঞ্জী অনুসারে বছর শুরু হয় ইরানি সময়ে গণিত মহাবিষুবের দিনে। বর্ষশুরুর এই দিনটি নির্ণীত হয় গ্রেগোরিয়ান বর্ষপঞ্জীর তুলনায় অধিকতর নিখুঁত উপায়ে। কারণ মহাবিষুবের প্রকৃত সময় নির্ণয়ের ক্ষেত্রে এই বর্ষপঞ্জী গাণিতিক নিয়মের পরিবর্তে[১] জ্যোতির্বিজ্ঞানের গণনার উপর নির্ভরশীল। | The Solar Hijri calendar, also called the Shamsi Hijri calendar, and abbreviated as SH, is the official calendar of Iran and Afghanistan. It begins on the vernal equinox. Each of the twelve months corresponds with a zodiac sign. The first six months have 31 days, the next five have 30 days, and the last month has 29 days in usual years but 30 days in leap years. The year of Prophet Muhammad&#x27;s migration to Medina (622 CE) is fixed as the first year of the calendar, and the New Year&#x27;s Day always falls on the March equinox.
 
-### test_query756 · negative_test_query756_00003 · PARTIAL
+### test_query446 · negative_test_query446_00006 · PARTIAL
 
-Windows 194447 / 1144828 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 5524 passage 10
+Windows 190672 / 1540390 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 11934 passage 10
 
-Automatic LaTeX formatting lets authors concentrate on structure
+Solar Hijri official in Iran and Afghanistan
 
 Evaluation | Training
 ---|---
-লেখক কি লিখছেন তার উপর যাতে মনোনিবেশ করেন, এবং লেখাটি কীভাবে দেখাবে সে চিন্তা থেকে যাতে তিনি মুক্ত থাকেন, এটিই মূলত ল্যাটেকের মূল প্রেরণা। ল্যাটেকে লেখার সময় লেখক কিছু যৌক্তিক গঠন নির্ধারন করে দেন, যেমন- অধ্যায় (chapter), অনুচ্ছেদ (section), টেবিল, চিত্র ইত্যাদি। ল্যাটেক ব্যবস্থা এগুলো কীভাবে প্রদর্শন করা হবে তা প্রক্রিয়াকরন করে, ব্যবহারকারীর কোন হস্তক্ষেপ দরকার পড়েনা। এটি মূল লেখা থেকে ফরম্যাটিং নির্দেশাবলী আলাদা করার | Introdução a edição de textos em Latex utilizando a plataforma Overleaf Resumo O Tex foi criado por Donald Knuth no final dos anos 70, com o objetivo de produzir textos com representação gráfica de qualidade. Como o Tex é considerado muito técnico e complicado para a maioria dos usuários, na década de 80, Leslie Lamport desenvolveu o Latex. O Latex é um pacote de macros (comandos adicionais) para o Tex, que permite aos autores produzir trabalhos de alta qualidade tipográfica com um layout profissional pré-definido. Uma vez que, a construção de um layout não é simples sendo muitas vezes confundido com a estética, mas na verdade a facilidade da leitura e a compreensão são mais importantes que a aparência. A formatação, numeração de páginas e capítulos, estruturas complexas entre outras questões estruturais do documento são facilmente geradas, pois é feito de maneira automática através de comandos definidos, permitindo o autor concentrar-se mais na estrutura do documento do que na sua formatação. Ao contrário do editores de texto, como Microsoft
+অধুনা ইরানি বর্ষপঞ্জী বা সৌর হিজরি হল ইরান ও আফগানিস্তানের জাতীয় বর্ষপঞ্জী। এই বর্ষপঞ্জী অনুসারে বছর শুরু হয় ইরানি সময়ে গণিত মহাবিষুবের দিনে। বর্ষশুরুর এই দিনটি নির্ণীত হয় গ্রেগোরিয়ান বর্ষপঞ্জীর তুলনায় অধিকতর নিখুঁত উপায়ে। কারণ মহাবিষুবের প্রকৃত সময় নির্ণয়ের ক্ষেত্রে এই বর্ষপঞ্জী গাণিতিক নিয়মের পরিবর্তে[১] জ্যোতির্বিজ্ঞানের গণনার উপর নির্ভরশীল। | Azar (, ) is the ninth month of the Solar Hijri calendar, the official calendar of Iran and Afghanistan. Azar has thirty days. It begins in November and ends in December by the Gregorian calendar. Azar corresponds to the Tropical Astrological month of Sagittarius.
 
-### test_query757 · negative_test_query757_00000 · PARTIAL
+### test_query446 · negative_test_query446_00007 · PARTIAL
 
-Windows 194453 / 785043 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 12218 passage 0
+Windows 190673 / 823963 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 4774 passage 15
 
-Stanford&#x27;s Andrew Ng co-founded online platform Coursera
+Solar Hijri starts near March 21, epoch 622
 
 Evaluation | Training
 ---|---
-কোর্সেরা () একটি আন্তর্জাতিক শিখন ভিত্তিমঞ্চ (অনলাইন লার্নিং প্ল্যাটফর্ম) যা স্ট্যানফোর্ড বিশ্ববিদ্যালয়ের কম্পিউটার বিজ্ঞান বিভাগের অধ্যাপক অ্যান্ড্রু এনজি এবং ড্যাফনি কলার প্রতিষ্ঠা করেন। এটি বিভিন্ন বিশ্ববিদ্যালয় ও প্রতিষ্ঠানের সাথে কাজ করে নানা বিষয়ে আন্তর্জাল ভিত্তিক কোর্স (MOOC), দক্ষতা, পেশাদার সনদ (প্রফেশনাল সার্টিফিকেট) এবং উচ্চ শিক্ষা (স্নাতকোত্তর বা মাস্টার্স) সনদ প্রদান করে। সিএনবিসির মতে, &quot;দেড় | Andrew Yan-Tak Ng (; born 1976) is a Chinese American computer scientist. He is the former chief scientist at Baidu, where he led the company&#x27;s Artificial Intelligence Group. He is an adjunct professor (formerly associate professor) at Stanford University. Ng is also the co-founder and chairman of Coursera, an online education platform.
+ইংরেজিতে এই বর্ষপঞ্জীর অব্দ চিহ্নিতকরণে AP অর্থাৎ লাতিন শব্দ Anno Persico-র সংক্ষিপ্ত রূপ ব্যবহার করা হয়। ইরানি বর্ষপঞ্জীতে সাধারণতঃ ২১ মার্চ অথবা তার দুই একদিন আগে বা পরে বর্ষ শুরু হয়। এই অব্দের সাথে ৬২১ অথবা ৬২২ যোগ করে খ্রিষ্টাব্দ নির্ণয় করা যায়। | The Solar Hijri calendar, also called the Shamsi Hijri calendar, and abbreviated as SH, is the official calendar of Iran and Afghanistan. It begins on the vernal equinox. Each of the twelve months corresponds with a zodiac sign. The first six months have 31 days, the next five have 30 days, and the last month has 29 days in usual years but 30 days in leap years. The year of Prophet Muhammad&#x27;s migration to Medina (622 CE) is fixed as the first year of the calendar, and the New Year&#x27;s Day always falls on the March equinox.
 
-### test_query757 · negative_test_query757_00000 · PARTIAL
+### test_query448 · negative_test_query448_00001 · PARTIAL
 
-Windows 194453 / 629064 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 1593 passage 8
+Windows 190685 / 610182 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17700 passage 10
 
-Andrew Ng, Stanford professor, co-created Coursera
+Brønsted acid transfers a proton to ammonia
 
 Evaluation | Training
 ---|---
-কোর্সেরা () একটি আন্তর্জাতিক শিখন ভিত্তিমঞ্চ (অনলাইন লার্নিং প্ল্যাটফর্ম) যা স্ট্যানফোর্ড বিশ্ববিদ্যালয়ের কম্পিউটার বিজ্ঞান বিভাগের অধ্যাপক অ্যান্ড্রু এনজি এবং ড্যাফনি কলার প্রতিষ্ঠা করেন। এটি বিভিন্ন বিশ্ববিদ্যালয় ও প্রতিষ্ঠানের সাথে কাজ করে নানা বিষয়ে আন্তর্জাল ভিত্তিক কোর্স (MOOC), দক্ষতা, পেশাদার সনদ (প্রফেশনাল সার্টিফিকেট) এবং উচ্চ শিক্ষা (স্নাতকোত্তর বা মাস্টার্স) সনদ প্রদান করে। সিএনবিসির মতে, &quot;দেড় | User: 0:03 all of you uh know Andreu in as a famous 0:06 uh computer science professor at 0:08 Stanford was really early on in the 0:10 development of neural networks with gpus 0:13 of course a creator of corsera and 0:15 popular courses like 0:17 deeplearning.ai also the founder and 0:19 Creator uh and early lead of Google 0:22 brain uh but one thing I&#x27;ve always 0:24 wanted to ask you before I hand it over 0:26 Andrew while you&#x27;re on stage uh is a 0:30 question I think would be relevant to 0:31 the whole audience 10 years ago on 0:35 problem set number two of cs229 you gave 0:38 me a 0:39 b and I was wondering I …
+দুর্বল ক্ষারক অ্যামোনিয়া, ব্রাউনস্টেড অম্লের (প্রোটন দাতা) সাথে বিক্রিয়া করে অ্যামোনিয়াম আয়ন উৎপন্ন করে: | e described using either theory. A proton is transferred from an unspecified Brønsted acid to ammonia, a Brønsted base; alternatively, ammonia acts as a Lewis base and transfers a lone pair of electrons to form a bond with a hydrogen ion. The species that gains the electron pair is the Lewis acid; for example, the oxygen atom in H3O+ gains a pair of electrons when one of the H—O bonds is broken and the electrons shared in the bond become localized on oxygen. Depending on the context, a

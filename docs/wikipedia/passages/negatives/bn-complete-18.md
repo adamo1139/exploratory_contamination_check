@@ -2,1502 +2,1502 @@
 
 [Review summary](README.md)
 
-### test_query9 · negative_test_query9_00000 · PARTIAL
+### test_query487 · negative_test_query487_00000 · PARTIAL
 
-Windows 185359 / 420898 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2887 passage 7
+Windows 191249 / 1324258 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 13604 passage 8
 
-Dutch borders, Amsterdam capital and major cities align
+Bengali predominates in Bangladesh and named neighboring Indian states
 
 Evaluation | Training
 ---|---
-নেদারল্যান্ডস ১২টি প্রদেশ নিয়ে গঠিত। দেশটির সাথে পূর্বে জার্মানি ও দক্ষিণে বেলজিয়ামের স্থলসীমান্ত আছে। দেশটি উত্তর সাগরের উপকূলে অবস্থিত; পশ্চিমে বেলজিয়াম ও যুক্তরাজ্যের সাথে ও পূর্বে জার্মানির সাথে দেশটির সামুদ্রিক সীমান্ত আছে। নেদারল্যান্ডসের রাজধানী শহরের নাম আমস্টারডাম। এছাড়া রটারডাম, হেগ, উট্রেখট ও আইন্ডহোফেন চারটি বৃহৎ শহর। | The Netherlands (; ) is the main constituent country () of the Kingdom of the Netherlands. It is a small, densely populated country located in Western Europe with three island territories in the Caribbean.designated Bonaire, Sint Eustatius and Saba within ISO [http://www.iso.org/iso/newsletter_vi-9_fiji-myanmar_and_other_minor_corrections-incl_bulgaria.pdf ISO 3166-1]. The European part of the Netherlands borders Germany to the east, Belgium to the south, and the North Sea to the northwest, sharing maritime borders with Belgium, the United Kingdom and Germany. The largest and most important cities in the Netherlands are Amsterdam, The Hague and Rotterdam. Amsterdam is the country&#x27;s capital, while The Hague holds the Dutch seat of government and parliament. The port of Rotterdam is the largest port in Europe – as large as the next three largest combined – and was the world&#x27;s largest port between 1962 and 2004. The name Holland is also frequently used to refer informally to the whole of the country of the Netherlands. &quot;Netherlands&quot; literally means &quot;lower countries&quot;,
+হয়ে এসেছে। ফলে এ শতকে মানুষ তার দৈনন্দিন জীবনে যে ভাষা ব্যবহার করে, হাজার বছর আগেকার মানুষের ভাষা ঠিক এমনটি ছিল না।বর্তমান পৃথিবীতে ৭,০৯৯ টি ভাষা প্রচলিত আছে।(তথ্য সূত্রঃ ইথনোলগ ২০তম সংস্করণ)।তার মধ্যে বাংলা একটি ভাষা। ভাষাভাষী জনসংখ্যার দিক দিয়ে বাংলা পৃথিবীর চতুর্থ বৃহৎ মাতৃভাষা। বাংলাদেশের অধিবাসীদের মাতৃভাষা বাংলা। বাংলাদেশ ছাড়াও পশ্চিমবঙ্গের জনসাধারণ এবং ত্রিপুরা, বিহার, উড়িষ্যা ও আসামের কয়েকটি | Bengali is the official, national, and most widely spoken language of Bangladesh, with 98% of Bangladeshis using Bengali as their first language. It is the second-most widely spoken of the 22 scheduled languages of India, and is the official language of the states of West Bengal and Tripura and the Barak Valley region of the state of Assam. It is also the second official language of the Indian state of Jharkhand since September 2011. It is the most widely spoken language in the Andaman and Nicobar Islands in the Bay of Bengal, and is spoken by significant populations in other states including Bihar, Arunachal Pradesh, Delhi, Chhattisgarh, Meghalaya, Mizoram, Nagaland, Odisha and Uttarakhand. Bengali is also spoken by the Bengali diasporas (Bangladeshi diaspora and Indian Bengalis) in Europe, the United States, the Middle East and other countries.
 
-### test_query9 · negative_test_query9_00000 · PARTIAL
+### test_query487 · negative_test_query487_00004 · PARTIAL
 
-Windows 185359 / 421401 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2912 passage 1
+Windows 191261 / 841593 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 2891 passage 14
 
-Amsterdam capital; Rotterdam, Hague and Utrecht major cities
+Innate language acquisition linked to universal grammar
 
 Evaluation | Training
 ---|---
-নেদারল্যান্ডস ১২টি প্রদেশ নিয়ে গঠিত। দেশটির সাথে পূর্বে জার্মানি ও দক্ষিণে বেলজিয়ামের স্থলসীমান্ত আছে। দেশটি উত্তর সাগরের উপকূলে অবস্থিত; পশ্চিমে বেলজিয়াম ও যুক্তরাজ্যের সাথে ও পূর্বে জার্মানির সাথে দেশটির সামুদ্রিক সীমান্ত আছে। নেদারল্যান্ডসের রাজধানী শহরের নাম আমস্টারডাম। এছাড়া রটারডাম, হেগ, উট্রেখট ও আইন্ডহোফেন চারটি বৃহৎ শহর। | is 5,488 square kilometres in size. The combined population is 6.1 million. The main cities in Holland are Amsterdam, Rotterdam and The Hague. Amsterdam is formally the capital of the Netherlands and its largest city. The Port of Rotterdam is Europe&#x27;s largest and most important harbour and port. The Hague is the seat of government of the Netherlands. These cities, combined with Utrecht and other smaller municipalities, effectively form a single metroplex—a con
+করণ (এখানে ব্যাকরণ বলতে স্কুলপাঠ্য ব্যাকরণ বই নয়, ভাষার বাক্য গঠনের অন্তর্নিহিত মানসিক নিয়মগুলি বোঝানো হয়েছে) আয়ত্ত করে ফেলে। এ থেকে বোঝা যায় যে, শিশুরা বংশগতভাবেই ভাষা অর্জন ও ব্যবহারের ক্ষমতা নিয়ে জন্মায়, এবং এই ক্ষমতা বিশ্বজনীন ব্যাকরণের অংশ। | The Language Instinct is a 1994 book by Steven Pinker, written for a general audience. Pinker argues that humans are born with an innate capacity for language. He deals sympathetically with Noam Chomsky&#x27;s claim that all human language shows evidence of a universal grammar, but dissents from Chomsky&#x27;s skepticism that evolutionary theory can explain the human language instinct.
 
-### test_query9 · negative_test_query9_00001 · PARTIAL
+### test_query489 · negative_test_query489_00001 · DIFFERENT
 
-Windows 185360 / 1457859 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 865 passage 7
+Windows 191279 / 1417084 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 41755 passage 4
 
-Netherlands name literally refers to low land
+Kazakhstan presidency differs from Maldivian religious voting rules
 
 Evaluation | Training
 ---|---
-&quot;নেদারল্যান্ডস&quot; কথাটির আক্ষরিক অর্থ হল &quot;নিম্নভূমি&quot;। এ নামকরণটি যথার্থ, কারণ দেশটির মাত্র ৫০% ভূখণ্ড সমুদ্রসমতলের ১ মিটারের বেশি উচ্চতায় অবস্থিত। দেশটির বেশির ভাগ ভূখণ্ডই সমুদ্রসমতলের নিচে অবস্থিত, যা ভূমি পুনর্দখল প্রক্রিয়ার মাধ্যমে সৃষ্টি করা হয়েছে। দেশটির বর্তমান আয়তনের প্রায় ১৭% সাগর ও হ্রদ থেকে পুনর্দখল করা হয়েছে, এই অঞ্চলগুলিকে স্থানীয় ওলন্দাজ ভাষায় পোল্ডার বলা হয়। নেদারল্যান্ডসের দক্ষিণ ও | The name of the country of the Netherlands has the same etymology and origin as the name for the region Low Countries, due to &quot;nether&quot; meaning &quot;low&quot;. In the Dutch language itself is the modern term for Low Countries, and De Nederlanden (plural) is in use for the 16th century domains of Charles V, the historic Low Countries, while Nederland (singular) is the normal Dutch name for the country of the Netherlands. However, in official use, the name of the Dutch kingdom is still Kingdom of the Netherlands, (plural). This name derives from the 19th-century origins of the kingdom which originally included present-day Belgium.
+দেশটিতে বর্তমানে রাষ্ট্রপতিশাসিত সরকারব্যবস্থা বিদ্যমান। প্রেসিডেন্ট হচ্ছেন সরকারপ্রধান। প্রেসিডেন্টই ক্যাবিনেট মন্ত্রীদের নিয়োগ দেন এবং তিনি হচ্ছেন তাদের প্রধান। প্রেসিডেন্ট পাঁচ বছরের জন্য দায়িত্বপ্রাপ্ত হন। তবে দেশটিতে অমুসলিমদের কোনো ভোটাধিকার নেই। দেশটিতে ৫০ সদস্যের একটি মজলিসে সুরা আছে। এরা পাঁচ বছরের জন্য দায়িত্বপ্রাপ্ত হন। এই ৫০ সদস্যের মধ্যে আটজন প্রেসিডেন্ট কর্তৃক মনোনীত হন। এই একটি | The president is elected by popular vote for a five-year term. The prime minister and first deputy prime minister are appointed by the president. The Council of Ministers is also appointed by the president. Then-president Nursultan Nazarbayev expanded his presidential powers by decree: only he can initiate constitutional amendments, appoint and dismiss the government, dissolve Parliament, call referendums at his discretion, and appoint administrative heads of regions and cities.
 
-### test_query9 · negative_test_query9_00001 · PARTIAL
+### test_query489 · negative_test_query489_00005 · PARTIAL
 
-Windows 185361 / 520566 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 10921 passage 1
+Windows 191285 / 766221 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9557 passage 7
 
-Low-lying Dutch Rhine-Meuse-Scheldt delta and sea-level geography
+Dhivehi is dominant national language of Maldives
 
 Evaluation | Training
 ---|---
-স্থানীয় ওলন্দাজ ভাষায় পোল্ডার বলা হয়। নেদারল্যান্ডসের দক্ষিণ ও পূর্ব অঞ্চলগুলির বেশিরভাগই সমতল ভূমি নিয়ে গঠিত যেগুলিতে খুব স্বল্পসংখ্যক উঁচু পাহাড় পাওয়া যায়। দেশের উত্তর ও পশ্চিমভাগ নিম্নভূমি, যা মূলত রাইন, মোজ ও শেল্ডে নদী তিনটির সম্মিলিত ব-দ্বীপ। জুইডারজে-তে পোল্ডার আছে। উপকূলীয় এলাকাগুলি সম্পূর্ণ সাগরের নিচে এবং এগুলিকে চর ও কৃত্রিম সমুদ্রবাঁধের মাধ্যমে সুরক্ষিত করা হয়েছে। | The Low Countries (Dutch: &quot;De Lage Landen or De Nederlanden&quot; ) is a coastal region in western Europe, consisting especially of the Netherlands and Belgium, and the low-lying delta of the Rhine, Meuse, Scheldt, and Ems rivers where much of the land is at or below sea level. This wide area of Western Europe roughly stretches from French Gravelines and Dunkirk at its southwestern point, to the area of Dutch Delfzijl and German Eastern Frisia at its northeastern point, and to Luxembourg and French Thionville in the southeast.
+ধিবেহী ভাষা বা মালদ্বীপীয় ভাষা মালদ্বীপের সরকারি ভাষা। এই দ্বীপগুলির প্রায় সবাই ধিবেহী ভাষার বিভিন্ন উপভাষায় কথা বলেন। এছারাও এখানে সিংহলি ভাষা, আরবি ভাষা এবং বিভিন্ন ভারতীয় ভাষার প্রচলন আছে। আন্তর্জাতিক বাণিজ্য ও পর্যটন শিল্পে ইংরেজি ভাষা ব্যবহার করা হয়। | Maldivian, also known as Dhivehi or Divehi&lt;ref name=&quot;ISO 639-2/RA&quot;&gt; &lt;/ref&gt;&lt;ref name=&quot;ISO 639-3/RA&quot;&gt; &lt;/ref&gt; (ދިވެހި , &quot;dhivehi &quot; or ދިވެހިބަސް , &quot;dhivehi-bas &quot;), is an Indo-Aryan language predominantly spoken by about 350,000 people in the Maldives, where it is the national language. It is also the first language of nearly 10,000 people on the island of Minicoy in the Union territory of Lakshadweep, India, where the Mahl dialect of the Maldivian language is spoken. The ethnic autonym for the language, &quot;Divehi&quot;, is occasionally found in English as &quot;Dhivehi&quot; (spelled according to the locally used Malé Latin for romanization of the Maldivian language), which is the official spelling as well as the common usage in the Maldives. Maldivian is written in the Thaana script.
 
-### test_query9 · negative_test_query9_00005 · PARTIAL
+### test_query489 · negative_test_query489_00006 · PARTIAL
 
-Windows 185367 / 544924 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13127 passage 5
+Windows 191286 / 430519 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 2384 passage 2
 
-Founding membership and Hague-based international institutions align
+Conversion to Islam influenced Maldivian culture
 
 Evaluation | Training
 ---|---
-নেদারল্যান্ডস ইউরোপীয় ইউনিয়ন, ইউরোজোন, জি১০, নেটো, ওইসিডি এবং বিশ্ব বাণিজ্য সংস্থার প্রতিষ্ঠাতা সদস্যরাষ্ট্রগুলির একটি। এছাড়া এটি শেঙেন এলাকা ও ত্রিপাক্ষিক বেনেলাক্স ইউনিয়নের অংশ। দেশটিতে রাসায়নিক অস্ত্র নিষিদ্ধকরণ সংস্থা, আন্তর্জাতিক ন্যায়বিচার আদালত, ইউরোপীয় ইউনিয়নের অপরাধ অনুসরণ সংস্থা, জাতিসংঘ আটক ইউনিট অবস্থিত। &quot;সীমান্তহীন সংবাদ প্রতিবেদক&quot; সংস্থার প্রকাশিত সংবাদপত্র স্বাধীনতা সূচকে দেশটি | tolerance and is generally regarded as a liberal country, having legalised abortion, prostitution and euthanasia, while maintaining a progressive drugs policy. In 2001, it became the world&#x27;s first country to legalise same-sex marriage. The Netherlands is a founding member of the EU, Eurozone, G-10, NATO, OECD and WTO, and a part of the trilateral Benelux Union. The country is host to the Organisation for the Prohibition of Chemical Weapons and five international courts: the Permanent Court of Arbitration, the International Court of Justice, the International Criminal Tribunal for the Former Yugoslavia, the International Criminal Court and the Special Tribunal for Lebanon. The first four are situated in The Hague, as is the EU&#x27;s criminal intelligence agency Europol and judicial co-operation agency Eurojust. This has led to the city being dubbed &quot;the world&#x27;s legal capital&quot;. The Netherlands is also a part of the Schengen Area. The Netherlands has a market-based mixed economy, ranking 17th of 177 countries according to the Index of Economic Freedom. It had the thirteenth-highest per
+যেহেতু মালদ্বীপে দীর্ঘ ৮০০ বছর যাবত ইসলামি সালতানাত প্রতিষ্ঠিত ছিল তাই স্বভাবতই মালদ্বীপের বর্তমান সংস্কৃতি অনেকটাই ইসলাাম দ্বারা প্রভাবিত । | Since the 12th century AD there were also influences from Arabia in the language and culture of the Maldives because of the conversion to Islam and its location as a crossroads in the central Indian Ocean. This was due to the long trading history between the far east and the middle east.
 
-### test_query9 · negative_test_query9_00006 · PARTIAL
+### test_query489 · negative_test_query489_00007 · PARTIAL
 
-Windows 185369 / 497972 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 7370 passage 4
+Windows 191287 / 435428 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 3050 passage 14
 
-Roman Netherlands faced Germanic pressure before Roman collapse
+Maldivian airline operates internationally from Ibrahim Nasir airport
 
 Evaluation | Training
 ---|---
-প্রাচীনকালে নেদারল্যান্ডসে কেল্টীয় ও জার্মানীয় গোত্রের লোকেরা বাস করত। রোমানরা অঞ্চলটি বিজয় করার পর এখানে শিল্প-বাণিজ্যের বিকাশ ঘটে। খ্রিস্টীয় ৩য় শতকে পুনর্জাগরিত জার্মান গোত্রদের আক্রমণে ও সমুদ্রের করালগ্রাসে রোমানদের শক্তি হ্রাস পায়। শেষ পর্যন্ত ৫ম শতকে এক জার্মানীয় আক্রমণ রোমান শক্তির অবসান ঘটায়। প্রথমে মেরোভিঙ্গীয় ও পরে ৭ম শতকে কারোলিঙ্গীয় রাজবংশ এখানে শাসন করে এবং শেষোক্ত রাজারা দেশটির | The history of the Netherlands is the history of seafaring people thriving on a lowland river delta on the North Sea in northwestern Europe. Records begin with the four centuries during which the region formed a militarized border zone of the Roman empire. This came under increasing pressure from Germanic peoples moving westwards. As Roman power collapsed and the Middle Ages began, three dominant Germanic peoples coalesced in the area, Frisians in the north and coastal areas, Low Saxons in the northeast, and the Franks in the south.
+ইব্রাহিম নাসির আন্তর্জাতিক বিমানবন্দর মালদ্বীপ প্রধান প্রবেশদ্বার । সরকারি মালিকানাধীন আইল্যান্ড এভিয়েশন সার্ভিসেস ( মালদ্বীভিয়ান ) চেন্নাই ও তিরুবনন্তপুরম , ভারত ও বাংলাদেশ এ আন্তর্জাতিক পরিবহন করে থাকে । | Maldivian is the airline division of Island Aviation Services based in Malé, in the Maldives. It is the national airline of the Maldives. It operates international flights in addition to inter-island services. Its main base is Ibrahim Nasir International Airport.
 
-### test_query9 · negative_test_query9_00006 · PARTIAL
+### test_query490 · negative_test_query490_00000 · PARTIAL
 
-Windows 185372 / 387255 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 249 passage 13
+Windows 191288 / 999384 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4381 passage 10
 
-Seven provinces separate in 1581, war ends 1648
+Forced sexual penetration overlaps definition of rape
 
 Evaluation | Training
 ---|---
-ুড়ি ছিল না। ১৭শ শতকে ওলন্দাজ জাতি অসাধারণ সমৃদ্ধি অর্জন করে। ইয়ান ফান আইক, কেম্পিসের টমাস এবং দেসিদেরিউস এরাসমুসের মত বিখ্যাত সাংস্কৃতিক ব্যক্তিত্বের জন্ম হয় এবং ক্যালভিনবাদ ও অ্যানাবাপ্টিস্টবাদের মত মতবাদগুলি জনপ্রিয়তা লাভ করে। ১৫৮১ সালে ক্যালভিনবাদীদের নেতৃত্বে উত্তরের ৭টি প্রদেশ স্পেনের কাছ থেকে স্বাধীনতা ঘোষণা করে। ১৬৪৮ সালে ত্রিশ বছরের যুদ্ধ শেষে স্পেন ওলন্দাজদের স্বাধীনতাকে স্বীকৃতি দেয়। ১৭শ | The Eighty Years&#x27; War (; ) or Dutch War of Independence (1568–1648) was a revolt of the Seventeen Provinces of what are today the Netherlands, Belgium, and Luxembourg against Philip II of Spain, the sovereign of the Habsburg Netherlands. After the initial stages, Philip II deployed his armies and regained control over most of the rebelling provinces. Under the leadership of the exiled William the Silent, the northern provinces continued their resistance. They eventually were able to oust the Habsburg armies, and in 1581 they established the Republic of the Seven United Netherlands. The war continued in other areas, although the heartland of the republic was no longer threatened; this included the beginnings of the Dutch Colonial Empire, which at the time were conceived as carrying overseas the war with Spain. The Dutch Republic was recognized by Spain and the major European powers in 1609 at the start of the Twelve Years&#x27; Truce. Hostilities broke out again around 1619, as part of the broader Thirty Years&#x27; War. An end was reached in 1648 with the Peace of Münster (a treaty part of
+&#x27;ধর্ষণ&#x27; () এক ধরনের যৌন নিগ্রহ। সাধারণত একজন ব্যক্তির অনুমতি ব্যতিরেকে তার সঙ্গে যৌনসঙ্গম বা অন্য কোনো ধরনের যৌন অনুপ্রবেশ ঘটানোকে ধর্ষণ বলা হয়। ধর্ষণ শারীরিক বলপ্রয়োগ, অন্যভাবে চাপ প্রদান কিংবা কর্তৃত্বের অপব্যবহারের মাধ্যমে সংঘটিত হতে পারে। অনুমতি প্রদানে অক্ষম (যেমন- কোনো অজ্ঞান, বিকলাঙ্গ, মানসিক প্রতিবন্ধী কিংবা অপ্রাপ্তবয়স্ক ব্যক্তি) এরকম কোনো ব্যক্তির সঙ্গে যৌনমিলনে লিপ্ত হওয়াও ধর্ষণের আওতাভুক্ত। | us consecuencias. ¿Qué es el Delito de Acceso Carnal Violento? El delito por acceso carnal violento se efectúa cuando una persona -con intención de hacer daño a otra persona- penetra con el miembro viril u otros objetos a otra persona de cualquier sexo ya sea por vía anal, vaginal u oral, de manera forzada, produciéndose el coito o un equivalente anormal del mismo. Según el derecho penal la penetración es elemento indispensable para tipificar e imputar por dicho delito, así haya sido incompleto o no se haya producido la eyaculación. Sin embargo, el acceso carnal violento está vinculado con los delitos como la violación, estupro, adulterio, entre otros, siempre y cuando se haya concebido la penetración, es decir, si este no se dio, no sería delito por acceso carnal violento sino un delito por actos sexual en el cual el acusado manipuló las zonas erógenas de la víctima.
 
-### test_query9 · negative_test_query9_00006 · PARTIAL
+### test_query490 · negative_test_query490_00002 · PARTIAL
 
-Windows 185373 / 1626153 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 26117 passage 4
+Windows 191292 / 1033268 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 6721 passage 5
 
-Postwar Dutch rise, East India Company and Rembrandt overlap
+Rape and sexual slavery classified as war crimes
 
 Evaluation | Training
 ---|---
-শ বছরের যুদ্ধ শেষে স্পেন ওলন্দাজদের স্বাধীনতাকে স্বীকৃতি দেয়। ১৭শ শতকে ওলন্দাজ সভ্যতার স্বর্ণযুগে স্পিনোজার বেনেডিক্ট এবং রনে দেকার্ত বুদ্ধিবৃত্তিক স্বাধীনতা উপভোগ করেনে এবং চিত্রশিল্পী রেমব্রান্ট ও ইয়োহানেস ফারমিয়ার তাদের সর্বোৎকৃষ্ট চিত্রকর্মগুলি এসময় সৃষ্টি করেন। ওলন্দাজ পূর্ব ভারত কোম্পানি এশিয়াতে উপনিবেশ স্থাপন করে এবং দেশের জীবনযাত্রার মান উঁচু হতে থাকে। ১৮শ শতকে ওলন্দাজদের সামুদ্রিক | The Netherlands began to emerge as a new world power after the end of the Eighty Years&#x27; War with Spain. Naval trade would become an important new aspect of Dutch life, and the formations of the Dutch West India Company and the Dutch East India Company contributed to the popularity of seascapes. These paintings were classified as naval battles, ship portraiture or seascape scenes. It was common for religious elements to be integrated into seascapes, as Rembrandt had done with The Storm on the Sea of Galilee.
+আন্তর্জাতিক সংঘাত বা যুদ্ধের সময়ও নিয়মতান্ত্রিকভাবে ও ব্যাপক হারে ধর্ষণ (যুদ্ধকালীন যৌন সহিংসতা ও যৌন দাসত্ব) ঘটতে পারে। এ ধরনের ঘটনাকে মানবতার বিরুদ্ধে অপরাধ ও যুদ্ধাপরাধ হিসেবে চিহ্নিত করা হয়েছে। ধর্ষণ গণহত্যার একটি উপাদান হিসেবেও স্বীকৃত। | o de Roma de la Corte Penal Internacional (ICC), 1998, incluye a la violencia sexual -la violación, la esclavitud sexual, la prostitución forzada y los embarazos forzados- en la definición de crímenes contra la humanidad y crímenes de guerra; en la revisión de Beijing (Beijing +5) se llama a la criminalización de la violencia contra las mujeres y a contar con medidas para terminar con la violencia contra las mujeres por motivos de raza y se incluyeron por primera vez los crímenes de honor; la Declaración del Milenio de Naciones Unidas, 2000 plantea &quot;combatir todas formas de violencia contra la mujer&quot;, así como el apoyo de algunas de las convenciones mencionadas anteriormente.
 
-### test_query9 · negative_test_query9_00006 · PARTIAL
+### test_query491 · negative_test_query491_00003 · PARTIAL
 
-Windows 185375 / 1578500 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 17925 passage 10
+Windows 191307 / 610055 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17689 passage 0
 
-Netherlands relinquished Dutch New Guinea in 1962
+Sura names derive from distinctive or opening words
 
 Evaluation | Training
 ---|---
-দেশটি নেদারল্যান্ডস ভারতীয় দ্বীপপুঞ্জ (বর্তমান ইন্দোনেশিয়া) এবং ১৯৬২ সালে নেদারল্যান্ডস নতুন গিনির (বর্তমান ইরিয়ান জায়া) উপর কর্তৃত্ব হারায়। ১৯৪৯ সালে দেশটি নেটোতে যোগদান করে। ২১শ শতকের শুরুতে এসে দেশটি অভিবাসনজনিত সামাজিক ও অর্থনৈতিক সমস্যা সমাধানের চেষ্টা করছে। | In 1962, the Dutch turned over their last possession Dutch New Guinea (Western New Guinea) under the provisions of the New York Agreement. At that point, the entirety of the colony ceased to exist.
+্রথম শব্দের জন্য নামকরণ করা হয়েছিল, যেমন কাফ, ইয়া-সিন এবং আর-রহমান। অধ্যায়ে সংঘটিত একটি অনন্য শব্দ অনুসারে কিছু সূরার নামকরণ করা হয়েছিল, যেমন আল-বাকারাহ (গরু), আন-নুর (আলো), আল-নাহল (মৌমাছি), আয্‌-যুখরুফ (সোনার অলঙ্কার), আল-হাদিদ (লোহা), এবং আল-মাউন (ছোট দয়া)। | vice versa. Sura titles are derived from a name or quality discussed in the text, or from the first letters or words of the sura. Suras are arranged roughly in order of decreasing size. The sura arrangement is thus not connected to the sequence of revelation. Each sura except the ninth starts with the Bismillah (), an Arabic phrase meaning &quot;In the name of God&quot;. There are, however, still 114 occurrences of the Bismillah in the Quran, due to its presence in Quran as the opening of Solomon&#x27;s letter to the Queen of Sheba. Each sura consists of several
 
-### test_query9 · negative_test_query9_00006 · PARTIAL
+### test_query491 · negative_test_query491_00003 · PARTIAL
 
-Windows 185372 / 420906 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2887 passage 11
+Windows 191306 / 486305 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 4428 passage 5
 
-Spain recognizes seven Dutch provinces&#x27; independence in 1648
+Suras named after textual themes or opening words
 
 Evaluation | Training
 ---|---
-ুড়ি ছিল না। ১৭শ শতকে ওলন্দাজ জাতি অসাধারণ সমৃদ্ধি অর্জন করে। ইয়ান ফান আইক, কেম্পিসের টমাস এবং দেসিদেরিউস এরাসমুসের মত বিখ্যাত সাংস্কৃতিক ব্যক্তিত্বের জন্ম হয় এবং ক্যালভিনবাদ ও অ্যানাবাপ্টিস্টবাদের মত মতবাদগুলি জনপ্রিয়তা লাভ করে। ১৫৮১ সালে ক্যালভিনবাদীদের নেতৃত্বে উত্তরের ৭টি প্রদেশ স্পেনের কাছ থেকে স্বাধীনতা ঘোষণা করে। ১৬৪৮ সালে ত্রিশ বছরের যুদ্ধ শেষে স্পেন ওলন্দাজদের স্বাধীনতাকে স্বীকৃতি দেয়। ১৭শ | war with the Catholic Spanish. The English army under command of Robert Dudley, 1st Earl of Leicester was of no real benefit to the Dutch rebellion. Philip II, the son of Charles V, was not prepared to let them go easily, and war continued until 1648, when Spain under King Philip IV finally recognised the independence of the seven north-western provinces in the Peace of Münster. Parts of the southern provinces became de facto colonies of the new republican-mercantile empire. Dutch Republic (1581–1795) After declaring their independence, the provinces of Holland, Zeeland, Groningen, Friesland, Utrecht, Overijssel, and Gelderland formed a confederation. All these duchies, lordships and counties were autonomous and had their own government, the States-Provincial. The States General, the confederal government, were seated in The Hague and consisted of representatives from each of the seven provinces. The sparsely populated region of Drenthe was part of the republic too, although it was not considered one of the provinces. Moreover, the Republic had come to occupy during the
+আরব ঐতিহ্য, সেই সময়ের অন্যান্য উপজাতীয় সংস্কৃতির অনুরূপ, তাদের অনন্য বৈশিষ্ট্য অনুযায়ী জিনিসের নাম ছিল। তারা এই একই পদ্ধতি ব্যবহার করে কুরআনিক অধ্যায়ের নাম দেয়। অধিকাংশ অধ্যায়ের নাম হাদিসে পাওয়া যায়। কিছু তাদের কেন্দ্রীয় বিষয়বস্তু অনুযায়ী নামকরণ করা হয়েছিল, যেমন আল-ফাতিহা (উদ্বোধনী) এবং ইউসুফ (জোসেফ), এবং কিছু অধ্যায়ের শুরুতে প্রথম শব্দের জন্য নামকরণ করা হয়েছিল, যেমন কাফ, ইয়া-সিন এবং আর-রহমান। | The Quran consists of 114 chapters of varying lengths, each known as a sura. Suras are classified as Meccan or Medinan, depending on whether the verses were revealed before or after the migration of Muhammad to the city of Medina. However, a sura classified as Medinan may contain Meccan verses in it and vice versa. Sura titles are derived from a name or quality discussed in the text, or from the first letters or words of the sura. Suras are arranged roughly in order of decreasing size. The sura arrangement is thus not connected to the sequence of revelation. Each sura except the ninth starts with the Bismillah (بسم الله الرحمن الرحيم), an Arabic phrase meaning &quot;In the name of God&quot;. There are, however, still 114 occurrences of the Bismillah in the Quran, due to its presence in Quran 27:30 as the opening of Solomon&#x27;s letter to the Queen of Sheba.
 
-### test_query9 · negative_test_query9_00006 · PARTIAL
+### test_query491 · negative_test_query491_00003 · PARTIAL
 
-Windows 185372 / 483588 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 2817 passage 15
+Windows 191306 / 610055 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17689 passage 0
 
-Dutch independence recognized in 1648 after Thirty Years&#x27; War
+Quran chapter titles reflect themes or initial words
 
 Evaluation | Training
 ---|---
-ুড়ি ছিল না। ১৭শ শতকে ওলন্দাজ জাতি অসাধারণ সমৃদ্ধি অর্জন করে। ইয়ান ফান আইক, কেম্পিসের টমাস এবং দেসিদেরিউস এরাসমুসের মত বিখ্যাত সাংস্কৃতিক ব্যক্তিত্বের জন্ম হয় এবং ক্যালভিনবাদ ও অ্যানাবাপ্টিস্টবাদের মত মতবাদগুলি জনপ্রিয়তা লাভ করে। ১৫৮১ সালে ক্যালভিনবাদীদের নেতৃত্বে উত্তরের ৭টি প্রদেশ স্পেনের কাছ থেকে স্বাধীনতা ঘোষণা করে। ১৬৪৮ সালে ত্রিশ বছরের যুদ্ধ শেষে স্পেন ওলন্দাজদের স্বাধীনতাকে স্বীকৃতি দেয়। ১৭শ | of the broader Thirty Years&#x27; War. An end was reached in 1648 with the Peace of Münster (a treaty part of the Peace of Westphalia), when the Dutch Republic was definitively recognised as an independent country no longer part of the Holy Roman Empire. The Peace of Münster is sometimes considered the beginning of the Dutch Golden Age.
+আরব ঐতিহ্য, সেই সময়ের অন্যান্য উপজাতীয় সংস্কৃতির অনুরূপ, তাদের অনন্য বৈশিষ্ট্য অনুযায়ী জিনিসের নাম ছিল। তারা এই একই পদ্ধতি ব্যবহার করে কুরআনিক অধ্যায়ের নাম দেয়। অধিকাংশ অধ্যায়ের নাম হাদিসে পাওয়া যায়। কিছু তাদের কেন্দ্রীয় বিষয়বস্তু অনুযায়ী নামকরণ করা হয়েছিল, যেমন আল-ফাতিহা (উদ্বোধনী) এবং ইউসুফ (জোসেফ), এবং কিছু অধ্যায়ের শুরুতে প্রথম শব্দের জন্য নামকরণ করা হয়েছিল, যেমন কাফ, ইয়া-সিন এবং আর-রহমান। | vice versa. Sura titles are derived from a name or quality discussed in the text, or from the first letters or words of the sura. Suras are arranged roughly in order of decreasing size. The sura arrangement is thus not connected to the sequence of revelation. Each sura except the ninth starts with the Bismillah (), an Arabic phrase meaning &quot;In the name of God&quot;. There are, however, still 114 occurrences of the Bismillah in the Quran, due to its presence in Quran as the opening of Solomon&#x27;s letter to the Queen of Sheba. Each sura consists of several
 
-### test_query90 · negative_test_query90_00002 · PARTIAL
+### test_query493 · negative_test_query493_00004 · PARTIAL
 
-Windows 186434 / 1171030 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 8369 passage 7
+Windows 191336 / 389616 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 600 passage 12
 
-Instagram Direct introduces private photo and video sharing
+Qur&#x27;an interpreted to permit master–slave sexual relations
 
 Evaluation | Training
 ---|---
-২০১৩ সালের ডিসেম্বর মাসে, ইন্সটাগ্রাম ইন্সটাগ্রাম ডাইরেক্ট আনার ঘোষণা দেয়, এটি একটি বৈশিষ্ট্য যা ব্যবহারকারীদের ব্যক্তিগত বার্তাপ্রেরণের মাধ্যমে যোগাযোগ করতে দেয়। যে ব্যবহারকারীরা একে অপরকে অনুসরণ করেন তারা ছবি এবং ভিডিও সহ ব্যক্তিগত বার্তা পাঠাতে পারেন, যেখানে আগে শুধুমাত্র সবার কাছে প্রকাশ্য বার্তা পাঠাতেই ব্যবহার করা যেত। যখন ব্যবহারকারীরা এমন কারো কাছ থেকে একটি ব্যক্তিগত বার্তা পান যাকে তারা অনুসরণ | With the brand new Instagram update, made active last night, users can now share photos and videos with specific friends, groups, family or whomever they choose. As users begin to get their feet wet with the new idea, many are asking “what’s the point?” The reaction I have gathered so far is that the new addition of direct messaging photos on Instagram seems unnecessary, when it is just as easy to text a photo to one or more people, or send a Snapchat. For business owners and brand managers, however, the update may be much more helpful than we think. While it is often difficult to target publics on Instagram, the new feature allows businesses to send photos to certain users or groups, and to drive interest and followers to their account. Ideas for Business Owners Businesses that sell products can use Instagram Direct to release new products to certain fans. You can choose to either select fans at random, or select a group that is the most enthusiastic about your brand. Either way, this product release will create enthusiasm among the chosen fans and will motivate others to
+প্রাচীন সংস্কৃতির ধারাবাহিকতায় ইসলামের প্রাথমিক যুগে কুরআন এর অনুমতিক্রমে মুহাম্মদের নির্দেশানুযায়ী একজন বিবাহিত বা অবিবাহিত মুসলিম পুরুষ তার নিজ মালিকানাধীন কোন ক্রীতদাসীর সাথে উক্ত ক্রীতদাসীর সম্মতিতে অথবা সম্মতি ব্যতিরেকে যৌন ক্রিয়াকলাপ করতে পারত এবং এ ধরনের যৌনতা যিনা হিসেবে গণ্য হত না। | Due to the patriarchal nature of Arab society, Arab men, including during the slave trade in North Africa, enslaved more black women than men. They used more black female slaves in domestic service and agriculture than males. The men interpreted the Qur&#x27;an to permit sexual relations between a male master and his female slave outside of marriage (see Ma malakat aymanukum and sex), leading to many mixed-race children. When an enslaved woman became pregnant with her Arab master&#x27;s child, she was considered as umm walad or &quot;mother of a child&quot;, a status that granted her privileged rights. The child was given rights of inheritance to the father&#x27;s property, so mixed-race children could share in any wealth of the father. Because the society was patrilineal, the children took their fathers&#x27; social status at birth and were born free.
 
-### test_query90 · negative_test_query90_00006 · PARTIAL
+### test_query494 · negative_test_query494_00007 · PARTIAL
 
-Windows 186441 / 1622609 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 25470 passage 0
+Windows 191349 / 572380 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14993 passage 0
 
-Stories mirrors Snapchat and lasts twenty-four hours
+Slash substitutes for or between alternative words
 
 Evaluation | Training
 ---|---
-২০১৬ আগস্ট মাসে, ইন্সটাগ্রাম ইন্সটাগ্রাম স্টোরিজ চালু করে, এটি এমন একটি বৈশিষ্ট্য যা ব্যবহারকারীদের ছবি তুলতে, প্রভাব এবং স্তর যোগ করতে এবং তাদের ইন্সটাগ্রাম স্টোরিজে যোগ করতে দেয়। ব্যবহারকারীর স্টোরিজে আপলোড করা ছবি ২৪ ঘন্টা পরে শেষ হয়ে যায়। মিডিয়া স্ন্যাপচ্যাটের সাথে বৈশিষ্ট্যটির মিল উল্লেখ করেছে। এটি স্ন্যাপচ্যাট থেকে কার্যকারিতা অনুলিপি করেছে এমন সমালোচনার প্রতিক্রিয়ায়, সিইও কেভিন সিস্ট্রম | Instagram was originally distinguished by allowing content to be framed only in a square (1:1) aspect ratio of 640 pixels to match the display width of the iPhone at the time. In 2015, this restriction was eased with an increase to 1080 pixels. It also added messaging features, the ability to include multiple images or videos in a single post, and a Stories feature—similar to its main competitor Snapchat—which allowed users to post their content to a sequential feed, with each post accessible to others for 24 hours. As of January 2019, Stories is used by 500 million people daily.
+কোন শব্দ যখন অন্য একটি শব্দের পরিপূরক হিসেবে ব্যবহার করার সময় যে চিহ্ন ব্যবহার করা হয় তখন ঐ চিহ্নকে বিকল্প চিহ্ন বলা হয়। এছাড়াও “অথবা” শব্দের পরিবর্তে বিকল্প (/) চিহ্ন ব্যবহার করা হয়। যেমন: “সময়মত সালাত/নামাজ আদায় করুন।” এখানে সালাতের পরিবর্তে নামাজ শব্দটিও ব্যবহার করা যাবে। | he usual name &quot;stroke&quot;. Clarifying terms such as &quot;forward slash&quot; have been coined owing to widespread use of Microsoft&#x27;s DOS and Windows operating systems, which use the backslash extensively. Usage Conjunction Connecting alternatives The slash is commonly used in many languages as a shorter substitute for the conjunction &quot;or&quot;, typically with the sense of exclusive or (e.g., Y/N permits yes or no but not both). Its use in this sense is somewhat informal,. although it is used in
 
-### test_query90 · negative_test_query90_00006 · PARTIAL
+### test_query496 · negative_test_query496_00004 · PARTIAL
 
-Windows 186441 / 1095143 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 638 passage 6
+Windows 191366 / 538092 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12689 passage 12
 
-Stories adds filters and expires at 24 hours
+Pubertal breast development is thelarche on Tanner scale
 
 Evaluation | Training
 ---|---
-২০১৬ আগস্ট মাসে, ইন্সটাগ্রাম ইন্সটাগ্রাম স্টোরিজ চালু করে, এটি এমন একটি বৈশিষ্ট্য যা ব্যবহারকারীদের ছবি তুলতে, প্রভাব এবং স্তর যোগ করতে এবং তাদের ইন্সটাগ্রাম স্টোরিজে যোগ করতে দেয়। ব্যবহারকারীর স্টোরিজে আপলোড করা ছবি ২৪ ঘন্টা পরে শেষ হয়ে যায়। মিডিয়া স্ন্যাপচ্যাটের সাথে বৈশিষ্ট্যটির মিল উল্লেখ করেছে। এটি স্ন্যাপচ্যাট থেকে কার্যকারিতা অনুলিপি করেছে এমন সমালোচনার প্রতিক্রিয়ায়, সিইও কেভিন সিস্ট্রম | arios activos, y una de las que más ha evolucionado. Pero, ¿cómo aprovechar esta nueva funcionalidad dentro de una estrategia de Marketing? En primer lugar, hagamos un repaso a las funcionalidades de Instagram stories: - Formato: rompiendo con el tradicional formato cuadrado de Instagram, los usuarios pueden publicar en Instagram Stories fotografías y vídeos en formato vertical. - Duración: los vídeos que permite publicar la aplicación no pueden durar más de 10 segundos. - Permanencia: cualquier imagen o vídeo publicado se eliminará a las 24 horas de su publicación. - Filtros: la herramienta dispone de varios filtros y opciones de retoque. Aún son pocas comparadas con las que ofrece Snapchat, pero a buen seguro que no tardará en ampliarlas. - Textos: podemos introducir texto de imprenta, cambiarlo de tamaño, de orientación y posición. Podemos también utilizar emoticonos y colocarlos donde queramos dentro de la imagen.
+মেয়েদের ক্ষেত্রে বয়ঃসন্ধির প্রথম লক্ষণ হিসেবে এক বা উভয় স্তনের অ্যারিওলার (areola) নিচে সাধারণত একটা শক্ত ও কোমল পিণ্ড দেখা যায়। এ ব্যাপারটা গড়ে ১০.৫ বছর বয়সে ঘটে। এটাকে বলা হয় থেলারশে। এটা হচ্ছে স্তনবৃদ্ধির দ্বিতীয় পর্ব যা বয়ঃসন্ধির ট্যানার পর্ব নামেও পরিচিত (বয়ঃসন্ধি পূর্ববর্তী, স্তন সমান থাকাকালীন সময়টা হচ্ছে প্রথম পর্ব)। এরপর ৬-১২ মাসের মধ্যে স্তন উভয় পাশেই ফুলে ও নরম হয়ে ওঠে। তখন অ্যারিওলার প্রান্ত | , or breast augmentation. Depending on the nature of the asymmetry, it may be necessary to operate on one or both breasts. Development The morphological structure of the human breast is identical in males and females until puberty. For a girl in puberty, during thelarche (the breast-development stage), the female sex hormones (principally estrogens), in conjunction with growth hormone, promote the sprouting, growth, and development of the breasts, in the course of which, as mammary glands, they grow in size and volume, and rest on her chest; these development stages of secondary sex characteristics (breasts, pubic hair, etc.) are illustrated in the five-stage Tanner Scale. During thelarche, the developing breasts sometimes are of unequal size, and usually the left breast is slightly larger; said condition of asymmetry is transitory and statistically normal to female physical and sexual development. Moreover, breast development sometimes is abnormal, manifested either as overdevelopment (e.g., virginal breast hypertrophy, macromastia) or as underdevelopment (e.g., tuberous
 
-### test_query90 · negative_test_query90_00006 · PARTIAL
+### test_query497 · negative_test_query497_00001 · PARTIAL
 
-Windows 186441 / 1095142 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 638 passage 6
+Windows 191375 / 1595976 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 20888 passage 6
 
-August Stories launch, 24-hour expiry and Snapchat comparisons
+Same five PLA service branches listed
 
 Evaluation | Training
 ---|---
-২০১৬ আগস্ট মাসে, ইন্সটাগ্রাম ইন্সটাগ্রাম স্টোরিজ চালু করে, এটি এমন একটি বৈশিষ্ট্য যা ব্যবহারকারীদের ছবি তুলতে, প্রভাব এবং স্তর যোগ করতে এবং তাদের ইন্সটাগ্রাম স্টোরিজে যোগ করতে দেয়। ব্যবহারকারীর স্টোরিজে আপলোড করা ছবি ২৪ ঘন্টা পরে শেষ হয়ে যায়। মিডিয়া স্ন্যাপচ্যাটের সাথে বৈশিষ্ট্যটির মিল উল্লেখ করেছে। এটি স্ন্যাপচ্যাট থেকে কার্যকারিতা অনুলিপি করেছে এমন সমালোচনার প্রতিক্রিয়ায়, সিইও কেভিন সিস্ট্রম | Instagram lanzó en Agosto del pasado año su nueva funcionalidad, Instagram Stories. Esta nueva herramienta de Instagram ha causado gran polémica, algunos usuarios la consideran una copia de Snapchat, ya que consiste en compartir fotos y vídeos que desaparecen después de 24 horas, mientras que a otros les parece una herramienta más rápida, práctica y cómoda que la implementada por la red social del «fantasmita». Además, una de las principales ventajas de Instagram Stories radica en su público, mientras que el principal público de Snapchat se concentra en un rango de edad inferior a los 21 años, Instagram lo incrementa hasta la treintena, por lo que hace de esta red social una herramienta más interesante para los anunciantes. No olvidemos también que Instagram es una de las redes sociales que más ha crecido en los últimos años, llegando a fecha de hoy a tener más de 300 millones de usuarios activos, y una de las que más ha evolucionado. Pero, ¿cómo aprovechar esta nueva funcionalidad dentro de una estrategia de Marketing? En primer lugar, hagamos un repaso a
+পিপলস লিবারেশন আর্মি (পিএলএ) বিশ্বের অন্যতম শক্তিশালী সামরিক বাহিনী হিসাবে বিবেচিত এবং সাম্প্রতিক দশকগুলিতে দ্রুত আধুনিকীকরণ করেছে। এটি গ্রাউন্ড ফোর্স (PLAGF), নৌবাহিনী (PLAN), বিমান বাহিনী (PLAAF), রকেট ফোর্স (PLARF) এবং স্ট্র্যাটেজিক সাপোর্ট ফোর্স (PLASSF) নিয়ে গঠিত। এর প্রায় ২.২ মিলিয়ন সক্রিয় ডিউটি ​​কর্মী বিশ্বের যা বিশ্বের ২য় বৃহত্তম। চীনে বিশ্বের তৃতীয় বৃহত্তম পারমাণবিক অস্ত্রের মজুদ রয়েছে, এবং বিশ্বের দ্বিতীয় | The People&#x27;s Liberation Army (PLA) is the armed wing of the Chinese Communist Party (CCP) and the principal military force of the People&#x27;s Republic of China. The PLA consists of five service branches: the Ground Force, Navy, Air Force, Rocket Force, and Strategic Support Force. It is under the leadership of the Central Military Commission (CMC) with its chairman as commander-in-chief.
 
-### test_query900 · negative_test_query900_00000 · DIFFERENT
+### test_query497 · negative_test_query497_00001 · PARTIAL
 
-Windows 196213 / 1257529 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 13662 passage 3
+Windows 191377 / 1595976 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 20888 passage 6
 
-Salvation general, specific Allah-focused prohibition absent
+CMC directs PLA and chairman is commander
 
 Evaluation | Training
 ---|---
-আক্ষরিক অর্থে &quot;রক্ষা করা&quot;। সাধারণভাবে, নিজেকে &quot;আল্লাহর ক্রোধ থেকে&quot; রক্ষা করার জন্য &quot;আল্লাহ যা নিষেধ করেছেন তাতে লিপ্ত না হওয়া&quot;। | Salvation is being saved or protected from harm or being saved or delivered from a dire situation. In religion, salvation is the saving of the soul from sin and its consequences. The academic study of salvation is called soteriology.
+ন মার্কিন ডলার বা জিডিপির ১.৭ শতাংশ, শুধুমাত্র মার্কিন যুক্তরাষ্ট্র তাদের সামরিক খাতের পিছনে প্রতি বছর $৭৩৪ বিলিয়ন খরচ করে যা জিডিপির ৩.৬ শতাংশ। পিএলএ পার্টি এবং রাজ্যের কেন্দ্রীয় সামরিক কমিশন (সিএমসি) দ্বারা পরিচালিত হয়; যদিও আনুষ্ঠানিকভাবে দুটি পৃথক সংস্থা, নেতৃত্বের পরিবর্তনের সময় ব্যতীত দুটি CMC-এর অভিন্ন সদস্যপদ রয়েছে এবং কার্যকরভাবে একটি সংস্থা হিসাবে কাজ করে। CMC-এর চেয়ারম্যান হলেন PLA-এর কমান্ডার-ইন-চিফ, | The People&#x27;s Liberation Army (PLA) is the armed wing of the Chinese Communist Party (CCP) and the principal military force of the People&#x27;s Republic of China. The PLA consists of five service branches: the Ground Force, Navy, Air Force, Rocket Force, and Strategic Support Force. It is under the leadership of the Central Military Commission (CMC) with its chairman as commander-in-chief.
 
-### test_query901 · negative_test_query901_00006 · PARTIAL
+### test_query497 · negative_test_query497_00001 · PARTIAL
 
-Windows 196229 / 487697 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 5307 passage 11
+Windows 191378 / 1595976 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 20888 passage 6
 
-Gettier&#x27;s two counterexamples challenge justified true belief
+CMC chair serves as PLA commander-in-chief
 
 Evaluation | Training
 ---|---
-গেটিয়ার অনুসারে, কিছু অবস্থা রয়েছে, যেখানে একজন লোক জ্ঞান পায় না, এমনকি উপরোল্লিখিত সকল অবস্থার উপস্থিতি থাকলেও জ্ঞান পাওয়া যায় না। গেটিয়ার দুটো চিন্তন-পরীক্ষণের (thought experiments) প্রস্তাব দিয়েছেন, যেগুলো ‘গেটিয়ার মামলা’ (Gettier cases) বা জ্ঞানের ধ্রপদী ব্যাখ্যার প্রতি বিরুদ্ধ-উদাহরণ হিসেবে পরিচিত। প্রথম মামলায় স্মিথ ও জোনস নামক দুইজন মানুষকে যুক্ত রাখা হয়, যারা একই চাকরির জন্য তাদের আবেদনের ফলাফল আশা করছে। | The Gettier problem, in the field of epistemology, is a landmark philosophical problem with our understanding of knowledge. Attributed to American philosopher Edmund Gettier, Gettier - type counterexamples (called ``Gettier - cases &#x27;&#x27;) challenged the long - held justified true belief (or JTB) account of knowledge. On the JTB account, knowledge is equivalent to justified true belief, and if all three conditions (justification, truth, and belief) are met of a given claim, then we have knowledge of that proposition. In his three - page 1963 paper, titled`` Is Justified True Belief Knowledge?&#x27;&#x27;, Gettier showed, by means of two counterexamples, that there were cases where individuals had justified the true belief of a claim but still failed to know it. Thus, Gettier claimed to have shown that the JTB account was inadequate -- it could not account for all of the knowledge. The JTB account was first credited to Plato, though Plato argued against this very account of knowledge in the Theaetetus (210a).
+টি সংস্থা হিসাবে কাজ করে। CMC-এর চেয়ারম্যান হলেন PLA-এর কমান্ডার-ইন-চিফ, অফিসহোল্ডারও সাধারণত CCP-এর সাধারণ সম্পাদক হন, যা তাদেরকে চীনের সর্বশ্রেষ্ঠ নেতা করে তোলে। | The People&#x27;s Liberation Army (PLA) is the armed wing of the Chinese Communist Party (CCP) and the principal military force of the People&#x27;s Republic of China. The PLA consists of five service branches: the Ground Force, Navy, Air Force, Rocket Force, and Strategic Support Force. It is under the leadership of the Central Military Commission (CMC) with its chairman as commander-in-chief.
 
-### test_query902 · negative_test_query902_00000 · PARTIAL
+### test_query497 · negative_test_query497_00003 · PARTIAL
 
-Windows 196235 / 573944 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15100 passage 2
+Windows 191382 / 571982 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 14967 passage 0
 
-Speed is time derivative of traversed distance
+Most Chinese land neighbors and several maritime borders match
 
 Evaluation | Training
 ---|---
-কোনো বস্তু একক সময়ে যে দূরত্ব অতিক্রম করে, সাধারণভাবে তাকে দ্রুতি (speed) বলে। প্রকৃতপক্ষে একটি বস্তুর বেগের মানই হচ্ছে তার দ্রুতির পরিমাপ। অন্য কথায়: একটি বস্তু একক সময়ে যে দূরত্ব অতিক্রম করে, তাকেই দ্রুতি বলা যেতে পারে। ক্যালকুলাস অনুযায়ী, দ্রুতি হলো সময়ের সাথে দূরত্বের পরিবর্তনের হার। | ,. If s is the length of the path travelled until time t, the speed equals the time derivative of s: v = \frac{ds}{dt}. In the special case where the velocity is constant (that is, constant speed in a straight line), this can be simplified to v=s/t. The average speed over a finite time
+চীনের স্থলসীমার দৈর্ঘ্য প্রায় ২২,৮০০ কিলোমিটার। চীনের পূর্ব দিকে উত্তর কোরিয়া, উত্তর দিকে মঙ্গোলিয়া, উত্তর -পূর্ব দিকে রাশিয়া, উত্তর-পশ্চিম দিকে কাজাকিস্তান, কিরগিজস্তান, ও তাজিকিস্তান, পশ্চিম ও দক্ষিণ-পশ্চিম দিকে আফগানিস্তান, পাকিস্তান, ভারত, নেপাল, ও ভুটান, দক্ষিণ দিকে মিয়ানমার, লাওস ও ভিয়েতনাম। পূর্ব ও দক্ষিণ-পূর্ব দিকে দক্ষিণ কোরিয়া, জাপান, ফিলিপাইন, ব্রুনাই, মালয়েশিয়া ও ইন্দোনেশিয়ার সঙ্গে চীনের | other country except Russia, which also borders 14. China extends across much of East Asia, bordering Vietnam, Laos, and Myanmar (Burma) in Southeast Asia; India, Bhutan, Nepal, Afghanistan, and Pakistan in South Asia; Tajikistan, Kyrgyzstan and Kazakhstan in Central Asia; and Russia, Mongolia, and North Korea in Inner Asia and Northeast Asia. Additionally, China shares maritime boundaries with South Korea, Japan, Vietnam, and the
 
-### test_query902 · negative_test_query902_00000 · PARTIAL
+### test_query497 · negative_test_query497_00003 · PARTIAL
 
-Windows 196235 / 573951 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15100 passage 9
+Windows 191382 / 571983 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14967 passage 1
 
-Speed equals distance&#x27;s rate of change with time
+Central and northern neighbors and several maritime borders match
 
 Evaluation | Training
 ---|---
-কোনো বস্তু একক সময়ে যে দূরত্ব অতিক্রম করে, সাধারণভাবে তাকে দ্রুতি (speed) বলে। প্রকৃতপক্ষে একটি বস্তুর বেগের মানই হচ্ছে তার দ্রুতির পরিমাপ। অন্য কথায়: একটি বস্তু একক সময়ে যে দূরত্ব অতিক্রম করে, তাকেই দ্রুতি বলা যেতে পারে। ক্যালকুলাস অনুযায়ী, দ্রুতি হলো সময়ের সাথে দূরত্বের পরিবর্তনের হার। | v = \frac{ds}{dt}. In the special case where the velocity is constant (that is, constant speed in a straight line), this can be simplified to v=s/t. The average speed over a finite time interval is the total distance travelled divided by the time duration. Instantaneous speed Speed at some instant, or assumed constant during a very short period of time, is called instantaneous speed. By looking at a speedometer, one can read the instantaneous speed of a car at any instant. A car travelling at 50 km/h generally goes for less than one hour at a constant speed, but if it did go at that speed for a full hour, it would travel 50 km. If the vehicle continued at that speed for half an hour, it would cover half that distance (25 km). If it continued for only one minute, it would cover about 833 m. Average speed Different from instantaneous speed, average speed is defined as the total distance covered divided by the time interval. For example, if a distance of 80 kilometres is driven in 1 hour, the average speed is 80 kilometres per hour. Likewise, if 320 kilometres are travelled
+চীনের স্থলসীমার দৈর্ঘ্য প্রায় ২২,৮০০ কিলোমিটার। চীনের পূর্ব দিকে উত্তর কোরিয়া, উত্তর দিকে মঙ্গোলিয়া, উত্তর -পূর্ব দিকে রাশিয়া, উত্তর-পশ্চিম দিকে কাজাকিস্তান, কিরগিজস্তান, ও তাজিকিস্তান, পশ্চিম ও দক্ষিণ-পশ্চিম দিকে আফগানিস্তান, পাকিস্তান, ভারত, নেপাল, ও ভুটান, দক্ষিণ দিকে মিয়ানমার, লাওস ও ভিয়েতনাম। পূর্ব ও দক্ষিণ-পূর্ব দিকে দক্ষিণ কোরিয়া, জাপান, ফিলিপাইন, ব্রুনাই, মালয়েশিয়া ও ইন্দোনেশিয়ার সঙ্গে চীনের | South Asia; Tajikistan, Kyrgyzstan and Kazakhstan in Central Asia; and Russia, Mongolia, and North Korea in Inner Asia and Northeast Asia. Additionally, China shares maritime boundaries with South Korea, Japan, Vietnam, and the Philippines. Landscape and climate The territory of China lies between latitudes 18° and 54° N, and longitudes 73° and 135° E. China&#x27;s landscapes vary significantly across its vast width. In the east, along the shores of the Yellow Sea and the East China Sea, there are extensive and densely populated alluvial plains, while on the edges of the Inner Mongolian plateau in the north, broad grasslands predominate. Southern China is dominated by hills and low mountain ranges, while the central-east hosts the deltas of China&#x27;s two major rivers, the Yellow River and the Yangtze River. Other major rivers include the Xi, Mekong, Brahmaputra and Amur. To the west sit major mountain ranges, most notably the Himalayas. High plateaus feature among the more arid landscapes of the north, such as the Taklamakan and the Gobi Desert. The world&#x27;s highest point, Mount
 
-### test_query902 · negative_test_query902_00001 · PARTIAL
+### test_query497 · negative_test_query497_00005 · PARTIAL
 
-Windows 196236 / 573943 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15100 passage 2
+Windows 191388 / 679258 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 6822 passage 7
 
-Speed magnitude of velocity and distance over time
+Shanghai is largest city and major commercial port
 
 Evaluation | Training
 ---|---
-দ্রুতি একটি স্কেলার রাশি; অর্থাৎ এর কোনো দিক নেই। কারণ দূরত্বেরও কোনো দিক নেই, দিক আছে সরণের। দ্রুতির ভেক্টর রাশি হচ্ছে বেগ। দ্রুতির মাত্রা হচ্ছে এবং একক হচ্ছে । দূরত্বকে d এবং সময়কে t দ্বারা প্রকাশ করলে দ্রুতির রাশিমালা দাড়ায়: | ity physics, the concept of rapidity replaces the classical idea of speed. Definition The Italian physicist Galileo Galilei is credited with being the first to measure speed by considering the distance covered and the time it takes. Galileo defined speed as the distance covered per unit of time. In equation form, this is v = \frac{d}{t}, where v is speed, d is distance, and t is time. A cyclist who covers 30 metres in a time of 2 seconds, for example, has a speed of 15 metres per second. Objects in motion often have variations in speed (a car might travel along a street at 50 km/h, slow to 0 km/h, and then reach 30 km/h). In mathematical terms, the speed v is defined as the magnitude of the velocity \boldsymbol{v}, that is, the derivative of the position \boldsymbol{r} with respect to time: v \left&#124;\boldsymbol v\right&#124; \left&#124;\dot {\boldsymbol r}\right&#124; = \left&#124;\frac{d\boldsymbol r}{dt}\right&#124;\,. If s is the length of the path travelled until time t, the speed equals the time derivative of s: v = \frac{ds}{dt}. In the special case where the velocity is constant (that
+রাজধানী এবং দেশের সাংস্কৃতিক, অর্থনৈতিক ও যোগাযোগ কেন্দ্র। ইয়াংছে নদীর কাছে অবস্থিত সাংহাই শহর সবচেয়ে জনবহুল শহর, বৃহত্তম শিল্প ও বাণিজ্য নগরী এবং চীনের প্রধান বন্দর। | Assistant: Shanghai is a sprawling metropolis and the largest city in China, known for its vibrant and fast-paced atmosphere. The city is famous for its iconic skyline, filled with towering skyscrapers like the Oriental Pearl Tower and Shanghai Tower. Shanghai is a global financial hub and an important center for trade and commerce, with a rich history as a major port city. Visitors to Shanghai can explore the historic waterfront area known as the Bund, which offers stunning views of the city&#x27;s modern architecture and the Huangpu River. Shanghai is also renowned for its diverse range of cuisine, from traditional Chinese dishes to international fare, making it a popular destination for food lovers.
 
-### test_query902 · negative_test_query902_00001 · PARTIAL
+### test_query497 · negative_test_query497_00006 · PARTIAL
 
-Windows 196236 / 573939 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15100 passage 0
+Windows 191389 / 460435 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4951 passage 7
 
-Scalar velocity magnitude, distance/time dimension and units
+Cold dry northern winds versus moist warm summer monsoon
 
 Evaluation | Training
 ---|---
-দ্রুতি একটি স্কেলার রাশি; অর্থাৎ এর কোনো দিক নেই। কারণ দূরত্বেরও কোনো দিক নেই, দিক আছে সরণের। দ্রুতির ভেক্টর রাশি হচ্ছে বেগ। দ্রুতির মাত্রা হচ্ছে এবং একক হচ্ছে । দূরত্বকে d এবং সময়কে t দ্বারা প্রকাশ করলে দ্রুতির রাশিমালা দাড়ায়: | In everyday use and in kinematics, the speed of an object is the magnitude of its velocity (the rate of change of its position); it is thus a scalar quantity. The average speed of an object in an interval of time is the distance travelled by the object divided by the duration of the interval; the instantaneous speed is the limit of the average speed as the duration of the time interval approaches zero. Speed has the dimensions of distance divided by time. The SI unit of speed is the metre per second, but the most common unit of speed in everyday usage is the kilometre per hour or, in the US and the UK, miles per hour. For air and marine travel the knot is commonly used. The fastest possible speed at which energy or information can travel, according to special relativity, is the speed of light in a vacuum c = metres per second (approximately or ). Matter cannot quite reach the speed of light, as this would require an infinite amount of energy. In relativity physics, the concept of rapidity replaces the classical idea of speed. Definition The Italian physicist Galileo Galilei
+চীনের বেশিরভাগ উত্তর নাতিশীতোষ্ণ অঞ্চলে অবস্থিত, যা স্বতন্ত্র ঋতু এবং একটি মহাদেশীয় মৌসুমী জলবায়ু দ্বারা চিহ্নিত। বছরের সেপ্টেম্বর থেকে এপ্রিল পর্যন্ত সাইবেরিয়া এবং মঙ্গোলীয় মালভূমি থেকে শুষ্ক ও ঠান্ডা বর্ষা বয়ে যায়, যার ফলে ঠান্ডা ও শুষ্ক শীত হয় এবং উত্তর ও দক্ষিণ চীনের তাপমাত্রার মধ্যে বড় পার্থক্য দেখা যায়। এপ্রিল থেকে সেপ্টেম্বর পর্যন্ত উষ্ণ এবং আর্দ্র বর্ষা সাগর থেকে পূর্ব ও দক্ষিণে প্রবাহিত | the Sino-Nepalese border. The country&#x27;s lowest point, and the world&#x27;s third-lowest, is the dried lake bed of Ayding Lake (−154m) in the Turpan Depression. China&#x27;s climate is mainly dominated by dry seasons and wet monsoons, which lead to pronounced temperature differences between winter and summer. In the winter, northern winds coming from high-latitude areas are cold and dry; in summer, southern winds from coastal areas at lower latitudes are warm and moist. The climate in China differs from region to region because of the country&#x27;s highly complex topography. A major environmental issue in China is the continued expansion of its deserts, particularly the Gobi Desert. Although barrier tree lines planted since the 1970s have reduced the frequency of sandstorms, prolonged drought and poor agricultural practices have resulted in dust storms plaguing northern China each spring, which then spread to other parts of east Asia, including Korea and Japan. China&#x27;s environmental watchdog, SEPA, stated in 2007 that China is losing a million acres (4,000 km²) per year to
 
-### test_query903 · negative_test_query903_00002 · PARTIAL
+### test_query498 · negative_test_query498_00001 · PARTIAL
 
-Windows 196245 / 1295683 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 6477 passage 4
+Windows 191397 / 443854 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4071 passage 3
 
-Digital books readable on computers and tablets
+Nonplanar definition and spherical and hyperbolic examples
 
 Evaluation | Training
 ---|---
-ই-বুক বা পিডিএফ নামে বইয়ের এক ধরনের (সফট কপি) ফাইল আছে, যা কম্পিউটার, ট্যাবলেট কম্পিউটার ইত্যাদি ব্যবহার করে পড়তে হয় এবং সহজে বহনযোগ্য। বই জ্ঞানার্জনের প্রধানতম মাধ্যম। | Electronic book Or E-book - is a book-length publication in digital form, consisting of text, images, or both, and produced on, published through, and readable on computers or other electronic devices. Sometimes the equivalent of a conventional printed book, e-books can also be born digital. The Oxford Dictionary of English defines the e-book as “an electronic version of a printed book,” but e-books can and do exist without any printed equivalent. E-books are usually read on dedicated e-book readers or general purpose computer tablets. Personal computers and many mobile phones (most smart phones) can also be used to read e-books.
+একটি অসামতলিক (নন-প্লানার) ত্রিভুজ হল একটি ত্রিভুজ যা একটি সমতলের উপর অবস্থান করে না। অ-ইউক্লিডীয় জ্যামিতিতে অসামতলিক ত্রিভুজের কিছু উদাহরণ হল গোলাকার জ্যামিতিতে গোলাকার ত্রিভুজ এবং পরাবৃত্তীয় (হাইপারবোলিক) জ্যামিতিতে পরাবৃত্তীয় (হাইপারবোলিক) ত্রিভুজ । | weights that would have to be put on the three vertices in order to balance the otherwise weightless triangle on the given point. Non-planar triangles A non-planar triangle is a triangle which is not contained in a (flat) plane. Some examples of non-planar triangles in non-Euclidean geometries are spherical triangles in spherical geometry and hyperbolic triangles in hyperbolic geometry. While the measures of the internal angles in planar triangles always sum to 180°, a hyperbolic triangle has measures of angles that sum to less than 180°, and a spherical triangle has measures of angles that sum to more than 180°. A hyperbolic triangle can be obtained by drawing on a negatively curved surface, such as a saddle surface, and a spherical triangle can be obtained by drawing on a positively curved surface such as a sphere. Thus, if one draws a giant triangle on the surface of the Earth, one will find that the sum of the measures of its angles is greater than 180°; in fact it will be between 180° and 540°. In particular it is possible to draw a triangle on a sphere such that the
 
-### test_query903 · negative_test_query903_00002 · PARTIAL
+### test_query498 · negative_test_query498_00002 · PARTIAL
 
-Windows 196245 / 1295682 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 6477 passage 2
+Windows 191398 / 443855 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4071 passage 3
 
-Electronic books readable on multiple device types
+Spherical triangle angles sum above 180 degrees
 
 Evaluation | Training
 ---|---
-ই-বুক বা পিডিএফ নামে বইয়ের এক ধরনের (সফট কপি) ফাইল আছে, যা কম্পিউটার, ট্যাবলেট কম্পিউটার ইত্যাদি ব্যবহার করে পড়তে হয় এবং সহজে বহনযোগ্য। বই জ্ঞানার্জনের প্রধানতম মাধ্যম। | An eBook is an electronic version of a book. An eBook allows users to read publications on any screen with a browser that supports Flash. An eBook looks similar to a print book with all of the layout, figures and images intact. You can read the eBooks on a number of devices, like your iPhone, iPad, and android phones. You can also read them online. You can place your order and the book will get added to your bookshelf. You can start reading your books from your account. You will need to make an account to purchase and read the eBook. Whether you are a resident or a trainee, preparing for board examinations or just looking for a superbly organized reference: Dx-Direct is the high-yield choice for you!
+যদিও সামতলিক ত্রিভুজের অভ্যন্তরীণ কোণগুলির সমষ্টি সর্বদা ১৮০ ° হয়, একটি পরাবৃত্তীয় ত্রিভুজের কোণগুলির সমষ্টি ১৮০° এর কম হয় এবং একটি গোলাকার ত্রিভুজের কোণগুলির সমষ্টি ১৮০° এর বেশি হয়। একটি পরাবৃত্তীয় ত্রিভুজ একটি ঋণাত্মকভাবে ন্যুব্জ পৃষ্ঠের উপর অঙ্কন করে পাওয়া যায়, যেমন একটি স্যাডল পৃষ্ঠ, এবং একটি গোলকের মতো একটি ধনাত্মকভাবে ন্যুব্জ পৃষ্ঠে অঙ্কন করে একটি গোলাকার ত্রিভুজ পাওয়া যায়। এইরূপে, কেউ যদি | the sum of the measures of its angles is greater than 180°; in fact it will be between 180° and 540°. In particular it is possible to draw a triangle on a sphere such that the measure of each of its internal angles is equal to 90°, adding up to a total of 270°. Specifically, on a sphere the sum of the angles of a triangle is 180° × (1 + 4f), where f is the fraction of the sphere&#x27;s area which is enclosed by
 
-### test_query903 · negative_test_query903_00005 · PARTIAL
+### test_query498 · negative_test_query498_00002 · PARTIAL
 
-Windows 196249 / 1616158 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 24345 passage 5
+Windows 191399 / 443855 · Qwen rank 2 · Bison SAME · `benchmark_chains/ctx_train2.jsonl` line 4071 passage 3
 
-Reusable wax-covered wood tablets served for notes
+Spherical sums exceed 180 and can reach 270
 
 Evaluation | Training
 ---|---
-পুরু মোমের আবরণে আচ্ছাদিত কাঠের টুকরো যা লেখার ছাপ রেকর্ড করার জন্য যথেষ্ট। এগুলোকে সাধারণত স্কুলে লেখা, হিসাবরক্ষণ এবং নোট নেওয়ার জন্য ব্যবহার করা হতো। মোম গলিয়ে এটিকে পুনরায় ব্যবহারযোগ্য ট্যাবলেটে রুপান্তর করা যেত। | The Romans used precursors made of reusable wax-covered tablets of wood for taking notes and other informal writings. Two ancient polyptychs, a pentaptych and octoptych excavated at Herculaneum, used a unique connecting system that presages later sewing on of thongs or cords. A first evidence of the use of papyrus in codex form comes from the Ptolemaic period in Egypt, as a find at the University of Graz shows.
+জ পৃষ্ঠে অঙ্কন করে একটি গোলাকার ত্রিভুজ পাওয়া যায়। এইরূপে, কেউ যদি পৃথিবীর পৃষ্ঠে একটি অতিকায় ত্রিভুজ অঙ্কন করে, তবে কেউ দেখতে পাবে যে এর কোণগুলির সমষ্টি ১৮০° এর চেয়ে বেশি; প্রকৃতপক্ষে এটি ১৮০° এবং ৫৪০° এর মধ্যে হবে। বিশেষত একটি গোলকের উপর একটি ত্রিভুজ আঁকা সম্ভব যাতে এর প্রতিটি অভ্যন্তরীণ কোণের পরিমাপ ৯০° এর সমান হয়, যার সমষ্টি ২৭০° পর্যন্ত হতে পারে। | the sum of the measures of its angles is greater than 180°; in fact it will be between 180° and 540°. In particular it is possible to draw a triangle on a sphere such that the measure of each of its internal angles is equal to 90°, adding up to a total of 270°. Specifically, on a sphere the sum of the angles of a triangle is 180° × (1 + 4f), where f is the fraction of the sphere&#x27;s area which is enclosed by
 
-### test_query903 · negative_test_query903_00005 · PARTIAL
+### test_query498 · negative_test_query498_00002 · PARTIAL
 
-Windows 196248 / 1489775 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 4790 passage 14
+Windows 191399 / 443863 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4071 passage 8
 
-Clay tablets and stylus impressions formed cuneiform
+Earth example yields triangle with three right angles
 
 Evaluation | Training
 ---|---
-ট্যাবলেট বা ফলক প্রাকৃতিকভাবে শক্তিশালী একটি লিখন মাধ্যম যা সাময়িক পরিবহন এবং লেখার উপযোগী। কাদামাটির ট্যাবলেটগুলো চ্যাপ্টা এবং বেশিরভাগই শুকনো মাটির টুকরো যা সহজেই বহন করা যায়। এর উপর স্টাইলাস দিয়ে লেখা হতো। এগুলো একটি লিখন মাধ্যম হিসাবে ব্যবহৃত হয়েছিল, বিশেষত ব্রোঞ্জ এবং লৌহ যুগে কিউনিফর্মে লেখার জন্য। মোমের ট্যাবলেটগুলো ছিল যথেষ্ট পুরু মোমের আবরণে আচ্ছাদিত কাঠের টুকরো যা লেখার ছাপ রেকর্ড করার জন্য | Much of what researchers know about Mesopotamian music comes from clay tablets. Scribes would use a reed stylus to make wedge-shaped impressions in wet clay, and the tablets would be baked. Using this cuneiform script, they recorded texts that listed genres and song titles, included instructions on how to play instruments, and articulated their music theory. By piecing together thousands of surviving tablets, as well as examining surviving artworks and instruments, researchers have been able to offer a detailed picture of Mesopotamian music culture.
+জ পৃষ্ঠে অঙ্কন করে একটি গোলাকার ত্রিভুজ পাওয়া যায়। এইরূপে, কেউ যদি পৃথিবীর পৃষ্ঠে একটি অতিকায় ত্রিভুজ অঙ্কন করে, তবে কেউ দেখতে পাবে যে এর কোণগুলির সমষ্টি ১৮০° এর চেয়ে বেশি; প্রকৃতপক্ষে এটি ১৮০° এবং ৫৪০° এর মধ্যে হবে। বিশেষত একটি গোলকের উপর একটি ত্রিভুজ আঁকা সম্ভব যাতে এর প্রতিটি অভ্যন্তরীণ কোণের পরিমাপ ৯০° এর সমান হয়, যার সমষ্টি ২৭০° পর্যন্ত হতে পারে। | to a total of 270°. Specifically, on a sphere the sum of the angles of a triangle is 180° × (1 + 4f), where f is the fraction of the sphere&#x27;s area which is enclosed by the triangle. For example, suppose that we draw a triangle on the Earth&#x27;s surface with vertices at the North Pole, at a point on the equator at 0° longitude, and a point on the equator at 90° West longitude. The great circle line between the latter two points is the equator, and the great circle line between either of those points and the North Pole is a line of longitude; so there are right angles at the two points on the equator. Moreover, the angle at the North Pole is also 90° because the other two vertices differ by 90° of longitude. So the sum of the angles in this triangle is . The triangle encloses 1/4 of the northern hemisphere (90°/360° as viewed from the North Pole) and therefore 1/8 of the Earth&#x27;s surface, so in the formula ; thus the formula correctly gives the sum of the triangle&#x27;s angles as 270°. From the above angle sum formula we can also see that the Earth&#x27;s surface is locally flat: If
 
-### test_query903 · negative_test_query903_00006 · PARTIAL
+### test_query498 · negative_test_query498_00003 · PARTIAL
 
-Windows 196250 / 1616158 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 24345 passage 5
+Windows 191401 / 443863 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train2.jsonl` line 4071 passage 8
 
-Linked Roman wooden wax tablets prefigure bound books
+Same great circles, right angles and one-eighth area
 
 Evaluation | Training
 ---|---
-একাধিক মোমের ট্যাবলেট একত্রে বাঁধার প্রথা (রোমান পুগিলারেস) সম্ভবত আধুনিক বাঁধাই করা বইয়ের (কোডেক্স) সম্ভাব্য অগ্রদূত। কোডেক্স (কাঠের ব্লক) শব্দের ব্যুৎপত্তিও ইঙ্গিত করে যে হয়তো এটি কাঠ-মোমের ট্যাবলেট থেকে তৈরি হয়েছিল | The Romans used precursors made of reusable wax-covered tablets of wood for taking notes and other informal writings. Two ancient polyptychs, a pentaptych and octoptych excavated at Herculaneum, used a unique connecting system that presages later sewing on of thongs or cords. A first evidence of the use of papyrus in codex form comes from the Ptolemaic period in Egypt, as a find at the University of Graz shows.
+ু দু&#x27;টির যে কোনো একটির এবং উত্তর মেরুর মধ্যবর্তী বৃহৎ বৃত্ত রেখাটি হল একটি দ্রাঘিমারেখা; তাই বিষুবরেখার দুটি বিন্দুতে সমকোণ রয়েছে। অধিকন্তু, উত্তর মেরুতে কোণটিও ৯০° কারণ অন্য দুটি শীর্ষবিন্দু ৯০° দ্রাঘিমাংশ দ্বারা পৃথক। সুতরাং এই ত্রিভুজের কোণগুলির সমষ্টি হল । ত্রিভুজটি উত্তর গোলার্ধের ১/৪ অংশ (৯০°/৩৬০° উত্তর মেরুর পরিপ্রেক্ষিতে) এবং তাই সমগ্র পৃথিবীপৃষ্ঠের ১/৮ ভাগ, তাই সূত্রে ; এইরূপে সূত্রটি সঠিকভাবেই | to a total of 270°. Specifically, on a sphere the sum of the angles of a triangle is 180° × (1 + 4f), where f is the fraction of the sphere&#x27;s area which is enclosed by the triangle. For example, suppose that we draw a triangle on the Earth&#x27;s surface with vertices at the North Pole, at a point on the equator at 0° longitude, and a point on the equator at 90° West longitude. The great circle line between the latter two points is the equator, and the great circle line between either of those points and the North Pole is a line of longitude; so there are right angles at the two points on the equator. Moreover, the angle at the North Pole is also 90° because the other two vertices differ by 90° of longitude. So the sum of the angles in this triangle is . The triangle encloses 1/4 of the northern hemisphere (90°/360° as viewed from the North Pole) and therefore 1/8 of the Earth&#x27;s surface, so in the formula ; thus the formula correctly gives the sum of the triangle&#x27;s angles as 270°. From the above angle sum formula we can also see that the Earth&#x27;s surface is locally flat: If
 
-### test_query904 · negative_test_query904_00000 · SAME
+### test_query498 · negative_test_query498_00003 · PARTIAL
 
-Windows 196253 / 512336 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 9575 passage 2
+Windows 191402 / 443864 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4071 passage 8
 
-Sunni revival, geographic spread, Darul Uloom and Waliullah
+Spherical formula gives 270-degree example total
 
 Evaluation | Training
 ---|---
-দেওবন্দি (পশতু এবং , , , ) হল সুন্নি ইসলাম কেন্দ্রিক একটি পুনর্জাগরণবাদী আন্দোলন। এর কেন্দ্র প্রাথমিকভাবে ভারত, পাকিস্তান, আফগানিস্তান ও বাংলাদেশ। বর্তমানে যুক্তরাজ্য ও দক্ষিণ আফ্রিকাতেও এর বিস্তার ঘটেছে। নামটি ভারতের দেওবন্দ নামক স্থান থেকে এসেছে। এখানে দারুল উলুম দেওবন্দ নামক মাদ্রাসা অবস্থিত। এই আন্দোলন পণ্ডিত শাহ ওয়ালিউল্লাহ (১৭০৩-১৭৬২) দ্বারা অনুপ্রাণিত। ব্রিটিশদের বিরুদ্ধে ব্যর্থ সিপাহী বিদ্রোহের এক | Deobandi (Pashto and Persian: دیو بندی‎ ‎ , Urdu: ‎ , Bengali: দে��বন্দী , Hindi: देवबन्दी ) is a revivalist movement within Sunni (primarily Hanafi) Islam. It is centered in India, Pakistan, Afghanistan, and Bangladesh, has recently spread to the United Kingdom, and has a presence in South Africa. The name derives from Deoband, India, where the school Darul Uloom Deoband is situated. The movement was inspired by scholar Shah Waliullah Dehlawi (1703–1762), and was founded in 1867 in the wake of the failed Sepoy Rebellion in northern India a decade earlier.
+ই সমগ্র পৃথিবীপৃষ্ঠের ১/৮ ভাগ, তাই সূত্রে ; এইরূপে সূত্রটি সঠিকভাবেই ত্রিভুজের কোণগুলির সমষ্টি ২৭০° প্রদান করে। | ormula ; thus the formula correctly gives the sum of the triangle&#x27;s angles as 270°. From the above angle sum formula we can also see that the Earth&#x27;s surface is locally flat: If we draw an arbitrarily small triangle in the neighborhood of one point on the Earth&#x27;s surface, the fraction f of the Earth&#x27;s surface which is enclosed by the triangle will be arbitrarily close to zero. In this case the angle sum
 
-### test_query904 · negative_test_query904_00000 · PARTIAL
+### test_query498 · negative_test_query498_00004 · PARTIAL
 
-Windows 196253 / 1618662 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 24775 passage 15
+Windows 191403 / 443871 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4071 passage 12
 
-Sunni revival formed around Deoband after 1857 rebellion
+Rectangular convenience versus triangular structural strength
 
 Evaluation | Training
 ---|---
-দেওবন্দি (পশতু এবং , , , ) হল সুন্নি ইসলাম কেন্দ্রিক একটি পুনর্জাগরণবাদী আন্দোলন। এর কেন্দ্র প্রাথমিকভাবে ভারত, পাকিস্তান, আফগানিস্তান ও বাংলাদেশ। বর্তমানে যুক্তরাজ্য ও দক্ষিণ আফ্রিকাতেও এর বিস্তার ঘটেছে। নামটি ভারতের দেওবন্দ নামক স্থান থেকে এসেছে। এখানে দারুল উলুম দেওবন্দ নামক মাদ্রাসা অবস্থিত। এই আন্দোলন পণ্ডিত শাহ ওয়ালিউল্লাহ (১৭০৩-১৭৬২) দ্বারা অনুপ্রাণিত। ব্রিটিশদের বিরুদ্ধে ব্যর্থ সিপাহী বিদ্রোহের এক | The Deobandi movement or Deobandism is a revivalist movement within Sunni Islam that adheres to the Hanafi school of law. It formed in the late 19th century around the Darul Uloom Madrassa in Deoband, India, from which the name derives, by Muhammad Qasim Nanautavi, Rashid Ahmad Gangohi, and several others, after the Indian Rebellion of 1857–58. They consider themselves the continuation of Ahlus Sunnah wal Jamaat. The main purpose of this movement was to reject the grave worshipping, shirk and protect the orthodoxy of Islam from Bidah, as well as the influence of non-Muslim cultures on the Muslim of South Asia. The movement pioneered education in religious sciences through the Dars-i-Nizami associated with the Lucknow-based ulema of Firangi Mahal with the goal of preserving traditional Islamic teachings from the influx of modernist, secular ideas during British colonial rule. The Deobandi movement&#x27;s Indian clerical wing, Jamiat Ulema-e-Hind, was founded in 1919 and played a major role in the Indian independence movement through its participation in the Pan-Islamist Khalifat
+আয়তক্ষেত্র অট্টালিকার জন্য সাধারণ জ্যামিতিক আকার এবং সবচেয়ে জনপ্রিয় হয়েছে কারণ আকারটি স্তূপাকারে রাখা যায় এবং সংগঠিত করা সহজ; একটি মানদন্ড হিসাবে, আয়তাকার আকৃতির অট্টালিকার ভিতরে খাপ খাওয়ানোর জন্য আসবাবপত্র এবং দৃঢ়সংলগ্ন আসবাব (ফিক্সচার) উদ্ভাবন করা সহজ। কিন্তু ত্রিভুজ, ধারণাগতভাবে ব্যবহার করা আরও কঠিন হলেও প্রচুর শক্তি প্রদান করে। যেহেতু কম্পিউটার প্রযুক্তি স্থপতিদের সৃজনশীল নতুন অট্টালিকা | is locally flat: If we draw an arbitrarily small triangle in the neighborhood of one point on the Earth&#x27;s surface, the fraction f of the Earth&#x27;s surface which is enclosed by the triangle will be arbitrarily close to zero. In this case the angle sum formula simplifies to 180°, which we know is what Euclidean geometry tells us for triangles on a flat surface. Triangles in construction Rectangles have been the most popular and common geometric form for buildings since the shape is easy to stack and organize; as a standard, it is easy to design furniture and fixtures to fit inside rectangularly shaped buildings. But triangles, while more difficult to use conceptually, provide a great deal of strength. As computer technology helps architects design creative new buildings, triangular shapes are becoming increasingly prevalent as parts of buildings and as the primary shape for some types of skyscrapers as well as building materials. In Tokyo in 1989, architects had wondered whether it was possible to build a 500-story tower to provide affordable office space for this densely packed
 
-### test_query904 · negative_test_query904_00000 · PARTIAL
+### test_query498 · negative_test_query498_00004 · PARTIAL
 
-Windows 196253 / 468153 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5406 passage 3
+Windows 191404 / 443872 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4071 passage 12
 
-Indo-Pakistani Deobandi reform centered on Darul Uloom
+Tokyo 500-storey affordable office proposal in 1989
 
 Evaluation | Training
 ---|---
-দেওবন্দি (পশতু এবং , , , ) হল সুন্নি ইসলাম কেন্দ্রিক একটি পুনর্জাগরণবাদী আন্দোলন। এর কেন্দ্র প্রাথমিকভাবে ভারত, পাকিস্তান, আফগানিস্তান ও বাংলাদেশ। বর্তমানে যুক্তরাজ্য ও দক্ষিণ আফ্রিকাতেও এর বিস্তার ঘটেছে। নামটি ভারতের দেওবন্দ নামক স্থান থেকে এসেছে। এখানে দারুল উলুম দেওবন্দ নামক মাদ্রাসা অবস্থিত। এই আন্দোলন পণ্ডিত শাহ ওয়ালিউল্লাহ (১৭০৩-১৭৬২) দ্বারা অনুপ্রাণিত। ব্রিটিশদের বিরুদ্ধে ব্যর্থ সিপাহী বিদ্রোহের এক | personal devotion to Muhammad. Since partition of India and Pakistan in 1947, it has addressed leading political issues for Muslims. It has spread to South Africa, Europe, United States of America and in Australia with the help of their missionary movements like Dawat-e-Islami and World Islamic Mission. While Deobandi movement is an Indo-Pakistani reformist movement centered around the institution of Dar al-Ulum of Deoband, India.The school was founded in 1867 and is much influenced by the Wahhabi movement in Saudi Arabia. Alternatively, the Salafi (also known as Wahhabi or Ahl al-Hadith) is an ultra-orthodox Islamic movement which either rejects or doesn&#x27;t strictly follow all four schools of Sunni thought, and they claim to take the first generation of Muslims as exemplary models. Shia The Shia constitute 10–20% of Islam and are its second-largest branch.See &#42; &#42; &#42; &#42; &#42; [https://books.google.com/books?idnVcmKRyID2EC&amp;pg PA15&amp;dq&amp;hl en&amp;eie4XoTt-TDIaL8gOG692iCg&amp;sa X&amp;oibook_result&amp;ct result&amp;resnum6&amp;ved 0CFEQ6AEwBTgU#vonepage&amp;q sunni%2075%25
+করে। যেহেতু কম্পিউটার প্রযুক্তি স্থপতিদের সৃজনশীল নতুন অট্টালিকা উদ্ভাবন করতে সাহায্য করে, তাই ত্রিভুজাকার গঠনগুলি অট্টালিকার অংশ হিসাবে এবং কিছু ধরণের আকাশচুম্বী ভবনের সাথে নির্মাণ সামগ্রীর প্রাথমিক আকৃতি হিসাবে ক্রমবর্ধমানভাবে প্রচলিত হয়ে উঠছে। ১৯৮৯ সালে টোকিওতে, স্থপতিরা ভেবেছিলেন যে এই ঘনবসতিপূর্ণ শহরের জন্য সাশ্রয়ী মূল্যের দপ্তরের স্থান সরবরাহ করার জন্য ৫০০-তলা মিনার (টাওয়ার) তৈরি করা সম্ভব কি না, | well as building materials. In Tokyo in 1989, architects had wondered whether it was possible to build a 500-story tower to provide affordable office space for this densely packed city, but with the danger to buildings from earthquakes, architects considered that a triangular shape would have been necessary if such a building was ever to have been built (it hasn&#x27;t by 2011). In New York City, as Broadway crisscrosses major avenues, the resulting blocks are cut like triangles, and buildings have been built on these shapes; one such building is the triangularly shaped Flatiron Building which real estate people admit has a &quot;warren of awkward spaces
 
-### test_query905 · negative_test_query905_00001 · DIFFERENT
+### test_query498 · negative_test_query498_00004 · PARTIAL
 
-Windows 196266 / 1279491 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 2851 passage 11
+Windows 191405 / 443871 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4071 passage 12
 
-General pre-exam nutrition lacks nuts and named study
+Tokyo architects considered 500-floor affordable office tower
 
 Evaluation | Training
 ---|---
-২. ব্রেন পাওয়ার বৃদ্ধি পায়: আমেরিকার অ্যান্ড্রস ইউনিভার্সিটির গবেষকদের করা এক পরীক্ষায় দেখা গেছে বাদামে এমন কিছু উপাদান রয়েছে, যা কগনিটিভ পাওয়া, সহজ কথায় বললে মস্তিষ্কের ক্ষমতা বৃদ্ধি করতে বিশেষ ভূমিকা পালন করে থাকে। তাই তো পরীক্ষার আগে ছাত্র-ছাত্রীদের নিয়ম করে বাদাম খাওয়ার পরামর্শ দেওয়া হয়ে থাকে। | Para os vestibulandos, Novembro é marcado por grandes emoções. Cinco dos vestibulares mais disputados do país ocorrem neste mês. Entre eles está a Fuvest, que garante vagas para USP e Santa Casa, e a Comvest, que seleciona estudantes para a Unicamp. A longa rotina de estudos faz com que jovens negligenciem os hábitos alimentares saudáveis, o que pode acarretar no mau desempenho durante os testes. Omêga 3, vitamina D, selênio, zinco e colina (nutriente do Complexo B de vitaminas) são substâncias obrigatórias no cardápio do estudante De acordo com Pedro Reinato, coordenador de serviços educacionais da editora Saraiva, a alimentação adequada nas semanas anteriores à prova pode propiciar o aumento da capacidade cognitiva. “Para o melhor desempenho, o cérebro necessita da ingestão equilibrada de nutrientes”, afirma. Omêga 3, vitamina D, selênio, zinco e colina (nutriente do Complexo B de vitaminas) são algumas substâncias obrigatórias no cardápio do estudante, devido à capacidade de atuação na construção do tecido cerebral. Engana-se quem acha que esses
+ের স্থান সরবরাহ করার জন্য ৫০০-তলা মিনার (টাওয়ার) তৈরি করা সম্ভব কি না, কিন্তু ভূমিকম্পের কারণে ভবনগুলির বিপদের জন্য, স্থপতিরা মনে করেছিলেন যে যদি এমন একটি ভবন নির্মাণ করতে হয় তবে ত্রিভুজাকার গঠনের প্রয়োজন। | is locally flat: If we draw an arbitrarily small triangle in the neighborhood of one point on the Earth&#x27;s surface, the fraction f of the Earth&#x27;s surface which is enclosed by the triangle will be arbitrarily close to zero. In this case the angle sum formula simplifies to 180°, which we know is what Euclidean geometry tells us for triangles on a flat surface. Triangles in construction Rectangles have been the most popular and common geometric form for buildings since the shape is easy to stack and organize; as a standard, it is easy to design furniture and fixtures to fit inside rectangularly shaped buildings. But triangles, while more difficult to use conceptually, provide a great deal of strength. As computer technology helps architects design creative new buildings, triangular shapes are becoming increasingly prevalent as parts of buildings and as the primary shape for some types of skyscrapers as well as building materials. In Tokyo in 1989, architects had wondered whether it was possible to build a 500-story tower to provide affordable office space for this densely packed
 
-### test_query905 · negative_test_query905_00002 · PARTIAL
+### test_query498 · negative_test_query498_00006 · PARTIAL
 
-Windows 196267 / 1312985 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 10678 passage 0
+Windows 191408 / 1188849 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 10407 passage 8
 
-Antioxidants reduce cell damage, premature aging and cancer risks
+Triangulation prevents rectangular frame deformation
 
 Evaluation | Training
 ---|---
-৩. ক্যান্সারের মতো রোগ দূরে থাকে: বাদামে উপস্থিত অ্যান্টিঅক্সিডেন্ট ক্যান্সার রোগকে প্রতিরোধ করার পাশাপাশি রোগ প্রতিরোধ ক্ষমতার উন্নতি ঘটানোর মধ্যে দিয়ে নানাবিধ সংক্রমণকে দূরে রাখতেও বিশেষ ভূমিকা পালন করে থাকে। এখানেই শেষ নয়, অ্যান্টিঅক্সিডেন্ট আরও নানা উপকারে লেগে থাকে। যেমন, অ্যাক্সিডেটিভ ট্রেস কমিয়ে কোষেদের ক্ষত রোধ করে, সেই সঙ্গে ত্বকের এবং শরীরের বয়স কমাতেও সাহায্য করে থাকে। | On regroupe sous le terme « antioxydants » certaines vitamines, oligo-éléments et micronutriments présents naturellement dans notre alimentation et qui ont pour effet commun de protéger les cellules de notre organisme contre l’effet des radicaux libres, à l’origine de nombreuses dégradations cellulaires. En excès dans l’organisme, les radicaux libres engendrent un vieillissement prématuré des cellules et favorisent le développement de certaines maladies comme le diabète, le cholestérol, la dégénérescence maculaire liée à l’âge, les maladies cardiovasculaires, les maladies neurodégénératives et les cancers. Les antioxydants sont présents dans de nombreux aliments que nous consommons quotidiennement sous forme de vitamines, de sels minéraux ou d’oligo-éléments. Font partie des antioxydants la vitamine C (fruits et légumes crus), la vitamine E (huiles végétales crues), la vitamine A, les caroténoïdes (végétaux colorés comme la carotte, l’abricot ou l’orange), les polyphénols (fruits et légumes, thé, vin rouge) et enfin les
+ত্রিভুজগুলি মজবুত; কিন্তু একটি আয়তক্ষেত্রের একটি বিন্দুতে চাপ থেকে সামান্তরিকে ভেঙে পড়তে পারে, ত্রিভুজের একটি সহজাত শক্তি থাকে যা পার্শ্বীয় চাপের থেকে কাঠামোকে রক্ষা করে। একটি ত্রিভুজ তার গঠন পরিবর্তন করে না যতক্ষণ না এর বাহুগুলি বেঁকে বা প্রসারিত হয়ে বা ভেঙে যায় বা এর সংযোগস্থলগুলি ভেঙে না যায়; সারাংশে, তিনটি বাহুর প্রত্যেকটি অন্য দুটি বাহুকে অবলম্বন প্রদান করে। একটি আয়তক্ষেত্র, অপরপক্ষে, | os mecanismos sometidos al desgaste, que requiere un mantenimiento y, en el caso de no ser este correcto, puede fallar o descomponerse. En cambio los otros sistemas descriptos son totalmente estáticos, los exime de toda clase de mantenimiento y asegura su funcionamiento permanente. TRANQUERA Los modelos de tranqueras son muchos. Las variaciones de los modelos se corresponden con las de los tamaños, pero siempre dentro de una lógica estructura de tablas o varillas de hierro que siguen las líneas de la estática, impidiendo la deformación del rectángulo. Al rectángulo se lo debe descomponer en triángulos por ser esta la única figura geométrica que por sus propiedades es indeformable. En cuanto al material con que se debe construir una tranquera responderá necesariamente a los esfuerzos a los que esta sometida y podrá ser
 
-### test_query905 · negative_test_query905_00004 · PARTIAL
+### test_query498 · negative_test_query498_00006 · PARTIAL
 
-Windows 196271 / 601519 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17053 passage 5
+Windows 191409 / 443871 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4071 passage 12
 
-Nuts lower LDL and correlate with lower coronary risk
+Triangular shapes increasingly used in architecture and building materials
 
 Evaluation | Training
 ---|---
-াদামের অন্তর্ভুক্তি ঘটান, তাহলেই দেখবেন হার্টের স্বাস্থ্য নিয়ে আর চিন্তায় থাকতে হবে না। আসলে বাদামে উপস্থিত বেশ কিছু কার্যকরি উপাদান শরীরে অন্দরে ভাল কোলেস্টরলের মাত্রা বাড়িয়ে দেয়। ফলে স্বাভাবিকভাবেই খারাপ কোলেস্টরলের মাত্রা কমতে শুরু করে। সেই সঙ্গে কমে হার্টের রোগে আক্রান্ত হওয়ার আশঙ্কাও। | People who consume nuts regularly are less likely to develop coronary heart disease (CHD). Such consumption is also associated with lower mortality from ischemic heart disease, cardiovascular disease, and all causes. Nuts were first linked to protection against CHD in 1993. Consumption of various nuts such as almonds and walnuts can lower serum low density lipoprotein (LDL) concentrations. Although nuts contain various substances thought to possess cardioprotective
+টি অন্য দুটি বাহুকে অবলম্বন প্রদান করে। একটি আয়তক্ষেত্র, অপরপক্ষে, কাঠামোগতভাবে তার সংযোগস্থলগুলির শক্তির উপর বেশি নির্ভরশীল। কিছু উদ্ভাবনী নকশাকার আয়তাকার নয় বরং ত্রিভুজাকার গঠন দিয়ে ইট তৈরির প্রস্তাব করেছেন, যা তিনটি মাত্রায় সংযুক্ত করা যেতে পারে। এটি সম্ভাব্য যে, স্থাপত্যে জটিলতা বৃদ্ধির সাথে সাথে নতুন উপায়ে ত্রিভুজগুলি ক্রমবর্ধমানভাবে ব্যবহৃত হবে। এটা মাথায় রাখা গুরুত্বপূর্ণ যে ত্রিভুজগুলি | is locally flat: If we draw an arbitrarily small triangle in the neighborhood of one point on the Earth&#x27;s surface, the fraction f of the Earth&#x27;s surface which is enclosed by the triangle will be arbitrarily close to zero. In this case the angle sum formula simplifies to 180°, which we know is what Euclidean geometry tells us for triangles on a flat surface. Triangles in construction Rectangles have been the most popular and common geometric form for buildings since the shape is easy to stack and organize; as a standard, it is easy to design furniture and fixtures to fit inside rectangularly shaped buildings. But triangles, while more difficult to use conceptually, provide a great deal of strength. As computer technology helps architects design creative new buildings, triangular shapes are becoming increasingly prevalent as parts of buildings and as the primary shape for some types of skyscrapers as well as building materials. In Tokyo in 1989, architects had wondered whether it was possible to build a 500-story tower to provide affordable office space for this densely packed
 
-### test_query905 · negative_test_query905_00004 · PARTIAL
+### test_query499 · negative_test_query499_00001 · PARTIAL
 
-Windows 196271 / 1412032 · Qwen rank 3 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 39937 passage 14
+Windows 191417 / 472718 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5688 passage 3
 
-HDL helps clear LDL, lowering cardiovascular risk
+Persian was Timur&#x27;s primary administrative and literary language
 
 Evaluation | Training
 ---|---
-াদামের অন্তর্ভুক্তি ঘটান, তাহলেই দেখবেন হার্টের স্বাস্থ্য নিয়ে আর চিন্তায় থাকতে হবে না। আসলে বাদামে উপস্থিত বেশ কিছু কার্যকরি উপাদান শরীরে অন্দরে ভাল কোলেস্টরলের মাত্রা বাড়িয়ে দেয়। ফলে স্বাভাবিকভাবেই খারাপ কোলেস্টরলের মাত্রা কমতে শুরু করে। সেই সঙ্গে কমে হার্টের রোগে আক্রান্ত হওয়ার আশঙ্কাও। | 增加好膽固醇 血管不打結 膽固醇有好、有壞，好的膽固醇多， 就能幫忙把多餘的壞膽固醇清除掉，減少動脈硬化的機率， 罹患心臟血管疾病的風險也會大大降低， 但是要如何增加好的膽固醇呢？ 文／洪文嵐 (圖文提供/常春月刊354期) 病理研究顯示，高密度膽固醇若高於60mg/dl，對心肌梗塞等心血管疾病，具有抑制的作用。 46歲的張先生日前在健檢中發現，自己的膽固醇高於正常值，到醫院進一步檢查後醫師告知，其低密度膽固醇太高，而高密度膽固醇又低於標準，會危害心臟血管。張先生很納悶，明明就是膽固醇，為何還有高密度膽固醇（HDL）與低密度膽固醇（LDL），且醫師竟然還憂心他的高密度膽固醇太低，「膽固醇不是愈低愈好嗎？」他不解！ 膽固醇的確要低於標準值，但一般人泛指的膽固醇是指「總膽固醇」，但事實上，膽固醇還可分為「高密度膽固醇」與「低密度膽固醇」兩大類，依其特性又被稱為「好的膽
+চলিত ছিল। মধ্য এশিয়ার তৃণপ্রধান বৃক্ষহীন প্রান্তরে চেঙ্গিস খানের পৃষ্ঠপোষকতায় এরা এক রাজনৈতিক সংগঠনে পরিনত হয়েছিল। এদের প্রধান ভাষা ফার্সি ছিল, তাজিক ভাষা এদের মাতৃভাষা ছিল(ফার্সি)। সমস্ত শিক্ষিত এবং শহুরে মানুষের ভাষাও ছিল ফার্সি। তৈমুর লঙ্গের সরকারি রাজভাষাও ফার্সিই ছিল এবং তার প্রশাসন, ইতিহাস,কবিতা ,সংস্কৃতি এই ভাষার মাধ্যমেই প্রকাশ পেয়েছিল। কিন্তু তৈমুর লঙ্গের পরিবার বাড়িতে চাঘাতাই ভাষায় কথা | Timur, Nader Shah conquered most of Caucasia, Persia, and Central Asia along with also sacking Delhi. Timur&#x27;s short-lived empire also melded the Turko-Persian tradition in Transoxiana, and in most of the territories which he incorporated into his fiefdom, Persian became the primary language of administration and literary culture (diwan), regardless of ethnicity. In addition, during his reign, some contributions to Turkic literature were penned, with Turkic cultural influence expanding and flourishing as a result. A literary form of Chagatai Turkic came into use alongside Persian as both a cultural and an official language. Tamerlane virtually exterminated the Church of the East, also known to Westerners as the Nestorian church, which had previously been a major branch of Christianity but afterwards was largely confined to certain parts of Iraq. Timur became a relatively popular figure in Europe for centuries after his death, mainly because of his victory over the Ottoman Sultan Bayezid. The Ottoman armies were at the time invading Eastern Europe and Timur was ironically seen
 
-### test_query905 · negative_test_query905_00004 · PARTIAL
+### test_query5 · negative_test_query5_00000 · PARTIAL
 
-Windows 196270 / 601519 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17053 passage 5
+Windows 185310 / 1588191 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 19590 passage 11
 
-Regular nut consumption lowers LDL and coronary risk
+Zu Chongzhi&#x27;s exact pi bounds and long-standing record
 
 Evaluation | Training
 ---|---
-৬. খারাপ কোলেস্টেরলের মাত্রা কমে: গত কয়েক দশকের পরিসংখ্যান ঘাঁটলে দেখতে পাবেন কীভাবে অনিয়ন্ত্রিত কোলেস্টেরলের কারণে হার্টের রোগে আক্রান্তের হার বৃদ্ধি পয়েছে। তাই এই বিষয়ে সাবধান থাকাটা জরুরি। শরীরে যাতে কোনও ভাবেই বাজে কোলেস্টেরলের মাত্রা বৃদ্ধি না পায় সেদিকে খেয়াল রাখতে হবে। আর এই কাজটি করবেন কীভাবে? খুব সহজ! প্রতিদিনের ডায়েটে বাদামের অন্তর্ভুক্তি ঘটান, তাহলেই দেখবেন হার্টের স্বাস্থ্য নিয়ে আর | People who consume nuts regularly are less likely to develop coronary heart disease (CHD). Such consumption is also associated with lower mortality from ischemic heart disease, cardiovascular disease, and all causes. Nuts were first linked to protection against CHD in 1993. Consumption of various nuts such as almonds and walnuts can lower serum low density lipoprotein (LDL) concentrations. Although nuts contain various substances thought to possess cardioprotective
+৯৬ বাহু বিশিষ্ট বহুভূজ একে তিনি দেখালেন ২২৩/৭১&lt; π &lt; ২২/৭ এই দুই-এর গড় নিয়ে পাই-এর একটি মান পাওয়া গেল ৩.১৪১৯। পরবর্তী শতকগুলোতে ভারত ও চীনে বেশ কাজ হয়েছ। মোটামুটি ৪৮০ সালে চীনা গণিতজ্ঞ জু চোঙ্গজি পাই‌ এর আসন্ন মান বের করলেন ৩৫৫/১১৩ এবং প্রমাণ করলেন ৩.১৪১৫৯২৬ &lt; π &lt; ৩.১৪১৫৯২৭, যা কিনা পরবর্তী ৯০০ বছর পর্যন্ত সবচেয়ে সঠিক হিসাবে বিবেচিত হয়েছে। | Zu Chongzhi (; 429–500 AD), courtesy name Wenyuan (), was a Chinese astronomer, mathematician, politician, inventor, and writer during the Liu Song and Southern Qi dynasties. He was most notable for calculating pi as between 3.1415926 and 3.1415927, a record in accuracy which would not be surpassed for over 800 years.
 
-### test_query905 · negative_test_query905_00005 · PARTIAL
+### test_query50 · negative_test_query50_00000 · PARTIAL
 
-Windows 196272 / 1270299 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 826 passage 14
+Windows 185877 / 992241 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3924 passage 3
 
-Magnesium-rich diet supports lowering hypertension
+Aloe juice claimed to maintain healthy weight
 
 Evaluation | Training
 ---|---
-৭. ব্লাড প্রেসার নিয়ন্ত্রণে থাকে: শুধু ডায়াবেটিস নয়, বাদামে উপস্থিত ম্যাগনেসিয়াম রক্তচাপ নিয়ন্ত্রণেও বিশেষ ভূমিকা পালন করে থাকে। একাধিক কেস স্টাডি করে দেখা গেছে শরীরে এই খনিজটির ঘাটতি দেখা দিলে অল্প সময়ের মধ্যেই ব্লাড প্রেসার মারাত্মক বেড়ে যাওয়ার মতো ঘটনা ঘটতে পারে। আর বেশি দিন যদি রক্ত চাপ নিয়ন্ত্রণের বাইরে থাকে, তাহলে হঠাৎ করে স্ট্রোক, হার্ট অ্যাটাক এবং কিডনির সমস্যা দেখা দেওয়ার আশঙ্কা বৃদ্ধি | Zastanawiasz się, jaki jest wpływ magnezu na serce? Otóż przyczynia się on do prawidłowej pracy tego narządu – to dzięki niemu serce może pracować sprawniej i wydajniej. Jest także mniej narażone na zaburzenia rytmu. Jeżeli więc zmagasz się z arytmią serca i dość często odczuwasz jego kołatanie – sięgnij po dobrze wchłaniany magnez w formie cytrynianu. Ten produkt również znajdziesz w ofercie naszego sklepu. Jak go spożywać? 1 lub 2 razy dziennie należy jedną płaską łyżeczkę proszku rozpuścić w wodzie lub wymieszać z nabiałem. Jaki magnez sprawdzi się przy nadciśnieniu? Nadciśnienie tętnicze to jeden z czynników zwiększających ryzyko powstawania chorób układu krążenia. Te z kolei są jednymi z głównych zagrożeń zdrowia i życia człowieka. Badania wykazują, że wśród sposobów na obniżanie ciśnienia skuteczna jest modyfikacja dotychczasowego stylu życia. Zaleca się w niej dietę bogatą m.in. w magnez. Warto zatem do swojego jadłospisu włączyć takie produkty jak: - ciemne pieczywo, - kakao, - gorzka czekolada, -
+ওজন কমাতে অ্যালোভেরা জুস বেশ কার্যকরী। ক্রনিক প্রদাহের কারণে শরীরে মেদ জমে। অ্যালোভেরা জুসের অ্যান্টি ইনফ্লামেনটরি উপাদান এই প্রদাহ রোধ করে ওজন হ্রাস করে থাকে। পুষ্টিবিদগণ এই সকল কারণে ডায়েট লিস্টে অ্যালোভেরা জুস রাখার পরামর্শ দিয়ে থাকেন। | iele substancji spożywczych, które mogą powodować zmęczenie i wyczerpanie, które możesz zwalczyć pijąc sok z aloesu. Regularnie spożywany sok z aloesu pomaga również w zwiększeniu poziomu energii i pomaga utrzymać zdrową masę ciała. 4. Leczy chorobę dziąseł
 
-### test_query905 · negative_test_query905_00005 · PARTIAL
+### test_query500 · negative_test_query500_00002 · PARTIAL
 
-Windows 196272 / 1024076 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 6015 passage 3
+Windows 191433 / 1398098 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 35115 passage 0
 
-Magnesium may reduce high blood pressure
+Andorra has French president and Urgell bishop as co-princes
 
 Evaluation | Training
 ---|---
-৭. ব্লাড প্রেসার নিয়ন্ত্রণে থাকে: শুধু ডায়াবেটিস নয়, বাদামে উপস্থিত ম্যাগনেসিয়াম রক্তচাপ নিয়ন্ত্রণেও বিশেষ ভূমিকা পালন করে থাকে। একাধিক কেস স্টাডি করে দেখা গেছে শরীরে এই খনিজটির ঘাটতি দেখা দিলে অল্প সময়ের মধ্যেই ব্লাড প্রেসার মারাত্মক বেড়ে যাওয়ার মতো ঘটনা ঘটতে পারে। আর বেশি দিন যদি রক্ত চাপ নিয়ন্ত্রণের বাইরে থাকে, তাহলে হঠাৎ করে স্ট্রোক, হার্ট অ্যাটাক এবং কিডনির সমস্যা দেখা দেওয়ার আশঙ্কা বৃদ্ধি | r plus Le Magnésium contribuerait à réduire l’hypertension. Une méta-analyse confirme la capacité du magnésium à faire baisser la tension artérielle. Cette analyse... En savoir plus
+প্রায় ৭০০ বছর ধরে আন্দোর্‌রা ফ্রান্সের নেতা ও উত্তর-পশ্চিম স্পেনের উর্গেল অঞ্চলের বিশপ একত্রে শাসন করতেন। তাদেরকে একত্রে &quot;আন্দোর্‌রার যুবরাজগণ&quot; উল্লেখ করা হত। ১৯৩৩ সালে আন্দোর্‌রাবাসী স্বাধীন গণতান্ত্রিক এলাকা তাদের প্রথম সংবিধান পাশ করে। বর্তমানে ফ্রান্সের প্রেসিডেন্ট ও উর্গেলের বিশপ দেশটির কেবল নামেই শাসক। | Andorra, officially the Principality of Andorra, is a sovereign landlocked country and microstate on the Iberian Peninsula, in the eastern Pyrenees, bordered by France to the north and Spain to the south. Believed to have been created by Charlemagne, Andorra was ruled by the count of Urgell until 988, when it was transferred to the Roman Catholic Diocese of Urgell. The present principality was formed by a charter in 1278. It is currently headed by two co-princes: the bishop of Urgell in Catalonia, Spain and the president of France. Its capital and largest city is Andorra la Vella.
 
-### test_query905 · negative_test_query905_00005 · PARTIAL
+### test_query500 · negative_test_query500_00002 · PARTIAL
 
-Windows 196272 / 977442 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3094 passage 2
+Windows 191433 / 1492115 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5089 passage 10
 
-Magnesium helps manage blood sugar and blood pressure
+Constitution limits powers of French and episcopal co-princes
 
 Evaluation | Training
 ---|---
-৭. ব্লাড প্রেসার নিয়ন্ত্রণে থাকে: শুধু ডায়াবেটিস নয়, বাদামে উপস্থিত ম্যাগনেসিয়াম রক্তচাপ নিয়ন্ত্রণেও বিশেষ ভূমিকা পালন করে থাকে। একাধিক কেস স্টাডি করে দেখা গেছে শরীরে এই খনিজটির ঘাটতি দেখা দিলে অল্প সময়ের মধ্যেই ব্লাড প্রেসার মারাত্মক বেড়ে যাওয়ার মতো ঘটনা ঘটতে পারে। আর বেশি দিন যদি রক্ত চাপ নিয়ন্ত্রণের বাইরে থাকে, তাহলে হঠাৎ করে স্ট্রোক, হার্ট অ্যাটাক এবং কিডনির সমস্যা দেখা দেওয়ার আশঙ্কা বৃদ্ধি | eneficios del magnesio son varios, como ayudar a mantener la masa muscular y la función normal del nervio, manteniendo el ritmo del corazón , el apoyo a un sistema inmunológico saludable, y mantener los huesos fuertes . También se necesita el mineral para la gestión de azúcar en la sangre y la presión arterial saludable. En cuanto a nutrición deportiva, el magnesio evita la aparición de calambres musculares en deportistas de resistencia, y asociado con vitamina B6, mejora su absorción.
+প্রায় ৭০০ বছর ধরে আন্দোর্‌রা ফ্রান্সের নেতা ও উত্তর-পশ্চিম স্পেনের উর্গেল অঞ্চলের বিশপ একত্রে শাসন করতেন। তাদেরকে একত্রে &quot;আন্দোর্‌রার যুবরাজগণ&quot; উল্লেখ করা হত। ১৯৩৩ সালে আন্দোর্‌রাবাসী স্বাধীন গণতান্ত্রিক এলাকা তাদের প্রথম সংবিধান পাশ করে। বর্তমানে ফ্রান্সের প্রেসিডেন্ট ও উর্গেলের বিশপ দেশটির কেবল নামেই শাসক। | Under the 1993 constitution, the co-princes continue as heads of state, but the head of government retains executive power. The two co-princes serve coequally with limited powers that do not include veto over government acts. Both are represented in Andorra by a delegate, although since 1993, both France and Spain have their own embassies. As co-princes of Andorra, the president of France and the bishop of Urgell maintain supreme authority in approval of all international treaties with France and Spain, as well as all those that deal with internal security, defense, Andorran territory, diplomatic representation, and judicial or penal cooperation. Although the institution of the co-princes is viewed by some as an anachronism, the majority sees them as both a link with Andorra&#x27;s traditions and a way to balance the power of Andorra&#x27;s two much larger neighbors.
 
-### test_query905 · negative_test_query905_00007 · PARTIAL
+### test_query500 · negative_test_query500_00002 · PARTIAL
 
-Windows 196275 / 601514 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17053 passage 2
+Windows 191433 / 1398099 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 35115 passage 1
 
-Nuts recommended for insulin resistance and type two diabetes
+Same Andorran co-princes amid unrelated abortion discussion
 
 Evaluation | Training
 ---|---
-৯. রক্তে শর্করার মাত্রা নিয়ন্ত্রণে থাকে: বাদামে থাকা ম্যাগনেসিয়াম রক্তে উপস্থিত শর্করার মাত্রাকে নিয়ন্ত্রণে রাখতে সাহায্য করে। সেই কারণেই তো ডায়াবেটিকদের নিয়মিত বাদাম খাওয়ার পরামর্শ দিয়ে থাকেন চিকিৎসকেরা। প্রসঙ্গত, সম্প্রতি প্রকাশিত এক গবেষণায় দেখা গেছে নিয়মিত বাদাম খাওয়ার অভ্যাস করলে টাইপ-২ ডায়াবেটিসে আক্রান্ত হওয়ার আশঙ্কা প্রায় ২৫-৩৮ শতাংশ কমে যায়। তাই যাদের পরিবারে এই মারণ রোগের ইতিহাস | were first linked to protection against CHD in 1993. Consumption of various nuts such as almonds and walnuts can lower serum low density lipoprotein (LDL) concentrations. Although nuts contain various substances thought to possess cardioprotective effects, their omega 3 fatty acid profile is at least in part responsible for the hypolipidemic response. Nuts have a very low glycemic index (GI) due to their high unsaturated fat and protein content and relatively low carbohydrate content. Consequently, dietitians frequently recommend that nuts be included in diets for patients with insulin resistance such as Type 2 diabetes mellitus. One study found that people who eat nuts live two to three years longer than those who do not. However, this may be because people who eat nuts tend to eat less junk food. Other uses The nut of the horse-chestnut tree (Aesculus species, especially Aesculus hippocastanum), is called a conker in the British Isles. Conkers are inedible because they contain toxic glucoside aesculin. They are used in a popular children&#x27;s game, known as conkers, where
+প্রায় ৭০০ বছর ধরে আন্দোর্‌রা ফ্রান্সের নেতা ও উত্তর-পশ্চিম স্পেনের উর্গেল অঞ্চলের বিশপ একত্রে শাসন করতেন। তাদেরকে একত্রে &quot;আন্দোর্‌রার যুবরাজগণ&quot; উল্লেখ করা হত। ১৯৩৩ সালে আন্দোর্‌রাবাসী স্বাধীন গণতান্ত্রিক এলাকা তাদের প্রথম সংবিধান পাশ করে। বর্তমানে ফ্রান্সের প্রেসিডেন্ট ও উর্গেলের বিশপ দেশটির কেবল নামেই শাসক। | Abortion in Andorra is illegal in all cases; the Co-Princes of Andorra are the President of France and the Bishop of Urgell, who is required to adhere to Roman Catholic teaching on pregnancy. In terms of religious affiliation in Andorra, around 88% of its population identifies as Roman Catholic.
 
-### test_query907 · negative_test_query907_00000 · PARTIAL
+### test_query500 · negative_test_query500_00003 · PARTIAL
 
-Windows 196290 / 568821 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14738 passage 4
+Windows 191434 / 388458 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 419 passage 2
 
-Parsley, Queen Anne&#x27;s lace and dill attract predatory flies
+Government exercises executive power and shares lawmaking
 
 Evaluation | Training
 ---|---
-বিধ্বংসী টমেটো হর্নওয়ার্মের বিভিন্ন পরজীবী বোলতার মধ্যে একটি প্রধান শিকারী রয়েছে, যার লার্ভা হর্নওয়ার্মকে গ্রাস করে, কিন্তু তাদের প্রাপ্তবয়স্কগুলো ছাতার মতো ছোট-ফুলযুক্ত উদ্ভিদ থেকে মধু পান করে। তাই অনেক প্রজাতির ছাতা প্রায়শই টমেটো গাছের সাথে লাগানো হয়, যার মধ্যে রয়েছে পার্সলে, কুইন অ্যানের লেস এবং মাঝে মাঝে ডিল । এগুলি শিকারী মাছিকেও আকর্ষণ করে যা বিভিন্ন টমেটো কীটপতঙ্গকে আক্রমণ করে। | lifers. Several species of umbellifer are therefore often grown with tomato plants, including parsley, queen anne&#x27;s lace, and occasionally dill. These also attract predatory flies that attack various tomato pests. Borage is thought to repel the tomato hornworm moth. Plants with strong scents, like alliums (onions, chives, garlic) and mints (basil, oregano, spearmint) are thought to mask the scent of the tomato plant, making it harder for pests to locate it, or to provide
+আন্দোর্‌রার রাজনীতি একটি সংসদীয় প্রতিনিধিত্বমূলক গণতন্ত্রের কাঠামোয় পরিচালিত। সরকার প্রধান দেশটির প্রধান নির্বাহী এবং বহুদলীয় ব্যবস্থার নেতা। সরকার ও আইনসভা উভয়ের হাতে আইন প্রণয়ন ক্ষমতা ন্যস্ত। নির্বাহী বিভাগ ও আইনসভা থেকে বিচার বিভাগ স্বাধীন। | The current Head of Government is Antoni Martí of the Democrats for Andorra (DA). Executive power is exercised by the government. Legislative power is vested in both government and parliament.
 
-### test_query907 · negative_test_query907_00005 · PARTIAL
+### test_query500 · negative_test_query500_00004 · PARTIAL
 
-Windows 196298 / 449408 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4350 passage 11
+Windows 191435 / 592412 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16389 passage 0
 
-Anthers and ovules form haploid products through meiosis
+Landlocked Andorra lies in eastern Pyrenees between neighbors
 
 Evaluation | Training
 ---|---
-পরাগায়ন এবং ফলের গঠন মিয়োসিসের উপর নির্ভর করে। মিয়োসিস হল সেই প্রক্রিয়াগুলির কেন্দ্রবিন্দু যার মাধ্যমে পরাগদণ্ডের মধ্যকার ডিপ্লয়েড মাইক্রোস্পোর মাতৃকোষগুলি হ্যাপ্লয়েড পরাগ শস্যের জন্ম দেয় এবং ডিম্বাশয়ের মধ্যে থাকা মেগাস্পোর মাতৃকোষগুলি হ্যাপ্লয়েড নিউক্লিয়াসের জন্ম দেয়। পরাগ এবং ডিম্বাণু থেকে হ্যাপ্লয়েড নিউক্লিয়াসের মিলন (নিষিক্তকরণ) স্ব- বা আন্তঃ-পরাগায়নের মাধ্যমে ঘটতে পারে। | elongates and pierces and grows through the megasporangium wall and delivers the sperm cells to the female gametophyte inside. Fertilisation takes place when the nucleus of one of the sperm cells enters the egg cell in the megagametophyte’s archegonium. In flowering plants, the anthers of the flower produce microspores by meiosis. These undergo mitosis to form male gametophytes, each of which contains two haploid cells. Meanwhile, the ovules produce megaspores by meiosis, further division of these form the female gametophytes, which are very strongly reduced, each consisting only of a few cells, one of which is the egg. When a pollen grain adheres to the stigma of a carpel it germinates, developing a pollen tube that grows through the tissues of the style, entering the ovule through the micropyle. When the tube reaches the egg sac, two sperm cells pass through it into the female gametophyte and fertilisation takes place. Types Abiotic Abiotic pollination refers to situations where pollination is mediated without the involvement of other organisms. The most common form of
+আন্দোর্‌রা স্পেন ও ফ্রান্সের সীমান্তে পিরিনীয় পর্বতমালার পূর্ব অংশে অবস্থিত একটি ভূমিবেষ্টিত রাষ্ট্র। দেশটির অধিকাংশই পর্বতময়। সমুদ্রসমতল থেকে দেশটির গড় উচ্চতা ১৯৯৬ মিটার। এর সর্বোচ্চ বিন্দু কোমা পেদ্রোসার উচ্চতা ২৯৪৬ মিটার। আন্দোর্‌রার পাহাড়ী এলাকা ইংরেজি ওয়াই-আকৃতির তিনটি নদী উপত্যকা দ্বারা বিভক্ত, এবং এই নদীগুলি একত্রিত হয়ে ভালিরা নদী নামে স্পেনে প্রবেশ করেছে। | Andorra (;,), officially the Principality of Andorra (), also called the Principality of the Valleys of Andorra (), is a sovereign landlocked microstate in Southwestern Europe, located in the eastern Pyrenees mountains and bordered by Spain and France. Created under a charter in 988, the present principality was formed in 1278. It is known as a principality as it is a monarchy headed by two Co-Princes the Roman Catholic Bishop of Urgell in Spain, and the President of France. Andorra is the sixth-smallest nation in Europe, having an area of 468 km2 (181 sq mi) and a population of approximately 85,000. Its capital Andorra la Vella is the highest capital city in Europe, at an elevation of 1,023 metres (3,356 ft) above sea level. The official language is Catalan, although Spanish, Portuguese, and French are also commonly spoken. Andorra&#x27;s tourism services an estimated 10.2 million visitors annually. It is not a member of the European Union, but the euro is the official currency. It has been a member of the United
 
-### test_query909 · negative_test_query909_00005 · PARTIAL
+### test_query500 · negative_test_query500_00004 · PARTIAL
 
-Windows 196322 / 1244588 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 10392 passage 3
+Windows 191435 / 521138 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 11017 passage 10
 
-Karnavati died March 1535 performing Jauhar after Chittor fell
+Landlocked mountain country between Spain and France
 
 Evaluation | Training
 ---|---
-ন। তবে হুমায়ুনের সেনা পাঠাতে দেরি হয়ে গিয়েছিল। বাহাদুর শাহ রানির দুর্গ জয় করে নিয়েছিলেন। শোনা যায়, বাহাদুর শাহের সেনাবাহিনীর হাত থেকে সম্ভ্রম রক্ষা করার জন্য ১৫৩৫ সালের ৮ মার্চ রানি কর্ণবতী ১৩,০০০ পুরস্ত্রীকে নিয়ে জহর ব্রত পালন করে আগুনে আত্মাহুতি দেন। চিতোরে পৌঁছে হুমায়ুন বাহাদুর শাহকে দুর্গ থেকে উৎখাত করেন এবং কর্ণবতীর ছেলে বিক্রমজিৎ সিংকে সিংহাসনে বসান। সমসাময়িক ঐতিহাসিকদের লেখা থেকে রাখী | Rani Karnavati also known as Rani Karmavati (died 8 March 1535), was a princess and temporary ruler from Bundi, India. She was married to Rana Sanga of Chittorgarh, the capital of Mewar Kingdom. She was the mother of the next two Ranas, Rana Vikramaditya and Rana Uday Singh, and grandmother of the legendary Maharana Pratap. She served as regent during the minority of her son, from 1527 until 1533. She was as fierce as her husband and defended Chittor with a small contingent of soldiers until it inevitably fell to the Gujarat army. She refused to flee and performed Jauhar to protect her honour.
+আন্দোর্‌রা স্পেন ও ফ্রান্সের সীমান্তে পিরিনীয় পর্বতমালার পূর্ব অংশে অবস্থিত একটি ভূমিবেষ্টিত রাষ্ট্র। দেশটির অধিকাংশই পর্বতময়। সমুদ্রসমতল থেকে দেশটির গড় উচ্চতা ১৯৯৬ মিটার। এর সর্বোচ্চ বিন্দু কোমা পেদ্রোসার উচ্চতা ২৯৪৬ মিটার। আন্দোর্‌রার পাহাড়ী এলাকা ইংরেজি ওয়াই-আকৃতির তিনটি নদী উপত্যকা দ্বারা বিভক্ত, এবং এই নদীগুলি একত্রিত হয়ে ভালিরা নদী নামে স্পেনে প্রবেশ করেছে। | Seventy-five ant species have been recorded in Andorra, a small landlocked country located in the heart of the Pyrenees and bordered by Spain and France. The country covers an area of approximately 468 km2 . The ant fauna of Andorra is mostly dominated by Central European species (some are typical cold climate specialists); however species belonging to the Mediterranean ant fauna are also found. This can be explained by the particular geographic situation of Andorra which is characterized by a high mountain Mediterranean climate.
 
-### test_query910 · negative_test_query910_00002 · PARTIAL
+### test_query500 · negative_test_query500_00004 · PARTIAL
 
-Windows 196328 / 510826 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9341 passage 3
+Windows 191435 / 1398098 · Qwen rank 4 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 35115 passage 0
 
-Paired guard cells form pores that enable transpiration
+Landlocked eastern Pyrenees location and both neighbors
 
 Evaluation | Training
 ---|---
-পাতায় , কচিকাণ্ডে , ফুলের বৃতি ও পাপড়িতে দুটি রক্ষীকোষ ( Guard cell ) বেষ্টিত এক ধরনের রন্ধ্র থাকে । এদেরকে পত্ররন্দ্র ( একবচন stoma , বহুবচন stomata ) বলে । কোনো উদ্ভিদের মোট প্রস্বেদনের 90-95 % হয় পত্ররন্ধ্রের মাধ্যমে । | Guard cells are specialized cells in the epidermis of leaves, stems and other organs that are used to control gas exchange. They are produced in pairs with a gap between them that forms a stomatal pore. The stomatal pores are largest when water is freely available and the guard cells turgid, and closed when water availability is critically low and the guard cells become flaccid. Photosynthesis depends on the diffusion of carbon dioxide (CO) from the air through the stomata into the mesophyll tissues. Oxygen (O), produced as a byproduct of photosynthesis, exits the plant via the stomata. When the stomata are open, water is lost by evaporation and must be replaced via the transpiration stream, with water taken up by the roots. Plants must balance the amount of CO absorbed from the air with the water loss through the stomatal pores, and this is achieved by both active and passive control of guard cell turgor and stomatal pore size.
+আন্দোর্‌রা স্পেন ও ফ্রান্সের সীমান্তে পিরিনীয় পর্বতমালার পূর্ব অংশে অবস্থিত একটি ভূমিবেষ্টিত রাষ্ট্র। দেশটির অধিকাংশই পর্বতময়। সমুদ্রসমতল থেকে দেশটির গড় উচ্চতা ১৯৯৬ মিটার। এর সর্বোচ্চ বিন্দু কোমা পেদ্রোসার উচ্চতা ২৯৪৬ মিটার। আন্দোর্‌রার পাহাড়ী এলাকা ইংরেজি ওয়াই-আকৃতির তিনটি নদী উপত্যকা দ্বারা বিভক্ত, এবং এই নদীগুলি একত্রিত হয়ে ভালিরা নদী নামে স্পেনে প্রবেশ করেছে। | Andorra, officially the Principality of Andorra, is a sovereign landlocked country and microstate on the Iberian Peninsula, in the eastern Pyrenees, bordered by France to the north and Spain to the south. Believed to have been created by Charlemagne, Andorra was ruled by the count of Urgell until 988, when it was transferred to the Roman Catholic Diocese of Urgell. The present principality was formed by a charter in 1278. It is currently headed by two co-princes: the bishop of Urgell in Catalonia, Spain and the president of France. Its capital and largest city is Andorra la Vella.
 
-### test_query910 · negative_test_query910_00002 · PARTIAL
+### test_query500 · negative_test_query500_00006 · PARTIAL
 
-Windows 196328 / 510823 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9341 passage 0
+Windows 191438 / 592413 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16389 passage 1
 
-Stomatal pores in leaves, stems and other organs with guards
+Catalan official, Spanish Portuguese and French commonly spoken
 
 Evaluation | Training
 ---|---
-পাতায় , কচিকাণ্ডে , ফুলের বৃতি ও পাপড়িতে দুটি রক্ষীকোষ ( Guard cell ) বেষ্টিত এক ধরনের রন্ধ্র থাকে । এদেরকে পত্ররন্দ্র ( একবচন stoma , বহুবচন stomata ) বলে । কোনো উদ্ভিদের মোট প্রস্বেদনের 90-95 % হয় পত্ররন্ধ্রের মাধ্যমে । | In botany, a stoma (plural &quot;stomata&quot;), also called a stomate (plural &quot;stomates&quot;) (from Greek στόμα, &quot;mouth&quot;), is a pore, found in the epidermis of leaves, stems, and other organs, that facilitates gas exchange. The pore is bordered by a pair of specialized parenchyma cells known as guard cells that are responsible for regulating the size of the stomatal opening.
+অ্যান্ডোরার সরকারি নথিপত্র ও অণুষ্ঠানের একমাত্র ভাষা কাতালান ভাষা। তবে সাধারণ জনগণ স্পেনীয় ভাষায় প্রচুর কথা বলে। এছাড়া পর্তুগিজ ও ফরাসি ভাষাতেও লোকেরা কথা বলে। অ্যান্ডোরাতে মূলত অ্যান্ডোরার নিজস্ব কাতালানভাষী অধিবাসী, এবং স্পেনীয়, পর্তুগিজ ও ফরাসি অভিবাসীরা বসবাস করেন। এই চার সম্প্রদায়ের ভাষার ব্যবহারও ভিন্ন। | Hollande welcomed the move as part of a process of Andorra &quot;bringing its taxation in line with international standards&quot;. Demographics Population The population of Andorra is estimated at 85,458 (2014). The population has grown from 5,000 in 1900. Two-thirds of the population is made up of citizens without Andorran nationality, who do not have the right to vote (suffrage) in communal elections. Moreover, they are not allowed to be elected as president or to own more than 33% of the capital stock of a privately held company. Languages The historic and official language is Catalan, a Romance language. The Andorran government encourages the use of Catalan. It funds a Commission for Catalan Toponymy in Andorra (Catalan: la Comissió de Toponímia d&#x27;Andorra), and provides free Catalan classes to assist immigrants. Andorran television and radio stations use Catalan. Because of immigration, historical links, and close geographic proximity, Spanish, Portuguese and French are also commonly spoken. Most Andorran residents can speak one or more of these, in addition to Catalan.
 
-### test_query910 · negative_test_query910_00002 · PARTIAL
+### test_query500 · negative_test_query500_00006 · PARTIAL
 
-Windows 196328 / 510828 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9341 passage 5
+Windows 191438 / 592414 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16389 passage 1
 
-Guard cells border stomata, through which transpiration occurs
+Spanish, Portuguese and French accompany Catalan
 
 Evaluation | Training
 ---|---
-পাতায় , কচিকাণ্ডে , ফুলের বৃতি ও পাপড়িতে দুটি রক্ষীকোষ ( Guard cell ) বেষ্টিত এক ধরনের রন্ধ্র থাকে । এদেরকে পত্ররন্দ্র ( একবচন stoma , বহুবচন stomata ) বলে । কোনো উদ্ভিদের মোট প্রস্বেদনের 90-95 % হয় পত্ররন্ধ্রের মাধ্যমে । | Transpiration is the process of water movement through a plant and its evaporation from aerial parts, such as leaves, stems and flowers. Water is necessary for plants but only a small amount of water taken up by the roots is used for growth and metabolism. The remaining 97–99.5% is lost by transpiration and guttation. Leaf surfaces are dotted with pores called stomata, and in most plants they are more numerous on the undersides of the foliage. The stomata are bordered by guard cells and their stomatal accessory cells (together known as stomatal complex) that open and close the pore. Transpiration occurs through the stomatal apertures, and can be thought of as a necessary &quot;cost&quot; associated with the opening of the stomata to allow the diffusion of carbon dioxide gas from the air for photosynthesis. Transpiration also cools plants, changes osmotic pressure of cells, and enables mass flow of mineral nutrients and water from roots to shoots. Two major factors influence the rate of water flow from the soil to the roots: the hydraulic conductivity of the soil and the magnitude of the
+অ্যান্ডোরার সরকারি নথিপত্র ও অণুষ্ঠানের একমাত্র ভাষা কাতালান ভাষা। তবে সাধারণ জনগণ স্পেনীয় ভাষায় প্রচুর কথা বলে। এছাড়া পর্তুগিজ ও ফরাসি ভাষাতেও লোকেরা কথা বলে। অ্যান্ডোরাতে মূলত অ্যান্ডোরার নিজস্ব কাতালানভাষী অধিবাসী, এবং স্পেনীয়, পর্তুগিজ ও ফরাসি অভিবাসীরা বসবাস করেন। এই চার সম্প্রদায়ের ভাষার ব্যবহারও ভিন্ন। | cal links, and close geographic proximity, Spanish, Portuguese and French are also commonly spoken. Most Andorran residents can speak one or more of these, in addition to Catalan. English is less commonly spoken among the general population, though it is understood to varying degrees in the major tourist resorts. Andorra is one of only four European countries (together with France, Monaco, and Turkey) that have never signed the Council of Europe Framework Convention on National Minorities. According
 
-### test_query910 · negative_test_query910_00002 · PARTIAL
+### test_query500 · negative_test_query500_00006 · PARTIAL
 
-Windows 196328 / 510824 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 9341 passage 1
+Windows 191438 / 819874 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 3137 passage 9
 
-Stomata are pores in leaves and stems
+Catalan is Andorra&#x27;s sole official language
 
 Evaluation | Training
 ---|---
-পাতায় , কচিকাণ্ডে , ফুলের বৃতি ও পাপড়িতে দুটি রক্ষীকোষ ( Guard cell ) বেষ্টিত এক ধরনের রন্ধ্র থাকে । এদেরকে পত্ররন্দ্র ( একবচন stoma , বহুবচন stomata ) বলে । কোনো উদ্ভিদের মোট প্রস্বেদনের 90-95 % হয় পত্ররন্ধ্রের মাধ্যমে । | A stoma is a pore, found in the epidermis of leaves, stems, and other organs, that facilitates gas exchange.
+অ্যান্ডোরার সরকারি নথিপত্র ও অণুষ্ঠানের একমাত্র ভাষা কাতালান ভাষা। তবে সাধারণ জনগণ স্পেনীয় ভাষায় প্রচুর কথা বলে। এছাড়া পর্তুগিজ ও ফরাসি ভাষাতেও লোকেরা কথা বলে। অ্যান্ডোরাতে মূলত অ্যান্ডোরার নিজস্ব কাতালানভাষী অধিবাসী, এবং স্পেনীয়, পর্তুগিজ ও ফরাসি অভিবাসীরা বসবাস করেন। এই চার সম্প্রদায়ের ভাষার ব্যবহারও ভিন্ন। | In Andorra, Catalan has always been the sole official language. Since the promulgation of the 1993 constitution, several Andorranization policies have been enforced, like Catalan medium education.
 
-### test_query912 · negative_test_query912_00002 · PARTIAL
+### test_query500 · negative_test_query500_00006 · PARTIAL
 
-Windows 196356 / 1153916 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 6506 passage 0
+Windows 191438 / 1398103 · Qwen rank 5 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 35115 passage 6
 
-Algorithms need precise, explicitly ordered steps
+Catalan official and Spanish and French widespread
 
 Evaluation | Training
 ---|---
-যেহেতু একটি অ্যালগরিদম হল সুনির্দিষ্ট পদক্ষেপের একটি সুনির্দিষ্ট তালিকা, তাই অ্যালগরিদমের কার্যকারিতার জন্য গণনার ক্রম সর্বদা গুরুত্বপূর্ণ। নির্দেশাবলী সাধারণত সুস্পষ্টভাবে তালিকাভুক্ত বলে ধরে নেওয়া হয়, এবং &quot;উপর থেকে&quot; শুরু করা এবং &quot;নীচে নীচে&quot; যাওয়া হিসাবে বর্ণনা করা হয় - একটি ধারণা যা নিয়ন্ত্রণের প্রবাহ দ্বারা আরও আনুষ্ঠানিকভাবে বর্ণনা করা হয়। | persona nos entienda. Por ejemplo debe estar esctrito en el idioma que ella comprende, se deben enumerar los pasos etc. Las normas que se deben seguir al momento de transcribir el algoritmo depende de quien será el encargado de ejecutarlo, por ejemplo si quisieramos escribir la receta para que la ejecute una persona adulta las normas serán diferentes a las que debemos seguir si quisieramos escribir la receta para que le ejecute una niña. LAS CARACTERÍSTICAS DE LOS ALGORITMOS 1. Un algoritmo debe ser preciso e indicar el orden de realización de cada paso. 2. Un algoritmo debe estar definido. Si se sigue el algoritmo dos veces, se debe obtener el mismo resultado cada vez. 3. Un algoritmo debe ser finito. Si se sigue el algoritmo. Se debe terminar en algún momento, o sea debe tener un número finito de pasos.
+অ্যান্ডোরার সরকারি নথিপত্র ও অণুষ্ঠানের একমাত্র ভাষা কাতালান ভাষা। তবে সাধারণ জনগণ স্পেনীয় ভাষায় প্রচুর কথা বলে। এছাড়া পর্তুগিজ ও ফরাসি ভাষাতেও লোকেরা কথা বলে। অ্যান্ডোরাতে মূলত অ্যান্ডোরার নিজস্ব কাতালানভাষী অধিবাসী, এবং স্পেনীয়, পর্তুগিজ ও ফরাসি অভিবাসীরা বসবাস করেন। এই চার সম্প্রদায়ের ভাষার ব্যবহারও ভিন্ন। | Andorra is the sixth-smallest state in Europe, with an area of and a population of approximately . The Andorran people are a Romance ethnic group closely related to Catalans. Andorra is the world&#x27;s 16th-smallest country by land and 11th-smallest by population. Its capital, Andorra la Vella, is the highest capital city in Europe, at an elevation of above sea level. The official language is Catalan, but Spanish, Occitan, and French are also commonly spoken.
 
-### test_query912 · negative_test_query912_00004 · PARTIAL
+### test_query500 · negative_test_query500_00007 · PARTIAL
 
-Windows 196359 / 1153917 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 6506 passage 1
+Windows 191439 / 592413 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16389 passage 1
 
-Algorithms expressed in natural language, pseudocode and flowcharts
+Official Catalan and widespread Spanish coexist
 
 Evaluation | Training
 ---|---
-অ্যালগরিদমগুলি প্রাকৃতিক ভাষা, সিউডোকোড, ফ্লোচার্ট, ড্রাকন-চার্ট, প্রোগ্রামিং ভাষা বা নিয়ন্ত্রণ টেবিল (দোভাষীদের দ্বারা প্রক্রিয়াকৃত) সহ অনেক ধরনের স্বরলিপিতে প্রকাশ করা যেতে পারে। অ্যালগরিদমগুলির প্রাকৃতিক ভাষার অভিব্যক্তিগুলি ভার্বস এবং অস্পষ্ট হতে থাকে এবং জটিল বা প্রযুক্তিগত অ্যালগরিদমের জন্য খুব কমই ব্যবহৃত হয়। সিউডোকোড, ফ্লোচার্ট, ড্রাকন-চার্ট এবং কন্ট্রোল টেবিল হল অ্যালগরিদম প্রকাশ করার | Explicación de Algoritmo y Diagrama de Flujo con Ejemplos - Conocemiento - Diagramas - Ejemplos - Símbolos - Como crear Algoritmo y diagrama de flujo son dos tipos de herramientas usadas para crear nuevos programas, especialmente en programación de computadores. Un algoritmo es un análisis paso a paso del proceso, mientras un diagrama de flujo explica los pasos de un programa de forma gráfica. Escribir un método lógico paso a paso para resolver los problemas es llamado algoritmo, en otras palabras, un algoritmo es un proceso para resolver problemas. Para resolver un problema matemático o de computador, este es el primer paso del procedimiento. Un algoritmo incluye cálculos, razonamiento y procesamiento de datos. Los algoritmos pueden ser representados en lenguaje natural, pseudocódigo y diagramas de flujo entre otros. Un diagrama de flujo es una representación gráfica o pictórica de un algoritmo con la ayuda de diferentes símbolos, formas y líneas de flujo para demostrar el proceso del programa. Con algoritmos, fácilmente podemos entender un programa. El propósito
+কাতালান অ্যান্ডোরার সরকারি ভাষা হলেও ব্যবসা-বাণিজ্য ও বিভিন্ন সম্প্রদায়ের মধ্যে ভাবের আদান-প্রদানে স্পেনীয় ভাষাই বহুল প্রচলিত। তাই কাতালান না জেনেও অ্যান্ডোরাতে বসবাস করা সম্ভব। তবে শুমারিতে দেখা গেছে অ্যান্ডোরার ৯৭% জনগণই কাতালান বুঝতে পারেন। অ্যান্ডোরার নিজস্ব কাতালান-ভাষী, স্পেনীয়, পর্তুগিজ -- সবাই ঘরের বাইরে হাটে-বাজারে স্পেনীয় ভাষাতেই কথাবার্তা বলেন। তবে অ্যান্ডোরার শিক্ষাব্যবস্থা ফরাসি শিক্ষা | Hollande welcomed the move as part of a process of Andorra &quot;bringing its taxation in line with international standards&quot;. Demographics Population The population of Andorra is estimated at 85,458 (2014). The population has grown from 5,000 in 1900. Two-thirds of the population is made up of citizens without Andorran nationality, who do not have the right to vote (suffrage) in communal elections. Moreover, they are not allowed to be elected as president or to own more than 33% of the capital stock of a privately held company. Languages The historic and official language is Catalan, a Romance language. The Andorran government encourages the use of Catalan. It funds a Commission for Catalan Toponymy in Andorra (Catalan: la Comissió de Toponímia d&#x27;Andorra), and provides free Catalan classes to assist immigrants. Andorran television and radio stations use Catalan. Because of immigration, historical links, and close geographic proximity, Spanish, Portuguese and French are also commonly spoken. Most Andorran residents can speak one or more of these, in addition to Catalan.
 
-### test_query913 · negative_test_query913_00005 · PARTIAL
+### test_query500 · negative_test_query500_00007 · PARTIAL
 
-Windows 196372 / 1511978 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 7746 passage 1
+Windows 191439 / 592414 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16389 passage 1
 
-Dynamite inventor Nobel funded prizes with his fortune
+Widespread Spanish and multilingualism alongside Catalan
 
 Evaluation | Training
 ---|---
-সুইডিশ বিজ্ঞানী আলফ্রেড নোবেল ডিনামাইট আবিষ্কারের মাধ্যমে বিপুল পরিমাণ অর্থ উপার্জন করেন। উক্ত অর্থ শান্তিপূর্ণভাবে ব্যবহারের লক্ষ্যে পদার্থবিজ্ঞান, রসায়ন, চিকিৎসা শাস্ত্র, অর্থনীতি, সাহিত্য এবং শান্তি - এ ৬টি শাখায় নোবেল পুরস্কারের প্রচলন ঘটান ১৯০১ সালে। বিশ্বের বিভিন্ন দেশে অবস্থানরত বিভিন্ন ব্যক্তি, সংস্থা বা প্রতিষ্ঠানকে সফল এবং অনন্য সাধারণ গবেষণা, উদ্ভাবন ও সামাজিকভাবে অবদান রাখার জন্য একক কিংবা | Alfred Bernhard Nobel ( , ; 21 October 1833 – 10 December 1896) was a Swedish chemist, engineer, inventor, businessman, and philanthropist. He is known for creating dynamite as well as having bequeathed his fortune to establish the Nobel Prize. He also made several important contributions to science, holding 355 patents in his lifetime. Nobel&#x27;s most famous invention was dynamite, an explosive using nitroglycerin; it was patented in 1867.
+কাতালান অ্যান্ডোরার সরকারি ভাষা হলেও ব্যবসা-বাণিজ্য ও বিভিন্ন সম্প্রদায়ের মধ্যে ভাবের আদান-প্রদানে স্পেনীয় ভাষাই বহুল প্রচলিত। তাই কাতালান না জেনেও অ্যান্ডোরাতে বসবাস করা সম্ভব। তবে শুমারিতে দেখা গেছে অ্যান্ডোরার ৯৭% জনগণই কাতালান বুঝতে পারেন। অ্যান্ডোরার নিজস্ব কাতালান-ভাষী, স্পেনীয়, পর্তুগিজ -- সবাই ঘরের বাইরে হাটে-বাজারে স্পেনীয় ভাষাতেই কথাবার্তা বলেন। তবে অ্যান্ডোরার শিক্ষাব্যবস্থা ফরাসি শিক্ষা | cal links, and close geographic proximity, Spanish, Portuguese and French are also commonly spoken. Most Andorran residents can speak one or more of these, in addition to Catalan. English is less commonly spoken among the general population, though it is understood to varying degrees in the major tourist resorts. Andorra is one of only four European countries (together with France, Monaco, and Turkey) that have never signed the Council of Europe Framework Convention on National Minorities. According
 
-### test_query913 · negative_test_query913_00005 · PARTIAL
+### test_query501 · negative_test_query501_00000 · SAME
 
-Windows 196372 / 483865 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 2977 passage 4
+Windows 191441 / 698784 · Qwen rank 1 · Bison SAME · `final_mix/train/ctx_hpq.jsonl` line 1157 passage 0
 
-Nobel&#x27;s five original categories first awarded in 1901
+Same family counts, examples and largest genus figures
 
 Evaluation | Training
 ---|---
-সুইডিশ বিজ্ঞানী আলফ্রেড নোবেল ডিনামাইট আবিষ্কারের মাধ্যমে বিপুল পরিমাণ অর্থ উপার্জন করেন। উক্ত অর্থ শান্তিপূর্ণভাবে ব্যবহারের লক্ষ্যে পদার্থবিজ্ঞান, রসায়ন, চিকিৎসা শাস্ত্র, অর্থনীতি, সাহিত্য এবং শান্তি - এ ৬টি শাখায় নোবেল পুরস্কারের প্রচলন ঘটান ১৯০১ সালে। বিশ্বের বিভিন্ন দেশে অবস্থানরত বিভিন্ন ব্যক্তি, সংস্থা বা প্রতিষ্ঠানকে সফল এবং অনন্য সাধারণ গবেষণা, উদ্ভাবন ও সামাজিকভাবে অবদান রাখার জন্য একক কিংবা | The Nobel Peace Prize (Swedish: Nobels fredspris) is one of the five Nobel Prizes created by the Swedish industrialist, inventor, and armaments manufacturer Alfred Nobel, along with the prizes in Chemistry, Physics, Physiology or Medicine, and Literature. Since March 1901, it has been awarded annually (with some exceptions) to those who have ``done the most or the best work for fraternity between nations, for the abolition or reduction of standing armies and for the holding and promotion of peace congresses &#x27;&#x27;.
+মালভেসি সপুষ্পক উদ্ভিদের একটি পরিবার যাতে প্রায় ২৪৪টি গণ এবং ৪২২৫+ প্রজাতি রয়েছে। এই পরিবারের সুপরিচিত সদস্য ঢেঁড়শ, তুলা, এবং কোকো। প্রজাতির সংখ্যার দিক থেকে বৃহত্তম গণ হচ্ছে হিবিস্কাস (৩০০ প্রজাতি), Sterculia (২৫০ প্রজাতি), Dombeya (২৫০ প্রজাতি), Pavonia (২০০ প্রজাতি), and Sida (২০০ প্রজাতি). | Malvaceae, or the mallows, is a family of flowering plants estimated to contain 244 genera with 4225 known species. Well-known members of this family include okra, cotton, cacao and durian. The largest genera in terms of number of species include &quot;Hibiscus&quot; (300 species), &quot;Sterculia&quot; (250 species), &quot;Dombeya&quot; (250 species), &quot;Pavonia&quot; (200 species) and &quot;Sida&quot; (200 species).
 
-### test_query913 · negative_test_query913_00005 · PARTIAL
+### test_query501 · negative_test_query501_00000 · PARTIAL
 
-Windows 196373 / 722616 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 3959 passage 0
+Windows 191441 / 1506728 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 7029 passage 3
 
-International Nobel Prizes recognize outstanding contributions and prestige
+Family counts and examples match; genus species counts differ
 
 Evaluation | Training
 ---|---
-ন্য সাধারণ গবেষণা, উদ্ভাবন ও সামাজিকভাবে অবদান রাখার জন্য একক কিংবা যৌথভাবে এ পুরস্কার ও মানপত্র দেয়া হয়। পুরস্কার প্রদানের ক্ষেত্রে নোবেল পুরস্কারকে অদ্যাবধি বিশ্বের সবচেয়ে সম্মানজনক পুরস্কার হিসেবে বিবেচনা করা হয়। (অনুগ্রহপূর্বক এ বিষয়ে বিস্তারিত দেখুন নোবেল পুরস্কার নিবন্ধে) | The Nobel Prize is a set of annual international awards bestowed on &quot;those who conferred the greatest benefit on mankind&quot; in the fields of Physics, Chemistry, Physiology or Medicine, Literature, Peace and Economics. Instituted by Alfred Nobel&#x27;s last will, which specified that his fortune be used to create a series of prizes, now known as the Nobel Prizes. They are widely recognized as one of the most prestigious honors awarded in the aforementioned fields.
+মালভেসি সপুষ্পক উদ্ভিদের একটি পরিবার যাতে প্রায় ২৪৪টি গণ এবং ৪২২৫+ প্রজাতি রয়েছে। এই পরিবারের সুপরিচিত সদস্য ঢেঁড়শ, তুলা, এবং কোকো। প্রজাতির সংখ্যার দিক থেকে বৃহত্তম গণ হচ্ছে হিবিস্কাস (৩০০ প্রজাতি), Sterculia (২৫০ প্রজাতি), Dombeya (২৫০ প্রজাতি), Pavonia (২০০ প্রজাতি), and Sida (২০০ প্রজাতি). | Malvaceae (), or the mallows, is a family of flowering plants estimated to contain 244 genera with 4225 known species. Well-known members of economic importance include okra, cotton, cacao, and durian. There are also some genera containing familiar ornamentals, such as Alcea (hollyhock), Malva (mallow), and Tilia (lime or linden tree). The genera with the largest numbers of species include Hibiscus (434 species), Pavonia (291 species), Sida (275 species), Ayenia (216 species), Dombeya (197 species), and Sterculia (181 species).
 
-### test_query913 · negative_test_query913_00005 · PARTIAL
+### test_query501 · negative_test_query501_00002 · PARTIAL
 
-Windows 196372 / 519412 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 10733 passage 9
+Windows 191443 / 1627171 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 26307 passage 11
 
-Nobel&#x27;s prize fields, economics counterpart and 1901 debut
+Alternate simple petiolate leaves; stipules differ
 
 Evaluation | Training
 ---|---
-সুইডিশ বিজ্ঞানী আলফ্রেড নোবেল ডিনামাইট আবিষ্কারের মাধ্যমে বিপুল পরিমাণ অর্থ উপার্জন করেন। উক্ত অর্থ শান্তিপূর্ণভাবে ব্যবহারের লক্ষ্যে পদার্থবিজ্ঞান, রসায়ন, চিকিৎসা শাস্ত্র, অর্থনীতি, সাহিত্য এবং শান্তি - এ ৬টি শাখায় নোবেল পুরস্কারের প্রচলন ঘটান ১৯০১ সালে। বিশ্বের বিভিন্ন দেশে অবস্থানরত বিভিন্ন ব্যক্তি, সংস্থা বা প্রতিষ্ঠানকে সফল এবং অনন্য সাধারণ গবেষণা, উদ্ভাবন ও সামাজিকভাবে অবদান রাখার জন্য একক কিংবা | After his death in 1896, the will of Swedish industrialist Alfred Nobel established the Nobel Prizes. Nobel&#x27;s will specified that annual prizes are to be awarded for service to humanity in the fields of physics, chemistry, physiology or medicine, literature, and peace. Similarly, the Bank of Sweden Prize in Economic Sciences in Memory of Alfred Nobel is awarded along with the Nobel Prizes. Since the first award in 1901, the prizes have occasionally engendered criticism and controversy.
+সরল পত্র। একান্তর পাতা, মুক্তপার্শ্বীয় উপপত্র যুক্ত। জালিকা শিরাবিন্যাস বিদ্যমান। পাতার কিনারা অখণ্ড বা খণ্ডিত। পাতা সবৃন্তক ও ডিম্বাকার। | The simple leaves are alternate or sometimes whorled. They have petioles and are not enclosed by a sheath. The leaves are usually lobed or pinnatifid (i.e. consisting of several not entirely separate leaflets), or much divided. There are no stipules.
 
-### test_query913 · negative_test_query913_00005 · PARTIAL
+### test_query501 · negative_test_query501_00003 · PARTIAL
 
-Windows 196372 / 590092 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16221 passage 11
+Windows 191444 / 1532230 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 10726 passage 2
 
-Nobel categories and recipients, original prizes began 1901
+Flowers can be terminal, solitary, bisexual and radial
 
 Evaluation | Training
 ---|---
-সুইডিশ বিজ্ঞানী আলফ্রেড নোবেল ডিনামাইট আবিষ্কারের মাধ্যমে বিপুল পরিমাণ অর্থ উপার্জন করেন। উক্ত অর্থ শান্তিপূর্ণভাবে ব্যবহারের লক্ষ্যে পদার্থবিজ্ঞান, রসায়ন, চিকিৎসা শাস্ত্র, অর্থনীতি, সাহিত্য এবং শান্তি - এ ৬টি শাখায় নোবেল পুরস্কারের প্রচলন ঘটান ১৯০১ সালে। বিশ্বের বিভিন্ন দেশে অবস্থানরত বিভিন্ন ব্যক্তি, সংস্থা বা প্রতিষ্ঠানকে সফল এবং অনন্য সাধারণ গবেষণা, উদ্ভাবন ও সামাজিকভাবে অবদান রাখার জন্য একক কিংবা | The Nobel Prize (,; Swedish definite form, singular: Nobelpriset; ) is a set of annual international awards bestowed in a number of categories by Swedish and Norwegian committees in recognition of academic, cultural and/or scientific advances. The will of the Swedish inventor Alfred Nobel established the prizes in 1895. The prizes in Chemistry, Literature, Peace, Physics, and Physiology or Medicine were first awarded in 1901. The related Nobel Memorial Prize in Economic Sciences was established by Sweden&#x27;s central bank in 1968. Medals made before 1980 were struck in 23 carat gold, and later from 18 carat green gold plated with a 24 carat gold coating. Between 1901 and 2015, the Nobel Prizes and the Prize in Economic Sciences were awarded 573 times to 900 people and organizations. With some receiving the Nobel Prize more than once, this makes a total of 870 individuals (822 men and 48 women) and 23 organizations. The prize ceremonies take place annually in Stockholm, Sweden, except for the peace prize which is held in Oslo, Norway and each recipient, or laureate, receives a gold
+একক, বৃহৎ, অক্ষীয় বা শীর্ষ, সম্পূর্ণ, উভলিঙ্গ, গর্ভপাদ পুষ্প। সাধারণত একক ফুল। ফুল একলৈঙ্গিক ও হতে পারে এবং ফুলে ব্র্যাক্ট ও থাকতে পারে। বেশিরভাগ সময়ে ফুল তারকাকার বা রেডিয়াল হয়ে থাকে। | The bisexual flowers are terminal, blooming singly or branched or forked in cymes. The inflorescence is usually dichasial at least in the lower parts, which means that in the axil of each peduncle (primary flower stalk) of the terminal flower in the cyme, two new single-flower branches sprout up on each side of and below the first flower. If the terminal flowers are absent, then this can lead to monochasia, i.e. a monoparous cyme with a single flower on each axis of the inflorescence. In the extreme, this leads to a single flower, such as in Githago or Arenaria. The flowers are regular and mostly with five petals and five sepals, but sometimes with four petals. The sepals may be free from one another or united. The petals may be entire, fringed or deeply cleft. The calyx may be cylindrically inflated, as in Silene. The stamens number five or 10 (or more rarely four or eight), and are mostly isomerous with the perianth. The superior gynoecium has two to five carpels (members of a compound pistil) and is syncarpous; i.e. with these carpels united in a compound ovary. This ovary has
 
-### test_query913 · negative_test_query913_00006 · PARTIAL
+### test_query502 · negative_test_query502_00003 · PARTIAL
 
-Windows 196374 / 775025 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 10777 passage 0
+Windows 191453 / 1589567 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 19821 passage 7
 
-Annual AMPAS Oscars recognize merit across film categories
+Macquarie governed 1810–21 and promoted socioeconomic development
 
 Evaluation | Training
 ---|---
-অস্কার বা একাডেমি পুরস্কারঃ অস্কার বা একাডেমি পুরস্কার হচ্ছে একাডেমি অফ মোশন পিকচার আর্টস এন্ড সায়েন্সেস বা এএমপিএএস কর্তৃক প্রদত্ত বার্ষিক পুরস্কার যা চলচ্চিত্রাঙ্গনের সাথে জড়িত পরিচালক, অভিনেতা, এবং লেখকদের সম্মিলিত প্রয়াসে গড়া ছবি-সহ সংশ্লিষ্টদেরকে - সেরা ছবি; সেরা পরিচালক; সেরা অভিনেতা; সেরা অভিনেত্রী; সেরা পার্শ্ব অভিনেতা; সেরা পার্শ্ব অভিনেত্রী; সেরা মূল চিত্রনাট্য; সেরা অভিযোজিত চিত্রনাট্য; সেরা | The Academy Awards, now known officially as The Oscars, is a set of twenty-four awards for artistic and technical merit in the American film industry, given annually by the Academy of Motion Picture Arts and Sciences (AMPAS), to recognize excellence in cinematic achievements as assessed by the Academy&#x27;s voting membership. The various category winners are awarded a copy of a golden statuette, officially called the &quot;Academy Award of Merit&quot;, which has become commonly known by its nickname &quot;Oscar&quot;. The awards, first presented in 1929 at the Hollywood Roosevelt Hotel, are overseen by AMPAS.
+ম্যাককুয়েরি ১৮১০ থেকে ১৮২১ সাল পর্যন্ত নিউ সাউথ ওয়েলসএর গভর্নর ছিলেন । তিনি সিডনির সামাজিক ও অর্থনৈতিক উন্নয়নে অগ্ৰনী ভূমিকা রেখেছিলেন । তিনি পাবলিক ওয়ার্কস , ব্য্যাংক , গীর্জা এবং দাতব্য প্রতিষ্ঠান করেছিলেন এবং আদিবাসীদের সাথে সুসম্পর্ক চেয়েছিলেন । | Major General Lachlan Macquarie, CB (; ; 31 January 1762 – 1 July 1824) was a British Army officer and colonial administrator from Scotland. Macquarie served as the fifth Governor of New South Wales from 1810 to 1821, and had a leading role in the social, economic, and architectural development of the colony. He is considered by historians to have had a crucial influence on the transition of New South Wales from a penal colony to a free settlement and therefore to have played a major role in the shaping of Australian society in the early nineteenth century.
 
-### test_query913 · negative_test_query913_00006 · PARTIAL
+### test_query502 · negative_test_query502_00007 · PARTIAL
 
-Windows 196374 / 1127366 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 3785 passage 10
+Windows 191457 / 469372 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5473 passage 11
 
-Oscars awarded annually by AMPAS for film achievement
+Rapid socioeconomic shifts and Sydney technology and finance
 
 Evaluation | Training
 ---|---
-অস্কার বা একাডেমি পুরস্কারঃ অস্কার বা একাডেমি পুরস্কার হচ্ছে একাডেমি অফ মোশন পিকচার আর্টস এন্ড সায়েন্সেস বা এএমপিএএস কর্তৃক প্রদত্ত বার্ষিক পুরস্কার যা চলচ্চিত্রাঙ্গনের সাথে জড়িত পরিচালক, অভিনেতা, এবং লেখকদের সম্মিলিত প্রয়াসে গড়া ছবি-সহ সংশ্লিষ্টদেরকে - সেরা ছবি; সেরা পরিচালক; সেরা অভিনেতা; সেরা অভিনেত্রী; সেরা পার্শ্ব অভিনেতা; সেরা পার্শ্ব অভিনেত্রী; সেরা মূল চিত্রনাট্য; সেরা অভিযোজিত চিত্রনাট্য; সেরা | The Academy Awards, mainly known as the Oscars, are awards for artistic and technical merit for the film industry. They are presented annually by the Academy of Motion Picture Arts and Sciences located in Beverly Hills, California, United States, in recognition of excellence in cinematic achievements as assessed by the Academy&#x27;s voting membership. The Academy Awards are regarded by many as the most prestigious, significant awards in the entertainment industry in the United States and worldwide. The Oscar statuette depicts a knight rendered in the Art Deco style.
+তথ্য প্রযুক্তি, শিক্ষা, আর্থিক পরিষেবা, চারুকলার মত নতুন শিল্প বিকশিত হয়। সিডনির আইকনিক অপেরা হাউস ১৯৭৩ সালে খোলা হয়েছিল। ১৯৭০ এর দশক থেকে সিডনিতে দ্রুত অর্থনৈতিক ও সামাজিক রূপান্তর ঘটেছে। | in the whole of Australia excluding the Antarctic Territory. Economy Since the 1970s, New South Wales has undergone an increasingly rapid economic and social transformation. Old industries such as steel and shipbuilding have largely disappeared; although agriculture remains important, its share of the state&#x27;s income is smaller than ever before. New industries such as information technology and financial services are largely centred in Sydney and have risen to take their place, with many companies having their Australian headquarters in Sydney CBD. In addition, the Macquarie Park area of Sydney has attracted the Australian headquarters of many information technology firms. Coal and related products are the state&#x27;s biggest export. Its value to the state&#x27;s economy is over A$5 billion, accounting for about 19% of all exports from NSW. Tourism has also become important, with Sydney as its centre, also stimulating growth on the North Coast, around Coffs Harbour and Byron Bay. Tourism is worth over $25.1 billion to the New South Wales economy and employs 7.1% of the workforce.
 
-### test_query913 · negative_test_query913_00006 · PARTIAL
+### test_query504 · negative_test_query504_00005 · PARTIAL
 
-Windows 196374 / 763197 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 9151 passage 3
+Windows 191472 / 427571 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 1247 passage 5
 
-AMPAS annually awards outstanding leading actress
+Tehran first Western Asian host of 1974 Games
 
 Evaluation | Training
 ---|---
-অস্কার বা একাডেমি পুরস্কারঃ অস্কার বা একাডেমি পুরস্কার হচ্ছে একাডেমি অফ মোশন পিকচার আর্টস এন্ড সায়েন্সেস বা এএমপিএএস কর্তৃক প্রদত্ত বার্ষিক পুরস্কার যা চলচ্চিত্রাঙ্গনের সাথে জড়িত পরিচালক, অভিনেতা, এবং লেখকদের সম্মিলিত প্রয়াসে গড়া ছবি-সহ সংশ্লিষ্টদেরকে - সেরা ছবি; সেরা পরিচালক; সেরা অভিনেতা; সেরা অভিনেত্রী; সেরা পার্শ্ব অভিনেতা; সেরা পার্শ্ব অভিনেত্রী; সেরা মূল চিত্রনাট্য; সেরা অভিযোজিত চিত্রনাট্য; সেরা | The Academy Award for Best Actress is an award presented annually by the Academy of Motion Picture Arts and Sciences (AMPAS). It is given in honor of an actress who has delivered an outstanding performance in a leading role while working within the film industry.
+তেহরান হল আজাদির জাতীয় স্টেডিয়ামের স্থান, যা ধারণক্ষমতার দিক থেকে পশ্চিম এশিয়ার সবচেয়ে বড় স্টেডিয়াম, যেখানে ইরানের প্রিমিয়ার লিগের শীর্ষ স্থানীয় অনেক ম্যাচ অনুষ্ঠিত হয়। স্টেডিয়ামটি আজাদী স্পোর্টস কমপ্লেক্সের একটি অংশ, যা মূলত ১৯৭৪ সালের সেপ্টেম্বরে ৭ম এশিয়ান গেমস আয়োজনের জন্য নির্মিত হয়েছিল। এই প্রথম পশ্চিম এশিয়ায় এশিয়ান গেমসের আয়োজন করা হল। তেহরান ২৫টি দেশ/এনওসি থেকে ৩,০১০ জন | Many sports in Iran are both traditional and modern. Tehran, for example, was the first city in West Asia to host the Asian Games in 1974, and continues to host and participate in major international sporting events to this day. Freestyle wrestling has been traditionally regarded as Iran&#x27;s national sport, however today, football is the most popular sport in Iran. Because of economic sanctions, the annual government&#x27;s budget for sport was about $80 million in 2010 or about $1 per person.
 
-### test_query913 · negative_test_query913_00006 · PARTIAL
+### test_query504 · negative_test_query504_00005 · PARTIAL
 
-Windows 196374 / 834086 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 11114 passage 9
+Windows 191473 / 700742 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 1374 passage 2
 
-AMPAS&#x27;s annual Oscars recognize cinematic excellence
+Tehran games: 3010 athletes, 25 committees and first regional hosting
 
 Evaluation | Training
 ---|---
-অস্কার বা একাডেমি পুরস্কারঃ অস্কার বা একাডেমি পুরস্কার হচ্ছে একাডেমি অফ মোশন পিকচার আর্টস এন্ড সায়েন্সেস বা এএমপিএএস কর্তৃক প্রদত্ত বার্ষিক পুরস্কার যা চলচ্চিত্রাঙ্গনের সাথে জড়িত পরিচালক, অভিনেতা, এবং লেখকদের সম্মিলিত প্রয়াসে গড়া ছবি-সহ সংশ্লিষ্টদেরকে - সেরা ছবি; সেরা পরিচালক; সেরা অভিনেতা; সেরা অভিনেত্রী; সেরা পার্শ্ব অভিনেতা; সেরা পার্শ্ব অভিনেত্রী; সেরা মূল চিত্রনাট্য; সেরা অভিযোজিত চিত্রনাট্য; সেরা | The Academy Awards, or ``Oscars &#x27;&#x27;are a set of awards given annually for excellence of cinematic achievements. The awards, organized by the Academy of Motion Picture Arts and Sciences (AMPAS), were first held in 1929 at the Hollywood Roosevelt Hotel. Pitt has received one award from six nominations.
+ায় এশিয়ান গেমসের আয়োজন করা হল। তেহরান ২৫টি দেশ/এনওসি থেকে ৩,০১০ জন ক্রীড়াবিদকে হোস্ট করেছে, যা সেই সময় গেমস শুরু হওয়ার পর থেকে সর্বোচ্চ সংখ্যক অংশগ্রহণকারী ছিল। এরপর ১৯৭৬ সালের জুনে ৬ষ্ঠ এএফসি এশিয়ান কাপ এবং ১৯৯৭ সালের নভেম্বরে প্রথম ওয়েস্ট এশিয়ান গেমস অনুষ্ঠিত হয়। গেমসের সাফল্যের ফলে ওয়েস্ট এশিয়ান গেমস ফেডারেশন (WAGF) তৈরি হয় এবং প্রতি দুই বছর অন্তর গেমস আয়োজনের ইচ্ছা তৈরি হয়। শহরটি ১৯৬৮ এএফসি | The 1974 Asian Games (officially known as the Seventh Asian Games) was a multi-sport event held in Tehran, Iran from September 1, 1974, to September 16, 1974. This was the first time that Asian Games were celebrated in any Middle East country. A total of 3,010 athletes selected from 25 Asian National Olympic Committees participated in 16 sports divided into 202 events. The number of participating countries was the greatest in Asian Games history, eighteen nations competed in Bangkok, host of the 1970 Asian Games. Fencing, gymnastics (artistic) and women&#x27;s basketball were included for the first time; while sailing—which made its debut in the previous Asian Games—was not included, however since 1978, sailing is a part of the Asian Games sports.
 
-### test_query913 · negative_test_query913_00006 · PARTIAL
+### test_query505 · negative_test_query505_00001 · PARTIAL
 
-Windows 196374 / 783806 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 12038 passage 0
+Windows 191479 / 599009 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16864 passage 7
 
-AMPAS annually awards outstanding supporting actors
+Laryngopharynx connects to esophagus and routes food and air
 
 Evaluation | Training
 ---|---
-অস্কার বা একাডেমি পুরস্কারঃ অস্কার বা একাডেমি পুরস্কার হচ্ছে একাডেমি অফ মোশন পিকচার আর্টস এন্ড সায়েন্সেস বা এএমপিএএস কর্তৃক প্রদত্ত বার্ষিক পুরস্কার যা চলচ্চিত্রাঙ্গনের সাথে জড়িত পরিচালক, অভিনেতা, এবং লেখকদের সম্মিলিত প্রয়াসে গড়া ছবি-সহ সংশ্লিষ্টদেরকে - সেরা ছবি; সেরা পরিচালক; সেরা অভিনেতা; সেরা অভিনেত্রী; সেরা পার্শ্ব অভিনেতা; সেরা পার্শ্ব অভিনেত্রী; সেরা মূল চিত্রনাট্য; সেরা অভিযোজিত চিত্রনাট্য; সেরা | The Academy Award for Best Supporting Actor (often referred to as the Oscar for Best Supporting Actor) is an award presented annually by the Academy of Motion Picture Arts and Sciences (AMPAS). It is given in honor of an actor who has delivered an outstanding performance in a supporting role while working within the film industry.
+ল্যারিঞ্জোফেরিঙ্কস (লাতিন: পার্স ল্যারেঞ্জিয়া ফ্যারিঙ্গিস), যা হাইপোফেরিঙ্কস নামেও পরিচিত; এটি গলবিলের লেজের মত অংশ, যা খাদ্যনালীর সাথে গলবিলের সংযোগ স্থাপন করে। এটি এপিগ্লোটিসের নিচে অবস্থিত এবং এই সাধারণ পথটি শ্বসন (ল্যারিঞ্জিয়াল) এবং পাচন (খাদ্যনালী) পথে বিভক্ত হওয়ার স্থানে প্রসারিত। এই প্রান্তে ল্যারিঞ্জোফেরিঙ্কস পশ্চাদ্বর্তী হয়ে খাদ্যনালীতে অবিচ্ছিন্ন থাকে। খাদ্যনালী পাকস্থলীতে খাদ্য ও তরল বহন | the backward motion of the tongue forces the epiglottis over the glottis&#x27; opening to prevent any food that is being swallowed from entering the larynx which leads to the lungs; the larynx is also pulled upwards to assist this process. Stimulation of the larynx by ingested matter produces a strong cough reflex in order to protect the lungs. Pharynx The pharynx is a part of the conducting zone of the respiratory system and also a part of the digestive system. It is the part of the throat immediately behind the nasal cavity at the back of the mouth and above the oesophagus and larynx. The pharynx is made up of three parts. The lower two parts–the oropharynx and the laryngopharynx are involved in the digestive system. The laryngopharynx connects to the oesophagus and it serves as a passageway for both air and food. Air enters the larynx anteriorly but anything swallowed has priority and the passage of air is temporarily blocked. The pharynx is innervated by the pharyngeal plexus of the vagus nerve. Muscles in the pharynx push the food into the oesophagus. The pharynx joins the
 
-### test_query914 · negative_test_query914_00000 · PARTIAL
+### test_query505 · negative_test_query505_00001 · PARTIAL
 
-Windows 196379 / 450229 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4391 passage 9
+Windows 191480 / 599009 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16864 passage 7
 
-Joint pain can affect heels, knees and wrists
+Esophageal continuity, anterior airway and temporary closure on swallowing
 
 Evaluation | Training
 ---|---
-• অস্থিসন্ধিতে মৃদু বা তীব্র ব্যথা যা প্রায়ই পায়ের গোড়ালি, হাঁটু, কনুই অথবা হাতের কবজি এবং কখনো কখনো কাঁধ, কোমর, হাত, পায়ের পাতায় হয়ে থাকে। | se of the big toe is affected most often, accounting for half of cases. Other joints, such as the heels, knees, wrists and fingers, may also be affected. Joint pain usually begins over 2–4 hours and during the night. This is mainly due to lower body temperature. Other symptoms may rarely occur along with the joint pain, including fatigue and a high fever. Long-standing elevated uric acid levels (hyperuricemia) may result in other symptoms, including hard, painless deposits of uric
+খাদ্যনালীতে অবিচ্ছিন্ন থাকে। খাদ্যনালী পাকস্থলীতে খাদ্য ও তরল বহন করে; বায়ু সম্মুখবর্তী নালিকায় প্রবেশ করে। গলধকরন করার সময়, খাবার সঠিক পথে যেতে থাকে এবং বায়ুর পথ অস্থায়ীভাবে বন্ধ হয়ে যায়। মোটামুটি চতুর্থ এবং ষষ্ঠ সারভাইকাল কশেরুকার মধ্যে অবস্থিত অঞ্চলের সাথে মিল রেখে ল্যারিঞ্জোফেরিঙ্কসের উচ্চতর সীমানা হায়ড অস্থির স্তরে থাকে। ল্যারিঞ্জোফেরিঙ্কসে তিনটি প্রধান স্থান রয়েছে: পিরিফর্ম সাইনাস, | the backward motion of the tongue forces the epiglottis over the glottis&#x27; opening to prevent any food that is being swallowed from entering the larynx which leads to the lungs; the larynx is also pulled upwards to assist this process. Stimulation of the larynx by ingested matter produces a strong cough reflex in order to protect the lungs. Pharynx The pharynx is a part of the conducting zone of the respiratory system and also a part of the digestive system. It is the part of the throat immediately behind the nasal cavity at the back of the mouth and above the oesophagus and larynx. The pharynx is made up of three parts. The lower two parts–the oropharynx and the laryngopharynx are involved in the digestive system. The laryngopharynx connects to the oesophagus and it serves as a passageway for both air and food. Air enters the larynx anteriorly but anything swallowed has priority and the passage of air is temporarily blocked. The pharynx is innervated by the pharyngeal plexus of the vagus nerve. Muscles in the pharynx push the food into the oesophagus. The pharynx joins the
 
-### test_query915 · negative_test_query915_00001 · PARTIAL
+### test_query505 · negative_test_query505_00001 · PARTIAL
 
-Windows 196388 / 468989 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5457 passage 4
+Windows 191481 / 599009 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16864 passage 7
 
-Diwali lights, new clothes and sweets with family
+Shared food and air passage with pharyngeal plexus innervation
 
 Evaluation | Training
 ---|---
-&quot;দীপাবলি&quot; (সংস্কৃত: दीपावली) নামটির অর্থ &quot;প্রদীপের সমষ্টি&quot;। এই দিন হিন্দুরা ঘরে ঘরে ছোটো মাটির প্রদীপ জ্বালেন। দীপাবলির অনুষ্ঠানে সারি-সারি প্রদীপের আলোতে স্বর্গের দেবতাকে গৃহে বরণ করে নেওয়া হয়। এই প্রদীপ জ্বালানো অমঙ্গল বিতাড়নের প্রতীক। উত্তর ভারতে দীপাবলির সময় নতুন পোশাক পড়া, পরিবার ও বন্ধুবান্ধবদের মধ্যে মিষ্টি বিতরণের প্রথাও আছে। | a five-day period, but the main festival night of Diwali coincides with the darkest, new moon night of the Hindu Lunisolar month Kartika. In the Gregorian calendar, Diwali night falls between mid-October and mid-November. Before Diwali night, people clean, renovate, and decorate their homes and offices. On Diwali night, Hindus dress up in new clothes or their best outfit, light up diyas (lamps and candles) inside and outside their home, participate in family puja (prayers) typically to Lakshmi – the goddess of fertility and prosperity. After puja, fireworks follow, then a family feast including mithai (sweets), and an exchange of gifts between family members and close friends. Deepavali also marks a major shopping period in nations where it is celebrated.[http://www.webcitation.org/6LYPWvqVY India Journal: ‘Tis the Season to be Shopping] Devita Saraf, The Wall Street Journal (August 2010) The name of festive days as well as the rituals of Diwali vary significantly among Hindus, based on the region of India. In many parts of India, the festivities start with Dhanteras (in
+ে। ল্যারিঞ্জোফেরিঙ্কসে তিনটি প্রধান স্থান রয়েছে: পিরিফর্ম সাইনাস, পোস্টক্রিকয়েড অঞ্চল এবং পশ্চাদ্বর্তী ফেরেঞ্জিয়াল প্রাচীর। উপরে মুখগলবিলের মতো ল্যারিঞ্জোফেরিঙ্কস খাদ্য এবং বায়ুর জন্য একটি উত্তরণ পথ হিসাবে কাজ করে এবং একটি স্তরিত স্কোয়ামাস এপিথেলিয়াম দিয়ে সারিবদ্ধ থাকে। এটি ফেরেঞ্জিয়াল প্লেক্সাস দ্বারা উদ্ভূত হয়। | the backward motion of the tongue forces the epiglottis over the glottis&#x27; opening to prevent any food that is being swallowed from entering the larynx which leads to the lungs; the larynx is also pulled upwards to assist this process. Stimulation of the larynx by ingested matter produces a strong cough reflex in order to protect the lungs. Pharynx The pharynx is a part of the conducting zone of the respiratory system and also a part of the digestive system. It is the part of the throat immediately behind the nasal cavity at the back of the mouth and above the oesophagus and larynx. The pharynx is made up of three parts. The lower two parts–the oropharynx and the laryngopharynx are involved in the digestive system. The laryngopharynx connects to the oesophagus and it serves as a passageway for both air and food. Air enters the larynx anteriorly but anything swallowed has priority and the passage of air is temporarily blocked. The pharynx is innervated by the pharyngeal plexus of the vagus nerve. Muscles in the pharynx push the food into the oesophagus. The pharynx joins the
 
-### test_query915 · negative_test_query915_00001 · PARTIAL
+### test_query505 · negative_test_query505_00003 · PARTIAL
 
-Windows 196388 / 468994 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5457 passage 6
+Windows 191484 / 599009 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16864 passage 7
 
-Diwali lamps light homes to welcome a deity
+Pharynx routes food to esophagus and air to larynx
 
 Evaluation | Training
 ---|---
-&quot;দীপাবলি&quot; (সংস্কৃত: दीपावली) নামটির অর্থ &quot;প্রদীপের সমষ্টি&quot;। এই দিন হিন্দুরা ঘরে ঘরে ছোটো মাটির প্রদীপ জ্বালেন। দীপাবলির অনুষ্ঠানে সারি-সারি প্রদীপের আলোতে স্বর্গের দেবতাকে গৃহে বরণ করে নেওয়া হয়। এই প্রদীপ জ্বালানো অমঙ্গল বিতাড়নের প্রতীক। উত্তর ভারতে দীপাবলির সময় নতুন পোশাক পড়া, পরিবার ও বন্ধুবান্ধবদের মধ্যে মিষ্টি বিতরণের প্রথাও আছে। | event that is celebrated as Diwali for generations. The evening sky of Diwali is a colourful sight to watch. People clean/white-wash or paint/decorate their homes as it is a very auspicious day; to welcome the goddess of wealth and prosperity i.e. Lakshmi devi to their homes. Homes are lit up with hundreds of diyas and colourful diwali rangolis adorn the doorways. After all this preparation all
+গলবিল মুখ থেকে খাদ্যনালীতে খাদ্য স্থানান্তর করে। এটি অনুনাসিক এবং মুখ গহ্বর থেকে বায়ুকে স্বরযন্ত্রে স্থানান্তরিত করে। এটি মানুষের বাকশক্তির জন্যও ব্যবহৃত হয়; ফেরেঞ্জিয়াল ব্যঞ্জনবর্ণ এখানে উৎপন্ন হয়। | the backward motion of the tongue forces the epiglottis over the glottis&#x27; opening to prevent any food that is being swallowed from entering the larynx which leads to the lungs; the larynx is also pulled upwards to assist this process. Stimulation of the larynx by ingested matter produces a strong cough reflex in order to protect the lungs. Pharynx The pharynx is a part of the conducting zone of the respiratory system and also a part of the digestive system. It is the part of the throat immediately behind the nasal cavity at the back of the mouth and above the oesophagus and larynx. The pharynx is made up of three parts. The lower two parts–the oropharynx and the laryngopharynx are involved in the digestive system. The laryngopharynx connects to the oesophagus and it serves as a passageway for both air and food. Air enters the larynx anteriorly but anything swallowed has priority and the passage of air is temporarily blocked. The pharynx is innervated by the pharyngeal plexus of the vagus nerve. Muscles in the pharynx push the food into the oesophagus. The pharynx joins the
 
-### test_query915 · negative_test_query915_00002 · PARTIAL
+### test_query506 · negative_test_query506_00000 · PARTIAL
 
-Windows 196389 / 468987 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5457 passage 3
+Windows 191492 / 1244045 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 10266 passage 4
 
-Diwali honors Rama&#x27;s return after fourteen years with lamps
+Natore is district in northern Bangladesh&#x27;s Rajshahi Division
 
 Evaluation | Training
 ---|---
-উত্তর ভারতীয় হিন্দুদের মতে দীপাবলির দিনেই শ্রীরামচন্দ্র চৌদ্দ বছরের নির্বাসনের পর অযোধ্যা ফেরেন। নিজের পরমপ্রিয় রাজাকে ফিরে পেয়ে অযোধ্যাবাসীরা ঘিয়ের প্রদীপ জ্বেলে সাজিয়ে তোলেন তাদের রাজধানীটাকে। | infinite, immanent and transcendent reality. With this awakening comes compassion and the awareness of the oneness of all things, and knowledge overcomes ignorance. Diwali is the celebration of this inner light over spiritual darkness, knowledge over ignorance, right over wrong, good over evil. Hinduism The religious significance of Deepavali varies regionally within India, depending on the school of Hindu philosophy, regional myths, legends, and beliefs. Hindus across the world celebrate Diwali in honor of the return of Lord Rama, his wife Sita and his brother Lakshmana from exile of 14 years after Rama defeated Ravana. To honor the return of Lord Rama, Sita and Lakshmana from Lanka and to illuminate their path, villagers light Diyas to celebrate the triumph of good over evil. For some, Diwali also celebrates the return of Pandavas after 12 years of Vanvas and one year of &quot;Agyatavas&quot; in Mahabharata. Furthermore, Deepavali is linked to the celebration of Lakshmi, who is venerated amongst Hindus as the goddess of wealth and prosperity and is the wife of Lord Vishnu. The
+নাটোর বাংলাদেশের উত্তরাঞ্চলের একটি জেলা শহর। প্রশাসনিকভাবে এটি রাজশাহী বিভাগের নাটোর জেলার নাটোর সদর উপজেলার সদর দপ্তর। নাটোর শহরের আয়তন বর্তমানে ৩৯.৮৪ বর্গকিলোমিটার বা ১৫.৩৮ বর্গমাইল ও জনসংখ্যা ১,৪৭,১৯৮ জন মাত্র। এটি &quot;ক&quot; শ্রেণির পৌরসভা দ্বারা শাসিত হয়। যাতায়াত ব্যবস্থার মাধ্যম শুধু মাত্র রেল ও সড়ক পথ। এ শহরে কোন বিমানবন্দর নেই। নৌ পথে যোগাযোগ এক সময় থাকলেও, কালের বিবর্তনে তা এখন আর নেই। নাটোর কাঁচাগোল্লা, | Natore is a district of Rajshahi Division located in northern Bangladesh. It borders the metropolitan city of Rajshahi, and used to be part of Rajshahi district.
 
-### test_query915 · negative_test_query915_00002 · PARTIAL
+### test_query508 · negative_test_query508_00007 · PARTIAL
 
-Windows 196389 / 1062764 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 8956 passage 11
+Windows 191522 / 1174279 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 8705 passage 4
 
-Rama returns to Ayodhya after fourteen years&#x27; exile
+PostScript page description language renders vector graphics
 
 Evaluation | Training
 ---|---
-উত্তর ভারতীয় হিন্দুদের মতে দীপাবলির দিনেই শ্রীরামচন্দ্র চৌদ্দ বছরের নির্বাসনের পর অযোধ্যা ফেরেন। নিজের পরমপ্রিয় রাজাকে ফিরে পেয়ে অযোধ্যাবাসীরা ঘিয়ের প্রদীপ জ্বেলে সাজিয়ে তোলেন তাদের রাজধানীটাকে। | The Ramayana (; ) is a Sanskrit epic from ancient India, one of the two important epics of Hinduism, the other being the Mahābhārata. Together, they form the core of Hindu Literature. The epic, traditionally ascribed to the Maharishi Valmiki, narrates the life of Rama, a prince of Ayodhya in the kingdom of Kosala. The epic follows his fourteen-year exile to the forest urged by his father King Dasharatha, on the request of Rama&#x27;s stepmother Kaikeyi; his travels across forests in the Indian subcontinent with his wife Sita and brother Lakshmana; the kidnapping of Sita by Ravana, the king of Lanka, that resulted in war; and Rama&#x27;s eventual return to Ayodhya along with Sita to be crowned king amidst jubilation and celebration.
+পোস্টস্ক্রিপ্ট হল একটি পৃষ্ঠার বর্ণনা ভাষা যা একটি ইমেজ তৈরি করতে একটি ইন্টারপ্রেটারে চালিত হয়, একটি প্রক্রিয়া যা অনেক সম্পদের প্রয়োজন। এটি গ্রাফিক্স এবং প্রোগ্রামিং ল্যাঙ্গুয়েজের স্ট্যান্ডার্ড বৈশিষ্ট্য যেমন স্টেটমেন্ট এবং লুপ কমান্ড পরিচালনা করতে পারে। পিডিএফ মূলত পোস্টস্ক্রিপ্টের উপর ভিত্তি করে কিন্তু এর মতো ফ্লো কন্ট্রোল ফিচারগুলি সরানোর জন্য সরলীকৃত, যখন গ্রাফিক্স কমান্ড যেমন লিনেটো থাকে। | Como abrir o arquivo PS? Informações básicas sobre o arquivo PS The .PS files refer to PostScript files which are the source code of Postscript scripts. The .PS script files are used for dynamically rendering vector graphics and used in desktop publishing applications. Postscript is also called as page description language. Due to their nature of rendering graphics, the .PS files are widely used nowadays for printer applications too. The .PS files can be programming using Adobe Postscript. The main advantage that .PS files provide to their users is the ability to print directly without the need to open them from any application. Nowadays the .PDF files have replaced .PS files but they are still supported by most of the printers. Em primeiro lugar - arquivo PS pode ser incorretamente ligado (associado) com o aplicativo instalado para suportá-lo. Neste caso, você mesmo tem de mudar esta ligação. Para fazer isso, clique com o botão direito sobre o arquivo PS que você deseja editar, clique em &quot;Abrir com&quot; e, em seguida, selecione na lista o programa que você instalou. Após
 
-### test_query915 · negative_test_query915_00004 · PARTIAL
+### test_query509 · negative_test_query509_00004 · PARTIAL
 
-Windows 196391 / 469009 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5457 passage 14
+Windows 191528 / 561341 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14227 passage 15
 
-Starts Dhanteras, ends sibling rite, eighteen days after Dussehra
+Shiva called Parvati Kali; austerities yielded dark Kausiki
 
 Evaluation | Training
 ---|---
-আশ্বিন মাসের কৃষ্ণা ত্রয়োদশীর দিন ধনতেরাস অথবা ধনত্রয়োদশী অনুষ্ঠানের মধ্য দিয়ে দীপাবলি উৎসবের সূচনা হয়। কার্তিক মাসের শুক্লা দ্বিতীয়া তিথিতে ভাইফোঁটা অনুষ্ঠানের মাধ্যমে এই উৎসব শেষ হয়। নবরাত্রি উৎসব অথবা বাঙালিদের দুর্গোৎসব শেষ হওয়ার ১৮ দিন পর দীপাবলি শুরু হয়। গ্রেগরিয়ান ক্যালেন্ডার অনুসারে, মধ্য-অক্টোবর থেকে মধ্য-নভেম্বরের মধ্যে দীপাবলি অনুষ্ঠিত হয়। | the festivities start with Dhanteras (in Northern and Western part of India), followed by Naraka Chaturdasi on second day, Deepavali on the third day, Diwali Padva dedicated to wife–husband relationship on the fourth day, and festivities end with Bhau-beej dedicated to sister–brother bond on the fifth day. Dhanteras usually falls eighteen days after Dussehra. On the same night that Hindus celebrate Diwali, Jains celebrate a festival of lights to mark the attainment of moksha by Mahavira, Sikhs celebrate Bandi Chhor Divas and some Newar Buddhists also celebrate Diwali remembering Ashoka&#x27;s conversion to Buddhism. The word Diwali means rows of lighted oil lamps. Etymology Diwali is derived from the Sanskrit dīpāvali &quot;series of lights&quot;.,Lochtefeld, James G. &quot;Diwali&quot; in The Illustrated Encyclopedia of Hinduism, Vol. 1: A–M, pp. 200–201. Rosen Publishing. ISBN 9780823931798. formed from dīpa &quot;light, lamp&quot; and āvali &quot;series, line, row&quot;. Diwali is also known as दीपोत्सव dīpotsava &quot;festival of lights&quot;. The holiday is known as dīpavaḷ
+আর একটি পৌরাণিক গাথানুসারে একদা ভগবান মহাদেব রহস্যচ্ছলে দেবী পার্বতীকে ‘কালী’ বলে উপহাস করেন। এতে দেবী ক্রুদ্ধ হয়ে তপস্যার মাধ্যমে নিজের “কৃষ্ণবর্ণা” রূপ পরিত্যাগ করলেন। সেই কৃষ্ণবর্ণা স্বরূপ দেবীই হলেন , দেবীর পার্বতীর অঙ্গ থেকে সৃষ্টা জয়দুর্গা, কৌশিকীদেবী ও বিপদতারিনীদুর্গা। | Kali eventually defeats him by sucking his blood before it can reach the ground, and eating the numerous clones. Kinsley writes that Kali represents &quot;Durga&#x27;s personified wrath, her embodied fury.&quot; Other origin stories involve Parvati and Shiva. Parvati is typically portrayed as a benign and friendly goddess. The Linga Purana describes Shiva asking Parvati to defeat the demon Daruka, who received a boon that would only allow a female to kill him. Parvati merges with Shiva&#x27;s body, reappearing as Kali to defeat Daruka and his armies. Her bloodlust gets out of control, only calming when Shiva intervenes. The Vamana Purana has a different version of Kali&#x27;s relationship with Parvati. When Shiva addresses Parvati as Kali, &quot;the black one,&quot; she is greatly offended. Parvati performs austerities to lose her dark complexion and becomes Gauri, the golden one. Her dark sheath becomes Kausiki, who while enraged, creates Kali. Regarding the relationship between Kali, Parvati, and Shiva, Kinsley writes that: In relation to Siva, she [Kali] appears to play the opposite role from that of Parvati.
 
-### test_query915 · negative_test_query915_00004 · PARTIAL
+### test_query51 · negative_test_query51_00000 · PARTIAL
 
-Windows 196391 / 468989 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5457 passage 4
+Windows 185885 / 1404221 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 37181 passage 13
 
-Dhanteras begins Diwali, mid-October to mid-November
+Anal cushions normal unless symptomatic or enlarged
 
 Evaluation | Training
 ---|---
-আশ্বিন মাসের কৃষ্ণা ত্রয়োদশীর দিন ধনতেরাস অথবা ধনত্রয়োদশী অনুষ্ঠানের মধ্য দিয়ে দীপাবলি উৎসবের সূচনা হয়। কার্তিক মাসের শুক্লা দ্বিতীয়া তিথিতে ভাইফোঁটা অনুষ্ঠানের মাধ্যমে এই উৎসব শেষ হয়। নবরাত্রি উৎসব অথবা বাঙালিদের দুর্গোৎসব শেষ হওয়ার ১৮ দিন পর দীপাবলি শুরু হয়। গ্রেগরিয়ান ক্যালেন্ডার অনুসারে, মধ্য-অক্টোবর থেকে মধ্য-নভেম্বরের মধ্যে দীপাবলি অনুষ্ঠিত হয়। | a five-day period, but the main festival night of Diwali coincides with the darkest, new moon night of the Hindu Lunisolar month Kartika. In the Gregorian calendar, Diwali night falls between mid-October and mid-November. Before Diwali night, people clean, renovate, and decorate their homes and offices. On Diwali night, Hindus dress up in new clothes or their best outfit, light up diyas (lamps and candles) inside and outside their home, participate in family puja (prayers) typically to Lakshmi – the goddess of fertility and prosperity. After puja, fireworks follow, then a family feast including mithai (sweets), and an exchange of gifts between family members and close friends. Deepavali also marks a major shopping period in nations where it is celebrated.[http://www.webcitation.org/6LYPWvqVY India Journal: ‘Tis the Season to be Shopping] Devita Saraf, The Wall Street Journal (August 2010) The name of festive days as well as the rituals of Diwali vary significantly among Hindus, based on the region of India. In many parts of India, the festivities start with Dhanteras (in
+হেমোরয়েড কুশন হল স্বাভাবিক মানব শরীরের অংশ ও তাতে অস্বাভাবিক পরিবর্তন দেখা দিলেই কেবল তা বিকার বা রোগগত বিষয়ে পরিণত হয়। স্বাভাবিক পায়ু পথে প্রধান তিনটি কুশন থাকে। এগুলি বাম পার্শ্বে, ডানদিকে সম্মুখভাগে ও ডানদিকে পিছনে অবস্থিত। এগুলি ধমনী বা শিরা দ্বারা গঠিত নয়, তবে সাইনোসয়েডস নামক রক্তনালী, যোজক কলা ও মসৃণ কলা দ্বারা গঠিত। সাইনোসয়েডের প্রাচীরে শিরা-প্রাচীরের ন্যায় কোনো পেশী কলা নাই। এই রক্ত নালীগুলো | Hämorrhoiden (griechisch; haima = Blut, rhoos = fließen) stellen bei jedem Menschen vorhandene Blut-Kissen bzw. -Polster (Corpus cavernosum recti, Plexus hämorrhoidalis superior) dar, welche im distalen Rektum zirkulär gelegen sind und bis an die Linea dentata reichen. Bei Vergrößerung dieser Polster bzw. entsprechenden Beschwerden spricht man vom Hämorrhoidalleiden bzw. symptomatischen Hämorrhoiden. Das Hämorrhoidalleiden ist eine der häufigsten Erkrankungen in den Industrienationen. 4% angegeben. Auf Deutschland bezogen ist somit jährlich mit ca. Der Häufigkeitsgipfel liegt zwischen dem 45. bis 65. Lebensjahr, in manchen Studien sind Frauen und Männer gleich verteilt, in anderen Studien sind Männer häufiger betroffen. - Erstellt am - 01.04.2019
 
-### test_query915 · negative_test_query915_00007 · PARTIAL
+### test_query51 · negative_test_query51_00001 · PARTIAL
 
-Windows 196395 / 469007 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5457 passage 13
+Windows 185888 / 921237 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 283 passage 0
 
-West Bengal observes Kali Puja around Diwali
+Internal and external hemorrhoid types and swelling
 
 Evaluation | Training
 ---|---
-তৃতীয় দিন কার্তিক অমাবস্যায় যেখানে উত্তর ভারতে লক্ষ্মীর পূজা চলছে, পশ্চিমবঙ্গে দারুণ জাঁকজমকে ঘটা করে পালন করা হয় কালীপূজা। অবশ্য সেদিন আদি পশ্চিমবঙ্গ বাসিন্দারা, ঘটিরা, বাড়িতে লক্ষ্মীর পূজাও করে থাকেন। তবে আদি বাংলাদেশি হিন্দুদের, বাঙালদের, এই নিয়ম নেই; তা অনেকে বাড়িতেও কালীপূজা করেন, যদিও এই পূজার বারোয়ারি ভাবে পালন হওয়ার প্রচলন বেশি। কখনো কখনো কালীপুজোর দিন আর দীপাবলির দিন পৃথকও হতে পারে; দেওয়ালির | up night for West Bengal, Mithila region of Bihar and Assam. Kali Puja coincides with the festival of Diwali (pronounced Dipaboli in Bengali), (in Maithili, it is known as Diya-Baati) where people light diyas/candles in memory of the souls of departed ancestors. The goddess Kali is worshipped, not Lakshmi, for whole night on one night during this festival. The festival is popularly called Kali puja, not Diwali. Kali puja is also known by the names of Shyama puja or Nisha puja in parts of the Mithila region and West Bengal.Many people also celebrate this festival by lighting earthen lamps (deeps) which is a significance of Lord ram winning over the evil Ravana. In other parts of the world Deepavali is celebrated around the world, particularly in countries with significant populations of Hindu, Jain and Sikh origin. These include Sri Lanka, Myanmar, Thailand, Malaysia, Singapore, Indonesia, Australia, New Zealand, Fiji, Mauritius, Kenya, Tanzania, South Africa, Guyana, Suriname, Trinidad and Tobago, the Netherlands, Canada, the United Kingdom, United Arab Emirates, and the United
+্তি চাপ সহ্য করার সময় পেটের ভিতর চাপ বৃদ্ধি পায় ও হেমোরয়েড কুশনের আকার বেড়ে পায়ু বন্ধ রাখতে সহায়তা করে। ধারণা করা হয় যে, এসব রক্তনালী নিচের দিকে নেমে গেলে বা শিরার চাপ খুব বেড়ে গেলে হেমোরয়েডের উপসর্গ দেখা দেয়। অ্যানাল স্ফিঙ্কটার এর বর্ধিত চাপও হেমোরয়েডের উপসর্গ সৃষ্টি করতে পারে। দুই ধরনের হেমোরয়েড হতে পারে: অভ্যন্তরীণ, যা সুপিরিয়র হেমোরয়ডাল প্লেক্সাস থেকে ও বাহ্যিক, যা ইনফেরিয়র হেমোরয়ডাল | Un adulte sur deux de plus de 50 ans a déjà souffert d’hémorroïdes. La plupart d’entre eux ont recours à des médicaments ou optent pour des soins faits maison qui ne sont pas toujours efficaces. Voici une astuce toute simple qui va vous en débarrasser au plus vite. Les hémorroïdes, qu’est-ce que c’est ? Les hémorroïdes sont des veines dilatées qui se forment au niveau de l’anus ou du rectum. Il existe deux types d’hémorroïdes : Les hémorroïdes internes : elles se forment dans l’anus ou la partie inférieure du rectum. Les hémorroïdes externes : elles se développent dans l’anus et peuvent causer une enflure de cette zone. Ce type d’hémorroïdes est le plus sensible car il y a une concentration assez importante de fibres nerveuses dans cette région. Les symptômes sont facilement détectables : une sensation d’inconfort en position assise, des démangeaisons près de l’anus et des saignements lors de la défécation. Les causes de la maladie sont les suivantes : Des troubles du transit Certains changements hormonaux (grossesse, phase
 
-### test_query919 · negative_test_query919_00005 · PARTIAL
+### test_query51 · negative_test_query51_00002 · PARTIAL
 
-Windows 196436 / 817408 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 2481 passage 14
+Windows 185891 / 1161002 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 7278 passage 2
 
-Taqi al-Din and Branca described early turbine
+Dentate line separates types; internal usually painless
 
 Evaluation | Training
 ---|---
-১২০৬ সালে আল-জাজারি তাঁর দুইটি পানি-উত্তোলনকারী যন্ত্রে ক্র্যাঙ্ক-কানেক্টিং রড পদ্ধতি ব্যবহার করেন। ১৫৫১ সালে তাকি-আল-দীন এবং ১৬২৯ সালে জিওভানি ব্রাঙ্কা একটি সাধারণ বাষ্পীয় টার্বাইনের কথা উল্লেখ করেন। | The history of the steam engine stretches back as far as the first century AD; the first recorded rudimentary steam engine being the aeolipile described by Greek mathematician Hero of Alexandria. In the following centuries, the few steam-powered &quot;engines&quot; known were, like the aeolipile, essentially experimental devices used by inventors to demonstrate the properties of steam. A rudimentary steam turbine device was described by Taqi al-Din in 1551 and by Giovanni Branca in 1629. Jerónimo de Ayanz y Beaumont received patents in 1606 for fifty steam powered inventions, including a water pump for draining inundated mines. Denis Papin, a Huguenot refugee, did some useful work on the steam digester in 1679, and first used a piston to raise weights in 1690.
+িও বেশির ভাগ অভ্যন্তরীণ হেমোরয়েডের সঙ্গে ব্যথার সংশ্লিষ্টতা নেই। চোখে দেখে অভ্যন্তরীণ হেমোরয়েড নিশ্চিত করতে অ্যানোস্কপি প্রয়োজন হতে পারে। এটি হল এক প্রান্তে লাইট বা আলোর উৎস সংযুক্ত একটি ফাঁকা নল। দুই ধরনের হেমোরয়েড আছে: বাহ্যিক ও অভ্যন্তরীণ। ডেনটেট লাইন থেকে অবস্থানের প্রেক্ষিতে এগুলো পৃথক হয়। কারো কারো মধ্যে একইসঙ্গে উভয়টির উপসর্গ দেখা যেতে পারে। ব্যথা থাকলে সেক্ষেত্রে এটি অভ্যন্তরীণ হেমোরয়েডের | Rozwinięcie objawów podobnych do choroby hemoroidalnej może być spowodowane m.in. rakiem jelita grubego. Guzy położone powyżej odbytnicy mogą powodować uczucie niepełnego wypróżnienia, bólu przy defekacji czy krwawienie. Uwzględniając rosnącą zachorowalność na ten typ nowotworu (szczególnie u panów powyżej 40 roku życia) i wciąż niską wykrywalność trzeba zwracać szczególną uwagę na objawy opisywane przez pacjentów i w razie potrzeby kierować do lekarza. Klasyfikacja Poziom dyskomfortu doświadczanego przez pacjentów zależy od typu żylaków oraz stopnia nasilenia objawów. W zależności od miejsca powstania powyżej lub poniżej tzw. linii zębatej są to żylaki wewnętrzne lub zewnętrzne.[2]dr n. med. Jerzy Lubikowski: Żylaki odbytu, hemoroidy pełny tekst Wewnętrzne żylaki odbytu nie są unerwione stąd ich występowanie nie wiąże się z bólem (z wyj. stopnia IV). Ze względu na stopień progresji rozwój guzków rozpatruje się w czterech stopniach (Ryc. 1): - I stopień: powiększone hemoroidy są widoczne jedynie przy bezpośrednim
 
-### test_query919 · negative_test_query919_00006 · PARTIAL
+### test_query51 · negative_test_query51_00003 · PARTIAL
 
-Windows 196437 / 1592631 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 20333 passage 3
+Windows 185893 / 1161002 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 7278 passage 2
 
-Thirteenth-century Chinese rocketry spread to Europe
+Internal hemorrhoids above dentate line staged into four
 
 Evaluation | Training
 ---|---
-ত্রয়োদশ শতাব্দীতে চীনে একটি দৃঢ় রকেট মোটর আবিষ্কৃত হয়। গান পাউডার দিয়ে চালিত এই সাধারণ অন্তর্দহন ইঞ্জিনটি রণক্ষেত্রে শত্রুদের উদ্দেশ্যে উচ্চগতিতে গোলা নিক্ষেপে এবং আকাশে আতশ বাজি ফাটাতে কার্যকর ছিল। এরপর এই উদ্ভাবন সারা ইউরোপে ছড়িয়ে পড়ে। | The first rockets were used as propulsion systems for arrows, and may have appeared as early as the 10th century in Song dynasty China. However more solid documentary evidence does not appear until the 13th century. The technology probably spread across Eurasia in the wake of the Mongol invasions of the mid-13th century. Usage of rockets as weapons before modern rocketry is attested to in China, Korea, India, and Europe. One of the first recorded rocket launchers is the &quot;wasp nest&quot; fire arrow launcher produced by the Ming dynasty in 1380. In Europe rockets were also used in the same year at the Battle of Chioggia. The Joseon kingdom of Korea used a type of mobile multiple rocket launcher known as the &quot;Munjong Hwacha&quot; by 1451.
+ডেনটেট লাইন এর ওপরে সৃষ্ট হেমোরয়েড হল অভ্যন্তরীণ হেমোরয়েড। এগুলো স্তম্ভাকার এমিথেলিয়াম দ্বারা আবৃত থাকে, যাতে ব্যথা সংবেদী স্নায়ু থাকে না। স্থানচ্যুতি&#x27;র মাত্রার ওপর ভিত্তি করে ১৯৮৫ সালে এগুলোকে চার শ্রেণীতে ভাগ করা হয়। | Rozwinięcie objawów podobnych do choroby hemoroidalnej może być spowodowane m.in. rakiem jelita grubego. Guzy położone powyżej odbytnicy mogą powodować uczucie niepełnego wypróżnienia, bólu przy defekacji czy krwawienie. Uwzględniając rosnącą zachorowalność na ten typ nowotworu (szczególnie u panów powyżej 40 roku życia) i wciąż niską wykrywalność trzeba zwracać szczególną uwagę na objawy opisywane przez pacjentów i w razie potrzeby kierować do lekarza. Klasyfikacja Poziom dyskomfortu doświadczanego przez pacjentów zależy od typu żylaków oraz stopnia nasilenia objawów. W zależności od miejsca powstania powyżej lub poniżej tzw. linii zębatej są to żylaki wewnętrzne lub zewnętrzne.[2]dr n. med. Jerzy Lubikowski: Żylaki odbytu, hemoroidy pełny tekst Wewnętrzne żylaki odbytu nie są unerwione stąd ich występowanie nie wiąże się z bólem (z wyj. stopnia IV). Ze względu na stopień progresji rozwój guzków rozpatruje się w czterech stopniach (Ryc. 1): - I stopień: powiększone hemoroidy są widoczne jedynie przy bezpośrednim
 
-### test_query919 · negative_test_query919_00006 · PARTIAL
+### test_query51 · negative_test_query51_00006 · PARTIAL
 
-Windows 196437 / 452425 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4507 passage 8
+Windows 185897 / 978520 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3150 passage 11
 
-Thirteenth-century Chinese military and recreational rockets
+Fiber fluids and avoiding sedentary habits overlap
 
 Evaluation | Training
 ---|---
-ত্রয়োদশ শতাব্দীতে চীনে একটি দৃঢ় রকেট মোটর আবিষ্কৃত হয়। গান পাউডার দিয়ে চালিত এই সাধারণ অন্তর্দহন ইঞ্জিনটি রণক্ষেত্রে শত্রুদের উদ্দেশ্যে উচ্চগতিতে গোলা নিক্ষেপে এবং আকাশে আতশ বাজি ফাটাতে কার্যকর ছিল। এরপর এই উদ্ভাবন সারা ইউরোপে ছড়িয়ে পড়ে। | before use. Rocket engines work by action and reaction. Rocket engines push rockets forwards simply by throwing their exhaust backwards extremely fast. Rockets for military and recreational uses date back to at least 13th century China. Significant scientific, interplanetary and industrial use did not occur until the 20th century, when rocketry was the enabling technology of the Space Age, including setting foot on the moon. Rockets are used for fireworks, weaponry, ejection seats, launch vehicles for artificial satellites, human spaceflight and exploration of other planets. While comparatively
+এর বেশ কয়েকটি প্রতিরোধমূলক ব্যবস্থা সুপারিশ করা হয়ে থাকে, যার মধ্যে রয়েছে মলত্যাগের সময় জোরে চাপ না দেওয়া, উচ্চ আঁশ যুক্ত খাদ্য ও প্রচুর তরল বা আঁশের সম্পূরক খাবার গ্রহণের মাধ্যমে কোষ্ঠকাঠিন্য ও ডায়রিয়া পরিহার এবং পর্যাপ্ত ব্যায়াম করা। মলত্যাগকালে অল্প সময় ব্যয়, টয়লেটে বসে পড়া বন্ধ করা, এবং অতিরিক্ত ওজনের ব্যক্তিদের ওজন কমানো ও খুব ভারি বস্তু উত্তোলন পরিহার করাও সুপারিশ করা হয়। | ção de hábitos intestinais; ingestão de fibras e líquidos; restrição de alimentos/bebidas irritantes para o recto e canal anal; evitar sedentarismo; evitar longas viagens de automóvel e evitar posição sentada contínua.
 
-### test_query919 · negative_test_query919_00007 · PARTIAL
+### test_query51 · negative_test_query51_00006 · PARTIAL
 
-Windows 196438 / 817405 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 2481 passage 11
+Windows 185897 / 932050 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 754 passage 10
 
-Watt&#x27;s 1763–1775 Newcomen improvement saved coal
+Fiber and physical activity ease constipation and hemorrhoids
 
 Evaluation | Training
 ---|---
-ওয়াটের বাষ্পীয় ইঞ্জিন হল প্রথম বাষ্পীয় ইঞ্জিন যা আংশিক বায়ুশূন্য স্থানে বায়ুমন্ডলীয় চাপের চেয়ে সামান্য অধিক চাপের বায়ু প্রবাহের মাধ্যমে পিস্টন চালনা করে। ১৭১২ সালের নিওকমেনের বাষ্পীয় ইঞ্জিনের উন্নতি সাধনের মাধ্যমে জেমস ওয়াট ১৭৬৩ থেকে ১৭৭৫ সালে বিক্ষিপ্তভাবে বাষ্পীয় ইঞ্জিনের উন্নয়নে বড় অবদান রাখেন। জ্বালানী দক্ষতার অভাবনীয় বৃদ্ধির কারণে তাঁর নকশা বাষ্পীয় ইঞ্জিনের একটি অবিচ্ছেদ্য অংশ | The next major step occurred when James Watt developed (1763–1775) an improved version of Newcomen&#x27;s engine, with a separate condenser. Boulton and Watt&#x27;s early engines used half as much coal as John Smeaton&#x27;s improved version of Newcomen&#x27;s. Newcomen&#x27;s and Watt&#x27;s early engines were &quot;atmospheric&quot;. They were powered by air pressure pushing a piston into the partial vacuum generated by condensing steam, instead of the pressure of expanding steam. The engine cylinders had to be large because the only usable force acting on them was due to atmospheric pressure.
+এর বেশ কয়েকটি প্রতিরোধমূলক ব্যবস্থা সুপারিশ করা হয়ে থাকে, যার মধ্যে রয়েছে মলত্যাগের সময় জোরে চাপ না দেওয়া, উচ্চ আঁশ যুক্ত খাদ্য ও প্রচুর তরল বা আঁশের সম্পূরক খাবার গ্রহণের মাধ্যমে কোষ্ঠকাঠিন্য ও ডায়রিয়া পরিহার এবং পর্যাপ্ত ব্যায়াম করা। মলত্যাগকালে অল্প সময় ব্যয়, টয়লেটে বসে পড়া বন্ধ করা, এবং অতিরিক্ত ওজনের ব্যক্তিদের ওজন কমানো ও খুব ভারি বস্তু উত্তোলন পরিহার করাও সুপারিশ করা হয়। | Z diety warto wyeliminować produkty przyczyniające się do nadmiernej produkcji gazów. Są to przede wszystkim nasiona roślin strączkowych, nabiał (jaja i sery pleśniowe), ryby (karp, mintaj, śledź oraz sardynki w pomidorach i oleju), a także napoje gazowe, alkoholowe i z kofeiną. Ponadto należy unikać jedzenia nadmiernych ilości słodyczy i tłustych pokarmów2. Jak najwięcej się ruszaj Regularna aktywność fizyczna powinna poprawić perystaltykę jelit oraz rozwiązać problem z wypróżnianiem i zaparciami. Uprawianie sportów zaleca się przede wszystkim osobom cierpiącym na hemoroidy, ponieważ pomimo tego, że hemoroidy a zaparcia to dwie różne jednostki chorobowe, są one jednak ze sobą ściśle powiązane. Dodatkowo zaleca się zwiększenie ilości błonnika pokarmowego w diecie3. Zwalcz stres Na motorykę jelit w dużym stopniu wpływa stres, dlatego powinniśmy starać się w miarę możliwości unikać sytuacji stresowych. Niestety nie zawsze jest to możliwe, dlatego lepszym rozwiązaniem jest nauka radzenia sobie z napięciem emocjonalnym4. Pomóc w
 
-### test_query919 · negative_test_query919_00007 · PARTIAL
+### test_query510 · negative_test_query510_00001 · DIFFERENT
 
-Windows 196438 / 451901 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4480 passage 13
+Windows 191534 / 1570509 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 16593 passage 4
 
-Watt improved 1712 Newcomen engine, piston uses partial vacuum
+Golden mole differs from shrew; diets differ
 
 Evaluation | Training
 ---|---
-ওয়াটের বাষ্পীয় ইঞ্জিন হল প্রথম বাষ্পীয় ইঞ্জিন যা আংশিক বায়ুশূন্য স্থানে বায়ুমন্ডলীয় চাপের চেয়ে সামান্য অধিক চাপের বায়ু প্রবাহের মাধ্যমে পিস্টন চালনা করে। ১৭১২ সালের নিওকমেনের বাষ্পীয় ইঞ্জিনের উন্নতি সাধনের মাধ্যমে জেমস ওয়াট ১৭৬৩ থেকে ১৭৭৫ সালে বিক্ষিপ্তভাবে বাষ্পীয় ইঞ্জিনের উন্নয়নে বড় অবদান রাখেন। জ্বালানী দক্ষতার অভাবনীয় বৃদ্ধির কারণে তাঁর নকশা বাষ্পীয় ইঞ্জিনের একটি অবিচ্ছেদ্য অংশ | &quot;fire engine&quot; was not very effective and could not work beyond a limited depth of around . &#42; Thomas Newcomen, in 1712, developed the first commercially successful piston steam engine of . Its principle was to condense steam in a cylinder, thus causing atmospheric pressure to drive a piston and produce mechanical work. &#42; James Watt, in 1781, patented a steam engine that produced continued rotary motion with a power of about . It was the first type of steam engine to make use of steam at a pressure just above atmospheric to drive the piston helped by a partial vacuum. It was an improvement of Newcomen’s engine. Since the early 18th century, steam power has been applied to a variety of practical uses. At first it powered reciprocating pumps, but from the 1780s rotative engines (those converting reciprocating motion into rotary motion) began to appear, driving factory machinery such as spinning mules and power looms. At the turn of the 19th century, steam-powered transport on both sea and land began to make its appearance, becoming more dominant as the century progressed. Steam
+ভূ-গর্ভস্থ মাটি খননের মাধ্যমে কেঁচো এবং পোকামাকড়ের ডিম সংগ্রহ করে এ প্রাণী জীবনধারণ করে। চতুষ্পদী প্রাণী হিসেবে গন্ধমূষিক তার সামনের শক্তিশালী পা জোড়ার থাবা দিয়ে খুব দ্রুত মাটিকে পেছনে ধাক্কা দিয়ে বের করার মাধ্যমে খনন করতে পারে। চলাফেরার সুবিধার্থে মাটির অভ্যন্তরে অনেকগুলো প্রকোষ্ঠসহ ভূমি সংযোগকারী গর্ত তৈরী করে। | Yellow golden moles are likely to dig at the base of trees and create underground &quot;nest&quot; in which they forage for food. Its diet mainly consists of insecta, small lizards, flies, and other tiny animals found underground.
 
-### test_query919 · negative_test_query919_00007 · PARTIAL
+### test_query510 · negative_test_query510_00001 · PARTIAL
 
-Windows 196439 / 817397 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 2481 passage 1
+Windows 191534 / 1437053 · Qwen rank 5 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 49640 passage 10
 
-Steam engines powered factories beyond waterpower and railways
+Burrowing animal builds underground chambers and multiple entrances
 
 Evaluation | Training
 ---|---
-নীয় বৃদ্ধির কারণে তাঁর নকশা বাষ্পীয় ইঞ্জিনের একটি অবিচ্ছেদ্য অংশ হয়ে উঠে। তাঁর এই কাজের পিছনে তাঁর ব্যবসায়িক সঙ্গী ম্যাথু বোল্টনের অবদান কোনো অংশে কম ছিল না। তাঁর এই উদ্ভাবনের কারণে দক্ষ সেমি-অটোমেটেড কারখানার দ্রুত উন্নয়ন সাধন সম্ভব হয় যা জলশক্তি সংকটাপন্ন অঞ্চলে একেবারেই অকল্পনীয় ছিল। এভাবেই পরবর্তীতে বাষ্পীয় রেল ইঞ্জিন তৈরীর মাধ্যমে রেল পরিবহন ব্যবস্থার প্রসার ঘটে। | In 1781 Scottish engineer James Watt patented a steam engine that produced continuous rotary motion. Watt&#x27;s ten - horsepower engines enabled a wide range of manufacturing machinery to be powered. The engines could be sited anywhere that water and coal or wood fuel could be obtained. By 1883, engines that could provide 10,000 hp had become feasible. The stationary steam engine was a key component of the Industrial Revolution, allowing factories to locate where water power was unavailable. The atmospheric engines of Newcomen and Watt were large compared to the amount of power they produced, but high - pressure steam engines were light enough to be applied to vehicles such as traction engines and railway locomotives.
+ভূ-গর্ভস্থ মাটি খননের মাধ্যমে কেঁচো এবং পোকামাকড়ের ডিম সংগ্রহ করে এ প্রাণী জীবনধারণ করে। চতুষ্পদী প্রাণী হিসেবে গন্ধমূষিক তার সামনের শক্তিশালী পা জোড়ার থাবা দিয়ে খুব দ্রুত মাটিকে পেছনে ধাক্কা দিয়ে বের করার মাধ্যমে খনন করতে পারে। চলাফেরার সুবিধার্থে মাটির অভ্যন্তরে অনেকগুলো প্রকোষ্ঠসহ ভূমি সংযোগকারী গর্ত তৈরী করে। | These animals excavate long burrow systems with passages, chambers and multiple entrances. They are largely nocturnal, feeding and moving about at night and resting deep in their burrows during the day. Here it is cooler and more humid which conserves moisture and the animals may temporarily block the entrances to augment this. They are able to concentrate their urine to a viscous consistency which further reduces water loss. Under extreme conditions, some are able to aestivate in chambers under ground.
 
-### test_query919 · negative_test_query919_00007 · PARTIAL
+### test_query511 · negative_test_query511_00000 · PARTIAL
 
-Windows 196439 / 817398 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 2481 passage 2
+Windows 191543 / 599188 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16879 passage 11
 
-Watt engines enabled water-independent factories and later locomotives
+Krokola camp and Morontobara identification with Manora
 
 Evaluation | Training
 ---|---
-নীয় বৃদ্ধির কারণে তাঁর নকশা বাষ্পীয় ইঞ্জিনের একটি অবিচ্ছেদ্য অংশ হয়ে উঠে। তাঁর এই কাজের পিছনে তাঁর ব্যবসায়িক সঙ্গী ম্যাথু বোল্টনের অবদান কোনো অংশে কম ছিল না। তাঁর এই উদ্ভাবনের কারণে দক্ষ সেমি-অটোমেটেড কারখানার দ্রুত উন্নয়ন সাধন সম্ভব হয় যা জলশক্তি সংকটাপন্ন অঞ্চলে একেবারেই অকল্পনীয় ছিল। এভাবেই পরবর্তীতে বাষ্পীয় রেল ইঞ্জিন তৈরীর মাধ্যমে রেল পরিবহন ব্যবস্থার প্রসার ঘটে। | In 1781 Scottish engineer James Watt patented a steam engine that produced continuous rotary motion. Watt&#x27;s ten - horsepower engines enabled a wide range of manufacturing machinery to be powered. The engines could be sited anywhere that water and coal or wood fuel could be obtained. By 1883, engines that could provide 10,000 hp had become feasible. The stationary steam engine was a key component of the Industrial Revolution, allowing factories to locate where water power was unavailable. The atmospheric engines of Newcomen and Watt were large compared to the amount of power they produced, but high - pressure steam engines were light enough to be applied to vehicles such as traction engines and the railway locomotives.
+বিশ্বাস করা হয় যে করাচি অঞ্চলটি প্রাচীন গ্রীকদের কাছে পরিচিত ছিল। অঞ্চলটি ক্রোকোলার স্থান হতে পারে, যেখানে একসময় গ্রেট আলেকজান্ডার বেবিলোনিয়ার জন্য একটি বহর প্রস্তুত করতে শিবির স্থাপন করেন, পাশাপাশি মরন্টোবাড়াও সম্ভবত করাচির মনোরা পাড়া হতে পারে। | locations of flint tools were discovered during the surface surveys. Karachi was known to the ancient Greeks by many names: Krokola, the place where Alexander the Great camped to prepare a fleet for Babylonia after his campaign in the Indus Valley; Morontobara (probably Manora island near Karachi harbour), from whence Alexander&#x27;s admiral Nearchus set sail; and Barbarikon, a port of the Bactrian kingdom. It was later known to the Arabs as Debal from where Muhammad bin Qasim led
 
-### test_query92 · negative_test_query92_00000 · PARTIAL
+### test_query511 · negative_test_query511_00004 · PARTIAL
 
-Windows 186455 / 551250 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13557 passage 7
+Windows 191547 / 599190 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16879 passage 13
 
-Parry Lord oral epics and lengthy heroic narrative
+Wellesley, Manora, Miani and Karachi capital transition
 
 Evaluation | Training
 ---|---
-মহাকাব্য হচ্ছে দীর্ঘ ও বিস্তৃত কবিতা বিশেষ। সাধারণতঃ দেশ কিংবা সংস্কৃতির বীরত্ব গাঁথা এবং ঘটনাক্রমের বিস্তৃত বিবরণ এতে পুঙ্খানুপুঙ্খভাবে তুলে ধরা হয়। সুপ্রাচীনকালে মুখে মুখে প্রচলিত কবিতাসমগ্রও মহাকাব্যের মর্যাদা পেয়েছে। মহাকাব্য নিয়ে আলবার্ট লর্ড এবং মিলম্যান প্যারী গবেষণা করেছেন। তারা উভয়েই যুক্তিপ্রদর্শন সহকারে ঐকমত্য্যে পৌঁছেছেন যে, আধুনিককালের মহাকাব্যগুলো প্রকৃত অর্থে প্রাচীনকালের | s were products of preliterate societies and oral poetic traditions. In these traditions, poetry is transmitted to the audience and from performer to performer by purely oral means. Early twentieth-century study of living oral epic traditions in the Balkans by Milman Parry and Albert Lord demonstrated the paratactic model used for composing these poems. What they demonstrated was that oral epics tend to be constructed in short episodes, each of equal status, interest and importance. This facilitates memorization, as the poet is recalling each episode in turn and using the completed episodes to recreate the entire epic as he performs it. Parry and Lord also showed that the most likely source for written texts of the epics of Homer was dictation from an oral performance. Epic: a long narrative poem in elevated style presenting characters of high position in adventures forming an organic whole through their relation to a central heroic figure and through their development of episodes important to the history of a nation or race. (Harmon and Holman) An attempt to delineate ten main
+১৮৩৯ সালের ৩ ফেব্রুয়ারি এইচএমএস ওয়েলেসলি গুলি চালিয়ে এবং মনোরার স্থানীয় কাঁচা দুর্গটি দ্রুত ধ্বংস করার পরে ব্রিটিশ ইস্ট ইন্ডিয়া সংস্থা করাচি দখল করে। শহরটি ১৮৪৩ সালে ব্রিটিশ ভারতে অধিভুক্ত করা হয়। পরে মিয়াণীর যুদ্ধে বিজয়ের পরে সিন্ধু অঞ্চলটি মেজর জেনারেল চার্লস জেমস নেপিয়ার দ্বারা দখল করা হয় এবং শহরটি সদ্য গঠিত সিন্ধ প্রদেশের রাজধানী হিসাবে ঘোষণা করা হয়। | for the first time in a Dutch document of 1742, when a merchant ship de Ridderkerk shipwrecked nearby its coast. The city continued to be ruled by the Talpur Amir&#x27;s of Sindh until it was occupied by Bombay Army under the command of John Keane on 2 February 1839. British Raj After some exploratory missions to the area, the British East India Company captured the town when HMS Wellesley anchored off Manora island on 1 February 1839. Two days later, the little fort surrendered. The town was later annexed to British East India Company held territories in India when parts of Sindh were captured by Major General Charles James Napier after their victory in the Battle of Miani on 17 February 1843. On his departure in 1847, Napier is said to have remarked, &quot;Would that I could come again to see you in your grandeur!&quot; Karachi was made the capital of Sindh after British victory in 1843. On Napier&#x27;s departure, it was added along with the rest of Sindh to the Bombay Presidency, a move that caused resentment among the native Sindhis. The British realised the importance of the city as a
 
-### test_query92 · negative_test_query92_00000 · PARTIAL
+### test_query511 · negative_test_query511_00005 · PARTIAL
 
-Windows 186455 / 476659 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5931 passage 8
+Windows 191548 / 599191 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16879 passage 13
 
-Epic length heroic narrative and Parry Lord oral origins
+British developed strategic port for Indus produce and cantonment
 
 Evaluation | Training
 ---|---
-মহাকাব্য হচ্ছে দীর্ঘ ও বিস্তৃত কবিতা বিশেষ। সাধারণতঃ দেশ কিংবা সংস্কৃতির বীরত্ব গাঁথা এবং ঘটনাক্রমের বিস্তৃত বিবরণ এতে পুঙ্খানুপুঙ্খভাবে তুলে ধরা হয়। সুপ্রাচীনকালে মুখে মুখে প্রচলিত কবিতাসমগ্রও মহাকাব্যের মর্যাদা পেয়েছে। মহাকাব্য নিয়ে আলবার্ট লর্ড এবং মিলম্যান প্যারী গবেষণা করেছেন। তারা উভয়েই যুক্তিপ্রদর্শন সহকারে ঐকমত্য্যে পৌঁছেছেন যে, আধুনিককালের মহাকাব্যগুলো প্রকৃত অর্থে প্রাচীনকালের | An epic poem, epic (from Latin epicus, from the Ancient Greek adjective , epikos, from , epos, &quot;word, story, poem&quot; ), epos (from Latin epos, from Greek , epos ), or epopee (from French épopée, from neo-Latin epopoeia, from Ancient Greek , epopoiia) is a lengthy narrative poem, ordinarily concerning a serious subject containing details of heroic deeds and events significant to a culture or nation. Milman Parry and Albert Lord have argued that the Homeric epics, the earliest works of Western literature, were fundamentally an oral poetic form. These works form the basis of the epic genre in Western literature. Nearly all Western epic (including Virgil&#x27;s Aeneid and Dante&#x27;s Divine Comedy) self-consciously presents itself as a continuation of the tradition begun by these poems. Classical epic employs dactylic hexameter and recounts a journey, either physical (as typified by Odysseus in the Odyssey) or mental (as typified by Achilles in the Iliad) or both. Epics also tend to highlight cultural norms and to define or call into question cultural
+শহরের কৌশলগত গুরুত্বের কথা স্বীকৃত করে, ১৮৫৪ সালে ব্রিটিশরা করাচি বন্দর প্রতিষ্ঠা করে। নবনির্মিত বন্দর ও রেল অবকাঠামো এবং সেইসাথে পাঞ্জাব এবং অভ্যন্তরীণ সিন্ধুতে নতুন সেচ জমির উৎপাদনশীল অঞ্চলগুলি থেকে থেকে কৃষি রপ্তানি বৃদ্ধির কারণে করাচি দ্রুত ব্রিটিশ ভারতের পরিবহনের কেন্দ্রস্থল হয়ে ওঠে। ব্রিটিশরাও প্রথম অ্যাংলো-আফগান যুদ্ধে ব্রিটিশ যুদ্ধের প্রয়াসকে সহায়তা করার জন্য করাচি সেনানিবাসকে সামরিক | e, it was added along with the rest of Sindh to the Bombay Presidency, a move that caused resentment among the native Sindhis. The British realised the importance of the city as a military cantonment and as a port for exporting the produce of the Indus River basin, and developed its harbour for shipping. The foundations of a city municipal government were laid down and infrastructure development was undertaken. New businesses opened up and the population of the town began rising.
 
-### test_query92 · negative_test_query92_00002 · PARTIAL
+### test_query513 · negative_test_query513_00002 · PARTIAL
 
-Windows 186458 / 592522 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16394 passage 14
+Windows 191565 / 861333 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 3013 passage 5
 
-Epic poetry narrates deeds of mythological heroes
+Sher Shah issued 178-grain silver Rupiya in 1540–45
 
 Evaluation | Training
 ---|---
-মহাকাব্য শ্রবকাব্যের একটি অংশবিশেষ। যে কাব্যে কোন দেবতা বা অসাধারণ গুণসম্পন্ন পুরুষের কিংবা একবংশোদ্ভব বহু নৃপতি বা রাজা-বাদশাহর বিস্তারিত বিবরণ লিপিবদ্ধ করা হয়, তা মহাকাব্য নামে পরিচিত। যিনি মহাকাব্য রচনা করেন, তিনি মহাকবি নামে পরিচিতি পেয়ে থাকেন। দেবতা বা দেবতুল্য নায়কের বৃত্তান্ত নিয়ে বিশেষ রীতিতে রচিত বৃহৎ কাব্য রচনাকে মহাকাব্য নামে অভিহিত করা হয়। | a genre of poetry, and a major form of narrative literature. This genre is often defined as lengthy poems concerning events of a heroic or important nature to the culture of the time. It recounts, in a continuous narrative, the life and works of a heroic or mythological person or group of persons. Examples of epic poems are Homer&#x27;s Iliad and Odyssey, Virgil&#x27;s Aeneid, the Nibelungenlied, Luís de Camões&#x27; Os Lusíadas, the Cantar de Mio Cid, the Epic of Gilgamesh, the Mahabharata, Valmiki&#x27;s Ramayana, Ferdowsi&#x27;s Shahnama, Nizami (or Nezami)&#x27;s Khamse (Five Books), and the Epic of King Gesar. While the composition of epic poetry, and of long poems generally, became less common in the west after the early 20th century, some notable epics have continued to be written. Derek Walcott won a Nobel prize to a great extent on the basis of his epic, Omeros. Dramatic poetry Dramatic poetry is drama written in verse to be spoken or sung, and appears in varying, sometimes related forms in many cultures. Greek tragedy in verse dates to the 6th century B.C., and may have been an influence on the
+শের শাহ সুরি ১৫৪০ থেকে ১৫৪৫ পর্যন্ত তার স্বল্প শাসনকালে উত্তর ভারতে প্রচলন করেন প্রথম রুপিয়া, ১৭৮ গ্রেন ওজনের রৌপ্যমুদ্রা। এছাড়াও তিনি দাম নামের তাম্রমুদ্রা এবং ১৬৯ গ্রেন ওজনের মোহর বা স্বর্ণমুদ্রা চালু করেন। | Sher Shah Suri, during his five - year rule from 1540 to 1545, set up a new civic and military administration and issued a coin of silver, weighing 178 grains, which was termed the Rupiya. The silver coin remained in use during the Mughal period, Maratha era as well as in British India. Among the earliest issues of paper rupees include the Bank of Hindostan (1770 -- 1832), the General Bank of Bengal and Bihar (1773 -- 75, established by Warren Hastings), and the Bengal Bank (1784 -- 91).
 
-### test_query920 · negative_test_query920_00001 · PARTIAL
+### test_query513 · negative_test_query513_00003 · PARTIAL
 
-Windows 196442 / 494679 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 6869 passage 1
+Windows 191566 / 861333 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 3013 passage 5
 
-British soapmaker merged with Margarine Unie in 1930
+Same Sher Shah reign, coin and Mughal continuation
 
 Evaluation | Training
 ---|---
-ইউনিলিভার ১৯৩০ সালে ডাচ মারজারিন উতপাদনকারী প্রতিষ্ঠান Margarine Unie এবুং ব্রিটিশ সাবান উৎপাদনকারী প্রতিষ্ঠান লিভার ব্রাদার্স । বিংশ শতাব্দীর দ্বিতীয়া্রধে ক্রমবর্ধমানভাবে বৈচিত্র্যতা অর্জন করেছিল তেল ও চর্বিজাত পন্য উৎপাদন ও বিশ্বব্যাপী ব্যবসা প্রসারনের মাধ্যমে। এটি অনেক যৌথ অর্জন করেছিল যার মধ্যে উল্লেখযোগ্য হচ্ছে লিপটন(১৯৭১), ব্রুকবন্ড(১৯৮৪),চিসব্রো-পন্ডস(১৯৮৭), হেলম্যান এ্যন্ড বেস্টফুডস (২০০০), বেন এন্ড | Lever Brothers was a British manufacturing company founded in 1885 by brothers William Hesketh Lever (1851–1925) and James Darcy Lever (1854–1916). They invested in and successfully promoted a new soap-making process invented by chemist William Hough Watson. In 1930, Lever Brothers merged with Margarine Unie to form Unilever.
+ভারতীয় রুপি প্রথম পরিচিত, প্রচলিত এবং কথিত হয় রুপিয়া নামে, শের শাহ সুরির (১৫৪০-১৫৪৫) এই রৌপ্যমুদ্রা মুঘল শাসকেরাও বহাল রাখেন। রুপির ইতিহাসের সূচনা প্রাচীন ভারতে সিরকা খ্রিষ্টপূর্ব ৩য় শতকে। চীনা ওয়েন, মধ্যপ্রাচ্যের মুদ্রা এবং লিডিয়ান স্টাটার সহ বিশ্বের সবচেয়ে পুরাতন কিছু মুদ্রা প্রাচীন ভারতে প্রচলিত ছিল। | Sher Shah Suri, during his five - year rule from 1540 to 1545, set up a new civic and military administration and issued a coin of silver, weighing 178 grains, which was termed the Rupiya. The silver coin remained in use during the Mughal period, Maratha era as well as in British India. Among the earliest issues of paper rupees include the Bank of Hindostan (1770 -- 1832), the General Bank of Bengal and Bihar (1773 -- 75, established by Warren Hastings), and the Bengal Bank (1784 -- 91).
 
-### test_query920 · negative_test_query920_00001 · PARTIAL
+### test_query513 · negative_test_query513_00003 · PARTIAL
 
-Windows 196442 / 1262684 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 15034 passage 4
+Windows 191566 / 424125 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 237 passage 3
 
-Lever Brothers and Margarine Unie formed Unilever in 1930
+Sher Shah&#x27;s silver rupiya continued under Mughals
 
 Evaluation | Training
 ---|---
-ইউনিলিভার ১৯৩০ সালে ডাচ মারজারিন উতপাদনকারী প্রতিষ্ঠান Margarine Unie এবুং ব্রিটিশ সাবান উৎপাদনকারী প্রতিষ্ঠান লিভার ব্রাদার্স । বিংশ শতাব্দীর দ্বিতীয়া্রধে ক্রমবর্ধমানভাবে বৈচিত্র্যতা অর্জন করেছিল তেল ও চর্বিজাত পন্য উৎপাদন ও বিশ্বব্যাপী ব্যবসা প্রসারনের মাধ্যমে। এটি অনেক যৌথ অর্জন করেছিল যার মধ্যে উল্লেখযোগ্য হচ্ছে লিপটন(১৯৭১), ব্রুকবন্ড(১৯৮৪),চিসব্রো-পন্ডস(১৯৮৭), হেলম্যান এ্যন্ড বেস্টফুডস (২০০০), বেন এন্ড | Lever Brothers was a British manufacturing company founded in 1885 by brothers William Hesketh Lever( 1851–1925) and James Darcy Lever( 1854–1916). They invested in and successfully promoted a new soap- making process invented by chemist William Hough Watson. In 1930, Lever Brothers merged with Margarine Unie to form Unilever.
+ভারতীয় রুপি প্রথম পরিচিত, প্রচলিত এবং কথিত হয় রুপিয়া নামে, শের শাহ সুরির (১৫৪০-১৫৪৫) এই রৌপ্যমুদ্রা মুঘল শাসকেরাও বহাল রাখেন। রুপির ইতিহাসের সূচনা প্রাচীন ভারতে সিরকা খ্রিষ্টপূর্ব ৩য় শতকে। চীনা ওয়েন, মধ্যপ্রাচ্যের মুদ্রা এবং লিডিয়ান স্টাটার সহ বিশ্বের সবচেয়ে পুরাতন কিছু মুদ্রা প্রাচীন ভারতে প্রচলিত ছিল। | The Indian rupee (sign: ₹; code: INR), is the official currency of the Republic of India. The rupee is subdivided into 100 paise (singular paisa), though as of 2011, 25 paise is no longer considered legal tender. The issuance of the currency is controlled by the Reserve Bank of India. The Reserve Bank manages currency in India and derives its role in currency management on the basis of the Reserve Bank of India Act, 1934. The rupee is named after the silver coin, rupiya, first issued by Sultan Sher Shah Suri in the 16th century and later continued by the Mughal Empire.
 
-### test_query920 · negative_test_query920_00002 · PARTIAL
+### test_query513 · negative_test_query513_00003 · PARTIAL
 
-Windows 196445 / 690253 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 186 passage 2
+Windows 191566 / 780922 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 11623 passage 7
 
-London listing and FTSE 100 membership
+Rupee derives from Sher Shah&#x27;s Mughal-retained rupiya
 
 Evaluation | Training
 ---|---
-ইউনিলিভার পিএলসি লন্ডন স্টক এক্সচেঞ্জ এর তালিকাভূক্ত ও FTSE 100 Index এর অন্যতম সংগঠক। ইউয়নিলিভার এন ভি Euronext Amsterdam এর তালিকাভূক্ত ও AEX index এর অন্যতম সংগঠক। প্রতিষ্ঠানটি Euro Stoxx 50 ও stock market index এর নক্ষত্র। | The company has a primary listing on the London Stock Exchange and is a constituent of the FTSE 100 Index. As of August 2016 it had a market capitalisation of £81 billion (around $107 billion), the fourth largest on the London Stock Exchange. It has a secondary listing on the New York Stock Exchange.
+ভারতীয় রুপি প্রথম পরিচিত, প্রচলিত এবং কথিত হয় রুপিয়া নামে, শের শাহ সুরির (১৫৪০-১৫৪৫) এই রৌপ্যমুদ্রা মুঘল শাসকেরাও বহাল রাখেন। রুপির ইতিহাসের সূচনা প্রাচীন ভারতে সিরকা খ্রিষ্টপূর্ব ৩য় শতকে। চীনা ওয়েন, মধ্যপ্রাচ্যের মুদ্রা এবং লিডিয়ান স্টাটার সহ বিশ্বের সবচেয়ে পুরাতন কিছু মুদ্রা প্রাচীন ভারতে প্রচলিত ছিল। | The Indian rupee (sign: ₹ ; code: INR), is the official currency of the Republic of India. The rupee is subdivided into 100 &quot;paise&quot; (singular &quot;paisa&quot;), though as of 2011, 25 paise is no longer considered legal tender. The issuance of the currency is controlled by the Reserve Bank of India. The Reserve Bank manages currency in India and derives its role in currency management on the basis of the Reserve Bank of India Act, 1934. The rupee is named after the silver coin, &quot;rupiya&quot;, first issued by Sultan Sher Shah Suri in the 16th century and later continued by the Mughal Empire.
 
-### test_query920 · negative_test_query920_00004 · PARTIAL
+### test_query514 · negative_test_query514_00000 · PARTIAL
 
-Windows 196447 / 689091 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 59 passage 4
+Windows 191572 / 586225 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15943 passage 6
 
-Lever&#x27;s Mac Fisheries link and later Unilever merger
+Earth movements alter land heights and produce waterfalls
 
 Evaluation | Training
 ---|---
-১৯২৫ সালে লিভার ব্রাদার্স ম্যাক ফিশারিজের মালিকানা লাভ করে টি ওয়াল এন্ড সন্স এর কাছ থেকে। ১৯২৯ সালের সেপ্টেম্বরে ডাচ মারজারিন ইউনি এবং ব্রিটিশ সোপমেকার লিভারব্রাদার্স তাদের নাম যুক্ত করে কোম্পানির নাম রাখে ইউনিলিভার। | Mac Fisheries was a branded United Kingdom retail chain of fishmongers, founded by William Lever, 1st Viscount Leverhulme, the co-founder with his brother of Lever Brothers, which later merged to become Unilever.
+ভূ-আন্দোলনের ফলে কোন স্থানে খাড়া ঢালের সৃষ্টি হতে পারে। এরুপ স্থানের মধ্য দিয়ে নদী প্রবাহিত হলে জলপ্রপাতের সৃষ্টি হয়। | o erosion. After a long period of being fully formed, the water falling off the ledge will retreat, causing a horizontal pit parallel to the waterfall wall. Eventually, as the pit grows deeper, the waterfall collapses to be replaced by a steeply sloping stretch of river bed. In addition to gradual processes such as erosion, earth movement caused by earthquakes or landslides or volcanoes can cause a differential in land heights which interfere with the natural course of a water flow, and result in waterfalls. A river sometimes
 
-### test_query923 · negative_test_query923_00001 · PARTIAL
+### test_query514 · negative_test_query514_00004 · PARTIAL
 
-Windows 196475 / 1120639 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 3078 passage 14
+Windows 191576 / 586224 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15943 passage 6
 
-Chronic urticaria mostly idiopathic, also associated with autoimmunity
+Soft undercutting and resistant cap collapse cause retreat
 
 Evaluation | Training
 ---|---
-অধিকাংশ দীর্ঘস্থায়ী রক্তস্ফোট অজানা ইডিওপ্যাথিক কারণে হয়ে থাকে । প্রায় ৫০% রোগীর ক্ষেত্রে যাদের দীর্ঘস্থায়ী ছুলি হয়, এর কারণ একটি স্বয়ংক্রিয় ইমিউন প্রতিক্রিয়া । | rtos medicamentos, alimentos, una infección o una picadura de insecto. Esto causa un tipo de reacción alérgica conocida como hipersensibilidad tipo I. Urticaria crónica Cuando la urticaria dura más de 6 semanas, se conoce como urticaria crónica . Puede ser persistente (continuo) o recurrente (va y viene). La urticaria crónica es más probable con enfermedades autoinmunes que suelen ser enfermedades crónicas. También surge sin motivo conocido en la mayoría de los casos (urticaria idiopática) y los desencadenantes casi nunca se identifican. ¿Qué es el angioedema?
+নরম শিলা ক্রমশ ক্ষয়প্রাপ্ত হতে হতে একসময় অপসারিত হয় এবং কঠিন শিলাস্তরও ক্রমশ ক্ষয় পেতে থাকে। এরুপ অবস্থায় জলপ্রপাত পেছনের দিকে সরে যায়। একে জলপ্রপাতের পশ্চাদপসরণ বলে। | retreat for a waterfall can be as high as one and half meters per year. Often, the rock stratum just below the more resistant shelf will be of a softer type, meaning that undercutting due to splashback will occur here to form a shallow cave-like formation known as a rock shelter under and behind the waterfall. Eventually, the outcropping, more resistant cap rock will collapse under pressure to add blocks of rock to the base of the waterfall. These blocks of rock are then broken down into smaller boulders by attrition as they collide with each other, and they also erode the base of the waterfall by abrasion, creating a deep plunge pool or gorge. Streams become wider and shallower just above waterfalls due to flowing over the rock shelf, and there is usually a deep area just below the waterfall because of the kinetic energy of the water hitting the bottom. Waterfalls normally form in a rocky area due to erosion. After a long period of being fully formed, the water falling off the ledge will retreat, causing a horizontal pit parallel to the waterfall wall. Eventually, as the pit
 
-### test_query923 · negative_test_query923_00004 · PARTIAL
+### test_query514 · negative_test_query514_00004 · PARTIAL
 
-Windows 196479 / 418848 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2787 passage 3
+Windows 191576 / 586225 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15943 passage 6
 
-Acute and chronic hives management shares three elements
+Long-term erosion makes waterfall ledge retreat
 
 Evaluation | Training
 ---|---
-তীব্র এবং দীর্ঘস্থায়ী ছুলি উভয়ের ক্ষেত্রে থেরাপির প্রধান অবলম্বন হল রোগ সম্পর্কে রোগীর শিক্ষা, ছুলি বা আমবাত বৃদ্ধি পাওয়ার কারণসমূহ এড়িয়ে চলা এবং এন্টিহিস্টামিন জাতীয় ঔষধ ব্যবহার করা । | he mainstay of therapy for both acute and chronic urticaria is patient education, avoiding triggers and using antihistamines. Chronic urticaria can be difficult to treat and lead to significant disability. Unlike the acute form, 50-80% of people with chronic urticaria have no identifiable triggers. Fortunately, 50% of people with chronic urticaria will experience remission within 1 year. Overall, treatment is geared towards symptomatic management. Individuals with chronic urtica
+নরম শিলা ক্রমশ ক্ষয়প্রাপ্ত হতে হতে একসময় অপসারিত হয় এবং কঠিন শিলাস্তরও ক্রমশ ক্ষয় পেতে থাকে। এরুপ অবস্থায় জলপ্রপাত পেছনের দিকে সরে যায়। একে জলপ্রপাতের পশ্চাদপসরণ বলে। | o erosion. After a long period of being fully formed, the water falling off the ledge will retreat, causing a horizontal pit parallel to the waterfall wall. Eventually, as the pit grows deeper, the waterfall collapses to be replaced by a steeply sloping stretch of river bed. In addition to gradual processes such as erosion, earth movement caused by earthquakes or landslides or volcanoes can cause a differential in land heights which interfere with the natural course of a water flow, and result in waterfalls. A river sometimes
 
-### test_query923 · negative_test_query923_00006 · PARTIAL
+### test_query514 · negative_test_query514_00004 · PARTIAL
 
-Windows 196481 / 1155681 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 6692 passage 15
+Windows 191576 / 465129 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5231 passage 1
 
-Diphenhydramine first-generation, cetirizine and loratadine second-generation
+Softer rock erosion makes the waterfall retreat upstream
 
 Evaluation | Training
 ---|---
-চিকিৎসার প্রথম ধাপ হচ্ছে হিস্টামিন এইচ ওয়ান রিসেপ্টর এর প্রতিবন্ধক হিসাবে যে সকল এন্টিহিস্টামিন কাজ করে তা ব্যবহার করা । প্রথম জেনারেশনের এন্টিহিস্টামিন যেমন ডাইফেনহাইড্রামিন(বেনাড্রিল), হাইড্রোঅক্সিজিন(আটারাক্স), কেন্দ্রীয় ও পেরিফেরাল উভয় এইচ ওয়ান রিসেপ্টরকে ব্লক করে এবং খুবই উপশমকারী হতে পারে । দ্বিতীয় জেনারেশনের এন্টিহিস্টামিনগুলো যেমন লোরাটাডিন(ক্লারিটিন), সেটিরিজিন(জাইরটেক) অথবা | Que ce soit pour traiter la rhinite allergique apériodique ou la rhinite allergique saisonnière, les antihistaminiques s’avèrent, pour bien des gens, indispensables! Ces derniers s’attaquent au mécanisme qui cause l’allergie et combattent les manifestations allergiques dans leur ensemble. En règle générale, ils soulagent les éternuements, l’écoulement nasal, le larmoiement et le picotement des yeux et les démangeaisons. Mais quelle est la différence entre les antihistaminiques de première, de deuxième et de troisième génération vendus sans ordonnance? - Les antihistaminiques de première génération sont, comme cette expression l’indique, les premiers à avoir été introduits sur le marché. Ils incluent la chlorphénamine (Chlor-Tripolon®), la diphénhydamine (Benadryl®) et la triprolidine (Actifed®). Ils sont généralement reconnus pour causer de la somnolence et une sécheresse de la bouche et des yeux. - Les antihistaminiques de deuxième génération incluent la cétirizine (Reactine®), la fexofénadine (Allegra®) et la loratadine (Claritin®),
+নরম শিলা ক্রমশ ক্ষয়প্রাপ্ত হতে হতে একসময় অপসারিত হয় এবং কঠিন শিলাস্তরও ক্রমশ ক্ষয় পেতে থাকে। এরুপ অবস্থায় জলপ্রপাত পেছনের দিকে সরে যায়। একে জলপ্রপাতের পশ্চাদপসরণ বলে। | ock which is more easily worn away by the waterfall. Between these two layers is a thinner layer of Carboniferous sandstone, which was baked hard when the Whin Sill was molten 295 million years ago. The wearing away of rock means that the waterfall is slowly moving upstream, leaving a narrow, deep gorge in front of it. The length of the gorge is currently about 700 metres. The bedload (rocks that the river is carrying) is mainly composed
 
-### test_query923 · negative_test_query923_00006 · PARTIAL
+### test_query517 · negative_test_query517_00003 · PARTIAL
 
-Windows 196482 / 1155682 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 6692 passage 15
+Windows 191606 / 857684 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 1744 passage 8
 
-Same antihistamines and regular daily use for relief
+Jefferson&#x27;s 1776 declaration includes pursuit of happiness
 
 Evaluation | Training
 ---|---
-টিহিস্টামিনগুলো যেমন লোরাটাডিন(ক্লারিটিন), সেটিরিজিন(জাইরটেক) অথবা ডেসলোরাটাডিন(ক্লারিনেক্স) ইত্যাদির ব্যবহারও এক্ষেত্রে যথেষ্ট উপকারিতা দিতে পারে । সর্বাধিক উপকারিতা লাভের জন্য শুধুমাত্র রোগের তীব্রতার সময় ঔষধ সেবন না করে প্রতিদিন এন্টিহিস্টামিন ব্যবহার করা উচিত । | resse de la bouche et des yeux. - Les antihistaminiques de deuxième génération incluent la cétirizine (Reactine®), la fexofénadine (Allegra®) et la loratadine (Claritin®), et soulagent les symptômes modérés d’allergies. - Selon certains, la desloratadine (Aerius®) ferait partie d’une troisième génération d’antihistaminiques. Elle soulagerait les symptômes modérés et sévères (oreilles et palais qui démangent) ainsi que la congestion nasale (sans toutefois contenir de décongestionnant). Il est préférable de prendre les antihistaminiques quotidiennement durant toute la période d’allergies pour optimiser leur efficacité. Si vous souhaitez utiliser un décongestionnant pour soulager la congestion nasale, assurez-vous que votre antihistaminique n’en contient pas déjà un (certains rassemblent un antihistaminique et un décongestionnant; il faut donc éviter d’y ajouter un autre décongestionnant). Si les produits en vente libre ne suffisent pas à apaiser les symptômes d’allergies, des médicaments d’ordonnance peuvent vous être prescrits par
+১৭৭৬ সালে মার্কিন যুক্তরাষ্ট্রে থমাস জেফারসন দ্বারা লিখিত স্বাধীনতার ঘোষণাপত্রটি ব্যাপকভাবে আলোচিত রাজনৈতিক মূল্যবোধ ছিল কারণ তিনি উল্লেখ করেছিলেন, &quot;সুখের অনুধাবন করা&quot; একটি সর্বজনীন অধিকার । মনে হচ্ছে এটি একটি বিষয়ভিত্তিক ব্যাখ্যা করার কথা বলে তারপরেও তা একাই আবেগ অতিক্রম করে । আসলে, এই আলোচনাটি প্রায়শই সহজ ধারণার উপর ভিত্তি করে চলতেছে যে সুখ শব্দটি একই জিনিস বোঝায় যা ১৯৭৬ সালে ছিল এবং আজও তাই আছে । | The United States Declaration of Independence was drafted by Thomas Jefferson, and then edited by the Committee of Five, which consisted of Jefferson, John Adams, Benjamin Franklin, Roger Sherman, and Robert Livingston. It was then further edited and adopted by the Committee of the Whole of the Second Continental Congress on July 4, 1776. The second paragraph of the first article in the Declaration of Independence contains the phrase ``Life, Liberty and the pursuit of Happiness &#x27;&#x27;.
 
-### test_query923 · negative_test_query923_00006 · DIFFERENT
+### test_query52 · negative_test_query52_00000 · PARTIAL
 
-Windows 196481 / 1155682 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 6692 passage 15
+Windows 185900 / 556337 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13894 passage 0
 
-Second-generation examples alone in broad allergy guidance
+French rule divided Vietnam into same three territories
 
 Evaluation | Training
 ---|---
-চিকিৎসার প্রথম ধাপ হচ্ছে হিস্টামিন এইচ ওয়ান রিসেপ্টর এর প্রতিবন্ধক হিসাবে যে সকল এন্টিহিস্টামিন কাজ করে তা ব্যবহার করা । প্রথম জেনারেশনের এন্টিহিস্টামিন যেমন ডাইফেনহাইড্রামিন(বেনাড্রিল), হাইড্রোঅক্সিজিন(আটারাক্স), কেন্দ্রীয় ও পেরিফেরাল উভয় এইচ ওয়ান রিসেপ্টরকে ব্লক করে এবং খুবই উপশমকারী হতে পারে । দ্বিতীয় জেনারেশনের এন্টিহিস্টামিনগুলো যেমন লোরাটাডিন(ক্লারিটিন), সেটিরিজিন(জাইরটেক) অথবা | resse de la bouche et des yeux. - Les antihistaminiques de deuxième génération incluent la cétirizine (Reactine®), la fexofénadine (Allegra®) et la loratadine (Claritin®), et soulagent les symptômes modérés d’allergies. - Selon certains, la desloratadine (Aerius®) ferait partie d’une troisième génération d’antihistaminiques. Elle soulagerait les symptômes modérés et sévères (oreilles et palais qui démangent) ainsi que la congestion nasale (sans toutefois contenir de décongestionnant). Il est préférable de prendre les antihistaminiques quotidiennement durant toute la période d’allergies pour optimiser leur efficacité. Si vous souhaitez utiliser un décongestionnant pour soulager la congestion nasale, assurez-vous que votre antihistaminique n’en contient pas déjà un (certains rassemblent un antihistaminique et un décongestionnant; il faut donc éviter d’y ajouter un autre décongestionnant). Si les produits en vente libre ne suffisent pas à apaiser les symptômes d’allergies, des médicaments d’ordonnance peuvent vous être prescrits par
+১৮৬০ সালে ইন্দোচায়না দখল করার পর থেকে ভিয়েতনাম দখল করার চেষ্টা চালাতে থাকে ফ্রান্স৷ এজন্য তাদের ৩০ বছর অপেক্ষা করতে হয়৷ ফ্রান্সের শাসন আমলে ১৯০০ সালের কাছাকাছি সময়ে ভিয়েতনাম উত্তরে টঙ্কিন, মধ্যাঞ্চলে আন্নাম ও দক্ষিণে কোচিন চায়না নামে তিন ভাগে ভেঙে যায়৷ এরপর আবার ধীরে ধীরে ভিয়েতনামিরা সংগঠিত হতে থাকে৷ ১৯২৯ সালে ভিয়েতনামে বেশ কিছু মার্ক্সবাদী-লেনিনবাদী পার্টির উদ্ভব হয়৷ পরের বছরই তারা হো চি মিঙের | Vietnam had already lasted 87 years (1858–1945). By 1897 the French had created the Federation of Indochina, an artificial unit linking a Vietnam now broken for convenience into three separately ruled territories (Tonkin, Annam, and Cochin China) with newly acquired
 
-### test_query923 · negative_test_query923_00006 · PARTIAL
+### test_query52 · negative_test_query52_00000 · PARTIAL
 
-Windows 196481 / 1559127 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 14784 passage 2
+Windows 185902 / 556351 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13894 passage 8
 
-Diphenhydramine is first-generation antihistamine
+Ho founds Viet Minh in 1941 under occupation
 
 Evaluation | Training
 ---|---
-চিকিৎসার প্রথম ধাপ হচ্ছে হিস্টামিন এইচ ওয়ান রিসেপ্টর এর প্রতিবন্ধক হিসাবে যে সকল এন্টিহিস্টামিন কাজ করে তা ব্যবহার করা । প্রথম জেনারেশনের এন্টিহিস্টামিন যেমন ডাইফেনহাইড্রামিন(বেনাড্রিল), হাইড্রোঅক্সিজিন(আটারাক্স), কেন্দ্রীয় ও পেরিফেরাল উভয় এইচ ওয়ান রিসেপ্টরকে ব্লক করে এবং খুবই উপশমকারী হতে পারে । দ্বিতীয় জেনারেশনের এন্টিহিস্টামিনগুলো যেমন লোরাটাডিন(ক্লারিটিন), সেটিরিজিন(জাইরটেক) অথবা | Diphenhydramine is a first-generation antihistamine used to treat a number of conditions including allergic symptoms and itchiness, the common cold, insomnia, motion sickness, and extrapyramidal symptoms. Diphenhydramine also has local anesthetic properties, and has been used as such in people allergic to common local anesthetics such as lidocaine.
+ি) নাম ধারণ করে৷ দ্বিতীয় বিশ্বযুদ্ধের সময় ভিয়েতনামি কমিউনিস্টরা জাপানিদের প্রতিরোধ করতে মিত্রশক্তিকে সহযোগিতা করে৷ ১৯৪১ সালে হো চি মিং ভিয়েত মিং বা স্বাধীনতা লীগ প্রতিষ্ঠা করেন৷ লক্ষ করুন ভিয়েতনাম ও ভিয়েত মিঙের অর্থ আলাদা৷ বিশ্বযুদ্ধে জাপানের পরাজয়ের পর দেশটিতে ভিয়েত মিং ব্যাপক জনপ্রিয়তা অর্জন করে৷ তাদের একটি শক্তিশালী সেনাবাহিনী ছিল৷ ১৯৪৫ সালের আগস্টে ভিয়েতনামে গণঅভ্যুত্থান সংঘটিত হয়৷ এর দুই | , was only a government in name and ruled over no state in fact. The affairs of Indochinese were still in the hands of the Japanese. If the March 9 coup was a disaster for the French, it was an opportunity for Vietnamese nationalists. In fact, it marked a turning point in the Vietnamese revolution. Freed from French repression, which had continued unabated in the early phase of the Japanese occupation, Vietnamese revolutionaries had much greater freedom of movement. In May 1941, Hồ Chí Minh formed the Viet Nam Doc Lap Dong Minh (League for the Independence of Vietnam), or Việt Minh for short, at the Eighth Plenum of the Indochinese Communist Party at Pác Bó in northern Vietnam. Việt Minh encouraged the creation of “national salvation associations” and adopted guerrilla warfare as the cornerstone of its revolutionary strategy. After the Coup, the Japanese were content to control the large cities and leave the countryside to the Vietnamese, the Việt Minh in particular took advantage of this situation to strengthen their power. During the five months of the Japanese
 
-### test_query923 · negative_test_query923_00007 · PARTIAL
+### test_query52 · negative_test_query52_00000 · PARTIAL
 
-Windows 196483 / 571100 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14894 passage 13
+Windows 185903 / 556336 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13894 passage 0
 
-Glucocorticoids can cause hyperglycemia, obesity and osteoporosis
+August Revolution leads Hanoi declaration after two weeks
 
 Evaluation | Training
 ---|---
-ক্রনিক ছুলি উপশমে অনেক ক্ষেত্রে গ্লুকোকর্ডিকয়েড ব্যবহার যথেষ্ট কার্যকর, তবে এ ক্ষেত্রে বেশ কিছু পার্শ্ব প্রতিক্রিয়া যেমন অ্যাড্রিনাল প্রতিরোধ, ওজন বৃদ্ধি, অস্টিওপরোসিস সমস্যা, হাইপারগ্লাইসেমিয়া ইত্যাদি সমস্যা দেখা দিতে পারে । সেইহেতু এসকল ওষুধ দীর্ঘসময় ব্যবহার করতে নিষেধ করা হয়ে থাকে । | largely elude the immune system (see immunization) or cancer. Immunosuppression Immunosuppressive drugs are used to control autoimmune disorders or inflammation when excessive tissue damage occurs, and to prevent transplant rejection after an organ transplant. Anti-inflammatory drugs are often used to control the effects of inflammation. Glucocorticoids are the most powerful of these drugs; however, these drugs can have many undesirable side effects, such as central obesity, hyperglycemia, osteoporosis, and their use must be tightly controlled. Lower doses of anti-inflammatory drugs are often used in conjunction with cytotoxic or immunosuppressive
+ী ছিল৷ ১৯৪৫ সালের আগস্টে ভিয়েতনামে গণঅভ্যুত্থান সংঘটিত হয়৷ এর দুই সপ্তাহ পর হ্যানয় দখলকারী বিদ্রোহীরা ভিয়েতনামের স্বাধীনতার ঘোষণাপত্র প্রচার করে৷ পাশাপাশি তারা ভিয়েতনামকে প্রজাতন্ত্র ঘোষণা করে৷ রাজা বাও দাই পদত্যাগ করতে বাধ্য হন৷ তাকে নতুন শাসন ব্যবস্থার উপদেষ্টার পদ গ্রহণের প্রস্তাব দেয়া হয়৷ ১৯৪৬ সালের মার্চে ভিয়েতনাম সরকারকে ফ্রান্স স্বীকৃতি দেয় এবং ফরাসি ইউনিয়নের অধীনে ভিয়েতনামকে মুক্ত | The August Revolution (), also known as the August General Uprising (), was a revolution launched by the Việt Minh (League for the Independence of Vietnam) against French colonial rule in Vietnam, on August 14, 1945. Within two weeks, forces under the Việt Minh had seized control of most rural villages and cities throughout the North, Center and South Vietnam, including Hanoi, where President Hồ Chí Minh announced the formation of the Provisional Democratic Republic, Huế, Saigon, exception in townships Móng Cái, Vĩnh Yên, Hà Giang, Lào Cai, Lai Châu. However, according to Vietnamese document, Việt Minh, in fact, seized control of Vietnam. On September 2, 1945, Ho declared Vietnamese Independence. The August Revolution created a uniform government for the entire country. Historical background French colonialism French colonial rule Before the Japanese arrived, French colonialism in Vietnam had already lasted 87 years (1858–1945). By 1897 the French had created the Federation of Indochina, an artificial unit linking a Vietnam now broken for convenience into
 
-### test_query923 · negative_test_query923_00007 · PARTIAL
+### test_query52 · negative_test_query52_00000 · PARTIAL
 
-Windows 196483 / 1134493 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 4452 passage 0
+Windows 185904 / 447553 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4253 passage 0
 
-Corticosteroids linked to osteoporosis and weight gain
+Guerilla war ends in French Dien Bien Phu defeat
 
 Evaluation | Training
 ---|---
-ক্রনিক ছুলি উপশমে অনেক ক্ষেত্রে গ্লুকোকর্ডিকয়েড ব্যবহার যথেষ্ট কার্যকর, তবে এ ক্ষেত্রে বেশ কিছু পার্শ্ব প্রতিক্রিয়া যেমন অ্যাড্রিনাল প্রতিরোধ, ওজন বৃদ্ধি, অস্টিওপরোসিস সমস্যা, হাইপারগ্লাইসেমিয়া ইত্যাদি সমস্যা দেখা দিতে পারে । সেইহেতু এসকল ওষুধ দীর্ঘসময় ব্যবহার করতে নিষেধ করা হয়ে থাকে । | unos de los pasos que se necesitan para completar Encontrar un medicamento que puede ayudar. Los corticosteroides pueden ser una de las mejores maneras de controlar las llamaradas de la UC. Desafortunadamente, algunos pacientes no les gusta porque pueden tener muchos efectos secundarios, incluyendo el crecimiento excesivo de vello, la presión arterial alta, osteoporosis, fracturas óseas, y aumento de peso. Con la ayuda de su médico, es importante encontrar un tratamiento que tiene el equilibrio adecuado, uno que trata los síntomas, pero no causa efectos secundarios no deseados. Evite los alimentos que le molestan.
+ফ্রান্স স্বীকৃতি দেয় এবং ফরাসি ইউনিয়নের অধীনে ভিয়েতনামকে মুক্ত দেশ হিসেবে মেনে নেয়৷ আর জুনে ফ্রান্স সাবেক রাজা বাও দাইকে রাষ্ট্রের প্রধান ঘোষণা করে৷ ভিয়েত মিং তখন গেরিলা যুদ্ধ শুরু করে৷ দীর্ঘ নয় বছর যুদ্ধ করার পর ১৯৫৪ সালে দিয়েন বিয়েন ফু সামরিক ঘাঁটিতে ফরাসি বাহিনীকে পরাজিত করে ভিয়েত মিং চূড়ান্তভাবে বিজয়ী হয়৷ | fall of its puppet Empire of Vietnam in August 1945, the Viet Minh occupied Hanoi and proclaimed a provisional government, which asserted national independence on 2 September. In the same year, the Provisional Government of the French Republic sent the French Far East Expeditionary Corps to restore colonial rule, and the Viet Minh began a guerrilla campaign against the French in late 1946. The resulting First Indochina War lasted until July 1954. The defeat of French and Vietnamese loyalists in the 1954 Battle of Dien Bien Phu allowed Ho Chi Minh to negotiate a ceasefire from a favorable position at the subsequent Geneva Conference. The colonial administration was ended and French Indochina was dissolved under the Geneva Accords of 1954, which separated the loyalist forces from the communists at the 17th parallel north with the Vietnamese Demilitarized Zone. Two states formed after the partition – Ho Chi Minh&#x27;s Democratic Republic of Vietnam in the north and Emperor Bảo Đại&#x27;s State of Vietnam in the south. A 300-day period of free movement was permitted, during which
 
-### test_query924 · negative_test_query924_00001 · PARTIAL
+### test_query52 · negative_test_query52_00000 · PARTIAL
 
-Windows 196487 / 466827 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5335 passage 1
+Windows 185903 / 445047 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4131 passage 9
 
-Platelets adhere and activate at blood vessel injury
+Bao Dai abdicates and democratic republic proclaimed
 
 Evaluation | Training
 ---|---
-অ্যাডহিসিভনেস: অমসৃণ পৃষ্ঠতলে লেগে থাকার বৈশিষ্ট্যকে অ্যাডহিসিভনেস বা আঠালোভাব বলে। রক্তনালিতে ক্ষত হলে অন্তরাস্তর ক্ষতিগ্রস্ত হয় এবং সাব-এন্ডোথেলিয়াল (অব-অন্তর্ঝিল্লিক) কোলাজেন প্রকাশিত হয়ে পড়ে। কোলাজেনের সংস্পর্শে আসার পর অণুচক্রিকা সক্রিয় হয় এবং কোলাজেনের সাথে সেঁটে যায়। আসঞ্জন হলো অণুচক্রিকার পুরু আস্তরের কাজ। অণুচক্রিকার আসঞ্জন প্রক্রিয়ার সাথে ক্ষতিগ্রস্ত এন্ডোথেলিয়াম থেকে ক্ষরিত ফন | Wound healing is the process by which skin or other body tissue repairs itself after trauma. In undamaged skin, the epidermis (surface layer) and dermis (deeper layer) form a protective barrier against the external environment. When the barrier is broken, an orchestrated cascade of biochemical events is set into motion to repair the damage. This process is divided into predictable phases: blood clotting (hemostasis), inflammation, tissue growth (proliferation) and tissue remodeling (maturation). Blood clotting may be considered to be part of the inflammation stage instead of a separate stage. &#42; Hemostasis (blood clotting): Within the first few minutes of injury, platelets in the blood begin to stick to the injured site. This activates the platelets, causing a few things to happen. They change into an amorphous shape, more suitable for clotting, and they release chemical signals to promote clotting. This results in the activation of fibrin, which forms a mesh and acts as &quot;glue&quot; to bind platelets to each other. This makes a clot that serves to plug the break in the blood vessel,
+ী ছিল৷ ১৯৪৫ সালের আগস্টে ভিয়েতনামে গণঅভ্যুত্থান সংঘটিত হয়৷ এর দুই সপ্তাহ পর হ্যানয় দখলকারী বিদ্রোহীরা ভিয়েতনামের স্বাধীনতার ঘোষণাপত্র প্রচার করে৷ পাশাপাশি তারা ভিয়েতনামকে প্রজাতন্ত্র ঘোষণা করে৷ রাজা বাও দাই পদত্যাগ করতে বাধ্য হন৷ তাকে নতুন শাসন ব্যবস্থার উপদেষ্টার পদ গ্রহণের প্রস্তাব দেয়া হয়৷ ১৯৪৬ সালের মার্চে ভিয়েতনাম সরকারকে ফ্রান্স স্বীকৃতি দেয় এবং ফরাসি ইউনিয়নের অধীনে ভিয়েতনামকে মুক্ত | abdicated, and Viet Minh leader Hồ Chí Minh proclaimed the Democratic Republic of Vietnam (DRV) in Hanoi and the DRV controlled almost the entire country. In June 1946, France declared Cochinchina a republic within French Indochina. Hồ purged non-communist politicians from the DRV. The French Indochina War began on 19 December 1946, with the French regaining control of Hanoi and other northern cities. The State of Vietnam was created through
 
-### test_query924 · negative_test_query924_00001 · PARTIAL
+### test_query52 · negative_test_query52_00000 · PARTIAL
 
-Windows 196487 / 451699 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4470 passage 0
+Windows 185904 / 593207 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16447 passage 4
 
-Endothelial injury exposes subendothelium and activates platelet adhesion
+French Union recognition followed by Viet Minh guerrillas
 
 Evaluation | Training
 ---|---
-অ্যাডহিসিভনেস: অমসৃণ পৃষ্ঠতলে লেগে থাকার বৈশিষ্ট্যকে অ্যাডহিসিভনেস বা আঠালোভাব বলে। রক্তনালিতে ক্ষত হলে অন্তরাস্তর ক্ষতিগ্রস্ত হয় এবং সাব-এন্ডোথেলিয়াল (অব-অন্তর্ঝিল্লিক) কোলাজেন প্রকাশিত হয়ে পড়ে। কোলাজেনের সংস্পর্শে আসার পর অণুচক্রিকা সক্রিয় হয় এবং কোলাজেনের সাথে সেঁটে যায়। আসঞ্জন হলো অণুচক্রিকার পুরু আস্তরের কাজ। অণুচক্রিকার আসঞ্জন প্রক্রিয়ার সাথে ক্ষতিগ্রস্ত এন্ডোথেলিয়াম থেকে ক্ষরিত ফন | Coagulation (also known as clotting) is the process by which blood changes from a liquid to a gel, forming a clot. It potentially results in hemostasis, the cessation of blood loss from a damaged vessel, followed by repair. The mechanism of coagulation involves activation, adhesion, and aggregation of platelets along with deposition and maturation of fibrin. Disorders of coagulation are disease states which can result in bleeding (hemorrhage or bruising) or obstructive clotting (thrombosis). Coagulation is highly conserved throughout biology; in all mammals, coagulation involves both a cellular (platelet) and a protein (coagulation factor) component. The system in humans has been the most extensively researched and is the best understood. Coagulation begins almost instantly after an injury to the blood vessel has damaged the endothelium lining the vessel. Exposure of blood to the space under the endothelium initiates two processes: changes in platelets, and the exposure of subendothilial tissue factor to plasma Factor VII, which ultimately leads to fibrin formation. Platelets
+ফ্রান্স স্বীকৃতি দেয় এবং ফরাসি ইউনিয়নের অধীনে ভিয়েতনামকে মুক্ত দেশ হিসেবে মেনে নেয়৷ আর জুনে ফ্রান্স সাবেক রাজা বাও দাইকে রাষ্ট্রের প্রধান ঘোষণা করে৷ ভিয়েত মিং তখন গেরিলা যুদ্ধ শুরু করে৷ দীর্ঘ নয় বছর যুদ্ধ করার পর ১৯৫৪ সালে দিয়েন বিয়েন ফু সামরিক ঘাঁটিতে ফরাসি বাহিনীকে পরাজিত করে ভিয়েত মিং চূড়ান্তভাবে বিজয়ী হয়৷ | ee&quot; republic within the French Union, with the specifics of such recognition to be determined by future negotiation. The French landed in Hanoi by March 1946 and in November of that year they ousted the Viet Minh from the city. British forces departed on 26 March 1946, leaving Vietnam in the hands of the French. Soon thereafter, the Viet Minh began a guerrilla war against the French Union forces, beginning the First Indochina War. The war spread to Laos and Cambodia, where communists organized the Pathet Lao and the Khmer Serei, both of which were modeled on the
 
-### test_query924 · negative_test_query924_00002 · PARTIAL
+### test_query52 · negative_test_query52_00000 · PARTIAL
 
-Windows 196492 / 1597384 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 21124 passage 6
+Windows 185902 / 447556 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4253 passage 1
 
-Actin contributes to pseudopodial and filopodial shape changes
+Ho creates Viet Minh and takes power after Japan&#x27;s defeat
 
 Evaluation | Training
 ---|---
-জেশন (অতিধ্রুবণ) প্রধান ভূমিকা রাখে। সক্রিয়করণের সময় অণুচক্রিকার অভ্যন্তরে ক্যালসিয়াম আয়নের পরিমাণ বাড়ে এবং দীর্ঘ সূত্রবৎ ক্ষণপাদ দীর্ঘায়িত করে তাদের আকৃতির পরিবর্তন করে যাকে প্রবর্ধ বা ফিলোপোডিয়া (সূত্রপাদ) বলে। এ-সকল পরিবর্তন অণুচক্রিকার কোষঝিল্লি ও উন্মুক্ত নালিকাতন্ত্রের সাথে মাইক্রোটিউবিউল/অ্যাক্টিন যৌগের মিথস্ক্রিয়ার মাধ্যমে সংঘটিত হয়। এটি পেশি কোষের সংকোচন প্রক্রিয়ার মতোই। | Actin is one of the main cytoskeletal proteins in eukaryotic cells. The polymerization of actin filaments is responsible for the formation of pseudopods, filopodia and lamellipodia during cell motility. Cells actively build actin microfilaments that push the cell membrane towards the direction of advance.
+ি) নাম ধারণ করে৷ দ্বিতীয় বিশ্বযুদ্ধের সময় ভিয়েতনামি কমিউনিস্টরা জাপানিদের প্রতিরোধ করতে মিত্রশক্তিকে সহযোগিতা করে৷ ১৯৪১ সালে হো চি মিং ভিয়েত মিং বা স্বাধীনতা লীগ প্রতিষ্ঠা করেন৷ লক্ষ করুন ভিয়েতনাম ও ভিয়েত মিঙের অর্থ আলাদা৷ বিশ্বযুদ্ধে জাপানের পরাজয়ের পর দেশটিতে ভিয়েত মিং ব্যাপক জনপ্রিয়তা অর্জন করে৷ তাদের একটি শক্তিশালী সেনাবাহিনী ছিল৷ ১৯৪৫ সালের আগস্টে ভিয়েতনামে গণঅভ্যুত্থান সংঘটিত হয়৷ এর দুই | –54: First Indochina War In 1941, the Viet Minh – a communist and nationalist liberation movement – emerged under the Marxist–Leninist revolutionary Ho Chi Minh, who sought independence for Vietnam from France and the end of the Japanese occupation. Following the military defeat of Japan and the fall of its puppet Empire of Vietnam in August 1945, the Viet Minh occupied Hanoi and proclaimed a provisional government, which asserted national independence on 2 September. In the same year, the Provisional Government of the French Republic sent the French
 
-### test_query925 · negative_test_query925_00004 · PARTIAL
+### test_query52 · negative_test_query52_00000 · PARTIAL
 
-Windows 196509 / 618839 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 501 passage 12
+Windows 185903 / 556339 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13894 passage 2
 
-Molten ionic compounds conduct electricity
+Hanoi independence and Bao Dai advisory position
 
 Evaluation | Training
 ---|---
-গলিত লবণও তড়িৎ বিশ্লেষ্য হতে পারে, যেমন উদাহরণস্বরূপ, যখন সোডিয়াম ক্লোরাইড বিগলিত অবস্থায় থাকে, ঐ তরল লবণও তড়িৎ পরিবহন করে। বিশেষত, আয়নিক তরলসমূহ, যারা হচ্ছে গলিত লবণ যাদের গলনাংক ১০০°C এর নিচে, তারা উচ্চ-পরিবাহিতা সম্পন্ন অ-জলীয় তড়িৎ বিশ্লেষ্য এবং এ কারণে জ্বালানি কোষ ও ব্যাটারিতে এদের বহুধা ব্যবহার রয়েছে। | User: ﻿ A solid is held together by electrical attractions and it conducts electricity in the liquid and aqueous phases. what is the solid B. metallic D. ionic A. network C. molecular Assistant: The correct answer is: D. ionic Ionic solids are characterized by electrical attractions between positively and negatively charged ions. They typically conduct electricity in the liquid phase (when melted) and in aqueous solution (when dissolved in water) because the ions are free to move and carry charge in these states. This property distinguishes ionic solids from other types of solids like metallic, network covalent, and molecular solids.
+ী ছিল৷ ১৯৪৫ সালের আগস্টে ভিয়েতনামে গণঅভ্যুত্থান সংঘটিত হয়৷ এর দুই সপ্তাহ পর হ্যানয় দখলকারী বিদ্রোহীরা ভিয়েতনামের স্বাধীনতার ঘোষণাপত্র প্রচার করে৷ পাশাপাশি তারা ভিয়েতনামকে প্রজাতন্ত্র ঘোষণা করে৷ রাজা বাও দাই পদত্যাগ করতে বাধ্য হন৷ তাকে নতুন শাসন ব্যবস্থার উপদেষ্টার পদ গ্রহণের প্রস্তাব দেয়া হয়৷ ১৯৪৬ সালের মার্চে ভিয়েতনাম সরকারকে ফ্রান্স স্বীকৃতি দেয় এবং ফরাসি ইউনিয়নের অধীনে ভিয়েতনামকে মুক্ত | . On the morning of August 19 the Việt Minh took control of Hanoi, seizing the northern Vietnam in the next few days. Tran Trong Kim’s government had resigned earlier, on August 13, yielding to Hồ Chí Minh’s new Vietnamese Provisional Government. Hồ Chí Minh offered Bảo Đại a position as supreme advisor. Hồ Chí Minh declared independence for the newly established Democratic Republic of Vietnam, headquartered in Hanoi, on September 2, 1945. Revolution in the south However, when the people celebrated their victory in the north, the Việt Minh faced various problems in the southern part of the country. The south was politically more diverse than the north, and the Việt Minh had been unable to establish the same degree of control there as they had achieved in the north. There were serious divisions in the independence movement in the south, where the Việt Minh, Cao Đài, Hòa Hảo, Trotskyites and other nationalist groups competed for control. On August 25，the Communists established a Provisional Executive Committee with Tran Van Giau at its head. The
 
-### test_query926 · negative_test_query926_00002 · PARTIAL
+### test_query52 · negative_test_query52_00000 · PARTIAL
 
-Windows 196519 / 599751 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16918 passage 0
+Windows 185902 / 556336 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13894 passage 0
 
-Quran and Hadith are sharia&#x27;s two primary sources
+Viet Minh leads August uprising and asserts independence
 
 Evaluation | Training
 ---|---
-শরী‘আতের বিধান গ্রহণ করতে হবে ইসলামের মূল উৎস থেকে। মূল উৎস হ’ল দু’টি (১) পবিত্র কুরআন (আ‘রাফ ৭/৩) ও (২) ছহীহ হাদীছ।[8] কুরআন মাজীদের পর ছহীহ হাদীছই হবে শরী‘আতের দলীল। মিস‘আর ইবনে কিদাম (রহঃ) থেকে বর্ণিত তিনি বলেন, আমি সা‘দ ইবনে ইবরাহীমকে বলতে শুনেছি, ,لاَ يُحَدِّثُ عَنْ رَسُولِ اللهِ صلى الله عليه وسلم إِلاَّ الثِّقَاتُ ,&#x27;নির্ভরযোগ্য ব্যক্তি ছাড়া অন্য কারো নিকট থেকে রাসূলুল্লাহ (ছাঃ)-এর হাদীছ গ্রহণ করা যাবে না’।আবু ক্বাতাদা (রাঃ) থেকে বর্ণিত, | Sharia (shari&#x27;a), Islamic sharia, Islamic law () is the religious legal system governing the members of the Islamic faith. It is derived from the religious precepts of Islam, particularly the Quran and the Hadith. The term sharia comes from the Arabic language term sharīʿah, which means a body of moral and religious law derived from religious prophecy, as opposed to human legislation. Sharia deals with many topics, including crime, politics, marriage contracts, trade regulations, religious prescriptions, and economics, as well as personal matters such as sexual intercourse, hygiene, diet, prayer, everyday etiquette and fasting. Adherence to sharia has served as one of the distinguishing characteristics of the Muslim faith historically. In its strictest definition, sharia is considered in Islam as the infallible law of God. There are two primary sources of sharia: the Quran and the Hadiths (opinions and life example of Muhammad). For topics and issues not directly addressed in these primary sources, sharia is derived. The derivation differs between the various sects of Islam
+ি) নাম ধারণ করে৷ দ্বিতীয় বিশ্বযুদ্ধের সময় ভিয়েতনামি কমিউনিস্টরা জাপানিদের প্রতিরোধ করতে মিত্রশক্তিকে সহযোগিতা করে৷ ১৯৪১ সালে হো চি মিং ভিয়েত মিং বা স্বাধীনতা লীগ প্রতিষ্ঠা করেন৷ লক্ষ করুন ভিয়েতনাম ও ভিয়েত মিঙের অর্থ আলাদা৷ বিশ্বযুদ্ধে জাপানের পরাজয়ের পর দেশটিতে ভিয়েত মিং ব্যাপক জনপ্রিয়তা অর্জন করে৷ তাদের একটি শক্তিশালী সেনাবাহিনী ছিল৷ ১৯৪৫ সালের আগস্টে ভিয়েতনামে গণঅভ্যুত্থান সংঘটিত হয়৷ এর দুই | The August Revolution (), also known as the August General Uprising (), was a revolution launched by the Việt Minh (League for the Independence of Vietnam) against French colonial rule in Vietnam, on August 14, 1945. Within two weeks, forces under the Việt Minh had seized control of most rural villages and cities throughout the North, Center and South Vietnam, including Hanoi, where President Hồ Chí Minh announced the formation of the Provisional Democratic Republic, Huế, Saigon, exception in townships Móng Cái, Vĩnh Yên, Hà Giang, Lào Cai, Lai Châu. However, according to Vietnamese document, Việt Minh, in fact, seized control of Vietnam. On September 2, 1945, Ho declared Vietnamese Independence. The August Revolution created a uniform government for the entire country. Historical background French colonialism French colonial rule Before the Japanese arrived, French colonialism in Vietnam had already lasted 87 years (1858–1945). By 1897 the French had created the Federation of Indochina, an artificial unit linking a Vietnam now broken for convenience into
 
-### test_query926 · negative_test_query926_00002 · PARTIAL
+### test_query52 · negative_test_query52_00000 · PARTIAL
 
-Windows 196519 / 599776 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16918 passage 12
+Windows 185903 / 488745 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 5990 passage 4
 
-Quran and Sunnah provide two sources of sharia
+Viet Minh takes Hanoi and declares September republic
 
 Evaluation | Training
 ---|---
-শরী‘আতের বিধান গ্রহণ করতে হবে ইসলামের মূল উৎস থেকে। মূল উৎস হ’ল দু’টি (১) পবিত্র কুরআন (আ‘রাফ ৭/৩) ও (২) ছহীহ হাদীছ।[8] কুরআন মাজীদের পর ছহীহ হাদীছই হবে শরী‘আতের দলীল। মিস‘আর ইবনে কিদাম (রহঃ) থেকে বর্ণিত তিনি বলেন, আমি সা‘দ ইবনে ইবরাহীমকে বলতে শুনেছি, ,لاَ يُحَدِّثُ عَنْ رَسُولِ اللهِ صلى الله عليه وسلم إِلاَّ الثِّقَاتُ ,&#x27;নির্ভরযোগ্য ব্যক্তি ছাড়া অন্য কারো নিকট থেকে রাসূলুল্লাহ (ছাঃ)-এর হাদীছ গ্রহণ করা যাবে না’।আবু ক্বাতাদা (রাঃ) থেকে বর্ণিত, | to sharia and religion overlooking custom and culture, even if high-ranking religious authorities have stated the opposite.&quot; Sources of sharia law According to human notions of sharia, there are two sources of sharia (understood as the divine law): the Quran and the Sunnah. The Quran is viewed as the unalterable word of God. It is considered in Islam to be an infallible part of sharia. The Quran covers a host of topics including God, personal laws for Muslim men and Muslim women, laws on community life, laws on expected interaction of Muslims with non-Muslims,
+ী ছিল৷ ১৯৪৫ সালের আগস্টে ভিয়েতনামে গণঅভ্যুত্থান সংঘটিত হয়৷ এর দুই সপ্তাহ পর হ্যানয় দখলকারী বিদ্রোহীরা ভিয়েতনামের স্বাধীনতার ঘোষণাপত্র প্রচার করে৷ পাশাপাশি তারা ভিয়েতনামকে প্রজাতন্ত্র ঘোষণা করে৷ রাজা বাও দাই পদত্যাগ করতে বাধ্য হন৷ তাকে নতুন শাসন ব্যবস্থার উপদেষ্টার পদ গ্রহণের প্রস্তাব দেয়া হয়৷ ১৯৪৬ সালের মার্চে ভিয়েতনাম সরকারকে ফ্রান্স স্বীকৃতি দেয় এবং ফরাসি ইউনিয়নের অধীনে ভিয়েতনামকে মুক্ত | After about 300 years of partition by feudal dynasties, Vietnam was again under one single authority in 1802 when Gia Long founded the Nguyễn dynasty, but the country became a French protectorate after 1883 and under Japanese occupation after 1940 during World War II. Soon after Japan surrendered on September 2, 1945, the Việt Minh in the August Revolution entered Hanoi, and the Democratic Republic of Vietnam was proclaimed on September 2, 1945: a government for the entire country, replacing the Nguyễn dynasty. Hồ Chí Minh became leader of the Democratic Republic of Vietnam. U.S. President Franklin Roosevelt had spoken against French rule in Indochina, and U.S.A. was supportive of the Viet Minh at this time.
 
-### test_query926 · negative_test_query926_00002 · PARTIAL
+### test_query52 · negative_test_query52_00001 · PARTIAL
 
-Windows 196519 / 562703 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14334 passage 14
+Windows 185907 / 602534 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17120 passage 4
 
-Quran and Hadith precede other jurisprudential sources
+Saigon&#x27;s fall followed by unified republic and rename
 
 Evaluation | Training
 ---|---
-শরী‘আতের বিধান গ্রহণ করতে হবে ইসলামের মূল উৎস থেকে। মূল উৎস হ’ল দু’টি (১) পবিত্র কুরআন (আ‘রাফ ৭/৩) ও (২) ছহীহ হাদীছ।[8] কুরআন মাজীদের পর ছহীহ হাদীছই হবে শরী‘আতের দলীল। মিস‘আর ইবনে কিদাম (রহঃ) থেকে বর্ণিত তিনি বলেন, আমি সা‘দ ইবনে ইবরাহীমকে বলতে শুনেছি, ,لاَ يُحَدِّثُ عَنْ رَسُولِ اللهِ صلى الله عليه وسلم إِلاَّ الثِّقَاتُ ,&#x27;নির্ভরযোগ্য ব্যক্তি ছাড়া অন্য কারো নিকট থেকে রাসূলুল্লাহ (ছাঃ)-এর হাদীছ গ্রহণ করা যাবে না’।আবু ক্বাতাদা (রাঃ) থেকে বর্ণিত, | study of Islamic law is called Fiqh, or &quot;Islamic jurisprudence&quot;. The methods of jurisprudence used are known as usul al-fiqh (&quot;legal theory&quot;, or &quot;principles of jurisprudence&quot;). Much of it has evolved with the objective to prevent innovation or alteration in the original religion, known as bid‘ah. Four fundamental evidence, codified by ash-Shafi&#x27;i, used are, in order of precedence: the Qur&#x27;an, the Hadith (the practice of Muhammad), the consensus of the Muslim jurists (ijma), and analogical reasoning (qiyas). Rulings over actions can be categorized as those that are obligatory (fardh) recommendanded (mustahabb), permissible (mubah), frowned on (makrooh) and prohibited (haraam). The Quran set the rights, the responsibilities and the rules for people and for societies to adhere to. Muhammad provided an example, which is recorded in the hadith books, showing how he practically implemented those rules in a society. Many of the Sharia laws that differ are devised through Ijtihad where there is no such ruling in the Quran or the Hadiths of Islamic prophet Muhammad regarding a similar
+েতনাম ছেড়ে যেতে হয়৷ ১৯৭৫ সালের এপ্রিলে এনএলএফ (ভিয়েতকং) সায়গনের নিয়ন্ত্রণভার গ্রহণ করে৷ আর এর নাম বদলে তাদের প্রয়াত নেতার নাম অনুসারে হো চি মিন সিটি রাখা হয়৷ ১৯৭৬ সালের ২ জুলাই সোশ্যালিস্ট রিপাবলিক অফ ভিয়েতনাম নামে পুরো অঞ্চলটির পুনএকত্রীকরণ ঘটে৷ | during the Vietnam War, with the assistance of the United States and other countries. On 30 April 1975, Saigon fell and the war ended. Post-Vietnam War and today At the conclusion of the Vietnam War on 30 April 1975, the city came under the control of the Vietnamese People&#x27;s Army. Among Vietnamese diaspora communities and particularly the U.S. (which had fought the communists), this event is commonly called the &quot;fall of Saigon&quot;, while the communist Socialist Republic of Vietnam refers to it as the &quot;Liberation of Saigon&quot;. In 1976, upon the establishment of the unified communist Socialist Republic of Vietnam, the city of Saigon (including Cholon), the province of Gia Ðịnh and two suburban districts of two other nearby provinces were combined to create Ho Chi Minh City in honor of the late Communist leader Hồ Chí Minh. The former name Saigon is still widely used by many Vietnamese, especially in informal contexts. Generally, the term Saigon refers only to the urban districts of Ho Chi Minh City. Geography Ho Chi Minh City is located in the south-eastern region of Vietnam,
 
-### test_query926 · negative_test_query926_00002 · PARTIAL
+### test_query52 · negative_test_query52_00001 · PARTIAL
 
-Windows 196519 / 599782 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16918 passage 15
+Windows 185907 / 602529 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17120 passage 1
 
-Quran and reliable authenticated Hadith guide rulings
+Communist takeover and Saigon renamed for late leader
 
 Evaluation | Training
 ---|---
-শরী‘আতের বিধান গ্রহণ করতে হবে ইসলামের মূল উৎস থেকে। মূল উৎস হ’ল দু’টি (১) পবিত্র কুরআন (আ‘রাফ ৭/৩) ও (২) ছহীহ হাদীছ।[8] কুরআন মাজীদের পর ছহীহ হাদীছই হবে শরী‘আতের দলীল। মিস‘আর ইবনে কিদাম (রহঃ) থেকে বর্ণিত তিনি বলেন, আমি সা‘দ ইবনে ইবরাহীমকে বলতে শুনেছি, ,لاَ يُحَدِّثُ عَنْ رَسُولِ اللهِ صلى الله عليه وسلم إِلاَّ الثِّقَاتُ ,&#x27;নির্ভরযোগ্য ব্যক্তি ছাড়া অন্য কারো নিকট থেকে রাসূলুল্লাহ (ছাঃ)-এর হাদীছ গ্রহণ করা যাবে না’।আবু ক্বাতাদা (রাঃ) থেকে বর্ণিত, | le Quran and Hadith sources are regarded as infallible, the fiqh standards may change in different contexts. Fiqh covers all aspects of law, including religious, civil, political, constitutional and procedural law. Fiqh deploys the following to create Islamic laws: # Injunctions, revealed principles and interpretations of the Quran (Used by all schools and sects of Islam) # Interpretation of the Sunnah (Muhammad&#x27;s practices, opinions and traditions) and principles therein, after establishing the degree of reliability of hadith
+েতনাম ছেড়ে যেতে হয়৷ ১৯৭৫ সালের এপ্রিলে এনএলএফ (ভিয়েতকং) সায়গনের নিয়ন্ত্রণভার গ্রহণ করে৷ আর এর নাম বদলে তাদের প্রয়াত নেতার নাম অনুসারে হো চি মিন সিটি রাখা হয়৷ ১৯৭৬ সালের ২ জুলাই সোশ্যালিস্ট রিপাবলিক অফ ভিয়েতনাম নামে পুরো অঞ্চলটির পুনএকত্রীকরণ ঘটে৷ | Vietnamese maps written in Chữ Hán until at least 1891. Immediately after the communist takeover of South Vietnam in 1975, a provisional government renamed the city after Hồ Chí Minh, the late North Vietnamese leader. The text of the resolution is as follows: &quot;By the National Assembly of the Socialist Republic of Vietnam, 6th tenure, 1st session, for officially renaming Saigon-Gia Dinh City as Ho Chi Minh City. The National Assembly of
 
-### test_query927 · negative_test_query927_00001 · PARTIAL
+### test_query52 · negative_test_query52_00001 · PARTIAL
 
-Windows 196529 / 1526950 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 9939 passage 13
+Windows 185907 / 429365 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 1914 passage 11
 
-Ashura mourns Husayn through gatherings and ritual observance
+Saigon falls April 1975, renaming and reunification follow
 
 Evaluation | Training
 ---|---
-শিয়া মুসলমানদের জন্য আশুরা স্মরণ করা হলো তীব্র শোক ও দুঃখের ঘটনা। শোকার্তরা হোসাইনের শাহাদাতের স্মরণে একটি মসজিদে শোকাহত ও কাব্যিক আবৃত্তি যেমন মর্সিয়া, নুহা, লাতমিয়া ও সোয়াজ পরিবেশন করে, তারা ঢোল পিটিয়ে এবং &quot;ইয়া হুসেন&quot; বলতে বলতে বিলাপ ও শোক প্রকাশ করে। ওলামারাও হোসাইনের ব্যক্তিত্ব এবং ইসলামে অবস্থান ও তার বিদ্রোহের ইতিহাসের বিষয়বস্তু সম্পর্কে বক্তৃতা দেন। মসজিদের শেখ কারবালার যুদ্ধের গল্পটি পুনরায় | The Battle of Karbala galvanized the development of the pro-Alid party (Shi&#x27;at Ali) into a unique religious sect with its own rituals and collective memory. It has a central place in the Shi&#x27;a history, tradition, and theology, and has frequently been recounted in Shi&#x27;a literature. For the Shi&#x27;a, Husayn&#x27;s suffering and martyrdom became a symbol of sacrifice in the struggle for right against wrong, and for justice and truth against injustice and falsehood. It also provides the members of the Shi&#x27;a faith with a catalog of heroic norms. The battle is commemorated during an annual ten-day period during the Islamic month of Muharram by many Muslims especially Shi&#x27;a, culminating on tenth day of the month, known as the Day of Ashura. On this day, Shi&#x27;a Muslims mourn, hold public processions, organize religious gathering, beat their chests and in some cases self-flagellate. Sunni Muslims likewise regard the incident as a historical tragedy; Husayn and his companions are widely regarded as martyrs by both Sunni and Shi&#x27;a Muslims.
+েতনাম ছেড়ে যেতে হয়৷ ১৯৭৫ সালের এপ্রিলে এনএলএফ (ভিয়েতকং) সায়গনের নিয়ন্ত্রণভার গ্রহণ করে৷ আর এর নাম বদলে তাদের প্রয়াত নেতার নাম অনুসারে হো চি মিন সিটি রাখা হয়৷ ১৯৭৬ সালের ২ জুলাই সোশ্যালিস্ট রিপাবলিক অফ ভিয়েতনাম নামে পুরো অঞ্চলটির পুনএকত্রীকরণ ঘটে৷ | Ho Chi Minh was the key figure and held the main leadership of North Vietnam during both wars in the country. He remained as a great source of inspiration for the Vietnamese who were fighting for a united Vietnam as in his wish after he officially stepped aside in 1965 and even after his death in 1969. The final offensive against Saigon -- the capital of South Vietnam in 1975 was named after him (the Ho Chi Minh Campaign). Vietnam was reunified under the Communist rule after the fall of Saigon in April 1975, nearly 30 years after Ho&#x27;s declaration of independence and 6 years after his death. Soon after that, Saigon was renamed Ho Chi Minh city in honour of his vast contributions to Vietnam.
 
-### test_query927 · negative_test_query927_00002 · PARTIAL
+### test_query52 · negative_test_query52_00001 · PARTIAL
 
-Windows 196531 / 986574 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3600 passage 15
+Windows 185907 / 602527 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17120 passage 0
 
-Hosay in Trinidad, Tobago and Jamaica follows Ashura
+July 1976 Saigon renamed for Ho Chi Minh
 
 Evaluation | Training
 ---|---
-ক্যারিবীয় দ্বীপপুঞ্জের ত্রিনিদাদ ও টোবাগো ও জ্যামাইকাতে স্থানীয়ভাবে &#x27;হুসে&#x27; বা হোসাই নামে পরিচিত অনুষ্ঠান আশুরা উপলক্ষে মুহাম্মদের নাতিকে স্মরণ করতে পারে, তবে উদযাপনটি রোমান ক্যাথলিক, হিন্দুধর্ম ও ব্যাপটিস্ট আন্দোলন সহ অন্যান্য ধর্মের প্রভাব গ্রহণ করে এটি বিভিন্ন সংস্কৃতি ও ধর্মের মিশ্রণে পরিণত হয়েছে। পারস্পরিক শ্রদ্ধা ও সহনশীলতার পরিবেশে এই অনুষ্ঠানে মুসলিম ও অমুসলিম উভয়েই অংশগ্রহণ করে। স্মৃতিচারণ | Hosay (originally from Husayn) is a Muslim Indo-Caribbean commemoration that is popularly observed in Trinidad and Tobago and Jamaica. In Trinidad and Tobago, multi-coloured model mausoleums or mosque-shaped model tombs known as are used to display the symbolic part of this commemoration. They are built and paraded, then ritually taken to the sea on last day of observance, and finally discarded into the water. The word derived from the Arabic word and signifies different cultural meanings depending on the region, time period, occasion, and religion. In Guyana, and Suriname, the festival is called Taziya or in Caribbean Hindustani in reference to these floats, arguably the most visible and decorative element of this festival. Generally, Hosay lasts for ten days and is observed in accordance with the Islamic lunar calendar and in line with ten days of Ashura commemorated by Shia Muslims throughout the world. The last four days are the most popular as the first six days are days of fasting, prayer and building of the &quot;Tadjahs&quot; and &quot;Moons&quot;. Although Hosay was traditionally
+েতনাম ছেড়ে যেতে হয়৷ ১৯৭৫ সালের এপ্রিলে এনএলএফ (ভিয়েতকং) সায়গনের নিয়ন্ত্রণভার গ্রহণ করে৷ আর এর নাম বদলে তাদের প্রয়াত নেতার নাম অনুসারে হো চি মিন সিটি রাখা হয়৷ ১৯৭৬ সালের ২ জুলাই সোশ্যালিস্ট রিপাবলিক অফ ভিয়েতনাম নামে পুরো অঞ্চলটির পুনএকত্রীকরণ ঘটে৷ | Ho Chi Minh City (;), formerly named and still also referred to as Saigon (;), is the largest city in Vietnam. It was once known as Prey Nokor, an important Khmer seaport prior to annexation by the Vietnamese in the 17th century. Under the name Saigon, it was the capital of the French colony of Cochinchina and later of the independent republic of South Vietnam 1955–75. On 2 July 1976, Saigon merged with the surrounding Gia Định Province and was officially renamed Ho Chi Minh City after revolutionary leader Hồ Chí Minh (although the name &#x27; is still unofficially widely used). The metropolitan area, which consists of the Ho Chi Minh City metropolitan area, Thủ Dầu Một, Biên Hòa, Vũng Tàu, Dĩ An, Thuận An and surrounding towns, is populated by more than 10 million people,[http://www.dongnai.gov.vn/gioi_thieu_chung?set_language vi Đồng Nai Province&#x27;s Populations: 2.254.676 (2006)], [http://www.bariavungtau.com/index.php?news4
 
-### test_query927 · negative_test_query927_00002 · PARTIAL
+### test_query52 · negative_test_query52_00002 · PARTIAL
 
-Windows 196531 / 986575 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3600 passage 15
+Windows 185908 / 477692 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 5993 passage 14
 
-Hosay remembers Husayn and includes other faiths
+Cambodia war and Chinese 1979 attack agree
 
 Evaluation | Training
 ---|---
-ক্যারিবীয় দ্বীপপুঞ্জের ত্রিনিদাদ ও টোবাগো ও জ্যামাইকাতে স্থানীয়ভাবে &#x27;হুসে&#x27; বা হোসাই নামে পরিচিত অনুষ্ঠান আশুরা উপলক্ষে মুহাম্মদের নাতিকে স্মরণ করতে পারে, তবে উদযাপনটি রোমান ক্যাথলিক, হিন্দুধর্ম ও ব্যাপটিস্ট আন্দোলন সহ অন্যান্য ধর্মের প্রভাব গ্রহণ করে এটি বিভিন্ন সংস্কৃতি ও ধর্মের মিশ্রণে পরিণত হয়েছে। পারস্পরিক শ্রদ্ধা ও সহনশীলতার পরিবেশে এই অনুষ্ঠানে মুসলিম ও অমুসলিম উভয়েই অংশগ্রহণ করে। স্মৃতিচারণ | t the world. The last four days are the most popular as the first six days are days of fasting, prayer and building of the &quot;Tadjahs&quot; and &quot;Moons&quot;. Although Hosay was traditionally commemorated for Husain and was a Shi&#x27;a festival, its celebration in recent times has adopted all types of shades and characters from Sunni Islam and other religions including Hinduism, Christianity, Rastafari, Afro-American religions, and Kejawèn, making the modern event a mixture of different cultures and religions. The event is attended by both Muslims and non-Muslims, depicting an environment of mut
+শান্তি ভিয়েতনামে দীর্ঘদিন স্থায়ী হয়নি৷ ১৯৭৯ সালের জানুয়ারিতে তারা পল পটের কাম্বোডিয়া সরকারের সঙ্গে যুদ্ধে জড়িয়ে পড়ে৷ পরবর্তীকালে পল পটকে সরিয়ে দিয়ে ভিয়েতনামপন্থী হেঙ্গ সামরিন কাম্বোডিয়ার ক্ষমতা দখল করলে চায়নিজ জনগণকে ভিয়েতনামিকরণ ক্যামপেইনের হাত থেকে বাঁচাতে ভিয়েতনামের উত্তরাঞ্চলে চীন হামলা চালায়৷ আর ১৯৮১ সালে প্রেসিডেন্ট রোনাল্ড রেগান ভিয়েতনামে সাহায্য প্রদানে জাতিসংঘকে বাধা দেন৷ | Vietnamese peasants carried out by the Khmer Rouge, occurred frequently throughout the nearly four years of the Khmer Rouge régime (1975-1979), eventually leading to the Cambodian–Vietnamese War of 1978-1979, when Vietnam overthrew the Khmer Rouge and took control of Cambodia. This in turn led China to attack Vietnam in 1979 in the brief Sino-Vietnamese War, and to Thai support for the Khmer Rouge, whose successor faction officially renounced communism in 1981 and continued to fight as a guerrilla force against the Vietnamese-backed government until the mid-1990s. Both Laos and Cambodia adopted communist rule as a direct result of the Vietnam War, which had spread over the borders of Vietnam into these countries, and of Vietnam&#x27;s political regional ambitions, which included directly organizing communist parties in both countries. Communist rule in Laos essentially came about due to repeated outright invasions by Vietnam and the inability of the army of Laos to defend the country. Communist rule in Cambodia had more complex causes but ultimately also resulted from the country
 
-### test_query929 · negative_test_query929_00003 · PARTIAL
+### test_query52 · negative_test_query52_00002 · PARTIAL
 
-Windows 196560 / 561312 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14227 passage 0
+Windows 185908 / 447573 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4253 passage 10
 
-Kali emerges from Durga and defeats Chanda and Munda
+Vietnam topples Khmer Rouge, then China invades north
 
 Evaluation | Training
 ---|---
-দেবীর কথায় কুপিত হয়ে অসুররাজ শুম্ভ তাকে উচিত শিক্ষা দেওয়ার উদ্দেশ্যে দৈত্যসেনাপতি ধূম্রলোচনকে প্রেরণ করলেন। ধূম্রলোচনের সঙ্গে দেবীর ভয়ানক যুদ্ধ হল ও সেই যুদ্ধে ধূম্রলোচন পরাজিত ও নিহত হল। এই সংবাদ পেয়ে শুম্ভ চণ্ড-মুণ্ড ও অন্যান্য অসুরসৈন্যদের প্রেরণ করল। তাদের সঙ্গে যুদ্ধ করার জন্য দেবী নিজ দেহ থেকে দেবী কালীর সৃষ্টি করলেন। চামুণ্ডা ভীষণ যুদ্ধের পর চণ্ড-মুণ্ডকে বধ করলেন। তখন দেবী দুর্গা তাকে চামুণ্ডা | tra (19.7). Kali appears in the Mundaka Upanishad (section 1, chapter 2, verse 4) not explicitly as a goddess, but as the black tongue of the seven flickering tongues of Agni, the Hindu god of fire. According to David Kinsley, Kāli is first mentioned in Hindu tradition as a distinct goddess around 600 CE, and these texts &quot;usually place her on the periphery of Hindu society or on the battlefield.&quot; She is often regarded as the Shakti of Shiva, and is closely associated with him in various Puranas. Her most well known appearance on the battlefield is in the sixth century Devi Mahatmyam. Two demons, Canda and Munda attack the goddess Durga. Durga responds with such anger that her face turns dark and Kali appears out of her forehead. Kali&#x27;s appearance is black, gaunt with sunken eyes, and wearing a tiger skin and a garland of human heads. She immediately defeats the two demons. Later in the same battle, the demon Raktabija is undefeated because of his ability to reproduce himself from every drop of his blood that reaches the ground. Countless Raktabija clones appear on the
+শান্তি ভিয়েতনামে দীর্ঘদিন স্থায়ী হয়নি৷ ১৯৭৯ সালের জানুয়ারিতে তারা পল পটের কাম্বোডিয়া সরকারের সঙ্গে যুদ্ধে জড়িয়ে পড়ে৷ পরবর্তীকালে পল পটকে সরিয়ে দিয়ে ভিয়েতনামপন্থী হেঙ্গ সামরিন কাম্বোডিয়ার ক্ষমতা দখল করলে চায়নিজ জনগণকে ভিয়েতনামিকরণ ক্যামপেইনের হাত থেকে বাঁচাতে ভিয়েতনামের উত্তরাঞ্চলে চীন হামলা চালায়৷ আর ১৯৮১ সালে প্রেসিডেন্ট রোনাল্ড রেগান ভিয়েতনামে সাহায্য প্রদানে জাতিসংঘকে বাধা দেন৷ | Vietnam. The war left Vietnam devastated, with the total death toll standing at between 800,000 and 3.1 million. 1976–present: reunification and reforms In the aftermath of the war, under Lê Duẩn&#x27;s administration, the government embarked on a mass campaign of collectivization of farms and factories. This caused economic chaos and resulted in triple-digit inflation, while national reconstruction efforts progressed slowly. In 1978, the Vietnamese military invaded Cambodia to remove from power the Khmer Rouge, who had been attacking Vietnamese border villages. Vietnam was victorious, installing a government in Cambodia which ruled until 1989. This action worsened relations with the Chinese, who launched a brief incursion into northern Vietnam in 1979. This conflict caused Vietnam to rely even more heavily on Soviet economic and military aid. At the Sixth National Congress of the Communist Party of Vietnam in December 1986, reformist politicians replaced the &quot;old guard&quot; government with new leadership. The reformers were led by 71-year-old Nguyễn Văn Linh, who became
 
-### test_query930 · negative_test_query930_00002 · PARTIAL
+### test_query52 · negative_test_query52_00002 · PARTIAL
 
-Windows 196568 / 1013193 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 5274 passage 12
+Windows 185909 / 1526734 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 9905 passage 6
 
-Unmet needs create tension and motivate goal-directed behavior
+Nguyen Van Linh becomes party secretary in 1986
 
 Evaluation | Training
 ---|---
-মানুষের প্রয়োজন এবং কামনা থাকে যা তাদের ব্যবহারের উপর প্রভাব বিস্তার করে। শুধুমাত্র অপূর্ণ প্রয়োজন ব্যবহার প্রভাব বিস্তার করে, পূর্ণ হয়ে যাওয়া প্রয়োজন নয়। | ON TAMBIÉN FACTORES DE SATISFACCIÓN IMPORTANTES Y POR LO TANTO MOTIVAN A UNA PERSONA A DAR LO MEJOR DE SÍ MISMA EN SU ACTIVIDAD. · TEORÍAS DE LAS NECESIDADES EN CADA ETAPA DE NUESTRA VIDA, Y A MEDIDA QUE EVOLUCIONAMOS Y VAMOS ALCANZANDO METAS, LAS NECESIDADES PUEDEN IR CAMBIANDO, PERO SIEMPRE PRODUCIRÁN EN NOSOTROS EL IMPULSO DE GENERAR UN COMPORTAMIENTO, UN ESFUERZO, PARA SATISFACER ESAS NECESIDADES. ESTA ES UNA PREMISA CON LA QUE LA MAYORÍA DE LOS INVESTIGADORES COINCIDEN. LA MOTIVACIÓN SE CONSIDERA UN PROCESO SATISFACTOR DE NECESIDADES. · UNA NECESIDAD ES UN ESTADO INTERNO DE TENSIÓN QUE HACE QUE DETERMINADAS MANIFESTACIONES PAREZCAN ATRACTIVAS. · LA NECESIDAD CREA UNA TENSIÓN QUE HACE QUE SE PRESENTEN ESTÍMULOS DENTRO DEL INDIVIDUO QUE INCENTIVAN SU CONDUCTA. · DICHOS ESTÍMULOS INTERNOS GENERAN UN COMPORTAMIENTO DE BÚSQUEDA DE METAS ESPECÍFICAS, QUE DE LOGRARSE PRODUCIRÁN UNA SATISFACCIÓN DE LA NECESIDAD Y LLEVARÁN A LA REDUCCIÓN DE LA TENSIÓN.
+েন্ট রোনাল্ড রেগান ভিয়েতনামে সাহায্য প্রদানে জাতিসংঘকে বাধা দেন৷ ১৯৮৫ সালের পরে হ্যানয় কয়েকজন রাজনৈতিক বন্দীকে মুক্তি দেয়৷ পাশাপাশি আসিয়ান ও আমেরিকার সঙ্গে সম্পর্ক স্বাভাবিক করতে সবরকম প্রচেষ্টা চালাতে থাকে৷ ১৯৮৬ সালে সিপিভির সাধারণ সম্পাদক লি ডুয়ান মারা যান৷ ভিয়েতনাম কংগ্রেস নুয়েন ভ্যান লিন-কে নতুন সম্পাদক মনোনীত করে৷ আশির দশকে ইওরোপের রাজনৈতিক কালচারের পরিবর্তন শুরু হলে ভিয়েতনামেও তার ঢেউ | Nguyễn Văn Linh (; 1 July 1915 – 27 April 1998) was a Vietnamese revolutionary and politician. Nguyễn Văn Linh was the general secretary of the Communist Party of Vietnam from 1986 to 1991 and a political leader of the Vietcong during the Vietnam War. During his time in office, Linh was a strong advocate of &quot;Đổi Mới&quot; (renovation), an economic plan whose aim is to turn Vietnam economy to a socialist-oriented market economy. As such, Linh was often touted as the &quot;Vietnamese Gorbachev&quot; after the Soviet leader, who introduced Perestroika.
 
-### test_query930 · negative_test_query930_00002 · PARTIAL
+### test_query52 · negative_test_query52_00003 · PARTIAL
 
-Windows 196568 / 992569 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 3938 passage 0
+Windows 185923 / 1524058 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 9507 passage 10
 
-Needs and desire motivate behavior seeking satisfaction
+Constitution authorizes sole communist party founded 1930
 
 Evaluation | Training
 ---|---
-মানুষের প্রয়োজন এবং কামনা থাকে যা তাদের ব্যবহারের উপর প্রভাব বিস্তার করে। শুধুমাত্র অপূর্ণ প্রয়োজন ব্যবহার প্রভাব বিস্তার করে, পূর্ণ হয়ে যাওয়া প্রয়োজন নয়। | ELEMENTOS BASICOS DE LA MOTIVACION Y NECESIDADES HUMANAS · MOTIVACIÓN Y SATISFACCIÓN EL COMPORTAMIENTO DE LOS SERES HUMANOS OBEDECE GENERALMENTE A SUS MOTIVACIONES. LAS PERSONAS ESTÁN INTERESADAS EN COMPORTARSE DE DETERMINADA MANERA PARA OBTENER UNA SATISFACCIÓN, COMO CONSECUENCIA DE ESE COMPORTAMIENTO. TODA LA CONDUCTA HUMANA ES MOTIVADA. EL BOSQUEJO BÁSICO DE LA CONDUCTA HUMANA ES EL SIGUIENTE: LA NECESIDAD, DESEO, TENSIÓN, INCOMODIDAD (DISCOMFORT), IMPULSO O INQUIETUD QUE SE PRESENTA DESPUÉS DEL ESTÍMULO, ES LO QUE CONOCEMOS COMO MOTIVACIÓN. EL PROCESO SUCEDE EN EL INTERIOR DE LA PERSONA (DEBIDO A UN ESTÍMULO QUE PUEDE HABER SIDO EXTERNO O TAMBIÉN INTERNO) POR LO QUE NO PODEMOS OBSERVARLA, PERO ESO NO SIGNIFICA QUE NO EXISTA. LA MISMA PERSONA PUEDE DESCONOCER LO QUE ESTÁ MOTIVANDO SU COMPORTAMIENTO, NO OBSTANTE TODOS LOS COMPORTAMIENTOS OBEDECEN A ALGUNA MOTIVACIÓN Y ESA MOTIVACIÓN SE MANIFIESTA EN UNA CONDUCTA O COMPORTAMIENTO QUE SÍ ES OBSERVABLE Y QUE BUSCA OBTENER COMO CONSECUENCIA EL SENTIRSE SATISFECHO. SE DISTINGUEN, BÁSICAMENTE, DOS CLASES DE MOTIVACIÓN
+্রতিরক্ষা ও সুরক্ষা কাউন্সিলের প্রধান। প্রধানমন্ত্রী মন্ত্রিসভা ও অন্যান্য কমিশনের প্রধান। জাতীয় সংসদের হাতে আইন প্রণয়নের ক্ষমতা ন্যস্ত। বিচার বিভাগ সুপ্রিম কোর্ট এবং অন্যান্য আদালত নিয়ে গঠিত। ভিয়েতনামের সংবিধান অনুসারে কেবল একটিই রাজনৈতিক দল স্বীকৃত এবং বৈধ, যার নাম ভিয়েতনামের কমিউনিস্ট পার্টি। এর সদস্যসংখ্যা ৩০ লক্ষেরও বেশি। এটি অতীতে ভিয়েতনাম শ্রমিক দল নামে পরিচিত ছিল, যা আবার ১৯৩০ সালে | The Communist Party of Vietnam (CPV), also known as the Vietnamese Communist Party (VCP), is the founding and sole legal party of the Socialist Republic of Vietnam. Founded in 1930 by Hồ Chí Minh, the CPV became the ruling party of North Vietnam in 1954 and then all of Vietnam after the collapse of the South Vietnamese government following the Fall of Saigon in 1975. Although it nominally exists alongside the Vietnamese Fatherland Front, it maintains a unitary government and has centralized control over the state, military, and media. The supremacy of the CPV is guaranteed by Article 4 of the national constitution. The Vietnamese public generally refer to the CPV as simply &quot;the Party&quot; () or &quot;our Party&quot; ().
 
-### test_query930 · negative_test_query930_00006 · PARTIAL
+### test_query52 · negative_test_query52_00004 · PARTIAL
 
-Windows 196572 / 1440629 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 51058 passage 4
+Windows 185925 / 1009551 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 5052 passage 2
 
-Salary, status and security prevent dissatisfaction without direct motivation
+Hanoi capital, northern China and Gulf of Thailand
 
 Evaluation | Training
 ---|---
-স্বাস্থ্য পূরক; (যেমন অবস্থান, কর্ম নিরাপত্তা, বেতন এবং অন্যান্য সুবিধা) যা সরাসরি প্রেরণা যোগে না কিন্তু যাদের অনুপস্থিতিতে প্রেসনার ঘাটতি দেখা দেয়। | ntext der Arbeit bezogen, also beispielsweise das betriebliche Umfeld, die darin vorzufindenden Arbeitsbedingungen sowie die Bezahlung. Demgegenüber beziehen sich Motivatoren auf die Inhalte der Arbeit selbst. Hier kommt beispielsweise zum Tragen, ob ein Mitarbeiter Verantwortung übernimmt und für seine Tätigkeit Anerkennung erhält. Sie stellen im Unternehmen jene Faktoren dar, welche die Entstehung von Unzufriedenheit verhindern sollen. Sie tragen jedoch nicht direkt zur Zufriedenheit der Mitarbeiter bei, denn das ist wiederum Aufgabe der Motivatoren. Typische Beispiele für Hygienefaktoren sind - der mit der Arbeit verbundene berufliche Status - Gehälter und Löhne - betriebliche Altersversorgung - Finanzielle Zuschüsse (z. B. Wohngeld- oder Autozuschüsse) - kostenlose Arbeitskleidung - flexible Arbeitszeiten - hohe Arbeitssicherheit - ergonomische Arbeitsplätze und gute Infrastruktur (LINK ZU ARTIKEL ÜBER EINRICHTUNG) - betriebliches Gesundheitsmanagement - betriebliche Kinderbetreuung - Belegplätze in Kindergärten - kostenlose Getränke - etc. Bezug zum Employer
+ভিয়েতনাম দেশটির আকৃতি অনেকটা ইংরেজি এস (s) অক্ষরের মত। এটি উত্তরে চীনের সীমান্ত থেকে শুরু হয়ে দক্ষিণে থাইল্যান্ড উপসাগর পর্যন্ত উত্তর-দক্ষিণে প্রায় ১৫০০ কিলোমিটার বিস্তৃত। দেশের সবচেয়ে সরু অংশ দা নাং বন্দর শহরের ঠিক উত্তরে অবস্থিত; এখানে পূর্বের সাগর থেকে পশ্চিমের সীমান্তের দূরত্ব মাত্র ৫০ কিলোমিটার। ভিয়েতনামের মোট আয়তন ৩,৩১,৬৯০ বর্গকিলোমিটার। হানয় শহর ভিয়েতনামের রাজধানী। এখানে ৬২ লক্ষেরও বেশি লোক | Vietnam (, ), officially the Socialist Republic of Vietnam (SRV), is a country at the eastern edge of mainland Southeast Asia, with an area of and a population of over 100 million, making it the world&#x27;s fifteenth-most populous country. Vietnam shares land borders with China to the north, and Laos and Cambodia to the west. It shares maritime borders with Thailand through the Gulf of Thailand, and the Philippines, Indonesia, and Malaysia through the South China Sea. Its capital is Hanoi and its largest city is Ho Chi Minh City (commonly referred to by its former name, Saigon).
 
-### test_query932 · negative_test_query932_00007 · PARTIAL
+### test_query52 · negative_test_query52_00004 · PARTIAL
 
-Windows 196591 / 417607 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2729 passage 14
+Windows 185925 / 835030 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 11567 passage 5
 
-Bronze largely copper with twelve percent tin
+S shape, 50-kilometer minimum and approximate area
 
 Evaluation | Training
 ---|---
-আধুনিকযুগে সাধারণভাবে ব্রোঞ্জে তামা (Cu)-র পরিমাণ থাকে ৮৮% ও বাকি ১২% টিন (Sb)। কিন্তু ব্রোঞ্জ বলতে শুধুমাত্র এই নির্দিষ্ট সংকর ধাতুটিকেই বোঝায় না, বরং তামা ও টিন সংবলিত এক বিশেষ শ্রেণীর অনেক সংকর ধাতুকে বোঝাতেই এই শব্দটি সাধারণভাবে ব্যবহার করা হয়ে থাকে। আসলে তামা ও টিন আলাদা আলাদা অনুপাতে যুক্ত হয়ে পৃথক পৃথক গলনাঙ্ক সংবলিত বিভিন্নধরনের মিশ্র কেলাস গঠন করে থাকে। এর মধ্যে প্রথমটি আলফা মিশ্র কেলাস; সাধারণভাবে এটি | d alloys Tin in combination with other elements forms a wide variety of useful alloys. Tin is most commonly alloyed with copper. Pewter is 85–99% tin; Bearing metal has a high percentage of tin as well. Bronze is mostly copper (12% tin), while addition of phosphorus gives phosphor bronze. Bell metal is also a copper-tin alloy, containing 22% tin. Tin has sometimes been used in coinage; for example,
+ভিয়েতনাম দেশটির আকৃতি অনেকটা ইংরেজি এস (s) অক্ষরের মত। এটি উত্তরে চীনের সীমান্ত থেকে শুরু হয়ে দক্ষিণে থাইল্যান্ড উপসাগর পর্যন্ত উত্তর-দক্ষিণে প্রায় ১৫০০ কিলোমিটার বিস্তৃত। দেশের সবচেয়ে সরু অংশ দা নাং বন্দর শহরের ঠিক উত্তরে অবস্থিত; এখানে পূর্বের সাগর থেকে পশ্চিমের সীমান্তের দূরত্ব মাত্র ৫০ কিলোমিটার। ভিয়েতনামের মোট আয়তন ৩,৩১,৬৯০ বর্গকিলোমিটার। হানয় শহর ভিয়েতনামের রাজধানী। এখানে ৬২ লক্ষেরও বেশি লোক | Vietnam is located on the eastern margin of the Indochinese peninsula and occupies about 331,211.6 square kilometers, of which about 25% was under cultivation in 1987. It borders the Gulf of Thailand, Gulf of Tonkin, and Pacific Sea, alongside China, Laos, and Cambodia. The S - shaped country has a north - to - south distance of 1,650 kilometers and is about 50 kilometers wide at the narrowest point. With a coastline of 3,260 kilometers, excluding islands, Vietnam claims 12 nautical miles (22.2 km; 13.8 mi) as the limit of its territorial waters, an additional 12 nautical miles (22.2 km; 13.8 mi) as a contiguous customs and security zone, and 200 nautical miles (370.4 km; 230.2 mi) as an exclusive economic zone.
 
-### test_query933 · negative_test_query933_00000 · PARTIAL
+### test_query523 · negative_test_query523_00000 · PARTIAL
 
-Windows 196598 / 582401 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15692 passage 1
+Windows 191666 / 1290682 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 5357 passage 6
 
-Coulomb is SI charge unit, one ampere-second
+Snelling commercialized easily liquefied butane in early 1910s
 
 Evaluation | Training
 ---|---
-টি ধারণা ছিল। এটি এস আই পদ্ধতির মতই এবং অন্যটি তড়িৎ চার্জ এর ভিত্তির একক হিসাবে ধরা হয় এবং একক চার্জের পরিমাপ করা হয় দুটি চার্জিত তামার প্লেটের মধ্যে। এরপর অ্যাম্পিয়ার নির্ধারণ করা হয় প্রতি সেকেন্ডে ১ কুলম্ব চার্জকে। এস আই পদ্ধতিতে চার্জের একক কুলম্ব এবং এটি পরিমাপ করা হয় ১ অ্যাম্পিয়ার বিদ্যুৎ ১ সেকেন্ডে যে পরিমাণ প্রবাহিত হয়। ভবিষ্যতে এস আই পদ্ধতির পরিবর্তন হতে পারে এবং তা ভিত্তি একক হতে পারে। কুলম্বের | is zero, charge can be distributed non-uniformly in the object (e.g., due to an external electromagnetic field, or bound polar molecules). In such cases the object is said to be polarized. The charge due to polarization is known as bound charge, while charge on an object produced by electrons gained or lost from outside the object is called free charge. The motion of electrons in conductive metals in a specific direction is known as electric current. Units The SI unit of quantity of electric charge is the coulomb, which is equivalent to about (e is the charge of a proton). Hence, the charge of an electron is approximately . The coulomb is defined as the quantity of charge that has passed through the cross section of an electrical conductor carrying one ampere within one second. The symbol Q is often used to denote a quantity of electricity or charge. The quantity of electric charge can be directly measured with an electrometer, or indirectly measured with a ballistic galvanometer. After finding the quantized character of charge, in 1891 George Stoney proposed the unit
+১৯১০-এর দশক পর্যন্ত বিউটেনের খুব বেশি প্রায়োগিক ব্যবহার ছিল না, যখন ডব্লিউ. স্নেলিং গ্যাসোলিনের উপাদান হিসাবে বিউটেন এবং প্রোপেনকে চিহ্নিত করেছিলেন এবং দেখেছিলেন যে সেগুলিকে ঠান্ডা করা হলে, চাপযুক্ত পাত্রে একটি আয়তন-হ্রাসযুক্ত তরল অবস্থায় সংরক্ষণ করা যেতে পারে। | Butane () or n-butane is an alkane with the formula C4H10. Butane is a highly flammable, colorless, easily liquefied gas that quickly vaporizes at room temperature and pressure. The name butane comes from the root but- (from butyric acid, named after the Greek word for butter) and the suffix -ane. It was discovered in crude petroleum in 1864 by Edmund Ronalds, who was the first to describe its properties, and commercialized by Walter O. Snelling in early 1910s.
 
-### test_query933 · negative_test_query933_00000 · PARTIAL
+### test_query523 · negative_test_query523_00003 · PARTIAL
 
-Windows 196598 / 821761 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 3788 passage 9
+Windows 191669 / 535797 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 12548 passage 9
 
-SI charge unit coulomb equals ampere-second
+Radical chlorination yields isomers and multisubstituted products
 
 Evaluation | Training
 ---|---
-টি ধারণা ছিল। এটি এস আই পদ্ধতির মতই এবং অন্যটি তড়িৎ চার্জ এর ভিত্তির একক হিসাবে ধরা হয় এবং একক চার্জের পরিমাপ করা হয় দুটি চার্জিত তামার প্লেটের মধ্যে। এরপর অ্যাম্পিয়ার নির্ধারণ করা হয় প্রতি সেকেন্ডে ১ কুলম্ব চার্জকে। এস আই পদ্ধতিতে চার্জের একক কুলম্ব এবং এটি পরিমাপ করা হয় ১ অ্যাম্পিয়ার বিদ্যুৎ ১ সেকেন্ডে যে পরিমাণ প্রবাহিত হয়। ভবিষ্যতে এস আই পদ্ধতির পরিবর্তন হতে পারে এবং তা ভিত্তি একক হতে পারে। কুলম্বের | Electric charge Electric field of a positive and a negative point charge Common symbols Q SI unit coulomb Other units elementary charge faraday ampere - hour In SI base units C = A s Extensive? yes Conserved? yes Dimension
+n -বিউটেন সমস্ত হাইড্রোকার্বনের মত ফ্রি র্যাডিকাল ক্লোরিনেশনের মধ্য দিয়ে যায় যা 1-ক্লোরো- এবং 2-ক্লোরোবিউটেন উভয়ই প্রদান করে। সেইসাথে আরও বেশি ক্লোরিনযুক্ত ডেরিভেটিভস প্রদান করে। ৪২৫ এবং ৪১১ kJ /mol দুই ধরনের CH বন্ডের জন্য ক্লোরিনেশনের আপেক্ষিক হার ভিন্ন ধরনের বন্ড ডিসোসিয়েশন এনার্জি দ্বারা আংশিকভাবে ব্যাখ্যা করা হয়েছে। | ee-radical substitution reactions with hydrogen-containing organic compounds. When applied to organic substrates, reaction is often—but not invariably—non-regioselective, and, hence, may result in a mixture of isomeric products. It is often difficult to control the degree of substitution as well, so multiple substitutions are common. If the different reaction products are easily separated (by distillation or the like), substitutive free-radical chlorination (in some cases accompanied by concurrent thermal dehydrochlorination) may be a useful synthetic route. Industrial examples
 
-### test_query933 · negative_test_query933_00003 · PARTIAL
+### test_query523 · negative_test_query523_00004 · PARTIAL
 
-Windows 196602 / 1400455 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 35910 passage 11
+Windows 191670 / 401626 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2066 passage 2
 
-Historical ampere defined by force between parallel conductors
+Added butane improves winter cold starts through vapor pressure
 
 Evaluation | Training
 ---|---
-অ্যাম্পিয়ার বলের সূত্র ব্যাখ্যা করে যে- দুটি সমান্তরাল তারের মধ্যে তড়িৎ প্রবাহের ফলে আকর্ষণ বা বিকর্ষণ বলের সৃষ্টি হয়। এই বল আম্পিয়ারের সংজ্ঞা প্রদান করে। এস আই পধতিতে চার্জের একক কুলম্ব। এর পরিমাণ হলো ১ আম্পিয়ার তড়িৎ প্রবাহের ১ কুলম্ব চার্জ যা প্রতি সেকেন্ডে প্রদত্ত বিন্দু দিয়ে যায়। | : l’intensité du courant peut augmenter. En fait, l’intensité du courant est une grandeur qui caractérise la quantité d’électricité qui traverse le fil chaque seconde. L’intensité du courant électrique se note généralement « I » et son unité est l’ampère (symbole : A), et elle se mesure avec un ampèremètre branché dans le circuit. Un courant de 1 ampère correspond à un déplacement de 6,24×1018 électrons qui traversent le fil chaque seconde. La définition rigoureuse est beaucoup plus compliquée : Un ampère est l’intensité d’un courant constant qui, s’il est maintenu dans deux conducteurs linéaires et parallèles, de longueurs infinies, de sections négligeables, et distants d’un mètre dans le vide, produirait entre ces deux conducteurs, une force égale à 2×10–7 newton par mètre linéaire. ↑ 1 A dans deux fils distants de 1 m produit une force de 2×10–7 N.
+পেট্রোল মিশ্রনের জন্য, এন-বিউটেন হল প্রধান উপাদান যা রিড বাষ্প চাপ (RVP) ম্যানিপুলেট করতে ব্যবহৃত হয়। যেহেতু শীতকালীন জ্বালানীতে ইঞ্জিন চালু করার জন্য অনেক বেশি বাষ্পচাপ প্রয়োজন হয় তাই শোধনাগারগুলি জ্বালানীতে আরও বিউটেন মিশ্রিত করে RVP বাড়ায়। এন-বিউটেনের তুলনামূলকভাবে উচ্চ গবেষণার অকটেন নম্বর (RON) এবং মোটর অকটেন নম্বর (MON), যা যথাক্রমে ৯৩ এবং ৯২। | butane (C4H10), is blended into the gasoline pool at high rates, because its high vapor pressure assists with cold starts. Liquified under pressure slightly above atmospheric, it is best known for powering cigarette lighters, but it is also a main fuel source for many developing countries. Propane can be liquified under modest pressure, and is consumed for just about every application relying on petroleum for energy, from cooking to heating
 
-### test_query935 · negative_test_query935_00004 · SAME
+### test_query523 · negative_test_query523_00004 · PARTIAL
 
-Windows 196621 / 446615 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train2.jsonl` line 4207 passage 5
+Windows 191670 / 401625 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2066 passage 2
 
-Inherited color blindness, X chromosome, nineteen chromosomes and fifty-six genes
+Winter gasoline uses butane&#x27;s vapor pressure for starts
 
 Evaluation | Training
 ---|---
-বর্ণান্ধত্ব সাধারণত উত্তরাধিকারসূত্রে প্রাপ্ত জেনেটিক ডিসঅর্ডার। এটি উত্তরাধিকারসূত্রে এক্স ক্রোমোজোমের পরিবর্তনের উপর নির্ভর করে পাওয়া যায়। কিন্তু মানুষের জিনোমের ম্যাপিং দেখিয়েছে যে অনেক কারণসূচক পরিব্যক্তি আছে- পরিব্যক্তি বা পরিবর্তন অন্তত ১৯টি বিভিন্ন ক্রোমোজোমের এবং ৫৬টি বিভিন্ন জিনের উৎস থেকে বর্ণান্ধতা ঘটাতে সক্ষম। বর্ণান্ধত্বের উত্তরাধিকারসূত্রে প্রাপ্ত সবচেয়ে প্রচলিত রূপটি হল | is that the S-cone is malfunctioning but not missing. Genetics Color blindness is typically inherited. It is most commonly inherited from mutations on the X chromosome but the mapping of the human genome has shown there are many causative mutations—mutations capable of causing color blindness originate from at least 19 different chromosomes and 56 different genes (as shown online at the Online Mendelian Inheritance in Man (OMIM)). Two of the most common inherited forms of color blindness are protano
+পেট্রোল মিশ্রনের জন্য, এন-বিউটেন হল প্রধান উপাদান যা রিড বাষ্প চাপ (RVP) ম্যানিপুলেট করতে ব্যবহৃত হয়। যেহেতু শীতকালীন জ্বালানীতে ইঞ্জিন চালু করার জন্য অনেক বেশি বাষ্পচাপ প্রয়োজন হয় তাই শোধনাগারগুলি জ্বালানীতে আরও বিউটেন মিশ্রিত করে RVP বাড়ায়। এন-বিউটেনের তুলনামূলকভাবে উচ্চ গবেষণার অকটেন নম্বর (RON) এবং মোটর অকটেন নম্বর (MON), যা যথাক্রমে ৯৩ এবং ৯২। | 5 to 40 carbon atoms per molecule, although trace amounts of shorter or longer molecules may be present in the mixture. The alkanes from pentane (C5H12) to octane (C8H18) are refined into gasoline, the ones from nonane (C9H20) to hexadecane (C16H34) into diesel fuel, kerosene and jet fuel. Alkanes with more than 16 carbon atoms can be refined into fuel oil and lubricating oil. At the heavier end of the range, paraffin wax is an alkane with approximately 25 carbon atoms, while asphalt has 35 and up, although these are usually cracked by modern refineries into more valuable products. The shortest molecules, those with four or fewer carbon atoms, are in a gaseous state at room temperature. They are the petroleum gases. Depending on demand and the cost of recovery, these gases are either flared off, sold as liquefied petroleum gas under pressure, or used to power the refinery&#x27;s own burners. During the winter, butane (C4H10), is blended into the gasoline pool at high rates, because its high vapor pressure assists with cold starts. Liquified under pressure slightly above atmospheric, it
 
-### test_query935 · negative_test_query935_00004 · PARTIAL
+### test_query523 · negative_test_query523_00005 · PARTIAL
 
-Windows 196621 / 446634 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4207 passage 15
+Windows 191671 / 746403 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6959 passage 2
 
-Color blindness mutations span 19 chromosomes and 56 genes
+Butane and propane belong to LPG group
 
 Evaluation | Training
 ---|---
-বর্ণান্ধত্ব সাধারণত উত্তরাধিকারসূত্রে প্রাপ্ত জেনেটিক ডিসঅর্ডার। এটি উত্তরাধিকারসূত্রে এক্স ক্রোমোজোমের পরিবর্তনের উপর নির্ভর করে পাওয়া যায়। কিন্তু মানুষের জিনোমের ম্যাপিং দেখিয়েছে যে অনেক কারণসূচক পরিব্যক্তি আছে- পরিব্যক্তি বা পরিবর্তন অন্তত ১৯টি বিভিন্ন ক্রোমোজোমের এবং ৫৬টি বিভিন্ন জিনের উৎস থেকে বর্ণান্ধতা ঘটাতে সক্ষম। বর্ণান্ধত্বের উত্তরাধিকারসূত্রে প্রাপ্ত সবচেয়ে প্রচলিত রূপটি হল | mutations capable of causing color blindness originate from at least 19 different chromosomes and 56 different genes (as shown online at the Online Mendelian Inheritance in Man (OMIM)). Two of the most common inherited forms of color blindness are protanopia and deuteranopia. One of the common color vision defects is red-green deficiency which is present in about 8 percent of males and 0.5 percent of females of Northern European ancestry. Some of the inherited diseases known to cause color blindness are: &#42; cone dystrophy &#42; cone-rod dystrophy &#42; achromatopsia (a.k.a. rod monochromatism, stationary cone dystrophy or cone dysfunction syndrome) &#42; blue cone monochromatism (a.k.a. blue cone monochromacy or X-linked achromatopsia) &#42; Leber&#x27;s congenital amaurosis &#42; retinitis pigmentosa (initially affects rods but can later progress to cones and therefore color blindness). Inherited color blindness can be congenital (from birth), or it can commence in childhood or adulthood. Depending on the mutation, it can be stationary, that is, remain the same throughout a person&#x27;s lifetime, or
+প্রোপেন এবং অন্যান্য হাইড্রোকার্বনের সাথে মিশ্রিত করা হলে, মিশ্রণটিকে বাণিজ্যিকভাবে তরলীকৃত পেট্রোলিয়াম গ্যাস (এলপিজি) হিসাবে উল্লেখ করা যেতে পারে। এটি পেট্রোল উপাদান হিসাবে, বাষ্প ক্র্যাকিংয়ে বেস পেট্রোকেমিক্যাল উৎপাদনের জন্য ফিডস্টক হিসাবে, সিগারেট লাইটারের জ্বালানী হিসাবে এবং ডিওডোরেন্টের মতো অ্যারোসল স্প্রেতে প্রপেলান্ট হিসাবে ব্যবহৃত হয়। | Propane ( ) is a three-carbon alkane with the molecular formula CH. It is a gas at standard temperature and pressure, but compressible to a transportable liquid. A by-product of natural gas processing and petroleum refining, it is commonly used as a fuel for barbecue grills. Propane is one of a group of liquefied petroleum gases (LP gases). The others include butane, propylene, butadiene, butylene, isobutylene, and mixtures thereof.
 
-### test_query935 · negative_test_query935_00005 · PARTIAL
+### test_query523 · negative_test_query523_00005 · PARTIAL
 
-Windows 196623 / 400374 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2023 passage 12
+Windows 191671 / 401626 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2066 passage 2
 
-Rods and cones differ in dim-light roles
+Butane blended into gasoline and fuels lighters
 
 Evaluation | Training
 ---|---
-মানুষের চোখের ভিতরে রেটিনায় দুই ধরনের আলোকসংবেদী কোষ (photoreceptor) আছে। এরা হল – রডকোষ (rod) এবং কোন্‌কোষ (cone)। কোন্‌কোষ থাকার জন্য আমরা বিভিন্ন রং চিনতে পারি এবং তাদের মধ্যে পার্থক্য করতে পারি। অর্থাৎ আমাদের রঙিন বস্তু দর্শনে কোন্‌কোষগুলো দায়ী। রডকোষগুলো শুধু দর্শনের অনুভূতি জাগায়, কিন্তু কোন ধরনের রং দেখতে/চিনতে সাহায্য করে না। | lled &quot;green&quot;) cones; the other cones will inevitably be stimulated to some degree at the same time. The set of all possible tristimulus values determines the human color space. It has been estimated that humans can distinguish roughly 10 million different colors. The other type of light-sensitive cell in the eye, the rod, has a different response curve. In normal situations, when light is bright enough to strongly stimulate the cones, rods play virtually no role in vision at all. On the other hand, in dim light, the cones are understimulated leaving only the signal
+প্রোপেন এবং অন্যান্য হাইড্রোকার্বনের সাথে মিশ্রিত করা হলে, মিশ্রণটিকে বাণিজ্যিকভাবে তরলীকৃত পেট্রোলিয়াম গ্যাস (এলপিজি) হিসাবে উল্লেখ করা যেতে পারে। এটি পেট্রোল উপাদান হিসাবে, বাষ্প ক্র্যাকিংয়ে বেস পেট্রোকেমিক্যাল উৎপাদনের জন্য ফিডস্টক হিসাবে, সিগারেট লাইটারের জ্বালানী হিসাবে এবং ডিওডোরেন্টের মতো অ্যারোসল স্প্রেতে প্রপেলান্ট হিসাবে ব্যবহৃত হয়। | butane (C4H10), is blended into the gasoline pool at high rates, because its high vapor pressure assists with cold starts. Liquified under pressure slightly above atmospheric, it is best known for powering cigarette lighters, but it is also a main fuel source for many developing countries. Propane can be liquified under modest pressure, and is consumed for just about every application relying on petroleum for energy, from cooking to heating
 
-### test_query935 · negative_test_query935_00005 · PARTIAL
+### test_query523 · negative_test_query523_00007 · PARTIAL
 
-Windows 196623 / 400371 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2023 passage 11
+Windows 191674 / 401626 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2066 passage 2
 
-Cones mediate color, rods alone yield colorless vision
+Butane fuels cigarette lighters and domestic uses
 
 Evaluation | Training
 ---|---
-মানুষের চোখের ভিতরে রেটিনায় দুই ধরনের আলোকসংবেদী কোষ (photoreceptor) আছে। এরা হল – রডকোষ (rod) এবং কোন্‌কোষ (cone)। কোন্‌কোষ থাকার জন্য আমরা বিভিন্ন রং চিনতে পারি এবং তাদের মধ্যে পার্থক্য করতে পারি। অর্থাৎ আমাদের রঙিন বস্তু দর্শনে কোন্‌কোষগুলো দায়ী। রডকোষগুলো শুধু দর্শনের অনুভূতি জাগায়, কিন্তু কোন ধরনের রং দেখতে/চিনতে সাহায্য করে না। | a different response curve. In normal situations, when light is bright enough to strongly stimulate the cones, rods play virtually no role in vision at all. On the other hand, in dim light, the cones are understimulated leaving only the signal from the rods, resulting in a colorless response. (Furthermore, the rods are barely sensitive to light in the &quot;red&quot; range.) In certain conditions of intermediate illumination, the rod response and a weak cone response can together result in color discriminations not accounted for by cone responses alone. These effects, combined, are summarized also in the Kruithof curve, that describes the change of color perception and pleasingness of light as function of temperature and intensity. Color in the brain While the mechanisms of color vision at the level of the retina are well-described in terms of tristimulus values, color processing after that point is organized differently. A dominant theory of color vision proposes that color information is transmitted out of the eye by three opponent processes, or opponent channels, each constructed from
+সাধারণ লাইটার বা বিউটেন টর্চের জন্য হালকা জ্বালানি হিসেবেও বিউটেন ব্যবহার করা হয় এবং রান্না, বারবিকিউ এবং ক্যাম্পিং স্টোভের জ্বালানি হিসেবে বোতলজাত বিউটেন বিক্রি করা হয়। ২০ শতকে জার্মানির ব্রাউন (কোম্পানি) একটি কর্ডলেস হেয়ার স্টাইলিং ডিভাইস পণ্য তৈরি করেছিল যা বাষ্প উত্পাদন করতে তার তাপের উৎস হিসাবে বিউটেন ব্যবহার করে। | butane (C4H10), is blended into the gasoline pool at high rates, because its high vapor pressure assists with cold starts. Liquified under pressure slightly above atmospheric, it is best known for powering cigarette lighters, but it is also a main fuel source for many developing countries. Propane can be liquified under modest pressure, and is consumed for just about every application relying on petroleum for energy, from cooking to heating
 
-### test_query935 · negative_test_query935_00006 · PARTIAL
+### test_query526 · negative_test_query526_00000 · PARTIAL
 
-Windows 196624 / 446622 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4207 passage 9
+Windows 191693 / 392061 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 1064 passage 2
 
-Red, green and blue cone deficits cause color deficiency
+ASCII encoding was based on English alphabet
 
 Evaluation | Training
 ---|---
-কোন্ তিন ধরনের। আর এই তিন ধরনের কোন্ লাল (R), সবুজ (G) ও নীল (B) -এই তিনটি মৌলিক রং শনাক্ত করতে পারে। চোখের রেটিনায় এই তিন প্রকারের কোন্-এর যেকোন একটি, দুটি বা সবগুলির অনুপস্থিতি অথবা ত্রুটিই হলো বর্ণান্ধতার মূল কারণ। কোনো ব্যক্তির সবগুলো কোন্ই যদি ত্রুটিযুক্ত হয়, তাহলে তিনি সব রংকেই ধূসর দেখবেন। বর্ণান্ধতা এমনই মারাত্মক হয় যে, কোনো ব্যক্তি লাল রঙের রক্ত দেখলেও তা যে রক্ত, তা শনাক্ত করতে পারে না। | an equivalent. &#42;&#42;Dichromacy is a moderately severe color vision defect in which one of the three basic color mechanisms is absent or not functioning. It is hereditary and, in the case of protanopia or deuteranopia, sex-linked, affecting predominantly males. Dichromacy occurs when one of the cone pigments is missing and color is reduced to two dimensions. Dichromacy conditions are labeled based on whether the &quot;first&quot; (Greek: prot-, referring to the red photoreceptors), &quot;second&quot; (deuter-, the green), or &quot;third&quot; (trit-, the blue) photoreceptors are affected. &#42;&#42;&#42;Protanopia is a severe type of color vision deficiency caused by the complete absence of red retinal photoreceptors. Protans have difficulties distinguishing between blue and green colors and also between red and green colors. It is a form of dichromatism in which the subject can only perceive light wavelengths from 400 to 650 nm, instead of the usual 700 nm. Pure reds cannot be seen, instead appearing black; purple colors cannot be distinguished from blues; more orange-tinted reds may appear as very dim yellows, and all
+অ্যাস্কি বা ASCII ( ), এর পূর্ণরূপ হল American Standard Code for Information Interchange। ইন্টারনেট অ্যাসাইন্ড নাম্বারস অথোরিটি (আইএএনএ) ক্যারেক্টার এনকোডিং-এর জন্য US-ASCII নামটি পছন্দ করে।কম্পিউটার ও বিভিন্ন ধরনের টেলিযোগাযোগের যন্ত্র সহ অন্যান যেসব যন্ত্রে বর্ণভিত্তিক (Text Based) ইন্টারফেস দরকার হয় তাতে ব্যবহারের জন্য ইংরেজি ভাষার উপর ভিত্তি করে তৈরি করা একধরনের ক্যারেক্টার এনকোডিং এই অ্যাস্কি। ইংরেজি ছাড়াও অন্যান ভাষার সুবিধা দিতে পারে যেসব আধুনিক | Originally based on the English alphabet, ASCII encodes 128 specified characters into seven-bit integers as shown by the ASCII chart on the right. The characters encoded are numbers 0 to 9, lowercase letters a to z, uppercase letters A to Z, basic punctuation symbols, control codes that originated with Teletype machines, and a space. For example, lowercase j would become binary 1101010 and decimal 106. ASCII includes definitions for 128 characters: 33 are non-printing control characters (many now obsolete) that affect how text and space are processed and 95 printable characters, including the space (which is considered an invisible graphic:223).
 
-### test_query935 · negative_test_query935_00006 · PARTIAL
+### test_query526 · negative_test_query526_00001 · PARTIAL
 
-Windows 196624 / 400375 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2023 passage 13
+Windows 191695 / 483677 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 2857 passage 1
 
-Cone absence or dysfunction produces color deficiency
+Same 128 characters, 95 printable and 33 controls
 
 Evaluation | Training
 ---|---
-কোন্ তিন ধরনের। আর এই তিন ধরনের কোন্ লাল (R), সবুজ (G) ও নীল (B) -এই তিনটি মৌলিক রং শনাক্ত করতে পারে। চোখের রেটিনায় এই তিন প্রকারের কোন্-এর যেকোন একটি, দুটি বা সবগুলির অনুপস্থিতি অথবা ত্রুটিই হলো বর্ণান্ধতার মূল কারণ। কোনো ব্যক্তির সবগুলো কোন্ই যদি ত্রুটিযুক্ত হয়, তাহলে তিনি সব রংকেই ধূসর দেখবেন। বর্ণান্ধতা এমনই মারাত্মক হয় যে, কোনো ব্যক্তি লাল রঙের রক্ত দেখলেও তা যে রক্ত, তা শনাক্ত করতে পারে না। | our subjective color experience. Specifically, it explains why we cannot perceive a &quot;reddish green&quot; or &quot;yellowish blue&quot;, and it predicts the color wheel: it is the collection of colors for which at least one of the two color channels measures a value at one of its extremes. The exact nature of color perception beyond the processing already described, and indeed the status of color as a feature of the perceived world or rather as a feature of our perception of the world – a type of qualia – is a matter of complex and continuing philosophical dispute. Nonstandard color perception Color deficiency If one or more types of a person&#x27;s color-sensing cones are missing or less responsive than normal to incoming light, that person can distinguish fewer colors and is said to be color deficient or color blind (though this latter term can be misleading; almost all color deficient individuals can distinguish at least some colors). Some kinds of color deficiency are caused by anomalies in the number or nature of cones in the retina. Others (like central or cortical achromatopsia) are
+অ্যাস্কি নিয়ে প্রথম কাজ শুরু হয় ১৯৬০ সালে, ১৯৬৩ সালে প্রথম সংষ্করণ প্রকাশিত হয়। ১৯৬৭ তে বড়সড় ধরনের পরিমার্জন করা হয়। সর্বশেষ সংষ্করণ প্রকাশিত হয়েছে ১৯৮৬ সালে। সর্বশেষ প্রকাশিত সংষ্করণ অনুযায়ী অ্যাস্কি কোডের ধারণক্ষমতা ১২৮ টি বর্ণ, তার মধ্যে ৯৫টি ছাপারযোগ্য বর্ণ এবং ৩৩টি নিয়ন্ত্রণ সংকেত (control characters) হিসেবে ব্যবহৃত হয়। | Originally based on the English alphabet, ASCII encodes 128 specified characters into seven - bit integers as shown by the ASCII chart above. Ninety - five of the encoded characters are printable: these include the digits 0 to 9, lowercase letters a to z, uppercase letters A to Z, and punctuation symbols. In addition, the original ASCII specification included 33 non-printing control codes which originated with Teletype machines; most of these are now obsolete.
 
-### test_query936 · negative_test_query936_00000 · PARTIAL
+### test_query526 · negative_test_query526_00002 · PARTIAL
 
-Windows 196626 / 840946 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhtrain2.jsonl` line 2288 passage 1
+Windows 191696 / 392061 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 1064 passage 2
 
-Lithuanian Christmas Eve yeast pastries soaked in poppy milk
+ASCII maps 128 characters to seven-bit integers
 
 Evaluation | Training
 ---|---
-পোল্যান্ড, লিথুয়ানিয়া এবং পূর্ব স্লোভাকিয়ায় কুচিয়োসের (বড়দিনের উৎসব) রাতের খাবার উপলক্ষে পোস্তদানা দিয়ে একটি ঐতিহ্যবাহী ফলাহার তৈরি করা হয়ে থাকে। পোস্তদানা গুঁড়ো করে পানি অথবা দুধের সাথে মেশানো হয়; গোল ইস্টের বিস্কুট (লিথুয়ানীয় ভাষায় কুচিউকাই; স্লোভাক ভাষায় অপিকান্স বা বোবাল্কি) পোস্তদানার ‘দুধে’ (পোস্তদানার দুধ) ভিজিয়ে রাখা হয় এবং ঠাণ্ডা অবস্থায় পরিবেশন করা হয়। | Kūčiukai (also šližikai, prėskutė) is a traditional Lithuanian dish served on Kūčios, the traditional Christmas Eve dinner in Lithuania. They are small, slightly sweet pastries made from leavened dough and poppy seeds. There are variations in sweetness, and though usually served soaked in poppy seed milk, they are also eaten without it. Initially they were made as small loafs of bread served for the spirits - &quot;vėlės&quot;.
+অন্যান্য সকল বর্ণ প্রকাশকারী কম্পিউটার কোডের মত অ্যাস্কি কোডেও নির্দিষ্ট কিছু বিট প্যাটার্নের মাধ্যমে একটি করে বর্ণ প্রকাশ করা হয়। অ্যাস্কি কোডে প্রতিটি বর্ণ ৭ বিট দীর্ঘ, কাজেই সর্বমোট ১২৮টি বর্ণ প্রকাশ করা সম্ভব। কম্পিউটারে (বা অন্যকোন যন্ত্রে) একএকটি বর্ণ সংরক্ষণ করা হয় ০ থেকে ১২৭(দশমিক) পর্যন্ত সংখ্যা হিসেবে । মানুষের লৈখিক ভাষার একটি বর্নকে প্রকাশ করার জন্য যেই অক্ষর গুলো ব্যবহৃত হয় তার একটি চিত্রও | Originally based on the English alphabet, ASCII encodes 128 specified characters into seven-bit integers as shown by the ASCII chart on the right. The characters encoded are numbers 0 to 9, lowercase letters a to z, uppercase letters A to Z, basic punctuation symbols, control codes that originated with Teletype machines, and a space. For example, lowercase j would become binary 1101010 and decimal 106. ASCII includes definitions for 128 characters: 33 are non-printing control characters (many now obsolete) that affect how text and space are processed and 95 printable characters, including the space (which is considered an invisible graphic:223).
 
-### test_query936 · negative_test_query936_00001 · SAME
+### test_query526 · negative_test_query526_00002 · PARTIAL
 
-Windows 196627 / 586864 · Qwen rank 1 · Bison SAME · `benchmark_chains/ctx_train3.jsonl` line 15985 passage 12
+Windows 191696 / 483677 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 2857 passage 1
 
-Christmas poppy strudel and Mohnkuchen in Central Europe
+ASCII represents characters with seven-bit integers
 
 Evaluation | Training
 ---|---
-মধ্য ইউরোপে পোস্তদানার স্ট্রুডেল খুবই জনপ্রিয়, বিশেষত বড়দিনের সময়। জারমানি, পোল্যান্ড এবং সাবেক অস্ট্র-হাঙ্গেরিয়ান অঞ্চলের দেশগুলোতে পোস্তদানার পেস্ট্রিকে মউইনকাচম বলা হয় এবং বড়দিনের সময় প্রচুর খাওয়া হয়। | lting poppy seed &#x27;milk&#x27; (poppy milk) and served cold. In Central Europe, poppy strudel is very popular, especially during Christmas. In Germany, Poland and countries belonging to the former Austro-Hungarian Empire, poppy seed pastries called Mohnkuchen are often eaten around Christmas time. Jewish cuisine In Eastern European Jewish cuisine, pastries filled with black pop
+অন্যান্য সকল বর্ণ প্রকাশকারী কম্পিউটার কোডের মত অ্যাস্কি কোডেও নির্দিষ্ট কিছু বিট প্যাটার্নের মাধ্যমে একটি করে বর্ণ প্রকাশ করা হয়। অ্যাস্কি কোডে প্রতিটি বর্ণ ৭ বিট দীর্ঘ, কাজেই সর্বমোট ১২৮টি বর্ণ প্রকাশ করা সম্ভব। কম্পিউটারে (বা অন্যকোন যন্ত্রে) একএকটি বর্ণ সংরক্ষণ করা হয় ০ থেকে ১২৭(দশমিক) পর্যন্ত সংখ্যা হিসেবে । মানুষের লৈখিক ভাষার একটি বর্নকে প্রকাশ করার জন্য যেই অক্ষর গুলো ব্যবহৃত হয় তার একটি চিত্রও | Originally based on the English alphabet, ASCII encodes 128 specified characters into seven - bit integers as shown by the ASCII chart above. Ninety - five of the encoded characters are printable: these include the digits 0 to 9, lowercase letters a to z, uppercase letters A to Z, and punctuation symbols. In addition, the original ASCII specification included 33 non-printing control codes which originated with Teletype machines; most of these are now obsolete.
 
-### test_query936 · negative_test_query936_00001 · DIFFERENT
+### test_query526 · negative_test_query526_00002 · PARTIAL
 
-Windows 196627 / 1607647 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22865 passage 0
+Windows 191696 / 1178793 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 9245 passage 2
 
-Milk-cream strudel differs from poppy pastry
+ASCII assigns distinct numerical codes through 127
 
 Evaluation | Training
 ---|---
-মধ্য ইউরোপে পোস্তদানার স্ট্রুডেল খুবই জনপ্রিয়, বিশেষত বড়দিনের সময়। জারমানি, পোল্যান্ড এবং সাবেক অস্ট্র-হাঙ্গেরিয়ান অঞ্চলের দেশগুলোতে পোস্তদানার পেস্ট্রিকে মউইনকাচম বলা হয় এবং বড়দিনের সময় প্রচুর খাওয়া হয়। | The milk-cream strudel (; ) is a traditional Viennese strudel and a popular pastry in Austria and many countries in Europe that once belonged to the Austro-Hungarian Empire (1867–1918). It is an oven-baked pastry dough stuffed with a filling made from diced, milk-soaked bread rolls, egg yolk, powdered sugar, butter, quark, vanilla, lemon zest, raisins and cream and is served in the pan with hot vanilla sauce.
+অন্যান্য সকল বর্ণ প্রকাশকারী কম্পিউটার কোডের মত অ্যাস্কি কোডেও নির্দিষ্ট কিছু বিট প্যাটার্নের মাধ্যমে একটি করে বর্ণ প্রকাশ করা হয়। অ্যাস্কি কোডে প্রতিটি বর্ণ ৭ বিট দীর্ঘ, কাজেই সর্বমোট ১২৮টি বর্ণ প্রকাশ করা সম্ভব। কম্পিউটারে (বা অন্যকোন যন্ত্রে) একএকটি বর্ণ সংরক্ষণ করা হয় ০ থেকে ১২৭(দশমিক) পর্যন্ত সংখ্যা হিসেবে । মানুষের লৈখিক ভাষার একটি বর্নকে প্রকাশ করার জন্য যেই অক্ষর গুলো ব্যবহৃত হয় তার একটি চিত্রও | 好遇上0x1b, 打印机就打印反白的字，或者极端就用彩色显示字母。他们看到如此很好，于是就把那个0x20之下的字节状态称为”控制码”。 他俩又把拥有的空格、标点符号、数字、大小写字母分别用连续的字节状态表示，一直编到了第127号，那样总括机就足以用分歧字节来囤积芬兰语的文字了。我们看来如此，都觉得很好，于是大家都把那一个方案叫做 ANSI 的”Ascii”编码（American Standard Code for Information Interchange，弥利坚消息互换标准代码）。当时世界上保有的计算机都用同一的ASCII方案来保存英文文字。
 
-### test_query936 · negative_test_query936_00002 · PARTIAL
+### test_query526 · negative_test_query526_00003 · PARTIAL
 
-Windows 196629 / 586861 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15985 passage 11
+Windows 191698 / 392061 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 1064 passage 2
 
-Poppy hamantashen at Purim, US Jewish bakeries
+ASCII divides codes into 33 controls and 95 printable
 
 Evaluation | Training
 ---|---
-র পুরটি অন্যান্য ফল এবং বাদাম দিয়ে প্রতিস্থাপিত হওয়ার আগে পর্যন্ত পুরিমের অ্যাাশকেনাজি ইহুদীদের মূল ঐতিহ্যবাহী খাবার ছিল পোস্তদানার তৈরি হামানটেশেন। পোস্তদানার পেস্ট্রি যুক্তরাষ্ট্রের ইহুদীদের বেকারি এবং খাবারের দোকানে পাওয়া যায়। | Germany, Poland and countries belonging to the former Austro-Hungarian Empire, poppy seed pastries called Mohnkuchen are often eaten around Christmas time. Jewish cuisine In Eastern European Jewish cuisine, pastries filled with black poppy seeds in a sugary paste are traditional during Purim, which occurs exactly one month before Passover and approximately a month before Easter. Traditional pastries include poppy seed kalács and hamantashen, both sometimes known as beigli (also spelled bejgli). Poppy seed hamantashen were the main traditional food eaten by Ashkenazi Jews at Purim until the filling was replaced by other fruit and nut fillings. Poppy seed pastries are common in Jewish bakeries and delicatessens throughout the United States. Indian cuisine In Indian cuisine white poppy seeds are added for thickness, texture and also give added flavor to the recipe. Commonly used in the preparation of korma, ground poppy seed, along with coconut and other spices, are combined as the masala to be added at the end of the cooking step. It is quite hard to grind them when raw, so
+দেখানর সময় ০ থেকে ১২৭ পর্যন্ত সংখ্যাগুলোর সাথে সম্পৃক্ত গ্লিফটিকে দেখান হয়। অ্যাস্কি কোডে ০ থেকে ৩১ পর্যন্ত এবং ১২৭- এই সংখ্যাগুলো ব্যবহৃত হয় নিয়ন্ত্রণ সংকেত হিসেবে। অবশিষ্ট ৩২ থেকে ১২৬ পর্যন্ত সংখ্যাগুলো ব্যবহৃত হয় ছাপারযোগ্য বর্ণ সমূহের জন্য। | Originally based on the English alphabet, ASCII encodes 128 specified characters into seven-bit integers as shown by the ASCII chart on the right. The characters encoded are numbers 0 to 9, lowercase letters a to z, uppercase letters A to Z, basic punctuation symbols, control codes that originated with Teletype machines, and a space. For example, lowercase j would become binary 1101010 and decimal 106. ASCII includes definitions for 128 characters: 33 are non-printing control characters (many now obsolete) that affect how text and space are processed and 95 printable characters, including the space (which is considered an invisible graphic:223).
 
-### test_query937 · negative_test_query937_00000 · PARTIAL
+### test_query526 · negative_test_query526_00004 · PARTIAL
 
-Windows 196638 / 1379430 · Qwen rank 1 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 28780 passage 13
+Windows 191699 / 483677 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 2857 passage 1
 
-Neurons are basic nervous system cells transmitting electrical signals
+ASCII includes 33 nonprinting control codes
 
 Evaluation | Training
 ---|---
-নিউরোন ( স্নায়ু কোষ নামেও পরিচিত) স্নায়ুতন্ত্রের একটি উত্তেজনক্ষম কোষ যা তড়িৎরাসায়নিক সংকেত দ্বারা তথ্য প্রক্রিয়াকরণ এবং প্রেরণ করে। নিউরোন মস্তিষ্ক, মেরুদন্ডী সুষুম্না, অমেরুদণ্ডী উদরসম্বন্ধীয় স্নায়ুসূত্র এবং প্রান্তস্থ স্নায়ুতন্ত্রের মূল উপাদান। নিউরোন বিশেষ ধরনের কাজে সক্ষম; সংজ্ঞাবহ নিউরোন সংজ্ঞাবহ অঙ্গে স্পর্শ, শব্দ, আলো এবং অনেক অন্যান্য উদ্দীপনায় সাড়া দেয় এবং তারপর সুষুম্নাকান্ড এবং | ão – chamada de impulso nervoso – por toda a sua extensão em grande velocidade e em um curto espaço de tempo. Esse fenômeno deve-se à propriedade de condutibilidade. Para compreendermos melhor as funções de coordenação e regulação exercidas pelo sistema nervoso, precisamos primeiro conhecer a estrutura básica de um neurônio e como a mensagem nervosa é transmitida. Os neurônios são considerados a unidade básica do sistema nervoso. Estas são as verdadeiras células condutoras do tecido nervoso, as responsáveis pela recepção e pela transmissão dos impulsos nervosos sob a forma de sinais eléctricos. Estas células não têm a capacidade de se regenerar. Os neurônios são compostos pelo corpo celular ou pericário, dendritos e axônios. - Pericário ou corpo celular: é nesta estrutura que se dá a sintese proteica, sendo também nesta aqui que ocorre a convergencia das correntes eléctricas geradas na árvore dendrítica. Cada corpo celular neuronal contém apenas um núcleo que se encontra no centro da célula. É também nesta estrutura que estão alojadas
+অ্যাস্কিতে ০ থেকে ৩১ সংখ্যাগুলো এবং ১২৭ কে ব্যবহার করা হয় নিয়ন্ত্রণ সংকেত হিসেবে। এদের জন্য কোন ছাপারযোগ্য বর্ণ নেই। ছাপার যোগ্য বর্ণগুলোকে ঠিকমত সাজিয়ে প্রকাশ করা ও অন্যান আনুষঙ্গিক কাজের জন্য যেমন, backspace ইত্যাদি প্রকাশ করতে এসব সংকেত ব্যবহৃত হয়। | Originally based on the English alphabet, ASCII encodes 128 specified characters into seven - bit integers as shown by the ASCII chart above. Ninety - five of the encoded characters are printable: these include the digits 0 to 9, lowercase letters a to z, uppercase letters A to Z, and punctuation symbols. In addition, the original ASCII specification included 33 non-printing control codes which originated with Teletype machines; most of these are now obsolete.
 
-### test_query937 · negative_test_query937_00000 · PARTIAL
+### test_query526 · negative_test_query526_00004 · PARTIAL
 
-Windows 196639 / 1041717 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 7331 passage 2
+Windows 191699 / 392061 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 1064 passage 2
 
-Sensory input reaches spinal cord, interneurons link motor neurons
+ASCII control codes are nonprinting and affect text layout
 
 Evaluation | Training
 ---|---
-বং অনেক অন্যান্য উদ্দীপনায় সাড়া দেয় এবং তারপর সুষুম্নাকান্ড এবং মস্তিষ্কে সংকেত পাঠায়। মোটর নিউরোন মস্তিষ্কের এবং সুষুম্নাকান্ড থেকে সংকেত গ্রহণ করে এবং পেশী সংকোচন করে ও গ্রন্থি প্রভাবিত করে। ইন্টারনিউরোন মস্তিষ্ক এবং সুষুম্নাকান্ডের মধ্যে নিউরনের সঙ্গে নিউরনের সংযোগ ঘটায়। নিউরোন উদ্দীপনায় সাড়া দেয় এবং উদ্দীপনার উপস্থিতি কেন্দ্রীয় স্নায়ুতন্ত্রে প্রেরণ করে, যাতে এই তথ্য প্রক্রিয়াকরণ হয় এবং | ui contrôlent la contraction des muscles. Leur corps cellulaire se trouve dans la substance grise. • d’autres motoneurones qui parviennent aux muscles antagonistes et dont la contraction est inhibée pendant le réflexe myotatique. • des interneurones inhibiteurs dans la substance grise qui assurent les connexions entre les neurones afférents et les motoneurones des muscles antagonistes. Leur rôle est d’empêcher toute contraction de ces derniers. L’ensemble constitue l’arc réflexe. b. Étude d’un exemple : le réflexe myotatique rotulien A - Le fuseau neuromusculaire détecte un étirement involontaire du muscle. B - Un message nerveux sensoriel est élaboré et parcourt la fibre nerveuse sensorielle jusqu’à la substance grise de la moelle épinière. La moelle épinière fait office de centre nerveux où est traitée l’information. Deux neurones y sont stimulés (+ sur le schéma) : C - Un motoneurone innervant le muscle extenseur. Un message nerveux parcourt la fibre nerveuse et induit une contraction musculaire de l’extenseur : la jambe se lève (D).
+অ্যাস্কিতে ০ থেকে ৩১ সংখ্যাগুলো এবং ১২৭ কে ব্যবহার করা হয় নিয়ন্ত্রণ সংকেত হিসেবে। এদের জন্য কোন ছাপারযোগ্য বর্ণ নেই। ছাপার যোগ্য বর্ণগুলোকে ঠিকমত সাজিয়ে প্রকাশ করা ও অন্যান আনুষঙ্গিক কাজের জন্য যেমন, backspace ইত্যাদি প্রকাশ করতে এসব সংকেত ব্যবহৃত হয়। | Originally based on the English alphabet, ASCII encodes 128 specified characters into seven-bit integers as shown by the ASCII chart on the right. The characters encoded are numbers 0 to 9, lowercase letters a to z, uppercase letters A to Z, basic punctuation symbols, control codes that originated with Teletype machines, and a space. For example, lowercase j would become binary 1101010 and decimal 106. ASCII includes definitions for 128 characters: 33 are non-printing control characters (many now obsolete) that affect how text and space are processed and 95 printable characters, including the space (which is considered an invisible graphic:223).
 
-### test_query937 · negative_test_query937_00000 · PARTIAL
+### test_query526 · negative_test_query526_00004 · PARTIAL
 
-Windows 196638 / 1379429 · Qwen rank 2 · Bison PARTIAL · `rerank_set/ctx_rrfull.jsonl` line 28780 passage 13
+Windows 191699 / 1617560 · Qwen rank 4 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 24591 passage 1
 
-Excitable neurons respond to stimuli and transmit nerve impulses
+ASCII controls direct text operations such as cursor positioning
 
 Evaluation | Training
 ---|---
-নিউরোন ( স্নায়ু কোষ নামেও পরিচিত) স্নায়ুতন্ত্রের একটি উত্তেজনক্ষম কোষ যা তড়িৎরাসায়নিক সংকেত দ্বারা তথ্য প্রক্রিয়াকরণ এবং প্রেরণ করে। নিউরোন মস্তিষ্ক, মেরুদন্ডী সুষুম্না, অমেরুদণ্ডী উদরসম্বন্ধীয় স্নায়ুসূত্র এবং প্রান্তস্থ স্নায়ুতন্ত্রের মূল উপাদান। নিউরোন বিশেষ ধরনের কাজে সক্ষম; সংজ্ঞাবহ নিউরোন সংজ্ঞাবহ অঙ্গে স্পর্শ, শব্দ, আলো এবং অনেক অন্যান্য উদ্দীপনায় সাড়া দেয় এবং তারপর সুষুম্নাকান্ড এবং | Os neurônios são as células responsáveis pela recepção e transmissão dos estímulos do meio (interno e externo), possibilitando ao organismo a execução de respostas adequadas para a manutenção da homeostase. Para exercerem tais funções, contam com duas propriedades fundamentais: a excitabilidade e a condutibilidade. Excitabilidade é a capacidade que permite a uma célula responder a estímulos, sejam eles internos ou externos. Portanto, excitabilidade não é uma resposta, mas a propriedade que torna a célula apta a responder. Essa propriedade é inerente aos vários tipos celulares do organismo. No entanto, as respostas emitidas pelos tipos celulares distintos também diferem umas das outras. A resposta emitida pelos neurônios assemelha-se a uma corrente elétrica transmitida ao longo de um fio condutor: uma vez excitados pelos estímulos, os neurônios transmitem essa onda de excitação – chamada de impulso nervoso – por toda a sua extensão em grande velocidade e em um curto espaço de tempo. Esse fenômeno deve-se à propriedade de condutibilidade. Para
+অ্যাস্কিতে ০ থেকে ৩১ সংখ্যাগুলো এবং ১২৭ কে ব্যবহার করা হয় নিয়ন্ত্রণ সংকেত হিসেবে। এদের জন্য কোন ছাপারযোগ্য বর্ণ নেই। ছাপার যোগ্য বর্ণগুলোকে ঠিকমত সাজিয়ে প্রকাশ করা ও অন্যান আনুষঙ্গিক কাজের জন্য যেমন, backspace ইত্যাদি প্রকাশ করতে এসব সংকেত ব্যবহৃত হয়। | The C0 and C1 control code or control character sets define control codes for use in text by computer systems that use ASCII and derivatives of ASCII. The codes represent additional information about the text, such as the position of a cursor, an instruction to start a new line, or a message that the text has been received.
 
-### test_query937 · negative_test_query937_00000 · PARTIAL
+### test_query526 · negative_test_query526_00004 · PARTIAL
 
-Windows 196638 / 1153449 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 6450 passage 0
+Windows 191699 / 1178793 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 9245 passage 2
 
-Neurons receive and transmit signals in central and peripheral systems
+Codes below hexadecimal 20 designated as control codes
 
 Evaluation | Training
 ---|---
-নিউরোন ( স্নায়ু কোষ নামেও পরিচিত) স্নায়ুতন্ত্রের একটি উত্তেজনক্ষম কোষ যা তড়িৎরাসায়নিক সংকেত দ্বারা তথ্য প্রক্রিয়াকরণ এবং প্রেরণ করে। নিউরোন মস্তিষ্ক, মেরুদন্ডী সুষুম্না, অমেরুদণ্ডী উদরসম্বন্ধীয় স্নায়ুসূত্র এবং প্রান্তস্থ স্নায়ুতন্ত্রের মূল উপাদান। নিউরোন বিশেষ ধরনের কাজে সক্ষম; সংজ্ঞাবহ নিউরোন সংজ্ঞাবহ অঙ্গে স্পর্শ, শব্দ, আলো এবং অনেক অন্যান্য উদ্দীপনায় সাড়া দেয় এবং তারপর সুষুম্নাকান্ড এবং | La función del sistema nervioso es coordinar y controlar todas las actividades del cuerpo, conscientes e inconscientes. Recibe, analiza para enseguida emitir una respuesta al estímulo inicial que la provocó. El sistema nervioso está formado por el sistema nervioso central (SNC) y el sistema nervioso periférico (SNP). Ambos se encuentran conectados y trabajan coordinadamente. Que son las Neuronas El sistema nervioso está formado por células nerviosas que reciben el nombre de “neuronas”. Nuestro cuerpo está formado por una red de células nerviosas, encargadas de recibir, conducir y transmitir señales por medio de corrientes eléctricas muy débiles y rápidas, conocidas como impulsos nerviosos. Partes de las Neuronas: - Soma o cuerpo - Dendritas - Axón ¿Qué es la sinapsis? Es la comunicación entre dos neuronas, sin llegar a tocarse, pero acercándose los suficiente para transmitir el impulso nervioso. Organización del sistema nervioso Se encuentra organizado de la siguiente manera - Sistema Nervioso Central (SNC): Está formado por el encéfalo y la médula espinal.
+অ্যাস্কিতে ০ থেকে ৩১ সংখ্যাগুলো এবং ১২৭ কে ব্যবহার করা হয় নিয়ন্ত্রণ সংকেত হিসেবে। এদের জন্য কোন ছাপারযোগ্য বর্ণ নেই। ছাপার যোগ্য বর্ণগুলোকে ঠিকমত সাজিয়ে প্রকাশ করা ও অন্যান আনুষঙ্গিক কাজের জন্য যেমন, backspace ইত্যাদি প্রকাশ করতে এসব সংকেত ব্যবহৃত হয়। | 好遇上0x1b, 打印机就打印反白的字，或者极端就用彩色显示字母。他们看到如此很好，于是就把那个0x20之下的字节状态称为”控制码”。 他俩又把拥有的空格、标点符号、数字、大小写字母分别用连续的字节状态表示，一直编到了第127号，那样总括机就足以用分歧字节来囤积芬兰语的文字了。我们看来如此，都觉得很好，于是大家都把那一个方案叫做 ANSI 的”Ascii”编码（American Standard Code for Information Interchange，弥利坚消息互换标准代码）。当时世界上保有的计算机都用同一的ASCII方案来保存英文文字。
 
-### test_query937 · negative_test_query937_00002 · PARTIAL
+### test_query526 · negative_test_query526_00005 · PARTIAL
 
-Windows 196643 / 1607917 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 22911 passage 1
+Windows 191700 / 483677 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 2857 passage 1
 
-Cognitive science studies techniques for identifying and solving problems
+ASCII printable letters, digits and punctuation match
 
 Evaluation | Training
 ---|---
-জ্ঞানীয় মনোবৈজ্ঞানিকরা মানসভৌতিক এবং পরীক্ষামূলক পন্থা সমস্যা বুঝতে, নির্ণয় করতে, সমাধান করতে ব্যবহার করেন, উদ্দীপক এবং প্রতিক্রিয়ার মধ্যে মধ্যস্থতা রক্ষাকারী মানসিক প্রক্রিয়া ব্যাপারে নিজেদেরকে অবগত করে। তারা যুক্তি মনোবিজ্ঞান সহ চিন্তার বিভিন্ন দিক এবং কীভাবে মানুষ সিদ্ধান্ত ও চয়ন, সমস্যার সমাধান, সেইসাথে সৃজনশীল আবিষ্কারে এবং কল্পনাপ্রবণ চিন্তায় রত হয় তা অধ্যয়ন করেন। জ্ঞানীয় তত্ত্ব বিবাদ করে | There are many specialized problem-solving techniques and methods in fields such as engineering, business, medicine, mathematics, computer science, philosophy, and social organization. The mental techniques to identify, analyze, and solve problems are studied in psychology and cognitive sciences. Also widely researched are the mental obstacles that prevent people from finding solutions; problem-solving impediments include confirmation bias, mental set, and functional fixedness.
+ছাপারযোগ্য অ্যাস্কি বর্ণসমূহের মধ্যে রয়েছে ইংরেজি বর্ণমালার ছোট হাতের ও বড় হাতের বর্ণসমূহ, ০ থেকে ৯ পর্যন্ত অঙ্ক, বিরাম চিহ্ন, ফাঁকা স্থান (space) ইত্যাদি। | Originally based on the English alphabet, ASCII encodes 128 specified characters into seven - bit integers as shown by the ASCII chart above. Ninety - five of the encoded characters are printable: these include the digits 0 to 9, lowercase letters a to z, uppercase letters A to Z, and punctuation symbols. In addition, the original ASCII specification included 33 non-printing control codes which originated with Teletype machines; most of these are now obsolete.
 
-### test_query937 · negative_test_query937_00004 · PARTIAL
+### test_query526 · negative_test_query526_00006 · PARTIAL
 
-Windows 196650 / 842845 · Qwen rank 1 · Bison SAME · `final_mix/train/ctx_mhtrain2.jsonl` line 4145 passage 0
+Windows 191701 / 817876 · Qwen rank 1 · Bison SAME · `final_mix/train/ctx_mhret.jsonl` line 2612 passage 10
 
-Freud&#x27;s three interacting structures describe mental life
+Binary digit prefix simplifies BCD-to-ASCII conversion
 
 Evaluation | Training
 ---|---
-&quot;ইড&quot;, &quot;ইগো&quot; এবং &quot;সুপারইগো&quot; &quot;আধ্যাত্মিক যন্ত্রপাতি&quot;-র তিনটি অংশ যা সিগমুন্ড ফ্রয়েডের আত্মার সংগঠনী নকশাতে সংজ্ঞায়িত আছে; এটি তিন তাত্ত্বিক নির্মাণ যার কার্যকলাপ এবং মিথষ্ক্রিয়ার দ্বারা মানসিক জীবন বর্ণনা করা হয়েছে। এই নকশা অনুযায়ী, অসমন্বিত সহজাত প্রবণতা হল &quot;ইড&quot;; আত্মার সংগঠিত বাস্তবসম্মত অংশ হল &quot;ইগো&quot; এবং সমালোচনামূলক ও নৈতিক বৃত্তি হল &quot;সুপারইগো&quot;। | Id, ego, and super-ego are the three parts of the psychic apparatus defined in Sigmund Freud&#x27;s structural model of the psyche. The three parts are the theoretical constructs in terms of whose activity and interaction our mental life is described.
+০ থেকে ৯ পর্যন্ত অঙ্কগুলোকে চার বিটের বাইনারিতে রূপান্তর করে তার সামনে ০০১১ জোড়া দিয়ে দিলে তাদের অ্যাস্কি প্রতীক পাওয়া যায়। এর ফলে BCD থেকে অ্যাস্কিতে রূপান্তর করা সহজ হয়েছে। | ition 41hex to match the draft of the corresponding British standard.:238 § 18 The digits 0–9 were arranged so they correspond to values in binary prefixed with 011, making conversion with binary-coded decimal straightforward.
 
-### test_query937 · negative_test_query937_00004 · PARTIAL
+### test_query528 · negative_test_query528_00000 · PARTIAL
 
-Windows 196650 / 842848 · Qwen rank 2 · Bison SAME · `final_mix/train/ctx_mhtrain2.jsonl` line 4145 passage 6
+Windows 191712 / 692260 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 414 passage 8
 
-Freud&#x27;s psychic apparatus comprises id, ego and superego
+Tafsir is explanation or commentary on Qur&#x27;an
 
 Evaluation | Training
 ---|---
-&quot;ইড&quot;, &quot;ইগো&quot; এবং &quot;সুপারইগো&quot; &quot;আধ্যাত্মিক যন্ত্রপাতি&quot;-র তিনটি অংশ যা সিগমুন্ড ফ্রয়েডের আত্মার সংগঠনী নকশাতে সংজ্ঞায়িত আছে; এটি তিন তাত্ত্বিক নির্মাণ যার কার্যকলাপ এবং মিথষ্ক্রিয়ার দ্বারা মানসিক জীবন বর্ণনা করা হয়েছে। এই নকশা অনুযায়ী, অসমন্বিত সহজাত প্রবণতা হল &quot;ইড&quot;; আত্মার সংগঠিত বাস্তবসম্মত অংশ হল &quot;ইগো&quot; এবং সমালোচনামূলক ও নৈতিক বৃত্তি হল &quot;সুপারইগো&quot;। | The id, ego and super-ego are three distinct, yet interacting agents in the psychic apparatus defined in Sigmund Freud&#x27;s structural model of the psyche.
+তাফসীর () হল একটি আরবী শব্দ, যা সাধারণত কুরআনের ব্যাখ্যাকে নির্দেশ করে। যিনি তাফসীর করেন বা তাফসীর গ্রন্থ রচনা করেন তিনি “মুফাসসির” হিসাবে পরিচিত। | The following is a list of tafsir works. &quot; Tafsir&quot; is a body of commentary and explication, aimed at explaining the meanings of the Qur&#x27;an, the central religious text of Islam. Tafsir works can broadly be categorized by its affiliated Islamic schools and branches and the era it was published, classic or modern. Modern tafsirs listed here are the work of later than the 20th century.
 
-### test_query937 · negative_test_query937_00004 · PARTIAL
+### test_query529 · negative_test_query529_00003 · PARTIAL
 
-Windows 196650 / 1186254 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 10121 passage 15
+Windows 191725 / 586224 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15943 passage 6
 
-Freud&#x27;s unconscious framework, id, ego and superego
+Erosion of rock produces waterfall ledges
 
 Evaluation | Training
 ---|---
-&quot;ইড&quot;, &quot;ইগো&quot; এবং &quot;সুপারইগো&quot; &quot;আধ্যাত্মিক যন্ত্রপাতি&quot;-র তিনটি অংশ যা সিগমুন্ড ফ্রয়েডের আত্মার সংগঠনী নকশাতে সংজ্ঞায়িত আছে; এটি তিন তাত্ত্বিক নির্মাণ যার কার্যকলাপ এবং মিথষ্ক্রিয়ার দ্বারা মানসিক জীবন বর্ণনা করা হয়েছে। এই নকশা অনুযায়ী, অসমন্বিত সহজাত প্রবণতা হল &quot;ইড&quot;; আত্মার সংগঠিত বাস্তবসম্মত অংশ হল &quot;ইগো&quot; এবং সমালোচনামূলক ও নৈতিক বৃত্তি হল &quot;সুপারইগো&quot;। | l estrés, otras para como lo afrontamos y otras tantas para conocer la naturaleza de las vulnerabilidades humanas. A continuación describiremos cada una de ellas, mencionando su representante y las características que la definen y distinguen de otras tantas. ·PERSPECTIVA PSICODINÁMICA Una de las principales perspectivas teóricas para el estudio de la conducta anormal es la perspectiva Psicodinámica cuyo representante es Sigmund Freud, ésta perspectiva, enfatiza en los determinantes inconscientes (procesos psíquicos)de la conducta. Las ideas de Sigmund Freud respecto a los trastornos psicológicos y conflictos sobre el inconsciente forman parte de esta perspectiva. La principal característica o aportación para la descripción de la conducta es el aparato psíquico el cual sirve para describir el proceso de interacción entre las estructuras de la personalidad que yacen por debajo de la superficie de la conducta observable estas estructuras son: el ello, el yo y el superyó. La perspectiva psicodinámica se basa en la idea de que los pensamientos y las emociones son causas
+জলপ্রপাতগুলি সাধারণত এমন অঞ্চলে তৈরি হয় যেখানে নদী বা স্রোতের গ্রেডিয়েন্ট বা উচ্চতায় হঠাৎ পরিবর্তন হয়। গঠন প্রক্রিয়ায় সাধারণত ক্ষয় হয়, যা তখন ঘটে যখন প্রবাহিত জলের শক্তি ধীরে ধীরে নদীর তলদেশ তৈরি করা পাথর এবং পলিকে দূরে সরিয়ে দেয়। সময়ের সাথে সাথে, এই ক্ষয়টি একটি খাড়া ড্রপ বা লেজের সৃষ্টির দিকে নিয়ে যায়, যার ফলে জলপ্রপাতের সৃষ্টি হয়। | retreat for a waterfall can be as high as one and half meters per year. Often, the rock stratum just below the more resistant shelf will be of a softer type, meaning that undercutting due to splashback will occur here to form a shallow cave-like formation known as a rock shelter under and behind the waterfall. Eventually, the outcropping, more resistant cap rock will collapse under pressure to add blocks of rock to the base of the waterfall. These blocks of rock are then broken down into smaller boulders by attrition as they collide with each other, and they also erode the base of the waterfall by abrasion, creating a deep plunge pool or gorge. Streams become wider and shallower just above waterfalls due to flowing over the rock shelf, and there is usually a deep area just below the waterfall because of the kinetic energy of the water hitting the bottom. Waterfalls normally form in a rocky area due to erosion. After a long period of being fully formed, the water falling off the ledge will retreat, causing a horizontal pit parallel to the waterfall wall. Eventually, as the pit
 
-### test_query937 · negative_test_query937_00005 · PARTIAL
+### test_query529 · negative_test_query529_00004 · PARTIAL
 
-Windows 196651 / 670132 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 5845 passage 4
+Windows 191727 / 586214 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15943 passage 0
 
-Hidden desires and memories influence thought and feelings
+Plunge, punchbowl and horsetail descriptions overlap
 
 Evaluation | Training
 ---|---
-ফ্রয়েড তার মনঃসমীক্ষণ তত্ত্বের বিবর্তনে অচেতনতাকে মানব ইচ্ছাবৃত্তির একটি সংবেদী শক্তি বিবেচনা করেন, যা কিনা ইন্দ্রিয়লব্ধ সচেতন মন অপেক্ষা অনেক নিচে চালিত হয়। ফ্রয়েডের মতে, অচেতনতা স্বভাবজাত ইচ্ছা, চাহিদা, এবং আধ্যাত্মিক শক্তির ভাণ্ডার। বিগত চিন্তাধারা ও স্মৃতিকথা অবিলম্বে চেতনা থেকে গোপন করা হতে পারে, কিন্তু তারা মানুষকে অচেতনতার অন্তর্জগৎ থেকে চিন্তাধারা এবং স্বতন্ত্র অনুভূতি নির্দেশ দেয়। | Assistant: The concept of the subconscious refers to the part of our mind that is not currently in focal awareness. It operates just beneath the surface of our conscious mind, influencing our behaviors, decisions, feelings, and thoughts, often without our direct awareness. The subconscious stores memories, past experiences, deep beliefs, fears, and desires that we might not be consciously aware of but that shape our personality and reactions. Here are some key aspects and functions of the subconscious: 1. &#42;&#42;Memory Storage&#42;&#42;: The subconscious mind acts as a vast repository for memories and experiences that the conscious mind may no longer actively recall. These can include early childhood experiences, past traumas, and learned behaviors. 2. &#42;&#42;Beliefs and Values&#42;&#42;: Deeply held beliefs and values, often formed in early life, reside in the subconscious. These can significantly influence one’s attitudes and actions, even if one is not actively aware of these underlying beliefs. 3. …
+িক স্বতন্ত্র ফোঁটা নিয়ে গঠিত। প্লাঞ্জ জলপ্রপাতগুলি একটি সোজা ড্রপ দ্বারা চিহ্নিত করা হয়, প্রায়শই গোড়ায় একটি গভীর নিমজ্জন পুল তৈরি করে। পাঞ্চবোল জলপ্রপাতগুলির একটি সরু উপরের অংশ রয়েছে যা জল নামার সাথে সাথে প্রশস্ত হয়, এটি একটি পাঞ্চ বাটির মতো। হর্সটেইল জলপ্রপাতগুলি অন্তর্নিহিত বিছানার সাথে অবিচ্ছিন্ন যোগাযোগ বজায় রাখে, একটি সূক্ষ্ম পর্দার মতো চেহারা তৈরি করে। | , Lower Yellowstone Falls and Umphang Thee Lor Sue Waterfall (Class 6); Sutherland Falls (Class 5). Types &#42; Ledge waterfall: Water descends vertically over a vertical cliff, maintaining partial contact with the bedrock. &#42;&#42; Block/Sheet: Water descends from a relatively wide stream or river. &#42;&#42; Classical: Ledge waterfalls where fall height is nearly equal to stream width, forming a vertical square shape. &#42;&#42; Curtain: Ledge waterfalls which descend over a height larger than the width of falling water stream. &#42; Plunge: Fast moving water descends vertically, losing complete contact with the bedrock surface. The contact is typically lost due to horizontal thrust of the water before it falls. It always starts from a narrow stream. &#42;&#42; Punchbowl: Water descends in a constricted form and then spreads out in a wider pool. &#42; Horsetail: Descending water maintains contact with bedrock most of the time. &#42;&#42; Slide: Water glides down maintaining continuous contact. &#42;&#42; Ribbon: Water descends over a long narrow strip. &#42;&#42; Chute: A large quantity of water forced through a narrow, vertical
 
-### test_query937 · negative_test_query937_00006 · PARTIAL
+### test_query529 · negative_test_query529_00004 · PARTIAL
 
-Windows 196653 / 670132 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_cm8k.jsonl` line 5845 passage 4
+Windows 191726 / 586215 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15943 passage 0
 
-Subconscious stores trauma and desires and influences behavior
+Cascade steps and separate tiered waterfalls match
 
 Evaluation | Training
 ---|---
-ে হুকুম করে। ফ্রয়েডের মতে, অচেতন মন সামাজিকভাবে অগ্রহণযোগ্য ধারণা, শুভেচ্ছা বা ইচ্ছা, আঘাতমূলক স্মৃতি এবং বেদনাদায়ক আবেগের একটি সংগ্রহস্থল যা মানসিক নিপীড়নের প্রক্রিয়া দ্বারা মনের আড়ালে চলে গেছে। কিন্তু বিষয়বস্তু নেতিবাচক হওয়া জরূরী নয়। মনঃসমীক্ষার দৃশ্যে, অচেতনতা একটি বল যা শুধুমাত্র তার প্রভাব দ্বারাই বোঝা যায় - এটা লক্ষণ দ্বারা নিজেকে প্রকাশ করে। | Assistant: The concept of the subconscious refers to the part of our mind that is not currently in focal awareness. It operates just beneath the surface of our conscious mind, influencing our behaviors, decisions, feelings, and thoughts, often without our direct awareness. The subconscious stores memories, past experiences, deep beliefs, fears, and desires that we might not be consciously aware of but that shape our personality and reactions. Here are some key aspects and functions of the subconscious: 1. &#42;&#42;Memory Storage&#42;&#42;: The subconscious mind acts as a vast repository for memories and experiences that the conscious mind may no longer actively recall. These can include early childhood experiences, past traumas, and learned behaviors. 2. &#42;&#42;Beliefs and Values&#42;&#42;: Deeply held beliefs and values, often formed in early life, reside in the subconscious. These can significantly influence one’s attitudes and actions, even if one is not actively aware of these underlying beliefs. 3. …
+জলপ্রপাতগুলিকে তাদের আকৃতির উপর ভিত্তি করে বিভিন্ন প্রকারে শ্রেণীবদ্ধ করা যেতে পারে এবং যেভাবে জল ফোঁটার উপর দিয়ে নেমে আসে। কিছু সাধারণ ধরনের জলপ্রপাতের মধ্যে রয়েছে ক্যাসকেড, টায়ার্ড, প্লাঞ্জ, পাঞ্চবোল, হর্সটেইল, ফ্যান, সেগমেন্টেড এবং ছানি। ক্যাসকেড জলপ্রপাতগুলিতে অগভীর ধাপ বা সোপানের একটি সিরিজ রয়েছে, যখন টায়ার্ড জলপ্রপাতগুলি একাধিক স্বতন্ত্র ফোঁটা নিয়ে গঠিত। প্লাঞ্জ জলপ্রপাতগুলি একটি সোজা ড্রপ | lide: Water glides down maintaining continuous contact. &#42;&#42; Ribbon: Water descends over a long narrow strip. &#42;&#42; Chute: A large quantity of water forced through a narrow, vertical passage. &#42;&#42; Fan: Water spreads horizontally as it descends while remaining in contact with bedrock. &#42; Cascade: Water descends a series of rock steps. &#42; Tiered/Multi-step/Staircase: A series of waterfalls one after another
 
-### test_query938 · negative_test_query938_00000 · PARTIAL
+### test_query529 · negative_test_query529_00004 · PARTIAL
 
-Windows 196655 / 600698 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16993 passage 2
+Windows 191726 / 586217 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 15943 passage 2
 
-True crocodile subfamily and aquatic range across continents
+Cascades, tiered, cataract and segmented categories overlap
 
 Evaluation | Training
 ---|---
-কুমির (ক্রোকোডাইল; ক্রোকোডিলাইন উপবর্গ, এরা ট্রু ক্রোকোডাইল নামে পরিচিত) হল একপ্রকার জলচর চতুষ্পদ প্রাণী। এগুলিকে দেখা যায় আফ্রিকা, এশিয়া, উত্তর আমেরিকা ও দক্ষিণ আমেরিকা এবং অস্ট্রেলিয়া মহাদেশে। | Crocodiles (subfamily Crocodylinae) or true crocodiles are large aquatic reptiles that live throughout the tropics in Africa, Asia, the Americas and Australia. Crocodylinae, all of whose members are considered true crocodiles, is classified as a biological subfamily. A broader sense of the term crocodile, Crocodylidae that includes Tomistoma, is not used in this article. The term crocodile here applies only to the species within the subfamily of Crocodylinae. The term is sometimes used even more loosely to include all extant members of the order Crocodilia, which includes Tomistoma, the alligators and caimans (family Alligatoridae), the gharials (family Gavialidae), and all other living and fossil Crocodylomorpha. Although they appear to be similar to the untrained eye, crocodiles, alligators and the gharial belong to separate biological families. The gharial having a narrow snout is easier to distinguish, while morphological differences are more difficult to spot in crocodiles and alligators. The most obvious external differences are visible in the head with crocodiles having
+জলপ্রপাতগুলিকে তাদের আকৃতির উপর ভিত্তি করে বিভিন্ন প্রকারে শ্রেণীবদ্ধ করা যেতে পারে এবং যেভাবে জল ফোঁটার উপর দিয়ে নেমে আসে। কিছু সাধারণ ধরনের জলপ্রপাতের মধ্যে রয়েছে ক্যাসকেড, টায়ার্ড, প্লাঞ্জ, পাঞ্চবোল, হর্সটেইল, ফ্যান, সেগমেন্টেড এবং ছানি। ক্যাসকেড জলপ্রপাতগুলিতে অগভীর ধাপ বা সোপানের একটি সিরিজ রয়েছে, যখন টায়ার্ড জলপ্রপাতগুলি একাধিক স্বতন্ত্র ফোঁটা নিয়ে গঠিত। প্লাঞ্জ জলপ্রপাতগুলি একটি সোজা ড্রপ | Water spreads horizontally as it descends while remaining in contact with bedrock. &#42; Cascade: Water descends a series of rock steps. &#42; Tiered/Multi-step/Staircase: A series of waterfalls one after another of roughly the same size each with its own sunken plunge pool. &#42; Cataract: A large, powerful waterfall. &#42; Segmented: Distinctly separate flows of water form as it descends. &#42; Catadupa: A cataract or waterfall, originally those of the Nile. The term catadupae refers to people inhabiting near such cataracts; there are suppositions that these people are deaf due to the constant din. &#42; Frozen: Any waterfall which has some element of ice or snow. &#42;Moulin: A moulin is a waterfall in a glacier Underwater waterfalls It is thought that the underwater waterfall the Denmark Strait cataract is the largest waterfall by all measures with a drop of 11,500 feet or 3,500 m and a flow rate exceeding 175 million cubic feet (5.0 million cubic meters) per second, making it 350 times as voluminous as the extinct Guaíra Falls on the border of Brazil and Paraguay, which was once thought to
 
-### test_query938 · negative_test_query938_00001 · PARTIAL
+### test_query53 · negative_test_query53_00000 · PARTIAL
 
-Windows 196656 / 600699 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16993 passage 2
+Windows 185931 / 1627112 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 26301 passage 2
 
-Crocodiles have longer, narrower heads than alligators
+Seven counterclockwise Kaaba circuits constitute Hajj ritual
 
 Evaluation | Training
 ---|---
-কুমির, অ্যালিগেটর ও ঘড়িয়ালরা সাধারণ দৃষ্টিতে একই রকম দেখতে হলেও, জীববিজ্ঞানের দৃষ্টিতে এরা পৃথক বর্গের অন্তর্গত। ঘড়িয়ালের মুখের ডগার কাছটি গোলাকার। তবে অ্যালিগেটর ও কুমিরকে পৃথক করা একটু কঠিন। বাহ্যিক দৃষ্টিতে কুমিরের মাথাটি সরু ও দীর্ঘ আকারের হয়। অ্যালিগেটরের মুখটি অনেকটা ইংরেজি ইউ (U) আকৃতিবিশিষ্ট এবং কুমিরের মুখটি ইংরেজি ভি (V) আকৃতিবিশিষ্ট হয়। কুমিরের উপরের ও নিচের চোয়াল দুটির প্রস্থ এক এবং নিচের | uish, while morphological differences are more difficult to spot in crocodiles and alligators. The most obvious external differences are visible in the head with crocodiles having narrower and longer heads, with a more
+অবশেষে, মক্কা ত্যাগ করার আগে, হজযাত্রীরা একটি বিদায়ী তাওয়াফ করেন যাকে তাওয়াফ আল-বিদা বলা হয়। &#x27;বিদা&#x27; মানে &#x27;বিদায় জানানো&#x27;। হজযাত্রীরা কাবাকে ঘড়ির কাঁটার বিপরীত দিকে সাতবার প্রদক্ষিণ করে এবং যদি তারা পারে, কাবা স্পর্শ বা চুম্বন করার চেষ্টা করে। | According to Islam, the Kaaba was rebuilt several times throughout history, most famously by Ibrahim (Abraham) and his son Ismail (Ishmael), when he returned to the valley of Mecca several years after leaving his wife Hajar (Hagar) and Ismail there upon Allah&#x27;s command. Circling the Kaaba seven times counterclockwise, known as Tawaf (), is a Fard (obligatory) rite for the completion of the Hajj and Umrah pilgrimages. The area around the Kaaba where pilgrims walk is called the Mataaf.
 
-### test_query938 · negative_test_query938_00001 · PARTIAL
+### test_query53 · negative_test_query53_00001 · PARTIAL
 
-Windows 196656 / 600698 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16993 passage 2
+Windows 185932 / 1496914 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5735 passage 13
 
-Separate crocodilian families and diagnostic head differences
+Pilgrims visit Medina mosque housing Muhammad&#x27;s tomb
 
 Evaluation | Training
 ---|---
-কুমির, অ্যালিগেটর ও ঘড়িয়ালরা সাধারণ দৃষ্টিতে একই রকম দেখতে হলেও, জীববিজ্ঞানের দৃষ্টিতে এরা পৃথক বর্গের অন্তর্গত। ঘড়িয়ালের মুখের ডগার কাছটি গোলাকার। তবে অ্যালিগেটর ও কুমিরকে পৃথক করা একটু কঠিন। বাহ্যিক দৃষ্টিতে কুমিরের মাথাটি সরু ও দীর্ঘ আকারের হয়। অ্যালিগেটরের মুখটি অনেকটা ইংরেজি ইউ (U) আকৃতিবিশিষ্ট এবং কুমিরের মুখটি ইংরেজি ভি (V) আকৃতিবিশিষ্ট হয়। কুমিরের উপরের ও নিচের চোয়াল দুটির প্রস্থ এক এবং নিচের | Crocodiles (subfamily Crocodylinae) or true crocodiles are large aquatic reptiles that live throughout the tropics in Africa, Asia, the Americas and Australia. Crocodylinae, all of whose members are considered true crocodiles, is classified as a biological subfamily. A broader sense of the term crocodile, Crocodylidae that includes Tomistoma, is not used in this article. The term crocodile here applies only to the species within the subfamily of Crocodylinae. The term is sometimes used even more loosely to include all extant members of the order Crocodilia, which includes Tomistoma, the alligators and caimans (family Alligatoridae), the gharials (family Gavialidae), and all other living and fossil Crocodylomorpha. Although they appear to be similar to the untrained eye, crocodiles, alligators and the gharial belong to separate biological families. The gharial having a narrow snout is easier to distinguish, while morphological differences are more difficult to spot in crocodiles and alligators. The most obvious external differences are visible in the head with crocodiles having
+হজের জন্য তাদের যাত্রার সময়, হজযাত্রীরা ঐতিহ্যগতভাবে মদিনা শহরেও ভ্রমণ করেন (প্রায় উত্তর-পূর্বে), বিশেষ করে মসজিদে নববিতে প্রার্থনা করার জন্য, যাতে রয়েছে নবী মুহাম্মদের কবর। মসজিদে কুবা এবং মসজিদ আল-কিবলাতাইনও সাধারণত পরিদর্শন করা হয়। | The Green Dome () is a green-coloured dome built above the tombs of the Islamic prophet Muhammad and the early Rashidun Caliphs Abu Bakr () and Umar (), which used to be Aisha&#x27;s chamber. The dome is located in the southeast corner of Al-Masjid al-Nabawi (&quot;mosque of the Prophet&quot;) in Medina, Saudi Arabia. Millions visit it every year, since it is a tradition to visit the mosque after or before the pilgrimage to Mecca.
 
-### test_query938 · negative_test_query938_00003 · PARTIAL
+### test_query53 · negative_test_query53_00002 · PARTIAL
 
-Windows 196659 / 600710 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16993 passage 8
+Windows 185933 / 562688 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 14334 passage 3
 
-Tropical cold sensitivity, Eocene divergence and extinction risk
+Able Muslims required to make pilgrimage during specified month
 
 Evaluation | Training
 ---|---
-কুমির বিষুবীয় অঞ্চলে বাস করে। শীতল পরিবেশের প্রতি এরা সংবেদনশীল। প্রায় সাড়ে ৫ কোটি বছর আগে ইওসিন যুগে এরা অন্যান্য ক্রোকোডিলিয়ান প্রজাতির থেকে পৃথক হয়ে গিয়েছিল। ক্রোকোডাইলোমর্ফিয়ার অন্যান্য শাখার মতো এই শাখাটিও বিগত সাড়ে ২২ কোটি বছর ধরে নানা গণ-বিলুপ্তি সত্ত্বেও টিকে আছে। তবে এখন বাসস্থানের সমস্যা ও বেআইনি শিকারের ফলে কুমিরের অনেক প্রজাতিই বিপন্ন বা লুপ্তপ্রায়। | their much higher levels of aggression. Crocodile size, morphology, behaviour and ecology somewhat differs between species. However, they have many similarities in these areas as well. All crocodiles are semiaquatic and tend to congregate in freshwater habitats such as rivers, lakes, wetlands and sometimes in brackish water and saltwater. They are carnivorous animals, feeding mostly on vertebrates such as fish, reptiles, birds and mammals, and sometimes on invertebrates such as molluscs and crustaceans, depending on species and age. All crocodiles are tropical species that, unlike alligators, are very sensitive to cold. They separated from other crocodilians during the Eocene epoch, about 55 million years ago. Many species are at the risk of extinction, some being classified as critically endangered. Etymology The word &quot;crocodile&quot; comes from the Ancient Greek κροκόδιλος (crocodilos), &quot;lizard&quot;, used in the phrase ho krokódilos tou potamoú, &quot;the lizard of the (Nile) river&quot;. There are several variant Greek forms of the word attested, including the later form
+মুসলমানদের কাছে হজ্জ ধর্মীয় তাৎপর্যের পাশাপাশি সামাজিক তাৎপর্যের সাথে জড়িত। এই তীর্থযাত্রা সম্পাদনের বাধ্যবাধকতা কেবল তখনই পূরণ হয় যদি এটি ইসলামি বর্ষপঞ্জির শেষ মাসের অষ্টম থেকে দ্বাদশ তারিখে করা হয়। যদি একটি নির্দিষ্ট বছরে, একজন প্রাপ্তবয়স্ক মুসলমান সুস্থ থাকে এবং তাদের জীবন ও সম্পদ নিরাপদ থাকে, তবে তাদের একই বছরে হজ করতে হবে। বিলম্ব করা গুনাহের কাজ বলে বিবেচিত হয় যদি না বিলম্ব তাদের নিয়ন্ত্রণের | t missed fasts usually must be made up quickly. Pilgrimage The pilgrimage, called the &#x27; (), has to be done during the Islamic month of Dhu al-Hijjah in the city of Mecca. Every able-bodied Muslim who can afford it must make the pilgrimage to Mecca at least once in his or her lifetime. Rituals of the Hajj include: spending a
 
-### test_query938 · negative_test_query938_00004 · PARTIAL
+### test_query53 · negative_test_query53_00005 · PARTIAL
 
-Windows 196660 / 600698 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 16993 passage 2
+Windows 185939 / 740173 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6146 passage 0
 
-Crocodilia includes alligators, caimans, gharials and crocodiles
+Hajj pillar and lifetime obligation for capable Muslims
 
 Evaluation | Training
 ---|---
-অ্যালিগেটর ও কেইম্যান (অ্যালিগেটরিডে পরিবার) ও ঘড়িয়াল (গাভিয়ালিডে) হল কুমীরের (ক্রোকোডিলিডে পরিবার) জাতভাই -সবাই ক্রোকোডিলিয়া বর্গের অন্তর্গত। | Crocodiles (subfamily Crocodylinae) or true crocodiles are large aquatic reptiles that live throughout the tropics in Africa, Asia, the Americas and Australia. Crocodylinae, all of whose members are considered true crocodiles, is classified as a biological subfamily. A broader sense of the term crocodile, Crocodylidae that includes Tomistoma, is not used in this article. The term crocodile here applies only to the species within the subfamily of Crocodylinae. The term is sometimes used even more loosely to include all extant members of the order Crocodilia, which includes Tomistoma, the alligators and caimans (family Alligatoridae), the gharials (family Gavialidae), and all other living and fossil Crocodylomorpha. Although they appear to be similar to the untrained eye, crocodiles, alligators and the gharial belong to separate biological families. The gharial having a narrow snout is easier to distinguish, while morphological differences are more difficult to spot in crocodiles and alligators. The most obvious external differences are visible in the head with crocodiles having
+হজ ইসলামের পাঁচটি স্তম্ভের একটি। এটা প্রত্যেক মুসলমানের জন্য তাদের জীবনে একবার ফরজ, যদি তারা শারীরিকভাবে সুস্থ এবং আর্থিকভাবে সক্ষম হয়। | The Hajj ( ; Arabic: ‎ ‎ &quot;Ḥaǧǧ &quot; &quot;pilgrimage&quot;) is an annual Islamic pilgrimage to Mecca, the most holy city for Muslims, and a mandatory religious duty for Muslims that must be carried out at least once in their lifetime by all adult Muslims who are physically and financially capable of undertaking the journey, and can support their family during their absence. It is one of the five pillars of Islam, alongside Shahadah, Salat, Zakat, and Sawm. The Hajj is the largest annual gathering of people in the world. The state of being physically and financially capable of performing the Hajj is called &quot;istita&#x27;ah&quot;, and a Muslim who fulfills this condition is called a &quot;mustati&quot;. The Hajj is a demonstration of the solidarity of the Muslim people, and their submission to God (Allah). The word Hajj means &quot;to intend a journey&quot;, which connotes both the outward act of a journey and the inward act of intentions.
 
-### test_query94 · negative_test_query94_00000 · PARTIAL
+### test_query53 · negative_test_query53_00005 · PARTIAL
 
-Windows 186475 / 1544037 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 12491 passage 3
+Windows 185939 / 551267 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13560 passage 0
 
-Jayasi&#x27;s Padmavat written in 1540, historical basis uncertain
+Hajj is pillar and lifetime obligation
 
 Evaluation | Training
 ---|---
-বাংলা সাহিত্যের মধ্যযুগের একটি উজ্জ্বল নিদর্শন আলাওলের অনুবাদ কাব্যগ্রন্থ ‘পদ্মাবতী’। মালিক মুহম্মদ জায়সীর ‘পদুমাবৎ’ কাব্যের অনুবাদ এটি। জায়সী তাঁর কাব্য রচনা করেন ১৫৪০ খ্রিস্টাব্দে। প্রায় ১০০ বছর পর আরাকানের বৌদ্ধ রাজার অমাত্য মাগন ঠাকুরের নির্দেশে আলাওল ১৬৪৮ খ্রিস্টাব্দে পদ্মাবতী রচনা করেন। কবি তখন মাগন ঠাকুরের সভাসদ এবং আশ্রিত। পদ্মাবতী কাব্যের কাহিনীতে ঐতিহাসিকতা কতটুকু তা নিশ্চিত হওয়া যায় | Padmavat (or Padmawat) is an epic poem written in 1540 by Sufi poet Malik Muhammad Jayasi, who wrote it in the Hindustani language of Awadhi, and originally in the Persian Nastaʿlīq script. It is the oldest extant text among the important works in Awadhi. A famous piece of Sufi literature from the period, it relates an allegorical fictional story about the Delhi Sultan Alauddin Khalji&#x27;s desire for the titular Padmavati, the Queen of Chittor. Alauddin Khalji and Padmavati&#x27;s husband Ratan Sen are historical figures, whereas Padmavati may have been a fictional character.
+হজ ইসলামের পাঁচটি স্তম্ভের একটি। এটা প্রত্যেক মুসলমানের জন্য তাদের জীবনে একবার ফরজ, যদি তারা শারীরিকভাবে সুস্থ এবং আর্থিকভাবে সক্ষম হয়। | ich, in addition to Shahadah, consist of daily prayers (salat), fasting during the Islamic month of Ramadan (sawm), almsgiving (zakat), and the pilgrimage to Mecca (hajj) at least once in a lifetime. Lexicology The word muslim (,;,, or moslem,) is the participle of the same verb of which islām is the infinitive, based on the triliteral S-L-M &quot;to be
 
-### test_query94 · negative_test_query94_00002 · PARTIAL
+### test_query530 · negative_test_query530_00001 · PARTIAL
 
-Windows 186479 / 1544037 · Qwen rank 2 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 12491 passage 3
+Windows 191734 / 744365 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6693 passage 2
 
-Fictional Padmavati narrative shares three principal figures
+West Germany defeated favored Hungary in 1954 final
 
 Evaluation | Training
 ---|---
-সিংহলের রাজকন্যা পদ্মাবতী, চিতোরের রাজা রত্নসেন, দিল্লীর শাসক আলাউদ্দিন খিলজি, রাজা দেবপাল - এসকল চরিত্র নিয়ে রচিত কাল্পনিক কাহিনীর কাব্যরূপ পদ্মাবতী। | Padmavat (or Padmawat) is an epic poem written in 1540 by Sufi poet Malik Muhammad Jayasi, who wrote it in the Hindustani language of Awadhi, and originally in the Persian Nastaʿlīq script. It is the oldest extant text among the important works in Awadhi. A famous piece of Sufi literature from the period, it relates an allegorical fictional story about the Delhi Sultan Alauddin Khalji&#x27;s desire for the titular Padmavati, the Queen of Chittor. Alauddin Khalji and Padmavati&#x27;s husband Ratan Sen are historical figures, whereas Padmavati may have been a fictional character.
+১৯৫৪ সালের বিশ্বকাপের ফাইনালে শক্তিশালী হাঙ্গেরীকে হারায় জার্মান ফুটবল দল। এ বিজয় যেন ট্রফির চেয়েও বেশি কিছু ছিল জার্মানীর জন্য। জার্মান ব্র্যান্ড এডিডাস আন্তর্জাতিক গণমাধ্যমের নজর কাড়ে। জার্মান ফুটবলারদের পায়ে ছিল এডিডাসের তৈরি ফুটবল বুট। এসব বুট ছিল প্রচলিত ইংলিশ বুটের চেয়ে হালকা এবং আরামদায়ক। মাঠের পরিস্থিতির সাথে মানিয়ে নিতে অনেক বেশি সহায়ক ছিল এসব বুট। ফুটবল মাঠের অপরিহার্য অঙ্গে পরিণত হয় | The 1954 FIFA World Cup Final was the final match of the 1954 FIFA World Cup, the fifth World Cup in FIFA history. The game was played at the Wankdorf Stadium in Bern, Switzerland, on 4 July 1954, and saw West Germany beat the heavily favoured Golden Team of Hungary 3–2.
 
-### test_query940 · negative_test_query940_00000 · PARTIAL
+### test_query531 · negative_test_query531_00003 · PARTIAL
 
-Windows 196672 / 1196984 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 515 passage 5
+Windows 191746 / 1461700 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 1308 passage 7
 
-Al-Raji request for teachers concealed revenge for Khalid
+Ullman&#x27;s standard compiler textbook is called Dragon Book
 
 Evaluation | Training
 ---|---
-৬২৫ সালে আল রাজি অভিযানের সময় মুহাম্মদ বিভিন্ন উপজাতিতে মিশনারি হিসেবে কিছু লোককে প্রেরণ করেন। কিছু লোক মুহাম্মদের কাছে এসে অনুরোধ করে যে মুহাম্মদ তাদের ইসলাম শেখানোর জন্য প্রশিক্ষক পাঠান, কিন্তু খুজায়মাহের দুই উপজাতি এই লোকদের ঘুষ দেয়, যারা মুহাম্মদের অনুসারীদের দ্বারা খালিদ বিন সুফিয়ান (বানু লাহিয়ান উপজাতির প্রধান) হত্যার প্রতিশোধ নিতে চেয়েছিল। এই অভিযানে বেশ কয়েকজন মিশনারি নিহত হন, হয় আটজন অথবা | Abdullah ibn Unais was a companion( Sahaba) of the Islamic Prophet Muhammad. He participated in several military campaigns ordered by Muhammad. The first was to kill Khaled bin Sufyan Al- Hathali who belonged to the Banu Lahyan tribe at the time of the Islamic Prophet Muhammad. Muhammad alleged that he was planning on attacking Madinah and inciting the people of Nakhla and Uranah to attack him. Therefore he sent Abdullah ibn Unais to assassinate him in 625 during the Expedition of Abdullah Ibn Unais. Abdullah ibn Unais found Hudayr in the company of his wife, when asked about his identity. Unais replied:&quot; I am an arab tribesman who has heard of you and the Army you are raising to fight Muhammad, so i have come to join your ranks&quot; Then Muhammad sent him on the Expedition of Al Raji. Some men requested that Muhammad send instructors to teach them Islam, but the men were bribed by the two tribes of Khuzaymah who wanted revenge for the assassination of Khalid bin Sufyan by Muhammad&#x27;s followers
+Compilers: Principles, Techniques and Tools by Alfred V. Aho, Ravi Sethi, and Jeffrey D. Ullman () is considered to be the standard authority on compiler basics (undergraduate level), and makes a good primer for the techniques mentioned above. (It is often called the Dragon Book because of the picture on its cover showing a Knight of Programming fighting the Dragon of Compiler Design.) link to publisher | Jeffrey David Ullman (born November 22, 1942) is an American computer scientist and the Stanford W. Ascherman Professor of Engineering, Emeritus, at Stanford University. His textbooks on compilers (various editions are popularly known as the dragon book), theory of computation (also known as the Cinderella book), data structures, and databases are regarded as standards in their fields. He and his long-time collaborator Alfred Aho are the recipients of the 2020 Turing Award, generally recognized as the highest distinction in computer science.
 
-### test_query940 · negative_test_query940_00001 · PARTIAL
+### test_query533 · negative_test_query533_00000 · PARTIAL
 
-Windows 196674 / 1498001 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 5878 passage 13
+Windows 191760 / 1169151 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 8136 passage 13
 
-Muhammad sent Bir Maona missionaries, seventy reported killed
+Hebrew Bible&#x27;s queen visits Solomon with gift caravan
 
 Evaluation | Training
 ---|---
-এরপর ৬২৫ জুলাই বীর মাওনা অভিযানের সময় মুহাম্মদ বানু আমির উপজাতির কিছু ব্যক্তির অনুরোধে কিছু মিশনারি প্রেরণ করেন, কিন্তু মুহাম্মদের অনুসারীদের দ্বারা খালিদ বিন সুফিয়ানহত্যার প্রতিশোধ নিতে মুসলমানদের আবার হত্যা করা হয়। এই অভিযানের সময় ৭০ জন মুসলমান নিহত হন। | The Expedition of Bir Maona (also spelt Ma&#x27;una), according to Islamic tradition, took place four months after the Battle of Uhud in the year A.H. 4 of the Islamic calendar. It is believed the Islamic prophet Muhammad sent missionaries to preach Islam, at the request of Abu Bara. Forty (as per Ibn Ishaq) or seventy (as per Sahih Bukhari) of the Muslim missionaries sent by Muhammed were killed.
+শেবার রানী (, হিব্রু বাইবেলে, in the Septuagint, , ) জেরুসালেমে &quot;খুব মহান অনুচরবৃন্দ সহ, মশলা বহনকারী উট, এবং প্রচুর স্বর্ণ ও মূল্যবান পাথর নিয়ে&quot; (I Kings ১০:২) এসেছিলেন। &quot;মশালার এত প্রাচুর্য আর কখনও আসেনি&quot; (১০:১০; II Chron. ৯:১–৯) যেমনটা তিনি সলোমনকে দিয়েছিলেন। তিনি &quot;কঠোর প্রশ্নে তাকে (সলোমনকে) প্রমাণ করতে&quot; এসেছিলেন, সলোমন যার সন্তুষ্টিজনক জবাব দিয়েছিলেন। অতপর তিনি উপহারের বিনিময় শেষে নিজের দেশে ফিরে গেল। | The Queen of Sheba (; ; ) is a figure first mentioned in the Hebrew Bible. In the original story, she brings a caravan of valuable gifts for the Israelite King Solomon. This account has undergone extensive Jewish, Islamic, Yemenite and Ethiopian elaborations, and it has become the subject of one of the most widespread and fertile cycles of legends in Asia and Africa.
 
-### test_query940 · negative_test_query940_00005 · PARTIAL
+### test_query533 · negative_test_query533_00000 · PARTIAL
 
-Windows 196678 / 751082 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 7565 passage 7
+Windows 191760 / 450460 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4403 passage 4
 
-Muhammad affirmed monotheism of earlier prophets
+Queen brings gold, spices and jewels, then departs satisfied
 
 Evaluation | Training
 ---|---
-&quot;আল্লাহর প্রতি আহ্বান&quot; হিসাবে দা&#x27;ওয়াহ হল সেই উপায় যার মাধ্যমে মুহাম্মদ মানবজাতির কাছে কুরআনের বার্তা ছড়িয়ে দিতে শুরু করেছিলেন। মুহাম্মদের পর তাঁর অনুসারীও উম্মাহ (মুসলিম সম্প্রদায়) এর দায়িত্ব গ্রহণ করেন। কেন এবং কীভাবে কুরআন একেশ্বরবাদ প্রচার করে সে সম্পর্কে তথ্য প্রদান করে তারা কুরআনের বার্তা পৌঁছে দেয়। মুহাম্মদ ইসলামকে পূর্ববর্তী সকল নবীদের প্রকৃত ধর্ম ও মিশন হিসেবে দেখেছিলেন। তিনি বিশ্বাস করতেন যে | Muhammad (Arabic: محمد‎ ‎ ; ] ; c. 570 CE – 8 June 632 CE) is the prophet and founder of Islam. According to Islamic doctrine, he was God&#x27;s Messenger, sent to confirm the essential teachings of monotheism preached previously by Adam, Abraham, Moses, Jesus, and other prophets. He is viewed as the final prophet of God in all the main branches of Islam, though some modern denominations diverge from this belief. Muhammad united Arabia into a single Muslim polity and ensured that his teachings, practices, and the Quran formed the basis of Islamic religious belief.
+শেবার রানী (, হিব্রু বাইবেলে, in the Septuagint, , ) জেরুসালেমে &quot;খুব মহান অনুচরবৃন্দ সহ, মশলা বহনকারী উট, এবং প্রচুর স্বর্ণ ও মূল্যবান পাথর নিয়ে&quot; (I Kings ১০:২) এসেছিলেন। &quot;মশালার এত প্রাচুর্য আর কখনও আসেনি&quot; (১০:১০; II Chron. ৯:১–৯) যেমনটা তিনি সলোমনকে দিয়েছিলেন। তিনি &quot;কঠোর প্রশ্নে তাকে (সলোমনকে) প্রমাণ করতে&quot; এসেছিলেন, সলোমন যার সন্তুষ্টিজনক জবাব দিয়েছিলেন। অতপর তিনি উপহারের বিনিময় শেষে নিজের দেশে ফিরে গেল। | Moab, Ammon, Sidon and of the Hittites. The only wife mentioned by name is Naamah the Ammonite, mother of Solomon&#x27;s successor, Rehoboam. The Biblical narrative notes with disapproval that Solomon permitted his foreign wives to import their national deities, building temples to Ashtoreth and Milcom. Relationship with Queen of Sheba In a brief, unelaborated, and enigmatic passage, the Hebrew Bible describes how the fame of Solomon&#x27;s wisdom and wealth spread far and wide, so much so that the queen of Sheba decided that she should meet him. The queen is described as visiting with a number of gifts including gold, spices and precious stones. When Solomon gave her &quot;all her desire, whatsoever she asked,&quot; she left satisfied ([http://www.biblegateway.com/passage/?search1+Kings+10%3A10&amp;version NIV 1 Kings 10:10]). Whether the passage is simply to provide a brief token, foreign witness of Solomon&#x27;s wealth and wisdom, or whether there is meant to be something more significant to the queen&#x27;s visit is unknown; nevertheless the visit of the Queen of Sheba has become the subject of numerous
 
-### test_query940 · negative_test_query940_00005 · PARTIAL
+### test_query533 · negative_test_query533_00002 · PARTIAL
 
-Windows 196678 / 692253 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 414 passage 2
+Windows 191762 / 1169144 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_rrfull20b.jsonl` line 8136 passage 3
 
-Muhammad conveys Quran and restores earlier prophetic monotheism
+Historians identify Sheba as South Arabian Saba
 
 Evaluation | Training
 ---|---
-&quot;আল্লাহর প্রতি আহ্বান&quot; হিসাবে দা&#x27;ওয়াহ হল সেই উপায় যার মাধ্যমে মুহাম্মদ মানবজাতির কাছে কুরআনের বার্তা ছড়িয়ে দিতে শুরু করেছিলেন। মুহাম্মদের পর তাঁর অনুসারীও উম্মাহ (মুসলিম সম্প্রদায়) এর দায়িত্ব গ্রহণ করেন। কেন এবং কীভাবে কুরআন একেশ্বরবাদ প্রচার করে সে সম্পর্কে তথ্য প্রদান করে তারা কুরআনের বার্তা পৌঁছে দেয়। মুহাম্মদ ইসলামকে পূর্ববর্তী সকল নবীদের প্রকৃত ধর্ম ও মিশন হিসেবে দেখেছিলেন। তিনি বিশ্বাস করতেন যে | Muḥammad ibn ʿAbdullāh ibn ʿAbdul-Muṭṭalib ibn Hāshim (Arabic: مُـحَـمَّـد ابْـن عَـبْـد الله ابْـن عَـبْـد الْـمُـطَّـلِـب ابْـن هَـاشِـم‎ ‎ ) (Hebrew: ‎ ‎ Maḥammaddīm), in short form Muhammad, is considered by Muslims to be the last Messenger (رَسُـوْل ) and Prophet (نَـبِي ) sent by God (الله ) to guide humanity to the right way (Quran ) ( 570 – 8 June, 632). They also believe that the Quran, which is the central religious text of Islam, was revealed to Muhammad by God, and that Muhammad was sent to restore Islam, which they believe to be the unaltered original monotheistic faith of Adam, Ibrahim, Musa, &#x27;Isa, and other Prophets. The religious, social, and political tenets that Muhammad established in the light of Quran became the foundation of Islam and the Muslim world.
+কার্যত সমস্ত আধুনিক পণ্ডিত সম্মত হন যে শেবা হল বর্তমান ইয়েমেনের মেরিবের ওসিসকে কেন্দ্র করে দক্ষিণ আরবীয় শেবার রাজ্য ছিল। শাস্ত্রীয় বিশ্বে শেবা বেশ পরিচিত ছিল এবং এর দেশটিকে আরব ফেলিক্স বলা হত। খ্রিস্টপূর্ব প্রথম সহশ্রাব্দের মাঝামাঝি, আফ্রিকার অন্তরীপ সাবানিয়ান ছিল, যে অঞ্চলটি পরে আকসুমের রাজ্যে পরিণত হয়েছিল। বাইবেলে পাঁচটি স্থানে যেখানে লেখক শেবা (), অর্থাৎ ইয়েমেনিয় সাবাইয়ানদের সেবা (), অর্থাৎ | Modern historians identify Sheba with the South Arabian kingdom of Saba in present-day Yemen and Ethiopia. The queen&#x27;s existence is disputed among historians.
 
-### test_query940 · negative_test_query940_00005 · PARTIAL
+### test_query533 · negative_test_query533_00002 · PARTIAL
 
-Windows 196679 / 751082 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 7565 passage 7
+Windows 191762 / 450461 · Qwen rank 2 · Bison PARTIAL · `benchmark_chains/ctx_train2.jsonl` line 4403 passage 4
 
-Final prophet confirms earlier teachings of monotheism
+Saba identified with Arabia Felix and Red Sea shores
 
 Evaluation | Training
 ---|---
-ল নবীদের প্রকৃত ধর্ম ও মিশন হিসেবে দেখেছিলেন। তিনি বিশ্বাস করতেন যে তাদের আহ্বান তাদের নিজের লোকদের মধ্যে সীমাবদ্ধ ছিল তবে তার সার্বজনীন ছিল। চূড়ান্ত নবী হিসেবে তার লক্ষ্য ছিল ইসলামের প্রতি এই আহ্বান ও আমন্ত্রণ (দাওয়া) সমগ্র বিশ্বের কাছে পুনরাবৃত্তি করা। মুহাম্মদ বিভিন্ন অমুসলিম শাসকদের কাছে চিঠি লিখে ধর্মান্তরিত হওয়ার আমন্ত্রণ জানান। | Muhammad (Arabic: محمد‎ ‎ ; ] ; c. 570 CE – 8 June 632 CE) is the prophet and founder of Islam. According to Islamic doctrine, he was God&#x27;s Messenger, sent to confirm the essential teachings of monotheism preached previously by Adam, Abraham, Moses, Jesus, and other prophets. He is viewed as the final prophet of God in all the main branches of Islam, though some modern denominations diverge from this belief. Muhammad united Arabia into a single Muslim polity and ensured that his teachings, practices, and the Quran formed the basis of Islamic religious belief.
+কার্যত সমস্ত আধুনিক পণ্ডিত সম্মত হন যে শেবা হল বর্তমান ইয়েমেনের মেরিবের ওসিসকে কেন্দ্র করে দক্ষিণ আরবীয় শেবার রাজ্য ছিল। শাস্ত্রীয় বিশ্বে শেবা বেশ পরিচিত ছিল এবং এর দেশটিকে আরব ফেলিক্স বলা হত। খ্রিস্টপূর্ব প্রথম সহশ্রাব্দের মাঝামাঝি, আফ্রিকার অন্তরীপ সাবানিয়ান ছিল, যে অঞ্চলটি পরে আকসুমের রাজ্যে পরিণত হয়েছিল। বাইবেলে পাঁচটি স্থানে যেখানে লেখক শেবা (), অর্থাৎ ইয়েমেনিয় সাবাইয়ানদের সেবা (), অর্থাৎ | wisdom, or whether there is meant to be something more significant to the queen&#x27;s visit is unknown; nevertheless the visit of the Queen of Sheba has become the subject of numerous stories. Sheba is typically identified as Saba, a nation once spanning the Red Sea on the coasts of what are now Eritrea, Somalia, Ethiopia and Yemen, in Arabia Felix. In a Rabbinical account (e.g.,
 
-### test_query943 · negative_test_query943_00000 · PARTIAL
+### test_query533 · negative_test_query533_00002 · PARTIAL
 
-Windows 196707 / 486820 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 4745 passage 4
+Windows 191762 / 1479949 · Qwen rank 3 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 3518 passage 11
 
-Many independent former colonies joined the Commonwealth
+Biblical Sheba identified with Saba in modern Yemen
 
 Evaluation | Training
 ---|---
-উপনিবেশে অবশ্যই অনেক লোকসংখ্যা থাকতে হবে। বিশ্বে একসময় অনেক উপনিবেশ ছিল যা বর্তমানে স্বাধীন দেশে রূপান্তরিত হয়েছে। অধিকাংশ দেশই ব্রিটিশ সাম্রাজ্যের অধীনে নিয়ন্ত্রিত ছিল। বর্তমানে এ সকল দেশই কমনওয়েলথভূক্ত দেশের সদস্য। | After independence, many former British colonies joined the Commonwealth of Nations, a free association of independent states. The United Kingdom is now one of 16 Commonwealth nations, a grouping known informally as the Commonwealth realms, that share one monarch—Queen Elizabeth II.
+কার্যত সমস্ত আধুনিক পণ্ডিত সম্মত হন যে শেবা হল বর্তমান ইয়েমেনের মেরিবের ওসিসকে কেন্দ্র করে দক্ষিণ আরবীয় শেবার রাজ্য ছিল। শাস্ত্রীয় বিশ্বে শেবা বেশ পরিচিত ছিল এবং এর দেশটিকে আরব ফেলিক্স বলা হত। খ্রিস্টপূর্ব প্রথম সহশ্রাব্দের মাঝামাঝি, আফ্রিকার অন্তরীপ সাবানিয়ান ছিল, যে অঞ্চলটি পরে আকসুমের রাজ্যে পরিণত হয়েছিল। বাইবেলে পাঁচটি স্থানে যেখানে লেখক শেবা (), অর্থাৎ ইয়েমেনিয় সাবাইয়ানদের সেবা (), অর্থাৎ | The Sabaeans or Sabeans (Sabaean:, ; ; ) were an ancient group of South Arabians. They spoke Sabaic, one of the Old South Arabian languages. They founded the kingdom of Sabaʾ () in modern-day Yemen, which is considered to be the biblical land of Sheba and &quot;the oldest and most important of the South Arabian kingdoms&quot;.
 
-### test_query943 · negative_test_query943_00000 · PARTIAL
+### test_query535 · negative_test_query535_00004 · PARTIAL
 
-Windows 196707 / 812678 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 1395 passage 14
+Windows 191787 / 863994 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_mqu.jsonl` line 4184 passage 1
 
-British colonies mostly independent, many joined Commonwealth
+Menarche means first menstrual bleeding
 
 Evaluation | Training
 ---|---
-উপনিবেশে অবশ্যই অনেক লোকসংখ্যা থাকতে হবে। বিশ্বে একসময় অনেক উপনিবেশ ছিল যা বর্তমানে স্বাধীন দেশে রূপান্তরিত হয়েছে। অধিকাংশ দেশই ব্রিটিশ সাম্রাজ্যের অধীনে নিয়ন্ত্রিত ছিল। বর্তমানে এ সকল দেশই কমনওয়েলথভূক্ত দেশের সদস্য। | ndependence to most territories of the Empire. The transfer of Hong Kong to China in 1997 marked for many the end of the British Empire. Fourteen overseas territories remain under British sovereignty. After independence, many former British colonies joined the Commonwealth of Nations, a free association of independent states. The United Kingdom is now one of 16 Commonwealth nations, a grouping known informally as the Commonwealth realms, that share one monarch—Queen Elizabeth II.
+প্রাইমারী ডিসমেনোরিয়া কম বয়সী মহিলাদের ক্ষেত্রে হয়৷ মেয়েদের প্রথম ঋতু্স্রাব আরম্ভ হওয়াকে ডাক্তরী ভাষাতে Menarche বলে। ঋতু্মতী হওয়ার থেকে কুড়ি বছর বয়স পর্যন্ত কিংবা তার সামান্য ওপরের বয়সেও প্রাইমেরী ডিসমেনোরিয়া হতে পারে৷ বয়স বাড়ার সাথে সাথে কিংবা সন্তান প্রসব করার পর মাসিকের যন্ত্রণা ক্রমশ কমে আসে এমনকি আর নাও হতে পারে৷ | Menarche (/ mɪˈnɑːrkiː / mi - NAR - kee; Greek: μήν mēn ``month &#x27;&#x27;+ ἀρχή arkhē`` beginning&#x27;&#x27;) is the first menstrual cycle, or first menstrual bleeding, in female humans. From both social and medical perspectives, it is often considered the central event of female puberty, as it signals the possibility of fertility.
 
-### test_query943 · negative_test_query943_00000 · PARTIAL
+### test_query536 · negative_test_query536_00000 · PARTIAL
 
-Windows 196707 / 520257 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 10875 passage 0
+Windows 191794 / 715689 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 3136 passage 0
 
-Commonwealth mainly comprises sovereign former British colonies
+Fish inhabits Indian and Bangladeshi freshwaters and is threatened
 
 Evaluation | Training
 ---|---
-উপনিবেশে অবশ্যই অনেক লোকসংখ্যা থাকতে হবে। বিশ্বে একসময় অনেক উপনিবেশ ছিল যা বর্তমানে স্বাধীন দেশে রূপান্তরিত হয়েছে। অধিকাংশ দেশই ব্রিটিশ সাম্রাজ্যের অধীনে নিয়ন্ত্রিত ছিল। বর্তমানে এ সকল দেশই কমনওয়েলথভূক্ত দেশের সদস্য। | The Commonwealth of Nations is a voluntary association of 52 sovereign states. Nearly all of them are former British colonies or dependencies of those colonies.
+কালিবাউশ (Labeo calbasu) বা কালবোস অনেকটা দেখতে রুই মাছের মত। এটি কার্প গোত্র Cyprinidae এর সদস্য। নদী এবং স্বাদুপানির জলাশয়ে এই মাছ পাওয়া যায়। এর বিস্তৃতি দক্ষিণ এশিয়া এবং দক্ষিণ পূর্ব এশিয়াতে। স্থানীয়ভাবে এটি বাউস, কালাবাউস, বাউগনি, কালবাসু এবং কলিয়া নামে পরিচিত। এটি বর্তমানে বিলুপ্তপ্রায় মাছ। | seasonal growth curve was chiefly influenced by feeding intensity in fishes of 1st year class, while in adults it was affected by feeding intensity as well as by maturation of the gonads. The body is elongate. Its dorsal profile is more convex than the ventral. The snout slightly projects beyond the mouth, often studded with pores (Talwar and Jhingran, 1991). A pair of small maxillary barbells is hidden inside the labial fold. There is no cartilaginous support to the lips. The dorsal originates midway between the snout tip and the anterior base of anal. Pelvics originate slightly nearer to the snout tip than to the caudal base (Rahman, 1989). It is bluish or darkish on upper half, silvery below, and the opercle is light orange. Its food comprises crustaceans and an insect larva in early stages. This fish is found throughout India(West Bengal,Odisha,Tripura etc.)and Bangladesh . Ponds, rivers, rivulets are its main habitats (Bhuiyan, 1964). It is listed as a threatened species by IUCN Bangladesh (2000).
 
-### test_query943 · negative_test_query943_00000 · PARTIAL
+### test_query536 · negative_test_query536_00003 · UNCERTAIN
 
-Windows 196707 / 385697 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 75 passage 0
+Windows 191798 / 1518589 · Qwen rank 1 · Bison PARTIAL · `wikipedia_chains/ctx_wtrain.jsonl` line 8685 passage 0
 
-Former British colonies gained independence and joined Commonwealth
+Algae and mollusks overlap, but species not established
 
 Evaluation | Training
 ---|---
-উপনিবেশে অবশ্যই অনেক লোকসংখ্যা থাকতে হবে। বিশ্বে একসময় অনেক উপনিবেশ ছিল যা বর্তমানে স্বাধীন দেশে রূপান্তরিত হয়েছে। অধিকাংশ দেশই ব্রিটিশ সাম্রাজ্যের অধীনে নিয়ন্ত্রিত ছিল। বর্তমানে এ সকল দেশই কমনওয়েলথভূক্ত দেশের সদস্য। | ndependence to most territories of the Empire. The transfer of Hong Kong to China in 1997 marked for many the end of the British Empire. Fourteen overseas territories remain under British sovereignty. After independence, many former British colonies joined the Commonwealth of Nations, a free association of independent states. The United Kingdom is now one of 16 Commonwealth nations, a grouping known informally as the Commonwealth realms, that share one monarch—Queen Elizabeth II
+পানির নিচের স্তরে বাস করার ফলে শামুক, ঝিনুক, মলাস্ক, ডায়াটম, উদ্ভিদ উপাদান, জৈব পদার্থ, সবুজ শৈবাল ও জুপ্লাংকটন খায়। তরুণ মাছ খাদ্য হিসেবে জুপ্লাংকটন কিন্তু প্রাপ্ত বয়স্ক মাছ জৈব পদার্থ ও মলাস্ক খেতে পছন্দ করে। | Omnivorous, their diet includes algae, insects, and crustaceans. Studies of fish from warmwater streams shows a preponderance of algae in the stomach (60–80%), and they are also known to feed on the roots of Azolla (floating water ferns). In cooler streams, molluscs and caddisfly larvae predominate in the diet.
 
-### test_query943 · negative_test_query943_00000 · PARTIAL
+### test_query536 · negative_test_query536_00004 · PARTIAL
 
-Windows 196707 / 831549 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 9319 passage 3
+Windows 191799 / 715689 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 3136 passage 0
 
-Most former British colonies belong to the Commonwealth
+Same fish occurs in India, Bangladesh, ponds and streams
 
 Evaluation | Training
 ---|---
-উপনিবেশে অবশ্যই অনেক লোকসংখ্যা থাকতে হবে। বিশ্বে একসময় অনেক উপনিবেশ ছিল যা বর্তমানে স্বাধীন দেশে রূপান্তরিত হয়েছে। অধিকাংশ দেশই ব্রিটিশ সাম্রাজ্যের অধীনে নিয়ন্ত্রিত ছিল। বর্তমানে এ সকল দেশই কমনওয়েলথভূক্ত দেশের সদস্য। | Most former British colonies and protectorates are among the 53 member states of the Commonwealth of Nations, a non-political, voluntary association of equal members, comprising a population of around 2.2 billion people. Sixteen Commonwealth realms voluntarily continue to share the British monarch, Queen Elizabeth II, as their head of state. These sixteen nations are distinct and equal legal entities – the United Kingdom, Australia, Canada, New Zealand, Papua New Guinea, Antigua and Barbuda, The Bahamas, Barbados, Belize, Grenada, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Solomon Islands and Tuvalu.
+বাংলাদেশ, ভারত, নেপাল, মায়ানমার, থাইল্যান্ড, পাকিস্তান এবং দক্ষিণ-পশ্চিম চীন অঞ্চলে এ মাছ পাওয়া যায়। এটি মিঠা পানির মাছ। সাধারণত নদী, খাল এবং বিলে পাওয়া যায়। তবে পুকুরেও সহজেই চাষ করা যায়। | seasonal growth curve was chiefly influenced by feeding intensity in fishes of 1st year class, while in adults it was affected by feeding intensity as well as by maturation of the gonads. The body is elongate. Its dorsal profile is more convex than the ventral. The snout slightly projects beyond the mouth, often studded with pores (Talwar and Jhingran, 1991). A pair of small maxillary barbells is hidden inside the labial fold. There is no cartilaginous support to the lips. The dorsal originates midway between the snout tip and the anterior base of anal. Pelvics originate slightly nearer to the snout tip than to the caudal base (Rahman, 1989). It is bluish or darkish on upper half, silvery below, and the opercle is light orange. Its food comprises crustaceans and an insect larva in early stages. This fish is found throughout India(West Bengal,Odisha,Tripura etc.)and Bangladesh . Ponds, rivers, rivulets are its main habitats (Bhuiyan, 1964). It is listed as a threatened species by IUCN Bangladesh (2000).
 
-### test_query943 · negative_test_query943_00002 · PARTIAL
+### test_query536 · negative_test_query536_00004 · DIFFERENT
 
-Windows 196710 / 413754 · Qwen rank 3 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2552 passage 6
+Windows 191799 / 951860 · Qwen rank 3 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 1690 passage 0
 
-James Cook surveyed eastern Australian coast in 1770
+Gangetic leaffish versus Labeo calbasu
 
 Evaluation | Training
 ---|---
-ব্রিটিশ অনুসন্ধানকারী ও নাবিক জেমস কুক ১৭৭০ সালে অস্ট্রেলিয়ার পূর্ব উপকূলে পদার্পণ করে একে ব্রিটিশ উপনিবেশ হিসেবে দাবী করেন। | h settlement The European discovery of New South Wales was made by Captain James Cook during his 1770 survey along the unmapped eastern coast of the Dutch-named continent of New Holland, now Australia. In his original journal(s) covering the survey, in triplicate to satisfy Admiralty Orders, Cook first named the land &quot;New Wales&quot;. However, in the copy held by the Admiralty, he &quot;revised the wording&quot; to &quot;New South Wales&quot;. The first British settlement was made
+বাংলাদেশ, ভারত, নেপাল, মায়ানমার, থাইল্যান্ড, পাকিস্তান এবং দক্ষিণ-পশ্চিম চীন অঞ্চলে এ মাছ পাওয়া যায়। এটি মিঠা পানির মাছ। সাধারণত নদী, খাল এবং বিলে পাওয়া যায়। তবে পুকুরেও সহজেই চাষ করা যায়। | Nandus nandus, commonly known as the Gangetic leaffish, is a species of Asian leaffish native to South Asia and Indochina. They are common in slow-moving or stagnant bodies of water, including ponds, lakes, ditches, and flooded fields. Other common names of the species include mottled nandus and mud perch. They are commercially important and are highly prized as food fish. They are also caught for the aquarium trade.
 
-### test_query943 · negative_test_query943_00002 · PARTIAL
+### test_query537 · negative_test_query537_00000 · PARTIAL
 
-Windows 196710 / 490566 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 6271 passage 0
+Windows 191803 / 740334 · Qwen rank 2 · Bison PARTIAL · `final_mix/train/ctx_hpq.jsonl` line 6164 passage 3
 
-British navigator Cook reached eastern Australia
+Haldia port&#x27;s main industry is petrochemicals
 
 Evaluation | Training
 ---|---
-ব্রিটিশ অনুসন্ধানকারী ও নাবিক জেমস কুক ১৭৭০ সালে অস্ট্রেলিয়ার পূর্ব উপকূলে পদার্পণ করে একে ব্রিটিশ উপনিবেশ হিসেবে দাবী করেন। | Captain James Cook (7 November 172814 February 1779) was a British explorer, navigator, cartographer, and captain in the Royal Navy. Cook made detailed maps of Newfoundland prior to making three voyages to the Pacific Ocean, during which he achieved the first recorded European contact with the eastern coastline of Australia and the Hawaiian Islands, and the first recorded circumnavigation of New Zealand.
+তেল, প্রাকৃতিক গ্যাস, পেট্রোলিয়াম পণ্য সম্পর্কিত শিল্পগুলি গাঙ্গেয় সমভূমি অঞ্চলে অবস্থিত শহরটির অর্থনীতির বৃহত্তম খাত। শহরটির নিকতে কোন সক্রিয় তেলের ক্ষেত্রের অবস্থান না থাকলেও শিল্পে প্রয়োজনীয় তেলের যোগান মধ্যপাচ্যের থেকে আমদানির মধ্যমে পূরণ করা হয়। যুক্তরাষ্ট্রীয় সরকারের তেল শোধনাগার, বন্দর ও রাজ্য সরকারের সাথে বেসরকারি উদ্যোগে গড়ে ওঠা হলদিয়া পেট্রোকেমিকাল প্রচুর সংখ্যক শ্রমিক নিয়োগ করে। | Haldia Industrial Belt or Haldia Industrial Zone is an industrial area established in Eastern Midnapore district , West Bengal, India. This industrial area is housed in the center of Haldia port. The main industrial center of this industrial city is Petrochemicals. Industrial area is developed with more than 350 sq km area of Haldia sub-division.
 
-### test_query943 · negative_test_query943_00003 · PARTIAL
+### test_query538 · negative_test_query538_00007 · PARTIAL
 
-Windows 196711 / 546337 · Qwen rank 4 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 13224 passage 0
+Windows 191821 / 481615 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 1787 passage 15
 
-Hong Kong&#x27;s British rule ended in 1997 handover
+IPEC started in 1992 to eliminate child labour
 
 Evaluation | Training
 ---|---
-১৮৪১ থেকে ১৯৯৭ সাল পর্যন্ত হংকং ব্রিটেনের উপনিবেশ ছিল। ম্যাকাও পর্তুগীজ উপনিবেশরূপে ১৫৫৭ থেকে ১৯৯৯ সাল পর্যন্ত নিয়ন্ত্রণে ছিল। উভয় উপনিবেশই পরবর্তীতে চীনের বিশেষ প্রশাসনিক অঞ্চেল পরিণত হয়। | evertheless, the expiry of the 1898 lease on the New Territories in 1997 created problems for business contracts, property leases and confidence among foreign investors. Handover and Special Administrative Region status Transfer of sovereignty On 1 July 1997, the transfer of sovereignty of Hong Kong from the United Kingdom to the People&#x27;s Republic of China took place, officially marking the end of Hong Kong&#x27;s 156 years under British colonial governance. As what was by far the largest remaining colony of the United Kingdom, the loss of Hong Kong also effectively represented the end of the British Empire. At the same time, Hong Kong switched its country
+আন্তর্জাতিক শ্রম সংস্থা বা আইএলও (ILO) জাতিসংঘের একটি বিশেষায়িত সংস্থা। ১৯৯২ সালে আইএলও-এর আন্তর্জাতিক শিশুশ্রম দূরীকরণ কর্মসূচী আইপেক যাত্রা শুরু করে। বর্তমানে ৮০টি দেশে এই কর্মসূচি চালু আছে। ১৯৯৮ সালে আইএলও সর্বসম্মতিক্রমে কর্মক্ষেত্রে মৌলিক নীতি ও অধিকার সম্পৃক্ত ঘোষণা গ্রহণ করে। এর মধ্য দিয়ে আইএলও কর্মক্ষেত্রে নীতি ও অধিকার এর সাথে শিশুশ্রম দূরীকরণের দৃঢ় অঙ্গিকার ব্যক্ত করেছে। | In addition to setting the international law, the United Nations initiated International Program on the Elimination of Child Labour (IPEC) in 1992. This initiative aims to progressively eliminate child labour through strengthening national capacities to address some of the causes of child labour. Amongst the key initiative is the so-called time-bounded programme countries, where child labour is most prevalent and schooling opportunities lacking. The initiative seeks to achieve amongst other things, universal primary school availability. The IPEC has expanded to at least the following target countries: Bangladesh, Brazil, China, Egypt, India, Indonesia, Mexico, Nigeria, Pakistan, Democratic Republic of Congo, El Salvador, Nepal, Tanzania, Dominican Republic, Costa Rica, Philippines, Senegal, South Africa and Turkey.
 
-### test_query943 · negative_test_query943_00003 · PARTIAL
+### test_query539 · negative_test_query539_00002 · PARTIAL
 
-Windows 196711 / 481325 · Qwen rank 5 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 1640 passage 0
+Windows 191824 / 817017 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 2382 passage 14
 
-Portuguese Macau from 1557 to 1999, Chinese SAR
+Dirac predicted positron experimentally confirmed in 1932
 
 Evaluation | Training
 ---|---
-১৮৪১ থেকে ১৯৯৭ সাল পর্যন্ত হংকং ব্রিটেনের উপনিবেশ ছিল। ম্যাকাও পর্তুগীজ উপনিবেশরূপে ১৫৫৭ থেকে ১৯৯৯ সাল পর্যন্ত নিয়ন্ত্রণে ছিল। উভয় উপনিবেশই পরবর্তীতে চীনের বিশেষ প্রশাসনিক অঞ্চেল পরিণত হয়। | Macau was formerly a colony of the Portuguese Empire, after Ming China leased the territory as a trading post in 1557. Originally governing under Chinese authority and sovereignty, Portugal was given perpetual occupation rights for Macau in 1887. Macau remained under Portuguese control until 1999, when it was returned to China. As a special administrative region, Macau maintains a separate political and economic system apart from mainland China.
+প্রতিপদার্থের আধুনিক তত্ত্বের প্রচলন ঘটে ১৯২৮ সালে, Paul Dirac ও তার গবেষণাপত্রের হাত ধরে। ডিরাক বুঝতে পেরেছিলেন যে তার প্রনীত Schrödinger তরঙ্গ সমীকরনের আপেক্ষিক রূপ ইলেকট্রন এর জন্য প্রয়োগ করা হলে তা প্রতি ইলেকট্রন থাকার সম্ভাবনা প্রকাশ করে। এই প্রতি ইলেকট্রন ১৯৩২ সালে Carl D. Anderson কর্তৃক আবিষ্কৃত হয় যার নাম দেওয়া হয় পজিট্রন(Positron) যা দুইটি ইংরেজি শব্দ Positive Electron এর সংক্ষিপ্ত রূপ। | In 1930, Paul Dirac proposed a model of the vacuum as an infinite sea of particles possessing negative energy, called the Dirac sea. This theory helped refine the predictions of his earlier formulated Dirac equation, and successfully predicted the existence of the positron, confirmed two years later. Werner Heisenberg&#x27;s uncertainty principle formulated in 1927, predict a fundamental limit within which instantaneous position and momentum, or energy and time can be measured. This has far reaching consequences on the &quot;emptiness&quot; of space between particles. In the late 20th century, so-called virtual particles that arise spontaneously from empty space were confirmed.
 
-### test_query943 · negative_test_query943_00005 · PARTIAL
+### test_query540 · negative_test_query540_00004 · PARTIAL
 
-Windows 196713 / 605223 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train3.jsonl` line 17303 passage 1
+Windows 191836 / 1003751 · Qwen rank 4 · Bison PARTIAL · `final_mix/train/ctx_rrfull20.jsonl` line 4669 passage 0
 
-US ruled Philippines except Japanese occupation during war
+Sufi follower pledges to a spiritual guide
 
 Evaluation | Training
 ---|---
-ফিলিপাইন ১৫২১ থেকে ১৮৯৮ সাল পর্যন্ত স্পেনের এবং ১৮৯৮ থেকে ১৯৪৬ সাল পর্যন্ত মার্কিন যুক্তরাষ্ট্রের উপনিবেশ ছিল। দ্বিতীয় বিশ্বযুদ্ধকালীন সময়ে ১৯৪২ থেকে ১৯৪৫ পর্যন্ত জাপানের সামরিক বাহিনী উপনিবেশটির নিয়ন্ত্রণভার গ্রহণ করেছিল। | his time, Manila became the western hub of the trans-Pacific trade connecting Asia with Acapulco in the Americas using Manila galleons. As the 19th century gave way to the 20th, there followed in quick succession the Philippine Revolution, which spawned the short-lived First Philippine Republic, followed by the bloody Philippine–American War of conquest by US military force. Aside from the period of Japanese occupation, the United States retained sovereignty over the islands until after World War II, when the Philippines was recognized as
+৩. বাইয়াতে তাসাওউফ - তাকওয়া পরহেযগারীতে অগ্রগামী হবার এবং নিজের অন্তরকে পরিশুদ্ধ করার শপথ। কোন পীর বা ধর্মীয় ব্যক্তির পক্ষ থেকে এই বাইয়াত নেওয়া হয়ে থাকে ৷ | In Sufism, a murīd (Arabic مُرِيد &#x27;one who seeks&#x27;) is a novice committed to spiritual enlightenment by sulūk (traversing a path) under a spiritual guide, who may take the title murshid, pir or shaykh. A sālik or Sufi follower only becomes a murīd when he makes a pledge (bayʿah) to a murshid. The equivalent Persian term is shāgird.
 
-### test_query943 · negative_test_query943_00005 · PARTIAL
+### test_query541 · negative_test_query541_00004 · PARTIAL
 
-Windows 196713 / 806016 · Qwen rank 5 · Bison PARTIAL · `final_mix/train/ctx_mhret.jsonl` line 265 passage 6
+Windows 191850 / 422005 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2944 passage 15
 
-Philippines under US authority, Japan occupied 1942–45
+Cobb extracts otherwise inaccessible information from dreams
 
 Evaluation | Training
 ---|---
-ফিলিপাইন ১৫২১ থেকে ১৮৯৮ সাল পর্যন্ত স্পেনের এবং ১৮৯৮ থেকে ১৯৪৬ সাল পর্যন্ত মার্কিন যুক্তরাষ্ট্রের উপনিবেশ ছিল। দ্বিতীয় বিশ্বযুদ্ধকালীন সময়ে ১৯৪২ থেকে ১৯৪৫ পর্যন্ত জাপানের সামরিক বাহিনী উপনিবেশটির নিয়ন্ত্রণভার গ্রহণ করেছিল। | The Commonwealth of the Philippines (; ) was the administrative body that governed the Philippines from 1935 to 1946, aside from a period of exile in the Second World War from 1942 to 1945 when Japan occupied the country. It replaced the Insular Government, a United States territorial government, and was established by the Tydings–McDuffie Act. The Commonwealth was designed as a transitional administration in preparation for the country&#x27;s full achievement of independence.
+ডোমিনিক &quot;ডোম&quot; কোব এবং আর্থার &quot;এক্সট্র্যাক্টর&quot;: তারা তাদের লক্ষ্যগুলি অবচেতনভাবে অনুপ্রবেশ করতে এবং একটি ভাগ করে নেওয়া স্বপ্নের বিশ্বের মাধ্যমে মূল্যবান তথ্য আহরণের জন্য পরীক্ষামূলক সামরিক প্রযুক্তি ব্যবহার করে কর্পোরেট গুপ্তচরবৃত্তি করে। তাদের সর্বশেষ লক্ষ্য, জাপানি ব্যবসায়ী সাইতো প্রকাশ করেছে যে তিনি কোবকে একটি আপাতদৃষ্টিতে অসম্ভব কাজের জন্য পরীক্ষা করার জন্য তাদের মিশনটি সজ্জিত করেছিলেন: একজন ব্যক্তির | Christopher Nolan&#x27;s science-fiction film Inception. Inspired by the experience of lucid dreaming and dream incubation, DiCaprio portrays the character of Dom Cobb, an &quot;extractor&quot; who enters the dreams of others to obtain information that is otherwise inaccessible. Cobb is promised a chance to regain his old life in exchange for planting an idea in a corporate target&#x27;s mind. DiCaprio was &quot;intrigued by this concept — this dream
 
-### test_query945 · negative_test_query945_00002 · PARTIAL
+### test_query542 · negative_test_query542_00000 · PARTIAL
 
-Windows 196726 / 1217440 · Qwen rank 1 · Bison PARTIAL · `final_mix/train/ctx_w2.jsonl` line 4304 passage 8
+Windows 191859 / 415890 · Qwen rank 1 · Bison PARTIAL · `benchmark_chains/ctx_train.jsonl` line 2649 passage 8
 
-Reportedly deceased Isma&#x27;il accepted as next Imam
+Lizardfish identity, scientific name and sizes match
 
 Evaluation | Training
 ---|---
-ইসমাঈলি শিয়াদের মধ্যে বিভিন্ন সময়ে ইমাম মাহদির প্রতিনিধিত্বকারী হিসেবে তাদের মধ্যে ইসমাইলি ইমাম নির্বাচনের মাধ্যমে মাহদির একটি স্বতন্ত্র ধারণা গড়ে উঠেছে। যখন ষষ্ঠ শিয়া ইমাম জাফর সাদিক দুনিয়া ত্যাগ করেন, তখন তার কিছু অনুসারী তার মৃত পুত্র ইসমাইল বিন জাফরকে ইমাম হিসেবে বিবেচনা করে দাবি করে যে, তিনি বেঁচে আছেন এবং মাহদী হিসেবে ফিরে আসবেন। আরেকটি দল তার মৃত্যুকে মেনে নেয় এবং তার পরিবর্তে তার পুত্র | ely inspired designation of each imam by the previous imam), and &quot;Ismah&quot; (the infallibility of the imams), as well as that of Taqiyyah. The question of succession after al-Sadiq&#x27;s death was the cause of division among Shi’a who considered his eldest son, Isma&#x27;il (who had reportedly died before his father) to be the next Imam, and those who believed his third son Musa al-Kadhim was the imam. The first group became known as the Ismailis and the second, larger, group was named Ja&#x27;fari or the Twelvers.
+লইট্টা বা লোটে মাছ বা বম্বে ডাক লিজার্ড জাতীয় মাছ যার বৈজ্ঞানিক নাম Harpadon nehereus। &quot;nehereus&quot; শব্দটির জন্য এই মাছটিকে সাধারণতঃ স্থান বিশেষে অনেকে &quot;নীহারি&quot; মাছ বলে থাকেন। এটি শব্দের একটি অপভ্রংশে ব্যবহৃত নাম। এই মাছটি সাধারণত ২৫ সেন্টিমিটার পর্যন্ত বড় হয় এবং সর্বোচ্চ সাইজ ৪০ সেন্টিমিটার রেকর্ড করা হয়েছে। | The Bombay duck or bummalo, Harpadon nehereus, (Bengali: bamaloh or loytta, Marathi: bombil, Sinhala: bombeli, Urdu: بمبل مچھلی) is, despite its name, not a duck but a lizardfish. Adults may reach a maximum length of 40 cm, but the usual size is around 25 cm. Distribution and fisheries The Bombay duck lives in the tropical areas of the Indo-Pacific. It has been traditionally caught in the waters off Maharashtra in the Lakshadweep Sea, where it is an important item of the yearly catch. This fish is also caught in the Bay of Bengal and in the South China Sea, although in smaller numbers. The fish is often dried and salted before it is consumed, as its meat does not have a distinctive taste of its own. After drying, the odour of the fish is extremely powerful, and it is usually transported in air-tight containers. The Bombay duck is a popular food item in certain areas of India. Fresh fish are usually fried and served as a starter. In Mumbai, Konkan, and the western

@@ -49,10 +49,10 @@ def comparisons(root, out, pairs, refs, full, role='distractor'):
     return lines
 
 
-def write(path, rows):
+def write(path, rows, *, fields=None):
     tmp = path.with_suffix('.tmp')
     with tmp.open('w', newline='') as f:
-        writer = csv.DictWriter(f, fieldnames=list(rows[0]), lineterminator='\n')
+        writer = csv.DictWriter(f, fieldnames=fields if fields is not None else list(rows[0]), lineterminator='\n')
         writer.writeheader()
         writer.writerows(rows)
     tmp.replace(path)
