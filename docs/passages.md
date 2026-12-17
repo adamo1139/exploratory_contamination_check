@@ -178,3 +178,19 @@ Zero pending pairs there means only that the relevant passages have been
 processed. The Polish distractor scan still requires the candidate list.
 English HotpotQA includes unjudged UIBK candidates. Preserve that distinction
 when reviewing the exports.
+
+### Export saved decisions while Bison runs
+
+From the audit checkout on machina, run `python -u reviews/snapshot_passages.py adamo@adamo-rigga`.
+The command sends the exporter through SSH, reads a separate SQLite backup for each
+task and transfers the reports. It skips Wikipedia, T2 and tasks without saved
+decisions. Use `--only RuBQReranking` to pull just one task.
+
+Under `results/passage_review/mteb_bison/<task>/<run>-<done>/`, review
+`same.csv` (all SAME), `partial_high.csv` (PARTIAL ≥ 0.80) and
+`partial_medium.csv` (PARTIAL ≥ 0.50 and < 0.80). These are candidate pairs.
+The raw reports include lower-confidence flags. Use `status.json` for the
+number of completed pairs and scope. A later snapshot with more decisions
+contains the earlier pairs too. Compare window IDs within the same task and
+run before reviewing additional pairs. Repeating an unchanged snapshot
+preserves the local review files.
