@@ -13,6 +13,10 @@ case "$mode" in
     --preview|--run) ;;
     *) echo "Use --preview or --run" >&2; exit 2 ;;
 esac
+if (( $# > 2 )) || [[ -n "${2:-}" && "$2" != --skip-t2 ]]; then
+    echo "Usage: bash resume_passages.sh [--preview|--run] [--skip-t2]" >&2
+    exit 2
+fi
 exec 9>"$CHOPPER_DATA/passages_bison.lock"
 flock -n 9 || { echo "Another passage launcher is active"; exit 1; }
 if [[ "$mode" == --run ]]; then
@@ -25,6 +29,10 @@ missing=()
 for task in VoyageMMarcoReranking RuBQReranking SyntecReranking AskUbuntuDupQuestions \
     AlloprofReranking StackOverflowDupQuestions T2Reranking HotpotQAHardNegatives HotpotQA-PLHardNegatives
 do
+    if [[ "$task" == T2Reranking && "${2:-}" == --skip-t2 ]]; then
+        echo "Skipping T2Reranking"
+        continue
+    fi
     root="$CHOPPER_DATA/passages_$task"
     echo "=== $task ==="
     if [[ "$task" == HotpotQA-PLHardNegatives && ! -s "$root/boards/qwen8/$task.complete.npz" ]]; then

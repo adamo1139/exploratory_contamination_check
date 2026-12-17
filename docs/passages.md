@@ -170,7 +170,7 @@ to count remaining Qwen top-five pairs. Start `scripts/serve_bison.py` in the
 Bison environment, then run `bash scripts/resume_passages.sh --run` in a second
 terminal. The launcher activates the embedding environment, waits for both
 replicas, resumes VoyageMMarco first and exports each task after judging.
-It skips Wikipedia. It reports missing inventories or rankings separately.
+It skips Wikipedia. Append `--skip-t2` to either command to defer T2Reranking without changing its cached results. It reports missing inventories or rankings separately.
 
 For Polish HotpotQA, when combined rankings are missing, the launcher selects
 the relevant passages from the original `passages_body/qwen8.npz` rankings.
