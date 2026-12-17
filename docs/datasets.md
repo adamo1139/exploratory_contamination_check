@@ -1,8 +1,8 @@
 # Partially decontaminated Chopper training data
 
-Both datasets are built and verified locally. They use the 15 training splits in the released three-stage Chopper 0.31B recipe. No retraining results are available yet.
+Both datasets are built and verified locally. They use the 15 training splits in the released three-stage Chopper 0.31B recipe. See the [Wikipedia results](retraining.md) for both variants and the controls.
 
-| Intended Hugging Face dataset ID | Training rows | Training passage occurrences |
+| Hugging Face dataset ID | Training rows | Training passage occurrences |
 |---|---:|---:|
 | `RockTheBoat/chopper_wikimulti_decontaminated_dropped` | 103,649 | 1,524,898 |
 | `RockTheBoat/chopper_wikimulti_decontaminated_pruned` | 180,575 | 2,585,430 |
@@ -46,7 +46,7 @@ The ambiguous TriviaQA row has a non-finite `allin` value. A removable passage m
 
 In the coordinate file, lines are one-based and passage indices are zero-based. Passage −1 marks a whole question group occurrence. In the decision file, `edit` means removal of the listed passages only in the pruned variant. All other actions remove the row in both variants. Rows absent from this file are unchanged. For a surviving passage, subtract the number of smaller removed indices to recover its new index.
 
-We verified source checksums, context and label keys, byte offsets for retained Wikipedia matches, passage order, remapped spans and unchanged validation files. No byte-identical copy of a flagged passage remained in either training set. Token-level truncation and the effect on model scores remain to be checked before interpreting retraining results.
+We verified source checksums, context and label keys, byte offsets for retained Wikipedia matches, passage order, remapped spans and unchanged validation files. No byte-identical copy of a flagged passage remained in either training set. Token-level truncation may change which passages the model sees after pruning.
 
 ## Rebuild from the frozen mask
 
@@ -61,4 +61,4 @@ python scripts/publish_pruned.py
 
 The last command checks the local package hashes. Publishing is a separate operation. Recomputing the mask itself requires the original local audit exports and cached HotpotQA Arrow files used by [pruning_evidence.py](../scripts/pruning_evidence.py). The [independent verification script](../scripts/verify_pruned.py) also requires the full local review snapshot, question-source map and orjson.
 
-[Retraining design](retraining.md) · [Audit overview](../README.md)
+[Wikipedia retraining results](retraining.md) · [Audit overview](../README.md)

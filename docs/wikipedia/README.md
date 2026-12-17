@@ -12,6 +12,12 @@ We compared Chopper’s published training data with **24,000 questions and 216,
 
 The two semantic reviews overlap on 109 questions. Joining the [retained question pairs](combined.csv) and [passage counts](passages/queries.csv) by language and query ID gives one additional question beyond the passage review. The [eight-word sequence check](passages/README.md#eight-word-sequence-overlap-in-all-passages) is reported separately.
 
+## Retraining results
+
+We kept all 24,000 questions and all nine candidates per question. Our full-data retraining scored **0.956616 MAP@1000**, compared with **0.958583** after targeted pruning and **0.957246** when we kept every flagged training row and trimmed only unflagged rows. The same 18,253 questions define the flagged group for every checkpoint.
+
+[Six-model comparison and limitations](../retraining.md) · [Download CSV](retraining.csv)
+
 ## Passage review
 
 **11,593** questions matched only through distractors, **411** only through the relevant passage and **6,248** through both. At passage level, 61,642 of 216,000 passages (28.54%) contained a matching window.

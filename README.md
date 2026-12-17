@@ -28,6 +28,12 @@ On English HotpotQA, **606 questions** had a question or normalized relevant-pas
 
 We built [two partially decontaminated datasets](docs/datasets.md) from the same 211,577 training rows. Dropping every affected row leaves **103,649 rows**. Removing flagged negatives where the training labels remain valid preserves **180,575 rows**. Both versions use evidence from all ten tasks. Only Wikipedia has a completed semantic passage review.
 
+## Wikipedia retraining results
+
+On all 24,000 questions, the released checkpoint scored **0.964663 MAP@1000**. Our full-data reproduction scored **0.956616**, targeted pruning scored **0.958583**, and size-matched random pruning scored **0.960923**. Removing detected overlap preserved performance relative to our full-data run. With one seed per variant, the effect on the released model remains uncertain.
+
+[All six checkpoints and subgroup scores](docs/retraining.md) · [Download CSV](docs/wikipedia/retraining.csv)
+
 ## Methods and data
 
-[Reproduce the audit](REPRODUCING.md) · [Question review](docs/questions.md#how-the-question-review-worked) · [Passage scan](docs/passages.md) · [Planned retraining experiment](docs/retraining.md)
+[Reproduce the audit](REPRODUCING.md) · [Question review](docs/questions.md#how-the-question-review-worked) · [Passage scan](docs/passages.md)

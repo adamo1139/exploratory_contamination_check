@@ -1,56 +1,56 @@
-# Retraining Chopper with and without detected overlap
+# Does removing detected overlap change Wikipedia reranking scores?
 
-## Question and comparison
+We evaluated the author's released Chopper checkpoint and five independent retrainings on the same 24,000 WikipediaRerankingMultilingual questions. **Removing detected overlap did not lower MAP@1000 relative to our full-data run.** The pruned model scored 0.001967 higher than that run and 0.002340 lower than the size-matched random control.
 
-How does removing the training examples and passages identified by this audit change reranking quality on the original ten MTEB tasks? The Wikipedia review is complete and [both filtered datasets](datasets.md) have been built. The planned experiment trains two models and evaluates three checkpoints. The version that drops every affected row is available for a separate sensitivity check.
+## Wikipedia results
 
-| Checkpoint | Starting point | Training data | Purpose |
-|---|---|---|---|
-| Released Chopper 0.31B | Published weights | Author's run | Check the evaluation setup |
-| Replication | Pretrained mmBERT-base | All 211,577 labeled rows | Measure reproducibility |
-| Pruned | Same pretrained weights | Filtered copy of the same three stages | Measure the effect of this pruning policy |
+Each checkpoint link opens its Hugging Face model page. All scores come from our local evaluation on December 17, 2026.
 
-The primary contrast is **pruned minus replication**. Report replication minus released separately. Never initialize the pruned arm from a fine-tuned checkpoint of the full arm.
+| Checkpoint | All 24,000 | Flagged 18,253 | Unflagged 5,747 |
+|---|---:|---:|---:|
+| [Author’s release](https://huggingface.co/wiiiktor/chopper-0.31B/tree/9b26726d3bc14d8382672b9e936f65747a36a7eb) | 0.964663 | 0.964836 | 0.964114 |
+| [Original data](https://huggingface.co/RockTheBoat/chopper-0.31B-original) | 0.956616 | 0.957049 | 0.955241 |
+| [Pruned](https://huggingface.co/RockTheBoat/chopper-0.31B-pruned) | 0.958583 | 0.959483 | 0.955722 |
+| [Random](https://huggingface.co/RockTheBoat/chopper-0.31B-random) | 0.960923 | 0.961078 | 0.960430 |
+| [Dropped](https://huggingface.co/RockTheBoat/chopper-0.31B-dropped) | 0.958902 | 0.958865 | 0.959019 |
+| [Keep flagged](https://huggingface.co/RockTheBoat/chopper-0.31B-keep-flagged-matched) | 0.957246 | 0.957454 | 0.956585 |
 
-## Freeze the audit before training
+[Download the scores as CSV](wikipedia/retraining.csv) · [Review the overlap evidence](wikipedia/README.md)
 
-1. Freeze the [completed Wikipedia review](wikipedia/passages/README.md) covering all 24,000 questions and their 216,000 passages across 16 languages.
-2. Freeze the available evidence for **all ten tasks** at a recorded cutoff. Include [question reviews](questions.md#question-results-by-evaluation-set), shared answer facts, exact and normalized passage matches, lexical matches and reviewed semantic matches. Record unfinished checks and missing sources per task. A missing check or an unflagged sample does not establish absence of overlap.
-3. Record input revisions, checksums, normalization rules, model and prompt revisions, retrieval depth, review thresholds and decision files. The Wikipedia scan reviewed all Bison SAME pairs plus PARTIAL pairs with probability of at least 0.50 across two tiers. Use final SAME and PARTIAL decisions. Exclude DIFFERENT and UNCERTAIN from removal on that evidence alone. The 90% and 20% boundaries describe estimated shared facts relative to the window with more claims.
-4. Freeze per-task evaluation masks before seeing scores. Use task, language and query ID together. Keep separate flags for equivalent questions, shared facts, relevant passages and distractors. Preserve the differences between complete, partially screened and unscreened examples.
+We used the same groups for every model. A question was flagged if our semantic review found a question, answer fact, relevant passage or distractor match in the **original** training set. Of 18,253 flagged questions, 18,252 had a passage match. The question review added one more. Unflagged questions may contain missed matches. The separate lexical checks contributed to training filters but did not define these evaluation groups.
 
-## Build the pruned copy
+## What the controls tell us
 
-Read the original dataset without modifying it. Use split, dataset and row to join context and label files. Resolve each retained pair back to every original training occurrence across all three stages. Expand duplicate question groups and passage windows through source references. Map byte windows to their containing passages. For aggregate lexical matches, record the contributing occurrences and verify the shared sequences. Never assume a retrieval rank or window ID is a passage index.
+The three size-matched runs had the same number of rows, passages and optimizer updates in each stage. The model that kept every flagged training row scored **0.001337 below** the pruned model overall. It scored 0.002029 lower on flagged questions and 0.000863 higher on unflagged questions. The random control scored highest among the five retrainings on both groups.
 
-| Condition | Action |
-|---|---|
-| Equivalent training question or retained shared answer fact | Drop the linked training rows in every split. |
-| Passage overlap with either evaluation role | Mark the matching training passages for removal, regardless of training role. |
-| Removal touches a KEEP span, breaks required evidence, changes answerability or leaves ambiguous supervision | Drop the row. |
-| All marked passages can be removed safely | Keep the question and surviving passages in original order. |
-| No passages remain | Drop the row. |
+The author's checkpoint scored **0.008047 above** our full-data reproduction. That gap exceeds the entire 0.004307 spread among our retrainings. We therefore use our own full-data run as the baseline for filtering comparisons. The release gap remains unexplained.
 
-Apply all removals for a row together. A row deletion takes precedence over passage edits. Check support using the split's evidence groups, passage metadata, KEEP spans and SEARCH/ANSWER target. Some splits have empty groups even for answerable rows. The absence of a group label alone is insufficient. Preserve source identifiers such as `pos`. Remap zero-based passage indices in `spans` and any other positional metadata. Unchanged passage text keeps its original character offsets. Verify spans against the original substrings. Check truncation at 8,192 tokens, including newly visible content. Keep validation splits fixed.
+These runs show no consistent advantage from retaining detected overlap. Each training condition used one seed. The controls differ in source mix, token exposure and potentially difficulty. The aggregate scores alone cannot establish statistical significance or isolate how much overlap affected the released model. These results cover Wikipedia only.
 
-Write a manifest with source revision, split, dataset, row, original passage index, content hash, matching evaluation IDs, review evidence, action, reason and old-to-new indices. Retain all reasons for a single deletion. Reconcile unique edits, rows, passages, tokens, answerability and class balance by stage. Verify joined keys, nonempty inputs and label integrity. Replay the frozen matches against the output and resolve any remaining flagged occurrences. Test duplicate sources, multi-hop support, partial removal, missing labels and repeated runs on small fixtures first.
+## Training conditions
 
-## Run both arms
+| Run | Training rows | Passage occurrences | Optimizer updates |
+|---|---:|---:|---:|
+| Original data | 211,577 | 3,225,941 | 52,895 |
+| Pruned | 180,575 | 2,585,430 | 45,145 |
+| Random | 180,575 | 2,585,430 | 45,145 |
+| Dropped | 103,649 | 1,524,898 | 25,913 |
+| Keep flagged | 180,575 | 2,585,430 | 45,145 |
 
-Use the [archived recipe](https://github.com/wiiiktor/chopper_demo/blob/0f7880fd82efdb219fff69ae5fb2d3008be16e71/chains/full_recipe.sh) and the same software, GPU configuration, seed (0), initialization and optimizer settings. Use separate output paths. Each arm continues from its own preceding stage with a fresh optimizer. Use one epoch per stage, one example per microbatch, four accumulation steps, encoder learning rate 3e-5 and head learning rate 1e-3.
+- **Pruned** removed 31,002 rows and trimmed 175,161 negative passages from 76,926 others. **Dropped** removed all 107,928 affected rows. Both used the [frozen evidence from ten tasks](datasets.md). Only Wikipedia had a complete semantic passage review.
+- **Random** redistributed the pruning actions within groups matched by split, dataset, answerability, passage count and removable negatives (sampling seed 20261217). It could remove flagged content by chance.
+- **Keep flagged** preserved all 107,928 affected rows intact. It sampled 72,647 unflagged rows and removed 185,428 negatives from those rows to match stage totals (sampling seed 20261218).
 
-| Stage | Full rows | Full optimizer updates | Schedule |
-|---|---:|---:|---|
-| Benchmark and Wikipedia chains | 54,000 | 13,500 | Cosine |
-| Rerank set | 54,923 | 13,731 | Cosine |
-| Final mix | 102,654 | 25,664 | Flat, then anneal over final 25% |
+Each retraining started from the same [mmBERT-base weights](https://huggingface.co/jhu-clsp/mmBERT-base/tree/c5955035435e2bf121cde7f3c8863ef52ff35d82) and used seed 0. We trained one epoch per stage with a fresh AdamW optimizer, carrying each model's weights forward. We used one GPU per run, packed sequences, a microbatch of four and one optimizer update per batch. The [upstream recipe](https://github.com/wiiiktor/chopper_demo/blob/0f7880fd82efdb219fff69ae5fb2d3008be16e71/chains/full_recipe.sh) accumulates four single examples. The effective batch size is four in both setups.
 
-Use dataset revision `e9955f283acb389c6f7774621c1c60cca3aa27c2`, base revision `c5955035435e2bf121cde7f3c8863ef52ff35d82` and released revision `9b26726d3bc14d8382672b9e936f65747a36a7eb`. The author did not pin the original base revision. Record actual update counts and token exposure. One epoch on fewer rows changes the training budget and schedule length. A size-matched random removal control is a possible follow-up outside the two planned runs.
+## Reproduce the evaluation
 
-## Evaluation and reporting
+The [evaluator](https://github.com/adamo1139/chopper_demo_reproduction/blob/99a88b92e7c070a4908f96e971425ca0f220b0a9/chains/eval_wiki.py) reads the [test files](https://huggingface.co/datasets/mteb/WikipediaRerankingMultilingual/tree/803771c366038ed587b21e3d8fe25f8f73134fad) in the supplied candidate order. Chopper compares nine passages per question using 900-character windows for long passages. Ties use descending document ID. With one relevant passage, average precision equals the reciprocal of its rank. Each language contributes 1,500 questions, so the overall mean weights all 16 languages equally. Subgroup means pool questions across languages.
 
-Keep every evaluation question and candidate in place. Pin the task and wrapper versions, passage windows, candidate order, scoring and aggregation. For two-stage HotpotQA, use identical cached first-stage rankings and reranking rounds for all arms. Save per-query predictions and task metrics for each checkpoint. Check that the IDs and denominators match before comparing scores.
+From the [training fork](https://github.com/adamo1139/chopper_demo_reproduction/tree/99a88b92e7c070a4908f96e971425ca0f220b0a9), follow the [environment and training instructions](https://github.com/adamo1139/chopper_demo_reproduction/blob/99a88b92e7c070a4908f96e971425ca0f220b0a9/chains/DDP.md). With the test files under `$CHOPPER_DATA`, run
 
-Report overall scores and paired differences by task, with separate results for flagged and unflagged questions and coverage counts. Preserve each task's official aggregation. For Wikipedia resample questions within each language and average the 16 language scores. Use the same sampled IDs for both arms in each paired bootstrap draw. Record the seed and number of draws, report 95% intervals and mark empty strata unavailable. Query resampling does not measure training-seed variability.
+```bash
+bash chains/eval_wiki.sh --data "$CHOPPER_DATA/WikipediaRerankingMultilingual" --gpus 0
+```
 
-Interpret the difference as the effect of this specific pruning procedure, including changes in data volume and composition. The audit cannot rule out missed matches or overlap in pretraining.
+The evaluator pins the author's release and resolves the RockTheBoat models at runtime. It saves the selected revisions, per-query predictions and summaries under `ddp_runs/wiki/`. This report contains the six aggregate log entries rounded to six decimals. It does not include per-query predictions or confidence intervals.

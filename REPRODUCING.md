@@ -10,7 +10,7 @@ Run commands from the repository root. The scripts use the current directory for
 | Inspect Wikipedia decisions | [Questions](docs/wikipedia/README.md) · [Passages](docs/wikipedia/passages/README.md) | [reviews](reviews/) |
 | Recalculate HotpotQA scores | [Scoring procedure](docs/hotpotqa/README.md) | [rescore_hotpot.py](scripts/rescore_hotpot.py) |
 
-The [two-run retraining design](docs/retraining.md) is tracked in Beads under `chopper-xv4`. Run `bd ready` to see which tasks are unblocked. The Wikipedia review is complete. [Rebuild the two filtered datasets](docs/datasets.md#rebuild-from-the-frozen-mask) from the frozen removal list. Retraining is planned.
+[Rebuild the two filtered datasets](docs/datasets.md#rebuild-from-the-frozen-mask) from the frozen removal list. The [Wikipedia experiment](docs/retraining.md#reproduce-the-evaluation) covers the released model and five retrainings, including two size-matched controls.
 
 ## Continuing an existing run
 

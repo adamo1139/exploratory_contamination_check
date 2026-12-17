@@ -1,0 +1,7 @@
+variant,model,all_n,flagged_n,unflagged_n,map_at_1000_all,map_at_1000_flagged,map_at_1000_unflagged
+release,wiiiktor/chopper-0.31B,24000,18253,5747,0.964663,0.964836,0.964114
+original,RockTheBoat/chopper-0.31B-original,24000,18253,5747,0.956616,0.957049,0.955241
+pruned,RockTheBoat/chopper-0.31B-pruned,24000,18253,5747,0.958583,0.959483,0.955722
+random,RockTheBoat/chopper-0.31B-random,24000,18253,5747,0.960923,0.961078,0.960430
+dropped,RockTheBoat/chopper-0.31B-dropped,24000,18253,5747,0.958902,0.958865,0.959019
+keep-flagged-matched,RockTheBoat/chopper-0.31B-keep-flagged-matched,24000,18253,5747,0.957246,0.957454,0.956585
