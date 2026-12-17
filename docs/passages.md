@@ -162,3 +162,19 @@ python scripts/judge_passages.py --root "$ALL" --only "$TASK" --qwen-only --expo
 Bison reviews the five nearest training windows per distinct evaluation window, including reused positive windows and new candidates. There is no cosine cutoff. Rankings come from `boards/qwen8/<task>.complete.npz`. The top-one CSV is only a preview. Verdicts are reusable across tasks and encoder selections within the same inventory and judge configuration. Reports under `bison/<fingerprint>/<task>/qwen8/` cover the selected task alone. Repeat the run command to resume. Verify zero pending pairs at export.
 
 Use `--top-k 3` with `--preview`, `--run` or `--export` to select the first three neighbors per encoder before deduplication. The default is five. All depths share verdicts. Smaller exports go in separate subdirectories such as `top3/`. Exporting a smaller depth from a completed run requires no inference. Check pending counts separately for each depth before comparing results.
+
+### Resume the remaining passage scans on rigga
+
+With the existing per-task inventories, run `bash scripts/resume_passages.sh --preview`
+to count remaining Qwen top-five pairs. Start `scripts/serve_bison.py` in the
+Bison environment, then run `bash scripts/resume_passages.sh --run` in a second
+terminal. The launcher activates the embedding environment, waits for both
+replicas, resumes VoyageMMarco first and exports each task after judging.
+It skips Wikipedia. It reports missing inventories or rankings separately.
+
+For Polish HotpotQA, when combined rankings are missing, the launcher selects
+the relevant passages from the original `passages_body/qwen8.npz` rankings.
+Zero pending pairs there means only that the relevant passages have been
+processed. The Polish distractor scan still requires the candidate list.
+English HotpotQA includes unjudged UIBK candidates. Preserve that distinction
+when reviewing the exports.

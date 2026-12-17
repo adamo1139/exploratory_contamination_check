@@ -17,6 +17,17 @@ import judge_passages as j
 
 
 class PassageTests(unittest.TestCase):
+    def test_select_task_from_global_rankings(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            np.savez(root / 'qwen8.npz', ids=[[3, 4], [4, 3]],
+                     scores=[[.9, .8], [.7, .6]], key='body', revision=e.MODELS['qwen8'][1])
+            rows = np.array([1])
+            ranks = j.rankings(root, 2, 2, 'body', ('qwen8',), 'task', rows)
+            self.assertEqual([(a, b) for a, b, _ in j.pairs(ranks, rows)], [(2, 4), (2, 3)])
+            with self.assertRaises(ValueError):
+                j.rankings(root, 2, 2, 'wrong', ('qwen8',), 'task', rows)
+
     def setUp(self):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)

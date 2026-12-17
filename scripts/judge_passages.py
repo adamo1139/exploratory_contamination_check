@@ -55,16 +55,18 @@ def rankings(root, n, m, key, models=MODELS_USED, task=None, rows=None):
     result = []
     for name in models:
         path = root / f'{name}.npz'
-        if task:
-            path = root / 'boards' / name / f'{task}.complete.npz'
+        board = root / 'boards' / name / f'{task}.complete.npz'
+        use_board = bool(task and board.is_file())
+        if use_board:
+            path = board
         with np.load(path) as f:
-            if task and not np.array_equal(f['rows'], rows):
+            if use_board and not np.array_equal(f['rows'], rows):
                 raise ValueError(f'Incomplete task coverage for {task}')
             s, i = f['scores'], f['ids']
             if (
                 str(f['key']) != key
                 or str(f['revision']) != MODELS[name][1]
-                or s.shape != (len(rows) if task else n, min(5, m))
+                or s.shape != (len(rows) if use_board else n, min(5, m))
                 or i.shape != s.shape
                 or not np.isfinite(s).all()
                 or i.dtype.kind not in 'iu'
@@ -72,6 +74,10 @@ def rankings(root, n, m, key, models=MODELS_USED, task=None, rows=None):
                 or i.max() > m + n
             ):
                 raise ValueError(f'Invalid or stale {name} passage rankings')
+            if task and not use_board:
+                # The original body inventory has full rankings for positives only.
+                # Preserve global window IDs so existing verdicts remain reusable.
+                s, i = s[rows], i[rows]
             result.append((s, i))
     return result
 
