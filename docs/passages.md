@@ -4,7 +4,7 @@ This scan compares evaluation document text with all nonblank Chopper training p
 
 The [completed Wikipedia review](wikipedia/passages/README.md) used Qwen3-Embedding-8B with symmetric passage bodies and Bison. Start with the positive inventory, prepare the [symmetric body inventory](#fresh-symmetric-qwen-run) and then [run Wikipedia separately](#finish-one-benchmark-with-qwen-and-bison). The two-encoder instructions below describe an optional extension.
 
-See also [English HotpotQA candidates](hotpotqa/README.md#uibk-top-100-candidates) and [training data filters](datasets.md).
+See also [reviewed results for eight other tasks](passage_review/README.md), [English HotpotQA candidates](hotpotqa/README.md#uibk-top-100-candidates) and [training data filters](datasets.md).
 
 ## Prepare once
 

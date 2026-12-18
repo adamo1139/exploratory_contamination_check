@@ -1,0 +1,10 @@
+{
+  "AlloprofReranking": "0948f129d4ac64b9-52385",
+  "AskUbuntuDupQuestions": "1c158323f2ccf4ac-33715",
+  "RuBQReranking": "9acaffe82d2472fc-235380",
+  "StackOverflowDupQuestions": "61b4116e3b0d5f00-399030",
+  "SyntecReranking": "f8b8732b8a9a5aa2-795",
+  "VoyageMMarcoReranking": "1b24672a533594c7-261880",
+  "HotpotQAHardNegatives": "694960e6e48fcb74-415145",
+  "HotpotQA-PLHardNegatives": "0f2acfaa143ece1f-10030"
+}

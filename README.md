@@ -12,6 +12,8 @@ This independent audit compares [Chopper 0.31B](https://huggingface.co/wiiiktor/
 
 ## Passage overlap
 
+Across [eight additional tasks](docs/passage_review/README.md), **8,450 of 11,368 questions (74.33%)** had at least one passage with reviewed factual overlap. The scan included unjudged candidates for English HotpotQA and only relevant passages for Polish HotpotQA.
+
 Each row counts questions with at least one matching passage. The checks overlap, so the counts cannot be added.
 
 | Evaluation set | What matched in training | Questions |
@@ -26,7 +28,7 @@ On English HotpotQA, **606 questions** had a question or normalized relevant-pas
 
 ## Training data
 
-We built [two partially decontaminated datasets](docs/datasets.md) from the same 211,577 training rows. Dropping every affected row leaves **103,649 rows**. Removing flagged negatives where the training labels remain valid preserves **180,575 rows**. Both versions use evidence from all ten tasks. Only Wikipedia has a completed semantic passage review.
+We built [two partially decontaminated datasets](docs/datasets.md) from the same 211,577 training rows. Dropping every affected row leaves **103,649 rows**. Removing flagged negatives where the training labels remain valid preserves **180,575 rows**. Both versions use evidence from all ten tasks. The published filters include the Wikipedia semantic review and predate the eight additional passage reviews.
 
 ## Wikipedia retraining results
 

@@ -1,0 +1,17 @@
+task,stage,bison_pending,review_pending,queries,positive,negative,both,unjudged,train_rows,train_passage_occurrences
+AlloprofReranking,candidates,0,0,2268,1271,2235,1238,0,15395,23578
+AlloprofReranking,reviewed_hits,0,0,2232,1185,2186,1139,0,14391,21572
+AskUbuntuDupQuestions,candidates,0,0,117,38,94,15,0,186,220
+AskUbuntuDupQuestions,reviewed_hits,0,0,86,29,66,9,0,135,164
+RuBQReranking,candidates,0,0,1516,1022,1509,1015,0,52400,111378
+RuBQReranking,reviewed_hits,0,0,1469,941,1451,923,0,47915,99896
+StackOverflowDupQuestions,candidates,0,0,902,58,884,40,0,896,1163
+StackOverflowDupQuestions,reviewed_hits,0,0,745,51,730,36,0,815,1046
+SyntecReranking,candidates,0,0,97,31,94,28,0,81,108
+SyntecReranking,reviewed_hits,0,0,91,20,89,18,0,62,80
+VoyageMMarcoReranking,candidates,0,0,1975,804,1974,803,0,59126,105908
+VoyageMMarcoReranking,reviewed_hits,0,0,1948,738,1947,737,0,54966,95892
+HotpotQAHardNegatives,candidates,0,0,1000,893,0,0,1000,93953,228793
+HotpotQAHardNegatives,reviewed_hits,0,0,1000,865,0,0,1000,89421,209023
+HotpotQA-PLHardNegatives,candidates,0,0,884,884,0,0,0,10946,13177
+HotpotQA-PLHardNegatives,reviewed_hits,0,0,879,879,0,0,0,10611,12752

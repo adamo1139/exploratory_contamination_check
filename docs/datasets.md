@@ -7,7 +7,7 @@ Both datasets are built and verified locally. They use the 15 training splits in
 | `RockTheBoat/chopper_wikimulti_decontaminated_dropped` | 103,649 | 1,524,898 |
 | `RockTheBoat/chopper_wikimulti_decontaminated_pruned` | 180,575 | 2,585,430 |
 
-Both variants use the same frozen list of training rows and passage indices from the [published Chopper data](https://huggingface.co/datasets/wiiiktor/chopper_demo/tree/e9955f283acb389c6f7774621c1c60cca3aa27c2). WikipediaRerankingMultilingual is the only benchmark with a complete semantic passage review. The filters also include reviewed question and answer-fact matches from all ten tasks, exact and normalized passage checks including punctuation-insensitive word matches, Wikipedia lexical overlap, and English HotpotQA candidates from the released UIBK top 100.
+Both variants use the same frozen list of training rows and passage indices from the [published Chopper data](https://huggingface.co/datasets/wiiiktor/chopper_demo/tree/e9955f283acb389c6f7774621c1c60cca3aa27c2). These frozen filters include the WikipediaRerankingMultilingual semantic review. The [eight additional passage reviews](passage_review/README.md) were completed after publication and are outside these filters. The filters also include reviewed question and answer-fact matches from all ten tasks, exact and normalized passage checks including punctuation-insensitive word matches, Wikipedia lexical overlap, and English HotpotQA candidates from the released UIBK top 100.
 
 | Training stage | Original | Dropped | Pruned |
 |---|---:|---:|---:|
