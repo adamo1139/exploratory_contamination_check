@@ -26,7 +26,7 @@ The names describe the main evaluation target. Filtering is partial. Retrieval a
 - [Wikipedia passages](wikipedia/passages/README.md) in both roles, across both Bison selection tiers. Remove all training occurrences of windows judged SAME or PARTIAL. The lexical filter also marks the training passages contributing to at least 50% aggregate coverage of distinct eight-word sequences in an evaluation passage, using all three training stages. This covers 385 evaluation passages. The replication using stages 1 and 3 alone counted 383.
 - [Passage body checks](passages.md) on the relevant references for all ten tasks. Include full, normalized and word-token matches with optional first-line removal. For [English HotpotQA](hotpotqa/README.md), include the actual UIBK top 100 as well. Unjudged candidates can trigger removal even when neither training nor evaluation labels the passage relevant.
 
-The freeze excludes raw embedding scores and unreviewed Bison flags. The nine other tasks do not have a completed semantic passage review here. The Polish HotpotQA first-stage candidate list was unavailable.
+The frozen filters exclude raw embedding scores and unreviewed Bison flags. The later semantic scan skipped T2Reranking and covered only relevant passages for Polish HotpotQA because the first-stage candidate list was unavailable.
 
 ## Decisions and verification
 
@@ -46,7 +46,7 @@ The ambiguous TriviaQA row has a non-finite `allin` value. A removable passage m
 
 In the coordinate file, lines are one-based and passage indices are zero-based. Passage −1 marks a whole question group occurrence. In the decision file, `edit` means removal of the listed passages only in the pruned variant. All other actions remove the row in both variants. Rows absent from this file are unchanged. For a surviving passage, subtract the number of smaller removed indices to recover its new index.
 
-We verified source checksums, context and label keys, byte offsets for retained Wikipedia matches, passage order, remapped spans and unchanged validation files. No byte-identical copy of a flagged passage remained in either training set. Token-level truncation may change which passages the model sees after pruning.
+We verified source checksums, context and label keys, byte offsets for retained Wikipedia matches, passage order, remapped spans and unchanged validation files. No byte-identical copy of a passage flagged in the frozen mask remained in either training set. Token-level truncation may change which passages the model sees after pruning.
 
 ## Rebuild from the frozen mask
 

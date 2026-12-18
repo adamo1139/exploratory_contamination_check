@@ -2,6 +2,14 @@
 
 [Audit overview](../../README.md) · [Per-query scores](scores.csv) · [Passage matches](matches.csv)
 
+## Semantic passage overlap
+
+The [eight-task review](../passage_review/README.md) examined 89,085 English HotpotQA passage pairs. **865 of 1,000 questions** had a relevant passage with reviewed factual overlap. **All 1,000** had a match among the unjudged UIBK candidates. Those candidates have no recorded relevance judgment, so we count them separately from labeled negatives.
+
+The Polish review covered relevant passages only and found matches for **879 of 1,000 questions**. The different candidate pools limit comparisons between languages.
+
+The scores below use the original question and normalized body matches. The later semantic review did not change the exclusion set.
+
 ## Passage overlap in English HotpotQA
 
 We compared complete passages marked relevant in the [MTEB HotpotQAHardNegatives test set](https://huggingface.co/datasets/mteb/HotpotQA_test_top_250_only_w_correct-v2) with all published Chopper training passages, regardless of the associated training question. Every match below required removing a short first line from the training passage, typically the article title.

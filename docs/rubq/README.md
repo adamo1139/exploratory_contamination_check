@@ -2,7 +2,9 @@
 
 The question review identified **139 of 1,551 Russian evaluation questions (8.96%)** with a semantic or factual match in the published Chopper training data. **89 questions (5.74%)** had an equivalent training question. Shared facts added **50 more questions (3.22%)**.
 
-The 199 reviewed pairs map to **284 distinct training rows** across the three training stages. [Both filtered datasets](../datasets.md) remove all 284. The relevant-passage body check found no matches. Semantic passage review for RuBQ remains incomplete.
+The 199 reviewed pairs map to **284 distinct training rows** across the three training stages. [Both filtered datasets](../datasets.md) remove all 284. The full-text check found no matching relevant passage bodies.
+
+The separate [semantic passage review](../passage_review/README.md) found overlap for **1,469 of 1,551 questions (94.71%)**. Of these, 18 had a match only in a relevant passage, 528 only in distractors and 923 in both. For 31 questions, at least one window shared 90% or more of its factual claims under the review rubric. The remaining 1,438 had partial matches only. This later review did not change the published training filters.
 
 [Side-by-side questions with English translations](matches.md) · [199 matches with training evidence](matches.csv) · [All 999 screening decisions](screen.csv)
 

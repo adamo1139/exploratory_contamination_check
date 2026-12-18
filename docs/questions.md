@@ -35,7 +35,7 @@ Percentages use all evaluation questions in each task as the denominator. The ri
 
 The unit is a question within a task and language. Wikipedia IDs repeat across its 16 languages. The English and Polish HotpotQA tasks share 35 matched IDs, so their 47 and 40 matches correspond to 52 distinct underlying IDs. The table counts each language version separately.
 
-These are observed matches among the candidates reviewed. Retrieval and screening can miss examples, including on tasks with zero matches. Wikipedia had an additional review of supporting passages, so coverage differs across tasks.
+These are observed matches among the candidates reviewed. Retrieval and screening can miss examples, including on tasks with zero matches. The Wikipedia question review included an additional check of supporting evidence. The independent passage reviews for [Wikipedia](wikipedia/passages/README.md) and [eight other tasks](passage_review/README.md) are reported separately.
 
 ## Examples from the question review
 

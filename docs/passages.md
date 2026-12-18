@@ -194,3 +194,31 @@ number of completed pairs and scope. A later snapshot with more decisions
 contains the earlier pairs too. Compare window IDs within the same task and
 run before reviewing additional pairs. Repeating an unchanged snapshot
 preserves the local review files.
+
+### Check the published passage counts
+
+Run this from the repository root with Python 3. The [eight-task report](passage_review/README.md) counts each question once per task and language. The question CSV includes only questions with candidates. The full evaluation denominators come from the [question inventory](questions.md#question-results-by-evaluation-set).
+
+```bash
+python - <<'PY'
+import csv
+from collections import Counter
+from pathlib import Path
+
+root = Path("docs/passage_review")
+with (root / "decisions.csv").open() as f:
+    labels = Counter(row["review"] for row in csv.DictReader(f))
+with (root / "candidate_queries.csv").open() as f:
+    rows = list(csv.DictReader(f))
+assert all(int(r["pending_reviews"]) == int(r["bison_pairs_pending_global"]) == 0 for r in rows)
+assert len(rows) == len({(r["task"], r["language"], r["qid"]) for r in rows})
+hits = [r for r in rows if int(r["same"]) or int(r["partial"])]
+print(sum(labels.values()), labels)
+print("Any overlap", len(hits))
+print("At least one SAME", sum(int(r["same"]) > 0 for r in hits))
+print("Relevant passage", sum(int(r["positive"]) for r in hits))
+print(Counter(r["task"] for r in hits))
+PY
+```
+
+To merge local review batches, use `python reviews/merge_passage_reviews.py` with the original snapshot folders and reviewer files in `results/passage_review/mteb_bison/sol/`. If multiple snapshots exist for a task, select one per task in `adjudication/snapshots.json` under that same base directory. The [published manifest](passage_review/snapshots.json) records the exact selection. The published CSVs suffice for the recount above.

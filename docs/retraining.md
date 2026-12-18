@@ -37,7 +37,7 @@ These runs show no consistent advantage from retaining detected overlap. Each tr
 | Dropped | 103,649 | 1,524,898 | 25,913 |
 | Keep flagged | 180,575 | 2,585,430 | 45,145 |
 
-- **Pruned** removed 31,002 rows and trimmed 175,161 negative passages from 76,926 others. **Dropped** removed all 107,928 affected rows. Both used the [frozen evidence from ten tasks](datasets.md). Only Wikipedia had a complete semantic passage review.
+- **Pruned** removed 31,002 rows and trimmed 175,161 negative passages from 76,926 others. **Dropped** removed all 107,928 affected rows. Both used the [frozen evidence from ten tasks](datasets.md). At training time, only Wikipedia had a completed semantic passage review. The [eight later reviews](passage_review/README.md) did not affect these runs.
 - **Random** redistributed the pruning actions within groups matched by split, dataset, answerability, passage count and removable negatives (sampling seed 20261217). It could remove flagged content by chance.
 - **Keep flagged** preserved all 107,928 affected rows intact. It sampled 72,647 unflagged rows and removed 185,428 negatives from those rows to match stage totals (sampling seed 20261218).
 

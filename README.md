@@ -12,7 +12,7 @@ This independent audit compares [Chopper 0.31B](https://huggingface.co/wiiiktor/
 
 ## Passage overlap
 
-Across [eight additional tasks](docs/passage_review/README.md), **8,450 of 11,368 questions (74.33%)** had at least one passage with reviewed factual overlap. The scan included unjudged candidates for English HotpotQA and only relevant passages for Polish HotpotQA.
+Across [eight tasks beyond Wikipedia](docs/passage_review/README.md), **4,708 of 11,368 questions (41.41%)** had a relevant passage with reviewed factual overlap. Including distractors and unjudged candidates raised the count to **8,450 (74.33%)**. Polish HotpotQA covered relevant passages only. T2 was excluded from the semantic passage review.
 
 Each row counts questions with at least one matching passage. The checks overlap, so the counts cannot be added.
 

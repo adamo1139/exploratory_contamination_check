@@ -7,6 +7,7 @@ Run commands from the repository root. The scripts use the current directory for
 | Prepare Wikipedia questions and reproduce the original lexical and embedding checks | [Setup and pilot](docs/reproduce.md) · [Run history](docs/README.md) | [experiments](experiments/) |
 | Retrieve question pairs and run the judges | [Wikipedia](docs/decontaminator.md) · [Nine other tasks](docs/mteb.md) | [scripts](scripts/) |
 | Compare relevant passages and distractors | [Passage pipeline](docs/passages.md) | [scripts](scripts/) |
+| Check the eight-task passage totals | [Review results](docs/passage_review/README.md) · [Recount from the published CSVs](docs/passages.md#check-the-published-passage-counts) | [Merge script](reviews/merge_passage_reviews.py) |
 | Inspect Wikipedia decisions | [Questions](docs/wikipedia/README.md) · [Passages](docs/wikipedia/passages/README.md) | [reviews](reviews/) |
 | Recalculate HotpotQA scores | [Scoring procedure](docs/hotpotqa/README.md) | [rescore_hotpot.py](scripts/rescore_hotpot.py) |
 

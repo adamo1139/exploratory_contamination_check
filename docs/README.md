@@ -1,6 +1,6 @@
 # Chopper audit guide
 
-[Headline results](../README.md) · [Question review across ten tasks](questions.md) · [Wikipedia questions and passages](wikipedia/README.md) · [English HotpotQA](hotpotqa/README.md) · [Training datasets](datasets.md) · [Wikipedia retraining results](retraining.md)
+[Headline results](../README.md) · [Question review across ten tasks](questions.md) · [Wikipedia questions and passages](wikipedia/README.md) · [Passage review across eight tasks](passage_review/README.md) · [English HotpotQA](hotpotqa/README.md) · [Training datasets](datasets.md) · [Wikipedia retraining results](retraining.md)
 
 ## Original Wikipedia pilot
 
