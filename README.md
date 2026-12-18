@@ -1,30 +1,40 @@
 # Chopper training data overlap with MTEB
 
-This independent audit compares [Chopper 0.31B](https://huggingface.co/wiiiktor/chopper-0.31B)’s [published training data](https://huggingface.co/datasets/wiiiktor/chopper_demo) with evaluation questions and passages from ten MTEB tasks.
+This independent audit compares [Chopper 0.31B’s published training data](https://huggingface.co/datasets/wiiiktor/chopper_demo) with MTEB evaluation questions and passages. It covers ten tasks for questions and nine for semantic passage overlap.
+
+- **Question overlap.** Of 41,276 questions, **392 (0.95%)** matched training data. A training question asked for the same information in 178 cases. In the other 214, a training example supplied the requested fact while asking a different question.
+- **Passage overlap.** Of 35,368 questions across nine tasks, **11,367 (32.14%)** had a match in a relevant passage. Including distractors and unjudged candidates raised the count to **26,702 (75.50%)**. Of these, 2,122 had a near-complete window match and 24,580 had partial matches only.
 
 <a id="question-results-by-evaluation-set"></a>
+<a id="question-overlap"></a>
+<a id="passage-overlap"></a>
 
-## Question overlap
+## Results by task
 
-**392 of 41,276 questions (0.95%)** had a reviewed match. For **178**, a training question asked for the same information, often in another language. For the other **214**, a training example supplied the requested fact while asking a different question.
+Each column counts distinct questions within a task and language. The last column includes relevant passages. A question can appear in multiple columns.
 
-[Results by task and examples](docs/questions.md) · [RuBQ](docs/rubq/README.md) · [Wikipedia](docs/wikipedia/README.md)
+| MTEB task | Questions | Question or answer fact | Relevant passage | Any reviewed passage |
+|---|---:|---:|---:|---:|
+| [WikipediaRerankingMultilingual](docs/wikipedia/README.md) | 24,000 | 110 (0.46%) | 6,659 (27.75%) | 18,252 (76.05%) |
+| T2Reranking | 5,908 | 2 (0.03%) | — | — |
+| StackOverflowDupQuestions | 2,992 | 0 (0.00%) | 51 (1.70%) | 745 (24.90%) |
+| AlloprofReranking | 2,316 | 17 (0.73%) | 1,185 (51.17%) | 2,232 (96.37%) |
+| VoyageMMarcoReranking | 2,048 | 36 (1.76%) | 738 (36.04%) | 1,948 (95.12%) |
+| [RuBQReranking](docs/rubq/README.md) | 1,551 | 139 (8.96%) | 941 (60.67%) | 1,469 (94.71%) |
+| [HotpotQAHardNegatives](docs/hotpotqa/README.md) | 1,000 | 47 (4.70%) | 865 (86.50%) | 1,000 (100.00%) |
+| HotpotQA-PLHardNegatives | 1,000 | 40 (4.00%) | 879 (87.90%) | 879 (87.90%) |
+| AskUbuntuDupQuestions | 361 | 0 (0.00%) | 29 (8.03%) | 86 (23.82%) |
+| SyntecReranking | 100 | 1 (1.00%) | 20 (20.00%) | 91 (91.00%) |
 
-## Passage overlap
+AI reviewers compared passage windows across languages. Reviewers divide the number of shared facts by the larger of the two fact counts. Partial matches score from 20% to under 90%, and near-complete matches score at least 90%. Shared facts alone do not establish that the model saw the evaluation label or gained a scoring advantage.
 
-Across [eight tasks beyond Wikipedia](docs/passage_review/README.md), **4,708 of 11,368 questions (41.41%)** had a relevant passage with reviewed factual overlap. Including distractors and unjudged candidates raised the count to **8,450 (74.33%)**. Polish HotpotQA covered relevant passages only. T2 was excluded from the semantic passage review.
+Candidate pools differ by task. English HotpotQA includes unjudged passages from the UIBK top 100. Polish HotpotQA covers relevant passages only. Dashes mark the skipped T2 semantic scan. The passage totals count questions across tasks, with each language version counted separately.
 
-Each row counts questions with at least one matching passage. The checks overlap, so the counts cannot be added.
+[Question examples](docs/questions.md) · [Wikipedia by language](docs/wikipedia/passages/README.md) · [Eight other tasks and 175,719 passage decisions](docs/passage_review/README.md)
 
-| Evaluation set | What matched in training | Questions |
-|---|---|---:|
-| [Wikipedia · all 16 languages](docs/wikipedia/passages/README.md) | Relevant passage with reviewed factual overlap | **6,659 / 24,000 (27.75%)** |
-| [Wikipedia · all 16 languages](docs/wikipedia/passages/README.md) | Relevant passage or any of eight distractors with reviewed factual overlap | **18,252 / 24,000 (76.05%)** |
-| [HotpotQA · English](docs/hotpotqa/README.md) | Relevant passage with the same text after title removal and normalization | **604 / 1,000 (60.40%)** |
+## English HotpotQA scoring
 
-Of the 18,252 Wikipedia questions, **348** had a near-complete passage window match and **17,904** had partial matches only. AI reviewers counted windows sharing at least 20% of the factual claims in the window with more claims. [Results by language and confidence tier](docs/wikipedia/passages/README.md#results-by-language)
-
-On English HotpotQA, **606 questions** had a question or normalized relevant-passage match. Separately, [997 questions](docs/hotpotqa/README.md#uibk-top-100-candidates) had a normalized match among unjudged UIBK candidates. Using the original 606 exclusions, our [reranking pipeline](docs/hotpotqa/README.md#hotpotqa-scores-after-excluding-flagged-questions) scored **0.8718 NDCG@10** on all 1,000 questions and **0.8565** on the remaining 394.
+The [earlier scoring experiment](docs/hotpotqa/README.md#hotpotqa-scores-after-excluding-flagged-questions) used normalized text matches in relevant passages (604 questions) and question matches (47 questions). Their union covered 606 questions. The pipeline scored **0.8718 NDCG@10** on all 1,000 questions and **0.8565** on the remaining 394. The later semantic review in the table did not change those exclusions.
 
 ## Training data
 
@@ -32,7 +42,7 @@ We built [two partially decontaminated datasets](docs/datasets.md) from the same
 
 ## Wikipedia retraining results
 
-On all 24,000 questions, the released checkpoint scored **0.964663 MAP@1000**. Our full-data reproduction scored **0.956616**, targeted pruning scored **0.958583**, and size-matched random pruning scored **0.960923**. Removing detected overlap preserved performance relative to our full-data run. With one seed per variant, the effect on the released model remains uncertain.
+On all 24,000 questions, the released checkpoint scored **0.964663 MAP@1000**. Our full-data reproduction scored **0.956616**, targeted pruning scored **0.958583**, and size-matched random pruning scored **0.960923**. The dropped and keep-flagged variants scored **0.958902** and **0.957246**, respectively. With one seed per variant, the effect on the released model remains uncertain.
 
 [All six checkpoints and subgroup scores](docs/retraining.md) · [Download CSV](docs/wikipedia/retraining.csv)
 
